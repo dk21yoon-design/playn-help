@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""PLAY N 릴스 빌더 v3.20261122 (최종 멈춤 0 검사 freeze_check 자동 / 파국 순간 프리즈 freeze 빌더 흡수 / 자막 팝 caption_pop·핵심 단어 노랑 ^단어^ 빌더 흡수 / 줌 액센트 punch·interrupt 빌더 흡수 / 2026-10-05 레이아웃 정돈: 가독성 판·배지 재디자인·겹침 자동 축소·선수 보이스 장면)
+"""PLAY N 릴스 빌더 v3.20261129 (사장님 목소리 나레이션 트랙 narration + 덕킹 / 최종 멈춤 0 검사 freeze_check 자동 / 파국 순간 프리즈 freeze 빌더 흡수 / 자막 팝 caption_pop·핵심 단어 노랑 ^단어^ 빌더 흡수 / 줌 액센트 punch·interrupt 빌더 흡수 / 2026-10-05 레이아웃 정돈: 가독성 판·배지 재디자인·겹침 자동 축소·선수 보이스 장면)
   새 장면 옵션: "mic": true 또는 "mic": "T1 팀 보이스" → 그 장면은 원본 소리(선수 마이크·인게임 보이스)를 살리고 음악을 낮춤. clip.file 필요.
                "caption": "자막" → 영상 아래쪽 노란 자막(보이스 번역·대사용).
               "preview_music": {"url": "<인스타 음악 preview URL>", "start": "auto"} → out_preview.mp4 (사장님 확인용, 실제 인스타 곡). music.start도 "auto"면 드롭 지점 자동 탐색.
@@ -57,8 +57,16 @@ spec.json 예시
 - [2026-11-22 멈춤 0 검사] 빌드 마지막에 최종 mp4를 ffmpeg freezedetect(scale=480, n=0.003, d=0.5)로 자동 검사(work_standard freeze0).
   영상은 그대로, 결과 JSON "freeze_check": {"count", "starts", "durations"} + "video_kbps"(최종 비트레이트). count>0 이면 경고 출력 → 그 구간 재빌드.
   spec "freeze_check": false → 검사 끔 / "freeze_strict": true → 멈춤 1건 이상이면 JSON 출력 뒤 종료 코드 3(자동 파이프라인 중단용)
+- [2026-11-29 나레이션 트랙 narration] 사장님 목소리(VoiceStudio voice/mNN.wav) 줄들을 지정 시각에 얹고 음악·원음을 자동으로 낮춘다(work_standard §1 믹스 기준).
+  "narration": [{"file": "<로컬 경로 또는 URL>", "at": 0.3}, {"file": "m02.wav", "at": 9.45}, ...]
+     또는 {"lines": [...], "duck": 0.12, "pad": 0.25, "ramp": 0.1, "gain": 1.0}
+  줄마다: 70Hz HP · 3kHz +3dB · 컴프 3:1 · loudnorm I=-14 TP=-2 → at초에 배치(at+길이가 영상 끝 0.2초를 넘으면 빌드 중단).
+  덕킹: 나레이션 앞뒤 pad초(기본 0.25)까지 음악과 mic 원음을 duck배(기본 0.12 = -18dB)로, ramp초(기본 0.1) 램프. 기존 mic 덕킹과 곱해진다.
+  나레이션이 있으면 무음 버전(_silent)·음악 버전 모두 나레이션을 포함하고 고정 게인+리미터(피크 -1.5dB)로 최종 -14 LUFS(±0.3)를 맞춘다(loudnorm 다이내믹 모드는 덕킹을 얕게 만들어 안 씀).
+  첫 3초 보이스 훅 확인: 첫 줄 at가 3초를 넘으면 경고. 결과 JSON "narration": {"lines": [{"at","dur"}], "duck", "pad", "lufs"} → qa quality_items 에 my_voice
+  옵션이 없으면 이전 버전과 같은 결과.
 """
-BUILDER_VERSION = 'v3.20261122'
+BUILDER_VERSION = 'v3.20261129'
 import sys, json, re, os, html as H, subprocess, asyncio, urllib.request, shutil, base64
 
 FPS = 30
@@ -649,8 +657,73 @@ run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', a
 if spec.get('continuous_audio'):  # 연속 오디오는 전체를 한 번에 정규화(장면마다 음량이 튀지 않게)
     run(['ffmpeg', '-y', '-loglevel', 'error', '-i', voice, '-af', 'loudnorm=I=-15:TP=-1.5:LRA=9', '-ar', '44100', '-ac', '2', voice + '.n.wav']); os.replace(voice + '.n.wav', voice)
 has_mic = any(sc.get('mic') for sc in scenes)
+# [2026-11-29 나레이션 트랙] work_standard §1: 사장님 목소리 줄을 배치하고 덕킹 구간을 만든다
+NARR = spec.get('narration')
+NARR_LOG, NARR_IV, narr_wav, NARR_DUCK = None, [], None, None
+def _adur(path):
+    r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path], capture_output=True, text=True).stdout.strip()
+    return float(r)
+if NARR:
+    _ncfg = NARR if isinstance(NARR, dict) else {'lines': NARR}
+    _lines = _ncfg.get('lines') or []
+    _nd = float(_ncfg.get('duck', 0.12)); _np = float(_ncfg.get('pad', 0.25)); _nr = float(_ncfg.get('ramp', 0.1)); _ng = float(_ncfg.get('gain', 1.0))
+    _ins, _fc, _logl = [], [], []
+    for i, ln in enumerate(_lines):
+        src = ln['file']
+        if not os.path.exists(src): src = fetch(src, f'{W}/narr_{i}_' + os.path.basename(src.split('?')[0]))
+        at = float(ln.get('at', 0))
+        nf = f'{W}/narr_{i}.wav'
+        run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-af', 'aformat=channel_layouts=stereo,aresample=44100,highpass=f=70,equalizer=f=3000:t=o:w=1:g=3,'
+             'acompressor=threshold=0.125:ratio=3:attack=5:release=120:makeup=1,loudnorm=I=-14:TP=-2:LRA=7', '-ar', '44100', '-ac', '2', nf])
+        d = _adur(nf)
+        if at < 0 or at + d > total - 0.2: raise SystemExit(f"❌ 나레이션 {i}번 줄 {at:.2f}+{d:.2f}초가 영상 길이 {total:.2f}초(끝 0.2초 여유)를 넘음: 문장을 줄이거나 at를 당기세요")
+        _ins += ['-i', nf]
+        ms = int(round(at * 1000))
+        _fc.append(f"[{i}:a]adelay={ms}|{ms},volume={_ng:.2f}[n{i}]")
+        NARR_IV.append((at, at + d)); _logl.append({'at': round(at, 2), 'dur': round(d, 2)})
+    if _logl:
+        for a_, b_ in zip(NARR_IV, NARR_IV[1:]):
+            if b_[0] < a_[1]: raise SystemExit(f"❌ 나레이션 줄이 겹침: {a_[0]:.2f}~{a_[1]:.2f}초 / {b_[0]:.2f}초 시작")
+        if _logl[0]['at'] > 3.0: print(f"⚠️ 첫 나레이션이 {_logl[0]['at']}초: 첫 3초 보이스 훅 기준 밖", file=sys.stderr)
+        narr_wav = f'{W}/narration.wav'
+        mix = ''.join(f'[n{i}]' for i in range(len(_logl)))
+        _fc.append(f"{mix}amix=inputs={len(_logl)}:duration=longest:normalize=0,apad,atrim=0:{total:.3f}[out]")
+        run(['ffmpeg', '-y', '-loglevel', 'error', *_ins, '-filter_complex', ';'.join(_fc), '-map', '[out]', '-ar', '44100', '-ac', '2', narr_wav])
+        g = [f"clip((t-{a - _np - _nr:.3f})/{_nr},0,1)*clip(({b + _np + _nr:.3f}-t)/{_nr},0,1)" for a, b in NARR_IV]
+        e = g[0]
+        for x in g[1:]: e = f"max({e},{x})"
+        NARR_DUCK = f"volume='1-{1 - _nd:.3f}*({e})':eval=frame"
+        NARR_LOG = {'lines': _logl, 'duck': _nd, 'pad': _np}
+def _lufs(path):
+    p2 = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', path, '-map', '0:a', '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    m_ = re.findall(r'I:\s+(-?[\d.]+|-inf) LUFS', p2)
+    return float(m_[-1]) if m_ and m_[-1] != '-inf' else None
+def _final_norm(path, target=-14.0):
+    """나레이션 편: 최종 -14 LUFS·피크 -1.5dBFS. loudnorm 다이내믹 모드는 덕킹 깊이를 줄여서(시험 -18→-12dB) 쓰지 않고
+    고정 게인 + 리미터를 최대 3회 반복해 ±0.3 LU 안으로 맞춘다. 영상은 복사"""
+    cur = _lufs(path)
+    if cur is None or cur < -60:
+        print(f'⚠️ {os.path.basename(path)}: 소리가 없어 -14 LUFS 정규화 생략', file=sys.stderr); return None
+    gain = 0.0
+    for _ in range(3):
+        if abs(cur - target) <= 0.3 and gain: break
+        gain += target - cur
+        tmp = path + '.n.mp4'
+        src = path + '.src.mp4'
+        if not os.path.exists(src): shutil.copy(path, src)
+        run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-af', f'volume={gain:.2f}dB,alimiter=limit=0.84:attack=2:release=50:level=false', '-ar', '48000',
+             '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', tmp])
+        os.replace(tmp, path); cur = _lufs(path)
+        if cur is None: break
+    if os.path.exists(path + '.src.mp4'): os.remove(path + '.src.mp4')
+    return round(cur, 1) if cur is not None else None
 # 무음(인스타 음악용) 버전: mic 장면 소리만 남김
-run(['ffmpeg', '-y', '-loglevel', 'error', '-i', vid, '-i', voice, '-map', '0:v', '-map', '1:a', '-shortest', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', base + '_silent.mp4'])
+if narr_wav:  # 나레이션 편: mic 원음은 나레이션 구간에서 덕킹하고 나레이션을 얹는다
+    run(['ffmpeg', '-y', '-loglevel', 'error', '-i', vid, '-i', voice, '-i', narr_wav, '-filter_complex', f"[1:a]{NARR_DUCK}[vo];[vo][2:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]",
+         '-map', '0:v', '-map', '[a]', '-t', f'{total}', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', base + '_silent.mp4'])
+    NARR_LOG['lufs_silent'] = _final_norm(base + '_silent.mp4')
+else:
+    run(['ffmpeg', '-y', '-loglevel', 'error', '-i', vid, '-i', voice, '-map', '0:v', '-map', '1:a', '-shortest', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', base + '_silent.mp4'])
 def auto_start(path, dur):
     """곡에서 dur초 구간 중 첫 2초가 세고 전체 에너지가 높은 시작점(드롭) 찾기"""
     import numpy as np
@@ -686,9 +759,16 @@ def mix_music(mspec, dst):
     else: vol = ''
     vchain = "highpass=f=90,lowpass=f=9000,acompressor=threshold=0.05:ratio=4:attack=5:release=150:makeup=4,volume=1.5"
     mchain = f"atrim=start={st},asetpts=PTS-STARTPTS,loudnorm=I=-14:TP=-1.5:LRA=11,volume={float(mspec.get('gain', spec.get('music_gain', 1.0))):.2f},{vol}{('afade=t=in:d=%.2f,' % float(mspec['fade_in'])) if mspec.get('fade_in') else ''}afade=t=out:st={max(0, total - 0.8):.2f}:d=0.8"
-    af = f"[1:a]{mchain}[mu];[2:a]{vchain}[vo];[mu][vo]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]"
-    run(['ffmpeg', '-y', '-loglevel', 'error', '-i', vid, '-i', mp, '-i', voice, '-filter_complex', af, '-map', '0:v', '-map', '[a]',
-         '-t', f'{total}', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', dst])
+    if narr_wav:  # 나레이션 편: 음악·mic 원음 모두 나레이션 앞뒤 pad초까지 덕킹 → 최종 -14 LUFS
+        af = (f"[1:a]{mchain},{NARR_DUCK}[mu];[2:a]{vchain},{NARR_DUCK}[vo];"
+              f"[mu][vo][3:a]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95[a]")
+        run(['ffmpeg', '-y', '-loglevel', 'error', '-i', vid, '-i', mp, '-i', voice, '-i', narr_wav, '-filter_complex', af, '-map', '0:v', '-map', '[a]',
+             '-t', f'{total}', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', dst])
+        NARR_LOG['lufs'] = _final_norm(dst)
+    else:
+        af = f"[1:a]{mchain}[mu];[2:a]{vchain}[vo];[mu][vo]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]"
+        run(['ffmpeg', '-y', '-loglevel', 'error', '-i', vid, '-i', mp, '-i', voice, '-filter_complex', af, '-map', '0:v', '-map', '[a]',
+             '-t', f'{total}', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', dst])
     run(['ffmpeg', '-y', '-loglevel', 'error', '-i', mp, '-af', mchain, '-t', f'{total}', os.path.splitext(dst)[0] + '_music.wav'])  # reel_qa.py 드롭 검사용
     return round(float(st), 1)
 
@@ -781,5 +861,6 @@ if spec.get('freeze_check', True):
     else: print('멈춤 검사 freeze0: 0건', file=sys.stderr)
 _kb = video_kbps(out)
 if _kb: res_extra['video_kbps'] = _kb
+if NARR_LOG: res_extra['narration'] = NARR_LOG
 print(json.dumps({'out': out, 'silent': base + '_silent.mp4', 'cover': base + '_cover.jpg', 'duration': round(total, 2), 'builder': BUILDER_VERSION, **res_extra}, ensure_ascii=False))
 if _fz_fail: sys.exit(3)
