@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>마이크로 인터랙션 5 · AI 문방구</title>
+<meta name="description" content="웹페이지가 딱딱해 보일 때 넣는 작은 움직임 5개(누르면 작아지기·올리면 떠오르기·회색 뼈대 로딩·숫자 올라가기·알림 올라오기)의 CSS 값과 클로드한테 시키는 문장을 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5FA2;--code:#FFD1E4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 마이크로 인터랙션 5</p><h1>딱딱한 화면 →<br><em>움직이는 화면</em> 5</h1><p class="lead">댓글로 신청해주셔서 고마워요. 영상 속 두 화면은 같은 코드에 움직임만 넣고 뺀 거예요. 숫자는 영상에 쓴 값 그대로예요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>누르면 작아지기</h2><div class="card"><p>버튼을 누르는 순간 4% 작아졌다 돌아오면 눌렀다는 느낌이 나요.</p><div class="copy" data-c>button:active { transform: scale(0.96); transition: transform 0.12s ease-out; }<button type="button">복사</button></div><div class="copy" data-c>클로드한테: 모든 버튼에 누를 때 scale(0.96)로 작아졌다 돌아오는 효과를 0.12초 ease-out으로 넣어줘. 키보드로 눌러도 똑같이.<button type="button">복사</button></div></div><h2><b>02</b>올리면 떠오르기</h2><div class="card"><p>카드에 마우스를 올리면 8px 뜨고 그림자가 진해져요. 휴대폰에선 안 보이니 꼭 필요한 정보는 숨기지 마세요.</p><div class="copy" data-c>.card { transition: transform 0.2s ease, box-shadow 0.2s ease; } .card:hover { transform: translateY(-8px); box-shadow: 0 24px 48px rgba(0,0,0,.25); }<button type="button">복사</button></div><div class="copy" data-c>클로드한테: 상품 카드에 마우스를 올리면 위로 8px 뜨고 그림자가 진해지게 0.2초로 넣어줘.<button type="button">복사</button></div></div><h2><b>03</b>회색 뼈대 로딩</h2><div class="card"><p>빈 화면 대신 내용이 들어갈 자리를 회색 막대로 먼저 보여주고, 빛이 지나가게 해요.</p><div class="copy" data-c>.sk { background: linear-gradient(90deg,#2a2d31 25%,#4a4f55 50%,#2a2d31 75%); background-size: 200% 100%; animation: shine 1.2s linear infinite; } @keyframes shine { to { background-position: -200% 0; } }<button type="button">복사</button></div><div class="copy" data-c>클로드한테: 목록이 로딩되는 동안 빈 화면 말고 사진·제목·설명 자리에 회색 스켈레톤을 보여줘. 빛이 1.2초마다 지나가게.<button type="button">복사</button></div></div><h2><b>04</b>숫자 올라가기</h2><div class="card"><p>통계 숫자는 0부터 1.2초 동안 올라가게 하면 눈이 숫자로 가요.</p><div class="copy" data-c>클로드한테: 화면에 들어오면 숫자가 0부터 목표값까지 1.2초 동안 ease-out으로 올라가게 해줘. 천 단위 쉼표 유지, 움직임 줄이기 설정이면 바로 최종값.<button type="button">복사</button></div></div><h2><b>05</b>알림 올라오기</h2><div class="card"><p>저장 알림은 아래에서 0.24초 만에 올라오고 2초 뒤 알아서 사라지게 해요.</p><div class="copy" data-c>클로드한테: 저장 버튼을 누르면 화면 아래에서 &quot;저장됐어요&quot; 토스트가 0.24초로 올라오고 2초 뒤 내려가며 사라지게 해줘.<button type="button">복사</button></div></div><h2><b>ALL</b>한 번에 시키기</h2><div class="card"><p>다섯 개를 한꺼번에 넣고 싶으면 이 문장을 붙여 넣으세요.</p><div class="copy" data-c>이 페이지에 마이크로 인터랙션 5개를 넣어줘. 1) 버튼 누를 때 scale(0.96) 0.12초 2) 카드 hover 시 위로 8px + 그림자 0.2초 3) 로딩 중 회색 스켈레톤 1.2초 반복 4) 통계 숫자 0부터 1.2초 카운트업 5) 저장 토스트 아래에서 0.24초로 올라와 2초 뒤 사라짐. prefers-reduced-motion이면 움직임은 끄고 상태만 바꿔줘.<button type="button">복사</button></div></div><h2><b>REF</b>참고</h2><div class="card"><p>레퍼런스 랩의 데모 패널 릴스(모션 22가지)를 따라 검정 + 형광 초록, 번호 패널 구성으로 만들었어요. 실제 서비스 예시는 Design Spells(designspells.com) 아카이브에서 더 볼 수 있어요. 예시 화면의 '문방구 스토어'는 가상이에요.</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['마이크로 인터랙션 5 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='micro5_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>

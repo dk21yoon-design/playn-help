@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>영상 하나로 5개 뽑기 · AI 문방구</title>
+<meta name="description" content="영상 하나로 세로 영상·작은 파일·썸네일 후보·움짤·소리 파일 다섯 개를 뽑는 방법이에요. 클로드 코드에 시킬 문장과 실제로 돌린 ffmpeg 명령어, 결과 숫자를 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5FA2;--code:#FFD1E4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 영상 하나로 5개</p><h1>영상 하나로<br><em>다섯 개</em> 뽑기</h1><p class="lead">댓글로 신청해주셔서 고마워요. 영상에 나온 결과는 12초짜리 가로 영상(1920×1080, 15.5MB)에 아래 명령을 실제로 돌려서 나온 거예요. 클로드 코드는 ffmpeg가 깔려 있으면 이 명령을 알아서 짜줘요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>세로로 자르기</h2><div class="card"><p>가운데만 잘라 9:16으로. 사람이 가장자리에 있으면 crop 위치를 바꿔달라고 하세요.</p><div class="copy" data-c>클로드 코드한테: 이 영상 가운데만 잘라서 쇼츠 크기(1080×1920)로 바꿔줘<button type="button">복사</button></div><div class="copy" data-c>ffmpeg -i vlog.mp4 -vf &quot;crop=ih*9/16:ih,scale=1080:1920&quot; -c:a copy vertical.mp4<button type="button">복사</button></div></div><h2><b>02</b>용량 줄이기</h2><div class="card"><p>15.5MB → 0.95MB(1280×720). 메신저로 보낼 때나 웹에 올릴 때 써요. crf 숫자가 클수록 작아지고 화질이 떨어져요.</p><div class="copy" data-c>클로드 코드한테: 화질은 비슷하게, 용량만 확 줄여줘. 720p로<button type="button">복사</button></div><div class="copy" data-c>ffmpeg -i vlog.mp4 -vcodec libx264 -crf 28 -preset slow -vf scale=1280:-2 -c:a aac -b:a 96k small.mp4<button type="button">복사</button></div></div><h2><b>03</b>썸네일 후보</h2><div class="card"><p>장면이 바뀌는 곳마다 한 장씩 뽑아 3×2 한 판에 모아요. 12초 영상에서 5장이 나왔고 마지막 칸은 비어요.</p><div class="copy" data-c>클로드 코드한테: 장면 바뀔 때마다 한 장씩 뽑아서 한 판에 모아줘<button type="button">복사</button></div><div class="copy" data-c>ffmpeg -i vlog.mp4 -vf &quot;select=&#x27;gt(scene,0.3)+eq(n,0)&#x27;,scale=480:-2,tile=3x2&quot; -frames:v 1 -fps_mode vfr thumbs.jpg<button type="button">복사</button></div></div><h2><b>04</b>움짤 만들기</h2><div class="card"><p>앞 3초를 초당 12장 GIF로. 3초에 4.1MB라 길게 만들면 무거워져요.</p><div class="copy" data-c>클로드 코드한테: 앞부분 3초만 움짤로 만들어줘. 가로 540px<button type="button">복사</button></div><div class="copy" data-c>ffmpeg -t 3 -i vlog.mp4 -vf &quot;fps=12,scale=540:-1:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse&quot; clip.gif<button type="button">복사</button></div></div><h2><b>05</b>소리만 빼기</h2><div class="card"><p>영상에서 소리만 MP3로(284KB). 자막 만드는 도구에 이 파일만 넣으면 돼요.</p><div class="copy" data-c>클로드 코드한테: 소리만 MP3로 따로 빼줘<button type="button">복사</button></div><div class="copy" data-c>ffmpeg -i vlog.mp4 -vn -c:a libmp3lame -q:a 2 audio.mp3<button type="button">복사</button></div></div><h2><b>ALL</b>한 번에 시키기</h2><div class="card"><p>폴더에 영상을 넣고 이 문장 하나로 다섯 개를 다 받을 수 있어요.</p><div class="copy" data-c>이 폴더의 영상 하나로 다섯 개를 만들어줘. 1) 가운데만 잘라 1080×1920 세로 영상 2) 720p로 용량 줄인 파일 3) 장면 바뀔 때마다 한 장씩 뽑아 3×2 한 판 4) 앞 3초 GIF(가로 540) 5) 소리만 MP3. ffmpeg로 하고, 만든 파일 이름과 용량을 표로 알려줘.<button type="button">복사</button></div></div><h2><b>REF</b>참고</h2><div class="card"><p>레퍼런스 랩의 치트시트 카드뉴스(명령어 비밀 코드)를 따라 밝은 배경 표 + 번호 아이콘 구성으로 만들었어요. 예시 영상은 AI로 만든 사진 5장을 이어 붙인 가상 브이로그예요. ffmpeg 공식 문서: ffmpeg.org/documentation.html</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['영상 하나로 5개 뽑기 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='vidone5_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>

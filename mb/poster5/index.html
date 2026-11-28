@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>포스터 고치기 5단계 · AI 문방구</title>
+<meta name="description" content="밋밋한 포스터를 크기·대비·겹침·질감·여백 순서로 하나씩만 바꾼 5단계 전후와 바꾼 값, 클로드한테 시키는 문장을 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5FA2;--code:#FFD1E4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 포스터 고치기 5단계</p><h1>밋밋한 포스터 →<br><em>하나씩만</em> 5단계</h1><p class="lead">댓글로 신청해주셔서 고마워요. 영상 속 포스터는 같은 HTML에서 한 단계에 한 가지만 바꿔 찍은 거예요. 단계마다 바꾼 값을 그대로 적었어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>크기</h2><div class="card"><p>제일 중요한 한 단어만 키워요. 다른 글자는 그대로 둬야 차이가 나요.</p><div class="copy" data-c>‘마켓’ 64px → 230px, 나머지 글자 크기는 그대로<button type="button">복사</button></div><div class="copy" data-c>클로드한테: 이 포스터에서 제일 중요한 단어 하나만 3배 이상 키우고 나머지는 건드리지 마<button type="button">복사</button></div></div><h2><b>02</b>대비</h2><div class="card"><p>회청색 글자는 연한 배경에 묻혀요. 진한 배경 + 밝은 글자로 바꿔요.</p><div class="copy" data-c>전: 글자 #7D8FA6 / 배경 #F4F6F8 → 대비 3.05 : 1<button type="button">복사</button></div><div class="copy" data-c>후: 제목 #FFC83D · 글자 #F6EBD9 / 배경 #1C2B6B → 대비 8.45 : 1 · 11.08 : 1<button type="button">복사</button></div></div><h2><b>03</b>겹침</h2><div class="card"><p>그림을 아래에 따로 두지 말고 제목 위로 살짝 겹쳐요. 글자를 가리는 건 제목 끝 한 군데만.</p><div class="copy" data-c>클로드한테: 연필 그림을 제목 오른쪽 끝에 살짝 겹치게 옮겨줘. 날짜·장소 글자는 가리지 마<button type="button">복사</button></div></div><h2><b>04</b>질감</h2><div class="card"><p>단색 배경에 종이 노이즈를 곱하기로 한 겹 깔면 화면 티가 덜 나요.</p><div class="copy" data-c>&lt;svg&gt;&lt;filter id=&quot;n&quot;&gt;&lt;feTurbulence type=&quot;fractalNoise&quot; baseFrequency=&quot;.85&quot; numOctaves=&quot;3&quot;/&gt;&lt;/filter&gt;&lt;rect width=&quot;100%&quot; height=&quot;100%&quot; filter=&quot;url(#n)&quot;/&gt;&lt;/svg&gt; 를 mix-blend-mode: multiply 로 맨 위에<button type="button">복사</button></div></div><h2><b>05</b>여백</h2><div class="card"><p>가운데 정렬로 위아래 다 채우지 말고 글자를 왼쪽 아래로 몰아요. 위쪽 빈 공간이 시선을 모아줘요.</p><div class="copy" data-c>클로드한테: 글자 묶음을 왼쪽 아래로 몰고 왼쪽 정렬해줘. 위쪽 절반은 그림만 두고 비워줘<button type="button">복사</button></div></div><h2><b>ALL</b>한 번에 시키기</h2><div class="card"><p>한꺼번에 시키면 다 바뀌어서 뭐가 좋아졌는지 몰라요. 한 단계씩 따로 보내고 매번 전후를 비교하세요.</p><div class="copy" data-c>이 포스터를 5단계로 고쳐줘. 한 번에 하나만 바꾸고 단계마다 이미지를 따로 저장해줘. 1) 제일 중요한 단어만 크게 2) 배경·글자 대비 7:1 이상 3) 그림을 제목에 살짝 겹치기 4) 종이 노이즈 질감 곱하기 5) 글자를 왼쪽 아래로 몰고 위는 비우기.<button type="button">복사</button></div></div><h2><b>REF</b>참고</h2><div class="card"><p>레퍼런스 랩의 단계 비교 카드뉴스(훅 3단계)와 '포스터마다 한 가지만 바꾸는 수정 팁' 릴스를 참고했어요. 대비는 WCAG 2.x 계산식으로 직접 잰 값이에요. '겨울 문구 마켓'은 가상의 행사예요.</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['포스터 고치기 5단계 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='poster5_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
