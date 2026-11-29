@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>색 하나로 5개 뽑기 · AI 문방구</title>
+<meta name="description" content="브랜드 색 하나에서 밝기 단계표, 다크모드 색, 그라데이션, 포인트 색, 글자색을 뽑는 법과 실제 HEX 코드, 클로드한테 시키는 문장을 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#7FA8F5;--code:#FFD1E4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 색 하나로 5개 뽑기</p><h1>브랜드 색 하나 →<br><em>다섯 개</em> 뽑기</h1><p class="lead">댓글로 신청해주셔서 고마워요. 영상 속 색은 #2F6FDE 하나에서 OKLCH 계산으로 직접 뽑은 값이에요. 그대로 복사해서 쓰셔도 돼요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>밝기 단계표</h2><div class="card"><p>밝기만 10단계로 나눠요. 50은 배경, 200은 테두리, 500은 버튼, 600은 눌렀을 때, 900은 글자로 쓰면 돼요.</p><div class="copy" data-c>50 #F0F5FF · 100 #DBE9FF · 200 #B8D2FF · 300 #8AB5FD · 400 #5392FE · 500 #2F6FDE · 600 #1B5BC9 · 700 #0344A9 · 800 #01317F · 900 #001F57<button type="button">복사</button></div><div class="copy" data-c>클로드한테: 이 색 #2F6FDE로 50~900 밝기 단계표를 OKLCH로 만들어줘. 색상은 고정하고 밝기만 바꿔. 각 단계를 어디에 쓰는지도 적어줘<button type="button">복사</button></div></div><h2><b>02</b>다크모드 색</h2><div class="card"><p>원래 색을 검은 배경에 그대로 올리면 대비가 낮고 번쩍여요. 밝기는 올리고 채도는 살짝 내려요.</p><div class="copy" data-c>전: #2F6FDE / 배경 #111111 → 대비 4.0 : 1<button type="button">복사</button></div><div class="copy" data-c>후: #81ABF2 / 배경 #111111 → 대비 8.13 : 1<button type="button">복사</button></div><div class="copy" data-c>클로드한테: 이 브랜드 색의 다크모드용 짝을 만들어줘. 배경 #111111에서 대비 7:1 이상, 색상은 그대로, 채도는 조금 낮게<button type="button">복사</button></div></div><h2><b>03</b>옆 색 그라데이션</h2><div class="card"><p>반대색끼리 섞으면 가운데가 회색으로 탁해져요. 색상환에서 30도 옆 색과 섞으면 끝까지 맑아요.</p><div class="copy" data-c>linear-gradient(90deg, #2F6FDE, #8467E4)<button type="button">복사</button></div><div class="copy" data-c>반대쪽 30도: #007AA3<button type="button">복사</button></div></div><h2><b>04</b>반대편 포인트 색</h2><div class="card"><p>색상환 반대편 색은 눈에 확 띄어요. 그래서 할인 배지처럼 한 곳에만 써요. 버튼까지 바꾸면 두 색이 싸워요.</p><div class="copy" data-c>포인트: #D49903 (배지 글자는 #161F30)<button type="button">복사</button></div><div class="copy" data-c>클로드한테: 이 화면에서 포인트 색은 할인 배지 한 곳에만 쓰고 나머지는 브랜드 색 단계표 안에서만 골라줘<button type="button">복사</button></div></div><h2><b>05</b>브랜드 색 섞은 글자색</h2><div class="card"><p>새까만 #000000 대신 브랜드 색을 아주 조금 섞은 진한 색을 쓰면 화면이 한 톤으로 묶여요. 흰 배경 대비도 충분해요.</p><div class="copy" data-c>#000000 → #161F30 (흰 배경 대비 16.5 : 1)<button type="button">복사</button></div></div><h2><b>ALL</b>한 번에 시키기</h2><div class="card"><p>색 하나만 정해두고 아래 문장을 그대로 넣으면 다섯 개를 한 번에 받아요.</p><div class="copy" data-c>브랜드 색은 #2F6FDE 하나야. OKLCH로 계산해서 1) 50~900 밝기 단계표 2) 배경 #111111용 다크모드 색(대비 7:1 이상) 3) 색상환 30도 옆 색과의 그라데이션 4) 반대편 포인트 색 1개 5) 브랜드 색을 섞은 글자색을 HEX로 뽑아줘. 대비 숫자도 같이 적어줘<button type="button">복사</button></div></div><h2><b>REF</b>참고</h2><div class="card"><p>레퍼런스 랩의 매거진 카드 카드뉴스(DZIP 트렌드 폰트)를 틀로 썼어요. 색은 OKLCH 식으로 직접 계산했고 대비는 WCAG 2.x 계산식으로 잰 값이에요. 문방구 카페는 가상의 가게예요.</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['색 하나로 5개 뽑기 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='onecolor5_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>

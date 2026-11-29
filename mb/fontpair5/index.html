@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>한글 폰트 짝꿍 5 · AI 문방구</title>
+<meta name="description" content="제목과 본문을 같은 폰트로 쓰면 어색해요. 상업용 무료 한글 폰트 짝꿍 다섯 쌍과 받는 곳, 제목과 본문 크기 비율, 바로 쓰는 CSS를 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FFD83D;--code:#FFD1E4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 한글 폰트 짝꿍 5</p><h1>제목 + 본문<br><em>폰트 짝꿍</em> 5쌍</h1><p class="lead">댓글로 신청해주셔서 고마워요. 영상 속 포스터는 같은 HTML에서 본문 폰트만 바꿔 찍은 거예요. 다섯 쌍 모두 OFL(SIL 오픈 폰트 라이선스)이라 상업용으로 무료예요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>블랙한산스 + 프리텐다드</h2><div class="card"><p>세일·공지처럼 크게 외칠 때. 블랙한산스는 본문에 쓰면 글자가 뭉개지니 제목에만 써요.</p><div class="copy" data-c>제목 120px / 본문 32px<button type="button">복사</button></div><div class="copy" data-c>Black Han Sans: fonts.google.com/specimen/Black+Han+Sans · Pretendard: github.com/orioncactus/pretendard<button type="button">복사</button></div></div><h2><b>02</b>고운바탕 + 프리텐다드</h2><div class="card"><p>카페 소식이나 에세이 표지. 제목은 바탕체로 부드럽게, 본문은 고딕으로 읽기 편하게.</p><div class="copy" data-c>제목 96px (Bold) / 본문 30px<button type="button">복사</button></div><div class="copy" data-c>Gowun Batang: fonts.google.com/specimen/Gowun+Batang<button type="button">복사</button></div></div><h2><b>03</b>주아 + 고딕 A1</h2><div class="card"><p>아이들 보는 안내문. 동글한 제목이 말투를 부드럽게 해줘요. 본문은 고딕 A1 Regular.</p><div class="copy" data-c>제목 110px / 본문 32px<button type="button">복사</button></div><div class="copy" data-c>Jua: fonts.google.com/specimen/Jua · Gothic A1: fonts.google.com/specimen/Gothic+A1<button type="button">복사</button></div></div><h2><b>04</b>도현 + 고딕 A1</h2><div class="card"><p>순위나 숫자가 많은 카드. 도현은 숫자가 또렷해서 순위 번호와 판매량을 도현으로, 상품 이름을 고딕 A1로.</p><div class="copy" data-c>제목 104px / 본문 30px · 숫자 84px<button type="button">복사</button></div><div class="copy" data-c>Do Hyeon: fonts.google.com/specimen/Do+Hyeon<button type="button">복사</button></div></div><h2><b>05</b>고딕 A1 Black + 고운바탕</h2><div class="card"><p>잡지 기사처럼. 굵은 고딕 제목 아래 바탕체 본문을 두면 기사 느낌이 나요.</p><div class="copy" data-c>제목 100px (Black 900) / 본문 30px (고운바탕 Regular)<button type="button">복사</button></div></div><h2><b>CSS</b>바로 쓰는 코드</h2><div class="card"><p>구글 폰트 주소 하나로 다섯 쌍을 다 불러와요. Pretendard는 따로 불러와요.</p><div class="copy" data-c>&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Black+Han+Sans&amp;family=Do+Hyeon&amp;family=Gothic+A1:wght@400;900&amp;family=Gowun+Batang:wght@400;700&amp;family=Jua&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;<button type="button">복사</button></div><div class="copy" data-c>h1{font-family:&quot;Black Han Sans&quot;} p{font-family:Pretendard}<button type="button">복사</button></div></div><h2><b>ALL</b>클로드한테 시키기</h2><div class="card"><p>지금 만든 화면이나 포스터를 붙여 넣고 같이 보내세요.</p><div class="copy" data-c>이 화면 제목과 본문을 다른 폰트로 나눠줘. 제목은 Black Han Sans·Gowun Batang·Jua·Do Hyeon·Gothic A1 Black 중 분위기에 맞는 것 하나, 본문은 Pretendard 또는 Gothic A1 Regular. 제목:본문 크기는 3:1 정도로. 상업용 무료(OFL)만 써줘<button type="button">복사</button></div></div><h2><b>REF</b>참고</h2><div class="card"><p>레퍼런스 랩의 큰 글자 하나 카드뉴스(폰트 사이트 7, 노랑 배경 거대 a)를 틀로 썼어요. 라이선스는 각 폰트의 구글 폰트·깃허브 페이지에서 OFL 1.1로 확인했어요. 문방구 카페는 가상의 가게예요.</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['한글 폰트 짝꿍 5 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='fontpair5_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>캡션 고치기 5 · AI 문방구</title>
+<meta name="description" content="인스타 캡션이 더 보기 전 두 줄에서 읽히도록 결론부터, 숫자 먼저, 독자 부르기, 해시태그 아래로, 질문으로 끝내기 다섯 가지 전후와 프롬프트를 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF7A5C;--code:#FFD1E4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 캡션 고치기 5</p><h1>캡션은<br><em>두 줄</em>에서 끝나요</h1><p class="lead">댓글로 신청해주셔서 고마워요. 피드에서는 캡션이 두 줄쯤에서 잘리고 “더 보기”가 붙어요. 그 두 줄을 고치는 다섯 가지예요. 예시 가게는 가상의 문방구 카페예요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>결론부터</h2><div class="card"><p>인사와 날씨 얘기로 두 줄을 다 써버리면 정작 할 말은 “더 보기” 뒤로 숨어요.</p><div class="copy" data-c>전: 안녕하세요 문방구 카페예요! 오늘은 저희 가게에 새로 들어온 겨울 음료를 소개해드리려고 해요 😊<button type="button">복사</button></div><div class="copy" data-c>후: 유자 라떼가 이번 주부터 나와요. 따뜻하게 3,800원, 오후 3시 전에 오시면 쿠키도 하나 드려요 🍋<button type="button">복사</button></div><div class="copy" data-c>클로드한테: 이 캡션 첫 줄에서 인사를 빼고, 손님이 얻는 걸 먼저 써줘<button type="button">복사</button></div></div><h2><b>02</b>숫자 먼저</h2><div class="card"><p>숫자는 글자보다 먼저 눈에 걸려요. 단, 없는 숫자를 지어내면 안 돼요.</p><div class="copy" data-c>전: 요즘 다이어리 고르시는 분들 많으시죠? 저희가 직접 써보고 좋았던 것들만 모아서 소개해드릴게요<button type="button">복사</button></div><div class="copy" data-c>후: 3년 동안 다이어리 5권 샀는데 끝까지 쓴 건 1권이에요. 오늘은 그 한 권이 뭐가 달랐는지 얘기해볼게요<button type="button">복사</button></div><div class="copy" data-c>클로드한테: 첫 줄 맨 앞에 숫자가 오게 고쳐줘. 없는 숫자는 지어내지 마<button type="button">복사</button></div></div><h2><b>03</b>한 사람 부르기</h2><div class="card"><p>“모든 분께”는 아무도 안 부르는 말이에요. 읽어야 할 사람을 한 명 정해서 불러요.</p><div class="copy" data-c>전: 공부하는 모든 분들께 추천드리는 필기구 세트입니다<button type="button">복사</button></div><div class="copy" data-c>후: 형광펜이 번져서 노트 버린 적 있는 수험생이라면 이 세트부터 보세요<button type="button">복사</button></div><div class="copy" data-c>클로드한테: 이 글을 읽어야 하는 사람을 한 명 정해서 첫 줄에서 불러줘<button type="button">복사</button></div></div><h2><b>04</b>해시태그는 맨 아래</h2><div class="card"><p>첫 줄이 해시태그면 광고처럼 보이고 할 말이 밀려나요. 본문 아래로 내리고 줄여요.</p><div class="copy" data-c>전: #문구 #다이어리 #신상 #문방구 #데일리 #스티커 #다꾸 오늘 들어온 신상 스티커예요<button type="button">복사</button></div><div class="copy" data-c>후: 오늘 들어온 스티커, 붙이면 종이처럼 매트해서 사진에 번쩍이지 않아요 (줄 바꿈 두 번) #다꾸 #스티커 #문구<button type="button">복사</button></div><div class="copy" data-c>클로드한테: 해시태그를 전부 맨 아래로 옮기고 다섯 개 이하로 줄여줘<button type="button">복사</button></div></div><h2><b>05</b>질문으로 끝내기</h2><div class="card"><p>“감사합니다”로 끝나면 댓글 달 거리가 없어요. 한 줄로 답할 수 있는 질문을 남겨요.</p><div class="copy" data-c>전: … 이번 주말까지 10% 할인해요. 감사합니다 🙏<button type="button">복사</button></div><div class="copy" data-c>후: … 이번 주말까지 10% 할인해요. 여러분은 다이어리 첫 장에 뭐부터 쓰세요?<button type="button">복사</button></div><div class="copy" data-c>클로드한테: 마지막 줄을 댓글로 답하기 쉬운 질문 하나로 바꿔줘<button type="button">복사</button></div></div><h2><b>ALL</b>한 번에 시키기</h2><div class="card"><p>캡션 초안을 붙여 넣고 아래 문장을 같이 보내세요.</p><div class="copy" data-c>이 인스타 캡션을 고쳐줘. 1) 첫 줄에서 인사를 빼고 결론부터 2) 사실인 숫자가 있으면 맨 앞에 3) 읽을 사람 한 명을 불러줘 4) 해시태그는 맨 아래로, 다섯 개 이하 5) 마지막 줄은 답하기 쉬운 질문 하나. 처음 두 줄만 읽어도 무슨 얘기인지 알게 해줘<button type="button">복사</button></div></div><h2><b>REF</b>참고</h2><div class="card"><p>레퍼런스 랩의 번호 프롬프트 카드(every._ai 프롬프트 카드뉴스)를 틀로 썼어요. 피드에서 잘리는 위치는 화면 크기에 따라 조금씩 달라요.</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['캡션 고치기 5 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='caption5_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
