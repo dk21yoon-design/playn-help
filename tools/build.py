@@ -127,6 +127,9 @@ BR_CSS = """
 .shots{display:flex;gap:10px;margin-top:18px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:4px}
 .shots::-webkit-scrollbar{display:none}
 .shots img{flex:none;height:clamp(180px,46vw,360px);width:auto;border-radius:var(--r-md);border:1px solid var(--line);scroll-snap-align:start;background:var(--panel)}
+.gal{position:relative}.gal .nav{position:absolute;top:calc(50% + 7px);transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(22,19,63,.82);color:#fff;font-size:24px;line-height:1;cursor:pointer;display:grid;place-items:center;z-index:2}.gal .nav:hover{background:var(--lamp);color:#1B1640}.gal .nav:focus-visible{outline:3px solid var(--lamp);outline-offset:2px}.gal .nav[disabled]{opacity:0;pointer-events:none}.gal .prev{left:8px}.gal .next{right:8px}
+.gal .cnt{position:absolute;right:10px;bottom:14px;background:rgba(22,19,63,.82);color:#fff;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;pointer-events:none}
+.shots.drag{cursor:grabbing;scroll-snap-type:none}.shots.drag img{pointer-events:none}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .cta .btn{flex:1 1 180px}
 .spec{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
@@ -186,7 +189,19 @@ def branch_shots(b):
         lazy = "" if i == 0 else ' loading="lazy"'
         imgs += f'<img src="/assets/spots/{b["slug"]}/{p["file"]}" alt="{E(p["alt"])}" width="{p["w"]}" height="{p["h"]}"{lazy} decoding="async">'
     name = E(b["name"])
-    return f'<div class="shots" role="group" aria-label="{name} 공간 사진">{imgs}</div>'
+    js = ("<script>(function(){const g=document.currentScript.previousElementSibling,s=g.querySelector('.shots'),im=[...s.children],pv=g.querySelector('.prev'),nx=g.querySelector('.next'),c=g.querySelector('.cnt');"
+          "const cur=()=>{let k=0,b=1e9;im.forEach((m,i)=>{const d=Math.abs(m.offsetLeft-s.offsetLeft-s.scrollLeft);if(d<b){b=d;k=i}});return k};"
+          "const up=()=>{const k=cur(),end=s.scrollLeft+s.clientWidth>=s.scrollWidth-4;pv.disabled=s.scrollLeft<4;nx.disabled=end;c.textContent=(end?im.length:k+1)+' / '+im.length};"
+          "const go=d=>{const k=Math.max(0,Math.min(im.length-1,cur()+d));s.scrollTo({left:im[k].offsetLeft-s.offsetLeft,behavior:'smooth'})};"
+          "pv.onclick=()=>go(-1);nx.onclick=()=>go(1);s.addEventListener('scroll',()=>requestAnimationFrame(up),{passive:true});addEventListener('resize',up);"
+          "s.tabIndex=0;s.onkeydown=e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}};"
+          "let x0=null,l0=0,mv=0;s.onpointerdown=e=>{if(e.pointerType!=='mouse')return;x0=e.clientX;l0=s.scrollLeft;mv=0;s.setPointerCapture(e.pointerId)};"
+          "s.onpointermove=e=>{if(x0===null)return;mv=e.clientX-x0;if(Math.abs(mv)>4)s.classList.add('drag');s.scrollLeft=l0-mv};"
+          "s.onpointerup=s.onpointercancel=()=>{if(x0===null)return;x0=null;s.classList.remove('drag');if(Math.abs(mv)>40)go(mv<0?1:-1);else if(Math.abs(mv)>4)go(0)};"
+          "im.forEach(m=>m.addEventListener('load',up));up()})()</script>")
+    return (f'<div class="gal"><div class="shots" role="group" aria-label="{name} 공간 사진">{imgs}</div>'
+            f'<button class="nav prev" type="button" aria-label="이전 사진">‹</button><button class="nav next" type="button" aria-label="다음 사진">›</button>'
+            f'<span class="cnt" aria-hidden="true">1 / {len(ph)}</span></div>{js}')
 
 def branch_page(b, prices):
     p = prices.get(b["name"], {})
