@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>주문 엑셀 정리 5문장 · AI 문방구</title>
+<meta name="description" content="엉망인 주문 엑셀을 클로드 코드로 정리하는 문장 5개(날짜 형식·중복 주문·전화번호·빈칸 표시·상품별 합계)와 실제로 돌린 전후 엑셀 파일을 받을 수 있어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5FA2;--code:#FFD1E4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 클로드 코드 프롬프트 5</p><h1>주문 엑셀<br><em>5문장으로 정리</em></h1><p class="lead">댓글로 신청해주셔서 고마워요. 영상 속 표는 가상의 주문 9줄로 만든 엑셀에 아래 작업을 실제로 돌린 결과예요. 엑셀 파일이 있는 폴더를 클로드 코드로 열고 문장을 붙여넣으면 돼요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><p class="lead" style="margin-top:16px">전후 파일: <a href="orders_before.xlsx" download>orders_before.xlsx</a> · <a href="orders_after.xlsx" download>orders_after.xlsx</a></p><h2><b>01</b>날짜 형식 하나로</h2><div class="card"><p>2026.11.03, 11/3/2026, 2026년 11월 5일처럼 섞인 날짜를 2026-11-03 형식으로 맞춰요. 결과: 9줄 중 6줄 수정.</p><div class="copy" data-c>orders.xlsx 주문일 열의 날짜를 전부 YYYY-MM-DD 형식으로 맞춰줘. 바꾸기 전 값과 바꾼 값을 표로 먼저 보여줘.<button type="button">복사</button></div></div><h2><b>02</b>같은 주문은 한 줄만</h2><div class="card"><p>날짜를 맞춘 뒤에 비교해야 2026.11.07과 2026-11-07 같은 중복도 잡혀요. 결과: 9줄 → 7줄. 그래서 1번을 먼저 시키는 게 좋아요.</p><div class="copy" data-c>모든 칸 값이 똑같은 줄은 하나만 남기고 지워줘. 지운 줄 번호를 알려주고 원본 파일은 그대로 둬.<button type="button">복사</button></div></div><h2><b>03</b>전화번호 형식 통일</h2><div class="card"><p>01012345678, 010 3456 7890, +82 10-…, 010.5678.9012를 010-0000-0000으로 맞춰요. 결과: 5개 수정.</p><div class="copy" data-c>전화번호 열을 010-0000-0000 형식으로 통일해줘. +82로 시작하면 0으로 바꾸고, 자리수가 맞지 않는 번호는 고치지 말고 따로 알려줘.<button type="button">복사</button></div></div><h2><b>04</b>빈칸은 노란색</h2><div class="card"><p>비어 있는 칸만 노란색으로 칠해요. 결과: 2곳(전화번호 1, 상품 1).</p><div class="copy" data-c>비어 있는 칸을 노란색으로 칠해서 orders_after.xlsx로 저장해줘. 몇 행 몇 열이 비었는지도 목록으로 보여줘.<button type="button">복사</button></div></div><h2><b>05</b>상품별 합계 표</h2><div class="card"><p>새 시트에 상품별 주문 수·수량·금액을 더해요. 상품이 빈 줄 1개는 합계에서 빠져요. 결과: 6건 · 14개 · 22,900원.</p><div class="copy" data-c>새 시트 「상품별 합계」를 만들어서 상품별 주문 수, 수량 합계, 금액(수량×단가) 합계를 넣고 맨 아래 전체 합계 줄을 붙여줘.<button type="button">복사</button></div></div><h2><b>!</b>돌리기 전에</h2><div class="card"><p>처음엔 복사본으로 돌리고 "원본은 그대로 둬"를 붙이세요. 이름·전화번호가 든 실제 고객 파일은 다루는 곳의 개인정보 규칙을 먼저 확인하세요.</p></div><h2><b>REF</b>참고</h2><div class="card"><p>레퍼런스 랩의 「클로드 명령어 비밀 코드」 치트시트 표(아이콘+명령어+뜻 한 장)를 따라 위에는 시키는 문장 표, 아래에는 실제 엑셀 전후를 넣었어요. 표의 숫자는 파이썬(pandas·openpyxl)으로 같은 작업을 실행해 나온 값이에요.</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['주문 엑셀 정리 5문장 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='excel5_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
