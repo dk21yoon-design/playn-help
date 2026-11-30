@@ -192,12 +192,12 @@ def branch_shots(b):
     js = ("<script>(function(){const g=document.currentScript.previousElementSibling,s=g.querySelector('.shots'),im=[...s.children],pv=g.querySelector('.prev'),nx=g.querySelector('.next'),c=g.querySelector('.cnt');"
           "const cur=()=>{let k=0,b=1e9;im.forEach((m,i)=>{const d=Math.abs(m.offsetLeft-s.offsetLeft-s.scrollLeft);if(d<b){b=d;k=i}});return k};"
           "const up=()=>{const k=cur(),end=s.scrollLeft+s.clientWidth>=s.scrollWidth-4;pv.disabled=s.scrollLeft<4;nx.disabled=end;c.textContent=(end?im.length:k+1)+' / '+im.length};"
-          "const go=d=>{const k=Math.max(0,Math.min(im.length-1,cur()+d));s.scrollTo({left:im[k].offsetLeft-s.offsetLeft,behavior:'smooth'})};"
+          "const to=k=>{k=Math.max(0,Math.min(im.length-1,k));s.scrollTo({left:im[k].offsetLeft-s.offsetLeft,behavior:'smooth'})};const go=d=>{const k=Math.max(0,Math.min(im.length-1,cur()+d));s.scrollTo({left:im[k].offsetLeft-s.offsetLeft,behavior:'smooth'})};"
           "pv.onclick=()=>go(-1);nx.onclick=()=>go(1);s.addEventListener('scroll',()=>requestAnimationFrame(up),{passive:true});addEventListener('resize',up);"
           "s.tabIndex=0;s.onkeydown=e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}};"
-          "let x0=null,l0=0,mv=0;s.onpointerdown=e=>{if(e.pointerType!=='mouse')return;x0=e.clientX;l0=s.scrollLeft;mv=0;s.setPointerCapture(e.pointerId)};"
+          "let x0=null,l0=0,mv=0,k0=0;s.onpointerdown=e=>{if(e.pointerType!=='mouse')return;x0=e.clientX;l0=s.scrollLeft;mv=0;k0=cur();s.setPointerCapture(e.pointerId)};"
           "s.onpointermove=e=>{if(x0===null)return;mv=e.clientX-x0;if(Math.abs(mv)>4)s.classList.add('drag');s.scrollLeft=l0-mv};"
-          "s.onpointerup=s.onpointercancel=()=>{if(x0===null)return;x0=null;s.classList.remove('drag');if(Math.abs(mv)>40)go(mv<0?1:-1);else if(Math.abs(mv)>4)go(0)};"
+          "s.onpointerup=s.onpointercancel=()=>{if(x0===null)return;x0=null;s.classList.remove('drag');if(Math.abs(mv)>40)to(k0+(mv<0?1:-1));else if(Math.abs(mv)>4)go(0)};"
           "im.forEach(m=>m.addEventListener('load',up));up()})()</script>")
     return (f'<div class="gal"><div class="shots" role="group" aria-label="{name} 공간 사진">{imgs}</div>'
             f'<button class="nav prev" type="button" aria-label="이전 사진">‹</button><button class="nav next" type="button" aria-label="다음 사진">›</button>'
