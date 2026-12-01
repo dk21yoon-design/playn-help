@@ -189,22 +189,33 @@ def sync_stock(c, key, cat, st):
         if r.status_code != 200:
             log("상품 조회 실패", o, r.status_code, r.text[:150]); continue
         body = r.json()
-        combos = body["originProduct"]["detailAttribute"]["optionInfo"]["optionCombinations"]
+        da = body["originProduct"]["detailAttribute"]
+        combos = da["optionInfo"]["optionCombinations"]
         closed = set(st["closed"].get(o, []))
         upd = []
+        # 날짜 옵션: 캘린더(스클 iCal + 예약)에 막힌 날 0, 비어 있는 미래 날짜 1 — 바베큐·인원 같은 2·3단 옵션도 날짜 기준으로 같이 맞춤
         for cb in combos:
             d = parse_date(cb.get("optionName1"), today)
             if not d:
                 continue
             busy = bool(booked.get((p["branch"], d), set()) & CONF[p["pkg"]])
+            want = 0 if (busy or d < today.isoformat()) else 1
             oid = str(cb["id"])
-            if busy and cb.get("stockQuantity", 0) > 0:
-                cb["stockQuantity"] = 0; closed.add(oid); upd.append(cb)
-            elif not busy and oid in closed and d >= today.isoformat():
-                cb["stockQuantity"] = 1; closed.discard(oid); upd.append(cb)
+            if want == 0 and busy: closed.add(oid)
+            else: closed.discard(oid)
+            if int(cb.get("stockQuantity", 0)) != want and (cb.get("usable", True) is not False):
+                cb["stockQuantity"] = want; upd.append(cb)
+        # 추가상품(바베큐 이용·인원 추가 등)은 재고 때문에 품절로 보이지 않게 넉넉히
+        sup = ((da.get("supplementProductInfo") or {}).get("supplementProducts")) or []
+        fixed_sup = 0
+        for sp in sup:
+            if int(sp.get("stockQuantity", 0)) < 500:
+                sp["stockQuantity"] = 9999; fixed_sup += 1
+        if fixed_sup:
+            upd.append({"optionName1": f"추가상품 {fixed_sup}개 재고 9999", "stockQuantity": 9999})
         if not upd:
             st["closed"][o] = sorted(closed); continue
-        body["originProduct"]["stockQuantity"] = sum(int(x.get("stockQuantity", 0)) for x in combos)
+        body["originProduct"]["stockQuantity"] = max(1, sum(int(x.get("stockQuantity", 0)) for x in combos))
         w = c.req("PUT", f"/v2/products/origin-products/{o}", json={"originProduct": body["originProduct"], "smartstoreChannelProduct": body.get("smartstoreChannelProduct")})
         if w.status_code in (200, 204):
             st["closed"][o] = sorted(closed); changed += len(upd)

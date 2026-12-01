@@ -235,7 +235,28 @@ Deno.serve(async (req) => {
     // 스마트스토어 품절 동기화용: 오늘부터 확정 예약 (지점·날짜·패키지)
     const { data } = await sb.from("playand_reservations").select("branch,use_date,pkg").eq("status", "confirmed").gte("use_date", kstToday());
     const { data: rqs } = await sb.from("playn_deal_requests").select("branch,use_date,pkg,upgrade_full").eq("status", "pending").gte("use_date", kstToday());
-    const items = [...(data || []), ...(rqs || []).map((q: any) => ({ branch: q.branch, use_date: q.use_date, pkg: q.upgrade_full ? "full" : q.pkg }))];
+    const items: any[] = [...(data || []), ...(rqs || []).map((q: any) => ({ branch: q.branch, use_date: q.use_date, pkg: q.upgrade_full ? "full" : q.pkg }))];
+    // (v13.1) 스페이스클라우드 캘린더(iCal) 일정·막음도 반영: 패키지 시간과 겹치면 그 날 그 패키지 품절
+    const { data: ev } = await sb.from("playand_ical_events").select("product,branch,start_at,end_at,last_seen").gte("end_at", kstToday());
+    const fresh: Record<string, number> = {};
+    for (const e of ev || []) fresh[e.product] = Math.max(fresh[e.product] || 0, Date.parse(e.last_seen));
+    const WIN: Record<string, [number, number]> = { day: [11 * 60, 17 * 60 + 30], night: [19 * 60, 33 * 60 + 30], full: [12 * 60, 34 * 60] };
+    const seen = new Set<string>();
+    for (const e of ev || []) {
+      if (!e.branch || Date.parse(e.last_seen) < fresh[e.product] - 15 * 60000) continue; // 피드에서 사라진 옛 일정 제외
+      const s = Date.parse(String(e.start_at).replace(" ", "T") + "Z"), en = Date.parse(String(e.end_at).replace(" ", "T") + "Z");
+      if (!(en > s)) continue;
+      for (let d0 = Date.UTC(new Date(s).getUTCFullYear(), new Date(s).getUTCMonth(), new Date(s).getUTCDate()) - 86400000; d0 < en; d0 += 86400000) {
+        const day = new Date(d0).toISOString().slice(0, 10);
+        if (day < kstToday()) continue;
+        for (const [pkg, [a, b]] of Object.entries(WIN)) {
+          if (s < d0 + b * 60000 && en > d0 + a * 60000) {
+            const k = `${e.branch}|${day}|${pkg}`;
+            if (!seen.has(k)) { seen.add(k); items.push({ branch: e.branch, use_date: day, pkg, src: "ical" }); }
+          }
+        }
+      }
+    }
     return new Response(JSON.stringify({ ok: true, items }), { headers: JH });
   }
   if (body.source === "ss_orders") {
