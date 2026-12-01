@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         플레이앤 네이버 예약 자동막음
 // @namespace    https://playn.kr
-// @version      1.0.0
-// @description  스페이스클라우드 캘린더·예약에 막힌 날을 네이버 예약에서도 막고, 비면 다시 열어요. 네이버 예약 관리 탭이 열려 있을 때 3분마다 돌아요.
+// @version      1.1.0
+// @description  (1.1) 네이버 예약 내역도 10분마다 플레이앤 장부로 보내요(확정·취소·금액). 스페이스클라우드 캘린더·예약에 막힌 날을 네이버 예약에서도 막고, 비면 다시 열어요. 네이버 예약 관리 탭이 열려 있을 때 3분마다 돌아요.
 // @match        https://partner.booking.naver.com/*
 // @grant        GM_getValue
 // @grant        GM_setValue
@@ -54,8 +54,34 @@
   const WD = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
   const ymd = (d) => d.toISOString().slice(0, 10);
 
+  // (1.1) 네이버 예약 내역 수집 → 플레이앤 장부(nb:예약번호). 이용일 기준 어제~93일 뒤, 10분마다
+  const BIZ = { 865471: '홍대루프탑점', 1792939: '홍대루프탑점', 1011728: '연남루프탑점', 1792942: '연남루프탑점', 1516843: '연트럴파크점' };
+  const pkgOf = (n) => /통대관|종일/.test(n) ? 'full' : /주간|데이/.test(n) ? 'day' : 'night';
+  async function collect(key) {
+    const last = Number(GM_getValue('nb_collect_at') || 0);
+    if (Date.now() - last < 10 * 60 * 1000) return;
+    const items = [];
+    for (const biz of Object.keys(BIZ)) {
+      for (let k = 0; k < 3; k++) {
+        const s = new Date(Date.now() - 864e5 + k * 31 * 864e5), e = new Date(s.getTime() + 31 * 864e5);
+        const q = 'bizItemTypes=STANDARD&bookingStatusCodes=&businessTypeId=3&dateDropdownType=DIRECT&dateFilter=USEDATE&maxDays=31&nPayChargedStatusCodes=&orderBy=&orderByStartDate=ASC&paymentStatusCodes=&searchValue='
+          + '&startDateTime=' + encodeURIComponent(s.toISOString()) + '&endDateTime=' + encodeURIComponent(e.toISOString()) + '&page=0&size=100';
+        const r = await fetch('/api/businesses/' + biz + '/bookings?' + q, { credentials: 'include' });
+        if (!r.ok) throw new Error('네이버 예약 목록 ' + r.status);
+        for (const b of await r.json()) {
+          items.push({ id: 'nb:' + b.bookingId, code: b.bookingStatusCode, branch: BIZ[biz], pkg: pkgOf(String(b.bizItemName || '')), use_date: String(b.startDate || '').slice(0, 10),
+            title: String(b.bizItemName || '네이버 예약').slice(0, 100), guest_name: b.name || null, phone: b.phone || null, amount: Number(b.totalPrice ?? b.price) || 0, pay: (b.payments && b.payments[0] && b.payments[0].status) || null });
+        }
+      }
+    }
+    const res = await post({ source: 'nb_bookings', items }, key);
+    GM_setValue('nb_collect_at', Date.now());
+    log('네이버 예약 수집', items.length, '건', res.new || 0, '건 새로');
+  }
+
   async function runOnce() {
     const key = await pair();
+    await collect(key).catch((e) => log('수집 오류', e.message));
     const busy = (await post({ source: 'ss_reservations' }, key)).items || [];
     const today = ymd(new Date(Date.now() + 9 * 3600e3));
     const until = ymd(new Date(Date.now() + 9 * 3600e3 + DAYS_AHEAD * 86400e3));
