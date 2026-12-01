@@ -211,10 +211,13 @@ Deno.serve(async (req) => {
   // (v13) PC 스마트스토어 동기화 첫 연결: 1회용 연결 코드로 PC가 만든 키를 등록 (키가 채팅·노트에 남지 않게)
   if (new URL(req.url).searchParams.get("pair") === "ss") {
     const b = await req.json().catch(() => ({}));
-    const { data: pc } = await sb.from("playand_config").select("value").eq("key", "ss_pair_code").maybeSingle();
-    if (!pc?.value || String(b.code || "") !== pc.value || !/^[0-9a-f]{32,64}$/.test(String(b.key || ""))) return new Response("forbidden", { status: 403, headers: CORS });
+    // 사장님이 연결을 연 시간(ss_pair_until) 안에서 딱 1번만 받고 닫음. 연결되면 사장님 폰으로 알림
+    const { data: pu } = await sb.from("playand_config").select("value").eq("key", "ss_pair_until").maybeSingle();
+    if (!pu?.value || Date.now() > new Date(pu.value).getTime() || !/^[0-9a-f]{32,64}$/.test(String(b.key || ""))) return new Response("forbidden", { status: 403, headers: CORS });
+    await sb.from("playand_config").delete().eq("key", "ss_pair_until");
     await sb.from("playand_config").upsert({ key: "ss_key", value: String(b.key), updated_at: new Date().toISOString() });
-    await sb.from("playand_config").delete().eq("key", "ss_pair_code");
+    const all = await cfgMap("");
+    if (all.macrodroid_webhook && all.owner_phone) { const u = new URL(all.macrodroid_webhook); u.searchParams.set("phone", all.owner_phone.replace(/-/g, "")); u.searchParams.set("msg", "[플레이앤 자동화] 스마트스토어 동기화 PC가 연결됐어요. 사장님이 설치한 게 아니면 Claude에게 알려주세요."); await fetch(u.toString()).catch(() => null); }
     return new Response(JSON.stringify({ ok: true }), { headers: { ...CORS, "Content-Type": "application/json" } });
   }
   const { data: cfg } = await sb.from("playand_config").select("value").eq("key", "intake_key").single();
