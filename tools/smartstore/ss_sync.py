@@ -198,7 +198,7 @@ def sync_stock(c, key, cat, st):
             d = parse_date(cb.get("optionName1"), today)
             if not d:
                 continue
-            busy = bool(booked.get((p["branch"], d), set()) & CONF[p["pkg"]])
+            busy = p["pkg"] in booked.get((p["branch"], d), set())  # 서버가 겹치는 패키지까지 펼쳐서 줌
             want = 0 if (busy or d < today.isoformat()) else 1
             oid = str(cb["id"])
             if want == 0 and busy: closed.add(oid)

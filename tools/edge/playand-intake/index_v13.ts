@@ -235,7 +235,10 @@ Deno.serve(async (req) => {
     // 스마트스토어 품절 동기화용: 오늘부터 확정 예약 (지점·날짜·패키지)
     const { data } = await sb.from("playand_reservations").select("branch,use_date,pkg").eq("status", "confirmed").gte("use_date", kstToday());
     const { data: rqs } = await sb.from("playn_deal_requests").select("branch,use_date,pkg,upgrade_full").eq("status", "pending").gte("use_date", kstToday());
-    const items: any[] = [...(data || []), ...(rqs || []).map((q: any) => ({ branch: q.branch, use_date: q.use_date, pkg: q.upgrade_full ? "full" : q.pkg }))];
+    // (v13.1) 예약 패키지는 시간이 겹치는 패키지까지 펼쳐서 보냄 (주간→주간·통대관, 나이트→나이트·통대관, 통대관→전부). 받는 쪽은 자기 패키지만 보면 됨
+    const OVL: Record<string, string[]> = { day: ["day", "full"], night: ["night", "full"], full: ["day", "night", "full"] };
+    const base = [...(data || []), ...(rqs || []).map((q: any) => ({ branch: q.branch, use_date: q.use_date, pkg: q.upgrade_full ? "full" : q.pkg }))];
+    const items: any[] = base.flatMap((r: any) => (OVL[r.pkg] || [r.pkg]).map((pkg) => ({ branch: r.branch, use_date: r.use_date, pkg })));
     // (v13.1) 스페이스클라우드 캘린더(iCal) 일정·막음도 반영: 패키지 시간과 겹치면 그 날 그 패키지 품절
     const { data: ev } = await sb.from("playand_ical_events").select("product,branch,start_at,end_at,last_seen").gte("end_at", kstToday());
     const fresh: Record<string, number> = {};
