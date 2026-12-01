@@ -138,7 +138,7 @@ def sync_orders(c, key, cat, st):
     ids = list(dict.fromkeys(ids))
     if not ids:
         return 0
-    items = []
+    items, to_ship = [], []
     for i in range(0, len(ids), 300):
         r = c.req("POST", "/v1/pay-order/seller/product-orders/query", json={"productOrderIds": ids[i:i + 300]})
         if r.status_code != 200:
@@ -165,6 +165,8 @@ def sync_orders(c, key, cat, st):
             pid = str(po.get("productOrderId"))
             if st["seen"].get(pid) == sig:
                 continue
+            if status == "confirmed" and stt == "PAYED":
+                to_ship.append(pid)
             items.append({"id": "ss:" + pid, "status": status, "branch": info["branch"], "pkg": pkg, "use_date": date,
                           "title": f"스마트스토어 {'주간' if pkg == 'day' else '나이트' if pkg == 'night' else '통대관'} ({opt[:40]})",
                           "guest_name": od.get("ordererName"), "phone": od.get("ordererTel")})
@@ -172,7 +174,28 @@ def sync_orders(c, key, cat, st):
     if items:
         res = post_intake(key, {"source": "ss_orders", "items": items})
         log("주문 반영", len(items), [(i["id"], i["status"], i["branch"], i["use_date"], i["pkg"]) for i in items], json.dumps(res.get("results"), ensure_ascii=False)[:300])
+        bad = {str(x.get("id", ""))[3:] for x in (res.get("results") or []) if x.get("conflict") or x.get("error") or x.get("skipped")}
+        ship = [p for p in to_ship if p not in bad]
+        if bad & set(to_ship):
+            log("발송처리 보류(겹침·오류)", sorted(bad & set(to_ship)))
+        if ship:
+            dispatch(c, ship)
     return len(items)
+
+
+def dispatch(c, ids):
+    """결제된 예약 주문: 발주확인 → 발송처리(배송없음). 스클 막음은 서버 쪽 막음 작업이 처리"""
+    r = c.req("POST", "/v1/pay-order/seller/product-orders/confirm", json={"productOrderIds": ids})
+    log("발주확인", r.status_code, r.text[:200])
+    now = dt.datetime.now(KST).isoformat(timespec="milliseconds")
+    for method in ("NOTHING", "DIRECT_DELIVERY"):
+        body = {"dispatchProductOrders": [{"productOrderId": i, "deliveryMethod": method, "dispatchDate": now} for i in ids]}
+        r = c.req("POST", "/v1/pay-order/seller/product-orders/dispatch", json=body)
+        ok = r.status_code == 200 and not ((r.json().get("data") or {}).get("failProductOrderInfos") if r.headers.get("content-type", "").startswith("application/json") else False)
+        log("발송처리", method, r.status_code, r.text[:300])
+        if ok:
+            return True
+    return False
 
 
 # ── 2) 품절 ──

@@ -209,6 +209,17 @@ const JH = { ...CORS, "Content-Type": "application/json" };
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
   // (v13) PC 스마트스토어 동기화 첫 연결: 1회용 연결 코드로 PC가 만든 키를 등록 (키가 채팅·노트에 남지 않게)
+  if (new URL(req.url).searchParams.get("pair") === "nb") {
+    // (v13.2) 네이버 예약 자동막음(웨일 사용자 스크립트) 연결: 사장님이 연 시간 안 1회
+    const b = await req.json().catch(() => ({}));
+    const { data: pu } = await sb.from("playand_config").select("value").eq("key", "nb_pair_until").maybeSingle();
+    if (!pu?.value || Date.now() > new Date(pu.value).getTime() || !/^[0-9a-f]{32,64}$/.test(String(b.key || ""))) return new Response("forbidden", { status: 403, headers: CORS });
+    await sb.from("playand_config").delete().eq("key", "nb_pair_until");
+    await sb.from("playand_config").upsert({ key: "nb_key", value: String(b.key), updated_at: new Date().toISOString() });
+    const all = await cfgMap("");
+    if (all.macrodroid_webhook && all.owner_phone) { const u = new URL(all.macrodroid_webhook); u.searchParams.set("phone", all.owner_phone.replace(/-/g, "")); u.searchParams.set("msg", "[플레이앤 자동화] 네이버 예약 자동막음(웨일)이 연결됐어요. 사장님이 설치한 게 아니면 Claude에게 알려주세요."); await fetch(u.toString()).catch(() => null); }
+    return new Response(JSON.stringify({ ok: true }), { headers: { ...CORS, "Content-Type": "application/json" } });
+  }
   if (new URL(req.url).searchParams.get("pair") === "ss") {
     const b = await req.json().catch(() => ({}));
     // 사장님이 연결을 연 시간(ss_pair_until) 안에서 딱 1번만 받고 닫음. 연결되면 사장님 폰으로 알림
@@ -224,12 +235,20 @@ Deno.serve(async (req) => {
   const { data: ssk } = await sb.from("playand_config").select("value").eq("key", "ss_key").maybeSingle();
   const key = req.headers.get("x-playand-key");
   const isSS = !!ssk?.value && key === ssk.value;
-  if (key !== cfg?.value && !isSS) return new Response("forbidden", { status: 403, headers: CORS });
+  const { data: nbk } = await sb.from("playand_config").select("value").eq("key", "nb_key").maybeSingle();
+  const isNB = !!nbk?.value && key === nbk.value;
+  if (key !== cfg?.value && !isSS && !isNB) return new Response("forbidden", { status: 403, headers: CORS });
   const raw = await req.text();
   let body: any = {};
   try { body = JSON.parse(raw); } catch { body = { source: "kakao", text: raw }; } // MacroDroid: 알림 텍스트를 그대로 보냄
   // (v13) 스마트스토어 동기화(PC) 키는 ss_orders · ss_reservations 만 허용
   if (isSS && !["ss_orders", "ss_reservations"].includes(body.source)) return new Response("forbidden", { status: 403, headers: CORS });
+  // (v13.2) 네이버 예약 자동막음 키는 막을 날짜 조회(ss_reservations)와 상태 보고(nb_status)만
+  if (isNB && !["ss_reservations", "nb_status"].includes(body.source)) return new Response("forbidden", { status: 403, headers: CORS });
+  if (body.source === "nb_status") {
+    await sb.from("playand_config").upsert({ key: "nb_last_run", value: JSON.stringify({ at: new Date().toISOString(), ok: !!body.ok, added: body.added || 0, removed: body.removed || 0, err: String(body.err || "").slice(0, 200) }), updated_at: new Date().toISOString() });
+    return new Response(JSON.stringify({ ok: true }), { headers: JH });
+  }
   await sb.from("playand_log").insert({ source: body.source, payload: body.source === "host" ? { n: body.cards?.length } : body.source === "ical_url" ? { product: body.product } : String(body.source||"").startsWith("block") ? { key: body.key, ok: body.ok } : body.source === "ext_sync" ? { product: body.product, ym: body.ym, n: (body.items || []).length } : body.source === "ss_orders" ? { n: (body.items || []).length, ids: (body.items || []).map((i: any) => i.id).slice(0, 20) } : body.source === "ss_reservations" ? { q: 1 } : { text: String(body.text || "").slice(0, 500) } });
   if (body.source === "ss_reservations") {
     // 스마트스토어 품절 동기화용: 오늘부터 확정 예약 (지점·날짜·패키지)
@@ -272,7 +291,34 @@ Deno.serve(async (req) => {
       const start_h = it.pkg === "full" ? 12 : it.pkg === "night" ? 19 : 11;
       const phone = String(it.phone || "").replace(/[^0-9]/g, "");
       const r: R = { id: it.id, status: it.status === "cancelled" ? "cancelled" : "confirmed", branch, pkg: it.pkg, use_date: it.use_date, start_h, title: String(it.title || "스마트스토어 예약").slice(0, 120), guest_name: it.guest_name ? String(it.guest_name).slice(0, 20) : null, phone: /^01\d{8,9}$/.test(phone) ? phone.replace(/^(\d{3})(\d{3,4})(\d{4})$/, "$1-$2-$3") : null, source: "smartstore" };
-      results.push(await upsert(r, { sms_status: live && r.phone && r.status === "confirmed" ? "pending" : "skipped" }));
+      // (v13.2) 새 확정 주문이면 같은 날 겹치는 예약·스클 일정이 있는지 먼저 봄 (겹치면 PC가 발송처리하지 않고 사장님께 문자)
+      let conflict: string | null = null;
+      if (r.status === "confirmed" && branch) {
+        const { data: ex0 } = await sb.from("playand_reservations").select("id").eq("id", r.id).maybeSingle();
+        if (!ex0) {
+          const OV: Record<string, string[]> = { day: ["day", "full"], night: ["night", "full"], full: ["day", "night", "full"] };
+          const { data: same } = await sb.from("playand_reservations").select("id,pkg,title").eq("branch", branch).eq("use_date", r.use_date).eq("status", "confirmed").neq("id", r.id);
+          const hit = (same || []).find((x: any) => (OV[x.pkg] || []).includes(r.pkg));
+          if (hit) conflict = `예약 ${hit.id}`;
+          else {
+            const WIN: Record<string, [number, number]> = { day: [11 * 60, 17 * 60 + 30], night: [19 * 60, 33 * 60 + 30], full: [12 * 60, 34 * 60] };
+            const d0 = Date.parse(r.use_date + "T00:00:00Z"); const [a, b] = WIN[r.pkg];
+            const { data: ev } = await sb.from("playand_ical_events").select("product,start_at,end_at,summary,last_seen").eq("branch", branch).lt("start_at", new Date(d0 + b * 60000).toISOString().slice(0, 19)).gt("end_at", new Date(d0 + a * 60000).toISOString().slice(0, 19));
+            const fresh: Record<string, number> = {};
+            const { data: lf } = await sb.from("playand_ical_events").select("product,last_seen").eq("branch", branch).order("last_seen", { ascending: false }).limit(50);
+            for (const e of lf || []) fresh[e.product] = Math.max(fresh[e.product] || 0, Date.parse(e.last_seen));
+            const evHit = (ev || []).find((e: any) => Date.parse(e.last_seen) >= (fresh[e.product] || 0) - 15 * 60000);
+            if (evHit) conflict = `스클 일정 ${String(evHit.summary || "").slice(0, 20)}`;
+          }
+        }
+      }
+      const res: any = await upsert(r, { sms_status: live && r.phone && r.status === "confirmed" ? "pending" : "skipped" });
+      if (conflict) {
+        res.conflict = conflict;
+        const all = await cfgMap("");
+        if (all.macrodroid_webhook && all.owner_phone) { const u = new URL(all.macrodroid_webhook); u.searchParams.set("phone", all.owner_phone.replace(/-/g, "")); u.searchParams.set("msg", `[플레이앤] 스마트스토어 주문 겹침 확인 필요: ${branch} ${r.use_date} ${r.pkg === "day" ? "주간" : r.pkg === "night" ? "나이트" : "통대관"} (${conflict}). 발송처리는 멈춰 뒀어요.`); await fetch(u.toString()).catch(() => null); }
+      }
+      results.push(res);
     }
     return new Response(JSON.stringify({ ok: true, results }), { headers: JH });
   }
