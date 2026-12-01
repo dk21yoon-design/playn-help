@@ -108,7 +108,7 @@
         <label class="chk2" id="bPassWrap" hidden><input type="checkbox" id="bPass"><span>플레이앤 패스 잔액으로 결제 (<span id="bPassBal"></span>)</span></label>
         <label for="bMemo">요청사항 (선택)</label><textarea id="bMemo" rows="2" maxlength="200" placeholder="예: 생일 케이크 보관"></textarea>
         <div class="qt" id="bQt">날짜를 고르면 가격이 나와요.</div>
-        <button class="btn pink" id="bGo" style="width:100%;margin-top:12px" disabled>이 가격으로 예약 신청</button>
+        <label style="display:flex;gap:8px;align-items:flex-start;margin-top:12px;font-size:14px;color:var(--mute)"><input type="checkbox" id="bPol" style="width:20px;height:20px;flex:0 0 auto"><span><b>(필수)</b> 환불·변경 규정 확인: 이용 8일 전까지 취소 100% 환불, 7일 전부터 환불 어려움. 8일 전까지는 내 예약에서 날짜 무료 변경</span></label><button class="btn pink" id="bGo" style="width:100%;margin-top:12px" disabled>이 가격으로 예약 신청</button>
         <div class="msg" id="bMsg"></div>
       </div>
     </section>
@@ -125,7 +125,7 @@
           <button class="btn lamp" id="milGo">③ 인증 신청</button></div><div id="milMsg" class="msg"></div></div>
         <div><h3>🎂 생일 등록</h3><p id="bdDesc">생일 2주 전에 3만원 할인권이 자동으로 들어와요 (생일 1주 뒤까지). 케이크 냉장 보관·초도 준비해 드려요.</p>
           <div id="bdForm"><input id="bdIn" placeholder="월-일 (예: 03-15)" maxlength="5" inputmode="numeric"><button class="btn lamp" id="bdGo">등록 (한 번만 가능)</button></div><div id="bdMsg" class="msg"></div>
-          <h3 style="margin-top:22px">💳 플레이앤 패스</h3><p id="passDesc">50만원 충전하면 60만원어치 써요. 충전은 호스트에게 문자 주세요 (010-8339-5818).</p></div>
+          <h3 style="margin-top:22px" id="pass">💳 플레이앤 패스</h3><p id="passDesc">미리 충전하면 보너스까지 얹어서 예약할 때 써요.</p><div id="passBox"></div></div>
       </div>
     </section>
     <section class="s"><h2 class="disp">레벨 혜택</h2><div class="levels" id="levels"></div><p class="sub" style="font-size:13.5px">방문 수는 예약하신 번호로 자동으로 세요 (2026년 10월부터). 혜택은 예약하거나 입실할 때 호스트에게 레벨을 말씀해 주세요. 레벨 혜택은 아래 단계 것도 모두 받아요.</p></section>
@@ -225,7 +225,7 @@ function initBook(p){P=p;setTimeout(()=>{if(!BK)return;try{sessionStorage.remove
  $("bCp").innerHTML='<option value="">가장 큰 할인 자동 적용 (쿠폰 포함)</option>'+cs.map(c=>`<option value="${c.id}">${esc(c.title)} (${c.expires_at}까지)</option>`).join("")+(cs.length?'<option value="none">쿠폰 쓰지 않기 (아껴두기)</option>':"");
  const ts=p.coupons.filter(c=>c.status==="active"&&/^ext[123]$/.test(c.kind));if(ts.length){$("bTimeWrap").hidden=false;$("bTime").innerHTML='<option value="">이번엔 안 써요</option>'+ts.map(c=>`<option value="${c.id}|early">${esc(c.title)} → 조기입실</option><option value="${c.id}|late">${esc(c.title)} → 늦은퇴실</option>`).join("")}
  if(p.pass_balance>0){$("bPassWrap").hidden=false;$("bPassBal").textContent="잔액 "+won(p.pass_balance)}
- $("passDesc").textContent=p.pass_balance>0?`잔액 ${won(p.pass_balance)} · 예약할 때 패스로 결제할 수 있어요.`:`${won(p.pass?.pay||500000)} 충전하면 ${won(p.pass?.credit||600000)}어치 써요. 충전은 호스트에게 문자 주세요 (010-8339-5818).`;
+ $("passDesc").textContent=p.pass_balance>0?`잔액 ${won(p.pass_balance)} · 예약할 때 패스로 결제할 수 있어요.`:`미리 충전하면 보너스까지 얹어서 예약할 때 써요.`;loadPass();
  const m=p.military||{};if(m.status==="approved"){$("milForm").hidden=true;$("milDesc").innerHTML=`<span class="ok2">인증 완료</span> · ${m.until}까지 방문마다 음료·물 2병. 첫 예약 5만원 할인권은 내 쿠폰에 있어요.`}
  else if(m.status==="pending"){$("milForm").hidden=true;$("milDesc").innerHTML='<span class="ok2">확인 중이에요.</span> 호스트가 확인하면 문자로 알려드려요.'}
  else if(m.status==="rejected"&&m.note){$("milMsg").className="msg err2";$("milMsg").textContent="지난 신청 반려 사유: "+m.note}
@@ -244,7 +244,7 @@ let qT=null,qSeq=0;async function q(){const t=st.get("pn_token");if(!$("bDate").
  if(j.better)$("useBetter").onclick=()=>{$("bCp").value=j.better.id;q()};
  $("bGo").disabled=$("bBbq").value===""||tl.some(x=>!x.possible)}
 ["bBr","bDate","bPkg","bCp","bBbq","bTime","bRv"].forEach(i=>$(i).addEventListener("change",q));$("bPpl").addEventListener("input",()=>{bbqOpts();clearTimeout(qT);qT=setTimeout(q,400)});
-$("bGo").onclick=async()=>{$("bGo").disabled=true;const j=await post({action:"member_request",token:st.get("pn_token"),date:$("bDate").value,branch:$("bBr").value,pkg:$("bPkg").value,people:$("bPpl").value,coupon_id:$("bCp").value||null,bbq_people:$("bBbq").value,pay_pass:$("bPass").checked,memo:$("bMemo").value,...tArgs()}).catch(()=>({}));
+$("bGo").onclick=async()=>{if(!$("bPol").checked){$("bMsg").className="msg err";$("bMsg").textContent="환불·변경 규정에 체크해 주세요";$("bPol").focus();return}$("bGo").disabled=true;const j=await post({action:"member_request",policy_ok:true,token:st.get("pn_token"),date:$("bDate").value,branch:$("bBr").value,pkg:$("bPkg").value,people:$("bPpl").value,coupon_id:$("bCp").value||null,bbq_people:$("bBbq").value,pay_pass:$("bPass").checked,memo:$("bMemo").value,...tArgs()}).catch(()=>({}));
  if(j.ok&&j.crew){$("bMsg").className="msg ok";$("bMsg").innerHTML=`신청했어요 (#${j.id}). <b>50% 할인은 이용 인원 ${j.crew.need}명 전원이 30분 안에 N CREW 인증을 마쳐야 확정돼요.</b> 시간 안에 못 하면 자동 취소되고 할인권은 돌아와요. 같이 오는 친구들에게 지금 바로 아래 링크를 보내주세요 (지금 1/${j.crew.need})<br><button type="button" class="btn" id="crewShare" style="margin-top:8px">인증 링크 보내기</button> <a href="${j.crew.link}" target="_blank" rel="noopener">진행 상황 보기</a>`;
    $("crewShare").onclick=async()=>{const tx=`플레이앤 50% 예약에 같이 가려면 N CREW 인증이 필요해요 (30초)`;try{if(navigator.share)await navigator.share({title:"플레이앤 N CREW 인증",text:tx,url:j.crew.link});else{await navigator.clipboard.writeText(tx+" "+j.crew.link);$("crewShare").textContent="복사했어요"}}catch(e){}}}
  else if(j.ok&&j.auto==="ok"){$("bMsg").className="msg ok";$("bMsg").textContent=j.price>0&&!$("bPass").checked?`예약이 확정됐어요 (#${j.id}). 문자로 보낸 계좌에 ${j.pay_due?j.pay_due+"까지 ":""}입금해 주시면 바로 완료돼요. 입금자명은 예약자 이름 그대로 해주세요.`:`예약이 확정됐어요 (#${j.id}). 확정 문자를 보내드렸어요.`;setTimeout(load,1500)}
@@ -290,11 +290,21 @@ document.addEventListener("click",async ev=>{
 });
 
 /* 2026-12-02 내 예약: 입금 상태·기한·계좌 복사·1/n·다시 예약, 대기 알림 */
-async function loadMine(){const j=await PNB.post({action:"my_bookings",token:st.get("pn_token")}).catch(()=>null);const L=$("mineList");
+/* v24 패스 셀프 충전: 금액 고르기 → 계좌·입금자명 안내 → 입금되면 자동 적립 */
+async function loadPass(){const box=$("passBox");if(!box)return;const j=await PNB.post({action:"pass_info",token:st.get("pn_token")}).catch(()=>null);if(!j||!j.ok){box.innerHTML="";return}
+  const W=j.waiting||[];
+  box.innerHTML=(W.length?W.map(o=>`<div class="pnb"><span class="st w">입금 대기</span><h3>${won(o.pay)} 입금 → ${won(o.credit)} 적립</h3><div class="pay"><dl><dt>계좌</dt><dd>${PNB.esc(j.account)}</dd><dt>입금자명</dt><dd>${PNB.esc(o.name)}</dd></dl><div class="acts"><button type="button" class="pri" data-copy="${PNB.esc(String(j.account).replace(/\s*\(.*\)$/,""))}">계좌번호 복사</button><button type="button" data-copy="${o.pay}">금액 복사</button></div><p class="meta" style="margin-top:10px">3일 안에 입금하면 자동으로 확인돼요.</p></div></div>`).join(""):"")+
+   (j.tiers.length?`<div style="display:grid;gap:8px;margin-top:10px">${j.tiers.map(t=>`<button type="button" class="btn ghost" data-pay="${t.pay}" style="justify-content:space-between;display:flex;width:100%"><span>${won(t.pay)} 충전</span><b style="color:var(--lamp)">${won(t.credit)} 적립 (+${t.bonus_pct}%)</b></button>`).join("")}</div><p class="sub" style="font-size:13px;margin-top:8px">충전한 패스는 예약할 때 '패스로 결제'를 고르면 바로 확정돼요. 남은 잔액은 계속 쓸 수 있어요.</p>`:"")+
+   (j.history.length?`<details style="margin-top:10px"><summary style="cursor:pointer;min-height:32px">패스 내역</summary>${j.history.map(h=>`<div style="display:flex;justify-content:space-between;font-size:14px;padding:4px 0;border-bottom:1px solid var(--line)"><span>${PNB.esc(h.note||"")}</span><b style="color:${h.delta>0?"var(--ok,#3DDC97)":"var(--mute)"}">${h.delta>0?"+":""}${won(h.delta)}</b></div>`).join("")}</details>`:"")+`<div id="passMsg" class="msg"></div>`;
+  PNB.wire(box,[]);
+  box.querySelectorAll("[data-pay]").forEach(x=>x.onclick=async()=>{const m=$("passMsg");x.disabled=true;m.className="msg";m.textContent="신청하는 중…";
+    const r=await PNB.post({action:"pass_order",token:st.get("pn_token"),pay:+x.dataset.pay}).catch(()=>({ok:false,error:"연결이 끊겼어요"}));x.disabled=false;
+    if(!r.ok){m.className="msg err";m.textContent=r.error||"다시 눌러 주세요";return}m.className="msg ok";m.textContent=`충전 신청했어요 (#${r.id}). 아래 계좌로 입금해 주세요`;loadPass()})}
+async function loadMine(){if(PNB.busy&&PNB.busy()){clearTimeout(loadMine.t);loadMine.t=setTimeout(loadMine,30000);return}const j=await PNB.post({action:"my_bookings",token:st.get("pn_token")}).catch(()=>null);const L=$("mineList");
   if(!j||!j.ok){L.innerHTML='<p class="sub">예약을 불러오지 못했어요.</p>';return}
   const t=new Date(Date.now()+9*36e5).toISOString().slice(0,10),up=j.bookings.filter(b=>b.use_date>=t).sort((a,b)=>a.use_date<b.use_date?-1:1),past=j.bookings.filter(b=>b.use_date<t).slice(0,3);
   L.innerHTML=(up.length?up.map(b=>PNB.card(b,j.account)).join(""):'<p class="sub">다가오는 예약이 없어요.</p>')+(past.length?'<h3 style="margin-top:18px;font-size:15px;color:var(--mute)">지난 예약</h3>'+past.map(b=>PNB.card(b,j.account)).join(""):"");
-  PNB.wire(L,j.bookings);
+  PNB.wire(L,j.bookings,loadMine);
   $("mineWl").innerHTML=j.waitlist.length?'<h3 style="margin-top:18px;font-size:15px;color:var(--mute)">취소 나면 알림</h3>'+j.waitlist.map(w=>`<div class="pnb" style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span>${PNB.esc(w.branch)} ${PNB.label(w.use_date)} ${PNB.PKN[w.pkg]}${w.notified_at?" · 알림 보냄":" · 대기 중"}</span><button type="button" class="btn ghost" data-wl="${w.id}">빼기</button></div>`).join(""):"";
   $("mineWl").querySelectorAll("[data-wl]").forEach(x=>x.onclick=async()=>{x.disabled=true;await PNB.post({action:"waitlist_del",token:st.get("pn_token"),id:+x.dataset.wl});loadMine()});
   if(up.some(b=>b.status==="pending"||b.status==="confirmed"&&(b.pay_status==="waiting"||b.pay_status==="owner_check"))){clearTimeout(loadMine.t);loadMine.t=setTimeout(loadMine,30000)}}

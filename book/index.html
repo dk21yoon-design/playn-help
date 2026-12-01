@@ -50,6 +50,7 @@ textarea{min-height:64px;resize:vertical}
 .sum .pp{color:var(--mute);font-size:13.5px;text-align:right}
 .note{color:var(--dim);font-size:13.5px;margin-top:8px}
 .ck{display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-size:14px;color:var(--mute)}.ck input{width:20px;height:20px;margin-top:1px;flex:0 0 auto}
+.pol{margin-top:12px;border:1px solid var(--line,rgba(166,162,214,.28));border-radius:10px;padding:10px 12px;font-size:14px;color:var(--mute)}.pol summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:28px}.pol ul{margin:8px 0 0 18px;padding:0;line-height:1.6}
 .btnw{width:100%;margin-top:14px}
 .btn[disabled]{opacity:.5;cursor:default}
 .msg{margin-top:10px;font-size:14.5px;font-weight:700;min-height:1em}.msg.err{color:#FF8A8E}.msg.ok{color:#3DDC97}
@@ -120,6 +121,8 @@ textarea{min-height:64px;resize:vertical}
     <dl id="finDl"></dl>
     <div class="tot" id="finTot"></div>
     <div class="note" id="finNote"></div>
+    <details class="pol"><summary>환불·변경 규정</summary><ul><li>이용 8일 전까지 취소하면 100% 환불돼요</li><li>이용 7일 전부터는 환불이 어려워요</li><li>8일 전까지는 내 예약에서 날짜를 무료로 바꿀 수 있어요 (같은 요금 날짜, 빈자리일 때)</li><li>입금 전 취소는 처리할 금액이 없어요</li></ul></details>
+    <label class="ck"><input type="checkbox" id="pol"><span><b>(필수)</b> 위 환불·변경 규정을 확인했어요</span></label>
     <button type="button" class="btn lamp btnw" id="goBtn">예약 신청하기</button>
     <div class="msg" id="goMsg" role="status"></div>
   </section>
@@ -220,8 +223,8 @@ async function requote(){const my=++qSeq;$("fin").hidden=false;$("finTot").textC
   $("finDl").innerHTML=`<dt>지점</dt><dd>${P.esc(S.br)}</dd><dt>날짜</dt><dd>${P.label(S.date)} ${P.PKN[pk]} (${P.PKT[pk]})</dd><dt>인원</dt><dd>${S.ppl}명${bb===""?"":bb==="0"?" · 바베큐 안 함":` · 바베큐 ${bb}명 (퇴실 때 ${P.won(+bb*10000)})`}</dd>`;
   $("finTot").textContent=P.won(r.price);$("finNote").textContent=(r.note&&r.note!=="정가"?r.note+" 적용 · ":"")+(r.price>0?"신청하면 확정 문자와 입금 계좌가 바로 와요":"입금 없이 바로 확정돼요");
   $("goBtn").disabled=false;$("stGo").textContent="예약 신청"}
-$("goBtn").onclick=async()=>{const b=$("goBtn"),m=$("goMsg");b.disabled=true;m.className="msg";m.textContent="신청하는 중… (빈자리 확인까지 몇 초 걸려요)";
-  const r=await P.post({action:"member_request",token:P.token(),date:S.date,branch:S.br,pkg:S.pkg,people:S.ppl,bbq_people:$("bbq").value,memo:$("memo").value,coupon_id:null,pay_pass:false}).catch(()=>({ok:false,error:"연결이 끊겼어요. 내 예약에서 신청됐는지 확인해 주세요"}));
+$("goBtn").onclick=async()=>{const b=$("goBtn"),m=$("goMsg");if(!$("pol").checked){m.className="msg err";m.textContent="환불·변경 규정에 체크해 주세요";$("pol").focus();return}b.disabled=true;m.className="msg";m.textContent="신청하는 중… (빈자리 확인까지 몇 초 걸려요)";
+  const r=await P.post({action:"member_request",token:P.token(),date:S.date,branch:S.br,pkg:S.pkg,people:S.ppl,bbq_people:$("bbq").value,memo:$("memo").value,coupon_id:null,pay_pass:false,policy_ok:true}).catch(()=>({ok:false,error:"연결이 끊겼어요. 내 예약에서 신청됐는지 확인해 주세요"}));
   if(!r.ok){b.disabled=false;m.className="msg err";m.textContent=r.error||"신청하지 못했어요";return}
   if(window.pnTrack)try{pnTrack("book_done:"+code()+":"+(r.auto||"pending"))}catch(e){}
   done(r)};
@@ -233,9 +236,9 @@ async function done(r){document.querySelectorAll(".pane").forEach(x=>x.hidden=tr
   if(r.crew){box.innerHTML=`<div class="pane"><h2>신청했어요 (#${r.id})</h2><p class="note">50% 할인은 같이 오는 ${r.crew.need}명 모두 ${r.crew.minutes}분 안에 N CREW 인증을 마쳐야 확정돼요. 아래 링크를 친구들에게 보내 주세요.</p><a class="btn lamp btnw" href="${P.esc(r.crew.link)}">인증 링크 열기</a></div>`;return}
   box.innerHTML=`<div class="pane"><h2>${r.auto==="ok"?"✅ 예약이 확정됐어요":"신청했어요. 확인 후 문자 드릴게요"}</h2><div id="doneCard"><p class="note">불러오는 중…</p></div><a class="btn ghost btnw" href="/me/#mine">내 예약 전체 보기</a></div>`;
   poll(r.id)}
-async function poll(id){const j=await P.post({action:"my_bookings",token:P.token()}).catch(()=>null);const el=$("doneCard");if(!el)return;
+async function poll(id){if(P.busy()){setTimeout(()=>poll(id),20000);return}const j=await P.post({action:"my_bookings",token:P.token()}).catch(()=>null);const el=$("doneCard");if(!el)return;
   const b=j&&j.ok&&j.bookings.find(x=>x.id===id);if(!b){el.innerHTML='<p class="note">내 예약에서 확인해 주세요.</p>';return}
-  el.innerHTML=P.card(b,j.account,{again:false});P.wire(el,j.bookings);
+  el.innerHTML=P.card(b,j.account,{again:false});P.wire(el,j.bookings,()=>poll(id));
   if(b.status==="confirmed"&&(b.pay_status==="waiting"||b.pay_status==="owner_check")||b.status==="pending")setTimeout(()=>poll(id),20000)}
 function back(){$("done").hidden=true;document.querySelectorAll(".pane").forEach(x=>x.hidden=false);$("fin").hidden=true;$("sticky").hidden=false;S.quote=null;drawDays();loadSlots()}
 

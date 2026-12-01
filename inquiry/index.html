@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16133F">
+<title>단체·가맹·전수창업 문의 | 플레이앤 게임파티룸</title>
+<meta name="description" content="플레이앤 게임파티룸 단체·기업 대관 견적, 가맹 문의, 게임파티룸 전수창업 문의를 남겨 주세요. 남겨 주신 연락처로 호스트가 직접 연락드려요.">
+<link rel="canonical" href="https://playn.kr/inquiry/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<link rel="stylesheet" href="/assets/base.css">
+<style>
+.iq{max-width:620px;margin:0 auto;padding-bottom:60px}
+.iq h1{font-size:clamp(30px,7vw,40px);margin-top:18px}
+.pane{margin-top:18px;background:#1C1850;border:1px solid rgba(166,162,214,.16);border-radius:18px;padding:18px}
+.pane h2{font-size:16px;font-weight:800;margin:0 0 10px;font-family:Pretendard,sans-serif;color:var(--ink)}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.seg button{font:800 15px Pretendard,sans-serif;color:var(--ink);background:#241F63;border:1px solid rgba(166,162,214,.28);border-radius:12px;cursor:pointer;min-height:52px;padding:6px}
+.seg button small{display:block;font-weight:500;font-size:12px;color:var(--mute)}
+.seg button[aria-pressed="true"]{background:var(--lamp);color:#1a1300;border-color:var(--lamp)}.seg button[aria-pressed="true"] small{color:#3a2a00}
+.seg button:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}
+.f{margin-top:12px}
+label.l{display:block;font-size:13.5px;font-weight:700;color:var(--mute);margin-bottom:6px}
+select,input.i,textarea{width:100%;box-sizing:border-box;background:#0E0C2C;color:var(--ink);border:1px solid rgba(166,162,214,.28);border-radius:12px;padding:11px 12px;font:16px Pretendard,sans-serif;min-height:44px}
+textarea{min-height:110px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:420px){.two{grid-template-columns:1fr}}
+.ck{display:flex;gap:8px;align-items:flex-start;margin-top:14px;font-size:14px;color:var(--mute)}.ck input{width:20px;height:20px;margin-top:1px;flex:0 0 auto}
+.note{color:var(--mute);font-size:14.5px;line-height:1.6;margin:0}
+.btnw{width:100%;margin-top:16px}.btn[disabled]{opacity:.5;cursor:default}
+.msg{margin-top:10px;font-size:14.5px;font-weight:700;min-height:1em}.msg.err{color:#FF8A8E}.msg.ok{color:#3DDC97}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.done{text-align:center;padding:28px 18px}.done b{display:block;font-size:20px;margin-bottom:8px}
+</style>
+<script src="/assets/pv.js" defer></script>
+</head><body>
+<header class="top"><div class="wrap"><a class="logo" href="/"><img src="/assets/brand/logo/playn_logo.svg" alt="플레이앤 PlayN" style="height:1.15em;width:auto;display:block"></a>
+<nav><a href="/book/">예약하기</a><a href="/me/#mine">내 예약</a></nav></div></header>
+<main class="wrap iq">
+  <div class="crumb"><a href="/">플레이앤</a> / 문의</div>
+  <h1 class="disp">단체·가맹 문의</h1>
+  <p class="lead">회사 워크숍이나 대회처럼 인원이 많은 대관, 플레이앤 가맹, 게임파티룸 전수창업 문의를 받아요. 남겨 주시면 호스트가 직접 연락드려요.</p>
+
+  <form id="form" novalidate>
+  <section class="pane" aria-labelledby="hk">
+    <h2 id="hk">어떤 문의인가요?</h2>
+    <div class="seg" role="group" aria-labelledby="hk">
+      <button type="button" data-k="group" aria-pressed="true">단체 견적<small>기업·모임 대관</small></button>
+      <button type="button" data-k="franchise" aria-pressed="false">가맹 문의<small>플레이앤 지점</small></button>
+      <button type="button" data-k="startup" aria-pressed="false">전수창업<small>운영 노하우</small></button>
+    </div>
+    <p class="note" id="kNote" style="margin-top:12px"></p>
+  </section>
+
+  <section class="pane" aria-labelledby="hd">
+    <h2 id="hd">내용</h2>
+    <div data-for="group">
+      <div class="f"><label class="l" for="org">회사·단체 이름 (선택)</label><input class="i" id="org" maxlength="60" autocomplete="organization"></div>
+      <div class="two f"><div><label class="l" for="gDate">희망 날짜</label><input class="i" id="gDate" type="date"></div><div><label class="l" for="gPeople">인원</label><input class="i" id="gPeople" inputmode="numeric" maxlength="10" placeholder="예: 20명"></div></div>
+      <div class="two f"><div><label class="l" for="gBranch">지점</label><select id="gBranch"><option value="">상관없음</option><option>홍대루프탑점</option><option>연남루프탑점</option><option>연트럴파크점</option></select></div>
+        <div><label class="l" for="gPurpose">목적</label><select id="gPurpose"><option value="">고르기</option><option>워크숍·팀빌딩</option><option>회식·송년회</option><option>MT·동아리</option><option>게임 대회</option><option>생일·파티</option><option>기타</option></select></div></div>
+    </div>
+    <div data-for="franchise startup" hidden>
+      <div class="two f"><div><label class="l" for="fRegion">희망 지역</label><input class="i" id="fRegion" maxlength="40" placeholder="예: 부산 서면"></div><div><label class="l" for="fTiming">시작 시기</label><select id="fTiming"><option value="">고르기</option><option>3개월 안</option><option>6개월 안</option><option>1년 안</option><option>알아보는 중</option></select></div></div>
+      <div class="two f"><div><label class="l" for="fSpace">공간</label><select id="fSpace"><option value="">고르기</option><option>공간 있음</option><option>찾는 중</option><option>아직 없음</option></select></div><div><label class="l" for="fExp">운영 경험</label><select id="fExp"><option value="">고르기</option><option>처음이에요</option><option>파티룸·공간대여 운영 중</option><option>다른 매장 운영 중</option></select></div></div>
+    </div>
+    <div class="f"><label class="l" for="msg">하고 싶은 말 (선택)</label><textarea id="msg" maxlength="1000" placeholder="궁금한 점이나 원하는 구성을 편하게 적어 주세요"></textarea></div>
+  </section>
+
+  <section class="pane" aria-labelledby="hc">
+    <h2 id="hc">연락처</h2>
+    <div class="two"><div><label class="l" for="nm">이름</label><input class="i" id="nm" maxlength="30" autocomplete="name" required></div><div><label class="l" for="ph">휴대폰 번호</label><input class="i" id="ph" type="tel" inputmode="numeric" autocomplete="tel" placeholder="010-0000-0000" required></div></div>
+    <div class="f"><label class="l" for="ct">연락 편한 시간 (선택)</label><select id="ct"><option value="">언제든</option><option>오전</option><option>오후</option><option>저녁</option><option>문자로 먼저</option></select></div>
+    <div class="hp" aria-hidden="true"><label for="hp">비워 두세요</label><input id="hp" tabindex="-1" autocomplete="off"></div>
+    <label class="ck"><input type="checkbox" id="ag"><span><b>(필수)</b> 문의 답변을 위해 이름·휴대폰 번호·문의 내용을 수집·이용해요. 보관: 답변 후 1년</span></label>
+    <button type="submit" class="btn lamp btnw" id="go">문의 남기기</button>
+    <div class="msg" id="out" role="status"></div>
+  </section>
+  </form>
+  <section class="pane done" id="done" hidden aria-live="polite"><b>문의 잘 받았어요</b><p class="note">확인 문자를 보내드렸어요. 호스트가 직접 연락드릴게요.</p><a class="btn ghost btnw" href="/">플레이앤 둘러보기</a></section>
+  <p class="note" style="margin-top:22px;text-align:center;font-size:13.5px">급하면 전화 주세요 <a href="tel:01083395818">010-8339-5818</a></p>
+</main>
+<script>
+const API="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-community";
+const $=id=>document.getElementById(id);
+const NOTE={group:"인원·날짜·목적을 알려 주시면 맞는 지점과 구성을 찾아 연락드려요.",franchise:"플레이앤 이름으로 지점을 여는 문의예요. 지역과 시기를 남겨 주세요.",startup:"게임파티룸을 직접 차리려는 분께 세팅·운영·예약 자동화 노하우를 전해 드리는 문의예요."};
+const q=new URLSearchParams(location.search);let K=["group","franchise","startup"].includes(q.get("k"))?q.get("k"):"group";
+function setK(k){K=k;document.querySelectorAll("[data-k]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k));
+  document.querySelectorAll("[data-for]").forEach(d=>d.hidden=!d.dataset.for.split(" ").includes(k));$("kNote").textContent=NOTE[k]}
+document.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>setK(b.dataset.k));setK(K);
+const t=new Date(Date.now()+9*36e5).toISOString().slice(0,10);$("gDate").min=t;
+$("ph").addEventListener("input",e=>{const d=e.target.value.replace(/\D/g,"").slice(0,11);e.target.value=d.length<4?d:d.length<8?d.slice(0,3)+"-"+d.slice(3):d.slice(0,3)+"-"+d.slice(3,d.length-4)+"-"+d.slice(-4)});
+$("form").onsubmit=async e=>{e.preventDefault();const o=$("out");o.className="msg";
+  if($("nm").value.trim().length<2){o.className="msg err";o.textContent="이름을 적어 주세요";$("nm").focus();return}
+  if($("ph").value.replace(/\D/g,"").length<10){o.className="msg err";o.textContent="휴대폰 번호를 확인해 주세요";$("ph").focus();return}
+  if(!$("ag").checked){o.className="msg err";o.textContent="필수 동의에 체크해 주세요";$("ag").focus();return}
+  const detail=K==="group"?{date:$("gDate").value,people:$("gPeople").value,branch:$("gBranch").value,purpose:$("gPurpose").value}:{region:$("fRegion").value,timing:$("fTiming").value,budget_space:$("fSpace").value,experience:$("fExp").value};
+  detail.contact_time=$("ct").value;
+  $("go").disabled=true;o.textContent="보내는 중…";
+  const r=await fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"inquiry",kind:K,name:$("nm").value,phone:$("ph").value,org:K==="group"?$("org").value:"",detail,message:$("msg").value,agree:true,hp:$("hp").value})}).then(r=>r.json()).catch(()=>({ok:false,error:"연결이 끊겼어요. 전화 주세요 (010-8339-5818)"}));
+  $("go").disabled=false;if(!r.ok){o.className="msg err";o.textContent=r.error||"보내지 못했어요";return}
+  if(window.pnTrack)try{pnTrack("inquiry:"+K)}catch(e){}
+  $("form").hidden=true;$("done").hidden=false;window.scrollTo({top:0})};
+</script>
+</body></html>
