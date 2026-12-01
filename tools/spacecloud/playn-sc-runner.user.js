@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         플레이앤 스페이스클라우드 자동 막음
 // @namespace    https://playn.kr
-// @version      1.0.0
+// @version      1.1.0
 // @description  호스트센터 탭이 열려 있으면 10분마다 예약 번호 수집·외부예약 동기화·중복예약 막음 추가·삭제를 해요. (Claude 예약 작업이 매시간 하던 일을 웨일이 스스로)
 // @match        https://partner.spacecloud.kr/*
 // @grant        GM_getValue
@@ -73,6 +73,17 @@
       const good = res.status >= 200 && res.status < 300; let txt = ''; if (!good) { try { txt = (await res.text()).slice(0, 120); } catch (e) {} }
       if (good) out.added++; else out.failed++;
       await post({ source: 'block_done', key: t.key, ok: good, error: good ? '' : 'http ' + res.status + ' ' + txt }, key);
+    }
+    // 4) 실제 결제 금액 (1시간에 한 번, 최근 30건) → 매출 장부
+    if (Date.now() - Number(GM_getValue('sc_amt_at') || 0) > 60 * 60 * 1000) {
+      const items = [];
+      for (let p = 1; p <= 3; p++) {
+        const rr = await fetch('https://api.spacecloud.kr/partner/reservations?page=' + p, { headers: { Authorization: token } });
+        if (rr.status !== 200) break;
+        const j = await rr.json().catch(() => ({}));
+        for (const x of j.reservations || []) items.push({ id: x.id, amt: x.total_price });
+      }
+      if (items.length) { await post({ source: 'sc_amounts', items }, key); GM_setValue('sc_amt_at', Date.now()); }
     }
     await post(Object.assign({ source: 'sc_status', ok: true }, out), key).catch(() => null);
     log('확인 끝', out);
