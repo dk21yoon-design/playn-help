@@ -162,11 +162,18 @@ $("dOther").onchange=()=>{const v=$("dOther").value;if(!v)return;S.date=v;S.quot
 const est=s=>{if(!s||!s.regular)return null;const base=Math.round(s.regular*(100-(s.deal_rate||0))/100/1000)*1000;return base+Math.max(0,S.ppl-5)*20000};
 async function loadSlots(){if(!S.date){drawPks();return}
   $("pks").innerHTML='<p class="note">빈 시간 확인하는 중…</p>';
-  const key=S.br+S.date;const r=await Promise.all(["day","night","full"].map(k=>sitePost({action:"slot",date:S.date,branch:S.br,pkg:k}).catch(()=>({ok:false}))));
+  const key=S.br+S.date;const r=await slotsOf(S.br,S.date);
   if(key!==S.br+S.date)return;S.slots={day:r[0],night:r[1],full:r[2]};
   if(S.pkg&&!(S.slots[S.pkg]&&S.slots[S.pkg].free))S.pkg=null;
   if(!S.pkg)S.pkg=["night","full","day"].find(k=>S.slots[k]&&S.slots[k].free)||null;
-  drawPks()}
+  drawPks();
+  // 다음 날짜 두 개를 미리 받아 두면 눌렀을 때 바로 보여요
+  const nx=d=>{const x=new Date(d+"T00:00:00Z");x.setUTCDate(x.getUTCDate()+1);return x.toISOString().slice(0,10)};
+  setTimeout(()=>{const a=nx(S.date);slotsOf(S.br,a);slotsOf(S.br,nx(a))},400)}
+/* 빈자리 조회 캐시 (1분) */
+const SC={};
+function slotsOf(br,d){const k=br+"|"+d,c=SC[k];if(c&&Date.now()-c.t<60000)return c.p;
+  const p=Promise.all(["day","night","full"].map(x=>sitePost({action:"slot",date:d,branch:br,pkg:x}).catch(()=>({ok:false}))));SC[k]={t:Date.now(),p};return p}
 function drawPks(){const box=$("pks");if(!S.date){box.innerHTML='<p class="note">날짜를 고르면 빈 시간과 요금이 보여요</p>';sum();return}
   box.innerHTML=["day","night","full"].map(k=>{const s=S.slots[k]||{};if(!s.ok)return `<div class="wl">${P.PKN[k]} · ${s.error||"확인하지 못했어요"}</div>`;
     if(!s.free)return `<div class="wl"><span><b style="color:var(--ink)">${P.PKN[k]}</b> ${P.PKT[k]} · 마감</span><button type="button" data-wl="${k}">취소 나면 알림</button></div>`;

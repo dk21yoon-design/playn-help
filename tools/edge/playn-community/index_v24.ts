@@ -378,7 +378,7 @@ function passTiers(cfg: Record<string, string>) {
   const list = Array.isArray(ps.tiers) ? ps.tiers : [{ pay: ps.pay, credit: ps.credit }];
   return list.filter((t: any) => Number(t.pay) > 0 && Number(t.credit) >= Number(t.pay)).map((t: any) => ({ pay: Number(t.pay), credit: Number(t.credit), bonus_pct: Math.round((Number(t.credit) / Number(t.pay) - 1) * 100) }));
 }
-const PKN: Record<string, string> = { day: "주간", night: "나이트", full: "통대관" };
+const PKN: Record<string, string> = { day: "주간", night: "야간", full: "통대관" };
 const dLabel = (d: string) => { const t = new Date(d + "T00:00:00Z"); return `${t.getUTCMonth() + 1}/${t.getUTCDate()}(${"일월화수목금토"[t.getUTCDay()]})`; };
 
 Deno.serve(async (req) => {
