@@ -83,6 +83,8 @@
   function chips() { document.querySelectorAll("[data-events-open]").forEach(function (a) { if (!all.length) a.hidden = true; var i = a.querySelector("i"); if (i) i.textContent = all.length; }); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", chips); else chips();
   document.addEventListener("click", function (ev) { var a = ev.target.closest && ev.target.closest("[data-events-open]"); if (a) { ev.preventDefault(); open("nav"); } });
+  // 2026-12-02: 자동 팝업 끔 (30일 열림 395·닫힘 331 → 예약 흐름을 가림). 이벤트는 상단 [🎉 이벤트] 칩으로만 열림. 다시 켜려면 아래 줄 삭제
+  return;
   if (!list.length || get("localStorage", "pn_ev_hide") === kst || get("sessionStorage", "pn_ev_seen")) return;
   if (/[?&](k|t)=/.test(location.search) || location.hash === "#admin") return;
   // 2026-10-17 자동 팝업 시점: SNS 유입(?from=·utm_source, 같은 세션 포함)은 첫 화면에 띄우지 않고
