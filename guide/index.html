@@ -211,7 +211,7 @@ if(g){
    <div class="row">${ic("bag")}<div><b>입실 전 짐 보관</b><span>앞 예약 상황에 따라 가능해요. 호스트에게 먼저 연락 주세요</span></div></div>
    ${g.toilet?`<div class="row">${ic("wc")}<div><b>화장실</b><span>${g.toilet}</span></div></div>`:""}
   </div>
-  <details class="ph"><summary>건물 입구 사진 보기</summary><img src="${g.map}" alt="${g.name} 건물 입구 사진" loading="lazy"></details>
+  ${tok?`<details class="ph"><summary>건물 입구 사진 보기</summary><img src="${g.map}" alt="${g.name} 건물 입구 사진" loading="lazy"></details>`:`<p class="note">건물 입구 사진은 예약 확정 문자로 받은 안내 링크에서 보여요.</p>`}
  </section>
 
  <section class="sec" id="s2"><h2 class="disp"><i>2</i>공간 사용법</h2>
