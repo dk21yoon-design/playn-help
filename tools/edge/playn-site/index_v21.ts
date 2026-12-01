@@ -163,7 +163,7 @@ async function busyMap(branch: string, from: string, to: string, selfId: number)
     if ((ev ?? []).some((e) => toH(e.start_at) < p.e && toH(e.end_at) > p.s)) why.push("스페이스클라우드 캘린더");
     if ((rq ?? []).some((r) => r.use_date === date && pkgHit(r.upgrade_full ? "full" : r.pkg, pkg))) why.push("다른 홈페이지 신청");
     const hit = (rs ?? []).find((r) => r.use_date === date && r.pkg && pkgHit(r.pkg, pkg));
-    if (hit) why.push(String(hit.id).startsWith("ss:") ? "스마트스토어 주문" : String(hit.id).startsWith("nb:") ? "네이버 예약" : "예약 장부");
+    if (hit) why.push(String(hit.id).startsWith("ss:") ? "스마트스토어 주문" : String(hit.id).startsWith("nb:") ? "네이버 예약" : String(hit.id).startsWith("site:") ? "홈페이지 예약" : String(hit.id).startsWith("ext:") ? "연장 예약" : "스페이스클라우드 예약");
     return why;
   };
 }
