@@ -4,6 +4,7 @@
 // - 수신(in): MacroDroid가 받은 문자·앱 알림을 ?a=in&from=&msg=&src= 로 올려줌
 // - 감시(watch): 10분 넘게 확인 없는 문자 → ntfy 푸시 경보 (첫 ack 이후부터 작동)
 // v8 (2026-12-01): 토스 앱 입금 알림(src=toss) 인식 — 받은 돈만 입금으로(출금·결제·보낸 돈 제외), 같은 알림 2분 안 중복 무시. 되돌리기: 배포 v7(이 파일에서 kindOf·중복 검사 이전)
+// v8.1 (2026-12-01): 토스 알림 전용 키(toss_relay_key)로도 a=in 받음 — 이 키로 온 건 src=toss로 고정, 다른 동작은 못 함
 // v7 (2026-11-21): ntfy 제목 한글 깨짐(%ED%94..) 수정 → JSON 발행
 import { createClient } from "jsr:@supabase/supabase-js@2";
 const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
@@ -73,10 +74,11 @@ Deno.serve(async (req) => {
     return J({ ok: true });
   }
 
-  if (get("k") !== cfg.sms_relay_key) return J({ error: "auth" }, 401);
+  const tossKey = !!cfg.toss_relay_key && get("k") === cfg.toss_relay_key && a === "in";
+  if (get("k") !== cfg.sms_relay_key && !tossKey) return J({ error: "auth" }, 401);
 
   if (a === "in") {
-    const src = get("src").slice(0, 20);
+    const src = tossKey ? "toss" : get("src").slice(0, 20);
     const from = get("from").replace(/[^\d+]/g, ""), msg = get("msg");
     if (!msg) return J({ error: "msg" }, 400);
     const kind = kindOf(from, msg, src);

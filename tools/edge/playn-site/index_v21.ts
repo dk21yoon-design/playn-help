@@ -1,3 +1,4 @@
+// v21.1 (2026-12-01): admin_toss_link — 관리 화면에서 MacroDroid 토스 알림 매크로용 주소 복사(전용 키 포함, 화면에만 표시)
 // v21 (2026-12-01): 자동 수락(auto_decide: 스클·장부·다른 신청 겹침 확인 → 비면 확정, 겹치면 가까운 빈 날짜 안내하고 마감) · 사장님 원탭 입금 확인(pay_info/pay_confirm, playn.kr/pay). 되돌리기: index_v20.ts
 // v20 (2026-11-13): 사장님 취소·삭제(admin_cancel/admin_delete). 되돌리기: index_v19.ts
 // v19 (2026-11-07): 확정 한 번에 시간 혜택(조기입실·늦은퇴실) 반영(playn-perk apply_request) · 입금 전엔 이용 안내 문자 보류(sms_status wait_pay → 입금 확인 때 발송) · 마감/미입금 취소 때 시간 쿠폰도 반환. 되돌리기: index_v18.ts
@@ -325,6 +326,11 @@ Deno.serve(async (req) => {
       b = why.length ? { ...b, action: "admin_decide", status: "rejected", how: "auto", why, alt: await altDates(r.branch, pk, r.use_date, id) }
         : { ...b, action: "admin_decide", status: "confirmed", how: "auto", why };
       await sb.from("playand_log").insert({ source: "auto_decide", payload: { id, status: b.status, why } });
+    }
+    if (b.action === "admin_toss_link") {
+      if (!cfg.toss_relay_key) return J({ ok: false, error: "전용 키가 아직 없어요" });
+      const { data: last } = await sb.from("playn_sms_in").select("received_at,kind").eq("sender", "toss").order("received_at", { ascending: false }).limit(1);
+      return J({ ok: true, url: `${Deno.env.get("SUPABASE_URL")}/functions/v1/playn-sms?a=in&src=toss&k=${cfg.toss_relay_key}&msg=`, last: last?.[0] ?? null });
     }
     if (b.action === "admin_list") {
       const { data: rq } = await sb.from("playn_deal_requests").select("*").order("created_at", { ascending: false }).limit(60);

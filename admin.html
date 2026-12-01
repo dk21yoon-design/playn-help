@@ -88,6 +88,7 @@ html.embed body{max-width:none;padding:12px 14px 24px}html.embed body>h1,html.em
   <div class="tip">손님이 AI 상담사에게 연장을 요청하면 여기로 와요. 승인하면 손님에게 확정 문자(퇴실 시간·요금·계좌)가 가고, 노션 청소 일정이 미뤄지고, 스페이스클라우드 다른 세부공간도 자동으로 막혀요.<br>요금을 정하고 <b>자동 승인</b>을 켜면 다음 예약과 안 겹치는 요청은 바로 확정돼요.</div>
   <div id="extList"><p class="sub">불러오는 중</p></div>
   <h2 style="font-size:18px;margin-top:22px">공실특가 신청</h2>
+  <div class="tip"><b>토스 입금 알림 연결 (MacroDroid)</b><br>폰에서 이 화면을 열고 [주소 복사]를 누른 뒤 MacroDroid 토스 알림 매크로의 HTTP 요청(GET) URL 칸에 붙여넣으세요. 맨 끝 <code>msg=</code> 뒤에 "..." 버튼으로 알림 제목·알림 텍스트를 넣으면 끝이에요. 주소에 비밀 키가 들어 있으니 다른 곳에 붙여넣지 마세요.<br><button class="no" id="tossCopy" type="button" style="margin-top:8px">주소 복사</button> <span id="tossMsg" class="sub"></span></div>
   <div id="list"></div>
   </section>
   <section data-tab="stats">
@@ -442,6 +443,11 @@ $("anReload").onclick=loadAnalytics;$("anDays").onchange=loadAnalytics;
 async function tabCounts(){try{const x=await spost({action:"admin_settle_list"});if(x.ok)$("tcSettle").textContent=x.items.filter(s=>s.status==="hold"||s.status==="submitted").length||""}catch(e){}
  try{const m=await mpostA({action:"admin_mil_list"});if(m.ok)$("tcCrew").textContent=m.items.filter(i=>i.status==="pending").length||""}catch(e){}}
 const mpostA=b=>fetch("https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-military",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({...b,key:KEY})}).then(r=>r.json());
+$("tossCopy").onclick=async()=>{const m=$("tossMsg");m.textContent="불러오는 중…";
+  try{const j=await post({action:"admin_toss_link"});if(!j.ok){m.textContent=j.error||"불러오지 못했어요";return}
+    try{await navigator.clipboard.writeText(j.url);m.textContent="복사했어요."}catch(e){prompt("길게 눌러 복사하세요",j.url);m.textContent=""}
+    m.textContent+=j.last?` 마지막 토스 알림: ${new Date(j.last.received_at).toLocaleString("ko-KR",{timeZone:"Asia/Seoul",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})} (${j.last.kind==="deposit"?"입금 인식":"입금 아님"})`:" 아직 받은 토스 알림이 없어요."}
+  catch(e){m.textContent="연결이 끊겼어요. 다시 눌러 주세요"}};
 const _load2=load;load=async function(){await _load2();if(!$("main").hidden){let t="board";try{t=localStorage.getItem("pn_admin_tab")||"board"}catch(e){}showTab(t);tabCounts()}};
 /* HQ 안에 붙일 때 (2026-11-08): ?embed=1&tab=settle → 그 탭만, 높이를 HQ로 알림 */
 (function(){const q=new URLSearchParams(location.search);if(!q.get("embed"))return;const T=q.get("tab");
