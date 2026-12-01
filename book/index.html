@@ -121,6 +121,13 @@ textarea{min-height:64px;resize:vertical}
     <dl id="finDl"></dl>
     <div class="tot" id="finTot"></div>
     <div class="note" id="finNote"></div>
+    <div id="perk" hidden style="margin-top:14px;display:grid;gap:10px">
+      <div><label class="l" for="bCp">쓸 혜택</label><select id="bCp"><option value="">가장 큰 할인 자동 적용 (쿠폰 포함)</option></select></div>
+      <div id="bTimeWrap" hidden><label class="l" for="bTime">시간 쿠폰 (조기입실·늦은퇴실)</label><select id="bTime"><option value="">이번엔 안 써요</option></select></div>
+      <div><label class="l" for="bRv">사진 후기 이벤트</label><select id="bRv"><option value="">체크인 때 고를게요</option><option value="early">참여 · 조기입실 1시간</option><option value="drink">참여 · 음료 2병</option><option value="none">참여 안 해요</option></select></div>
+      <label class="ck" id="bPassWrap" hidden style="margin-top:0"><input type="checkbox" id="bPass"><span>플레이앤 패스로 결제 (<span id="bPassBal"></span>) · 바로 확정돼요</span></label>
+      <div class="note" id="planNote"></div>
+    </div>
     <details class="pol"><summary>환불·변경 규정</summary><ul><li>이용 8일 전까지 취소하면 100% 환불돼요</li><li>이용 7일 전부터는 환불이 어려워요</li><li>8일 전까지는 내 예약에서 날짜를 무료로 바꿀 수 있어요 (같은 요금 날짜, 빈자리일 때)</li><li>입금 전 취소는 처리할 금액이 없어요</li></ul></details>
     <label class="ck"><input type="checkbox" id="pol"><span><b>(필수)</b> 위 환불·변경 규정을 확인했어요</span></label>
     <button type="button" class="btn lamp btnw" id="goBtn">예약 신청하기</button>
@@ -221,17 +228,28 @@ function showWho(){$("whoIn").hidden=!S.me;$("whoAuth").hidden=!!S.me;if(S.me)$(
 $("whoOut").onclick=()=>{st.set("pn_token",null);S.me=null;S.quote=null;showWho();sum();$("ph").focus()};
 /* 최종 견적 */
 let qSeq=0;
-async function requote(){const my=++qSeq;$("fin").hidden=false;$("finTot").textContent="계산하는 중…";$("goBtn").disabled=true;$("goMsg").textContent="";
-  const r=await P.post({action:"quote",token:P.token(),date:S.date,branch:S.br,pkg:S.pkg,people:S.ppl,bbq_people:$("bbq").value}).catch(()=>({ok:false,error:"연결이 끊겼어요"}));
+/* 쿠폰·시간 혜택·패스 (예전엔 내 예약 페이지에서만 고를 수 있었음) */
+const tArgs=()=>{const t=($("bTime").value||"").split("|");return{time_coupon_id:t[0]||null,time_dir:t[1]||null,review_pick:$("bRv").value||null}};
+async function loadPerk(){if(loadPerk.tok===P.token())return;loadPerk.tok=P.token();const p=await P.post({action:"me",token:P.token()}).catch(()=>null);if(!p||!p.coupons){$("perk").hidden=true;return}
+  const cs=p.coupons.filter(c=>c.status==="active"&&["won","full_free","day_free","night50","wk50"].includes(c.kind));
+  $("bCp").innerHTML='<option value="">가장 큰 할인 자동 적용 (쿠폰 포함)</option>'+cs.map(c=>`<option value="${c.id}">${P.esc(c.title)} (${c.expires_at}까지)</option>`).join("")+(cs.length?'<option value="none">쿠폰 쓰지 않기 (아껴두기)</option>':"");
+  const ts=p.coupons.filter(c=>c.status==="active"&&/^ext[123]$/.test(c.kind));$("bTimeWrap").hidden=!ts.length;
+  if(ts.length)$("bTime").innerHTML='<option value="">이번엔 안 써요</option>'+ts.map(c=>`<option value="${c.id}|early">${P.esc(c.title)} → 조기입실</option><option value="${c.id}|late">${P.esc(c.title)} → 늦은퇴실</option>`).join("");
+  S.passBal=p.pass_balance||0;$("bPassWrap").hidden=!(S.passBal>0);$("bPassBal").textContent="잔액 "+P.won(S.passBal);$("perk").hidden=false}
+["bCp","bTime","bRv"].forEach(i=>$(i).addEventListener("change",()=>requote()));
+async function requote(){const my=++qSeq;$("fin").hidden=false;$("finTot").textContent="계산하는 중…";$("goBtn").disabled=true;$("goMsg").textContent="";await loadPerk();if(my!==qSeq)return;
+  const r=await P.post({action:"quote",token:P.token(),date:S.date,branch:S.br,pkg:S.pkg,people:S.ppl,bbq_people:$("bbq").value,coupon_id:$("bCp").value||null,...tArgs()}).catch(()=>({ok:false,error:"연결이 끊겼어요"}));
   if(my!==qSeq)return;if(r.expired){st.set("pn_token",null);S.me=null;showWho();sum();return}
   if(!r.ok){$("finTot").textContent="";$("finNote").textContent=r.error||"요금을 확인하지 못했어요";return}
   if(!r.free){$("finTot").textContent="";$("finNote").textContent="방금 그 시간이 마감됐어요. 다른 시간이나 날짜를 골라 주세요";loadSlots();return}
   S.quote=r;const pk=r.upgrade?"full":S.pkg,bb=$("bbq").value;
   $("finDl").innerHTML=`<dt>지점</dt><dd>${P.esc(S.br)}</dd><dt>날짜</dt><dd>${P.label(S.date)} ${P.PKN[pk]} (${P.PKT[pk]})</dd><dt>인원</dt><dd>${S.ppl}명${bb===""?"":bb==="0"?" · 바베큐 안 함":` · 바베큐 ${bb}명 (퇴실 때 ${P.won(+bb*10000)})`}</dd>`;
   $("finTot").textContent=P.won(r.price);$("finNote").textContent=(r.note&&r.note!=="정가"?r.note+" 적용 · ":"")+(r.price>0?"신청하면 확정 문자와 입금 계좌가 바로 와요":"입금 없이 바로 확정돼요");
-  $("goBtn").disabled=false;$("stGo").textContent="예약 신청"}
+  const pl=r.plan||{},tl=[pl.early,pl.late].filter(Boolean);$("planNote").innerHTML=(r.crew_need?`50% 할인권은 이용 인원 ${r.crew_need}명 전원이 신청 후 30분 안에 N CREW 인증을 마쳐야 확정돼요.<br>`:"")+tl.map(x=>`⏰ ${P.esc(x.label)}`).join("<br>");
+  if(S.passBal>0){const can=S.passBal>=r.price&&r.price>0;$("bPass").disabled=!can;if(!can)$("bPass").checked=false}
+  $("goBtn").disabled=tl.some(x=>!x.possible);$("stGo").textContent="예약 신청"}
 $("goBtn").onclick=async()=>{const b=$("goBtn"),m=$("goMsg");if(!$("pol").checked){m.className="msg err";m.textContent="환불·변경 규정에 체크해 주세요";$("pol").focus();return}b.disabled=true;m.className="msg";m.textContent="신청하는 중… (빈자리 확인까지 몇 초 걸려요)";
-  const r=await P.post({action:"member_request",token:P.token(),date:S.date,branch:S.br,pkg:S.pkg,people:S.ppl,bbq_people:$("bbq").value,memo:$("memo").value,coupon_id:null,pay_pass:false,policy_ok:true}).catch(()=>({ok:false,error:"연결이 끊겼어요. 내 예약에서 신청됐는지 확인해 주세요"}));
+  const r=await P.post({action:"member_request",token:P.token(),date:S.date,branch:S.br,pkg:S.pkg,people:S.ppl,bbq_people:$("bbq").value,memo:$("memo").value,coupon_id:$("bCp").value||null,pay_pass:$("bPass").checked,...tArgs(),policy_ok:true}).catch(()=>({ok:false,error:"연결이 끊겼어요. 내 예약에서 신청됐는지 확인해 주세요"}));
   if(!r.ok){b.disabled=false;m.className="msg err";m.textContent=r.error||"신청하지 못했어요";return}
   if(window.pnTrack)try{pnTrack("book_done:"+code()+":"+(r.auto||"pending"))}catch(e){}
   done(r)};

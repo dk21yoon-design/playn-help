@@ -651,8 +651,7 @@ a,button{-webkit-tap-highlight-color:rgba(255,181,71,.18)}
 @media(max-width:760px){.qbar{width:auto}.qinfo{flex-basis:100%}.qact{flex-basis:100%}.qact>*{flex:1;justify-content:center}.qshare,.qgo{padding:0 10px;font-size:14px}body.has-qbar{padding-bottom:150px}}
 </style>
 <script src="/assets/pv.js" defer></script>
-<link rel="stylesheet" href="/assets/gearvote.css">
-<script src="/assets/gearvote.js" defer></script>
+<script>/* 기어 투표는 가까이 스크롤했을 때 불러옴 */addEventListener("DOMContentLoaded",function(){var g=document.getElementById("gearvote"),done=0;function go(){if(done)return;done=1;var l=document.createElement("link");l.rel="stylesheet";l.href="/assets/gearvote.css";document.head.appendChild(l);var j=document.createElement("script");j.src="/assets/gearvote.js";document.head.appendChild(j)}if(!g||!("IntersectionObserver" in window)||/^#gear/.test(location.hash)){go();return}var io=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){io.disconnect();go()}},{rootMargin:"900px"});io.observe(g)});</script>
 </head>
 <body>
 <!-- 게임 모임 메뉴: 준비만 해 둠(hidden). 첫 실제 모임 등록·신청 흐름 검증 뒤 data-party-menu 두 곳의 hidden 을 지워 공개 -->
@@ -1001,7 +1000,7 @@ function grid(){const g=$("grid");if(!D)return;const n=ppl();let free=0;
   $("boardSub").textContent=D.rules&&D.rules.mode!=="classic"?`N CREW 멤버 특가: ${D.rules.early_from}일 뒤부터 빈자리 ${D.discount}% · 오늘은 ⚡번개 ${D.rules.flash_per_day}자리만 ${D.discount_today}% · 칸을 누르면 아래 견적 바에 바로 들어가요`:`N CREW 멤버 ${D.discount}% 특가 · 오늘 날짜는 ${D.discount_today||D.discount}%`}
 function vmPpl(){const n=ppl();document.querySelectorAll(".vm-slot .pp[data-deal]").forEach(x=>{x.textContent=`${n}명이면 인당 ${perOf(+x.dataset.deal,n).per.toLocaleString()}원`})}
 document.addEventListener("pn:ppl",vmPpl);
-fetch(API+"?deals=1").then(r=>r.json()).then(j=>{D=j;
+(window.pnDeals=fetch(API+"?deals=1").then(r=>r.json())).then(j=>{D=j;
   /* 2026-12-02: 견적바 기본값을 가장 가까운 빈 칸으로 (마감 칸을 가격과 같이 보여주지 않게). 야간 > 통대관 > 주간 순 */
   if(!PICK)outer:for(const d of D.days)for(const k of ["night","full","day"]){const s=d.branches[cur]&&d.branches[cur][k];if(s&&s.free){PICK={br:cur,date:d.date,label:d.label,pk:k,s,st:slotState(s)};if(window.pnQbarSlot)window.pnQbarSlot(PICK,true);break outer}}
   tabs();grid();homePulse()}).catch(()=>{$("boardSub").textContent="빈자리를 불러오지 못했어요. 새로고침하거나 010-8339-5818로 문의해 주세요."});
@@ -1093,7 +1092,9 @@ function openPost(p){lastFocus=document.activeElement;const m=$("pvMedia");m.inn
   $("pvShare").textContent="링크 복사";$("pvShare").onclick=()=>{const u=location.origin+"/m/"+p.id+"/";(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>$("pvShare").textContent="복사했어요").catch(()=>{$("pvShare").textContent="복사 실패"})};
   history.replaceState(null,"","#m-"+p.id);$("postBg").hidden=false;$("postBg").querySelector(".x").focus()}
 $("postBg").addEventListener("click",e=>{if(e.target.id==="postBg")closeAll()});
-fetch(POSTS_API).then(r=>r.json()).then(j=>{MAG=j;magTabs();magRender();const h=location.hash.match(/^#m-(\d+)/);if(h){const p=MAG.posts.find(x=>x.id==h[1]);if(p){document.getElementById("magazine").scrollIntoView();openPost(p)}}}).catch(()=>{$("mag").innerHTML='<p class="sub">매거진을 불러오지 못했어요. 인스타그램 @playn_no.1에서 볼 수 있어요.</p>'});
+/* 매거진은 가까이 스크롤했을 때 불러옴 (#m-글번호로 바로 들어오면 즉시) */
+const loadMag=()=>{if(loadMag.done)return;loadMag.done=1;fetch(POSTS_API).then(r=>r.json()).then(j=>{MAG=j;magTabs();magRender();const h=location.hash.match(/^#m-(\d+)/);if(h){const p=MAG.posts.find(x=>x.id==h[1]);if(p){document.getElementById("magazine").scrollIntoView();openPost(p)}}}).catch(()=>{$("mag").innerHTML='<p class="sub">매거진을 불러오지 못했어요. 인스타그램 @playn_no.1에서 볼 수 있어요.</p>'});};
+(function(){const m=document.getElementById("magazine");if(/^#(m-\d+|magazine)/.test(location.hash)||!m||!("IntersectionObserver" in window)){loadMag();return}const io=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){io.disconnect();loadMag()}},{rootMargin:"900px"});io.observe(m);addEventListener("hashchange",()=>{if(/^#(m-\d+|magazine)/.test(location.hash))loadMag()})})();
 
 /* 요금 계산기 */
 (function(){let M=null;const tierName={A:"평일",B:"금요일·공휴일 전날",C:"토요일·연휴 중",D:"일요일·공휴일 당일"};

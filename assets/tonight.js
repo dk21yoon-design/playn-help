@@ -5,7 +5,7 @@
   var SH = { "홍대루프탑점": "홍대", "연남루프탑점": "연남", "연트럴파크점": "연트럴" };
   var kst = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
   try { if (localStorage.getItem("pn_tonight_hide") === kst) return; } catch (e) {}
-  fetch("https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-site?deals=1").then(function (r) { return r.json(); }).then(function (d) {
+  (window.pnDeals || fetch("https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-site?deals=1").then(function (r) { return r.json(); })).then(function (d) {
     var day = d && d.days && d.days[0]; if (!day) return;
     var free = Object.keys(day.branches).filter(function (b) { var s = day.branches[b].night; return s && s.free; });
     if (!free.length) return;

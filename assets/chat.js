@@ -69,7 +69,7 @@ const VAC=/빈\s*방|빈\s*자리|빈\s*날|공실|비어\s*있|비었|자리\s*
 const BRN={"홍대루프탑점":"홍대루프탑","연남루프탑점":"연남루프탑","연트럴파크점":"연트럴파크"};
 const PKN={day:"주간",night:"야간",full:"통대관"};
 let DEALS=null,DEALS_AT=0;
-async function deals(){if(DEALS&&Date.now()-DEALS_AT<120000)return DEALS;const r=await fetch(SITE+"?deals=1");DEALS=await r.json();DEALS_AT=Date.now();return DEALS}
+async function deals(){if(DEALS&&Date.now()-DEALS_AT<120000)return DEALS;if(!DEALS&&window.pnDeals){DEALS=await window.pnDeals;DEALS_AT=Date.now();return DEALS}const r=await fetch(SITE+"?deals=1");DEALS=await r.json();DEALS_AT=Date.now();return DEALS}
 const man=n=>(Math.round(n/1000)/10).toLocaleString()+"만";
 function goDeals(br){return e=>{close();if(isHome){e.preventDefault();const t=[...document.querySelectorAll("#tabs button")].find(b=>br&&br.startsWith(b.textContent));t&&t.click();document.getElementById("deals").scrollIntoView({behavior:"smooth"})}}}
 async function vacancy(text){
