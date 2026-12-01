@@ -208,6 +208,15 @@ async function upsert(r: R, extra: Record<string, unknown> = {}) {
 const JH = { ...CORS, "Content-Type": "application/json" };
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
+  // (v13) PC 스마트스토어 동기화 첫 연결: 1회용 연결 코드로 PC가 만든 키를 등록 (키가 채팅·노트에 남지 않게)
+  if (new URL(req.url).searchParams.get("pair") === "ss") {
+    const b = await req.json().catch(() => ({}));
+    const { data: pc } = await sb.from("playand_config").select("value").eq("key", "ss_pair_code").maybeSingle();
+    if (!pc?.value || String(b.code || "") !== pc.value || !/^[0-9a-f]{32,64}$/.test(String(b.key || ""))) return new Response("forbidden", { status: 403, headers: CORS });
+    await sb.from("playand_config").upsert({ key: "ss_key", value: String(b.key), updated_at: new Date().toISOString() });
+    await sb.from("playand_config").delete().eq("key", "ss_pair_code");
+    return new Response(JSON.stringify({ ok: true }), { headers: { ...CORS, "Content-Type": "application/json" } });
+  }
   const { data: cfg } = await sb.from("playand_config").select("value").eq("key", "intake_key").single();
   const { data: ssk } = await sb.from("playand_config").select("value").eq("key", "ss_key").maybeSingle();
   const key = req.headers.get("x-playand-key");

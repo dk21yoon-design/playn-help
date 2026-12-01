@@ -1,0 +1,147 @@
+{
+ "products": [
+  {
+   "origin": 13851648152,
+   "channel": 13913551732,
+   "branch": "홍대루프탑점",
+   "pkg": "day",
+   "kind": "D"
+  },
+  {
+   "origin": 13851648194,
+   "channel": 13913551762,
+   "branch": "홍대루프탑점",
+   "pkg": "day",
+   "kind": "W"
+  },
+  {
+   "origin": 13851647870,
+   "channel": 13913551450,
+   "branch": "홍대루프탑점",
+   "pkg": "night",
+   "kind": "D"
+  },
+  {
+   "origin": 13851648237,
+   "channel": 13913551820,
+   "branch": "홍대루프탑점",
+   "pkg": "night",
+   "kind": "W"
+  },
+  {
+   "origin": 13851648271,
+   "channel": 13913551852,
+   "branch": "홍대루프탑점",
+   "pkg": "full",
+   "kind": "D"
+  },
+  {
+   "origin": 13851648300,
+   "channel": 13913551881,
+   "branch": "홍대루프탑점",
+   "pkg": "full",
+   "kind": "W"
+  },
+  {
+   "origin": 13851648345,
+   "channel": 13913551910,
+   "branch": "연남루프탑점",
+   "pkg": "day",
+   "kind": "D"
+  },
+  {
+   "origin": 13851648405,
+   "channel": 13913551987,
+   "branch": "연남루프탑점",
+   "pkg": "day",
+   "kind": "W"
+  },
+  {
+   "origin": 13851648450,
+   "channel": 13913552032,
+   "branch": "연남루프탑점",
+   "pkg": "night",
+   "kind": "D"
+  },
+  {
+   "origin": 13851648490,
+   "channel": 13913552073,
+   "branch": "연남루프탑점",
+   "pkg": "night",
+   "kind": "W"
+  },
+  {
+   "origin": 13851648515,
+   "channel": 13913552099,
+   "branch": "연남루프탑점",
+   "pkg": "full",
+   "kind": "D"
+  },
+  {
+   "origin": 13851648594,
+   "channel": 13913552178,
+   "branch": "연남루프탑점",
+   "pkg": "full",
+   "kind": "W"
+  },
+  {
+   "origin": 13851648678,
+   "channel": 13913552234,
+   "branch": "연트럴파크점",
+   "pkg": "day",
+   "kind": "D"
+  },
+  {
+   "origin": 13851648724,
+   "channel": 13913552325,
+   "branch": "연트럴파크점",
+   "pkg": "day",
+   "kind": "W"
+  },
+  {
+   "origin": 13851648767,
+   "channel": 13913552364,
+   "branch": "연트럴파크점",
+   "pkg": "night",
+   "kind": "D"
+  },
+  {
+   "origin": 13851648829,
+   "channel": 13913552429,
+   "branch": "연트럴파크점",
+   "pkg": "night",
+   "kind": "W"
+  },
+  {
+   "origin": 13851648862,
+   "channel": 13913552460,
+   "branch": "연트럴파크점",
+   "pkg": "full",
+   "kind": "D"
+  },
+  {
+   "origin": 13851648894,
+   "channel": 13913552491,
+   "branch": "연트럴파크점",
+   "pkg": "full",
+   "kind": "W"
+  }
+ ],
+ "old": [
+  {
+   "channel": 9434661597,
+   "origin": 9390374994,
+   "branch": "홍대루프탑점"
+  },
+  {
+   "channel": 9430485644,
+   "origin": 9386218381,
+   "branch": "연남루프탑점"
+  },
+  {
+   "channel": 12071850850,
+   "origin": 12016423973,
+   "branch": "연트럴파크점"
+  }
+ ]
+}
