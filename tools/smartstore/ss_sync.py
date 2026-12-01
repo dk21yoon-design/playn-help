@@ -209,7 +209,7 @@ def sync_stock(c, key, cat, st):
         sup = ((da.get("supplementProductInfo") or {}).get("supplementProducts")) or []
         fixed_sup = 0
         for sp in sup:
-            if int(sp.get("stockQuantity", 0)) < 500:
+            if sp.get("usable", True) and int(sp.get("stockQuantity", 0)) < 500:
                 sp["stockQuantity"] = 9999; fixed_sup += 1
         if fixed_sup:
             upd.append({"optionName1": f"추가상품 {fixed_sup}개 재고 9999", "stockQuantity": 9999})
