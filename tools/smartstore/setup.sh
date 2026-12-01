@@ -19,7 +19,9 @@ python3 ss_sync.py --test
 WINHOME=$(wslpath "$(cmd.exe /c 'echo %USERPROFILE%' 2>/dev/null | tr -d '\r')")
 printf 'CreateObject("WScript.Shell").Run "wsl.exe -e bash -lc ""cd ~/playn-ss && python3 ss_sync.py --loop >> run.out 2>&1""", 0, False\r\n' > "$WINHOME/playn-ss-start.vbs"
 WINVBS=$(wslpath -w "$WINHOME/playn-ss-start.vbs")
-schtasks.exe /Create /F /SC ONLOGON /TN "PlaynSmartstoreSync" /TR "wscript.exe \"$WINVBS\"" >/dev/null && echo "로그인할 때 자동 실행 등록 완료"
+# 관리자 권한 없이: 시작프로그램 폴더에 넣어서 로그인할 때 자동 실행
+STARTUP=$(wslpath "$(cmd.exe /c 'echo %APPDATA%' 2>/dev/null | tr -d '\r')")"/Microsoft/Windows/Start Menu/Programs/Startup"
+cp "$WINHOME/playn-ss-start.vbs" "$STARTUP/playn-ss-start.vbs" && echo "로그인할 때 자동 실행 등록 완료 (시작프로그램)"
 pkill -f "ss_sync.py --loop" 2>/dev/null || true
 cmd.exe /c start "" wscript.exe "$WINVBS" >/dev/null 2>&1
 sleep 8; tail -n 5 "$DST/ss_sync.log" 2>/dev/null || true
