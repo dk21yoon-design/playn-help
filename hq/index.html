@@ -479,6 +479,11 @@ footer{color:var(--dim);font-size:12.5px;padding-bottom:40px}
 .cp-add input[type=text]{flex:1;min-width:140px}
 .cp-add button{min-height:44px;padding:0 16px;border-radius:999px;border:0;background:var(--lamp);color:#1a1300;font-weight:800;cursor:pointer}
 
+/* 2026-12-02 지금 할 일 */
+.todo{display:grid;gap:8px}.todo a,.todo button.ti{display:flex;align-items:center;gap:12px;text-align:left;width:100%;padding:14px 16px;border-radius:var(--r-sm);background:var(--panel);border:1px solid var(--line2);color:var(--ink);text-decoration:none;font:inherit;cursor:pointer;min-height:52px}
+.todo a:hover,.todo button.ti:hover{border-color:var(--lamp)}.todo i.d{width:10px;height:10px;border-radius:50%;flex:0 0 auto}.todo i.crit{background:var(--crit)}.todo i.warn{background:var(--warn)}.todo i.info{background:var(--info)}
+.todo b{display:block;font-size:15px}.todo small{color:var(--mute);font-size:13.5px}.todo .go{margin-left:auto;color:var(--lamp);font-weight:800;white-space:nowrap}
+.todo .ok{padding:14px 16px;border-radius:var(--r-sm);background:rgba(61,220,151,.08);border:1px solid rgba(61,220,151,.3);color:var(--ok);font-weight:700}
 </style>
 </head>
 <body>
@@ -1199,17 +1204,33 @@ function openRef(r){let d=$("#rlDlg");if(!d){d=el("dialog","rl-dlg");d.id="rlDlg
     ${r.url?`<p><a href="${H(r.url)}" target="_blank" rel="noopener">원본 열기 ↗</a></p>`:""}</div>`;
   d.querySelector(".x").onclick=()=>d.close();d.showModal()}
 
+
+/* ── 지금 할 일 (2026-12-02): 사장님이 손댈 것만. 입금 확인은 원탭, 나머지는 해당 운영 화면으로 ── */
+let TODO=null,TODO_AT=0;
+async function loadTodo(force){if(!force&&TODO&&Date.now()-TODO_AT<60e3)return;
+  const j=await fetch(FN+"playn-site",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"admin_todo",key:KEY})}).then(r=>r.json()).catch(()=>null);
+  if(j&&j.ok){TODO=j;TODO_AT=Date.now();if(VIEW==="all"||VIEW==="playn")render()}}
+setInterval(()=>{if(!document.hidden&&(VIEW==="all"||VIEW==="playn"))loadTodo(true)},60e3);
+function todoSection(){const s=el("section");s.id="todo";
+  if(!TODO){s.innerHTML=`<div class="sh"><span class="eye">TO DO</span><h2>지금 할 일</h2><span class="meta">불러오는 중</span></div>`;loadTodo();return s}
+  const w=TODO.waiting,its=TODO.items;
+  s.innerHTML=`<div class="sh"><span class="eye">TO DO</span><h2>지금 할 일</h2><span class="meta">${its.length?its.length+"건":"없음"}${w.n?` · 입금 대기 ${w.n}건 (자동 확정 대기)`:""}</span></div>`;
+  const l=el("div","todo");
+  if(!its.length)l.innerHTML=`<div class="ok">손댈 일이 없어요. 예약·입금·취소는 자동으로 돌고 있어요.</div>`;
+  its.forEach(t=>{const a=t.href?el("a"):el("button","ti");if(t.href){a.href=t.href;a.target="_blank";a.rel="noopener"}else{a.type="button";a.onclick=()=>{location.hash=t.go}}
+    a.innerHTML=`<i class="d ${t.lv}" aria-hidden="true"></i><span><b>${H(t.t)}</b>${t.d?`<small>${H(t.d)}</small>`:""}</span><span class="go">${t.href?"확정하기":"열기"} →</span>`;l.appendChild(a)});
+  s.appendChild(l);return s}
 function render(force){if(!DATA)return;
   if(OPS_FRAMES[VIEW]&&$("#main").querySelector(`iframe[data-v="${VIEW}"]`)){renderCats();return} // 붙인 관리 화면은 새로고침 때 다시 불러오지 않음
   if(!force&&!canRender()){DEFER=true;return}DEFER=false;const sn=snapUI();renderCats();const m=$("#main");m.innerHTML="";
   const B=BRANDS.find(b=>b.id===VIEW);
   if(VIEW==="all"){
-    const s1=el("section");s1.innerHTML=statusBanner("all")+kpiStrip();m.appendChild(s1);
+    const s1=el("section");s1.innerHTML=statusBanner("all")+kpiStrip();m.appendChild(s1);m.appendChild(todoSection());
     const s2=el("section");s2.innerHTML=`<div class="sh"><span class="eye">CHANNELS</span><h2>카테고리</h2><span class="meta">카드를 누르면 채널별로 나눠 보여줘요</span></div>`;
     const g=el("div","brands");BRANDS.forEach(b=>g.appendChild(brandCard(b)));s2.appendChild(g);m.appendChild(s2);
     m.appendChild(issuesSection("all"));m.appendChild(publishSection());m.appendChild(connSection());m.appendChild(autoSection());m.appendChild(activitySection("all"));m.appendChild(skillsSection());
   } else if(B){
-    const s1=el("section");s1.innerHTML=statusBanner(B.id);s1.appendChild(detailView(B));m.appendChild(s1);
+    const s1=el("section");s1.innerHTML=statusBanner(B.id);if(B.id==="playn")m.appendChild(todoSection());s1.appendChild(detailView(B));m.appendChild(s1);
     m.appendChild(issuesSection(B.id));if(B.id==="playn")m.appendChild(publishSection());m.appendChild(activitySection(B.id));
   } else if(VIEW==="auto"){m.appendChild(connSection());m.appendChild(issuesSection("auto"));m.appendChild(autoSection())}
   else if(VIEW==="skills"){m.appendChild(skillsSection())}
