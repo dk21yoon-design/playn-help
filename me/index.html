@@ -69,6 +69,7 @@
 .xuse{margin-top:8px;padding:8px 12px;border-radius:10px;border:0;background:#2BE07A;color:#0E0C2C;font-weight:800;cursor:pointer}.xbox{display:block;margin-top:8px}.xrow{padding:8px 0;border-top:1px dashed rgba(127,127,127,.35);display:grid;gap:6px}.xgo{padding:9px 12px;border-radius:10px;border:1px solid rgba(127,127,127,.4);background:transparent;color:inherit;font-weight:700;text-align:left;cursor:pointer}.xgo[data-no]{opacity:.6}.xok{color:#1a9e55;font-weight:700}.xerr{color:#D1124F;font-weight:700}
 </style>
 <script src="/assets/pv.js" defer></script>
+<script src="/assets/booking.js"></script>
 </head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/"><img src="/assets/brand/logo/playn_logo.svg" alt="플레이앤 PlayN" style="height:1.15em;width:auto;display:block"></a>
 <nav><a href="/#deals">공실특가</a><a href="/league/">리그</a><a href="/gear/">기어</a><a href="/me/">내 N CREW</a></nav></div></header>
@@ -88,9 +89,10 @@
   <div id="prof" hidden>
     <div class="card"><div class="lv" id="lvTag"></div><h2 class="disp" id="lvName"></h2><div class="nm" id="nm"></div>
       <div class="bar"><i id="bar"></i></div><div class="nx" id="nx"></div><div class="perk" id="perk"></div><div class="rate" id="rate"></div></div>
+    <section class="s" id="mine"><h2 class="disp">내 예약</h2><div id="mineList"><p class="sub">불러오는 중</p></div><div id="mineWl"></div><a class="btn lamp" href="/book/" style="margin-top:14px">새로 예약하기</a></section>
     <section class="s" id="stpSec" hidden><h2 class="disp">N CREW 스탬프</h2><div class="stp"><div class="dots" id="stpDots"></div><p id="stpTx"></p></div></section>
     <section class="s"><h2 class="disp">내 쿠폰</h2><div class="cp" id="cp"></div><p class="sub" id="stack" style="font-size:13px;margin-top:10px"></p></section>
-    <section class="s" id="book"><h2 class="disp">멤버 예약하기</h2>
+    <section class="s" id="book"><h2 class="disp">쿠폰·시간 혜택 골라 예약</h2>
       <p class="sub">할인·쿠폰은 여기(홈페이지 예약)에서만 적용돼요. 날짜를 고르면 내 혜택 중 가장 좋은 가격을 바로 계산해 드려요.</p>
       <div class="book">
         <div class="row2"><div><label for="bBr">지점</label><select id="bBr"><option>홍대루프탑점</option><option>연남루프탑점</option><option>연트럴파크점</option></select></div>
@@ -177,7 +179,7 @@ $("verify").onclick=async()=>{const j=await post({action:"otp_verify",phone:$("p
 $("logout").onclick=()=>{st.set("pn_token",null);location.reload()};
 async function load(){const t=st.get("pn_token");if(!t)return;const p=await post({action:"me",token:t}).catch(()=>({}));
  if(!p.ok){st.set("pn_token",null);return}
- $("login").hidden=true;$("prof").hidden=false;
+ $("login").hidden=true;$("prof").hidden=false;loadMine();
  $("lvTag").textContent=`Lv.${p.level.lv} · 방문 ${p.visits}회`;$("lvName").innerHTML=esc(p.level.name)+(p.vip?'<span class="vip">VIP</span>':"");$("nm").textContent=`${p.name}님 · ${p.since} 가입`;
  const cur=p.level.min,nx=p.next?p.next.min:cur;const pct=p.next?Math.min(100,(p.visits-cur)/(nx-cur)*100):100;$("bar").style.width=pct+"%";
  $("nx").textContent=p.next?`${p.next.name}까지 ${p.next.min-p.visits}번 더 방문하면 돼요`:"최고 레벨이에요!";
@@ -213,6 +215,7 @@ $("adOff").onclick=async()=>{const b=$("adOff"),m=$("adMsg");b.disabled=true;m.c
 let P=null;const won=n=>Number(n).toLocaleString()+"원";
 function today(){const d=new Date(Date.now()+9*3600e3);return d.toISOString().slice(0,10)}
 // 홈페이지 빈자리 보드에서 넘어온 예약 (로그인 전이면 저장해 뒀다가 로그인 후 채움)
+if(/[?&](book=1|b=)/.test(location.search))location.replace("/book/"+location.search);
 const BK=(()=>{const u=new URLSearchParams(location.search),BC={hongdae:"홍대루프탑점",yeonnam:"연남루프탑점",yeontral:"연트럴파크점"};if(u.get("book")||BC[u.get("b")]){const o={branch:u.get("branch")||BC[u.get("b")],date:u.get("date"),pkg:u.get("pkg"),people:u.get("people"),memo:u.get("memo")};try{sessionStorage.setItem("pn_book",JSON.stringify(o))}catch(e){}history.replaceState(null,"",location.pathname);return o}try{return JSON.parse(sessionStorage.getItem("pn_book")||"null")}catch(e){return null}})();
 if(BK&&!st.get("pn_token")){const lg=$("login");lg.querySelector("h1").textContent="예약하기";lg.querySelector("h1+p").textContent="빈 날이면 신청하자마자 확정 문자와 입금 계좌가 와요. 쓸 수 있는 N CREW 쿠폰·할인은 자동으로 적용돼요.";const n=document.createElement("p");n.className="sub";n.style.cssText="margin-top:10px;color:#D1124F;font-weight:700";n.textContent=`${BK.branch}${BK.date?" "+BK.date:""} 예약: 휴대폰 번호 인증 한 번이면 돼요. 처음이면 이름만 넣고 바로 가입돼요.`;$("send").insertAdjacentElement("beforebegin",n)}
 function initBook(p){P=p;setTimeout(()=>{if(!BK)return;try{sessionStorage.removeItem("pn_book")}catch(e){}
@@ -285,5 +288,15 @@ document.addEventListener("click",async ev=>{
   box.innerHTML=`<small class="${j.ok?"xok":"xerr"}">${esc(j.ok?j.message:(j.error||"다시 시도해 주세요"))}</small>`;
   if(j.ok)setTimeout(load,1500)}
 });
+
+/* 2026-12-02 내 예약: 입금 상태·기한·계좌 복사·1/n·다시 예약, 대기 알림 */
+async function loadMine(){const j=await PNB.post({action:"my_bookings",token:st.get("pn_token")}).catch(()=>null);const L=$("mineList");
+  if(!j||!j.ok){L.innerHTML='<p class="sub">예약을 불러오지 못했어요.</p>';return}
+  const t=new Date(Date.now()+9*36e5).toISOString().slice(0,10),up=j.bookings.filter(b=>b.use_date>=t).sort((a,b)=>a.use_date<b.use_date?-1:1),past=j.bookings.filter(b=>b.use_date<t).slice(0,3);
+  L.innerHTML=(up.length?up.map(b=>PNB.card(b,j.account)).join(""):'<p class="sub">다가오는 예약이 없어요.</p>')+(past.length?'<h3 style="margin-top:18px;font-size:15px;color:var(--mute)">지난 예약</h3>'+past.map(b=>PNB.card(b,j.account)).join(""):"");
+  PNB.wire(L,j.bookings);
+  $("mineWl").innerHTML=j.waitlist.length?'<h3 style="margin-top:18px;font-size:15px;color:var(--mute)">취소 나면 알림</h3>'+j.waitlist.map(w=>`<div class="pnb" style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span>${PNB.esc(w.branch)} ${PNB.label(w.use_date)} ${PNB.PKN[w.pkg]}${w.notified_at?" · 알림 보냄":" · 대기 중"}</span><button type="button" class="btn ghost" data-wl="${w.id}">빼기</button></div>`).join(""):"";
+  $("mineWl").querySelectorAll("[data-wl]").forEach(x=>x.onclick=async()=>{x.disabled=true;await PNB.post({action:"waitlist_del",token:st.get("pn_token"),id:+x.dataset.wl});loadMine()});
+  if(up.some(b=>b.status==="pending"||b.status==="confirmed"&&(b.pay_status==="waiting"||b.pay_status==="owner_check"))){clearTimeout(loadMine.t);loadMine.t=setTimeout(loadMine,30000)}}
 </script>
 </body></html>

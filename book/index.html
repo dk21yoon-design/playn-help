@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16133F">
+<title>예약하기 | 플레이앤 홍대·연남 게임파티룸</title>
+<meta name="description" content="플레이앤 홍대·연남·연트럴 게임파티룸을 한 화면에서 예약하세요. 빈 날이면 신청하자마자 확정 문자와 입금 계좌가 오고, 수수료 없는 직접 예약이라 쓸 수 있는 N CREW 쿠폰·할인이 자동으로 적용돼요.">
+<link rel="canonical" href="https://playn.kr/book/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<link rel="stylesheet" href="/assets/base.css">
+<style>
+.bk{max-width:620px;margin:0 auto;padding-bottom:120px}
+.bk h1{font-size:clamp(30px,7vw,40px);margin-top:18px}
+.lead{color:var(--mute);margin-top:6px;font-size:15.5px}
+.pane{margin-top:18px;background:#1C1850;border:1px solid rgba(166,162,214,.16);border-radius:18px;padding:18px}
+.pane h2{font-size:16px;font-weight:800;margin:0 0 10px;font-family:Pretendard,sans-serif;color:var(--ink)}
+.pane h2+*{margin-top:0}.pane .h2b{margin-top:18px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.seg button,.days button,.pk,.stepper button{font:inherit;color:var(--ink);background:#241F63;border:1px solid rgba(166,162,214,.28);border-radius:12px;cursor:pointer;min-height:44px}
+.seg button{font-weight:800;font-size:15px}
+.seg button[aria-pressed="true"],.days button[aria-pressed="true"],.pk[aria-pressed="true"]{background:var(--lamp);color:#1a1300;border-color:var(--lamp)}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}
+.days button{flex:0 0 64px;padding:8px 0;display:grid;gap:2px;scroll-snap-align:start}
+.days button b{font-size:17px}.days button small{font-size:12.5px;opacity:.85}
+.days .we small{color:#FF9DB8}.days button[aria-pressed="true"] small{color:#1a1300}
+.other{display:flex;align-items:center;gap:8px;margin-top:10px;color:var(--mute);font-size:14px}
+.other input{background:#0E0C2C;color:var(--ink);border:1px solid rgba(166,162,214,.28);border-radius:10px;padding:9px 10px;font:inherit;min-height:44px}
+.pks{display:grid;gap:8px}
+.pk{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;text-align:left;width:100%}
+.pk .t b{display:block;font-size:16px}.pk .t small{color:var(--mute);font-size:13.5px}
+.pk[aria-pressed="true"] .t small{color:#3a2a00}
+.pk .p{text-align:right;font-weight:800;white-space:nowrap}.pk .p s{display:block;font-weight:600;font-size:12.5px;opacity:.7}
+.pk .tag{display:inline-block;font-size:12px;font-weight:800;padding:2px 8px;border-radius:999px;background:rgba(255,181,71,.18);color:var(--lamp);margin-left:6px}
+.pk[aria-pressed="true"] .tag{background:#1a1300;color:var(--lamp)}
+.pk.off{opacity:.55;cursor:default}
+.wl{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;background:#0E0C2C;border:1px dashed rgba(166,162,214,.28);font-size:14px;color:var(--mute)}
+.wl button{font:700 14px Pretendard,sans-serif;background:none;border:1px solid var(--lamp);color:var(--lamp);border-radius:10px;padding:8px 10px;min-height:40px;cursor:pointer}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stepper{display:flex;align-items:center;gap:10px}
+.stepper button{width:44px;font-size:20px;font-weight:800}
+.stepper output{min-width:54px;text-align:center;font-size:18px;font-weight:800}
+label.l{display:block;font-size:13.5px;font-weight:700;color:var(--mute);margin-bottom:6px}
+select,input.i,textarea{width:100%;background:#0E0C2C;color:var(--ink);border:1px solid rgba(166,162,214,.28);border-radius:12px;padding:11px 12px;font:16px Pretendard,sans-serif;min-height:44px}
+textarea{min-height:64px;resize:vertical}
+.sum{margin-top:16px;display:flex;justify-content:space-between;align-items:end;gap:10px;border-top:1px solid rgba(166,162,214,.16);padding-top:14px}
+.sum .k{color:var(--mute);font-size:14px}.sum .v{font:400 28px "Black Han Sans",sans-serif;color:var(--lamp)}
+.sum .pp{color:var(--mute);font-size:13.5px;text-align:right}
+.note{color:var(--dim);font-size:13.5px;margin-top:8px}
+.ck{display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-size:14px;color:var(--mute)}.ck input{width:20px;height:20px;margin-top:1px;flex:0 0 auto}
+.btnw{width:100%;margin-top:14px}
+.btn[disabled]{opacity:.5;cursor:default}
+.msg{margin-top:10px;font-size:14.5px;font-weight:700;min-height:1em}.msg.err{color:#FF8A8E}.msg.ok{color:#3DDC97}
+.who{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px}
+.who button{background:none;border:0;color:var(--lamp);font:700 14px Pretendard,sans-serif;cursor:pointer;min-height:44px}
+.final dl{display:grid;grid-template-columns:90px 1fr;gap:6px 10px;margin:0;font-size:15px}.final dt{color:var(--dim)}.final dd{margin:0;font-weight:700}
+.final .tot{font:400 30px "Black Han Sans",sans-serif;color:var(--lamp);margin-top:10px}
+.alt{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.alt button{font:700 14px Pretendard,sans-serif;background:#241F63;color:var(--ink);border:1px solid rgba(166,162,214,.28);border-radius:10px;padding:8px 12px;min-height:44px;cursor:pointer}
+.ext{margin-top:22px;color:var(--dim);font-size:13.5px;text-align:center}.ext a{color:var(--mute)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(14,12,44,.94);border-top:1px solid rgba(166,162,214,.28);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.sticky .in{max-width:620px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.sticky .s{flex:1;min-width:0}.sticky .s b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sticky .s span{color:var(--lamp);font-weight:800}
+.sticky .btn{flex:0 0 auto}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<script src="/assets/pv.js" defer></script>
+<script src="/assets/booking.js"></script>
+</head><body>
+<header class="top"><div class="wrap"><a class="logo" href="/"><img src="/assets/brand/logo/playn_logo.svg" alt="플레이앤 PlayN" style="height:1.15em;width:auto;display:block"></a>
+<nav><a href="/#deals">빈자리</a><a href="/me/#mine">내 예약</a></nav></div></header>
+<main class="wrap bk">
+  <div class="crumb"><a href="/">플레이앤</a> / 예약하기</div>
+  <h1 class="disp">예약하기</h1>
+  <p class="lead">빈 날이면 신청하자마자 확정 문자와 입금 계좌가 와요. 수수료 없는 직접 예약이에요.</p>
+
+  <section class="pane" aria-labelledby="h1s">
+    <h2 id="h1s">지점</h2>
+    <div class="seg" id="brSeg" role="group" aria-label="지점"></div>
+    <h2 class="h2b">날짜</h2>
+    <div class="days" id="days" role="group" aria-label="날짜"></div>
+    <div class="other"><label for="dOther">다른 날짜</label><input type="date" id="dOther"></div>
+    <h2 class="h2b">시간</h2>
+    <div class="pks" id="pks" role="group" aria-label="시간"><p class="note">날짜를 고르면 빈 시간과 요금이 보여요</p></div>
+    <h2 class="h2b">인원·바베큐</h2>
+    <div class="row2">
+      <div><span class="l" id="pplL">인원</span><div class="stepper" role="group" aria-labelledby="pplL"><button type="button" id="pMinus" aria-label="인원 한 명 줄이기">−</button><output id="ppl" aria-live="polite">5명</output><button type="button" id="pPlus" aria-label="인원 한 명 늘리기">+</button></div></div>
+      <div><label class="l" for="bbq">루프탑 바베큐</label><select id="bbq"></select></div>
+    </div>
+    <p class="note">기본 5명 요금이고 1명 늘 때마다 2만원이 더해져요. 바베큐는 1인 1만원이고 퇴실 정산 때 따로 받아요. 보증금 20만원은 입실 후 따로 보내고 퇴실 후 돌려받아요.</p>
+    <div style="margin-top:12px"><label class="l" for="memo">요청 사항 (선택)</label><textarea id="memo" maxlength="200" placeholder="예: 생일이에요, 늦게 도착해요"></textarea></div>
+    <div class="sum"><div><div class="k" id="sumK">예상 금액</div><div class="v" id="sumV">–</div></div><div class="pp" id="sumP"></div></div>
+  </section>
+
+  <section class="pane" id="who" aria-labelledby="h2s">
+    <h2 id="h2s">예약자</h2>
+    <div id="whoIn" hidden><div class="who"><span id="whoName"></span><button type="button" id="whoOut">다른 번호로</button></div></div>
+    <div id="whoAuth">
+      <label class="l" for="ph">휴대폰 번호</label>
+      <input class="i" id="ph" type="tel" inputmode="numeric" autocomplete="tel" placeholder="010-0000-0000">
+      <div id="nameBox" hidden style="margin-top:12px">
+        <label class="l" for="nm">이름 (처음 예약이라 N CREW에 같이 가입돼요)</label>
+        <input class="i" id="nm" autocomplete="name" maxlength="20" placeholder="홍길동">
+        <label class="ck"><input type="checkbox" id="ag"><span><b>(필수)</b> N CREW 가입: 예약·회원 확인과 혜택 제공을 위해 이름·휴대폰 번호를 수집·이용해요. 보관: 탈퇴할 때까지</span></label>
+        <label class="ck"><input type="checkbox" id="mk"><span>(선택) 빈자리 특가·이벤트 광고 문자를 받을게요</span></label>
+      </div>
+      <button type="button" class="btn ghost btnw" id="sendBtn">인증번호 받기</button>
+      <div id="codeBox" hidden style="margin-top:12px">
+        <label class="l" for="code">문자로 받은 인증번호 6자리</label>
+        <input class="i" id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6">
+        <button type="button" class="btn lamp btnw" id="verBtn">인증하기</button>
+      </div>
+      <div class="msg" id="authMsg" role="status"></div>
+    </div>
+  </section>
+
+  <section class="pane final" id="fin" hidden aria-labelledby="h3s">
+    <h2 id="h3s">최종 확인</h2>
+    <dl id="finDl"></dl>
+    <div class="tot" id="finTot"></div>
+    <div class="note" id="finNote"></div>
+    <button type="button" class="btn lamp btnw" id="goBtn">예약 신청하기</button>
+    <div class="msg" id="goMsg" role="status"></div>
+  </section>
+
+  <section id="done" hidden aria-live="polite"></section>
+
+  <p class="ext">네이버·스페이스클라우드로 예약하려면 <a href="#" id="extN" target="_blank" rel="noopener">네이버</a> · <a href="#" id="extS" target="_blank" rel="noopener">스페이스클라우드</a><br>문의 <a href="tel:01083395818">010-8339-5818</a> · <a href="https://pf.kakao.com/_xoxhsuxj/chat" target="_blank" rel="noopener">카톡</a></p>
+</main>
+<div class="sticky" id="sticky"><div class="in"><div class="s"><b id="stB">날짜와 시간을 골라 주세요</b><span id="stP"></span></div><button type="button" class="btn lamp" id="stGo" disabled>다음</button></div></div>
+
+<script>
+const SITE="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-site";
+const $=id=>document.getElementById(id),P=PNB;
+const BR=[["홍대루프탑점","홍대","hongdae"],["연남루프탑점","연남","yeonnam"],["연트럴파크점","연트럴","yeontral"]];
+const EXT={hongdae:["https://smartstore.naver.com/playn_/products/9434661597","https://www.spacecloud.kr/space/43667"],yeonnam:["https://smartstore.naver.com/playn_/products/9430485644","https://www.spacecloud.kr/space/55750"],yeontral:["https://smartstore.naver.com/playn_/products/12071850850","https://www.spacecloud.kr/space/72605"]};
+const kst=()=>new Date(Date.now()+9*36e5),ymd=d=>d.toISOString().slice(0,10),addD=(s,n)=>ymd(new Date(new Date(s+"T00:00:00Z").getTime()+n*864e5));
+const today=ymd(kst());
+const st={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}};
+const sitePost=b=>fetch(SITE,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)}).then(r=>r.json());
+const fmtTel=v=>{const d=v.replace(/\D/g,"").slice(0,11);return d.length<4?d:d.length<8?d.slice(0,3)+"-"+d.slice(3):d.slice(0,3)+"-"+d.slice(3,d.length-4)+"-"+d.slice(-4)};
+const q=new URLSearchParams(location.search);
+const S={br:(BR.find(b=>b[2]===q.get("b")||b[0]===q.get("branch"))||BR[0])[0],date:/^\d{4}-\d{2}-\d{2}$/.test(q.get("date")||"")&&q.get("date")>=today?q.get("date"):null,pkg:["day","night","full"].includes(q.get("pkg"))?q.get("pkg"):null,ppl:Math.min(16,Math.max(1,+q.get("people")||5)),slots:{},me:null,quote:null,wlWant:null};
+const code=()=>BR.find(b=>b[0]===S.br)[2];
+
+/* 지점 */
+function drawBr(){$("brSeg").innerHTML=BR.map(b=>`<button type="button" data-v="${b[0]}" aria-pressed="${b[0]===S.br}">${b[1]}</button>`).join("");
+  $("brSeg").querySelectorAll("button").forEach(x=>x.onclick=()=>{S.br=x.dataset.v;S.quote=null;drawBr();loadSlots()});
+  const e=EXT[code()];$("extN").href=e[0];$("extS").href=e[1]}
+/* 날짜 14일 */
+function drawDays(){let h="";for(let i=0;i<14;i++){const d=addD(today,i),dt=new Date(d+"T00:00:00Z"),w=dt.getUTCDay();
+  h+=`<button type="button" class="${w===0||w===6?"we":""}" data-v="${d}" aria-pressed="${d===S.date}" aria-label="${P.label(d)}"><small>${i===0?"오늘":i===1?"내일":"일월화수목금토"[w]}</small><b>${dt.getUTCDate()}</b><small>${dt.getUTCMonth()+1}월</small></button>`}
+  $("days").innerHTML=h;$("days").querySelectorAll("button").forEach(x=>x.onclick=()=>{S.date=x.dataset.v;$("dOther").value="";S.quote=null;drawDays();loadSlots()});
+  const on=$("days").querySelector('[aria-pressed="true"]');if(on)on.scrollIntoView({block:"nearest",inline:"center"})}
+$("dOther").min=today;$("dOther").max=addD(today,90);
+$("dOther").onchange=()=>{const v=$("dOther").value;if(!v)return;S.date=v;S.quote=null;drawDays();loadSlots()};
+/* 시간·요금 */
+const est=s=>{if(!s||!s.regular)return null;const base=Math.round(s.regular*(100-(s.deal_rate||0))/100/1000)*1000;return base+Math.max(0,S.ppl-5)*20000};
+async function loadSlots(){if(!S.date){drawPks();return}
+  $("pks").innerHTML='<p class="note">빈 시간 확인하는 중…</p>';
+  const key=S.br+S.date;const r=await Promise.all(["day","night","full"].map(k=>sitePost({action:"slot",date:S.date,branch:S.br,pkg:k}).catch(()=>({ok:false}))));
+  if(key!==S.br+S.date)return;S.slots={day:r[0],night:r[1],full:r[2]};
+  if(S.pkg&&!(S.slots[S.pkg]&&S.slots[S.pkg].free))S.pkg=null;
+  if(!S.pkg)S.pkg=["night","full","day"].find(k=>S.slots[k]&&S.slots[k].free)||null;
+  drawPks()}
+function drawPks(){const box=$("pks");if(!S.date){box.innerHTML='<p class="note">날짜를 고르면 빈 시간과 요금이 보여요</p>';sum();return}
+  box.innerHTML=["day","night","full"].map(k=>{const s=S.slots[k]||{};if(!s.ok)return `<div class="wl">${P.PKN[k]} · ${s.error||"확인하지 못했어요"}</div>`;
+    if(!s.free)return `<div class="wl"><span><b style="color:var(--ink)">${P.PKN[k]}</b> ${P.PKT[k]} · 마감</span><button type="button" data-wl="${k}">취소 나면 알림</button></div>`;
+    const e=est(s);return `<button type="button" class="pk" data-k="${k}" aria-pressed="${S.pkg===k}"><span class="t"><b>${P.PKN[k]}${s.deal_rate?`<span class="tag">-${s.deal_rate}%</span>`:""}</b><small>${P.PKT[k]}</small></span><span class="p">${s.deal_rate?`<s>${P.won(s.regular)}</s>`:""}${e?P.won(e):"요금 문의"}</span></button>`}).join("");
+  box.querySelectorAll(".pk").forEach(x=>x.onclick=()=>{S.pkg=x.dataset.k;S.quote=null;drawPks()});
+  box.querySelectorAll("[data-wl]").forEach(x=>x.onclick=()=>waitlist(x.dataset.wl,x));
+  sum()}
+async function waitlist(k,btn){S.wlWant=k;const t=P.token();
+  if(!t||!S.me){$("authMsg").className="msg";$("authMsg").textContent="번호 인증을 하면 대기 알림이 바로 등록돼요";$("who").scrollIntoView({behavior:"smooth",block:"center"});$("ph").focus();return}
+  btn.disabled=true;const r=await P.post({action:"waitlist_add",token:t,branch:S.br,date:S.date,pkg:k});btn.disabled=false;
+  btn.textContent=r.ok?"알림 등록됨 ✓":(r.error||"다시 눌러 주세요");if(r.ok){btn.disabled=true;S.wlWant=null}}
+/* 인원·바베큐 */
+function drawPpl(){$("ppl").textContent=S.ppl+"명";$("pMinus").disabled=S.ppl<=1;$("pPlus").disabled=S.ppl>=16;
+  const cur=$("bbq").value;$("bbq").innerHTML='<option value="">아직 몰라요</option><option value="0">안 해요</option>'+Array.from({length:S.ppl},(_,i)=>`<option value="${i+1}">${i+1}명 (${P.won((i+1)*10000)})</option>`).join("");
+  if(cur&&+cur<=S.ppl)$("bbq").value=cur}
+$("pMinus").onclick=()=>{S.ppl=Math.max(1,S.ppl-1);S.quote=null;drawPpl();drawPks()};$("pPlus").onclick=()=>{S.ppl=Math.min(16,S.ppl+1);S.quote=null;drawPpl();drawPks()};
+$("bbq").onchange=()=>{S.quote=null;sum()};
+function sum(){const s=S.pkg&&S.slots[S.pkg],e=est(s);
+  $("sumV").textContent=e?P.won(e):"–";$("sumP").textContent=e?`${S.ppl}명이면 1인 ${P.won(Math.ceil(e/S.ppl/100)*100)}`:"";
+  $("sumK").textContent=S.me?"예상 금액 (아래에서 쿠폰·할인 반영)":"예상 금액 (인증 후 쿠폰·할인 반영)";
+  $("stB").textContent=S.date&&S.pkg?`${S.br.replace("점","")} ${P.label(S.date)} ${P.PKN[S.pkg]} · ${S.ppl}명`:"날짜와 시간을 골라 주세요";
+  $("stP").textContent=e?P.won(e):"";
+  const ready=!!(S.date&&S.pkg&&e);$("stGo").disabled=!ready;$("stGo").textContent=!S.me?"다음":"예약 신청";
+  if(S.me&&ready)requote();else $("fin").hidden=true}
+$("stGo").onclick=()=>{if(!S.me){$("who").scrollIntoView({behavior:"smooth",block:"center"});setTimeout(()=>$("ph").focus(),400)}else{$("fin").scrollIntoView({behavior:"smooth",block:"center"})}};
+/* 예약자 인증 */
+$("ph").addEventListener("input",e=>{e.target.value=fmtTel(e.target.value)});
+let authMember=null;
+$("sendBtn").onclick=async()=>{const m=$("authMsg");m.className="msg";const ph=$("ph").value;
+  if(!$("nameBox").hidden){if(!$("nm").value.trim()){m.className="msg err";m.textContent="이름을 적어 주세요";$("nm").focus();return}if(!$("ag").checked){m.className="msg err";m.textContent="필수 동의에 체크해 주세요";return}}
+  $("sendBtn").disabled=true;m.textContent="보내는 중…";
+  const r=await P.post({action:"book_auth_send",phone:ph,name:$("nm").value}).catch(()=>({ok:false,error:"연결이 끊겼어요"}));$("sendBtn").disabled=false;
+  if(r.need_name){$("nameBox").hidden=false;m.className="msg";m.textContent="처음 예약이시네요. 이름과 동의만 하면 바로 가입돼요";$("nm").focus();return}
+  if(!r.ok){m.className="msg err";m.textContent=r.error||"잠시 후 다시 해 주세요";return}
+  authMember=r.member;$("codeBox").hidden=false;$("sendBtn").textContent="인증번호 다시 받기";m.className="msg ok";m.textContent="문자로 인증번호를 보냈어요";$("code").focus()};
+$("verBtn").onclick=async()=>{const m=$("authMsg");$("verBtn").disabled=true;m.className="msg";m.textContent="확인하는 중…";
+  const r=await P.post({action:"book_auth_verify",phone:$("ph").value,code:$("code").value,name:$("nm").value,agree:$("ag").checked,marketing:$("mk").checked,branch:S.br}).catch(()=>({ok:false,error:"연결이 끊겼어요"}));
+  $("verBtn").disabled=false;if(r.need_name){$("nameBox").hidden=false;m.className="msg err";m.textContent=r.error;return}
+  if(!r.ok){m.className="msg err";m.textContent=r.error||"인증번호를 확인해 주세요";return}
+  st.set("pn_token",r.token);m.textContent="";await loadMe();if(S.wlWant&&S.date){const b=document.querySelector(`[data-wl="${S.wlWant}"]`);if(b)waitlist(S.wlWant,b)}};
+async function loadMe(){const t=P.token();if(!t){S.me=null;showWho();return}
+  const r=await P.post({action:"me",token:t}).catch(()=>null);
+  if(!r||!r.ok){st.set("pn_token",null);S.me=null}else S.me=r;showWho();sum()}
+function showWho(){$("whoIn").hidden=!S.me;$("whoAuth").hidden=!!S.me;if(S.me)$("whoName").innerHTML=`<b>${P.esc(S.me.name)}</b>님으로 예약해요${S.me.level&&S.me.level.name?` · ${P.esc(S.me.level.name)}`:""}`}
+$("whoOut").onclick=()=>{st.set("pn_token",null);S.me=null;S.quote=null;showWho();sum();$("ph").focus()};
+/* 최종 견적 */
+let qSeq=0;
+async function requote(){const my=++qSeq;$("fin").hidden=false;$("finTot").textContent="계산하는 중…";$("goBtn").disabled=true;$("goMsg").textContent="";
+  const r=await P.post({action:"quote",token:P.token(),date:S.date,branch:S.br,pkg:S.pkg,people:S.ppl,bbq_people:$("bbq").value}).catch(()=>({ok:false,error:"연결이 끊겼어요"}));
+  if(my!==qSeq)return;if(r.expired){st.set("pn_token",null);S.me=null;showWho();sum();return}
+  if(!r.ok){$("finTot").textContent="";$("finNote").textContent=r.error||"요금을 확인하지 못했어요";return}
+  if(!r.free){$("finTot").textContent="";$("finNote").textContent="방금 그 시간이 마감됐어요. 다른 시간이나 날짜를 골라 주세요";loadSlots();return}
+  S.quote=r;const pk=r.upgrade?"full":S.pkg,bb=$("bbq").value;
+  $("finDl").innerHTML=`<dt>지점</dt><dd>${P.esc(S.br)}</dd><dt>날짜</dt><dd>${P.label(S.date)} ${P.PKN[pk]} (${P.PKT[pk]})</dd><dt>인원</dt><dd>${S.ppl}명${bb===""?"":bb==="0"?" · 바베큐 안 함":` · 바베큐 ${bb}명 (퇴실 때 ${P.won(+bb*10000)})`}</dd>`;
+  $("finTot").textContent=P.won(r.price);$("finNote").textContent=(r.note&&r.note!=="정가"?r.note+" 적용 · ":"")+(r.price>0?"신청하면 확정 문자와 입금 계좌가 바로 와요":"입금 없이 바로 확정돼요");
+  $("goBtn").disabled=false;$("stGo").textContent="예약 신청"}
+$("goBtn").onclick=async()=>{const b=$("goBtn"),m=$("goMsg");b.disabled=true;m.className="msg";m.textContent="신청하는 중… (빈자리 확인까지 몇 초 걸려요)";
+  const r=await P.post({action:"member_request",token:P.token(),date:S.date,branch:S.br,pkg:S.pkg,people:S.ppl,bbq_people:$("bbq").value,memo:$("memo").value,coupon_id:null,pay_pass:false}).catch(()=>({ok:false,error:"연결이 끊겼어요. 내 예약에서 신청됐는지 확인해 주세요"}));
+  if(!r.ok){b.disabled=false;m.className="msg err";m.textContent=r.error||"신청하지 못했어요";return}
+  if(window.pnTrack)try{pnTrack("book_done:"+code()+":"+(r.auto||"pending"))}catch(e){}
+  done(r)};
+/* 결과 */
+async function done(r){document.querySelectorAll(".pane").forEach(x=>x.hidden=true);$("sticky").hidden=true;const box=$("done");box.hidden=false;window.scrollTo({top:0});
+  if(r.auto==="no"){box.innerHTML=`<div class="pane"><h2>방금 다른 예약이 먼저 들어와 마감됐어요</h2><p class="note">같은 지점 ${P.PKN[S.pkg]} 빈 날짜를 눌러 바로 다시 신청할 수 있어요.</p><div class="alt">${(r.alt||[]).map(a=>`<button type="button" data-a="${P.esc(a)}">${P.esc(a)}</button>`).join("")}</div><button type="button" class="btn ghost btnw" id="again">다른 날짜 고르기</button></div>`;
+    box.querySelectorAll("[data-a]").forEach(x=>x.onclick=()=>{const [md]=x.dataset.a.split("(");const [mo,da]=md.split("/").map(Number);let y=+today.slice(0,4);const d=`${y}-${String(mo).padStart(2,"0")}-${String(da).padStart(2,"0")}`;S.date=d<today?`${y+1}-${d.slice(5)}`:d;back()});
+    $("again").onclick=back;return}
+  if(r.crew){box.innerHTML=`<div class="pane"><h2>신청했어요 (#${r.id})</h2><p class="note">50% 할인은 같이 오는 ${r.crew.need}명 모두 ${r.crew.minutes}분 안에 N CREW 인증을 마쳐야 확정돼요. 아래 링크를 친구들에게 보내 주세요.</p><a class="btn lamp btnw" href="${P.esc(r.crew.link)}">인증 링크 열기</a></div>`;return}
+  box.innerHTML=`<div class="pane"><h2>${r.auto==="ok"?"✅ 예약이 확정됐어요":"신청했어요. 확인 후 문자 드릴게요"}</h2><div id="doneCard"><p class="note">불러오는 중…</p></div><a class="btn ghost btnw" href="/me/#mine">내 예약 전체 보기</a></div>`;
+  poll(r.id)}
+async function poll(id){const j=await P.post({action:"my_bookings",token:P.token()}).catch(()=>null);const el=$("doneCard");if(!el)return;
+  const b=j&&j.ok&&j.bookings.find(x=>x.id===id);if(!b){el.innerHTML='<p class="note">내 예약에서 확인해 주세요.</p>';return}
+  el.innerHTML=P.card(b,j.account,{again:false});P.wire(el,j.bookings);
+  if(b.status==="confirmed"&&(b.pay_status==="waiting"||b.pay_status==="owner_check")||b.status==="pending")setTimeout(()=>poll(id),20000)}
+function back(){$("done").hidden=true;document.querySelectorAll(".pane").forEach(x=>x.hidden=false);$("fin").hidden=true;$("sticky").hidden=false;S.quote=null;drawDays();loadSlots()}
+
+drawBr();drawDays();drawPpl();if(q.get("bbq")!=null)$("bbq").value=q.get("bbq");if(q.get("memo"))$("memo").value=q.get("memo").slice(0,200);loadSlots();loadMe();
+</script>
+</body></html>

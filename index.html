@@ -840,13 +840,13 @@ a,button{-webkit-tap-highlight-color:rgba(255,181,71,.18)}
   <div class="branches">
     <article class="br rv"><div class="ph"><img src="assets/home/hd.webp" alt="홍대루프탑점 PC 좌석" loading="lazy" width="861" height="900"></div><div class="bd"><h3 class="disp"><a href="hongdae/">홍대루프탑점</a></h3><div class="addr">홍대입구역 1번 출구 · 4층 단독 · 최대 16명</div><div class="rate">★ 4.94 · 후기 173개</div>
       <ul><li>전 좌석 더블모니터 PC 5대</li><li>75인치 TV · PS5 · 스위치 · 보드게임 15종+</li><li>루프탑 바베큐·불멍</li></ul>
-      <div class="links"><a class="ai" href="/me/?b=hongdae#book" data-track="cta_reserve:playn:hongdae:card">바로 예약</a><a class="ai" href="https://smartstore.naver.com/playn_/products/9434661597" target="_blank" rel="noopener">네이버</a><a class="ai" href="https://www.spacecloud.kr/space/43667" target="_blank" rel="noopener">스페이스클라우드</a></div><a class="more-link" href="hongdae/">장비·요금·후기 자세히 보기</a></div></article>
+      <div class="links"><a class="ai" href="/book/?b=hongdae" data-track="cta_reserve:playn:hongdae:card">바로 예약</a><a class="ai" href="https://smartstore.naver.com/playn_/products/9434661597" target="_blank" rel="noopener">네이버</a><a class="ai" href="https://www.spacecloud.kr/space/43667" target="_blank" rel="noopener">스페이스클라우드</a></div><a class="more-link" href="hongdae/">장비·요금·후기 자세히 보기</a></div></article>
     <article class="br rv"><div class="ph"><img src="assets/home/yn.webp" alt="연남루프탑점 게이밍 데스크" loading="lazy" width="900" height="551"></div><div class="bd"><h3 class="disp"><a href="yeonnam/">연남루프탑점</a></h3><div class="addr">홍대입구역 3번 출구 1분 · 3층 단독 · 최대 16명</div><div class="rate">★ 4.92 · 후기 99개</div>
       <ul><li>RTX 4070 더블모니터 PC 5대</li><li>데스에더 V3 프로·닌자87 PRO 등 전체 무선 기어</li><li>빔프로젝터 노래방 · 루프탑 바베큐</li></ul>
-      <div class="links"><a class="ai" href="/me/?b=yeonnam#book" data-track="cta_reserve:playn:yeonnam:card">바로 예약</a><a class="ai" href="https://smartstore.naver.com/playn_/products/9430485644" target="_blank" rel="noopener">네이버</a><a class="ai" href="https://www.spacecloud.kr/space/55750" target="_blank" rel="noopener">스페이스클라우드</a></div><a class="more-link" href="yeonnam/">장비·요금·후기 자세히 보기</a></div></article>
+      <div class="links"><a class="ai" href="/book/?b=yeonnam" data-track="cta_reserve:playn:yeonnam:card">바로 예약</a><a class="ai" href="https://smartstore.naver.com/playn_/products/9430485644" target="_blank" rel="noopener">네이버</a><a class="ai" href="https://www.spacecloud.kr/space/55750" target="_blank" rel="noopener">스페이스클라우드</a></div><a class="more-link" href="yeonnam/">장비·요금·후기 자세히 보기</a></div></article>
     <article class="br rv"><div class="ph"><img src="assets/home/yt.webp" alt="연트럴파크점 네온 게이밍 룸" loading="lazy" width="675" height="900"></div><div class="bd"><h3 class="disp"><a href="yeontral/">연트럴파크점</a></h3><div class="addr">홍대입구역 3번 출구 5분 · 5층 · 5명 최적</div><div class="rate">★ 4.85 · 후기 13개</div>
       <ul><li>RTX 5070 · 320Hz 더블모니터 PC 5대</li><li>8K 마우스 11종 · 자석축 키보드 8종</li><li>눕는 좌식 의자 · 루프탑 바베큐</li></ul>
-      <div class="links"><a class="ai" href="/me/?b=yeontral#book" data-track="cta_reserve:playn:yeontral:card">바로 예약</a><a class="ai" href="https://smartstore.naver.com/playn_/products/12071850850" target="_blank" rel="noopener">네이버</a><a class="ai" href="https://www.spacecloud.kr/space/72605" target="_blank" rel="noopener">스페이스클라우드</a></div><a class="more-link" href="yeontral/">장비·요금·후기 자세히 보기</a></div></article>
+      <div class="links"><a class="ai" href="/book/?b=yeontral" data-track="cta_reserve:playn:yeontral:card">바로 예약</a><a class="ai" href="https://smartstore.naver.com/playn_/products/12071850850" target="_blank" rel="noopener">네이버</a><a class="ai" href="https://www.spacecloud.kr/space/72605" target="_blank" rel="noopener">스페이스클라우드</a></div><a class="more-link" href="yeontral/">장비·요금·후기 자세히 보기</a></div></article>
   </div>
   <span class="swipe-hint">← 옆으로 넘기면 다른 지점이 나와요</span>
 
@@ -1033,8 +1033,8 @@ $("sClose").onclick=closeAll;document.querySelectorAll("[data-close]").forEach(b
 ["sheetBg","leaveBg"].forEach(id=>$(id).addEventListener("click",e=>{if(e.target.id===id)closeAll()}));
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAll()});
 $("reqForm").onsubmit=e=>{e.preventDefault();
-  const q=new URLSearchParams({book:"1",branch:cur,date:sel.d.date,pkg:sel.k,people:$("rPeople").value||"5",memo:$("rMemo").value||""});
-  location.href="/me/?"+q.toString()+"#book"};
+  const q=new URLSearchParams({branch:cur,date:sel.d.date,pkg:sel.k,people:$("rPeople").value||"5",memo:$("rMemo").value||""});
+  location.href="/book/?"+q.toString()};
 
 /* 친구 초대 코드 */
 const REF=(()=>{const q=new URLSearchParams(location.search).get("ref");if(q&&/^N[A-Z0-9]{5}$/i.test(q)){store.set("pn_ref",q.toUpperCase());return q.toUpperCase()}return store.get("pn_ref")})();
@@ -1173,7 +1173,7 @@ if(dock&&"IntersectionObserver" in window)new IntersectionObserver(es=>dock.clas
    <button type="button" class="qsum" id="qSum" data-track="qbar_sum" aria-expanded="false" aria-controls="qPanel"><span class="ql1"><span class="qbolt" aria-hidden="true">⚡</span><span id="qMeta">요금 불러오는 중</span><span class="qbadge" id="qBadge" hidden></span></span><span class="ql2"><span id="qTot" class="lb">총 –</span><span id="qTotS" class="sb">총 –</span> · 1인<span class="lb">당 더치페이</span> <b id="qPer">–</b> <small class="lb">(보증금 20만원 별도 환급)</small></span></button>
    <div class="qstep"><button type="button" data-d="-1" data-track="qbar_ppl_minus" aria-label="인원 한 명 줄이기">−</button><output id="qPpl" aria-live="polite">4명</output><button type="button" data-d="1" data-track="qbar_ppl_plus" aria-label="인원 한 명 늘리기">+</button></div>
   </div>
-  <div class="qact"><button type="button" class="qshare" id="qShare" data-track="cta_estimate:share">📋 단톡방 공유 복사</button><a class="qgo" id="qGo" href="/me/#book" data-place="qbar">바로 예약하기 →</a></div>
+  <div class="qact"><button type="button" class="qshare" id="qShare" data-track="cta_estimate:share">📋 단톡방 공유 복사</button><a class="qgo" id="qGo" href="/book/" data-place="qbar">바로 예약하기 →</a></div>
  </div>
 </div>
 <nav class="dock" id="dock" aria-label="빠른 메뉴"><a href="#deals">빈자리</a><a href="help/">AI 상담</a><a class="p" href="#crew">N CREW 가입</a></nav>
@@ -1212,7 +1212,7 @@ if(dock&&"IntersectionObserver" in window)new IntersectionObserver(es=>dock.clas
   const base=sl?{total:sl.s.deal+Math.max(0,S.ppl-5)*20000}:window.pnQuote&&window.pnQuote(S.br,ds,S.pk,S.ppl);
   if(sl&&sl.s.rate>0){bd.hidden=false;bd.className="qbadge"+(sl.st==="flash"?"":" deal");bd.innerHTML=sl.st==="flash"?`⚡ 번개 -${sl.s.rate}%<span class="lb"> 적용 중</span>`:`<span class="lb">N CREW </span>-${sl.s.rate}%<span class="lb"> 적용 중</span>`}else bd.hidden=true;
   /* 2026-12-02: 예약은 항상 홈페이지로 (빈 날이면 바로 자동 확정·계좌 안내, 수수료 없음). 스마트스토어·스클은 조건 창 안 보조 링크 */
-  {const q=new URLSearchParams({book:"1",branch:S.br,date:ds,pkg:S.pk,people:String(S.ppl)});go.href="/me/?"+q.toString()+"#book";go.removeAttribute("target");go.removeAttribute("rel");go.dataset.track="cta_reserve:playn:"+BRC[S.br]+":qbar";const ex=$q("qExt");if(ex)ex.href=LINK[S.br]}
+  {const q=new URLSearchParams({b:BRC[S.br],date:ds,pkg:S.pk,people:String(S.ppl)});go.href="/book/?"+q.toString();go.removeAttribute("target");go.removeAttribute("rel");go.dataset.track="cta_reserve:playn:"+BRC[S.br]+":qbar";const ex=$q("qExt");if(ex)ex.href=LINK[S.br]}
   const meta=`<span class="lb">${S.br}</span><span class="sb">${SHORT[S.br]}</span> · ${label(ds)} ${PKN[S.pk]} · ${S.ppl}명`;
   if(!base){$q("qPer").textContent="–";$q("qTot").textContent="총 –";$q("qTotS").textContent="총 –";$q("qMeta").textContent="요금 불러오는 중";S.text="";return}
   if(base.none){$q("qPer").textContent="문의";$q("qTot").textContent="요금 문의";$q("qTotS").textContent="요금 문의";$q("qMeta").innerHTML=meta;S.text="";return}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16133F">
+<meta name="robots" content="noindex">
+<title>1/n 모으기 | 플레이앤</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<link rel="stylesheet" href="/assets/base.css">
+<style>
+.sp{max-width:520px;margin:0 auto;padding-bottom:60px}
+.sp h1{font-size:clamp(28px,7vw,36px);margin-top:18px}
+.pane{margin-top:16px;background:#1C1850;border:1px solid rgba(166,162,214,.16);border-radius:18px;padding:18px}
+.big{font:400 34px "Black Han Sans",sans-serif;color:var(--lamp)}
+.meta{color:var(--mute);font-size:15px;margin-top:4px}
+.bar{height:12px;border-radius:999px;background:rgba(255,255,255,.1);margin-top:14px;overflow:hidden}.bar i{display:block;height:100%;background:var(--lamp)}
+ul.pl{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px}
+ul.pl li{display:flex;justify-content:space-between;align-items:center;background:#0E0C2C;border-radius:12px;padding:10px 12px;font-weight:700}
+ul.pl li small{color:var(--dim);font-weight:500}
+ul.pl button{background:none;border:0;color:var(--dim);font:600 13px Pretendard,sans-serif;cursor:pointer;min-height:40px}
+label.l{display:block;font-size:13.5px;font-weight:700;color:var(--mute);margin:12px 0 6px}
+input.i{width:100%;background:#0E0C2C;color:var(--ink);border:1px solid rgba(166,162,214,.28);border-radius:12px;padding:11px 12px;font:16px Pretendard,sans-serif;min-height:44px}
+.btn{width:100%;margin-top:12px}
+.msg{margin-top:10px;font-weight:700;min-height:1em}.msg.err{color:#FF8A8E}.msg.ok{color:#3DDC97}
+.note{color:var(--dim);font-size:13.5px;margin-top:10px}
+</style>
+<script src="/assets/pv.js" defer></script>
+</head><body>
+<header class="top"><div class="wrap"><a class="logo" href="/"><img src="/assets/brand/logo/playn_logo.svg" alt="플레이앤 PlayN" style="height:1.15em;width:auto;display:block"></a></div></header>
+<main class="wrap sp">
+  <h1 class="disp">1/n 모으기</h1>
+  <div id="box"><p class="meta">불러오는 중…</p></div>
+</main>
+<script>
+const API="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-community";
+const $=id=>document.getElementById(id),C=new URLSearchParams(location.search).get("c")||"";
+const esc=s=>String(s??"").replace(/[<>&"]/g,c=>({"<":"&lt;",">":"&gt;","&":"&amp;",'"':"&quot;"})[c]);
+const won=n=>Number(n||0).toLocaleString("ko-KR")+"원";
+const PKN={day:"주간",night:"야간",full:"통대관"};
+const lab=s=>{const d=new Date(s+"T00:00:00Z");return `${d.getUTCMonth()+1}/${d.getUTCDate()}(${"일월화수목금토"[d.getUTCDay()]})`};
+const tok=()=>{try{return localStorage.getItem("pn_token")}catch(e){return null}};
+const post=b=>fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({c:C,...b})}).then(r=>r.json());
+let mine="";try{mine=localStorage.getItem("pn_split_name_"+C)||""}catch(e){}
+function draw(j,msg){const box=$("box");if(!j.ok){box.innerHTML=`<div class="pane"><p class="msg err">${esc(j.error||"링크가 올바르지 않아요")}</p></div>`;return}
+  const others=Math.max(1,j.people-1),done=j.paid.length,pct=Math.min(100,done/others*100);
+  box.innerHTML=`<div class="pane"><div class="meta">${esc(j.branch)} ${lab(j.date)} ${PKN[j.pkg]} · ${j.people}명 · 대표 ${esc(j.leader)}</div>
+    <div class="big" style="margin-top:8px">1인 ${won(j.per)}</div><div class="meta">총 ${won(j.total)}${j.bbq?` · 바베큐 ${j.bbq}명은 퇴실 때 따로`:""}</div>
+    <div class="bar"><i style="width:${pct}%"></i></div><div class="meta" style="margin-top:6px">${done}/${others}명 보냈어요</div>
+    <ul class="pl">${j.paid.map(p=>`<li><span>✅ ${esc(p.name)}</span><span><small>${new Date(p.at).toLocaleString("ko-KR",{timeZone:"Asia/Seoul",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})}</small>${tok()?` <button type="button" data-un="${esc(p.name)}" aria-label="${esc(p.name)} 지우기">지우기</button>`:""}</span></li>`).join("")}</ul></div>
+    ${j.active?`<div class="pane"><b>대표자에게 ${won(j.per)} 보냈다면 이름을 남겨 주세요</b>
+      <label class="l" for="nm">내 이름</label><input class="i" id="nm" maxlength="10" value="${esc(mine)}" placeholder="이름">
+      <button type="button" class="btn lamp" id="go">보냈어요</button><div class="msg${msg&&msg[0]==="e"?" err":" ok"}" role="status">${msg?esc(msg.slice(1)):""}</div>
+      <p class="note">돈은 플레이앤이 아니라 대표자에게 보내요. 대표자가 이 목록을 보고 확인해요.</p></div>`:`<div class="pane"><p class="meta">끝났거나 취소된 예약이에요.</p></div>`}`;
+  const g=$("go");if(g)g.onclick=async()=>{const n=$("nm").value.trim();if(!n){draw(j,"e이름을 적어 주세요");return}g.disabled=true;try{localStorage.setItem("pn_split_name_"+C,n)}catch(e){}mine=n;draw(await post({action:"split_mark",name:n}),"o고마워요! 체크했어요")};
+  box.querySelectorAll("[data-un]").forEach(x=>x.onclick=async()=>{const r=await post({action:"split_unmark",name:x.dataset.un,token:tok()});draw(r.ok?r:j,r.ok?"":"e"+(r.error||"지우지 못했어요"))})}
+post({action:"split_get"}).then(j=>draw(j)).catch(()=>draw({ok:false,error:"연결이 끊겼어요. 새로고침해 주세요"}));
+</script>
+</body></html>

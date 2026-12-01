@@ -11,7 +11,7 @@
     if (!free.length) return;
     var min = Math.min.apply(null, free.map(function (b) { var s = day.branches[b].night; return s.deal || s.regular || 1e9; }));
     var flash = free.some(function (b) { return day.branches[b].night.kind === "flash"; });
-    var css = ".pn-tn{position:relative;z-index:31;background:linear-gradient(90deg,#2BE07A,#3DF2FF);color:#0E0C2C;font:800 14px/1.4 Pretendard,sans-serif}" +
+    var css = ".pn-tn{position:relative;z-index:31;background:linear-gradient(90deg,#FFB547,#FFC977);color:#1a1300;font:800 14px/1.4 Pretendard,sans-serif}" +
       ".pn-tn a{display:flex;gap:8px;align-items:center;justify-content:center;padding:9px 40px 9px 14px;color:inherit;text-decoration:none;text-align:center}" +
       ".pn-tn button{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;font-size:20px;line-height:1;color:#0E0C2C;cursor:pointer;padding:4px}";
     var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
