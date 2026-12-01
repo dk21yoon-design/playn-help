@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16133F">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<link rel="stylesheet" href="/assets/base.css">
+<title>Guest Guide | Play N Game Party Room</title>
+<meta name="description" content="Play N game party room guest guide: self check-in, door code, directions, parking, gaming room, karaoke, rooftop BBQ, check-out and deposit rules.">
+<style>
+/* 2026-11-14 가독성 개편 v2 (이전 버전: git 커밋 3f0 이전 guide/index.html) */
+.gw{max-width:620px;margin:0 auto;padding-bottom:56px;font-size:16px}
+.gw h1{font-size:30px;margin-top:20px}
+.addr{margin-top:6px;color:var(--mute);line-height:1.55}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px}
+.tabs a{min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:var(--panel);color:var(--mute);text-decoration:none;font:700 14.5px Pretendard,sans-serif;text-align:center;padding:0 6px}
+.tabs a[aria-current=page]{background:var(--ink);color:var(--night)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.fact{background:var(--panel);border-radius:14px;padding:12px 14px}
+.fact b{display:block;font:400 22px "Black Han Sans",Pretendard,sans-serif;color:var(--ink);margin-top:2px}
+.fact small{color:var(--mute);font-size:13px;font-weight:600}
+.fact.wide{grid-column:1/-1}
+.fact.wide b{font:700 15px/1.6 Pretendard,sans-serif}
+.must{margin-top:18px;border-radius:18px;padding:18px;background:linear-gradient(160deg,#2A2560,#211D57);border:1.5px solid rgba(255,181,71,.5)}
+.must h2{font-size:21px;color:var(--lamp)}
+.must ol{list-style:none;margin:12px 0 0;padding:0;counter-reset:m}
+.must li{counter-increment:m;position:relative;padding:0 0 14px 40px;line-height:1.55}
+.must li:last-child{padding-bottom:0}
+.must li::before{content:counter(m);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--lamp);color:#1a1300;font:800 15px/28px Pretendard,sans-serif;text-align:center}
+.must li b{display:block;font-size:16.5px}
+.must li span{color:var(--mute);font-size:15px}
+.must .btn{margin-top:8px}
+.steps{position:sticky;top:58px;z-index:5;background:var(--night);display:flex;gap:6px;overflow-x:auto;margin:22px -16px 0;padding:8px 16px;border-bottom:1px solid var(--line)}
+.steps a{flex:none;min-height:40px;display:inline-flex;align-items:center;gap:6px;padding:0 14px;border-radius:999px;background:var(--panel);color:var(--mute);text-decoration:none;font:700 14px Pretendard,sans-serif}
+.steps a i{font-style:normal;color:var(--lamp);font-family:"Black Han Sans",sans-serif}
+.sec{margin-top:30px;scroll-margin-top:120px}
+.sec>h2{display:flex;align-items:baseline;gap:10px;font-size:25px}
+.sec>h2 i{font-style:normal;color:var(--brand)}
+.sec>p.lead{margin-top:6px;color:var(--mute);line-height:1.6}
+.rows{margin-top:12px;border-radius:16px;background:var(--panel);overflow:hidden}
+.row{display:flex;gap:12px;padding:14px 16px;border-top:1px solid var(--line);line-height:1.6}
+.row:first-child{border-top:0}
+.row svg{flex:none;width:22px;height:22px;margin-top:2px;stroke:var(--lamp);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.row b{display:block}
+.row span{color:var(--mute);font-size:15px}
+details.sp{margin-top:10px;border-radius:16px;background:var(--panel);overflow:hidden}
+details.sp>summary{list-style:none;cursor:pointer;min-height:56px;display:flex;align-items:center;gap:12px;padding:12px 16px;font:800 17px Pretendard,sans-serif}
+details.sp>summary::-webkit-details-marker{display:none}
+details.sp>summary svg{width:24px;height:24px;stroke:var(--lamp);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+details.sp>summary em{margin-left:auto;font-style:normal;color:var(--dim);font-size:13px;font-weight:600}
+details.sp>summary::after{content:"";width:10px;height:10px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);margin:-4px 4px 0 6px;transition:transform .2s}
+details.sp[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
+.sp .in{padding:0 16px 16px}
+.sp ul{margin:0;padding:0;list-style:none}
+.sp ul li{position:relative;padding:9px 0 9px 18px;border-top:1px solid var(--line);line-height:1.6}
+.sp ul li:first-child{border-top:0}
+.sp ul li::before{content:"";position:absolute;left:2px;top:19px;width:6px;height:6px;border-radius:50%;background:var(--brand)}
+.sp ul li.no::before{background:#FF5A5F;width:8px;height:2px;border-radius:0;top:21px}
+.sp h3{font:800 15px Pretendard,sans-serif;color:var(--lamp);margin:14px 0 4px}
+.sp ol.how{margin:6px 0 0;padding:0;list-style:none;counter-reset:h}
+.sp ol.how li{counter-increment:h;position:relative;padding:8px 0 8px 32px;line-height:1.55}
+.sp ol.how li::before{content:counter(h);position:absolute;left:0;top:8px;width:22px;height:22px;border-radius:6px;background:var(--panel2,#241F63);border:1px solid var(--line);color:var(--ink);font:800 13px/22px Pretendard,sans-serif;text-align:center}
+.sp img{width:100%;height:auto;border-radius:12px;margin-top:10px;display:block;background:var(--night)}
+.ph{margin-top:8px}
+.ph summary{cursor:pointer;color:var(--lamp);font-weight:700;font-size:14.5px;min-height:40px;display:flex;align-items:center}
+.ck{margin-top:12px;border-radius:16px;background:var(--panel);padding:6px 0}
+.ck label{display:flex;gap:12px;align-items:flex-start;padding:12px 16px;line-height:1.55;cursor:pointer;min-height:44px}
+.ck input{flex:none;width:22px;height:22px;margin-top:1px;accent-color:var(--lamp)}
+.ck input:checked+span{color:var(--dim);text-decoration:line-through}
+.prog{margin-top:10px;color:var(--mute);font-size:14px;font-weight:600}
+table.t{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px;background:var(--panel);border-radius:16px;overflow:hidden}
+table.t th,table.t td{padding:11px 12px;text-align:left;vertical-align:top;line-height:1.5;border-top:1px solid var(--line)}
+table.t tr:first-child th,table.t tr:first-child td{border-top:0}
+table.t thead th{color:var(--mute);font-size:13px;font-weight:700;background:rgba(255,255,255,.03)}
+table.t td.n{white-space:nowrap;font-weight:800;text-align:right}
+table.t td.bad{color:#FF8A8E;font-weight:700}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+.flow div{background:var(--panel);border-radius:12px;padding:10px 8px;text-align:center;font-size:13.5px;line-height:1.4;font-weight:600;color:var(--mute)}
+.flow div b{display:block;color:var(--lamp);font:400 18px "Black Han Sans",sans-serif;margin-bottom:2px}
+.note{margin-top:10px;border-radius:14px;padding:13px 15px;line-height:1.6;background:var(--panel);font-size:15px}
+.note.r{background:rgba(255,90,95,.14)}.note.b{background:rgba(143,163,255,.14)}.note.p{background:rgba(255,46,110,.12)}.note.y{background:rgba(255,181,71,.14)}
+.note a{color:var(--lamp);font-weight:700}
+.perk{display:grid;gap:8px;margin-top:12px}
+.perk div{background:var(--panel);border-radius:14px;padding:14px 16px;line-height:1.55}
+.perk b{color:var(--ink)}
+.perk span{display:block;color:var(--mute);font-size:14.5px;margin-top:2px}
+.sig{margin-top:30px;color:var(--mute);font-size:14.5px;line-height:1.75;border-top:1px solid var(--line);padding-top:16px}
+.btn:focus-visible,.tabs a:focus-visible,.steps a:focus-visible,summary:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){details.sp>summary::after{transition:none}}
+.pk{list-style:none;margin:10px 0;padding:0;display:grid;gap:8px}.pk li{background:var(--panel2,#241F63);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.5}.pk a{color:var(--lamp,#FFB547);font-weight:700}.pk em{font-style:normal;color:var(--mute,#B3AFDF)}.pk small{color:var(--mute,#B3AFDF)}
+</style>
+</head><body>
+<header class="top"><div class="wrap"><a class="logo" href="/"><img src="/assets/brand/logo/playn_logo.svg" alt="Play N" style="height:1.15em;width:auto;display:block"></a></div></header>
+<main class="wrap"><div class="gw" id="g">
+  <h1 class="disp">Guest Guide</h1>
+  <p class="note">Choose your branch.</p>
+  <div class="tabs" id="tabs"></div>
+</div></main>
+<script>
+const HOST="+82-10-8339-5818",NM="https://map.naver.com/p/entry/place/";
+const B={
+ hongdae:{name:"Hongdae Rooftop",place:"1550596186",addr:"4F, 158-19 Donggyo-dong, Mapo-gu, Seoul (Mongdal Building)",addr2:"Enter through the glass door on the left of the Mongdal entrance and go up to the 4th floor.",walk:"30 seconds on foot from Hongik Univ. Station Exit 1 (Line 2 / AREX)",
+  park:[["Gyeongnam 1 public lot","37060270","4 min walk","₩250 per 5 min (₩3,000/hr), Mon–Sat 11:00–21:00. Free on Sundays and holidays"],["Saemulgyeol public lot","36010860","5 min walk","₩500 per 5 min (₩6,000/hr), daily 11:00–22:00"],["Hongdae Wise Park","1200804429","5 min walk","24-hour pass ₩20,000 / night pass ₩12,000 via the Modu Parking app"]],
+  beam:false,light:"Turn off the rooftop lights"},
+ yeonnam:{name:"Yeonnam Rooftop",place:"1212816279",addr:"3F, 147-6 Donggyo-dong, Mapo-gu, Seoul (Kkokkosuni Building)",addr2:"Take the stairs next to Kkokkosuni up to the 3rd floor.",walk:"30 seconds on foot from Hongik Univ. Station Exit 3 (Line 2 / AREX)",
+  park:[["Hongdae Wise Park","1200804429","4 min walk","24-hour pass ₩20,000 / night pass ₩12,000 via the Modu Parking app"],["Saemulgyeol public lot","36010860","5 min walk","₩500 per 5 min (₩6,000/hr), daily 11:00–22:00"],["Yeonnam 3 public lot","1412725698","9 min walk","₩250 per 5 min (₩3,000/hr), 11:00–22:00"]],
+  beam:true,light:"Unplug the rooftop light plug"},
+ yeontral:{name:"Yeontral Park",place:"2088720565",addr:"5F, 260-28 Yeonnam-dong, Mapo-gu, Seoul (Gyerim Building)",addr2:"The building with Yukimochi on the 1st floor. Go to the top floor (5F). The toilet with a seat is on the 2nd floor (Play N only); the code is on the check-in page.",walk:"5 minutes on foot from Hongik Univ. Station Exit 3 (Line 2 / AREX), right by Yeontral Park",
+  park:[["Yeonnam 3 public lot","1412725698","3 min walk","₩250 per 5 min (₩3,000/hr), 11:00–22:00"],["Yeonnam 4 public lot","1870324421","5 min walk","₩250 per 5 min (₩3,000/hr), 11:00–22:00"],["Hongdae Wise Park","1200804429","8 min walk","24-hour pass ₩20,000 / night pass ₩12,000 via the Modu Parking app"]],
+  beam:true,light:"Turn off the rooftop lights"}
+};
+const Q=new URLSearchParams(location.search),key=Q.get("b");let tok=Q.get("k");
+if(!tok){try{tok=localStorage.getItem("pn_in_k")||""}catch(e){}}
+const li=a=>a.map(x=>"<li>"+x+"</li>").join("");
+const tabs=cur=>Object.entries(B).map(([k,v])=>'<a href="?b='+k+(tok?"&k="+encodeURIComponent(tok):"")+'"'+(k===cur?' aria-current="page"':'')+'>'+v.name+'</a>').join("");
+document.getElementById("tabs").innerHTML=tabs(key);
+const g=B[key];
+if(g){
+ document.title=g.name+" Guest Guide | Play N";
+ const inUrl=tok?"/in/?k="+encodeURIComponent(tok):null;
+ document.getElementById("g").innerHTML=`
+ <h1 class="disp">Play N ${g.name}</h1>
+ <p class="addr">${g.addr}<br>${g.addr2}</p>
+ <div class="tabs">${tabs(key)}</div>
+ <p class="note"><a href="/guide/?b=${key}${tok?"&k="+encodeURIComponent(tok):""}" lang="ko">한국어 안내 보기</a></p>
+ <div class="facts">
+  <div class="fact"><small>Day</small><b>11:00–17:30</b></div>
+  <div class="fact"><small>Night</small><b>19:00–09:30</b></div>
+  <div class="fact"><small>Full day</small><b>12:00–10:00</b></div>
+  <div class="fact"><small>Deposit</small><b>₩200,000</b></div>
+  <div class="fact wide"><small>Host (text or call, best before 10 pm · booking questions 24/7)</small><b><a href="tel:+821083395818" style="color:var(--lamp);display:inline-flex;align-items:center;min-height:44px">${HOST}</a></b></div>
+ </div>
+ <section class="must"><h2 class="disp">Before you arrive</h2><ol>
+  <li><b>Self check-in (1 minute)</b><span>Fill in the number of guests, depositor name and refund account. After you upload the deposit transfer screenshot, the door code, PC password and Wi-Fi appear.</span><br>${inUrl?`<a class="btn lamp" href="${inUrl}">Open check-in page</a>`:`<a class="btn lamp" href="sms:+821083395818">Text the host for your check-in link</a>`}</li>
+  <li><b>Please leave on time</b><span>Our cleaning staff wait outside. Staying past check-out costs ₩10,000 per 30 minutes.</span></li>
+  <li><b>Share this guide with everyone in your group</b></li>
+ </ol></section>
+ <section class="sec"><h2 class="disp"><i>1</i>Getting here</h2>
+  <p class="lead">${g.walk}.</p>
+  <p><a class="btn lamp" href="${NM}${g.place}">Open in Naver Map</a></p>
+  <h3>Parking</h3>
+  <p class="lead">No parking at the building. Public lots are free from 10 pm to 11 am and on public holidays.</p>
+  <ul class="pk">${g.park.map(p=>`<li><a href="${NM}${p[1]}">${p[0]}</a> <em>${p[2]}</em><br>${p[3]}</li>`).join("")}</ul>
+  <p class="note">For a full-day booking, the Wise Park 24-hour pass (₩20,000) is usually cheapest. Buy it in the <a href="https://www.moduparking.com">Modu Parking app</a> before you enter.</p>
+ </section>
+ <section class="sec"><h2 class="disp"><i>2</i>Using the space</h2>
+  <h3>Gaming room</h3><ul>${li(["5 gaming PCs with dual monitors. Log in with your own game accounts and log out before you leave","You can move the gear around. Put it back where it was when you leave","If you switched to one screen, press <b>Windows + P → Extend</b> before leaving","No other people's accounts or cheat programs"])}</ul>
+  <h3>TV room</h3><ul>${li(["Karaoke: search YouTube for “song title + 노래방 (karaoke)”. Just turn the mic on","Consoles (PlayStation / Switch) are ready to play"].concat(g.beam?["There is also a beam projector"]:[]))}</ul>
+  <h3>Rooftop &amp; BBQ</h3><ul>${li(["BBQ is ₩10,000 per person. Ask the host by text, same day is fine","Grill and firewood are ready. Put the fire out and send us a photo when you are done","If it rains, BBQ cancellation is free (button on your check-in page)","Smoking only on the terrace. No smoking or vaping indoors (full deposit kept)"])}</ul>
+  <h3>Trash</h3><ul>${li(["Separate general trash, food waste and recyclables","The basic trash bag fee (₩4,000) is taken from the deposit. Extra bags are ₩2,000 each"])}</ul>
+ </section>
+ <section class="sec"><h2 class="disp"><i>3</i>Check-out</h2><ul>${li(["Wash the dishes","Sort the trash and put gear and furniture back","Turn off the AC, TV and PCs",g.light,"Tick the items you used on the check-in page (settlement tab)"])}</ul>
+  <p class="note">Want more time? You can add hours before or after your booking at ₩20,000 per hour. It depends on the bookings around yours, so text the host early.</p>
+ </section>
+ <section class="sec"><h2 class="disp"><i>4</i>Prices &amp; deposit</h2>
+  <table class="t"><tbody>
+   <tr><td>Disposable cups, plates, cutlery</td><td class="n">₩1,000 / person</td></tr>
+   <tr><td>Towel</td><td class="n">₩5,000 each</td></tr>
+   <tr><td>Snacks, water, ramen, rice</td><td class="n">₩2,000</td></tr>
+   <tr><td>1.5 L soft drink</td><td class="n">₩3,000</td></tr>
+   <tr><td>BBQ</td><td class="n">₩10,000 / person</td></tr>
+   <tr><td>Extra guest (from the 6th person)</td><td class="n">₩20,000 / person</td></tr>
+  </tbody></table>
+  <p class="note">The ₩200,000 deposit is returned within 1–2 days after check-out, minus the items you used.</p>
+  <table class="t"><tbody>
+   <tr><td>Late check-out</td><td class="bad">₩10,000 per 30 min</td></tr>
+   <tr><td>Extra guests not reported</td><td class="bad">Double the fee</td></tr>
+   <tr><td>Smoking or vaping indoors</td><td class="bad">Full deposit kept, leave immediately</td></tr>
+   <tr><td>Covering or unplugging CCTV</td><td class="bad">Full deposit kept</td></tr>
+   <tr><td>Underage drinking</td><td class="bad">Deposit kept, leave immediately</td></tr>
+   <tr><td>Damage or stains</td><td>Reasonable charge (purchase price if hidden)</td></tr>
+  </tbody></table>
+ </section>
+ <section class="sec"><h2 class="disp"><i>5</i>Help</h2><ul>${li(["Monitor blank: move the mouse, check the monitor power and input (DP/HDMI)","Only one monitor works: Windows + P → Extend","No sound in the headset: check its power, then right-click the speaker icon and pick the headset as output","Door lock alarm: close the door firmly and press the lock button again",`Anything else: text or call <a href="tel:+821083395818" style="color:var(--lamp)">${HOST}</a>`])}</ul>
+  <p class="note r"><b>Fire, smoke, gas smell or water leak:</b> leave the building, call 119, then call the host.</p>
+ </section>
+ <p style="margin-top:20px"><a class="btn lamp" href="${inUrl||"/"}" style="width:100%">${inUrl?"Back to check-in":"Book Play N"}</a></p>`;
+}
+</script>
+</body></html>
