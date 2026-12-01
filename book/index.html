@@ -152,7 +152,7 @@ function drawBr(){$("brSeg").innerHTML=BR.map(b=>`<button type="button" data-v="
 function drawDays(){let h="";for(let i=0;i<14;i++){const d=addD(today,i),dt=new Date(d+"T00:00:00Z"),w=dt.getUTCDay();
   h+=`<button type="button" class="${w===0||w===6?"we":""}" data-v="${d}" aria-pressed="${d===S.date}" aria-label="${P.label(d)}"><small>${i===0?"오늘":i===1?"내일":"일월화수목금토"[w]}</small><b>${dt.getUTCDate()}</b><small>${dt.getUTCMonth()+1}월</small></button>`}
   $("days").innerHTML=h;$("days").querySelectorAll("button").forEach(x=>x.onclick=()=>{S.date=x.dataset.v;$("dOther").value="";S.quote=null;drawDays();loadSlots()});
-  const on=$("days").querySelector('[aria-pressed="true"]');if(on)on.scrollIntoView({block:"nearest",inline:"center"})}
+  const on=$("days").querySelector('[aria-pressed="true"]');if(on)on.scrollIntoView({block:"nearest",inline:"center"});else if(S.date)$("dOther").value=S.date}
 $("dOther").min=today;$("dOther").max=addD(today,90);
 $("dOther").onchange=()=>{const v=$("dOther").value;if(!v)return;S.date=v;S.quote=null;drawDays();loadSlots()};
 /* 시간·요금 */
