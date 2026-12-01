@@ -1,0 +1,28 @@
+# 움직이는 카드뉴스·릴스 빌더 (2026-12-02 사장님 승인 스타일)
+
+등불색 판(#FFB547) + 남색(#16133F) 굵은 테두리 카드 + 흰 형광펜 강조. 제목 Black Han Sans, 본문 Pretendard.
+HTML·CSS 애니메이션을 프레임 단위로 찍어 영상으로 만든다. 게임 화면은 공식 Steam 트레일러 실제 영상만 쓴다.
+
+## 실행
+```
+python3 tools/motion-card/build.py tools/motion-card/specs/calendar12.json /tmp/work            # 화면만
+python3 tools/motion-card/build.py <spec> /tmp/work --voice <mNN.wav 폴더> --music <음악 파일>   # 사장님 목소리 + 음악
+```
+- 결과: `/tmp/work/out/` 에 `card_01.mp4 …`(카드뉴스 장별 6초), `card_preview.mp4`, `reel.mp4`
+- 필요한 것: node `playwright`, `/usr/bin/google-chrome`, ffmpeg. 글꼴은 처음 실행할 때 npm에서 받는다
+- 0.5초 이상 멈춘 화면이 있으면 종료 코드 2로 끝난다. 그 장면의 `ss`(트레일러 시작 초)를 옮겨 다시 만든다
+
+## spec
+- `type: "calendar"`: 한 달 묶음. 카드뉴스(4:5, 장당 6초) + 릴스(9:16)를 같이 만든다. `games[]`에 appid·movie·ss·날짜·칩·한 줄 설명
+- `type: "intro"`: 게임 하나 소개 릴스(9:16). 게임 화면이 위 60%를 채우고 아래 판에 두 줄 문구. `scenes[]`에 ss·a·b
+- 문구 안의 `^이렇게^` 감싼 부분에 형광펜이 그어진다. 한 장면에 한 군데만
+- `subcrop: true`: 트레일러 아래쪽에 자막이 박혀 있을 때 아래 16%를 자른다
+- `--voice` 를 주면 장면 길이가 `mNN.wav` 길이 + 0.35초로 정해진다(대본 줄 수 = 장면 수)
+
+## 화면 규칙 (레퍼런스 실측에서 온 것)
+- 글은 장면이 시작될 때 이미 떠 있다. 움직이는 건 그림과 형광펜뿐이다
+- 강조색은 한 가지, 형광펜은 장면당 한 번
+- 날짜 배지·STAGE 진행 칸·계정명은 모든 장에서 같은 자리
+- 릴스 글자는 y 150~1640 안, 왼쪽 108px 여백
+- 카드뉴스는 인스타·스토리에만 올라간다. 같은 내용의 릴스를 함께 만들어 쇼츠·스레드·페이스북으로 보낸다
+- 카드뉴스에는 목소리를 넣지 않는다. 목소리는 릴스에만 넣는다

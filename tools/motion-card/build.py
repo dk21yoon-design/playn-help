@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Play N 움직이는 카드뉴스·릴스 빌더 (2026-12-02 승인 스타일: 등불색 판 + 형광펜)
+사용: python3 tools/motion-card/build.py specs/calendar12.json <작업폴더> [--voice <mNN.wav 폴더>] [--music <파일>]
+결과: <작업폴더>/out/ 에 카드뉴스 장별 mp4, 릴스 mp4. 멈춘 화면(0.5초 이상)이 있으면 실패로 끝난다."""
+import json,os,sys,subprocess,shutil,urllib.request,glob,wave
+HERE=os.path.dirname(os.path.abspath(__file__))
+def run(c,**k): return subprocess.run(c,check=True,**k)
+def hl(t,d=None):
+    out='';on=False
+    for part in t.split('^'):
+        out+=(f'<span class="hl"'+(f' style="--d:{d}s"' if d else '')+f'>{part}</span>') if on else part
+        on=not on
+    return out
+def stage(i,n): return f'<div class="stage">STAGE {i:02d}<div>'+''.join('<i class="on"></i>' if k<i else '<i></i>' for k in range(n))+'</div></div>'
+def fonts(W):
+    if os.path.exists(f'{W}/pv.woff2'): return
+    run(['npm','pack','--silent','pretendard','@fontsource/black-han-sans'],cwd=W,stdout=subprocess.DEVNULL)
+    for f in glob.glob(f'{W}/*.tgz'): run(['tar','xzf',f,'--one-top-level'],cwd=W)
+    def find(pat): return glob.glob(f'{W}/**/{pat}',recursive=True)[0]
+    shutil.copy(find('PretendardVariable.woff2'),f'{W}/pv.woff2');shutil.copy(find('black-han-sans-korean-400-normal.woff2'),f'{W}/bhs-k.woff2');shutil.copy(find('black-han-sans-latin-400-normal.woff2'),f'{W}/bhs-l.woff2')
+def trailer(W,appid,movie=0):
+    f=f'{W}/t{appid}_{movie}.mp4'
+    if not os.path.exists(f):
+        d=json.load(urllib.request.urlopen(urllib.request.Request(f'https://store.steampowered.com/api/appdetails?appids={appid}&l=koreana&cc=KR',headers={'User-Agent':'Mozilla/5.0'}),timeout=30))[str(appid)]['data']
+        run(['ffmpeg','-y','-loglevel','error','-t','150','-i',d['movies'][movie]['hls_h264'],'-map','0:v:0','-vf','scale=-2:720','-c:v','libx264','-crf','20','-preset','veryfast','-an',f])
+    return f
+def seg(W,name,src,ss,dur,vf,subcrop=False):
+    d=f'{W}/{name}';shutil.rmtree(d,ignore_errors=True);os.makedirs(d)
+    run(['ffmpeg','-y','-loglevel','error','-ss',str(ss),'-t',str(dur),'-i',src,'-vf','fps=30,'+('crop=iw:ih*0.84:0:0,' if subcrop else '')+vf,'-q:v','3',f'{d}/%04d.jpg'])
+V_CAR='scale=960:540:force_original_aspect_ratio=increase,crop=960:540';V_REEL='scale=-2:900,crop=984:900';V_BLEED='scale=-2:1180,crop=1080:1180'
+def page(W,name,body,cls):
+    css=open(f'{HERE}/style.css').read()
+    open(f'{W}/{name}','w').write(f'<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>{css}</style></head><body class="{cls}">{body}</body></html>')
+def render(W,html,out,w,h):
+    env=dict(os.environ,NODE_PATH=subprocess.run(['npm','root','-g'],capture_output=True,text=True).stdout.strip())
+    shutil.rmtree(f'{W}/{out}',ignore_errors=True);run(['node',f'{HERE}/render.js',html,out,str(w),str(h)],cwd=W,env=env)
+def enc(W,frames,out,start=None,n=None,audio=None):
+    c=['ffmpeg','-y','-loglevel','error','-framerate','30']+(['-start_number',str(start)] if start is not None else [])+['-i',f'{W}/{frames}/%05d.jpg']
+    if audio: c+=['-i',audio]
+    if n: c+=['-frames:v',str(n)]
+    c+=['-c:v','libx264','-pix_fmt','yuv420p','-crf','17','-movflags','+faststart']+(['-c:a','aac','-b:a','160k','-shortest'] if audio else [])+[out];run(c)
+def freeze(f):
+    r=subprocess.run(['ffmpeg','-hide_banner','-i',f,'-vf','freezedetect=n=0.003:d=0.5','-an','-f','null','-'],capture_output=True,text=True).stderr
+    return [l.split('freeze_start: ')[1] for l in r.splitlines() if 'freeze_start' in l]
+def wavlen(f):
+    w=wave.open(f);return w.getnframes()/w.getframerate()
+def voice_durs(vdir,n,gap=.35,tail=.5):
+    fs=[f'{vdir}/m{i+1:02d}.wav' for i in range(n)]
+    return fs,[round(wavlen(f)+gap+(tail if i==n-1 else 0),2) for i,f in enumerate(fs)]
+def mix(W,fs,durs,music,out):
+    """work_standard 1번: 나레이션 70Hz HP·3kHz +3dB·컴프 3:1, loudnorm -14 / 음악은 나레이션 구간 0.12배"""
+    total=sum(durs);ins=[];fc=[];t=0
+    for i,f in enumerate(fs):
+        ins+=['-i',f];fc.append(f'[{i}:a]highpass=f=70,equalizer=f=3000:t=q:w=1:g=3,acompressor=ratio=3,adelay={int((t+.12)*1000)}:all=1[v{i}]');t+=durs[i]
+    fc.append(''.join(f'[v{i}]' for i in range(len(fs)))+f'amix=inputs={len(fs)}:normalize=0,apad=whole_dur={total},loudnorm=I=-14:TP=-2[vo]')
+    if music:
+        ins+=['-stream_loop','-1','-i',music];m=len(fs)
+        fc.append(f'[vo]asplit[vo1][vo2];[{m}:a]atrim=0:{total},volume=0.5,afade=t=out:st={total-.8}:d=.8[mu];[mu][vo1]sidechaincompress=threshold=0.02:ratio=12:attack=20:release=250[md];[md][vo2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]')
+    else: fc.append('[vo]anull[a]')
+    run(['ffmpeg','-y','-loglevel','error']+ins+['-filter_complex',';'.join(fc),'-map','[a]','-t',str(total),'-ar','44100',out])
+def main():
+    spec=json.load(open(sys.argv[1]));W=os.path.abspath(sys.argv[2]);os.makedirs(f'{W}/out',exist_ok=True)
+    vdir=sys.argv[sys.argv.index('--voice')+1] if '--voice' in sys.argv else None
+    music=sys.argv[sys.argv.index('--music')+1] if '--music' in sys.argv else None
+    fonts(W);O=f'{W}/out';src=spec.get('source','영상: 공식 Steam 트레일러');bad=[]
+    if spec['type']=='calendar':
+        G=spec['games'];n=len(G)+2
+        for g in G:
+            t=trailer(W,g['appid'],g.get('movie',0));seg(W,'c_'+g['k'],t,g['ss'],6,V_CAR,g.get('subcrop'));seg(W,'r_'+g['k'],t,g.get('ss_reel',g['ss']),9,V_REEL,g.get('subcrop'))
+        FT=f'<div class="ft">Play N<small>{src} · {spec["checked"]}</small></div>'
+        def fan(pos): return ''.join(f'<div class="vid fan" style="left:{x}px;top:{y}px;--r:{r}deg;animation-delay:{.05+i*.16}s"><img data-seg="c_{g["k"]}"></div>' for i,(g,(x,y,r)) in enumerate(zip(G,pos)))
+        def rows(t0): return '<div class="rows">'+''.join(f'<div class="row" style="animation-delay:{t0+i*.22}s,{t0+1.4+i*.7}s"><em>{g["short"]}</em><b>{g["n"]}</b><small>{g["pl"]}</small></div>' for i,g in enumerate(G))+'</div>'
+        S=[f'<section class="s" data-dur="6">{stage(1,n)}<h1 class="cov">{spec["title"][0]}<br>{hl(spec["title"][1],1.6)}</h1>{fan([(40,450,-6),(590,430,5),(290,610,-2),(70,800,4),(600,810,-5)])}<div class="sub" style="top:1090px">{spec["cover_sub"]}</div>{FT}</section>']
+        for i,g in enumerate(G):
+            sm=' sm' if len(g['n'])>12 else '';chips=''.join(f'<b class="{"k" if j==0 else ""}" style="animation-delay:{1.0+j*.15}s">{c}</b>' for j,c in enumerate(g['chips']))
+            S.append(f'<section class="s" data-dur="6">{stage(i+2,n)}<div class="dt">{g["d"]} <small>{g["w"]}</small></div><h1 class="nm{sm}">{hl("^"+g["n"]+"^",1.3)}</h1><div class="vid main"><img data-seg="c_{g["k"]}"></div><div class="chips">{chips}</div><div class="sub">{g["sub"]}</div><div class="body">{g["body"]}</div>{FT}</section>')
+        S.append(f'<section class="s" data-dur="6">{stage(n,n)}<h1 class="cov">{spec["end_title"][0]}<br>{hl(spec["end_title"][1],2.0)}</h1>{rows(.05)}<div class="pills"><b style="animation-delay:2.2s">저장해 두기</b><b style="animation-delay:2.4s">같이 할 친구에게 보내기</b></div>{FT}</section>')
+        page(W,'car.html',''.join(S),'car');render(W,'car.html','fcar',1080,1350)
+        for i in range(n): enc(W,'fcar',f'{O}/card_{i+1:02d}.mp4',i*180,180)
+        enc(W,'fcar',f'{O}/card_preview.mp4');bad+=[('card',x) for x in freeze(f'{O}/card_preview.mp4')]
+        fs,D=voice_durs(vdir,n) if vdir else (None,spec.get('durs',[4.4]+[4.8]*len(G)+[3.8]))
+        R=[f'<section class="s" data-dur="{D[0]}">{stage(1,n)}<h1 class="cov">{spec["title"][0]}<br>{hl(spec["reel_title2"],1.2)}</h1>{fan([(60,500,-5),(510,540,4),(100,770,3),(500,840,-4),(280,1050,2)])}<div class="capt"><p>{hl(spec["hook_cap"],2.2)}</p></div><div class="ft">Play N</div></section>']
+        for i,g in enumerate(G):
+            sm=' sm' if len(g['n'])>12 else ''
+            R.append(f'<section class="s" data-dur="{D[i+1]}">{stage(i+2,n)}<div class="dt">{g["d"]} <small>{g["w"]}</small></div><h1 class="nm{sm}">{g["n"]}</h1><div class="vid main"><img data-seg="r_{g["k"]}"></div><div class="capt"><p>{hl(g["cap"],g.get("hl_at",1.5))}</p></div><div class="ft">Play N · {src}</div></section>')
+        R.append(f'<section class="s" data-dur="{D[-1]}">{stage(n,n)}<h1 class="cov">{spec["end_title"][0]}<br>{spec["end_title"][1].replace("^","")}</h1>{rows(.2)}<div class="capt"><p>{hl(spec["cta_cap"],1.4)}</p></div><div class="ft">Play N</div></section>')
+        page(W,'reel.html',''.join(R),'reel');render(W,'reel.html','freel',1080,1920)
+    else:
+        sc=spec['scenes'];n=len(sc);t=trailer(W,spec['appid'],spec.get('movie',0))
+        for i,s in enumerate(sc): seg(W,f'i_{i}',t,s['ss'],9,V_BLEED,spec.get('subcrop'))
+        fs,D=voice_durs(vdir,n) if vdir else (None,spec.get('durs',[3.4]*n))
+        N=[]
+        for i,s in enumerate(sc):
+            chips=''.join(f'<b style="animation-delay:.6s">{c}</b>' for c in s.get('chips',[]))
+            N.append(f'<section class="s" data-dur="{D[i]}"><div class="bleed"><img data-seg="i_{i}"></div><div class="kick">{spec["kick"]}</div>{stage(i+1,n)}<div class="panel"><h2>{hl(s["a"],.55)}<br>{hl(s["b"],.75)}</h2><div class="chips">{chips}</div><div class="ft">Play N · {src}</div></div></section>')
+        page(W,'reel.html',''.join(N),'intro');render(W,'reel.html','freel',1080,1920)
+    audio=None
+    if vdir: audio=f'{W}/mix.wav';mix(W,fs,D,music,audio)
+    enc(W,'freel',f'{O}/reel.mp4',audio=audio);bad+=[('reel',x) for x in freeze(f'{O}/reel.mp4')]
+    print(json.dumps({'out':O,'durs':D,'voice':bool(vdir),'freeze':bad},ensure_ascii=False))
+    if bad: sys.exit(2)
+main()
