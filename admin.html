@@ -57,7 +57,7 @@ table.tb{width:100%;border-collapse:collapse;font-size:13.5px}.tb th{text-align:
 .wrap2{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:700px){.wrap2{grid-template-columns:1fr}}
 html.embed body{max-width:none;padding:12px 14px 24px}html.embed body>h1,html.embed #sum{display:none}html.embed.one #tabs{display:none}
 </style>
-<script>(function(){const q=new URLSearchParams(location.search);if(q.get("embed")){document.documentElement.classList.add("embed");if(q.get("tab"))document.documentElement.classList.add("one")}})()</script>
+<script>(function(){const q=new URLSearchParams(location.search);if(!q.get("embed")&&!q.get("stay")){const M={board:"aboard",settle:"settle",req:"req",stats:"stats",crew:"crew",event:"event",content:"content"};location.replace("/hq/#"+(M[q.get("tab")||(location.hash||"").slice(1)]||"req"));return}if(q.get("embed")){document.documentElement.classList.add("embed");if(q.get("tab"))document.documentElement.classList.add("one")}})()</script>
 </head>
 <body>
 <h1>N CREW 관리</h1>

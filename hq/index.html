@@ -605,9 +605,12 @@ function logoHTML(B,cls="blogo"){return B.logo?`<img class="${cls}" src="${B.log
 /* ── 렌더 ── */
 function renderCats(){const c=$("#cats");c.innerHTML="";
   const all=issuesOf("all");
-  const TI={ai:"M12 3l2.2 5.3L20 9l-4.5 3.8L17 19l-5-3-5 3 1.5-6.2L4 9l5.8-.7z",rev:"M4 20V10M10 20V4M16 20v-7M22 20H2",cpay:"M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h3",cal:"M7 3v3M17 3v3M4 8h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1zM8 12h3v3H8z",clean:"M4 20h16M7 20l2-9h6l2 9M10 11V4h4v7",settle:"M4 7h16v10H4zM4 11h16M8 15h3",req:"M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",cmgr:"M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5",admin:"M4 6h16M4 12h16M4 18h16",auto:"M12 8a4 4 0 100 8 4 4 0 000-8zm8.9 5.3l1.6 1.2-2 3.5-1.9-.7a8 8 0 01-2.2 1.3L16 20.5h-4l-.4-1.9a8 8 0 01-2.2-1.3l-1.9.7-2-3.5 1.6-1.2a8 8 0 010-2.6L5.5 9.5l2-3.5 1.9.7a8 8 0 012.2-1.3L12 3.5h4l.4 1.9a8 8 0 012.2 1.3l1.9-.7 2 3.5-1.6 1.2a8 8 0 010 2.6z",maker:"M8 5v14l11-7z",music:"M9 18V6l11-2v12M9 18a3 3 0 11-3-3 3 3 0 013 3zm11-2a3 3 0 11-3-3 3 3 0 013 3z",skills:"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z",refs:"M12 3a9 9 0 100 18 9 9 0 000-18zm0 4a5 5 0 100 10 5 5 0 000-10zm0 3a2 2 0 100 4 2 2 0 000-4z"};
+  const TI={wk:"M4 20V12M9 20V6M14 20v-9M19 20V9M2 20h20",aboard:"M4 5h16v14H4zM4 10h16M10 5v14",stats:"M3 17l5-5 4 3 7-8M21 7v5h-5",crew:"M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5",event:"M7 4h10v5a5 5 0 01-10 0zM12 14v4M8 20h8",content:"M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",ai:"M12 3l2.2 5.3L20 9l-4.5 3.8L17 19l-5-3-5 3 1.5-6.2L4 9l5.8-.7z",rev:"M4 20V10M10 20V4M16 20v-7M22 20H2",cpay:"M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h3",cal:"M7 3v3M17 3v3M4 8h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1zM8 12h3v3H8z",clean:"M4 20h16M7 20l2-9h6l2 9M10 11V4h4v7",settle:"M4 7h16v10H4zM4 11h16M8 15h3",req:"M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",cmgr:"M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5",admin:"M4 6h16M4 12h16M4 18h16",auto:"M12 8a4 4 0 100 8 4 4 0 000-8zm8.9 5.3l1.6 1.2-2 3.5-1.9-.7a8 8 0 01-2.2 1.3L16 20.5h-4l-.4-1.9a8 8 0 01-2.2-1.3l-1.9.7-2-3.5 1.6-1.2a8 8 0 010-2.6L5.5 9.5l2-3.5 1.9.7a8 8 0 012.2-1.3L12 3.5h4l.4 1.9a8 8 0 012.2 1.3l1.9-.7 2 3.5-1.6 1.2a8 8 0 010 2.6z",maker:"M8 5v14l11-7z",music:"M9 18V6l11-2v12M9 18a3 3 0 11-3-3 3 3 0 013 3zm11-2a3 3 0 11-3-3 3 3 0 013 3z",skills:"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z",refs:"M12 3a9 9 0 100 18 9 9 0 000-18zm0 4a5 5 0 100 10 5 5 0 000-10zm0 3a2 2 0 100 4 2 2 0 000-4z"};
   const tool=(id,name,bg)=>({id,name,svg:TI[id],monoBg:bg});
-  const groups=[["채널",[{id:"all",name:"전체",logo:"img/playn.webp"},...BRANDS]],["도구",[tool("auto","자동화","#241F63"),tool("maker","릴스 생성기","#3A1F00"),tool("music","릴스 음악","#3A0F2A"),tool("skills","스킬 레이더","#3A2A00"),tool("refs","레퍼런스 랩","#123A2C"),tool("ai","AI 구독","#2B2770")]],["운영",[tool("rev","월 매출","#4A1830"),tool("cal","예약·정산 캘린더","#4A1830"),tool("clean","청소 캘린더","#123A2C"),tool("cpay","청소비 정산","#3A2A00"),tool("settle","보증금 정산","#3A2A00"),tool("req","예약 신청","#241F63"),tool("cmgr","청소 매니저","#173247"),tool("admin","관리 더보기","#2B2770")]]];
+  const groups=[["오늘",[{id:"all",name:"전체",logo:"img/playn.webp"},tool("cal","예약·정산 캘린더","#4A1830"),tool("req","예약 신청","#241F63"),tool("aboard","예약 현황 표","#241F63"),tool("clean","청소 캘린더","#123A2C"),tool("cmgr","청소 매니저","#173247")]],
+   ["돈",[tool("rev","월 매출","#4A1830"),tool("wk","주간 매출","#4A1830"),tool("settle","보증금 정산","#3A2A00"),tool("cpay","청소비 정산","#3A2A00"),tool("ai","AI 구독","#2B2770")]],
+   ["콘텐츠",[...BRANDS,tool("maker","릴스 생성기","#3A1F00"),tool("music","릴스 음악","#3A0F2A"),tool("refs","레퍼런스 랩","#123A2C")]],
+   ["관리",[tool("auto","자동화","#241F63"),tool("skills","스킬 레이더","#3A2A00"),tool("stats","방문 분석","#2B2770"),tool("crew","멤버·군인","#2B2770"),tool("event","이벤트·리그","#2B2770"),tool("content","후기·재고","#2B2770")]]];
   groups.forEach(([gl,items],gi)=>{if(gi)c.appendChild(el("span","sep"));const g=el("div","grp");g.setAttribute("role","group");g.setAttribute("aria-label",gl);g.appendChild(el("span","gl",gl));c.appendChild(g);
   items.forEach(B=>{const a=el("a","cat"+(VIEW===B.id?" on":""));a.href="#"+B.id;if(VIEW===B.id)a.setAttribute("aria-current","page");
     const o=B.id==="all"?all:B.id==="auto"?issuesOf("system"):issuesOf(B.id);
@@ -932,7 +935,11 @@ const OPS_LIVE=["cal","clean","cpay"];let REV=null,REVY=null,REVM=null,REVBUSY=f
 const OPS_FRAMES={settle:{t:"보증금 정산",eye:"SETTLE",src:"/admin.html?embed=1&tab=settle",d:"체크인·퇴실 체크가 끝난 예약의 보증금 환급. 금액 조정·송금 완료 처리"},
  req:{t:"예약 신청",eye:"REQUEST",src:"/admin.html?embed=1&tab=req",d:"홈페이지 예약 신청 확정·입금 확인·연장 요청"},
  cmgr:{t:"청소 매니저",eye:"CLEANING",src:"/clean/?embed=1",d:"청소 매니저 화면 그대로. 메모·완료 보고·매니저 문자 등록"},
- admin:{t:"관리 더보기",eye:"ADMIN",src:"/admin.html?embed=1",d:"예약 현황·방문 분석·멤버·이벤트·콘텐츠"}};
+ aboard:{t:"예약 현황 표",eye:"BOARD",src:"/admin.html?embed=1&tab=board",d:"지점별 예약 표·체크인 링크·안내 문자 상태"},
+ stats:{t:"방문 분석",eye:"VISITS",src:"/admin.html?embed=1&tab=stats",d:"홈페이지 방문·유입·예약 버튼 클릭"},
+ crew:{t:"멤버·군인",eye:"N CREW",src:"/admin.html?embed=1&tab=crew",d:"N CREW 멤버·쿠폰·패스 충전·군인 인증"},
+ event:{t:"이벤트·리그",eye:"EVENT",src:"/admin.html?embed=1&tab=event",d:"이벤트 신청·리그 기록"},
+ content:{t:"후기·재고",eye:"CONTENT",src:"/admin.html?embed=1&tab=content",d:"후기 답글·비품 재고"}};
 const BRC={"홍대루프탑점":"#FF2E6E","연남루프탑점":"#3DDC97","연트럴파크점":"#8FA3FF"},BRS2={"홍대루프탑점":"홍대","연남루프탑점":"연남","연트럴파크점":"연트럴"};
 const PKG2={day:["주간",11,"17:30"],night:["야간",19,"다음날 09:30"],full:["통대관",12,"다음날 10:00"]};
 let OPS={board:null,clean:null,at:0,err:""},OPSBUSY=false,CAL={m:null,sel:null,br:""};
@@ -943,7 +950,7 @@ async function loadOps(force){if(OPSBUSY||(!force&&OPS.at&&Date.now()-OPS.at<90e
   const [b,c]=await Promise.all([pj("playn-admin",{action:"board",back:62,fwd:60,key:KEY}),pj("playn-clean",{action:"board",days:31,k:KEY})]);
   OPSBUSY=false;OPS={board:b.ok?b.items:OPS.board,clean:c.ok?c:OPS.clean,at:Date.now(),err:!b.ok?(b.error||"예약을 못 불러왔어요"):!c.ok?(c.error||"청소 일정을 못 불러왔어요"):""};
   if(OPS_LIVE.includes(VIEW))render(true)}
-setInterval(()=>{if(!document.hidden&&OPS_LIVE.includes(VIEW))loadOps()},120e3);
+
 function settleState(r){const s=r.settle;if(r.calendar_only)return["dim","장부 밖"];const t=kToday();
   if(s&&s.status==="paid")return["ok","정산 끝"];if(s&&s.status==="void")return["dim","취소"];
   if(s&&(s.status==="hold"||(s.flags||[]).some(f=>/보류|⛔/.test(f))))return["crit","환급 보류"];
@@ -1116,7 +1123,7 @@ function aiSection(){const s=el("section");s.id="ai";
   ov.innerHTML=`<h3>한눈에 보기 ${hot.length?`<span class="tag warn" style="margin-left:8px">절반 넘은 한도 ${hot.length}개</span>`:`<span class="tag ok" style="margin-left:8px">모든 한도 여유</span>`}</h3>
    <div class="ai-tb"><table><thead><tr><th>구독</th><th>요금제</th><th>다음 결제·종료</th><th>사용량</th></tr></thead><tbody>${items.map(x=>{const d=dd(x.renew),st=ST[x.status]||[x.status||"-","info"];
      return `<tr><td><b>${H(x.name)}</b><br><span class="tag ${st[1]}">${H(st[0])}</span></td><td>${H(x.plan||"")}<br><small>${H(x.price||"")}</small></td><td>${x.renew?`${H(x.renew.slice(5).replace("-","/"))} <em class="${d!=null&&d<=7?"soon":""}">${d===0?"오늘":d>0?"D-"+d:"지남"}</em>`:"-"}</td><td>${(x.meters||[]).filter(m=>m.limit>0).map(bar).join("")||`<small>${H(x.usage||"한도 없음")}</small>`}</td></tr>`}).join("")}</tbody></table></div>
-   <p style="margin:10px 0 0;color:var(--dim);font-size:12.5px">한도를 절반 쓰면 문자로 알리고 80%에서 한 번 더 알려요. Supabase 용량은 매시간, 나머지는 하루 4번 다시 확인해요.</p>`;
+   <p style="margin:10px 0 0;color:var(--dim);font-size:12.5px">한도를 절반 쓰면 문자로 알리고 80%에서 한 번 더 알려요. Supabase 용량은 매시간, 나머지는 하루 2번(11:37·22:37) 다시 확인해요.</p>`;
   s.appendChild(ov);
   const g=el("div","ai-g");
   g.innerHTML=items.map(x=>{const d=dd(x.renew),st=ST[x.status]||[x.status||"-","info"];
@@ -1127,6 +1134,26 @@ function aiSection(){const s=el("section");s.id="ai";
       ${x.url?`<a class="go" href="${H(x.url)}" target="_blank" rel="noopener">관리 화면 열기 →</a>`:""}</article>`}).join("");
   s.appendChild(g);
   s.appendChild(el("p","",`<span style="color:var(--dim);font-size:12.5px">금액은 각 서비스 결제 화면 기준이고, 바뀌면 Claude에게 "AI 구독 다시 확인해줘"라고 하면 다시 모아요.</span>`));
+  return s}
+/* 주간 매출 (2026-12-02): 예약 사이트별 주 단위(월~일, 이용일 기준). 매주 월요일 09시 지난주 요약 문자 */
+function wkSection(){const s=el("section");s.id="wk";const t=kToday();if(!REVY)REVY=+t.slice(0,4);
+  s.appendChild(el("div","sh",`<span class="eye">WEEKLY</span><h2>예약 사이트별 주간 매출</h2><span class="meta">이용일 기준 · 월~일 · 매주 월요일 09시에 지난주 요약 문자</span>`));
+  const man=n=>fmt(Math.round(n/10000))+"만";
+  if(REV&&REV.err){s.appendChild(el("div","loadmsg",`<b>${H(REV.err)}</b>`));return s}
+  if(!REV||REV.year!==+t.slice(0,4)){REVY=+t.slice(0,4);s.appendChild(el("div","loadmsg","<b>매출 장부 불러오는 중…</b>"));loadRev(REVY).then(()=>{if(VIEW==="wk")render()});return s}
+  const CH=[["sc","스페이스클라우드"],["naver","네이버 예약"],["place","플레이스"],["ss","스마트스토어"],["home","홈페이지"],["cash","현금·계좌"],["ext","외부(직접 막음)"]];
+  const mon=d=>{const x=new Date(d+"T00:00:00Z");x.setUTCDate(x.getUTCDate()-((x.getUTCDay()+6)%7));return x.toISOString().slice(0,10)};
+  const add=(d,n)=>{const x=new Date(d+"T00:00:00Z");x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
+  const cur=mon(t),weeks=[];for(let k=-2;k<10;k++)weeks.push(add(cur,-7*k));
+  const W={};for(const r of REV.rows){if(["cancelled","canceled"].includes(r.status))continue;const w=mon(r.use_date);if(!W[w])W[w]={};const k=CH.some(c=>c[0]===r.src)?r.src:"ext";(W[w][k]=W[w][k]||{v:0,n:0,e:0});W[w][k].v+=r.amount;W[w][k].n++;if(r.est)W[w][k].e++}
+  const tot=w=>Object.values(W[w]||{}).reduce((a,c)=>a+c.v,0),cnt=w=>Object.values(W[w]||{}).reduce((a,c)=>a+c.n,0);
+  const used=CH.filter(c=>weeks.some(w=>W[w]&&W[w][c[0]]));
+  const lw=add(cur,-7),pw=add(cur,-14),g=tot(pw)?Math.round((tot(lw)/tot(pw)-1)*100):null;
+  const k=el("div","rv-ch");k.innerHTML=`<div><small>지난주 (${lw.slice(5).replace("-","/")}~)</small><b>${man(tot(lw))}</b><em>${cnt(lw)}건${g!=null?` · 그 전주보다 ${g>=0?"+":""}${g}%`:""}</em></div><div><small>이번 주 (${cur.slice(5).replace("-","/")}~, 잡힌 예약)</small><b>${man(tot(cur))}</b><em>${cnt(cur)}건</em></div>`+used.map(c=>{const x=(W[lw]||{})[c[0]];return `<div><small>지난주 ${c[1]}</small><b>${x?man(x.v):"0"}</b><em>${x?x.n:0}건${x&&x.e?` · 추정 ${x.e}건`:""}</em></div>`}).join("");
+  s.appendChild(k);
+  const tb=el("div","rv-tbl");tb.innerHTML=`<table><thead><tr><th>주 (월요일)</th>${used.map(c=>`<th>${c[1]}</th>`).join("")}<th>합계</th><th>건수</th></tr></thead><tbody>${weeks.map(w=>`<tr${w===cur?' style="background:rgba(255,181,71,.08)"':""}><td>${w.slice(5).replace("-","/")}${w===cur?" (이번 주)":w>cur?" (예정)":""}</td>${used.map(c=>{const x=(W[w]||{})[c[0]];return `<td>${x?fmt(x.v)+(x.e?"*":"")+`<br><small style="color:var(--dim)">${x.n}건</small>`:"-"}</td>`}).join("")}<td><b>${fmt(tot(w))}</b></td><td>${cnt(w)}</td></tr>`).join("")}</tbody></table>`;
+  s.appendChild(tb);
+  s.appendChild(el("p","",`<span style="color:var(--dim);font-size:12.5px">* 표시는 요금표로 추정한 금액이 섞인 칸이에요. 스페이스클라우드는 장부 동기화 금액, 네이버 예약은 자동 수집 금액, 홈페이지는 실제 신청 금액이에요. 플랫폼 수수료를 빼기 전 금액이에요.</span>`));
   return s}
 function revSection(){const s=el("section");s.id="rev";const t=kToday();if(!REVY)REVY=+t.slice(0,4);
   s.innerHTML=`<div class="sh"><span class="eye">REVENUE</span><h2>월 매출</h2><span class="meta">${REV&&REV.synced_at?"스클 장부 "+kst(REV.synced_at)+" 기준 · ":""}지점·패키지별</span></div>`;
@@ -1202,7 +1229,7 @@ function revSection(){const s=el("section");s.id="rev";const t=kToday();if(!REVY
   s.appendChild(el("p","ops-note","스페이스클라우드 예약은 손님 결제 금액(수수료 빼기 전)이고, 네이버·플레이스·현금 같은 외부예약은 스클 캘린더 일정을 지금 요금표(요일 등급)로 계산한 추정치예요. 추가 인원·할인은 빠져 있어요. 취소·환불 건은 뺐어요."));
   return s}
 function frameSection(v){const f=OPS_FRAMES[v],s=el("section");s.id=v;
-  s.innerHTML=`<div class="sh"><span class="eye">${f.eye}</span><h2>${H(f.t)}</h2><span class="meta">${H(f.d)} · <a href="${H(f.src.replace(/[?&]embed=1/,"").replace("?&","?"))}" target="_blank" rel="noopener">새 창으로 열기 ↗</a></span></div>`;
+  s.innerHTML=`<div class="sh"><span class="eye">${f.eye}</span><h2>${H(f.t)}</h2><span class="meta">${H(f.d)} · <a href="${H(f.src.replace("embed=1","stay=1"))}" target="_blank" rel="noopener">새 창으로 열기 ↗</a></span></div>`;
   const w=el("div","ops-frame");const i=document.createElement("iframe");i.dataset.v=v;i.title=f.t;i.src=f.src;i.loading="eager";w.appendChild(i);s.appendChild(w);return s}
 window.addEventListener("message",e=>{if(e.origin!==location.origin||!e.data||!e.data.pnFrameH)return;document.querySelectorAll(".ops-frame iframe").forEach(f=>{if(f.contentWindow===e.source)f.style.height=Math.max(500,e.data.pnFrameH+20)+"px"})});
 /* ── 레퍼런스 랩 (데이터센터): 매일 밤 수집 담당이 채우고, 숫자도 다시 재서 쌓음 ── */
@@ -1263,7 +1290,7 @@ let TODO=null,TODO_AT=0;
 async function loadTodo(force){if(!force&&TODO&&Date.now()-TODO_AT<60e3)return;
   const j=await fetch(FN+"playn-site",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"admin_todo",key:KEY})}).then(r=>r.json()).catch(()=>null);
   if(j&&j.ok){TODO=j;TODO_AT=Date.now();if(VIEW==="all"||VIEW==="playn")render()}}
-setInterval(()=>{if(!document.hidden&&(VIEW==="all"||VIEW==="playn"))loadTodo(true)},60e3);
+
 function todoSection(){const s=el("section");s.id="todo";
   if(!TODO){s.innerHTML=`<div class="sh"><span class="eye">TO DO</span><h2>지금 할 일</h2><span class="meta">불러오는 중</span></div>`;loadTodo();return s}
   const w=TODO.waiting,its=TODO.items;
@@ -1298,6 +1325,7 @@ function render(force){if(!DATA)return;
   else if(VIEW==="cpay"){m.appendChild(cpaySection())}
   else if(VIEW==="rev"){m.appendChild(revSection())}
   else if(VIEW==="ai"){m.appendChild(aiSection())}
+  else if(VIEW==="wk"){m.appendChild(wkSection())}
   else if(OPS_FRAMES[VIEW]){m.appendChild(frameSection(VIEW))}
   countUp(m);requestAnimationFrame(()=>m.querySelectorAll(".track i[data-w]").forEach(i=>i.style.width=i.dataset.w+"%"));
   COUNTED=true;restoreUI(sn);
@@ -1318,12 +1346,18 @@ async function load(){clearTimeout(RETRY);const j=await post({action:"board"});
     RETRY=setTimeout(load,wait*1000);return}
   FAILS=0;st.set("pn_admin",KEY);showApp();DATA=j;try{localStorage.setItem("pn_hq_cache",JSON.stringify(j))}catch(e){try{localStorage.removeItem("pn_hq_cache")}catch(x){}}lastOk=Date.now();$("#liveDot").classList.remove("off");render();tick();loadMB();if(OPS_LIVE.includes(VIEW))loadOps()}
 function tick(){if(!lastOk)return;const s=Math.round((Date.now()-lastOk)/1000);$("#liveTxt").textContent=s<5?"실시간 · 방금 갱신":`실시간 · ${s}초 전 갱신`}
-function route(){const h=location.hash.replace("#","");VIEW=["all","auto","skills","music","maker","refs","rev","ai",...OPS_LIVE,...Object.keys(OPS_FRAMES),...BRANDS.map(b=>b.id)].includes(h)?h:(h==="issues"||h==="publish"||h==="activity"?VIEW:"all");
+function route(){const h=location.hash.replace("#","");VIEW=["all","auto","skills","music","maker","refs","rev","wk","ai",...OPS_LIVE,...Object.keys(OPS_FRAMES),...BRANDS.map(b=>b.id)].includes(h)?h:(h==="issues"||h==="publish"||h==="activity"?VIEW:"all");
   if(["issues","publish","activity"].includes(h))return;if(OPS_LIVE.includes(VIEW))loadOps();render(true);window.scrollTo({top:0,behavior:"smooth"})}
 window.addEventListener("hashchange",route);
 $("#gateForm").addEventListener("submit",e=>{e.preventDefault();KEY=$("#keyIn").value.trim();load()});
 $("#refresh").onclick=()=>{$("#liveTxt").textContent="갱신 중";load()};
-setInterval(()=>{if(!document.hidden)load()},45000);setInterval(tick,1000);
+/* 새로고침 하나로 (2026-12-02): 15초마다 한 번 보고, 화면이 보일 때 지금 보는 화면에 필요한 것만 주기대로 다시 받음 */
+const RFT={board:0,todo:0,ops:0};
+setInterval(()=>{if(document.hidden)return;const n=Date.now();
+  if(n-RFT.board>=45e3){RFT.board=n;load()}
+  if((VIEW==="all"||VIEW==="playn")&&n-RFT.todo>=60e3){RFT.todo=n;loadTodo(true)}
+  if(OPS_LIVE.includes(VIEW)&&n-RFT.ops>=120e3){RFT.ops=n;loadOps()}},15e3);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&Date.now()-RFT.board>=45e3){RFT.board=Date.now();load()}});setInterval(tick,1000);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&Date.now()-lastOk>30000)load()});
 VIEW=(location.hash.replace("#","")||"all");
 // 2026-11-08: 마지막으로 받은 화면을 이 기기에 남겨 두고 열자마자 먼저 보여줌 → 새 숫자는 뒤에서 받아 바꿔 끼움
