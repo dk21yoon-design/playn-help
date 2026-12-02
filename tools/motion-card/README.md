@@ -26,3 +26,11 @@ python3 tools/motion-card/build.py <spec> /tmp/work --voice <mNN.wav 폴더> --m
 - 릴스 글자는 y 150~1640 안, 왼쪽 108px 여백
 - 카드뉴스는 인스타·스토리에만 올라간다. 같은 내용의 릴스를 함께 만들어 쇼츠·스레드·페이스북으로 보낸다
 - 카드뉴스에는 목소리를 넣지 않는다. 목소리는 릴스에만 넣는다
+
+## 재사용 기록
+- spec 에 `"reel_id": "R241"` 을 넣고 `PLAYN_KEY`(또는 `PLAYN_TICKET`)를 환경변수로 주면, 멈춤 검사를 통과한 빌드의 트레일러 구간이 공용 기록(playn_clip_registry)에 남는다. key 는 `steam:<appid>:<movie>`
+- 빌드 전 겹침 검사는 아직 없다. 같은 게임을 다시 쓸 때는 기록을 보고 `ss` 를 겹치지 않게 잡는다
+- 시안·예시는 reel_id 를 넣지 않는다(기록 안 남김)
+
+## 카드뉴스 발행
+장별 mp4 를 올린 뒤 `playn_ig_queue` 에 kind='carousel', image_urls=[mp4 주소…], status='ready_v' 로 넣으면 `playn-vcarousel` 함수가 5분마다 처리한다(tools/edge/playn-vcarousel).

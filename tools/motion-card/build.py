@@ -58,6 +58,13 @@ def mix(W,fs,durs,music,out):
         fc.append(f'[vo]asplit[vo1][vo2];[{m}:a]atrim=0:{total},volume=0.5,afade=t=out:st={total-.8}:d=.8[mu];[mu][vo1]sidechaincompress=threshold=0.02:ratio=12:attack=20:release=250[md];[md][vo2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]')
     else: fc.append('[vo]anull[a]')
     run(['ffmpeg','-y','-loglevel','error']+ins+['-filter_complex',';'.join(fc),'-map','[a]','-t',str(total),'-ar','44100',out])
+def reg_save(rid,rows):
+    """쓴 트레일러 구간을 공용 기록(playn_clip_registry)에 남긴다. 키가 없으면 건너뛴다."""
+    k=os.environ.get('PLAYN_KEY');t=os.environ.get('PLAYN_TICKET')
+    if not rid or not rows or not (k or t): return 'skip'
+    if k: req=urllib.request.Request('https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-publish?mode=clips',data=json.dumps({'reel':rid,'rows':rows}).encode(),headers={'x-playand-key':k,'content-type':'application/json'})
+    else: req=urllib.request.Request('https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-hq',data=json.dumps({'action':'clips_set','reel':rid,'rows':rows,'ticket':t}).encode(),headers={'content-type':'application/json'})
+    return urllib.request.urlopen(req,timeout=30).read().decode()[:80]
 def main():
     spec=json.load(open(sys.argv[1]));W=os.path.abspath(sys.argv[2]);os.makedirs(f'{W}/out',exist_ok=True)
     vdir=sys.argv[sys.argv.index('--voice')+1] if '--voice' in sys.argv else None
@@ -94,9 +101,17 @@ def main():
             chips=''.join(f'<b style="animation-delay:.6s">{c}</b>' for c in s.get('chips',[]))
             N.append(f'<section class="s" data-dur="{D[i]}"><div class="bleed"><img data-seg="i_{i}"></div><div class="kick">{spec["kick"]}</div>{stage(i+1,n)}<div class="panel"><h2>{hl(s["a"],.55)}<br>{hl(s["b"],.75)}</h2><div class="chips">{chips}</div><div class="ft">Play N · {src}</div></div></section>')
         page(W,'reel.html',''.join(N),'intro');render(W,'reel.html','freel',1080,1920)
+    used=[]
+    if spec['type']=='calendar':
+        for i,g in enumerate(G):
+            used.append({'key':f"steam:{g['appid']}:{g.get('movie',0)}",'name':g['n'],'start':g['ss'],'end':g['ss']+6})
+            rs=g.get('ss_reel',g['ss']);used.append({'key':f"steam:{g['appid']}:{g.get('movie',0)}",'name':g['n'],'start':rs,'end':rs+D[i+1]})
+    else:
+        for i,s_ in enumerate(sc): used.append({'key':f"steam:{spec['appid']}:{spec.get('movie',0)}",'name':spec.get('name',str(spec['appid'])),'start':s_['ss'],'end':s_['ss']+D[i]})
     audio=None
     if vdir: audio=f'{W}/mix.wav';mix(W,fs,D,music,audio)
     enc(W,'freel',f'{O}/reel.mp4',audio=audio);bad+=[('reel',x) for x in freeze(f'{O}/reel.mp4')]
-    print(json.dumps({'out':O,'durs':D,'voice':bool(vdir),'freeze':bad},ensure_ascii=False))
+    reg='skip' if bad else reg_save(spec.get('reel_id'),used)
+    print(json.dumps({'out':O,'durs':D,'voice':bool(vdir),'freeze':bad,'clips':reg,'used':used},ensure_ascii=False))
     if bad: sys.exit(2)
 main()
