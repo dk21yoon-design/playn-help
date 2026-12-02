@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>목소리 녹음 고치기 5 · AI 문방구</title>
+<meta name="description" content="휴대폰 녹음의 웅 소리·쉬 잡음·긴 쉼·들쭉날쭉한 크기·배경음을 ffmpeg 한 줄씩으로 고치는 명령 다섯 개와 실제로 돌린 전후 소리 파일을 받을 수 있어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5FA2;--code:#FFD1E4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 영상 소리 고치기 5</p><h1>녹음이 웅웅대면<br><em>명령 다섯 줄</em></h1><p class="lead">댓글로 신청해주셔서 고마워요. 영상 속 녹음은 깨끗한 목소리에 일부러 웅 소리(35·60Hz), 쉬 잡음, 긴 쉼, 들쭉날쭉한 크기를 섞은 예시 파일이에요. 아래 명령을 차례로 돌린 결과를 그대로 올렸어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><p class="lead" style="margin-top:16px">전 <audio controls preload="none" src="before.mp3" style="width:100%;margin-top:6px"></audio></p><p class="lead">후(목소리만) <audio controls preload="none" src="after.mp3" style="width:100%;margin-top:6px"></audio></p><p class="lead">후(배경음 넣고 5번까지) <audio controls preload="none" src="after_bgm.mp3" style="width:100%;margin-top:6px"></audio></p><h2><b>01</b>낮은 웅 소리 자르기</h2><div class="card"><p>에어컨·냉장고·전기 소리처럼 낮게 깔리는 소리예요. 110Hz 아래를 깎으면 목소리는 거의 그대로고 웅 소리만 빠져요. 결과: 80Hz 아래 -28dB → -56dB.</p><div class="copy" data-c>ffmpeg -i in.wav -af "highpass=f=110,highpass=f=110,highpass=f=110" s1.wav<button type="button">복사</button></div></div><h2><b>02</b>쉬 잡음 줄이기</h2><div class="card"><p>결과: 말 없는 구간 -33dB → -48dB. nr 숫자를 너무 키우면 목소리가 물속에서 말하는 것처럼 들려요.</p><div class="copy" data-c>ffmpeg -i s1.wav -af "afftdn=nf=-32:nr=40" s2.wav<button type="button">복사</button></div></div><h2><b>03</b>말 없는 구간 줄이기</h2><div class="card"><p>0.5초 넘게 쉰 곳을 0.35초로 줄여요. 결과: 18.6초 → 13.8초.</p><div class="copy" data-c>ffmpeg -i s2.wav -af "silenceremove=stop_periods=-1:stop_duration=0.5:stop_threshold=-40dB:stop_silence=0.35:detection=rms" s3.wav<button type="button">복사</button></div></div><h2><b>04</b>소리 크기 맞추기</h2><div class="card"><p>작게 말한 문장을 끌어올리고 전체를 -16 LUFS로 맞춰요. 결과: 문장끼리 차이 12dB → 3dB.</p><div class="copy" data-c>ffmpeg -i s3.wav -af "dynaudnorm=f=150:g=15:p=0.9,loudnorm=I=-16:TP=-1.5" -ar 48000 s4.wav<button type="button">복사</button></div></div><h2><b>05</b>말할 때만 배경음 작게</h2><div class="card"><p>목소리가 나올 때만 음악이 내려가요(사이드체인). 결과: 말할 때 음악 -22dB → -40dB.</p><div class="copy" data-c>ffmpeg -i bgm.wav -i s4.wav -filter_complex "[1:a]asplit=2[v][sc];[0:a][sc]sidechaincompress=threshold=0.02:ratio=10:attack=20:release=300[d];[d][v]amix=inputs=2:normalize=0" out.wav<button type="button">복사</button></div></div><h2><b>!</b>쓰기 전에</h2><div class="card"><p>ffmpeg가 없으면 클로드 코드한테 「이 폴더 녹음 파일에 위 다섯 단계를 차례로 적용해서 _fixed.wav로 저장해줘. 원본은 그대로 둬」라고 시키면 설치부터 해줘요. 110Hz, -32, -40dB 같은 숫자는 녹음마다 달라요. 한 단계씩 들어보고 고르세요.</p></div><h2><b>REF</b>참고</h2><div class="card"><p>레퍼런스 랩의 모션 22 데모 패널(번호 패널마다 실제 움직임)을 따라 패널마다 실제 파형·스펙트럼 전후를 넣었어요. 숫자는 파이썬으로 전후 파일을 직접 잰 값이에요.</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['목소리 녹음 고치기 5 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='voicefix5_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>

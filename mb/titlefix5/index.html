@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>제목 다듬기 5 · AI 문방구</title>
+<meta name="description" content="폰트를 바꾸기 전에 한글 제목을 다듬는 다섯 가지(자간·행간·숫자 폰트·조사 크기·줄바꿈) 숫자와 클로드한테 시키는 문장, 전후 HTML 견본을 받을 수 있어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5FA2;--code:#FFD1E4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 폰트 다듬기 5</p><h1>폰트 바꾸기 전에<br><em>이 다섯 개</em></h1><p class="lead">댓글로 신청해주셔서 고마워요. 영상 속 견본은 같은 폰트(Pretendard 900, 112px)로 만든 세일 제목에 아래 값을 하나씩 넣고 단계마다 찍은 화면이에요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><p class="lead" style="margin-top:16px">전후 파일: <a href="title_before.html">title_before.html</a> · <a href="title_after.html">title_after.html</a></p><h2><b>01</b>글자 사이 좁히기</h2><div class="card"><p>letter-spacing 0 → -0.06em. 굵은 한글 제목은 기본 자간이면 글자끼리 떨어져 보여요. 본문은 그대로 두고 제목만 바꿔요.</p><div class="copy" data-c>제목에만 letter-spacing을 -0.04em에서 -0.06em 사이로 줘. 본문 글자는 건드리지 마.<button type="button">복사</button></div></div><h2><b>02</b>줄 사이도 같이</h2><div class="card"><p>line-height 1.6 → 1.08. 본문용 줄 간격을 제목에 그대로 쓰면 줄마다 따로 놀아요.</p><div class="copy" data-c>제목 줄 간격(line-height)을 1.05~1.15로 좁혀줘.<button type="button">복사</button></div></div><h2><b>03</b>숫자·영어만 다른 폰트</h2><div class="card"><p>50%만 Instrument Serif 이탤릭으로 1.2배. 한글 폰트에 딸린 숫자보다 영문 전용 폰트 숫자가 눈에 잘 걸려요. Instrument Serif는 Google Fonts 무료 폰트(OFL)예요.</p><div class="copy" data-c>제목 안 숫자와 영어만 span으로 감싸서 Instrument Serif 이탤릭으로 바꾸고 크기를 1.2배로 해줘.<button type="button">복사</button></div></div><h2><b>04</b>조사는 조금 작게</h2><div class="card"><p>는·까지를 68% 크기로. 명사가 먼저 읽혀서 제목이 짧아 보여요. 썸네일에서 자주 보이는 방법이에요.</p><div class="copy" data-c>제목에서 은·는·이·가·을·를·까지 같은 조사만 0.65~0.7em으로 작게 해줘.<button type="button">복사</button></div></div><h2><b>05</b>뜻 끊기는 곳에서 줄바꿈</h2><div class="card"><p>「오/늘」, 「5/0%」처럼 단어 가운데서 끊기던 줄을 「겨울 노트는 / 오늘까지 / 최대 50% 할인」으로 직접 끊었어요.</p><div class="copy" data-c>제목은 자동 줄바꿈 말고 뜻이 끊기는 곳에 직접 &lt;br&gt;을 넣어줘. 한 줄에 한 덩어리만.<button type="button">복사</button></div></div><h2><b>!</b>쓰기 전에</h2><div class="card"><p>숫자는 굵은 고딕 112px 제목 기준이에요. 가는 폰트나 작은 글씨에선 자간을 덜 좁히세요. 본문에 같은 값을 넣으면 오히려 읽기 힘들어요.</p></div><h2><b>REF</b>참고</h2><div class="card"><p>레퍼런스 랩의 DZIP 영어 폰트 매거진 카드(단색 표지 + 큰 글자 + 흰 카드 속 기본→바꾼 폰트 와이프)를 따라, 폰트는 그대로 두고 다듬는 값만 바꿔 전후로 보여줬어요.</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['제목 다듬기 5 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='titlefix5_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
