@@ -77,16 +77,17 @@ def main():
         FT=f'<div class="ft">Play N<small>{src} · {spec["checked"]}</small></div>'
         def fan(pos): return ''.join(f'<div class="vid fan" style="left:{x}px;top:{y}px;--r:{r}deg;animation-delay:{.05+i*.16}s"><img data-seg="c_{g["k"]}"></div>' for i,(g,(x,y,r)) in enumerate(zip(G,pos)))
         def rows(t0): return '<div class="rows">'+''.join(f'<div class="row" style="animation-delay:{t0+i*.22}s,{t0+1.4+i*.7}s"><em>{g["short"]}</em><b>{g["n"]}</b><small>{g["pl"]}</small></div>' for i,g in enumerate(G))+'</div>'
-        S=[f'<section class="s" data-dur="6">{stage(1,n)}<h1 class="cov">{spec["title"][0]}<br>{hl(spec["title"][1],1.6)}</h1>{fan([(40,450,-6),(590,430,5),(290,610,-2),(70,800,4),(600,810,-5)])}<div class="sub" style="top:1090px">{spec["cover_sub"]}</div>{FT}</section>']
-        for i,g in enumerate(G):
-            sm=' sm' if len(g['n'])>12 else '';chips=''.join(f'<b class="{"k" if j==0 else ""}" style="animation-delay:{1.0+j*.15}s">{c}</b>' for j,c in enumerate(g['chips']))
-            S.append(f'<section class="s" data-dur="6">{stage(i+2,n)}<div class="dt">{g["d"]} <small>{g["w"]}</small></div><h1 class="nm{sm}">{hl("^"+g["n"]+"^",1.3)}</h1><div class="vid main"><img data-seg="c_{g["k"]}"></div><div class="chips">{chips}</div><div class="sub">{g["sub"]}</div><div class="body">{g["body"]}</div>{FT}</section>')
-        S.append(f'<section class="s" data-dur="6">{stage(n,n)}<h1 class="cov">{spec["end_title"][0]}<br>{hl(spec["end_title"][1],2.0)}</h1>{rows(.05)}<div class="pills"><b style="animation-delay:2.2s">저장해 두기</b><b style="animation-delay:2.4s">같이 할 친구에게 보내기</b></div>{FT}</section>')
-        page(W,'car.html',''.join(S),'car');render(W,'car.html','fcar',1080,1350)
-        for i in range(n): enc(W,'fcar',f'{O}/card_{i+1:02d}.mp4',i*180,180)
-        enc(W,'fcar',f'{O}/card_preview.mp4');bad+=[('card',x) for x in freeze(f'{O}/card_preview.mp4')]
+        if spec.get('carousel'):  # 2026-12-03 사장님: 캐러셀+릴스 2개 발행 금지, 기본은 릴스 하나만
+          S=[f'<section class="s" data-dur="6">{stage(1,n)}<h1 class="cov">{spec["title"][0]}<br>{hl(spec["title"][1],1.6)}</h1>{fan([(40,450,-6),(590,430,5),(290,610,-2),(70,800,4),(600,810,-5)])}<div class="sub" style="top:1090px">{spec["cover_sub"]}</div>{FT}</section>']
+          for i,g in enumerate(G):
+              sm=' sm' if len(g['n'])>12 else '';chips=''.join(f'<b class="{"k" if j==0 else ""}" style="animation-delay:{1.0+j*.15}s">{c}</b>' for j,c in enumerate(g['chips']))
+              S.append(f'<section class="s" data-dur="6">{stage(i+2,n)}<div class="dt">{g["d"]} <small>{g["w"]}</small></div><h1 class="nm{sm}">{hl("^"+g["n"]+"^",1.3)}</h1><div class="vid main"><img data-seg="c_{g["k"]}"></div><div class="chips">{chips}</div><div class="sub">{g["sub"]}</div><div class="body">{g["body"]}</div>{FT}</section>')
+          S.append(f'<section class="s" data-dur="6">{stage(n,n)}<h1 class="cov">{spec["end_title"][0]}<br>{hl(spec["end_title"][1],2.0)}</h1>{rows(.05)}<div class="pills"><b style="animation-delay:2.2s">저장해 두기</b><b style="animation-delay:2.4s">같이 할 친구에게 보내기</b></div>{FT}</section>')
+          page(W,'car.html',''.join(S),'car');render(W,'car.html','fcar',1080,1350)
+          for i in range(n): enc(W,'fcar',f'{O}/card_{i+1:02d}.mp4',i*180,180)
+          enc(W,'fcar',f'{O}/card_preview.mp4');bad+=[('card',x) for x in freeze(f'{O}/card_preview.mp4')]
         fs,D=voice_durs(vdir,n) if vdir else (None,spec.get('durs',[4.4]+[4.8]*len(G)+[3.8]))
-        R=[f'<section class="s" data-dur="{D[0]}">{stage(1,n)}<h1 class="cov">{spec["title"][0]}<br>{hl(spec["reel_title2"],1.2)}</h1>{fan([(60,500,-5),(510,540,4),(100,770,3),(500,840,-4),(280,1050,2)])}<div class="capt"><p>{hl(spec["hook_cap"],2.2)}</p></div><div class="ft">Play N</div></section>']
+        R=[f'<section class="s" data-dur="{D[0]}">{stage(1,n)}<h1 class="cov first">{spec["title"][0]}<br>{hl(spec["reel_title2"],1.2)}</h1>{fan([(60,580,-5),(510,620,4),(100,850,3),(500,920,-4),(280,1130,2)])}<div class="capt" style="top:1472px"><p>{hl(spec["hook_cap"],2.2)}</p></div><div class="ft">Play N</div></section>']
         for i,g in enumerate(G):
             sm=' sm' if len(g['n'])>12 else ''
             R.append(f'<section class="s" data-dur="{D[i+1]}">{stage(i+2,n)}<div class="dt">{g["d"]} <small>{g["w"]}</small></div><h1 class="nm{sm}">{g["n"]}</h1><div class="vid main"><img data-seg="r_{g["k"]}"></div><div class="capt"><p>{hl(g["cap"],g.get("hl_at",1.5))}</p></div><div class="ft">Play N · {src}</div></section>')
@@ -111,6 +112,8 @@ def main():
     audio=None
     if vdir: audio=f'{W}/mix.wav';mix(W,fs,D,music,audio)
     enc(W,'freel',f'{O}/reel.mp4',audio=audio);bad+=[('reel',x) for x in freeze(f'{O}/reel.mp4')]
+    # 커버: 첫 장면 2.4초. 프로필 그리드는 3:4라 위아래 240px씩 잘린다 → 핵심 글자는 y 300~1620 안
+    run(['ffmpeg','-y','-loglevel','error','-ss','2.4','-i',f'{O}/reel.mp4','-frames:v','1','-q:v','2',f'{O}/cover.jpg'])
     reg='skip' if bad else reg_save(spec.get('reel_id'),used)
     print(json.dumps({'out':O,'durs':D,'voice':bool(vdir),'freeze':bad,'clips':reg,'used':used},ensure_ascii=False))
     if bad: sys.exit(2)
