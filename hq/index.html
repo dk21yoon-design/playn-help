@@ -546,7 +546,9 @@ const BRANDS=[
  {id:"yeokjeon",name:"역전실록",tag:"역전 실화 다큐 쇼츠 · 유튜브 · 인스타 · 틱톡",logo:"img/yeokjeon.webp",
   plats:[{id:"youtube",name:"유튜브",icon:"youtube"},{id:"instagram",name:"인스타",icon:"instagram"},{id:"tiktok",name:"틱톡",icon:"tiktok"},{id:"clip",name:"네이버 클립",icon:"naver"}]},
  {id:"munbanggu",name:"AI 문방구",tag:"스킬·레퍼런스 카드뉴스 · 인스타 · 댓글 자동 DM",mono:"AI",monoBg:"#E0185E",
-  plats:[{id:"instagram",name:"인스타 @ai.munbanggu",icon:"instagram",url:"https://www.instagram.com/ai.munbanggu/"},{id:"dm",name:"댓글 자동 DM",icon:"instagram"},{id:"page",name:"프롬프트 페이지",icon:"web",url:"https://playn.kr/mb/impeccable/"}]},
+  plats:[{id:"instagram",name:"인스타 @ai.munbanggu",icon:"instagram",url:"https://www.instagram.com/ai.munbanggu/"},{id:"youtube",name:"유튜브 @aimunbanggu",icon:"youtube",url:"https://www.youtube.com/@aimunbanggu"},{id:"dm",name:"댓글 자동 DM",icon:"instagram"},{id:"page",name:"프롬프트 페이지",icon:"web",url:"https://playn.kr/mb/impeccable/"}]},
+ {id:"frame24",name:"Frame 24",tag:"AI 플레이리스트 · 유튜브",mono:"F24",monoBg:"#3B3A46",
+  plats:[{id:"youtube",name:"유튜브 @frame24scenes",icon:"youtube",url:"https://www.youtube.com/@frame24scenes"}]},
  {id:"lab",name:"실험 채널",tag:"지롱이 · 범인은 · 힉스필드 광고 실험",mono:"LAB",monoBg:"#1F5FD1",
   plats:[{id:"jirong",name:"지롱이 인스타",icon:"instagram",url:"https://www.instagram.com/jirongejirong/"},{id:"jirong-yt",name:"안보면 후회하지롱",icon:"youtube"},{id:"beomin",name:"범인은",icon:"web"},{id:"higgs",name:"힉스필드 실험",icon:"web"}]},
 ];
@@ -660,6 +662,7 @@ function brandKpis(id){const b=DATA.board,p=b.playn;
   if(id==="yeokjeon"){const q=b.yeokjeon?.queue||{};return[{l:"인스타 게시",v:N(q.published||0)},{l:"인스타 대기",v:N(q.ready||0)},{l:"유튜브 업로드",v:N(mv("yeokjeon","youtube","uploads_total")?.value)}]}
   if(id==="munbanggu"){const m=MB;if(!m)return[{l:"팔로워",v:"불러오는 중"},{l:"게시",v:"–"},{l:"자동 DM",v:"–"}];return[{l:"인스타 팔로워",v:N(m.acct?.followers??null)},{l:"게시 · 대기",v:`${fmt(m.queue.published)}<small> · ${fmt(m.queue.ready+m.queue.draft)}</small>`},{l:"자동 DM 보냄",v:N(m.dm.sent)}]}
   const W=(b,ch,k)=>{const x=mv(b,ch,k);return x?N(x.value):"연결 대기"};
+  if(id==="frame24")return[{l:"유튜브 구독",v:W("frame24","youtube","subscribers")},{l:"최근 10개 조회",v:W("frame24","youtube","views_recent10")},{l:"영상 수",v:W("frame24","youtube","videos")}];
   if(id==="hanta")return[{l:"유튜브 구독",v:W("hanta","youtube","subscribers")},{l:"최근 10개 조회",v:W("hanta","youtube","views_recent10")},{l:"인스타 팔로워",v:W("hanta","instagram","followers")}];
   return[{l:"지롱이 팔로워",v:W("lab","jirong","followers")},{l:"지롱이 유튜브",v:W("lab","jirong-yt","subscribers")},{l:"범인은·힉스필드",v:"정보 필요"}]}
 
@@ -696,6 +699,7 @@ function platformBody(B,P){const b=DATA.board,p=b.playn;let h="";
     if(!m)h+=emptyBox("AI 문방구 숫자를 불러오는 중이에요");
     else if(P.id==="instagram"){h+=metCard("팔로워",N(m.acct?.followers??null),m.acct?.error?"인스타 연결 확인 필요":"@"+H(m.acct?.username||"ai.munbanggu"))+metCard("인스타 게시물",N(m.acct?.media??null),"계정 전체")+metCard("자동 발행",N(m.queue.published),`대기 ${fmt(m.queue.ready)} · 초안 ${fmt(m.queue.draft)}`)
       +(m.recent||[]).map(r=>`<div class="met wide"><span class="l">#${r.id} · ${r.kind==="reels"?"릴스":"카드뉴스"} · ${H(r.title)}${r.at?" · "+kst(r.at):""}</span><span class="t">${r.status==="published"&&r.permalink?`<a href="${H(r.permalink)}" target="_blank" rel="noopener">게시물 보기 ↗</a>`:r.status==="ready"?"발행 대기":r.status==="draft"?"초안":H(r.status)}${r.dm?" · 댓글 DM 켜짐":""}</span></div>`).join("")}
+    else if(P.id==="youtube"){h+=genericMetrics("munbanggu","youtube")||emptyBox("유튜브 숫자는 매시간 19분에 들어와요. 처음엔 한 시간쯤 걸릴 수 있어요.")}
     else if(P.id==="dm"){h+=metCard("보낸 DM",N(m.dm.sent),`최근 7일 ${fmt(m.dm.week)}건`,m.dm.last?ago(m.dm.last)+" 마지막 발송":"아직 발송 없음")+metCard("감시 중인 글",N(m.dm.watching),"발행 7일 안 · 2분마다 댓글 확인")+metCard("실패",N(m.dm.failed),m.dm.failed?"인스타 오류 · 로그 확인":"없음")
       +emptyBox("댓글에 키워드(기본 <b>문방구</b>)가 있으면 작성자에게 다운로드 링크를 DM으로 한 번 보내요. 인스타 정책상 댓글 하나에 한 번, 댓글 단 지 7일 안에만 보낼 수 있어요.")}
     else h+=emptyBox("댓글로 신청한 사람이 받는 프롬프트 모음 페이지예요. 편마다 새 페이지가 생기면 여기에 쌓여요.");
