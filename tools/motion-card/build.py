@@ -52,10 +52,10 @@ def mix(W,fs,durs,music,out):
     total=sum(durs);ins=[];fc=[];t=0
     for i,f in enumerate(fs):
         ins+=['-i',f];fc.append(f'[{i}:a]highpass=f=70,equalizer=f=3000:t=q:w=1:g=3,acompressor=ratio=3,adelay={int((t+.12)*1000)}:all=1[v{i}]');t+=durs[i]
-    fc.append(''.join(f'[v{i}]' for i in range(len(fs)))+f'amix=inputs={len(fs)}:normalize=0,apad=whole_dur={total},loudnorm=I=-14:TP=-2[vo]')
+    fc.append(''.join(f'[v{i}]' for i in range(len(fs)))+f'amix=inputs={len(fs)}:normalize=0,apad=whole_dur={total:.2f},loudnorm=I=-14:TP=-2[vo]')
     if music:
         ins+=['-stream_loop','-1','-i',music];m=len(fs)
-        fc.append(f'[vo]asplit[vo1][vo2];[{m}:a]atrim=0:{total},volume=0.5,afade=t=out:st={total-.8}:d=.8[mu];[mu][vo1]sidechaincompress=threshold=0.02:ratio=12:attack=20:release=250[md];[md][vo2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]')
+        fc.append(f'[vo]asplit[vo1][vo2];[{m}:a]atrim=0:{total:.2f},volume=0.5,afade=t=out:st={total-.8:.2f}:d=0.8[mu];[mu][vo1]sidechaincompress=threshold=0.02:ratio=12:attack=20:release=250[md];[md][vo2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]')
     else: fc.append('[vo]anull[a]')
     run(['ffmpeg','-y','-loglevel','error']+ins+['-filter_complex',';'.join(fc),'-map','[a]','-t',str(total),'-ar','44100',out])
 def reg_save(rid,rows):
