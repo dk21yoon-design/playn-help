@@ -536,9 +536,13 @@ const ico=(k,size=16,color)=>{const i=(window.ICONS||{})[k];if(!i)return"";retur
 const BRANDS=[
  {id:"playn",name:"플레이앤",tag:"게임파티룸 3개 지점 · 홈페이지·인스타·유튜브·페북·스레드",logo:"img/playn.webp",
   plats:[{id:"web",name:"홈페이지",icon:"web",url:"https://playn.kr/"},{id:"instagram",name:"인스타",icon:"instagram",url:"https://www.instagram.com/playn_no.1/"},{id:"youtube",name:"유튜브",icon:"youtube"},{id:"facebook",name:"페이스북",icon:"facebook"},{id:"threads",name:"스레드",icon:"threads"}]},
- {id:"naver",name:"네이버 블로그",tag:"1호 살림보감 · 2호 생활정보 서랍 · 3호 오늘의 방법 + 쓰레드 3계정",mono:"N",monoBg:"#03C75A",
-  plats:[{id:"blog-salim",name:"1호 살림보감",icon:"naver",url:"https://blog.naver.com/spaceclean119"},{id:"blog-life",name:"2호 생활정보 서랍",icon:"naver",url:"https://blog.naver.com/dk22yoon"},{id:"blog-ch3",name:"3호 오늘의 방법",icon:"naver",url:"https://blog.naver.com/todaysmethod"},
-         {id:"threads-salim",name:"@salim.bogam",icon:"threads",url:"https://www.threads.net/@salim.bogam"},{id:"threads-life",name:"@life.drawer_kr",icon:"threads",url:"https://www.threads.net/@life.drawer_kr"},{id:"threads-ch3",name:"@todays.method",icon:"threads",url:"https://www.threads.net/@todays.method"}]},
+ {id:"naver",name:"네이버 블로그",tag:"1호 살림보감 · 3호 오늘의 방법 + 쓰레드 2계정 (2호는 30분 인테리어로 이동)",mono:"N",monoBg:"#03C75A",
+  plats:[{id:"blog-salim",name:"1호 살림보감",icon:"naver",url:"https://blog.naver.com/spaceclean119"},{id:"blog-ch3",name:"3호 오늘의 방법",icon:"naver",url:"https://blog.naver.com/todaysmethod"},
+         {id:"threads-salim",name:"@salim.bogam",icon:"threads",url:"https://www.threads.net/@salim.bogam"},{id:"threads-ch3",name:"@todays.method",icon:"threads",url:"https://www.threads.net/@todays.method"}]},
+ {id:"interior",name:"30분 인테리어",tag:"인테리어 전체 · 블로그·클립·인스타·스레드 한 채널 · 준앤코 제휴",mono:"30",monoBg:"#8A5A2B",
+  plats:[{id:"overview",name:"한눈에",icon:"web"},{id:"blog",name:"블로그",icon:"naver",url:"https://blog.naver.com/dk22yoon"},{id:"clip",name:"클립 @30min_interior",icon:"naver",url:"https://clip.naver.com/@30min_interior"},
+         {id:"instagram",name:"인스타 @30min.interior",icon:"instagram",url:"https://www.instagram.com/30min.interior/"},{id:"threads",name:"스레드 @30min.interior",icon:"threads",url:"https://www.threads.com/@30min.interior"},
+         {id:"junandco",name:"준앤코 제휴",icon:"web",url:"https://smartstore.naver.com/wooseungbm"}]},
  {id:"saenghwal",name:"생활공략집",tag:"워드프레스 · 유튜브 쇼츠 · 인스타 · 페북",logo:"img/saenghwal.webp",
   plats:[{id:"wordpress",name:"워드프레스",icon:"wordpress",url:"https://gongryakzip.com/"},{id:"youtube",name:"유튜브",icon:"youtube"},{id:"shorts",name:"쇼츠 대기열",icon:"shorts"},{id:"pick",name:"제품 페이지",icon:"web",url:"https://playn.kr/pick/"},{id:"instagram",name:"인스타",icon:"instagram",url:"https://www.instagram.com/saenghwal.gongryak/"},{id:"facebook",name:"페이스북",icon:"facebook"}]},
  {id:"hanta",name:"한타BGM",tag:"게임 플레이리스트 · 유튜브 · 인스타",mono:"한타",monoBg:"#6B2BD9",
@@ -600,6 +604,7 @@ const mv=(b,ch,k)=>{const m=metrics(b,ch).find(x=>x.metric===k);return m||null};
 const issuesOf=b=>(DATA?.board?.issues||[]).filter(i=>i.status==="open"&&(b==="all"||i.brand===b));
 function brandState(b){const o=issuesOf(b);if(o.some(i=>i.severity==="crit"))return["crit","확인 필요"];if(o.some(i=>i.severity==="warn"))return["warn","주의"];
   if(b==="munbanggu"&&MB){if(MB.errors?.length||MB.dm?.failed)return["warn","주의"];return["ok","정상"]}
+  if(b==="interior")return["warn","셋팅 중"];
   const hasData=b==="playn"||metrics(b).length||(b==="yeokjeon"&&DATA?.board?.yeokjeon?.queue);return hasData?["ok","정상"]:["idle","연결 대기"]}
 
 function logoHTML(B,cls="blogo"){return B.logo?`<img class="${cls}" src="${B.logo}" alt="">`:`<span class="${cls} mono" style="background:${B.monoBg};font-size:${B.mono.length>2?14:B.mono.length>1?16:24}px">${H(B.mono)}</span>`}
@@ -655,13 +660,14 @@ function brandCard(B){const [s,lab]=brandState(B.id);const k=brandKpis(B.id);
 
 function brandKpis(id){const b=DATA.board,p=b.playn;
   if(id==="playn")return[{l:"오늘 방문",v:N(p.today)},{l:"N CREW",v:N(p.members)},{l:"예약 14일",v:N(p.res_upcoming)}];
-  if(id==="naver"){const tot=["salim","life","ch3"].reduce((s,c)=>s+(mv("naver","blog-"+c,"visitors_total")?.value||0),0);
-    const th=["salim","life","ch3"].reduce((s,c)=>s+(mv("naver","threads-"+c,"views_recent15")?.value||0),0);
+  if(id==="naver"){const tot=["salim","ch3"].reduce((s,c)=>s+(mv("naver","blog-"+c,"visitors_total")?.value||0),0);
+    const th=["salim","ch3"].reduce((s,c)=>s+(mv("naver","threads-"+c,"views_recent15")?.value||0),0);
     return[{l:"블로그 누적 방문",v:N(tot||null)},{l:"오늘 예약 발행",v:N(mv("naver","blog","published_today")?.value)},{l:"쓰레드 최근 조회",v:N(th||null)}]}
   if(id==="saenghwal"){const f=b.funnel||{};return[{l:"유튜브 구독",v:N(mv("saenghwal","youtube","subscribers")?.value)},{l:"제품 페이지 방문 7일",v:N(f.pick_view7??null)},{l:"제품 클릭 7일",v:N(f.pick_out7??null)}]}
   if(id==="yeokjeon"){const q=b.yeokjeon?.queue||{};return[{l:"인스타 게시",v:N(q.published||0)},{l:"인스타 대기",v:N(q.ready||0)},{l:"유튜브 업로드",v:N(mv("yeokjeon","youtube","uploads_total")?.value)}]}
   if(id==="munbanggu"){const m=MB;if(!m)return[{l:"팔로워",v:"불러오는 중"},{l:"게시",v:"–"},{l:"자동 DM",v:"–"}];return[{l:"인스타 팔로워",v:N(m.acct?.followers??null)},{l:"게시 · 대기",v:`${fmt(m.queue.published)}<small> · ${fmt(m.queue.ready+m.queue.draft)}</small>`},{l:"자동 DM 보냄",v:N(m.dm.sent)}]}
   const W=(b,ch,k)=>{const x=mv(b,ch,k);return x?N(x.value):"연결 대기"};
+  if(id==="interior")return[{l:"블로그 누적 방문",v:W("naver","blog-life","visitors_total")},{l:"열린 채널",v:"4<small> / 4</small>"},{l:"준앤코 경로",v:"친구 셋팅 대기"}];
   if(id==="frame24")return[{l:"유튜브 구독",v:W("frame24","youtube","subscribers")},{l:"최근 10개 조회",v:W("frame24","youtube","views_recent10")},{l:"영상 수",v:W("frame24","youtube","videos")}];
   if(id==="hanta")return[{l:"유튜브 구독",v:W("hanta","youtube","subscribers")},{l:"최근 10개 조회",v:W("hanta","youtube","views_recent10")},{l:"인스타 팔로워",v:W("hanta","instagram","followers")}];
   return[{l:"지롱이 팔로워",v:W("lab","jirong","followers")},{l:"지롱이 유튜브",v:W("lab","jirong-yt","subscribers")},{l:"범인은·힉스필드",v:"정보 필요"}]}
@@ -704,6 +710,7 @@ function platformBody(B,P){const b=DATA.board,p=b.playn;let h="";
       +emptyBox("댓글에 키워드(기본 <b>문방구</b>)가 있으면 작성자에게 다운로드 링크를 DM으로 한 번 보내요. 인스타 정책상 댓글 하나에 한 번, 댓글 단 지 7일 안에만 보낼 수 있어요.")}
     else h+=emptyBox("댓글로 신청한 사람이 받는 프롬프트 모음 페이지예요. 편마다 새 페이지가 생기면 여기에 쌓여요.");
     if(m?.errors?.length)h+=`<div class="met wide" style="border-color:rgba(255,181,71,.4)"><span class="l">최근 2일 작업 오류</span>${m.errors.map(e=>`<span class="t">• ${H(e.detail)} · ${ago(e.created_at)}</span>`).join("")}</div>`;
+  } else if(B.id==="interior"){h+=interiorBody(P.id);
   } else {const ch=P.id;h+=genericMetrics(B.id,ch);
     if(!h)h=emptyBox(`<b>${H(P.name)}</b> 숫자는 아직 연결 전이에요. 연결되면 자동으로 채워집니다. 방법은 <a href="#auto" style="color:var(--lamp)">자동화 → 연결 센터</a>에 있어요.`)}
   const issues=issuesOf(B.id).filter(i=>!i.channel||P.name.includes(i.channel)||i.channel.includes(P.name.split(" ")[0]));
@@ -711,6 +718,36 @@ function platformBody(B,P){const b=DATA.board,p=b.playn;let h="";
   if(P.url)h+=`<div class="plink"><a href="${H(P.url)}" target="_blank" rel="noopener">${H(P.name)} 열기 ↗</a></div>`;
   return h}
 
+
+/* 30분 인테리어: 같은 채널 정보를 한 페이지에 */
+const INT={updated:"2026-12-04",
+ bio:"30분이면 달라지는 우리 집 인테리어 · 가구 배치·조명·벽·수납·욕실까지 · 직접 해 보고 비용·치수까지 정리해요",
+ ch:[{k:"blog",n:"네이버 블로그",h:"blog.naver.com/dk22yoon",st:"ok",s:"이름·주제(인테리어·DIY)·카테고리 4개 · 예전 글 94개 그대로",todo:"소개글 새 문구로 바꾸기 + 카테고리 2개(가구·배치, 원룸·거실 꾸미기) 추가 — dk22yoon 로그인 때 한 번에"},
+  {k:"clip",n:"네이버 클립",h:"@30min_interior",st:"ok",s:"프로필·별명·소개 완료 · 브랜드커넥트 연동",todo:"소개글 새 문구로 바꾸기 (dk22yoon 로그인 때)"},
+  {k:"instagram",n:"인스타",h:"@30min.interior",st:"ok",s:"크리에이터 계정(집수리/인테리어) · 새 소개글 적용",todo:"프로필 링크는 앱에서만: blog.naver.com/dk22yoon"},
+  {k:"threads",n:"스레드",h:"@30min.interior",st:"ok",s:"가입 완료 · 공개 · 새 소개글 적용",todo:""}],
+ track:[{n:"쇼핑커넥트 (스마트스토어)",st:"wait",s:"블로그·클립 연동 끝 · 준앤코 상품 0건 → 친구가 상품 등록하면 링크 발급"},
+  {n:"NT 링크 (스마트스토어)",st:"ok",s:"지금 사용 가능 · nt_medium=playn_partner 고정 · 결과는 친구 통계에서만 보임 (월 1회 캡처)"},
+  {n:"카페24 UTM (자사몰)",st:"wait",s:"친구가 utm_source=playn&utm_medium=partner 링크 만들어 주기"},
+  {n:"쿠팡 파트너스",st:"ok",s:"내 계정 로그인 확인 · 링크 바로 생성 가능"}],
+ top:[["11131363136","KF302 폭포수 싱크대수전"],["5420043145","SB01 샤워기 슬라이드바"],["6651139682","TF01 벽붙이 싱크대수전"],["4680324274","리비앙-S 싱크대수전"],["4728910268","SRS01 해바라기 샤워기"]],
+ note:"옵시디언 60 콘텐츠 운영/신규채널/준앤코 경로검증 시스템 v1 (2026-12-03).md"};
+function interiorBody(pid){const pill=st=>`<span class="pill ${st==="ok"?"ok":"warn"}" style="margin-left:auto"><i></i>${st==="ok"?"완료":"대기"}</span>`;
+  const chCard=c=>`<div class="met wide"><span class="l" style="display:flex;align-items:center;gap:8px">${H(c.n)} · ${H(c.h)}${pill(c.st)}</span><span class="t">${H(c.s)}</span>${c.todo?`<span class="f">할 일 · ${H(c.todo)}</span>`:""}</div>`;
+  const nt=(no,src)=>`https://smartstore.naver.com/wooseungbm/products/${no}?nt_source=${src}&nt_medium=playn_partner&nt_detail=bio`;
+  if(pid==="overview"){let h=`<div class="met wide"><span class="l">채널 방향</span><span class="t">수전에 몰두하지 않고 <b>인테리어 전체</b>를 다뤄요. 준앤코는 여러 주제 중 하나로 섞어요.</span><span class="f">공통 소개글 · ${H(INT.bio)}</span></div>`;
+    h+=INT.ch.map(chCard).join("");
+    h+=`<div class="met wide"><span class="l">준앤코 판매 경로 증명</span>${INT.track.map(t=>`<span class="t">${t.st==="ok"?"✓":"⏳"} <b>${H(t.n)}</b> · ${H(t.s)}</span>`).join("")}</div>`;
+    h+=metCard("블로그 누적 방문",mv("naver","blog-life","visitors_total")?N(mv("naver","blog-life","visitors_total").value):"연결 대기","2호 블로그 PC 로그");
+    h+=emptyBox(`쇼츠는 링크 클릭이 안 돼서 노출용으로만 써요. 정리 노트: ${H(INT.note)} · ${INT.updated} 갱신`);return h}
+  if(pid==="blog"){const c=INT.ch[0];return chCard(c)+(genericMetrics("naver","blog-life")||emptyBox("블로그 숫자는 PC 로그로 들어와요."))}
+  const c=INT.ch.find(x=>x.k===pid);if(c)return chCard(c)+emptyBox("숫자 연결은 첫 게시물이 올라간 뒤에 붙일게요.");
+  if(pid==="junandco"){let h=`<div class="met wide"><span class="l">판매 경로 4가지</span>${INT.track.map(t=>`<span class="t">${t.st==="ok"?"✓":"⏳"} <b>${H(t.n)}</b> · ${H(t.s)}</span>`).join("")}</div>`;
+    h+=`<div class="met wide"><span class="l">NT 링크 규칙</span><span class="t"><code>…/products/상품번호?nt_source=채널&amp;nt_medium=playn_partner&amp;nt_detail=편번호</code></span><span class="f">채널 코드 insta · threads · naverblog · kakao</span></div>`;
+    h+=`<div class="met wide"><span class="l">판매순 상위 상품 · 인스타 프로필용 링크</span>${INT.top.map(([no,n])=>`<span class="t">${H(n)} · <a href="${H(nt(no,"insta"))}" target="_blank" rel="noopener">링크</a></span>`).join("")}</div>`;
+    h+=`<div class="met wide"><span class="l">친구에게 부탁한 것</span><span class="t">1. 쇼핑커넥트에 상품 등록 + 수수료율</span><span class="t">2. 카페24 UTM 링크 1개</span><span class="t">3. 월 1회 스마트스토어 통계 캡처 (사용자 정의 채널 · playn_partner)</span></div>`;
+    return h}
+  return""}
 function detailView(B){const box=el("div","detail");const [s,lab]=brandState(B.id);
   const cur=PTAB[B.id]||B.plats[0].id;const P=B.plats.find(x=>x.id===cur)||B.plats[0];
   box.innerHTML=`<div class="dh">${logoHTML(B)}<div><h2>${H(B.name)}</h2><div class="tag" style="color:var(--mute);font-size:13.5px">${H(B.tag)}</div></div><span class="pill ${s}" style="margin-left:auto"><i></i>${lab}</span></div>
