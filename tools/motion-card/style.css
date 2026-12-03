@@ -37,3 +37,4 @@ h1.cov{top:150px;font-size:96px}h1.nm{top:158px}h1.nm.sm{font-size:68px;top:170p
 .panel{position:absolute;left:0;right:0;top:1120px;bottom:0;background:var(--l);background-image:radial-gradient(rgba(22,19,63,.10) 2.2px,transparent 2.6px);background-size:36px 36px;border-top:6px solid var(--k);border-radius:44px 44px 0 0}
 .panel h2{position:absolute;left:108px;top:76px;font:400 96px/1.24 BHS;letter-spacing:-.01em;animation:up .28s .08s both;white-space:nowrap}
 .panel .chips{left:108px;top:340px}.panel .ft{top:450px}
+.car .rows:has(.row:nth-child(6)) .row{height:92px;margin-bottom:12px}.reel .rows:has(.row:nth-child(6)) .row{height:108px;margin-bottom:12px} /* 6개 이상 목록이 버튼과 겹치지 않게 (2026-12-04) */

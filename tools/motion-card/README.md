@@ -16,7 +16,7 @@ python3 tools/motion-card/build.py <spec> /tmp/work --voice <mNN.wav 폴더> --m
 - `type: "calendar"`: 한 달 묶음. 카드뉴스(4:5, 장당 6초) + 릴스(9:16)를 같이 만든다. `games[]`에 appid·movie·ss·날짜·칩·한 줄 설명
 - `type: "intro"`: 게임 하나 소개 릴스(9:16). 게임 화면이 위 60%를 채우고 아래 판에 두 줄 문구. `scenes[]`에 ss·a·b
 - 문구 안의 `^이렇게^` 감싼 부분에 형광펜이 그어진다. 한 장면에 한 군데만
-- `subcrop: true`: 트레일러 아래쪽에 자막이 박혀 있을 때 아래 16%를 자른다
+- `subcrop: true`: 트레일러 아래쪽에 자막이 박혀 있을 때 아래 16%를 자른다. 위·아래 모두 박혀 있으면 ffmpeg crop 식 문자열(예: `"iw:ih*0.76:0:ih*0.08"`)을 넣는다. 장면마다 `appid`·`movie`·`subcrop` 을 따로 줄 수 있다(intro)
 - `--voice` 를 주면 장면 길이가 `mNN.wav` 길이 + 0.35초로 정해진다(대본 줄 수 = 장면 수)
 
 ## 화면 규칙 (레퍼런스 실측에서 온 것)

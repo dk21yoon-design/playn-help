@@ -26,7 +26,7 @@ def trailer(W,appid,movie=0):
     return f
 def seg(W,name,src,ss,dur,vf,subcrop=False):
     d=f'{W}/{name}';shutil.rmtree(d,ignore_errors=True);os.makedirs(d)
-    run(['ffmpeg','-y','-loglevel','error','-ss',str(ss),'-t',str(dur),'-i',src,'-vf','fps=30,'+('crop=iw:ih*0.84:0:0,' if subcrop else '')+vf,'-q:v','3',f'{d}/%04d.jpg'])
+    run(['ffmpeg','-y','-loglevel','error','-ss',str(ss),'-t',str(dur),'-i',src,'-vf','fps=30,'+(f'crop={subcrop},' if isinstance(subcrop,str) else 'crop=iw:ih*0.84:0:0,' if subcrop else '')+vf,'-q:v','3',f'{d}/%04d.jpg'])
 V_CAR='scale=960:540:force_original_aspect_ratio=increase,crop=960:540';V_REEL='scale=-2:900,crop=984:900';V_BLEED='scale=-2:1180,crop=1080:1180'
 def page(W,name,body,cls):
     css=open(f'{HERE}/style.css').read()
@@ -45,7 +45,8 @@ def freeze(f):
 def wavlen(f):
     w=wave.open(f);return w.getnframes()/w.getframerate()
 def voice_durs(vdir,n,gap=.35,tail=.5):
-    fs=[f'{vdir}/m{i+1:02d}.wav' for i in range(n)]
+    o=0 if os.path.exists(f'{vdir}/m00.wav') else 1  # PC 생성기는 m00부터 만든다
+    fs=[f'{vdir}/m{i+o:02d}.wav' for i in range(n)]
     return fs,[round(wavlen(f)+gap+(tail if i==n-1 else 0),2) for i,f in enumerate(fs)]
 def mix(W,fs,durs,music,out):
     """work_standard 1번: 나레이션 70Hz HP·3kHz +3dB·컴프 3:1, loudnorm -14 / 음악은 나레이션 구간 0.12배"""
@@ -55,7 +56,7 @@ def mix(W,fs,durs,music,out):
     fc.append(''.join(f'[v{i}]' for i in range(len(fs)))+f'amix=inputs={len(fs)}:normalize=0,apad=whole_dur={total:.2f},loudnorm=I=-14:TP=-2[vo]')
     if music:
         ins+=['-stream_loop','-1','-i',music];m=len(fs)
-        fc.append(f'[vo]asplit[vo1][vo2];[{m}:a]atrim=0:{total:.2f},volume=0.5,afade=t=out:st={total-.8:.2f}:d=0.8[mu];[mu][vo1]sidechaincompress=threshold=0.02:ratio=12:attack=20:release=250[md];[md][vo2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]')
+        fc.append(f'[vo]asplit[vo1][vo2];[{m}:a]atrim=0:{total:.2f},volume=0.5,afade=t=out:st={max(total-3.5,0):.2f}:d=3.5[mu];[mu][vo1]sidechaincompress=threshold=0.02:ratio=12:attack=20:release=250[md];[md][vo2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]')
     else: fc.append('[vo]anull[a]')
     run(['ffmpeg','-y','-loglevel','error']+ins+['-filter_complex',';'.join(fc),'-map','[a]','-t',str(total),'-ar','44100',out])
 def reg_save(rid,rows):
@@ -94,8 +95,8 @@ def main():
         R.append(f'<section class="s" data-dur="{D[-1]}">{stage(n,n)}<h1 class="cov">{spec["end_title"][0]}<br>{spec["end_title"][1].replace("^","")}</h1>{rows(.2)}<div class="capt"><p>{hl(spec["cta_cap"],1.4)}</p></div><div class="ft">Play N</div></section>')
         page(W,'reel.html',''.join(R),'reel');render(W,'reel.html','freel',1080,1920)
     else:
-        sc=spec['scenes'];n=len(sc);t=trailer(W,spec['appid'],spec.get('movie',0))
-        for i,s in enumerate(sc): seg(W,f'i_{i}',t,s['ss'],9,V_BLEED,spec.get('subcrop'))
+        sc=spec['scenes'];n=len(sc)
+        for i,s in enumerate(sc): seg(W,f'i_{i}',trailer(W,s.get('appid',spec['appid']),s.get('movie',spec.get('movie',0))),s['ss'],9,V_BLEED,s.get('subcrop',spec.get('subcrop')))
         fs,D=voice_durs(vdir,n) if vdir else (None,spec.get('durs',[3.4]*n))
         N=[]
         for i,s in enumerate(sc):
@@ -108,7 +109,7 @@ def main():
             used.append({'key':f"steam:{g['appid']}:{g.get('movie',0)}",'name':g['n'],'start':g['ss'],'end':g['ss']+6})
             rs=g.get('ss_reel',g['ss']);used.append({'key':f"steam:{g['appid']}:{g.get('movie',0)}",'name':g['n'],'start':rs,'end':rs+D[i+1]})
     else:
-        for i,s_ in enumerate(sc): used.append({'key':f"steam:{spec['appid']}:{spec.get('movie',0)}",'name':spec.get('name',str(spec['appid'])),'start':s_['ss'],'end':s_['ss']+D[i]})
+        for i,s_ in enumerate(sc): used.append({'key':f"steam:{s_.get('appid',spec['appid'])}:{s_.get('movie',spec.get('movie',0))}",'name':spec.get('name',str(spec['appid'])),'start':s_['ss'],'end':s_['ss']+D[i]})
     audio=None
     if vdir: audio=f'{W}/mix.wav';mix(W,fs,D,music,audio)
     enc(W,'freel',f'{O}/reel.mp4',audio=audio);bad+=[('reel',x) for x in freeze(f'{O}/reel.mp4')]
