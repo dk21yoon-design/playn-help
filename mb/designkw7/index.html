@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>디자인 키워드 7 · AI 문방구</title>
+<meta name="description" content="레퍼런스 찾을 때 바로 쓰는 디자인 키워드 7개(카탈로그 레이아웃·스플릿 스크린·인포그래픽·스위스 스타일·리소그래프·Y2K 크롬·벤토 그리드)와 같은 캔으로 뽑은 예시, 이미지 AI 프롬프트 원문을 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · DESIGN KEYWORD 7</p><h1>검색어 하나로 바뀌는<br><em>디자인 키워드</em> 7</h1><p class="lead">댓글 남겨주셔서 고마워요. 같은 탄산수 캔 하나로 키워드만 바꿔서 뽑은 7장과 프롬프트 원문이에요. 핀터레스트 검색창에는 영어 키워드만, 이미지 AI에는 아래 문장을 그대로 넣으면 돼요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button>
+<h2><b>00</b>기준 사진 한 장</h2><div class="card"><h3>흰 배경 제품 사진</h3><p>이 사진을 참고 이미지로 같이 넣어야 7장 모두 같은 캔으로 나와요. 내 제품 사진이 있으면 그걸 넣으세요.</p><img class="shot" src="img/p0.jpg" alt="흰 배경 위 FIZZ LAB 탄산수 캔" loading="lazy"><div class="copy" data-c>Product packshot of a fictional sparkling water can: slim 355ml aluminum can, matte lilac body, bold white wordmark &#x27;FIZZ LAB&#x27; printed vertically, small lime-green accent dot, condensation droplets. Centered on a seamless plain white background, soft even studio light, front view, no props, no people, catalog cutout style, photorealistic.<button type="button">복사</button></div></div>
+<h2><b>01</b>Catalog Layout</h2><div class="card"><h3>카탈로그 레이아웃</h3><p>제품 여러 개를 잡지 페이지처럼 정리할 때. 상세페이지 라인업 소개에 좋아요.</p><div class="copy" data-c>Catalog Layout<button type="button">복사</button></div><img class="shot" src="img/p2.jpg" alt="카탈로그 레이아웃 예시: FIZZ LAB 캔" loading="lazy"><div class="copy" data-c>Graphic design keyword &#x27;Catalog Layout&#x27;: a magazine catalog page featuring this exact FIZZ LAB can in four flavor colors (lilac, lime, peach, sky blue) arranged in a tidy grid of product cutouts on off-white paper, each with small numbered captions, thin rule lines, price tags, a header &#x27;FIZZ LAB CATALOG 01&#x27;, editorial print layout, flat top view of the printed page, no people, no hands.<button type="button">복사</button></div></div>
+<h2><b>02</b>Split Screen Layout</h2><div class="card"><h3>스플릿 스크린</h3><p>화면을 반으로 나눠 두 가지를 같이 보여줄 때. 전후 비교·맛 비교에 좋아요.</p><div class="copy" data-c>Split Screen Layout<button type="button">복사</button></div><img class="shot" src="img/p3.jpg" alt="스플릿 스크린 예시: FIZZ LAB 캔" loading="lazy"><div class="copy" data-c>Graphic design keyword &#x27;Split Screen Layout&#x27;: a poster split exactly in half vertically, left half solid lilac with this exact FIZZ LAB can, right half solid lime green with the same can tilted, bold contrasting typography &#x27;STILL&#x27; on the left and &#x27;FIZZ&#x27; on the right, clean modern ad design, no people, no hands.<button type="button">복사</button></div></div>
+<h2><b>03</b>Infographic Design</h2><div class="card"><h3>인포그래픽</h3><p>숫자·성분·특징을 그림으로 풀 때. 상세페이지 중간 설명 칸에 좋아요.</p><div class="copy" data-c>Infographic Design<button type="button">복사</button></div><img class="shot" src="img/p4.jpg" alt="인포그래픽 예시: FIZZ LAB 캔" loading="lazy"><div class="copy" data-c>Graphic design keyword &#x27;Infographic Design&#x27;: an infographic poster about this exact FIZZ LAB can, with callout lines pointing to the can, simple icons, bar chart, big numbers like &#x27;0 kcal&#x27;, &#x27;355 mL&#x27;, &#x27;4 flavors&#x27;, clean flat vector style on cream background, lilac and lime palette, readable English labels, no people, no hands.<button type="button">복사</button></div></div>
+<h2><b>04</b>Swiss Style</h2><div class="card"><h3>스위스 스타일</h3><p>굵은 글자와 반듯한 격자로 깔끔하게. 포스터·표지에 좋아요.</p><div class="copy" data-c>Swiss Style<button type="button">복사</button></div><img class="shot" src="img/p5.jpg" alt="스위스 스타일 예시: FIZZ LAB 캔" loading="lazy"><div class="copy" data-c>Graphic design keyword &#x27;Swiss Style&#x27; (International Typographic Style) poster. Off-white paper background with a visible strict 6-column grid. Huge crisp black Helvetica-like bold headline &#x27;FIZZ&#x27; on top and &#x27;LAB&#x27; below, flush left, perfectly sharp letters. One solid red rectangle block in the lower left. This exact FIZZ LAB lilac can placed on the right column, upright, product cutout. Small aligned body text columns and a thin black rule, numbers &#x27;01 02 03&#x27;. Clean, minimal, high contrast, flat print design, no blur, no gradients, no people, no hands.<button type="button">복사</button></div></div>
+<h2><b>05</b>Risograph Print</h2><div class="card"><h3>리소그래프</h3><p>살짝 번진 인쇄 느낌. 손맛 있는 팝업·굿즈·포스터에 좋아요.</p><div class="copy" data-c>Risograph Print<button type="button">복사</button></div><img class="shot" src="img/p6.jpg" alt="리소그래프 예시: FIZZ LAB 캔" loading="lazy"><div class="copy" data-c>Graphic design keyword &#x27;Risograph Print&#x27;: a risograph printed poster of this exact FIZZ LAB can, two-color fluorescent pink and teal ink, visible grain, slight misregistration, halftone dots, bubbly hand-drawn lettering &#x27;FIZZ!&#x27;, zine aesthetic on off-white paper, no people, no hands.<button type="button">복사</button></div></div>
+<h2><b>06</b>Y2K Chrome</h2><div class="card"><h3>Y2K 크롬</h3><p>반짝이는 금속 질감. 요즘 느낌 나는 이벤트 배너에 좋아요.</p><div class="copy" data-c>Y2K Chrome<button type="button">복사</button></div><img class="shot" src="img/p7.jpg" alt="Y2K 크롬 예시: FIZZ LAB 캔" loading="lazy"><div class="copy" data-c>Graphic design keyword &#x27;Y2K Chrome&#x27;: this exact FIZZ LAB can rendered with liquid chrome reflections, floating among glossy 3D chrome bubbles and sparkles, iridescent holographic gradient background, bold chrome wordmark &#x27;FIZZ LAB&#x27;, early-2000s futuristic ad aesthetic, no people, no hands.<button type="button">복사</button></div></div>
+<h2><b>07</b>Bento Grid</h2><div class="card"><h3>벤토 그리드</h3><p>도시락처럼 칸을 나눠 정보를 한 화면에. 제품 소개 한 장 요약에 좋아요.</p><div class="copy" data-c>Bento Grid<button type="button">복사</button></div><img class="shot" src="img/p8.jpg" alt="벤토 그리드 예시: FIZZ LAB 캔" loading="lazy"><div class="copy" data-c>Graphic design keyword &#x27;Bento Grid&#x27;: a bento box style layout of rounded rectangle tiles on light grey, one large tile with this exact FIZZ LAB can photo, smaller tiles with &#x27;0 kcal&#x27;, a lime flavor swatch, a bubble icon, &#x27;4 FLAVORS&#x27;, and a short tagline, clean Apple-like UI presentation, soft shadows, no people, no hands.<button type="button">복사</button></div></div>
+<h2><b>08</b>클로드한테 시키는 문장</h2><div class="card"><p>내 제품으로 7장을 한 번에 바꿔달라고 할 때 이렇게 보내요.</p><div class="copy" data-c>내 제품은 [제품 이름, 색, 모양]이야. Catalog Layout, Split Screen Layout, Infographic Design, Swiss Style, Risograph Print, Y2K Chrome, Bento Grid 일곱 가지 디자인 키워드로 4:5 포스터 이미지 프롬프트를 영어로 만들어줘. 참고 이미지를 같이 넣을 거라 제품은 &#x27;this exact product&#x27;로 부르고, 끝에 no people, no hands를 붙여줘.<button type="button">복사</button></div></div>
+<h2><b>CHECK</b>쓰기 전에 확인</h2><div class="card"><p>FIZZ LAB은 영상용으로 만든 가상 브랜드예요. 이미지 AI가 영어 글자는 꽤 잘 쓰지만 한글은 아직 틀릴 때가 많아서, 한글 문구는 따로 얹는 게 안전해요. 영상 속 사진은 전부 Higgsfield의 GPT Image 2.6으로 만들었어요.</p></div>
+<h2><b>REF</b>참고</h2><div class="card"><p>레퍼런스 랩에 모은 '디자인 키워드 Part 8 MOOD STYLE KEYWORD' 릴스의 키워드 정리 방식을 따라, 사람이 나오는 예시는 빼고 제품 하나로 다시 만들었어요.</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['디자인 키워드 7 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='designkw7_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
