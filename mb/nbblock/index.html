@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>예약 겹침 자동으로 막기 · AI 문방구</title>
+<meta name="description" content="예약을 두 곳에서 받는 가게가 같은 날 두 팀이 잡히지 않게, 한쪽에 예약이 들어오면 다른 쪽을 자동으로 막는 브라우저 스크립트를 클로드한테 만들게 하는 문장 3개를 그대로 복사해 쓸 수 있어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#5B8CFF;--code:#D6E2FF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#fff;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#fff}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#fff;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · Claude로 만든 것 #2</p><h1>예약 겹침<br><em>자동으로 막기</em></h1><p class="lead">댓글로 신청해주셔서 고마워요. 영상 속 자동화는 플레이앤 루프탑(하루 한 팀 대관)이 네이버 예약과 스페이스클라우드 두 곳에서 예약을 받으면서 생긴 겹침을 막으려고 클로드한테 시켜 만든 거예요. 영상의 달력은 테스트 데이터고, 145번은 2026년 9월 27일부터 12월 3일까지 실제로 자동으로 막은 횟수예요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button>
+<h2><b>01</b>다른 쪽 막기</h2><div class="card"><p>클로드 코드나 클로드 앱에 붙여 넣으세요. 사이트 이름과 상품은 본인 것으로 바꾸면 돼요.</p><div class="copy" data-c>예약을 [사이트 A]와 [사이트 B] 두 곳에서 받는데, 하루에 한 팀만 받아. 한쪽에 예약이 잡히면 다른 쪽의 같은 날을 자동으로 막는 브라우저 스크립트(탬퍼몽키용 유저스크립트)를 만들어줘.
+- 내가 로그인해 둔 예약 관리 화면 탭 안에서만 돌게
+- 막을 때는 메모에 '[가게 이름] 자동막음' 표시를 남겨서 내가 직접 막은 것과 구분되게
+- 이미 닫힌 날은 건드리지 마
+- 처음엔 막지 말고 '막을 날 목록'만 콘솔에 보여주는 시험 모드로<button type="button">복사</button></div></div>
+<h2><b>02</b>취소되면 다시 열기</h2><div class="card"><p>막기만 하면 취소된 날이 계속 닫혀 있어요. 꼭 같이 넣으세요.</p><div class="copy" data-c>반대쪽 예약이 취소돼서 그날이 다시 비면, 스크립트가 막아 둔 일정만 지워서 다시 열어줘. '자동막음' 표시가 없는 일정은 절대 지우지 마.<button type="button">복사</button></div></div>
+<h2><b>03</b>3분마다 혼자 돌기</h2><div class="card"><p>탭을 열어 두기만 하면 돼요. 탭이 여러 개 열려 있어도 한 번만 돌게 하는 게 포인트예요.</p><div class="copy" data-c>예약 관리 탭이 열려 있으면 3분마다 이 확인을 반복해줘. 같은 탭이 여러 개 열려 있어도 한 곳에서만 돌게 하고, 로그인이 풀리면 멈추고 알려줘. 매번 몇 개 막고 몇 개 열었는지 기록도 남겨줘.<button type="button">복사</button></div></div>
+<h2><b>!</b>쓰기 전에</h2><div class="card"><p>예약 사이트마다 이용약관이 달라요. 자동 조작을 막는 곳도 있으니 먼저 확인하세요. 시험 모드로 며칠 돌려 '막을 날 목록'이 맞는지 본 뒤에 켜는 게 안전해요. 아이디·비밀번호는 대화창이나 스크립트에 넣지 마세요(로그인은 브라우저에서 직접).</p></div>
+<h2><b>REF</b>참고</h2><div class="card"><p>레퍼런스 랩의 '번호 프롬프트 카드'(큰 번호 + 점 + 회색 상자)를 바꿔 상자 안에 실제 코드 일부와 전후 달력을 넣었고, 제목 틀은 잘된 클로드 쇼츠의 「○○ 딱 3가지」를 따랐어요.</p></div>
+<footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['예약 겹침 자동으로 막기 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='nbblock_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
