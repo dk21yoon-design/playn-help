@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>클로드 코드 모드 시작하기 · AI 문방구</title>
+<meta name="description" content="클로드 코드 모드(Mods)를 앤트로픽 공식 예시 세 개(토큰 웨더·블래스트 래디어스·리플레이 시어터)로 바로 써 보는 설치 명령과 말로 모드를 만드는 문장, 설치 전 확인 방법을 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · CLAUDE CODE MODS</p><h1>말 한 줄로 바꾸는<br><em>클로드 코드 모드</em></h1><p class="lead">댓글 남겨주셔서 고마워요. 모드는 클로드 코드의 화면과 동작을 바꾸는 플러그인이에요. 앤트로픽 공식 예시 세 개를 써 보는 명령과 직접 만드는 문장을 모았어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>00</b>먼저 버전 확인</h2><div class="card"><p>터미널은 Claude Code 2.1.287 이상, 데스크톱 앱은 2.1.286 이상이면 모드가 기본으로 켜져 있어요.</p><div class="copy" data-c>claude --version<button type="button">복사</button></div></div><h2><b>01</b>공식 예시 받기</h2><div class="card"><p>예시 저장소를 받아서 모드 폴더로 들어가요.</p><div class="copy" data-c>git clone https://github.com/anthropics/claude-code-playground.git
+cd claude-code-playground/claude-code/mods<button type="button">복사</button></div></div><h2><b>02</b>Token Weather</h2><div class="card"><h3>토큰 웨더</h3><p>대화 용량이 얼마나 찼는지 입력창 위에 맑음·소나기·폭풍으로 보여 줘요.</p><img class="shot" src="img/m_tw.jpg" alt="토큰 웨더 실제 화면" loading="lazy" style="aspect-ratio:4/5"><p style="margin-top:8px">한 번만 써 보기</p><div class="copy" data-c>claude --plugin-dir ./token-weather<button type="button">복사</button></div><p style="margin-top:8px">계속 쓰기 (모드 폴더에서)</p><div class="copy" data-c>claude plugin marketplace add ./
+claude plugin install token-weather@claude-code-playground-mods --scope user<button type="button">복사</button></div></div><h2><b>03</b>Blast Radius</h2><div class="card"><h3>블래스트 래디어스</h3><p>rm -rf·git reset --hard·강제 푸시 같은 명령을 실행 전에 붙잡고 무엇이 바뀌는지 보여 준 뒤 진행·취소를 물어요.</p><img class="shot" src="img/m_br.jpg" alt="블래스트 래디어스 실제 화면" loading="lazy" style="aspect-ratio:4/5"><p style="margin-top:8px">한 번만 써 보기</p><div class="copy" data-c>claude --plugin-dir ./blast-radius<button type="button">복사</button></div><p style="margin-top:8px">계속 쓰기 (모드 폴더에서)</p><div class="copy" data-c>claude plugin marketplace add ./
+claude plugin install blast-radius@claude-code-playground-mods --scope user<button type="button">복사</button></div></div><h2><b>04</b>Replay Theater</h2><div class="card"><h3>리플레이 시어터</h3><p>/replay 명령으로 클로드가 방금 고친 파일을 한 단계씩 넘겨 봐요.</p><img class="shot" src="img/m_rt.jpg" alt="리플레이 시어터 실제 화면" loading="lazy" style="aspect-ratio:4/5"><p style="margin-top:8px">한 번만 써 보기</p><div class="copy" data-c>claude --plugin-dir ./replay-theater<button type="button">복사</button></div><p style="margin-top:8px">계속 쓰기 (모드 폴더에서)</p><div class="copy" data-c>claude plugin marketplace add ./
+claude plugin install replay-theater@claude-code-playground-mods --scope user<button type="button">복사</button></div></div><h2><b>05</b>말로 시켜서 만들기</h2><div class="card"><p>클로드 코드에 원하는 걸 설명하면 클로드가 모드 파일을 짜요. 다 되면 /reload-plugins 로 불러와요.</p><div class="copy" data-c>입력창 위에 오늘 할 일 세 줄을 띄워 주는 클로드 코드 모드를 만들어 줘. 다 만들면 claude plugin validate 로 검사까지 해 줘.<button type="button">복사</button></div></div><h2><b>06</b>설치 전에 확인</h2><div class="card"><p>모드는 내 권한으로 돌아가요. 파일을 읽고 쓰고 프로그램을 실행할 수 있어서 믿을 만한 곳에서만 설치하세요. 설치 전에 아래 명령으로 어떤 이벤트를 쓰고 무엇을 하려는지(hooks·calls) 먼저 볼 수 있어요.</p><img class="shot" src="img/m_val.jpg" alt="claude plugin validate 실제 실행 결과" loading="lazy"><div class="copy" data-c>claude plugin validate ./blast-radius<button type="button">복사</button></div></div><h2><b>CHECK</b>쓰기 전에 확인</h2><div class="card"><p>영상과 이 페이지의 화면은 앤트로픽 공식 예시 저장소에 있는 스크린샷이고, validate 결과는 2026-12-04에 직접 실행한 결과예요. 예시 모드는 지원 없이 공유된 코드예요.</p></div><h2><b>REF</b>출처</h2><div class="card"><p><a href="https://code.claude.com/docs/en/plugins/mods/overview" rel="noopener">Claude Code Docs · Mods overview</a><br><a href="https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods" rel="noopener">anthropics/claude-code-playground · mods</a></p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['클로드 코드 모드 시작하기 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='mods3_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
