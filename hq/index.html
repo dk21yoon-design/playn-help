@@ -568,17 +568,17 @@ const WSL=c=>`wsl -e bash -c "cd /mnt/c/Users/dk21y/Documents/작업실/_sync/na
 const IGHOW="Meta 개발자 앱(플레이앤 앱) → Instagram → API 설정(인스타그램 로그인) → '계정 추가'로 이 계정 로그인 → '토큰 생성' → 복사해서 아래 칸에 붙여넣기";
 const CONN=[
  {b:"playn",ch:"web",n:"플레이앤 홈페이지",src:"방문 기록 (실시간)",ok:()=>true},
- {b:"playn",ch:"instagram",n:"플레이앤 인스타",src:"서버 · 매일 06시"},{b:"playn",ch:"youtube",n:"플레이앤 유튜브",src:"서버 · 매일 06시"},
- {b:"playn",ch:"facebook",n:"플레이앤 페이스북",src:"서버 · 매일 06시"},{b:"playn",ch:"threads",n:"플레이앤 스레드",src:"서버 · 매일 06시"},
+ {b:"playn",ch:"instagram",n:"플레이앤 인스타",src:"서버 · 매일 06시·21시"},{b:"playn",ch:"youtube",n:"플레이앤 유튜브",src:"서버 · 매일 06시·21시"},
+ {b:"playn",ch:"facebook",n:"플레이앤 페이스북",src:"서버 · 매일 06시·21시"},{b:"playn",ch:"threads",n:"플레이앤 스레드",src:"서버 · 매일 06시·21시"},
  {b:"naver",ch:"blog-salim",n:"네이버 블로그 3채널",src:"PC 로그"},{b:"naver",ch:"threads-life",n:"쓰레드 3계정",src:"PC 로그"},
  {b:"saenghwal",ch:"wordpress",n:"생활공략집 워드프레스",src:"사이트 실시간",ok:()=>DATA?.wp?.ok},
- {b:"saenghwal",ch:"youtube",n:"생활공략집 유튜브",src:"PC (유튜브 API)"},{b:"saenghwal",ch:"facebook",n:"생활공략집 페이스북",src:"서버 · 매일 06시"},
+ {b:"saenghwal",ch:"youtube",n:"생활공략집 유튜브",src:"PC (유튜브 API)"},{b:"saenghwal",ch:"facebook",n:"생활공략집 페이스북",src:"서버 · 매일 06시·21시"},
  {b:"saenghwal",ch:"instagram",n:"생활공략집 인스타",src:"인스타 토큰",ig:"saenghwal.gongryak",how:IGHOW},
  {b:"hanta",ch:"youtube",n:"한타BGM 유튜브",src:"PC (유튜브 API)",how:"PC가 켜져 있으면 다음 쓰레드 실행(1~2시간 안) 때 자동으로 채워져요"},
- {b:"hanta",ch:"facebook",n:"한타BGM 페이스북",src:"서버 · 매일 06시"},
+ {b:"hanta",ch:"facebook",n:"한타BGM 페이스북",src:"서버 · 매일 06시·21시"},
  {b:"hanta",ch:"instagram",n:"한타BGM 인스타",src:"인스타 토큰",ig:"hantabgm",how:IGHOW},
  {b:"yeokjeon",ch:"youtube",n:"역전실록 유튜브",src:"PC (유튜브 API)",how:"PC가 켜져 있으면 다음 쓰레드 실행 때 자동으로 채워져요"},
- {b:"yeokjeon",ch:"instagram",n:"역전실록 인스타",src:"서버 · 매일 06시"},
+ {b:"yeokjeon",ch:"instagram",n:"역전실록 인스타",src:"서버 · 매일 06시·21시"},
  {b:"yeokjeon",ch:"tiktok",n:"역전실록 틱톡",src:"PC (준비 영상 수)",note:"틱톡은 조회수를 무료로 읽는 공식 방법이 없어 업로드 준비 현황만 보여줘요"},
  {b:"yeokjeon",ch:"clip",n:"역전실록 네이버 클립",src:"심사 대기",note:"크리에이터 승인 후 연결"},
  {b:"lab",ch:"jirong",n:"지롱이 인스타",src:"인스타 토큰",ig:"jirongejirong",how:IGHOW},
@@ -587,7 +587,7 @@ const CONN=[
  {b:"lab",ch:"higgs",n:"힉스필드 광고 실험",src:"정보 필요",note:"채널(유튜브·인스타·틱톡) 계정 이름을 Claude에게 알려주세요"}];
 function connState(c){if(c.ok)return c.ok()?"on":"off";const ms=metrics(c.b,c.ch);if(!ms.length)return"off";const t=Math.max(...ms.map(m=>+new Date(m.at)));return Date.now()-t<48*3600e3?"on":"stale"}
 function connSection(){const s=el("section");s.id="connect";const rows=CONN.map(c=>({...c,st:connState(c)}));const on=rows.filter(r=>r.st==="on").length;
-  s.innerHTML=`<div class="sh"><span class="eye">CONNECT</span><h2>연결 센터</h2><span class="meta">${on}/${rows.length} 연결 · 매일 06시 서버 수집 + PC 실행 때 수집</span></div>`;
+  s.innerHTML=`<div class="sh"><span class="eye">CONNECT</span><h2>연결 센터</h2><span class="meta">${on}/${rows.length} 연결 · 매일 06시·21시 서버 수집 + PC 실행 때 수집</span></div>`;
   const g=el("div","conn");
   rows.forEach(r=>{const B=BRANDS.find(x=>x.id===r.b);const d=el("div","cn "+r.st);
     d.innerHTML=`<div class="h">${logoHTML(B,"clogo")}<b>${H(r.n)}</b><span class="cs">${r.st==="on"?"연결됨":r.st==="stale"?"이틀 넘게 안 들어옴":"연결 대기"}</span></div>
@@ -1148,13 +1148,13 @@ const PKGN={day:"주간",night:"야간",full:"통대관",couple:"커플·2인",e
 const SRCC={sc:"#8FA3FF",naver:"#3DDC97",place:"#26B37A",cash:"#FFB547",home:"#FF2E6E",airbnb:"#FF8A8D"},PKGC={day:"#FFB547",night:"#8FA3FF",full:"#FF2E6E",couple:"#C08BFF",ext:"#3DDC97",time:"#3DF2FF"};
 async function loadRev(y){if(REVBUSY)return;REVBUSY=true;const j=await fetch(FN+"playn-admin",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"revenue",year:y,key:KEY})}).then(r=>r.json()).catch(()=>({ok:false,error:"연결이 끊겼어요"}));REVBUSY=false;REV=j.ok?j:{err:j.error||"못 불러왔어요"};if(VIEW==="rev")render(true)}
 const man=n=>{n=Math.round(n/10000);return n>=10000?(n/10000).toFixed(n%10000?1:0)+"억":fmt(n)+"만"};
-/* 채널 현황 (2026-12-04): 운영 채널 구독·조회·홈페이지 유입을 한 화면에. 숫자는 매일 06시(KST) 서버 수집 + PC 작업 때 들어온 값, 비교는 어제·7일 전 */
+/* 채널 현황 (2026-12-04): 운영 채널 구독·조회·홈페이지 유입을 한 화면에. 숫자는 매일 06시·21시(KST) 서버 수집 + PC 작업 때 들어온 값, 비교는 어제·7일 전 */
 let CHN=null,CHNBUSY=false,CHN_AT=0;
 async function loadChan(force){if(CHNBUSY||(!force&&CHN&&Date.now()-CHN_AT<300e3))return;CHNBUSY=true;
   const j=await fetch(FN+"playn-admin",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"channels",key:KEY})}).then(r=>r.json()).catch(()=>({ok:false,error:"연결이 끊겼어요"}));
   CHNBUSY=false;CHN=j.ok?j:{err:j.error||"못 불러왔어요"};CHN_AT=Date.now();if(VIEW==="chan")render(true)}
 function chanSection(){const s=el("section");s.id="chan";
-  s.appendChild(el("div","sh",`<span class="eye">CHANNELS</span><h2>채널 현황</h2><span class="meta">하루 1번 06시 갱신${CHN&&CHN.generated_at?" · 계산 "+kst(CHN.generated_at):""}</span>`));
+  s.appendChild(el("div","sh",`<span class="eye">CHANNELS</span><h2>채널 현황</h2><span class="meta">하루 2번 06시·21시 갱신${CHN&&CHN.generated_at?" · 계산 "+kst(CHN.generated_at):""}</span>`));
   if(!CHN){s.appendChild(el("div","loadmsg","<b>채널 숫자 불러오는 중…</b>"));loadChan();return s}
   if(CHN.err){s.appendChild(el("div","loadmsg",`<b>${H(CHN.err)}</b>`));return s}
   const rows=CHN.rows||[],w=CHN.web||{};
@@ -1186,7 +1186,7 @@ function chanSection(){const s=el("section");s.id="chan";
      <td class="tp">${top?`${top[1]?`<a href="${H(top[1])}" target="_blank" rel="noopener">${H(top[0].slice(0,26))}</a>`:H(top[0].slice(0,26))}<small>${fmt(r.top_n)}${r.plat==="instagram"?" 좋아요":" 조회"}</small>`:"–"}</td>
      <td class="at">${web?"실시간":r.at?ago(r.at):"<span class=\"warn\">연결 대기</span>"}</td></tr>`});
   t.innerHTML=h+"</tbody></table>";s.appendChild(t);
-  s.appendChild(el("div","rv-st",`<small>구독·조회는 매일 06시 서버가 한 번 모으고, PC에서 도는 작업(유튜브 3채널·블로그·쓰레드)은 PC 작업이 돌 때 같이 들어와요. '하루'는 22시간 전 값, '7일'은 7일 전 값과 비교해요. 연결 대기 채널은 <a href="#auto">자동화 → 연결 센터</a>에서 연결해요.</small>`));
+  s.appendChild(el("div","rv-st",`<small>구독·조회는 매일 06시·21시·21시 두 번 모아요. PC 작업(유튜브 3채널·블로그·쓰레드)이 보내는 숫자도 8시간에 한 번만 받아요. '하루'는 22시간 전 값, '7일'은 7일 전 값과 비교해요. 연결 대기 채널은 <a href="#auto">자동화 → 연결 센터</a>에서 연결해요.</small>`));
   return s}
 /* AI 구독 현황 (2026-12-02): playand_config.ai_subs — 갱신일 가까운 순, D-day */
 let AIS=null,AIBUSY=false;

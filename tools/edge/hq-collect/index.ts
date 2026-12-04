@@ -1,4 +1,4 @@
-// hq-collect: 채널 숫자를 서버에서 모아 관제실(hq_metrics)에 넣는다. 크론 매일 06:17 KST(2026-12-04부터 하루 1번) + 수동 호출(관리 키 불필요, 결과는 숫자 요약만 반환)
+// hq-collect: 채널 숫자를 서버에서 모아 관제실(hq_metrics)에 넣는다. 크론 매일 06:17·21:17 KST(2026-12-04부터 하루 2번) + 수동 호출(관리 키 불필요, 결과는 숫자 요약만 반환)
 // v6 (2026-12-04): 토큰 없는 인스타(30min.interior·loadout.gg)는 플레이앤 페이스북 토큰의 business_discovery로 팔로워·게시물 수집
 import { createClient } from "npm:@supabase/supabase-js@2";
 const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
