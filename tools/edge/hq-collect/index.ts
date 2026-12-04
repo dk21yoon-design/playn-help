@@ -9,7 +9,7 @@ const J = (o: unknown, s = 200) => new Response(JSON.stringify(o), { status: s, 
 const IG_ACCOUNTS: [string, string, string][] = [ // [brand, channel(HQ 플랫폼 id), username]
   ["playn", "instagram", "playn_no.1"],
   ["saenghwal", "instagram", "saenghwal.gongryak"],
-  ["hanta", "instagram", "hantabgm"],
+  ["hanta", "instagram", "secondfit.kr"], // 2026-12-04: 옛 @hantabgm 계정 이름이 secondfit.kr로 바뀜(같은 토큰)
   ["yeokjeon", "instagram", "yeokjeon.sillok"],
   ["lab", "jirong", "jirongejirong"],
   ["munbanggu", "instagram", "ai.munbanggu"], // 2026-12-02 추가: AI 문방구 (발행 토큰 munbanggu_config.ig_token 사용)
