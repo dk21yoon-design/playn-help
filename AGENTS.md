@@ -35,3 +35,4 @@
 - 릴스·카드뉴스는 `tools/motion-card`, 파일 올리기는 3시간 티켓 + `tools/reelkit/upload.py`
 - 핸들러스 브라우저 탭은 작업이 끝나면 내가 연 탭을 닫는다(chrome_close_tabs). 계속 열어 둘 탭: 네이버 예약 관리(partner.booking.naver.com/bizes/…, 자동막음 스크립트), 스페이스클라우드 호스트, 관제실 /hq, Suno 만들기 1개. 사장님이 보던 탭(활성 탭·유튜브 등)과 입력 중인 폼은 닫지 않는다
 - 공개 발행·삭제·신청처럼 되돌릴 수 없는 일은 사장님 승인 뒤에 한다
+- 발행은 API 먼저(서버 work_standard 16번): 인스타·스레드는 `sns_publish_queue`(함수 sns-publish), 유튜브는 서버·PC 업로드 스크립트. 핸들러스는 API 없는 곳(네이버 클립·블로그, 틱톡, 토큰 없는 계정)만

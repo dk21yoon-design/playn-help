@@ -14,11 +14,10 @@ const IG_ACCOUNTS: [string, string, string][] = [ // [brand, channel(HQ 플랫�
   ["lab", "jirong", "jirongejirong"],
   ["munbanggu", "instagram", "ai.munbanggu"], // 2026-12-02 추가: AI 문방구 (발행 토큰 munbanggu_config.ig_token 사용)
   ["loadout", "instagram", "loadout.gg"], // 2026-12-04: hq_tokens ig:loadout.gg 등록됨
+  ["interior", "instagram", "30min.interior"], // 2026-12-04: hq_tokens ig:30min.interior 등록됨
 ];
 // 토큰이 없는 계정: 공개 프로페셔널 계정이면 business_discovery로 숫자만 읽는다
-const IG_DISCOVER: [string, string, string][] = [
-  ["interior", "instagram", "30min.interior"],
-];
+const IG_DISCOVER: [string, string, string][] = [];
 
 type M = { brand: string; channel: string; metric: string; value: number | null; text_value?: string | null };
 async function getJ(url: string) { const r = await fetch(url, { signal: AbortSignal.timeout(15000) }); const j = await r.json(); if (!r.ok) throw new Error(j?.error?.message ?? `HTTP ${r.status}`); return j; }
