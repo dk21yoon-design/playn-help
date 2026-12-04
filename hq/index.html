@@ -1186,7 +1186,7 @@ function chanSection(){const s=el("section");s.id="chan";
      <td class="tp">${top?`${top[1]?`<a href="${H(top[1])}" target="_blank" rel="noopener">${H(top[0].slice(0,26))}</a>`:H(top[0].slice(0,26))}<small>${fmt(r.top_n)}${r.plat==="instagram"?" 좋아요":" 조회"}</small>`:"–"}</td>
      <td class="at">${web?"실시간":r.at?ago(r.at):"<span class=\"warn\">연결 대기</span>"}</td></tr>`});
   t.innerHTML=h+"</tbody></table>";s.appendChild(t);
-  s.appendChild(el("div","rv-st",`<small>구독·조회는 매일 06시·21시·21시 두 번 모아요. PC 작업(유튜브 3채널·블로그·쓰레드)이 보내는 숫자도 8시간에 한 번만 받아요. '하루'는 22시간 전 값, '7일'은 7일 전 값과 비교해요. 연결 대기 채널은 <a href="#auto">자동화 → 연결 센터</a>에서 연결해요.</small>`));
+  s.appendChild(el("div","rv-st",`<small>구독·조회는 매일 06시·21시 두 번 모아요. PC 작업(유튜브 3채널·블로그·쓰레드)이 보내는 숫자도 8시간에 한 번만 받아요. '하루'는 22시간 전 값, '7일'은 7일 전 값과 비교해요. 연결 대기 채널은 <a href="#auto">자동화 → 연결 센터</a>에서 연결해요.</small>`));
   return s}
 /* AI 구독 현황 (2026-12-02): playand_config.ai_subs — 갱신일 가까운 순, D-day */
 let AIS=null,AIBUSY=false;
