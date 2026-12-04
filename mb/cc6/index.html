@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>앤트로픽이 밝힌 클로드 코드 요즘 사용법 6 · AI 문방구</title>
+<meta name="description" content="앤트로픽 클로드 코드 팀 발표(2026-11)를 공식 문서로 확인한 요즘 사용법 6가지. CLAUDE.md 줄이기, 자동 모드, deny 규칙, 샌드박스, 클라우드 세션, 훅 exit 2를 명령어·설정 원문과 함께 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · CLAUDE CODE</p><h1>앤트로픽이 밝힌<br><em>클로드 코드</em> 요즘 사용법 6</h1><p class="lead">댓글 남겨주셔서 고마워요. 앤트로픽 클로드 코드 팀 리디아 할리의 발표(2026년 11월)에서 나온 내용을 공식 문서로 하나씩 확인했어요. 명령어와 설정은 문서에 있는 그대로예요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>CLAUDE.md 줄이기</h2><div class="card"><p>요즘 모델은 코드를 잘 읽어서 '중요!' 같은 강조나 스택 설명이 오히려 방해가 돼요. 코드만 봐서는 모르는 것(예: 코드에 안 보이는 옛 연결)만 남기세요. 아래 명령이 오래된 지시를 찾아 줘요.</p><img class="shot" src="img/c1.jpg" alt="CLAUDE.md 줄이기 공식 문서 화면" loading="lazy" style="aspect-ratio:4/5"><div class="copy" data-c>/doctor prompt-audit<button type="button">복사</button></div><p style="margin-top:8px;font-size:14px">문서: <a href="https://code.claude.com/docs/en/memory#audit-your-instruction-files" rel="noopener">code.claude.com/docs/en/memory#audit-your-instruction-files</a></p></div><h2><b>02</b>승인은 자동 모드에</h2><div class="card"><p>자동 모드는 파일 읽기·수정이 아닌 명령을 별도 분류기로 검사해서 안전한 건 통과시키고 애매한 건 막아요. 자꾸 막히면 settings의 autoMode.environment에 믿는 저장소·버킷·도메인을 평범한 문장으로 적어요.</p><img class="shot" src="img/c2.jpg" alt="승인은 자동 모드에 공식 문서 화면" loading="lazy" style="aspect-ratio:4/5"><div class="copy" data-c>Shift+Tab 으로 auto 모드 선택<button type="button">복사</button></div><p style="margin-top:8px;font-size:14px">문서: <a href="https://code.claude.com/docs/en/permission-modes" rel="noopener">code.claude.com/docs/en/permission-modes</a></p></div><h2><b>03</b>되돌릴 수 없는 일만 규칙으로</h2><div class="card"><p>기준은 '한 번 틀려도 되돌릴 수 있나'. 잘못 짠 코드는 되돌리면 되지만 키 파일 읽기, 커밋 안 한 변경 날리기는 규칙으로 막아요. deny 규칙은 분류기보다 먼저 확인돼요.</p><img class="shot" src="img/c3.jpg" alt="되돌릴 수 없는 일만 규칙으로 공식 문서 화면" loading="lazy" style="aspect-ratio:4/5"><div class="copy" data-c>{
+  &quot;permissions&quot;: {
+    &quot;deny&quot;: [&quot;Read(./.env)&quot;]
+  }
+}<button type="button">복사</button></div><p style="margin-top:8px;font-size:14px">문서: <a href="https://code.claude.com/docs/en/permissions" rel="noopener">code.claude.com/docs/en/permissions</a></p></div><h2><b>04</b>샌드박스 켜기</h2><div class="card"><p>npm test 같은 명령은 막을 수 없지만 그 안에서 도는 의존성 코드가 어떤 파일·주소에 닿는지는 운영체제가 막아 줄 수 있어요. 세션 안에서 /sandbox 로도 켤 수 있어요.</p><img class="shot" src="img/c4.jpg" alt="샌드박스 켜기 공식 문서 화면" loading="lazy" style="aspect-ratio:4/5"><div class="copy" data-c>{
+  &quot;sandbox&quot;: { &quot;enabled&quot;: true }
+}<button type="button">복사</button></div><p style="margin-top:8px;font-size:14px">문서: <a href="https://code.claude.com/docs/en/sandboxing" rel="noopener">code.claude.com/docs/en/sandboxing</a></p></div><h2><b>05</b>오래 걸리면 클라우드 세션</h2><div class="card"><p>클라우드 세션은 깨끗한 저장소 복사본이 있는 별도 컴퓨터에서 돌아서 노트북을 닫아도 계속 돌아요. 내 PC의 키 파일도 거기엔 없어요. Pro·Max·Ultra·Team 요금제에서 쓸 수 있어요.</p><img class="shot" src="img/c5.jpg" alt="오래 걸리면 클라우드 세션 공식 문서 화면" loading="lazy" style="aspect-ratio:4/5"><div class="copy" data-c>claude --cloud<button type="button">복사</button></div><p style="margin-top:8px;font-size:14px">문서: <a href="https://code.claude.com/docs/en/claude-code-on-the-web" rel="noopener">code.claude.com/docs/en/claude-code-on-the-web</a></p></div><h2><b>06</b>훅은 exit 2</h2><div class="card"><p>꼭 통과해야 하는 검사는 훅으로 걸어요. 실패할 때 종료 코드 1로 끝나면 그냥 완료로 넘어가고, 2로 끝내야 클로드가 메시지를 받고 다시 고쳐요.</p><img class="shot" src="img/c6.jpg" alt="훅은 exit 2 공식 문서 화면" loading="lazy" style="aspect-ratio:4/5"><div class="copy" data-c>{
+  &quot;hooks&quot;: {
+    &quot;Stop&quot;: [{ &quot;hooks&quot;: [{ &quot;type&quot;: &quot;command&quot;,
+      &quot;command&quot;: &quot;npm test || exit 2&quot; }] }]
+  }
+}<button type="button">복사</button></div><p style="margin-top:8px;font-size:14px">문서: <a href="https://code.claude.com/docs/en/hooks#exit-code-2" rel="noopener">code.claude.com/docs/en/hooks#exit-code-2</a></p></div><h2><b>CHECK</b>쓰기 전에 확인</h2><div class="card"><p>06번 훅 예시는 공식 문서의 Stop 훅 형식을 따라 쓴 간단한 예예요. 내 프로젝트 테스트 명령으로 바꿔 쓰세요. 발표에 나온 숫자(하루 변경 건수 등)는 다른 출처로 확인하지 못해서 영상에 넣지 않았어요.</p></div><h2><b>REF</b>출처</h2><div class="card"><p><a href="https://www.youtube.com/watch?v=vlfCjWuv4es" rel="noopener">Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic (AI Engineer, 2026-11-11)</a><br><a href="https://code.claude.com/docs/en/best-practices" rel="noopener">Claude Code Docs · Best practices</a></p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['클로드 코드 요즘 사용법 6 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='cc6_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
