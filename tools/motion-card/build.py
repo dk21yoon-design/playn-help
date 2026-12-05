@@ -122,7 +122,7 @@ def main():
         fs,D=voice_durs(vdir,n) if vdir else (None,spec.get('durs',[3.4]*n))
         N=[]
         for i,s in enumerate(sc):
-            ca=' class="sq"' if spec.get('chip_anim')=='squash' else '';chips=''.join(f'<b{ca} style="animation-delay:{.6+j*.18:.2f}s">{c}</b>' for j,c in enumerate(s.get('chips',[])))
+            ca={'squash':' class="sq"','wire':' class="wr"'}.get(spec.get('chip_anim'),'');chips=''.join(f'<b{ca} style="animation-delay:{.6+j*.18:.2f}s">{c}</b>' for j,c in enumerate(s.get('chips',[])))
             N.append(f'<section class="s" data-dur="{D[i]}"><div class="bleed"><img data-seg="i_{i}"></div><div class="kick">{spec["kick"]}</div>{stage(i+1,n)}<div class="panel"><h2>{hl(s["a"],.55)}<br>{hl(s["b"],.75)}</h2><div class="chips">{chips}</div><div class="ft">Play N · {src}</div></div></section>')
         page(W,'reel.html',''.join(N),'intro');render(W,'reel.html','freel',1080,1920)
     used=[]

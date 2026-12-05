@@ -43,3 +43,6 @@ h1.cov{top:150px;font-size:96px}h1.nm{top:158px}h1.nm.sm{font-size:68px;top:170p
 @keyframes sq{0%{opacity:0;transform:scale(1.5,.35)}35%{opacity:1;transform:scale(.82,1.22)}60%{transform:scale(1.08,.92)}80%{transform:scale(.97,1.03)}100%{opacity:1;transform:none}}.chips b.sq{animation:sq .5s cubic-bezier(.3,.7,.4,1) both;transform-origin:50% 100%}
 /* 게임 화면 천천히 확대(멈춤 0, work_standard §3 "확대량을 키우거나 옆 이동") 2026-12-05 R244 */
 @keyframes kb{from{transform:scale(1.0) translateX(0)}to{transform:scale(1.10) translateX(-18px)}}.bleed{overflow:hidden}.bleed img{animation:kb 5s linear both;transform-origin:50% 45%}
+
+/* 선이 먼저 그려지고 안이 채워지는 칩 등장 (레퍼런스 @temaca0506 와이어프레임 모션, 2026-12-06 R245) — spec "chip_anim":"wire" */
+@keyframes wr{0%{opacity:1;clip-path:inset(0 100% 0 0 round 999px);background:transparent;color:transparent}45%{clip-path:inset(0 0 0 0 round 999px);background:transparent;color:transparent}70%{background:#fff;color:transparent}100%{clip-path:inset(0 0 0 0 round 999px);background:#fff;color:var(--k)}}.chips b.wr{animation:wr .55s cubic-bezier(.4,0,.2,1) both}.chips b.wr.k{animation-name:wr}
