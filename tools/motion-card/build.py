@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """Play N 움직이는 카드뉴스·릴스 빌더 (2026-12-02 승인 스타일: 등불색 판 + 형광펜)
 사용: python3 tools/motion-card/build.py specs/calendar12.json <작업폴더> [--voice <mNN.wav 폴더>] [--music <파일>]
-결과: <작업폴더>/out/ 에 카드뉴스 장별 mp4, 릴스 mp4. 멈춘 화면(0.5초 이상)이 있으면 실패로 끝난다."""
-import json,os,sys,subprocess,shutil,urllib.request,glob,wave
+결과: <작업폴더>/out/ 에 카드뉴스 장별 mp4, 릴스 mp4. 멈춘 화면(0.5초 이상)이 있으면 실패로 끝난다.
+2026-12-06 추가(기본값은 예전과 같음):
+  spec "enc": "vbr" → 릴스 최종 영상을 VBR 9.5M(minrate 8.5M)로 인코딩(q_hd 기준, 손으로 하던 재인코딩 흡수). 없으면 예전처럼 CRF 17
+  출력 JSON "qa" → 길이·LUFS·TP·video_kbps 자동 측정, "src_share" → 트레일러(key)별 시간 비중, "warn" → 한 원본 40% 초과·kbps 8000 미만·LUFS ±0.5 벗어남"""
+import json,os,sys,subprocess,shutil,urllib.request,glob,wave,re
 HERE=os.path.dirname(os.path.abspath(__file__))
+BUILDER_VERSION='motion-card 20261206'
 def run(c,**k): return subprocess.run(c,check=True,**k)
 def hl(t,d=None):
     out='';on=False
@@ -34,11 +38,29 @@ def page(W,name,body,cls):
 def render(W,html,out,w,h):
     env=dict(os.environ,NODE_PATH=subprocess.run(['npm','root','-g'],capture_output=True,text=True).stdout.strip())
     shutil.rmtree(f'{W}/{out}',ignore_errors=True);run(['node',f'{HERE}/render.js',html,out,str(w),str(h)],cwd=W,env=env)
-def enc(W,frames,out,start=None,n=None,audio=None):
+def enc(W,frames,out,start=None,n=None,audio=None,vbr=False):
     c=['ffmpeg','-y','-loglevel','error','-framerate','30']+(['-start_number',str(start)] if start is not None else [])+['-i',f'{W}/{frames}/%05d.jpg']
     if audio: c+=['-i',audio]
     if n: c+=['-frames:v',str(n)]
-    c+=['-c:v','libx264','-pix_fmt','yuv420p','-crf','17','-movflags','+faststart']+(['-c:a','aac','-b:a','160k','-shortest'] if audio else [])+[out];run(c)
+    rc=['-b:v','9.5M','-minrate','8.5M','-maxrate','12M','-bufsize','19M'] if vbr else ['-crf','17']
+    c+=['-c:v','libx264','-pix_fmt','yuv420p']+rc+['-movflags','+faststart']+(['-c:a','aac','-b:a','160k','-shortest'] if audio else [])+[out];run(c)
+def measure(f):
+    """빌드 후 숫자 검사(손으로 하던 ffprobe·loudnorm 측정)."""
+    p=json.loads(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration:stream=codec_type,bit_rate','-of','json',f],capture_output=True,text=True).stdout or '{}')
+    q={'duration_s':round(float(p.get('format',{}).get('duration',0)),2)}
+    vb=[s.get('bit_rate') for s in p.get('streams',[]) if s.get('codec_type')=='video']
+    q['video_kbps']=int(int(vb[0])/1000) if vb and vb[0] else None
+    if any(s.get('codec_type')=='audio' for s in p.get('streams',[])):
+        r=subprocess.run(['ffmpeg','-hide_banner','-i',f,'-vn','-af','loudnorm=print_format=json','-f','null','-'],capture_output=True,text=True).stderr
+        m=re.search(r'\{[^{}]*"input_i"[^{}]*\}',r)
+        if m:
+            j=json.loads(m.group(0));q['lufs']=float(j['input_i']);q['tp']=float(j['input_tp'])
+    return q
+def share(used):
+    t={}
+    for u in used: t[u['key']]=t.get(u['key'],0)+max(0,u['end']-u['start'])
+    s=sum(t.values()) or 1
+    return {k:round(v/s,2) for k,v in t.items()}
 def freeze(f):
     r=subprocess.run(['ffmpeg','-hide_banner','-i',f,'-vf','freezedetect=n=0.003:d=0.5','-an','-f','null','-'],capture_output=True,text=True).stderr
     return [l.split('freeze_start: ')[1] for l in r.splitlines() if 'freeze_start' in l]
@@ -112,7 +134,12 @@ def main():
         for i,s_ in enumerate(sc): used.append({'key':f"steam:{s_.get('appid',spec['appid'])}:{s_.get('movie',spec.get('movie',0))}",'name':spec.get('name',str(spec['appid'])),'start':s_['ss'],'end':s_['ss']+D[i]})
     audio=None
     if vdir: audio=f'{W}/mix.wav';mix(W,fs,D,music,audio)
-    enc(W,'freel',f'{O}/reel.mp4',audio=audio);bad+=[('reel',x) for x in freeze(f'{O}/reel.mp4')]
+    enc(W,'freel',f'{O}/reel.mp4',audio=audio,vbr=spec.get('enc')=='vbr');bad+=[('reel',x) for x in freeze(f'{O}/reel.mp4')]
+    qa=measure(f'{O}/reel.mp4');qa['builder_version']=BUILDER_VERSION
+    ss=share(used[1::2] if spec['type']=='calendar' else used)  # calendar는 (카드, 릴스) 쌍이라 릴스 구간만
+    warn=[f'한 원본 {int(v*100)}%: {k}' for k,v in ss.items() if v>0.40]
+    if qa.get('video_kbps') and qa['video_kbps']<8000: warn.append(f"video_kbps {qa['video_kbps']} < 8000 (spec \"enc\":\"vbr\")")
+    if 'lufs' in qa and abs(qa['lufs']+14)>0.5: warn.append(f"LUFS {qa['lufs']} (목표 -14±0.5)")
     # 커버: 첫 장면 2.4초. 프로필 그리드는 3:4라 위아래 240px씩 잘린다 → 핵심 글자는 y 300~1620 안
     run(['ffmpeg','-y','-loglevel','error','-ss','2.4','-i',f'{O}/reel.mp4','-frames:v','1','-q:v','2',f'{O}/cover.jpg'])
     # 2026-12-05 사장님 확정: 커버는 LOADOUT 틀(tools/thumb/playn_cover.py). spec["cover"]가 있으면 그걸로 덮어쓴다
@@ -121,6 +148,6 @@ def main():
         json.dump(cv,open(cj,'w'),ensure_ascii=False)
         run(['python3',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','thumb','playn_cover.py'),cj,f'{O}/cover.jpg'])
     reg='skip' if bad else reg_save(spec.get('reel_id'),used)
-    print(json.dumps({'out':O,'durs':D,'voice':bool(vdir),'freeze':bad,'clips':reg,'used':used},ensure_ascii=False))
+    print(json.dumps({'out':O,'durs':D,'voice':bool(vdir),'freeze':bad,'clips':reg,'used':used,'qa':qa,'src_share':ss,'warn':warn},ensure_ascii=False))
     if bad: sys.exit(2)
 main()

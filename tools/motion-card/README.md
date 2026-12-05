@@ -11,6 +11,8 @@ python3 tools/motion-card/build.py <spec> /tmp/work --voice <mNN.wav 폴더> --m
 - 결과: `/tmp/work/out/` 에 `card_01.mp4 …`(카드뉴스 장별 6초), `card_preview.mp4`, `reel.mp4`
 - 필요한 것: node `playwright`, `/usr/bin/google-chrome`, ffmpeg. 글꼴은 처음 실행할 때 npm에서 받는다
 - 0.5초 이상 멈춘 화면이 있으면 종료 코드 2로 끝난다. 그 장면의 `ss`(트레일러 시작 초)를 옮겨 다시 만든다
+- 출력 JSON `qa`(길이·LUFS·TP·video_kbps·builder_version)와 `src_share`(트레일러별 시간 비중), `warn`(한 원본 40% 초과·kbps 8000 미만·LUFS ±0.5 이탈)을 그대로 playn_reel_qa에 옮겨 적는다 (2026-12-06)
+- spec `"enc": "vbr"`: 릴스 최종 영상을 VBR 9.5M(minrate 8.5M)로 만든다. 기본 CRF 17은 등불 판 화면에서 5Mbps 안팎이라 q_hd(8000 이상)에 못 미친다(R244 테스트 5,013k → vbr 9,839k). 데일리 릴스는 넣는 것을 권장 (2026-12-06)
 
 ## spec
 - `type: "calendar"`: 한 달 묶음. 카드뉴스(4:5, 장당 6초) + 릴스(9:16)를 같이 만든다. `games[]`에 appid·movie·ss·날짜·칩·한 줄 설명
