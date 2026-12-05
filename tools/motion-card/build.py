@@ -115,6 +115,11 @@ def main():
     enc(W,'freel',f'{O}/reel.mp4',audio=audio);bad+=[('reel',x) for x in freeze(f'{O}/reel.mp4')]
     # 커버: 첫 장면 2.4초. 프로필 그리드는 3:4라 위아래 240px씩 잘린다 → 핵심 글자는 y 300~1620 안
     run(['ffmpeg','-y','-loglevel','error','-ss','2.4','-i',f'{O}/reel.mp4','-frames:v','1','-q:v','2',f'{O}/cover.jpg'])
+    # 2026-12-05 사장님 확정: 커버는 LOADOUT 틀(tools/thumb/playn_cover.py). spec["cover"]가 있으면 그걸로 덮어쓴다
+    if spec.get('cover'):
+        cj=f'{W}/cover.json';cv=dict(spec['cover']);cv.setdefault('appid',spec.get('appid'))
+        json.dump(cv,open(cj,'w'),ensure_ascii=False)
+        run(['python3',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','thumb','playn_cover.py'),cj,f'{O}/cover.jpg'])
     reg='skip' if bad else reg_save(spec.get('reel_id'),used)
     print(json.dumps({'out':O,'durs':D,'voice':bool(vdir),'freeze':bad,'clips':reg,'used':used},ensure_ascii=False))
     if bad: sys.exit(2)

@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- 플레이앤 릴스 커버 (LOADOUT 틀, 사장님 확정 2026-12-05 "이제부터 우리 썸네일 이거로") -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:Pretendard,sans-serif;--c:#FFC83D}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:blur(40px) brightness(.62);transform:scale(1.2)}
+.fg{position:absolute;left:0;top:285px;width:1080px;height:1350px;background-size:cover;background-position:center}
+.sh{position:absolute;left:0;right:0}
+.top{top:0;height:760px;background:linear-gradient(rgba(0,0,0,.7) 0%,rgba(0,0,0,.9) 40%,rgba(0,0,0,0) 100%)}
+.bot{bottom:0;height:900px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.8) 45%,#000 80%)}
+h1{position:absolute;top:330px;left:0;right:0;text-align:center;font-family:'Archivo Black',sans-serif;color:#fff;font-size:92px;letter-spacing:-1px;line-height:1;white-space:nowrap;text-shadow:0 4px 20px rgba(0,0,0,.6)}
+h1 b{color:var(--c);font-weight:400}
+.sub{position:absolute;top:440px;width:100%;text-align:center;color:#e8e8e8;font-size:30px;font-weight:600;letter-spacing:6px}
+.bub{position:absolute;background:#fff;color:#111;font-weight:800;font-size:40px;line-height:1.25;padding:20px 26px;border-radius:26px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.bub:empty{display:none}
+.l1{position:absolute;top:1300px;width:100%;text-align:center;color:#fff;font-weight:900;font-size:96px;letter-spacing:-3px;text-shadow:0 4px 18px rgba(0,0,0,.7)}
+.l2{position:absolute;top:1420px;width:100%;text-align:center}
+.l2 span{display:inline-block;background:var(--c);color:#111;font-weight:900;font-size:104px;letter-spacing:-3px;padding:2px 26px 8px;line-height:1.1}
+.brand{position:absolute;top:1590px;width:100%;text-align:center;color:#fff;font-family:'Archivo Black';font-size:28px;letter-spacing:8px;opacity:.9}
+.src{position:absolute;top:1640px;width:100%;text-align:center;color:#aaa;font-size:22px}
+</style></head><body>
+<div class="bg" id="bg"></div><div class="fg" id="fg"></div><div class="sh top"></div><div class="sh bot"></div>
+<h1 id="t"></h1><div class="sub" id="s"></div><div class="bub" id="b"></div>
+<div class="l1" id="l1"></div><div class="l2"><span id="l2"></span></div>
+<div class="brand">PLAY N</div><div class="src" id="src"></div>
+<script>
+const C=JSON.parse(decodeURIComponent(location.hash.slice(1)));
+if(C.color)document.body.style.setProperty('--c',C.color);
+bg.style.backgroundImage=fg.style.backgroundImage=`url(${C.img})`;
+t.innerHTML=C.title.replace(/\^(.+?)\^/g,'<b>$1</b>');s.textContent=C.sub||'';b.innerHTML=(C.bubble||'').replace(/\n/g,'<br>');
+b.style.cssText+=C.bubble_pos||'left:70px;top:620px';l1.textContent=C.l1;l2.textContent=C.l2;src.textContent=C.src||'이미지: 공식 Steam';
+document.fonts.ready.then(()=>{const w=t.scrollWidth;if(w>1000)t.style.fontSize=Math.floor(92*1000/w)+'px';document.body.dataset.ok=1});
+</script></body></html>
