@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>클로드 연말 결산 보는 법 · AI 문방구</title>
+<meta name="description" content="클로드 연말 결산 보는 법. 앱 설정의 Reflect에서 지난 1년 공식 결산을 열고, 내 컴퓨터의 클로드 코드 기록은 오픈소스 스킬 /claude-wrapped로 보는 방법과 기록 보관 설정을 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · CLAUDE WRAPPED</p><h1>클로드도 있어요<br><em>연말 결산</em> 보는 법</h1><p class="lead">댓글 남겨주셔서 고마워요. 앱에 있는 공식 결산(Reflect)과 클로드 코드 기록을 보는 오픈소스 스킬, 두 가지 방법을 정리했어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>공식 결산 (Reflect)</h2><div class="card"><p>웹이나 데스크톱 앱에서 <b>설정 → Wellbeing → Reflect의 'View'</b>를 누르고, 위 드롭다운을 <b>지난 1년(past year)</b>으로 바꿔요. 휴대폰은 메뉴 → 내 사진 → 설정 → Wellbeing → Reflect.</p><p style="margin-top:8px">Free·Pro·Max·Ultra 요금제에서 메모리가 켜져 있어야 보여요. Team·Enterprise는 안 돼요. 차례로 열리는 중이라 아직 안 보이면 나중에 다시 확인하세요.</p><img class="shot" src="img/w_reflect.jpg" alt="Reflect 여는 경로 공식 도움말 화면" loading="lazy" style="aspect-ratio:4/5"><p style="margin-top:8px">나오는 것: 가장 활발한 날, 피크 시간, 총 대화 수, 주제별 비율, 다음에 해 볼 것.</p><p style="margin-top:8px;color:var(--code)">12월 7일부터 예전 달 결산은 지워질 수 있어요. 남겨 두려면 설정 → Privacy에서 데이터 내보내기를 해 두세요.</p></div><h2><b>02</b>클로드 코드는 스킬로</h2><div class="card"><p>내 컴퓨터에서 돌린 클로드 코드 기록은 공식 결산에 안 들어가요. 오픈소스 스킬 Claude Wrapped(AIS, MIT 라이선스, 앤트로픽 공식 아님)가 내 컴퓨터 기록으로 스토리 페이지를 만들어요. Node 18 이상이 필요해요.</p><img class="shot" src="img/w_skill.jpg" alt="Claude Wrapped 스킬 예시 화면" loading="lazy" style="aspect-ratio:4/5"><p style="margin-top:8px">맥·리눅스 설치</p><div class="copy" data-c>git clone https://github.com/nateherkai/claude-wrapped ~/.claude/skills/claude-wrapped<button type="button">복사</button></div><p style="margin-top:8px">윈도 파워셸 설치</p><div class="copy" data-c>git clone https://github.com/nateherkai/claude-wrapped &quot;$env:USERPROFILE\.claude\skills\claude-wrapped&quot;<button type="button">복사</button></div><p style="margin-top:8px">새 클로드 코드 채팅에서 실행</p><div class="copy" data-c>/claude-wrapped<button type="button">복사</button></div></div><h2><b>03</b>공유 카드</h2><div class="card"><p>마지막에 1080x1920 공유 카드가 나와요. 프롬프트와 프로젝트 이름이 빠져서 그대로 올려도 돼요. 전체 페이지엔 첫 프롬프트와 폴더 이름이 보이니까 페이지는 나만 보세요.</p><img class="shot" src="img/w_card.jpg" alt="공유 카드 예시 세 가지 색" loading="lazy" style="aspect-ratio:4/5"></div><h2><b>04</b>내년엔 1년 치 다 잡기</h2><div class="card"><p>클로드 코드는 기본으로 30일 지난 대화 기록을 지워요. <code>~/.claude/settings.json</code>에 보관 기간을 넣어 두면 내년 결산에 1년 치가 다 들어가요. 이미 지워진 기록은 돌아오지 않아요.</p><img class="shot" src="img/w_keep.jpg" alt="cleanupPeriodDays 공식 문서 화면" loading="lazy" style="aspect-ratio:4/5"><div class="copy" data-c>{
+  &quot;cleanupPeriodDays&quot;: 400
+}<button type="button">복사</button></div></div><h2><b>CHECK</b>쓰기 전에 확인</h2><div class="card"><p>영상 속 결산 화면은 스킬 저장소에 있는 예시(지어낸 사용자 데이터)예요. 설치 전에 스킬 코드를 한 번 훑어보세요. 기록은 평문 파일로 내 컴퓨터에 남아요.</p></div><h2><b>REF</b>출처</h2><div class="card"><p><a href="https://support.claude.com/en/articles/15672559-see-your-monthly-recap" rel="noopener">Claude Help Center · See your monthly recap</a><br><a href="https://code.claude.com/docs/en/settings-reference#cleanupperioddays" rel="noopener">Claude Code Docs · cleanupPeriodDays</a><br><a href="https://github.com/nateherkai/claude-wrapped" rel="noopener">nateherkai/claude-wrapped (MIT)</a></p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['클로드 연말 결산 보는 법 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='wrapped_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
