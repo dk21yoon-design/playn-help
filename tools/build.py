@@ -321,13 +321,13 @@ POST_CSS = """
 
 EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿⬀-⯿️‍]+")
 def clean_txt(s): return re.sub(r"\s+", " ", EMOJI.sub(" ", s or "")).strip()
-def seo_title(p):
+def seo_title(p, full=False):
     """2026-12-05 SEO: 인스타 캡션(친구 태그·이모지) 대신 시리즈 제목에서 검색용 제목을 만든다. 게임 이름을 앞에, 60자 안."""
     s = clean_txt(re.sub(r"^(\s*\[[^\]]*\]\s*)+", "", p["series"] or "")) or clean_txt(p["headline"])
     if ", " in s and (p["series"] or "").startswith("[데일리]"):  # 게임 소개 편만 '게임 이름 — 설명' 순서로
         lead, name = s.rsplit(", ", 1)
         if 2 <= len(name) <= 45: s = f"{name} — {lead}"
-    return s if len(s) <= 46 else s[:45].rstrip(" ,·—(") + "…"
+    return s if full or len(s) <= 46 else s[:45].rstrip(" ,·—(") + "…"
 def seo_desc(p):
     t = clean_txt(p["text"])
     return t[:147].rstrip() + ("…" if len(t) > 147 else "")
@@ -360,7 +360,7 @@ def post_page(p, cats, related):
 <main class="pv">
   <div class="crumb"><a href="/">플레이앤</a> / <a href="/#magazine">게임 매거진</a> / {E(cat)}</div>
   <div class="ser">{E(cat)}</div>
-  <h1 class="disp">{E(title)}</h1>
+  <h1 class="disp">{E(seo_title(p, True))}</h1>
   {f'<p class="hook">{E(hook)}</p>' if hook and hook != title else ''}
   <div class="date">{p['date'].replace('-', '.')}</div>
   <div class="media">{media}</div>
