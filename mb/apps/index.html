@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>클로드 아티팩트를 앱으로 설치하기 · AI 문방구</title>
+<meta name="description" content="클로드 아티팩트를 맥·윈도 앱으로 설치하는 법. 공유 메뉴의 Install as app, 권한 세 단계, 앤트로픽 예시 앱과 바로 써 보는 만드는 문장을 공식 안내 기준으로 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · INSTALL AS APP</p><h1>클로드로 만든 걸<br><em>진짜 앱으로</em> 까는 법</h1><p class="lead">댓글 남겨주셔서 고마워요. 클로드 아티팩트를 맥·윈도 앱으로 설치하는 기능(베타, 11월 24일 발표)을 공식 안내 기준으로 정리했어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>설치하는 법</h2><div class="card"><p>클로드 맥·윈도 앱을 최신으로 업데이트하고, 매일 쓰는 아티팩트를 열어 <b>공유(Share) 메뉴 → Install as app</b>을 눌러요. 데스크톱 앱 창에서 아티팩트 제목 메뉴나 오른쪽 클릭으로도 돼요. 포장·서명이 필요 없고 내 클로드 계정을 써서 API 키나 따로 로그인할 것도 없어요.</p><img class="shot" src="img/i_dialog.jpg" alt="Install as app 확인 창 공식 영상 화면" loading="lazy" style="aspect-ratio:4/5"></div><h2><b>02</b>설치하면 달라지는 것</h2><div class="card"><p>내 아이콘이 생기고 클로드 밖에서 따로 창으로 열려요. 알림을 보내거나 메뉴 막대·트레이에 들어갈 수 있고, 아티팩트를 고치면 앱도 자동으로 바뀌어요. 앱이 클로드에 보내는 요청은 내 요금제 사용량에 들어가요. 열 때는 온라인에 로그인돼 있어야 해요.</p><img class="shot" src="img/i_icons.jpg" alt="앤트로픽 예시 앱 아이콘 화면" loading="lazy" style="aspect-ratio:4/5"></div><h2><b>03</b>권한 세 단계</h2><div class="card"><p>① 기본: 브라우저에서 되는 것만 ② 앱 권한: 항상 위 창·전역 단축키·알림처럼 클로드가 관리하는 기능 ③ 전체 권한: 프로그램 실행, 파일 읽기·수정·삭제. 업데이트할 때마다(내가 고친 것도) 다시 물어봐요. 전체 권한은 내가 만든 앱(Team·Enterprise는 같은 조직 사람 앱)에만 줄 수 있고, 앤트로픽이 앱을 미리 검사하지 않으니 믿는 앱에만 주세요.</p><img class="shot" src="img/i_perm.jpg" alt="권한 세 단계 정리" loading="lazy" style="aspect-ratio:4/5"></div><h2><b>04</b>바로 써 보는 만드는 문장</h2><div class="card"><p>클로드에 이렇게 보내고, 아티팩트로 써 본 뒤 앱으로 설치해요.</p><div class="copy" data-c>오늘 할 일 세 개만 적어 두는 작은 앱을 아티팩트로 만들어 줘. 체크하면 줄이 그어지고, 매일 아침 9시에 알림이 오게 해 줘. 나중에 Install as app으로 설치할 거야.<button type="button">복사</button></div><div class="copy" data-c>컴퓨터 화면 구석에 항상 떠 있는 25분 집중 타이머 앱을 아티팩트로 만들어 줘. 끝나면 알림을 보내 줘.<button type="button">복사</button></div></div><h2><b>05</b>예시 앱</h2><div class="card"><p>앤트로픽 사람들이 만든 예시: Wryneck(레이어 이미지 편집기), Phosphor(파일 관리자), Sift(폴더 정리), Tern(클로드가 돕는 터미널), Vitals(성능 보는 메뉴 막대 앱).</p><img class="shot" src="img/i_wry.jpg" alt="Wryneck 이미지 편집기 예시" loading="lazy" style="aspect-ratio:4/5"></div><h2><b>CHECK</b>쓰기 전에 확인</h2><div class="card"><p>모든 요금제에서 베타로 열리는 중이에요. Team은 기본으로 켜져 있고 전체 권한은 꺼져 있어요. Enterprise는 소유자가 켜야 해요. HIPAA 조직은 못 써요. Claude Docs·Slides·Sheets 아티팩트는 설치할 수 없어요.</p></div><h2><b>REF</b>출처</h2><div class="card"><p><a href="https://claude.com/resources/articles/install-as-app" rel="noopener">Claude · Turn artifacts into Mac and Windows apps (2026-11-24)</a><br>Claude Help Center · Install an artifact as an app</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['클로드 아티팩트를 앱으로 설치하기 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='apps_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
