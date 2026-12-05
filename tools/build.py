@@ -369,7 +369,8 @@ def post_page(p, cats, related):
   <div class="acts"><a class="btn pink" href="{E(p['insta'] or 'https://www.instagram.com/playn_no.1/')}" target="_blank" rel="noopener">인스타그램에서 보기</a><a class="btn ghost" href="/#magazine">매거진 목록</a></div>
   <section class="s"><h2 class="disp" style="font-size:22px">같은 주제 글</h2><div class="more">{rel}</div></section>
   <section class="s"><h2 class="disp" style="font-size:22px">친구들이랑 직접 해보고 싶다면</h2><p class="sub">게이밍 PC 5대와 프로 기어가 있는 홍대·연남 게임파티룸이에요.</p>
-    <div class="acts"><a class="btn lamp" href="/?mood=arena">오늘 밤 1인 요금 보기</a><a class="btn ghost" href="/?mood=arena#deals">이번 주 빈자리 보기</a></div></section>
+    <div class="acts"><a class="btn lamp" href="/?mood=arena">오늘 밤 1인 요금 보기</a><a class="btn ghost" href="/?mood=arena#deals">이번 주 빈자리 보기</a></div>
+    <div class="acts"><a class="btn ghost" href="/hongdae/">홍대 게임파티룸 홍대루프탑점</a><a class="btn ghost" href="/yeonnam/">연남동 게임파티룸 연남루프탑점</a><a class="btn ghost" href="/yeontral/">연트럴파크 게임파티룸</a></div></section>
 </main>
 {FOOT}
 </body></html>"""
@@ -396,7 +397,16 @@ FOR_PAGES = [
               ("밤새 먹고 마시기","배달·주류 반입 가능, 루프탑 바베큐 1인 1만원")],
        picks=["주요 일정: 10/16 개막 · 10/24~11/1 스위스 스테이지 · 11/4~7 8강 · 11/8~9 4강 · 11/15 결승 (한국 시간 기준, 대회 공식 일정 확인)", "추천: 야간 패키지 19:00~다음 날 09:30"],
        note="경기 일정은 대회 사정에 따라 바뀔 수 있어요. 자세한 정리는 매거진 '롤드컵 2026 관람 가이드'에 있어요. 리그 오브 레전드와 롤드컵은 Riot Games의 상표이며, 플레이앤은 Riot Games와 관련이 없어요."),
-  dict(slug="birthday", title="생일은 게임하고 고기 굽고 노래까지", kicker="생일·기념일 파티",
+  dict(slug="yearend", title="올해 송년회, 술집 말고 우리끼리", kicker="연말 송년회·망년회", seo="홍대 송년회 장소 · 게임하고 고기 굽는 연말 파티룸 플레이앤",
+       desc="홍대 송년회·망년회 장소 찾는다면 플레이앤. 최대 16명 단독 루프탑에서 게임 대회, 노래방, 루프탑 바베큐까지. 배달 음식과 주류도 가져올 수 있어요.",
+       lead="술집에서 소리 지르며 대화하는 송년회 대신 우리끼리 한 층을 통째로 써요. 저녁엔 팀 나눠 게임 대회, 이긴 팀은 루프탑에서 쉬고 진 팀은 고기 굽기. 밤새 노래방까지.",
+       perks=[("최대 16명 단독 공간","홍대·연남루프탑점은 한 층 전체 + 루프탑을 우리 팀만 써요"),
+              ("송년회 게임 대회","PC 5대로 롤·발로란트 팀 대항전, TV·콘솔·보드게임으로 쉬는 팀도 심심하지 않아요"),
+              ("먹고 마시기 자유","배달·주류 반입 가능, 일회용품·술잔 구비, 루프탑 바베큐 1인 1만원")],
+       picks=["회사·동아리 송년회는 저녁부터 다음 날 아침까지 야간 패키지(19:00~다음 날 09:30)", "하루 종일이면 통대관(12:00~다음 날 10:00)",
+              "12/24·25·31과 1/1은 성수기 요금이 적용돼요 · 연말 금·토 밤은 빨리 차요"],
+       note="6번째 사람부터 1명당 2만원 · 보증금 별도 · 단체 문의 010-8339-5818 (문자 환영)", cta=("송년회 날짜 잡기", "/book/")),
+  dict(slug="birthday", title="생일은 게임하고 고기 굽고 노래까지", kicker="생일·기념일 파티", seo="홍대 생일파티 장소 · 게임하고 고기 굽는 파티룸 플레이앤",
        desc="홍대 생일파티 장소 찾는다면 플레이앤. 게이밍 PC, 노래방, 보드게임, 루프탑 바베큐까지 최대 16명이 단독으로 써요. 배달 음식과 주류도 가져올 수 있어요.",
        lead="파티룸은 많은데 할 게 없어서 금방 지루해지죠. 플레이앤은 PC 게임, 콘솔, 노래방, 보드게임, 루프탑 바베큐를 돌아가며 하다 보면 시간이 모자라요.",
        perks=[("최대 16명","홍대·연남루프탑점 단독층 루프탑"),
@@ -404,7 +414,7 @@ FOR_PAGES = [
               ("음식은 자유롭게","배달·주류 반입 가능, 일회용품·술잔 구비, 루프탑 바베큐")],
        picks=["하루 종일 놀려면 통대관(12:00~다음 날 10:00)", "6번째 사람부터 1명당 2만원 · 보증금 20만원 별도"],
        note="파티 소품 사용 기준은 예약 후 호스트에게 확인해 주세요."),
-  dict(slug="club", title="동아리·과·회사 내전은 여기서", kicker="단체 내전·팀빌딩",
+  dict(slug="club", title="동아리·과·회사 내전은 여기서", kicker="단체 내전·팀빌딩", seo="홍대 동아리 내전·회사 팀빌딩 장소 · 게임파티룸 플레이앤",
        desc="롤·발로란트 동아리 내전, 과 MT, 회사 팀빌딩까지. 프로 장비 PC 5대와 루프탑이 있는 홍대 게임파티룸 플레이앤. 내전 뒤에는 루프탑 바베큐로 뒤풀이까지 한 번에 해요.",
        lead="5대5 내전은 PC방보다 한 공간에서 하는 게 열 배 재밌어요. 지는 팀이 고기 굽기, 이긴 팀은 루프탑에서 쉬기.",
        perks=[("팀 교대 내전","PC 5대로 한 팀씩 교대 · 나머지는 TV·노래방·보드게임"),
@@ -431,7 +441,7 @@ def for_page(f):
     return f"""<!doctype html>
 <html lang="ko"><head>
 {HEAD_COMMON}
-<title>{E(f['title'])} | 플레이앤 {E(f['kicker'])}</title>
+<title>{E(f.get('seo') or (f['title'] + ' | 플레이앤 ' + f['kicker']))}</title>
 <meta name="description" content="{E(f['desc'])}">
 <link rel="canonical" href="{SITE}/for/{f['slug']}/">
 <meta property="og:title" content="{E(f['title'])}"><meta property="og:description" content="{E(f['desc'])}"><meta property="og:image" content="{SITE}/assets/og.png"><meta property="og:url" content="{SITE}/for/{f['slug']}/">
