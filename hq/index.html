@@ -1238,7 +1238,7 @@ function dataSection(){const s=el("section");s.id="data";
     w.innerHTML=`<h3><a href="${H(x.url)}" target="_blank" rel="noopener" style="color:var(--ink)">${H(x.name)}</a> <span class="tag ok" style="margin-left:8px">운영 중${x.launched?" · "+H(x.launched.slice(5).replace("-","/"))+" 오픈":""}</span></h3>
      <p style="margin:2px 0 10px;color:var(--mute);font-size:14px">${H(x.desc||"")}</p>
      <div class="ds-k"><div><small>제휴 수익</small><b>${W(earn)}</b><span>구매 ${n(orders)}건 · 클릭 ${n(clicks)}</span></div>
-      <div><small>최근 하루 조회수</small><b>${n(last.pv)}</b><span>${last.d?H(last.d.slice(5).replace("-","/"))+" · ":""}방문 ${n(last.uv)}</span></div>
+      <div><small>최근 하루 조회수</small><b>${n(last.pv)}</b><span>${last.d?H(last.d.slice(5).replace("-","/"))+" · ":""}방문 ${n(last.uv)}${x.traffic&&x.traffic.live?" · 실시간":""}</span></div>
       <div><small>구글 검색 클릭</small><b>${n(g.clicks)}</b><span>노출 ${n(g.impr)} · ${H(g.period||"")}</span></div>
       <div><small>구글 색인 / 만든 페이지</small><b>${n(P.indexed)} / ${n(P.built)}</b><span>사이트맵 ${n(P.sitemap)}개</span></div></div>
      <h3 style="margin-top:6px">제휴별 성과</h3>
