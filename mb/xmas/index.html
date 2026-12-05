@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>제미나이 연말 프롬프트 선물·여행·요리 · AI 문방구</title>
+<meta name="description" content="구글이 12월 3일 공개한 연말 제미나이 이용 경향과 공식 예시 프롬프트를 한국 상황에 맞게 바꿨어요. 선물·여행·요리 세 가지를 괄호만 바꿔 바로 쓰는 문장으로 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · GEMINI HOLIDAY</p><h1>연말 선물<br><em>제미나이한테</em> 물어보세요</h1><p class="lead">댓글 남겨주셔서 고마워요. 구글이 12월 3일 공개한 연말 제미나이 이용 경향(미국 데이터)과 공식 예시 프롬프트를 한국 상황에 맞게 바꿔 정리했어요. 괄호 안만 내 상황으로 바꿔 쓰면 돼요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button>
+<div class="res" style="margin-top:28px"><div><b>3</b><span>연말에 많이 묻는 것 (선물·여행·요리)</span></div><div><b>3:2</b><span>엄마 선물 : 아빠 선물 질문</span></div><div><b>약 4배</b><span>추수감사절 당일 재료 대체 질문</span></div></div>
+<h2><b>01</b>선물</h2><div class="card"><p>받을 사람이 좋아하는 것과 예산을 같이 적어요. 구글 데이터에선 연인 100달러, 부모님·형제 50달러, 회사 선물 교환 25달러 예산이 가장 많았어요.</p><div class="copy" data-c>(정원 가꾸기)를 좋아하는 엄마한테 줄 선물 5개 추천해 줘. 예산은 (5만 원)이야.<button type="button">복사</button></div><div class="copy" data-c>회사 마니또 선물로 (2만 원) 아래 무난한 것 5개, (5만 원) 가까운 조금 좋은 것 5개 추천해 줘.<button type="button">복사</button></div><div class="copy" data-c>애인한테 줄 연말 선물 아이디어 줘. 물건이랑 같이 할 수 있는 경험을 섞어서. 예산은 (10만 원).<button type="button">복사</button></div><div class="copy" data-c>(시부모님, 언니, 조카, 팀장님, 옆집)에 줄 선물 목록을 만들어 줘. 전부 합쳐 (30만 원) 넘지 않게.<button type="button">복사</button></div><img class="shot" src="img/mom.jpg" alt="엄마 선물 질문이 아빠보다 많았다는 구글 데이터" loading="lazy"></div>
+<h2><b>02</b>여행</h2><div class="card"><p>며칠, 하루 예산, 누구랑 가는지를 넣으면 일정표가 나와요.</p><div class="copy" data-c>(부모님)이랑 (3박 4일 오사카) 가. 하루 예산 (15만 원)으로 일정표 짜 줘. 오후엔 쉬는 시간도 넣어 줘.<button type="button">복사</button></div><div class="copy" data-c>(4일 도시 여행, 4일 스키, 7일 휴양지) 중에 고민 중이야. 각각 하루 예산을 현실적으로 나눠서 어디가 제일 가성비 좋은지 보여 줘.<button type="button">복사</button></div></div>
+<h2><b>03</b>요리</h2><div class="card"><p>요리하다 재료가 떨어지면 없는 재료를 그대로 말해요.</p><div class="copy" data-c>(잡채) 만드는 중인데 (진간장)이 떨어졌어. 집에 있는 걸로 뭘 대신 써?<button type="button">복사</button></div><div class="copy" data-c>냉장고에 (두부, 계란, 대파) 남았어. 30분 안에 만드는 요리 3개 알려 줘.<button type="button">복사</button></div><div class="copy" data-c>손님 중에 (유제품)을 못 먹는 사람이 있어. (케이크) 레시피를 어떻게 바꾸면 돼?<button type="button">복사</button></div><img class="shot" src="img/three.jpg" alt="연말 제미나이 질문 세 가지 선물 여행 요리" loading="lazy"></div>
+<h2><b>REF</b>출처</h2><div class="card"><p><a href="https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/" rel="noopener">Google Blog · 3 Gemini holiday trends — and prompts to try (2026-12-03)</a><br>데이터는 미국 영어 사용자 기준(10월 31일~11월 29일)이고, 프롬프트는 공식 예시를 한국 상황에 맞게 바꾼 거예요.</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['제미나이 연말 프롬프트 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='xmas_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>

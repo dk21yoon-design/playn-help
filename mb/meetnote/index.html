@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>노션 노트테이커 처음 켜는 법 · AI 문방구</title>
+<meta name="description" content="노션이 12월 1일 발표한 회의록 AI 노트테이커를 처음 켜는 순서. 캘린더 연결, 줌·구글 미트 말한 사람 표시, 회의 뒤 할 일로 바꾸기와 바로 쓰는 문장을 노션 공식 자료 기준으로 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · NOTION NOTETAKER</p><h1>노션 안에<br><em>회의록 AI</em> 생겼어요</h1><p class="lead">댓글 남겨주셔서 고마워요. 노션이 12월 1일 발표한 노트테이커(Notion Notetaker)를 처음 켜는 순서대로 정리했어요. 노션 공식 발표와 제품 페이지 기준이에요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button>
+<h2><b>01</b>처음 켜는 순서</h2><div class="card"><ol class="steps"><li><strong>노션 데스크톱 앱으로 열기</strong><p>노션은 데스크톱 앱에서 쓰는 걸 권해요. notion.com/meet 에서 노트테이커 설정을 열 수 있어요.</p></li><li><strong>캘린더 연결</strong><p>연결해 두면 회의가 시작될 때 알아서 받아 적기 시작해요. 회의 노트도 정해 둔 자리에 저장돼요.</p></li><li><strong>줌·구글 미트는 하나 더</strong><p>줌은 노션의 줌 연결 설정을, 구글 미트는 크롬 확장(Notion Meetings add-on)을 깔면 누가 말했는지 이름까지 붙어요.</p></li><li><strong>회의 끝나면 할 일로 바꾸기</strong><p>요약과 할 일이 자동으로 정리되고, 회의 노트에서 후속 할 일 만들기를 누르면 담당자·날짜가 붙은 할 일 목록이 돼요.</p></li></ol><img class="shot" src="img/flow.jpg" alt="노션 노트테이커 회의 참여부터 요약까지 흐름" loading="lazy"></div>
+<h2><b>02</b>이럴 때 쓰면 좋아요</h2><div class="grid"><div class="card"><h3>화상회의</h3><p>줌, 구글 미트, 팀즈 등 화상회의 툴은 다 돼요.</p></div><div class="card"><h3>혼자 아이디어</h3><p>휴대폰 노션 앱(iOS·안드로이드)으로 커피챗이나 혼자 말한 아이디어도 받아 적어요.</p></div><div class="card"><h3>회의 후 문서</h3><p>받아 적은 내용으로 기획서·계획 문서를 바로 시작해요.</p></div><div class="card"><h3>AI 에이전트 연결</h3><p>클로드·ChatGPT 같은 에이전트가 노션의 회의 기록을 찾아 쓸 수 있어요.</p></div></div><img class="shot" src="img/spk.jpg" alt="노션 노트테이커 말한 사람 이름 표시 화면" loading="lazy">
+<h2><b>03</b>알아 둘 것</h2><div class="card"><h3>AI 학습엔 안 써요</h3><p>노션은 회의 내용이 AI 모델 학습에 쓰이지 않는다고 밝혔어요.</p></div><div class="card"><h3>녹음 전에 알리기</h3><p>워크스페이스 관리자가 녹음 안내 방식을 정할 수 있어요. 참석자에게 받아 적는 중이라고 먼저 알려 주세요.</p></div><div class="card"><h3>요금제</h3><p>쓸 수 있는 범위는 요금제마다 다를 수 있어요. 노션 요금 페이지에서 확인하세요.</p></div>
+<h2><b>04</b>바로 쓰는 문장</h2><div class="card"><p>회의 노트에서 노션 AI에 이렇게 물어보세요.</p><div class="copy" data-c>이 회의에서 정한 할 일을 담당자와 마감일별로 표로 정리해 줘.<button type="button">복사</button></div><div class="copy" data-c>이 회의 내용으로 참석자에게 보낼 후속 메일 초안을 써 줘. 결정된 것, 할 일, 다음 회의 날짜 순서로.<button type="button">복사</button></div><div class="copy" data-c>지난 4번의 회의에서 계속 미뤄진 안건만 골라 줘.<button type="button">복사</button></div></div>
+<h2><b>REF</b>출처</h2><div class="card"><p><a href="https://www.notion.com/releases/2026-12-01" rel="noopener">Notion Releases · Introducing: Notion Notetaker (2026-12-01)</a><br><a href="https://www.notion.com/product/notetaker" rel="noopener">Notion · Notion Notetaker 제품 페이지</a></p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['노션 노트테이커 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='meetnote_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
