@@ -512,6 +512,24 @@ footer{color:var(--dim);font-size:12.5px;padding-bottom:40px}
 .wx-bd{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
 .wx-bd .g{font-size:12px;color:var(--dim);font-weight:700}.wx-bd .t{font-size:14px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .wx-bd .m{margin-top:auto;display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12.5px;color:var(--mute)}
+.pf-g{margin-top:18px}.pf-g h3{margin:0 0 8px;font-size:16px}.pf-g h3 small{font-size:13px;color:var(--dim);font-weight:500;margin-left:6px}
+.pf-k{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.pf-k a{display:flex;flex-direction:column;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px;color:inherit;text-decoration:none;min-height:44px;transition:border-color .2s cubic-bezier(.16,1,.3,1)}
+.pf-k a:hover{border-color:var(--line2)}.pf-k a:focus-visible,.pf-top a:focus-visible,.pf-todo a:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}
+.pf-k small{color:var(--mute);font-size:13px}.pf-k b{font-family:var(--f-disp);font-weight:400;font-size:26px;line-height:1.15;font-variant-numeric:tabular-nums}.pf-k em{font-style:normal;font-size:13px;color:var(--dim)}
+.pf-k i,.pf-tb i{font-style:normal;font-weight:700}.pf-w{font-family:Pretendard,sans-serif;font-size:15px;color:var(--dim)}
+.pf-tb{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);overflow-x:auto}
+.pf-tb table{width:100%;border-collapse:collapse;font-size:14px;min-width:760px}.pf-tb th,.pf-tb td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+.pf-tb th{color:var(--dim);font-size:12.5px;font-weight:700}.pf-tb .n{text-align:right;font-variant-numeric:tabular-nums}.pf-tb a{color:var(--ink)}.pf-tb small{color:var(--dim);margin-left:4px}
+.pf-todo{list-style:none;margin:0;padding:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm)}
+.pf-todo li{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:14px}.pf-todo li:last-child{border-bottom:0}
+.pf-todo li span{flex:1}.pf-todo a{color:var(--lamp);font-weight:700;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}
+.pf-todo .d{width:9px;height:9px;border-radius:50%;flex:none;background:var(--info)}.pf-todo .d.crit{background:var(--crit)}.pf-todo .d.warn{background:var(--warn)}.pf-todo .d.ok{background:var(--ok)}
+.pf-top{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.pf-top a{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);padding:8px 14px 8px 8px;color:inherit;text-decoration:none}
+.pf-top img,.pf-top .ph{width:48px;height:64px;object-fit:cover;border-radius:8px;flex:none;background:var(--deep)}
+.pf-top .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.pf-top .tx span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pf-top .tx small{color:var(--dim);font-size:12.5px}
+.pf-top b{font-family:var(--f-disp);font-weight:400;font-size:20px;text-align:right;font-variant-numeric:tabular-nums}.pf-top b small{display:block;font-family:Pretendard,sans-serif;font-size:12px;color:var(--dim)}
 .wx-top{margin-top:14px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);overflow-x:auto}
 .wx-top table{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}.wx-top th,.wx-top td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
 .wx-top th{color:var(--dim);font-size:12.5px;font-weight:700}.wx-top td.n{text-align:right;font-variant-numeric:tabular-nums}.wx-top th.n{text-align:right}
@@ -640,9 +658,9 @@ function logoHTML(B,cls="blogo"){return B.logo?`<img class="${cls}" src="${B.log
 /* ── 렌더 ── */
 function renderCats(){const c=$("#cats");c.innerHTML="";
   const all=issuesOf("all");
-  const TI={data:"M3 12h4l3-8 4 16 3-8h4",wk:"M4 20V12M9 20V6M14 20v-9M19 20V9M2 20h20",aboard:"M4 5h16v14H4zM4 10h16M10 5v14",stats:"M3 17l5-5 4 3 7-8M21 7v5h-5",crew:"M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5",event:"M7 4h10v5a5 5 0 01-10 0zM12 14v4M8 20h8",content:"M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",ai:"M12 3l2.2 5.3L20 9l-4.5 3.8L17 19l-5-3-5 3 1.5-6.2L4 9l5.8-.7z",rev:"M4 20V10M10 20V4M16 20v-7M22 20H2",cpay:"M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h3",cal:"M7 3v3M17 3v3M4 8h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1zM8 12h3v3H8z",clean:"M4 20h16M7 20l2-9h6l2 9M10 11V4h4v7",settle:"M4 7h16v10H4zM4 11h16M8 15h3",req:"M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",cmgr:"M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5",admin:"M4 6h16M4 12h16M4 18h16",auto:"M12 8a4 4 0 100 8 4 4 0 000-8zm8.9 5.3l1.6 1.2-2 3.5-1.9-.7a8 8 0 01-2.2 1.3L16 20.5h-4l-.4-1.9a8 8 0 01-2.2-1.3l-1.9.7-2-3.5 1.6-1.2a8 8 0 010-2.6L5.5 9.5l2-3.5 1.9.7a8 8 0 012.2-1.3L12 3.5h4l.4 1.9a8 8 0 012.2 1.3l1.9-.7 2 3.5-1.6 1.2a8 8 0 010 2.6z",maker:"M8 5v14l11-7z",music:"M9 18V6l11-2v12M9 18a3 3 0 11-3-3 3 3 0 013 3zm11-2a3 3 0 11-3-3 3 3 0 013 3z",skills:"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z",works:"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",chan:"M3 20h18M6 16V9M11 16V5M16 16v-4M21 16V8",refs:"M12 3a9 9 0 100 18 9 9 0 000-18zm0 4a5 5 0 100 10 5 5 0 000-10zm0 3a2 2 0 100 4 2 2 0 000-4z"};
+  const TI={perf:"M4 19V5M4 19h16M8 15l3-4 3 2 5-6",data:"M3 12h4l3-8 4 16 3-8h4",wk:"M4 20V12M9 20V6M14 20v-9M19 20V9M2 20h20",aboard:"M4 5h16v14H4zM4 10h16M10 5v14",stats:"M3 17l5-5 4 3 7-8M21 7v5h-5",crew:"M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5",event:"M7 4h10v5a5 5 0 01-10 0zM12 14v4M8 20h8",content:"M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",ai:"M12 3l2.2 5.3L20 9l-4.5 3.8L17 19l-5-3-5 3 1.5-6.2L4 9l5.8-.7z",rev:"M4 20V10M10 20V4M16 20v-7M22 20H2",cpay:"M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h3",cal:"M7 3v3M17 3v3M4 8h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1zM8 12h3v3H8z",clean:"M4 20h16M7 20l2-9h6l2 9M10 11V4h4v7",settle:"M4 7h16v10H4zM4 11h16M8 15h3",req:"M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",cmgr:"M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5",admin:"M4 6h16M4 12h16M4 18h16",auto:"M12 8a4 4 0 100 8 4 4 0 000-8zm8.9 5.3l1.6 1.2-2 3.5-1.9-.7a8 8 0 01-2.2 1.3L16 20.5h-4l-.4-1.9a8 8 0 01-2.2-1.3l-1.9.7-2-3.5 1.6-1.2a8 8 0 010-2.6L5.5 9.5l2-3.5 1.9.7a8 8 0 012.2-1.3L12 3.5h4l.4 1.9a8 8 0 012.2 1.3l1.9-.7 2 3.5-1.6 1.2a8 8 0 010 2.6z",maker:"M8 5v14l11-7z",music:"M9 18V6l11-2v12M9 18a3 3 0 11-3-3 3 3 0 013 3zm11-2a3 3 0 11-3-3 3 3 0 013 3z",skills:"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z",works:"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",chan:"M3 20h18M6 16V9M11 16V5M16 16v-4M21 16V8",refs:"M12 3a9 9 0 100 18 9 9 0 000-18zm0 4a5 5 0 100 10 5 5 0 000-10zm0 3a2 2 0 100 4 2 2 0 000-4z"};
   const tool=(id,name,bg)=>({id,name,svg:TI[id],monoBg:bg});
-  const groups=[["오늘",[{id:"all",name:"전체",logo:"img/playn.webp"},tool("cal","예약·정산 캘린더","#4A1830"),tool("req","예약 신청","#241F63"),tool("aboard","예약 현황 표","#241F63"),tool("clean","청소 캘린더","#123A2C"),tool("cmgr","청소 매니저","#173247")]],
+  const groups=[["오늘",[{id:"all",name:"전체",logo:"img/playn.webp"},tool("perf","성과판","#E0185E"),tool("cal","예약·정산 캘린더","#4A1830"),tool("req","예약 신청","#241F63"),tool("aboard","예약 현황 표","#241F63"),tool("clean","청소 캘린더","#123A2C"),tool("cmgr","청소 매니저","#173247")]],
    ["돈",[tool("rev","월 매출","#4A1830"),tool("wk","주간 매출","#4A1830"),tool("settle","보증금 정산","#3A2A00"),tool("cpay","청소비 정산","#3A2A00"),tool("ai","AI 구독","#2B2770"),tool("data","데이터 사이트","#123A2C")]],
    ["콘텐츠",[tool("works","결과물·성과","#E0185E"),tool("chan","채널 현황","#1F5FD1"),...BRANDS,tool("maker","릴스 생성기","#3A1F00"),tool("music","릴스 음악","#3A0F2A"),tool("refs","레퍼런스 랩","#123A2C")]],
    ["관리",[tool("auto","자동화","#241F63"),tool("skills","스킬 레이더","#3A2A00"),tool("stats","방문 분석","#2B2770"),tool("crew","멤버·군인","#2B2770"),tool("event","이벤트·리그","#2B2770"),tool("content","후기·재고","#2B2770")]]];
@@ -1171,13 +1189,13 @@ function cpaySection(){const s=el("section");s.id="cpay";const t=kToday();
 /* ── 월 매출 (2026-11-08): 스클 예약은 실제 결제액, 네이버·플레이스·현금 등 외부예약은 요금표(요일 등급) 기준 추정 ── */
 const PKGN={day:"주간",night:"야간",full:"통대관",couple:"커플·2인",ext:"연장",time:"시간제"},SRCN={sc:"스페이스클라우드",naver:"네이버",place:"플레이스",cash:"현금·직접",home:"홈페이지",airbnb:"에어비앤비"};
 const SRCC={sc:"#8FA3FF",naver:"#3DDC97",place:"#26B37A",cash:"#FFB547",home:"#FF2E6E",airbnb:"#FF8A8D"},PKGC={day:"#FFB547",night:"#8FA3FF",full:"#FF2E6E",couple:"#C08BFF",ext:"#3DDC97",time:"#3DF2FF"};
-async function loadRev(y){if(REVBUSY)return;REVBUSY=true;const j=await fetch(FN+"playn-admin",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"revenue",year:y,key:KEY})}).then(r=>r.json()).catch(()=>({ok:false,error:"연결이 끊겼어요"}));REVBUSY=false;REV=j.ok?j:{err:j.error||"못 불러왔어요"};if(VIEW==="rev")render(true)}
+async function loadRev(y){if(REVBUSY)return;REVBUSY=true;const j=await fetch(FN+"playn-admin",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"revenue",year:y,key:KEY})}).then(r=>r.json()).catch(()=>({ok:false,error:"연결이 끊겼어요"}));REVBUSY=false;REV=j.ok?j:{err:j.error||"못 불러왔어요"};if(VIEW==="rev"||VIEW==="perf")render(true)}
 const man=n=>{n=Math.round(n/10000);return n>=10000?(n/10000).toFixed(n%10000?1:0)+"억":fmt(n)+"만"};
 /* 채널 현황 (2026-12-04): 운영 채널 구독·조회·홈페이지 유입을 한 화면에. 숫자는 매일 06시·21시(KST) 서버 수집 + PC 작업 때 들어온 값, 비교는 어제·7일 전 */
 let CHN=null,CHNBUSY=false,CHN_AT=0;
 async function loadChan(force){if(CHNBUSY||(!force&&CHN&&Date.now()-CHN_AT<300e3))return;CHNBUSY=true;
   const j=await fetch(FN+"playn-admin",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"channels",key:KEY})}).then(r=>r.json()).catch(()=>({ok:false,error:"연결이 끊겼어요"}));
-  CHNBUSY=false;CHN=j.ok?j:{err:j.error||"못 불러왔어요"};CHN_AT=Date.now();if(VIEW==="chan")render(true)}
+  CHNBUSY=false;CHN=j.ok?j:{err:j.error||"못 불러왔어요"};CHN_AT=Date.now();if(VIEW==="chan"||VIEW==="perf")render(true)}
 function chanSection(){const s=el("section");s.id="chan";
   s.appendChild(el("div","sh",`<span class="eye">CHANNELS</span><h2>채널 현황</h2><span class="meta">하루 2번 06시·21시 갱신${CHN&&CHN.generated_at?" · 계산 "+kst(CHN.generated_at):""}</span>`));
   if(!CHN){s.appendChild(el("div","loadmsg","<b>채널 숫자 불러오는 중…</b>"));loadChan();return s}
@@ -1218,7 +1236,7 @@ const WX_API="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/hq-posts";
 let WX=null,WXBUSY=false,WX_AT=0,WXF={g:"all",p:"all",d:7,s:"new"};
 async function loadWx(action){if(WXBUSY)return;if(action!=="refresh"&&WX&&!WX.err&&Date.now()-WX_AT<300e3)return;WXBUSY=true;if(action==="refresh"&&VIEW==="works")render(true);
   const j=await fetch(WX_API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:action||"list",days:45,key:KEY})}).then(r=>r.json()).catch(()=>({ok:false,error:"연결이 끊겼어요"}));
-  WXBUSY=false;WX=j.ok?j:{err:j.error||"못 불러왔어요"};WX_AT=Date.now();if(action==="refresh")toast(j.ok?`갱신 완료 · 게시물 ${fmt((j.posts||[]).length)}개`:"갱신 실패: "+(j.error||""));if(VIEW==="works")render(true)}
+  WXBUSY=false;WX=j.ok?j:{err:j.error||"못 불러왔어요"};WX_AT=Date.now();if(action==="refresh")toast(j.ok?`갱신 완료 · 게시물 ${fmt((j.posts||[]).length)}개`:"갱신 실패: "+(j.error||""));if(VIEW==="works"||VIEW==="perf")render(true)}
 function worksSection(){const s=el("section");s.id="works";
   s.appendChild(el("div","sh",`<span class="eye">WORKS</span><h2>결과물·성과</h2><span class="meta">${WX&&WX.collected_at?`${kst(WX.collected_at)} 수집 · `:""}12시간마다 자동 수집</span><button class="btn-ghost" type="button" id="wxRe" ${WXBUSY?"disabled":""}>${WXBUSY?"모으는 중…":"지금 갱신"}</button>`));
   s.querySelector("#wxRe").onclick=()=>loadWx("refresh");
@@ -1263,9 +1281,78 @@ function worksSection(){const s=el("section");s.id="works";
   s.appendChild(g);
   s.appendChild(el("div","wx-note",`큰 숫자는 조회수예요(인스타는 릴스·게시물 '조회', 유튜브는 조회수). '+오늘'은 약 24시간 전 수집값보다 늘어난 만큼이에요. 네이버 블로그·쓰레드는 아직 게시물 단위로 안 모아요.${(WX.errors||[]).length?` · 수집 경고: ${H(WX.errors.join(" / "))}`:""}`));
   return s}
+/* 성과판 (2026-12-05): 돈·채널·게시물·손볼 곳을 한 화면에. 숫자는 월 매출·데이터 사이트·AI 구독·채널 현황·결과물·성과 화면과 같은 곳에서 읽는다 */
+function perfSection(){const s=el("section");s.id="perf";const t=kToday(),y=+t.slice(0,4);
+  s.appendChild(el("div","sh",`<span class="eye">PERFORMANCE</span><h2>성과판</h2><span class="meta">돈·채널·게시물·손볼 곳을 한 화면에 · 칸을 누르면 자세히</span><button class="btn-ghost" type="button" id="pfRe">새로 불러오기</button>`));
+  s.querySelector("#pfRe").onclick=()=>{CHN=null;DS=null;AIS=null;WX=null;if(!REVBUSY)REV=null;render(true)};
+  if(!CHN)loadChan();if((!REV||(REV.year&&REV.year!==y))&&!REVBUSY){REVY=y;loadRev(y)}if(!DS)loadDs();if(!AIS)loadAi();if(!WX)loadWx();
+  const wait=`<span class="pf-w">불러오는 중</span>`,pct=(a,b)=>b?Math.round((a/b-1)*100):null,sg=n=>n>0?"+"+fmt(n):fmt(n);
+  const man2=n=>n==null?"–":Math.abs(n)>=1e8?(n/1e8).toFixed(1)+"억":fmt(Math.round(n/1e4))+"만";
+  // 돈
+  let rv=null;if(REV&&!REV.err&&REV.rows){const ok=REV.rows.filter(r=>!["cancelled","canceled"].includes(r.status)),m0=t.slice(0,7),lm=new Date(Date.UTC(y,+t.slice(5,7)-2,1)).toISOString().slice(0,7),sum=a=>a.reduce((x,r)=>x+(+r.amount||0),0);
+    rv={done:sum(ok.filter(r=>r.use_date.slice(0,7)===m0&&r.use_date<=t)),all:sum(ok.filter(r=>r.use_date.slice(0,7)===m0)),prev:sum(ok.filter(r=>r.use_date.slice(0,7)===lm&&r.use_date.slice(8)<=t.slice(8))),n:ok.filter(r=>r.use_date.slice(0,7)===m0&&!["ext","time"].includes(r.pkg)).length}}
+  const ds=DS&&!DS.error?(DS.sites||[]).reduce((a,x)=>{(x.revenue||[]).forEach(r=>{a.e+=+r.earn||0;a.o+=+r.orders||0});a.n++;return a},{e:0,o:0,n:0}):null;
+  const dd=d=>d?Math.round((Date.parse(d+"T00:00:00Z")-Date.parse(t+"T00:00:00Z"))/864e5):null;
+  const ai=AIS&&!AIS.error?(AIS.items||[]).map(x=>({...x,dd:dd(x.renew)})).filter(x=>x.dd!=null&&x.dd>=0&&x.dd<=7).sort((a,b)=>a.dd-b.dd):null;
+  // 채널
+  const rows=CHN&&!CHN.err?CHN.rows||[]:null,w=CHN&&!CHN.err?CHN.web||{}:{};
+  const aud=rows?rows.reduce((a,r)=>a+(+r.aud||0),0):null,aud7=rows?rows.reduce((a,r)=>a+(r.aud!=null&&r.aud_d7!=null?r.aud-r.aud_d7:0),0):null;
+  const yt1=rows?rows.filter(r=>r.views_m==="views_total").reduce((a,r)=>{const d=r.views!=null&&r.views_d1!=null?r.views-r.views_d1:null;return a+(d!=null&&d>=0?d:0)},0):null;
+  // 게시물
+  const posts=WX&&!WX.err?WX.posts||[]:null,ago7=Date.now()-7*864e5,ago14=Date.now()-14*864e5;
+  const p7=posts?posts.filter(p=>+new Date(p.published_at)>=ago7):[],p14=posts?posts.filter(p=>{const x=+new Date(p.published_at);return x>=ago14&&x<ago7}):[];
+  const v7=p7.reduce((a,p)=>a+(+p.views||0),0),v14=p14.reduce((a,p)=>a+(+p.views||0),0);
+  const tile=(href,lab,big,sub)=>`<a href="${href}"><small>${lab}</small><b>${big}</b><em>${sub}</em></a>`;
+  const k=el("div","pf-g");
+  k.innerHTML=`<h3>돈</h3><div class="pf-k">
+   ${tile("#rev",`${+t.slice(5,7)}월 파티룸 매출 (오늘까지)`,rv?man2(rv.done):wait,rv?`예약 포함 ${man2(rv.all)} · ${rv.n}건${pct(rv.done,rv.prev)!=null?` · 지난달 같은 날보다 <i class="${rv.done>=rv.prev?"up":"dn"}">${pct(rv.done,rv.prev)>=0?"+":""}${pct(rv.done,rv.prev)}%</i>`:""}`:REV&&REV.err?H(REV.err):"매출 장부")}
+   ${tile("#wk","이번 주 매출 흐름",`<span style="font-size:.7em">주간 매출 보기</span>`,"예약 사이트별 · 월~일")}
+   ${tile("#data","데이터 사이트 제휴 수익",ds?"₩"+fmt(ds.e):wait,ds?`구매 ${fmt(ds.o)}건 · 사이트 ${ds.n}곳`:"제휴 수익")}
+   ${tile("#ai","AI 구독 결제 7일 안",ai?`${ai.length}건`:wait,ai?ai.length?ai.slice(0,2).map(x=>`${H(x.name)} ${x.dd===0?"오늘":"D-"+x.dd}`).join(" · "):"가까운 결제 없음":"구독 현황")}</div>
+   <h3>채널</h3><div class="pf-k">
+   ${tile("#chan","구독·팔로워 합",rows?fmt(aud):wait,rows?`7일 <i class="${aud7>0?"up":aud7<0?"dn":""}">${sg(aud7)}</i> · 채널 ${rows.filter(r=>r.aud!=null).length}개`:"채널 현황")}
+   ${tile("#chan","유튜브 하루 새 조회",rows?fmt(yt1):wait,"유튜브 채널 합계 · 약 22시간 전과 비교")}
+   ${tile("#chan","홈페이지 방문자 24시간",rows?fmt(w.v1??0):wait,rows?`7일 ${fmt(w.v7??0)}명 · 조회 ${fmt(w.views7??0)}`:"playn.kr")}</div>
+   <h3>게시물</h3><div class="pf-k">
+   ${tile("#works","7일 동안 올린 것",posts?`${fmt(p7.length)}편`:wait,posts?`그 전 7일 ${fmt(p14.length)}편`:"결과물·성과")}
+   ${tile("#works","7일 게시물 조회 합",posts?fmt(v7):wait,posts?(pct(v7,v14)!=null?`그 전 7일에 올린 편보다 <i class="${v7>=v14?"up":"dn"}">${pct(v7,v14)>=0?"+":""}${pct(v7,v14)}%</i>`:"비교할 지난주 게시물 없음"):"인스타·유튜브")}
+   ${tile("#works","편당 평균 조회",posts&&p7.length?fmt(Math.round(v7/p7.length)):posts?"–":wait,posts&&p14.length?`그 전 7일 평균 ${fmt(Math.round(v14/p14.length))}`:"7일 기준")}</div>`;
+  s.appendChild(k);
+  // 채널별 한눈에 (채널 현황 + 게시물 묶음)
+  if(rows){const G=[];rows.forEach(r=>{let g=G.find(x=>x.g===r.grp);if(!g)G.push(g={g:r.grp,rs:[]});g.rs.push(r)});
+    const by={};(posts||[]).forEach(p=>(by[p.grp]=by[p.grp]||[]).push(p));
+    const L=G.map(g=>{const ps=by[g.g]||[],q7=ps.filter(p=>+new Date(p.published_at)>=ago7),last=ps.length?Math.max(...ps.map(p=>+new Date(p.published_at))):null;
+      const a=g.rs.filter(r=>r.aud!=null),fresh=g.rs.filter(r=>r.plat!=="web").map(r=>r.at?+new Date(r.at):0),newest=fresh.length?Math.max(...fresh):Date.now();
+      const best=q7.slice().sort((x,z)=>(+z.views||0)-(+x.views||0))[0];
+      const st=fresh.length&&Date.now()-newest>48*36e5?["crit","숫자 안 들어옴"]:ps.length&&!q7.length?["warn","7일 넘게 안 올림"]:!posts?["info","확인 중"]:!ps.length?["info","게시물 수집 없음"]:["ok","좋음"];
+      return{g:g.g,aud:a.length?a.reduce((x,r)=>x+(+r.aud),0):null,d7:a.length?a.reduce((x,r)=>x+(r.aud_d7!=null?r.aud-r.aud_d7:0),0):null,n7:q7.length,v7:q7.reduce((x,p)=>x+(+p.views||0),0),best,last,st,url:(g.rs.find(r=>r.url)||{}).url}});
+    L.sort((a,b)=>b.v7-a.v7||(b.aud||0)-(a.aud||0));
+    const tb=el("div","pf-g");tb.innerHTML=`<h3>채널별 한눈에 <small>7일 조회 많은 순</small></h3><div class="pf-tb"><table><thead><tr><th>채널</th><th>상태</th><th class="n">구독·팔로워</th><th class="n">7일 증감</th><th class="n">7일 올린 편</th><th class="n">7일 조회</th><th>7일 가장 잘된 편</th><th class="n">마지막 게시</th></tr></thead><tbody>${L.map(x=>`<tr>
+      <td><b>${H(x.g)}</b></td><td><span class="tag ${x.st[0]}">${x.st[1]}</span></td><td class="n">${x.aud==null?"–":fmt(x.aud)}</td>
+      <td class="n">${x.d7==null?"–":`<i class="${x.d7>0?"up":x.d7<0?"dn":""}">${sg(x.d7)}</i>`}</td><td class="n">${posts&&by[x.g]?fmt(x.n7):"–"}</td><td class="n">${posts&&by[x.g]?fmt(x.v7):"–"}</td>
+      <td class="tp">${x.best?`<a href="${H(x.best.url)}" target="_blank" rel="noopener">${H((x.best.title||"(제목 없음)").slice(0,24))}</a> <small>${fmt(x.best.views)}</small>`:"–"}</td>
+      <td class="n">${x.last?ago(x.last):"–"}</td></tr>`).join("")}</tbody></table></div>`;s.appendChild(tb);
+    // 손볼 곳
+    const todo=[];
+    L.filter(x=>x.st[0]==="crit").forEach(x=>todo.push(["crit",`${x.g}: 이틀 넘게 숫자가 안 들어와요`,"#auto","연결 센터"]));
+    L.filter(x=>x.st[0]==="warn").forEach(x=>todo.push(["warn",`${x.g}: 마지막 게시 ${ago(x.last)}`,"#works","게시물 보기"]));
+    rows.filter(r=>r.aud!=null&&r.aud_d7!=null&&r.aud<r.aud_d7).forEach(r=>todo.push(["warn",`${r.grp} ${r.name}: 7일 동안 ${fmt(r.aud_d7-r.aud)}명 줄었어요`,"#chan","채널 현황"]));
+    (ai||[]).forEach(x=>todo.push([x.dd<=2?"warn":"info",`${x.name} 결제 ${x.dd===0?"오늘":"D-"+x.dd}${x.price?" · "+x.price:""}`,"#ai","AI 구독"]));
+    const oc=issuesOf("all").filter(i=>i.severity==="crit").length;if(oc)todo.push(["crit",`오류 ${oc}건이 열려 있어요`,"#all","전체 화면"]);
+    (WX&&WX.errors||[]).slice(0,3).forEach(e=>todo.push(["info","게시물 수집 경고: "+e,"#works","결과물·성과"]));
+    const sv={crit:0,warn:1,info:2};todo.sort((a,b)=>sv[a[0]]-sv[b[0]]);
+    const td=el("div","pf-g");td.innerHTML=`<h3>손볼 곳 <small>${todo.length?todo.length+"개":"없음"}</small></h3><ul class="pf-todo">${todo.length?todo.map(x=>`<li><i class="d ${x[0]}" aria-hidden="true"></i><span>${H(x[1])}</span><a href="${x[2]}">${x[3]} →</a></li>`).join(""):`<li><i class="d ok" aria-hidden="true"></i><span>지금 손볼 곳이 없어요</span></li>`}</ul>`;
+    s.insertBefore(td,k.nextSibling)}
+  else if(CHN&&CHN.err)s.appendChild(el("div","loadmsg",`<b>${H(CHN.err)}</b>`));
+  // 7일 잘된 편 TOP 5
+  if(posts&&p7.length){const top=p7.slice().sort((a,b)=>(+b.views||0)-(+a.views||0)).slice(0,5);const g=el("div","pf-g");
+    g.innerHTML=`<h3>7일 동안 가장 잘된 편</h3><ol class="pf-top">${top.map(p=>`<li><a href="${H(p.url)}" target="_blank" rel="noopener">${p.thumb?`<img src="${H(p.thumb)}" alt="" width="48" height="64" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:`<span class="ph"></span>`}
+      <span class="tx"><small>${ico(p.plat,13)} ${H(p.grp)} · ${kst(p.published_at)}</small><span>${H(p.title||"(제목 없음)")}</span></span><b>${fmt(p.views)}<small>조회</small></b></a></li>`).join("")}</ol>`;s.appendChild(g)}
+  s.appendChild(el("div","wx-note",`돈은 매출 장부(스페이스클라우드·네이버 예약 등)와 데이터 사이트 기록, 채널 숫자는 하루 2번(06시·21시) 모은 값, 게시물은 12시간마다(06:33·18:33) 모은 값이에요. 네이버 블로그·쓰레드는 방문·조회만 있고 게시물 단위는 아직 없어요. 유튜브·클립 광고 수익은 아직 연결 안 돼 있어요.`));
+  return s}
 /* AI 구독 현황 (2026-12-02): playand_config.ai_subs — 갱신일 가까운 순, D-day */
 let AIS=null,AIBUSY=false;
-async function loadAi(){if(AIBUSY)return;AIBUSY=true;const j=await fetch(FN+"playn-admin",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"ai_subs",key:KEY})}).then(r=>r.json()).catch(()=>({ok:false}));AIBUSY=false;AIS=j.ok?j:{items:[],error:j.error||"불러오지 못했어요"};if(VIEW==="ai")render()}
+async function loadAi(){if(AIBUSY)return;AIBUSY=true;const j=await fetch(FN+"playn-admin",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"ai_subs",key:KEY})}).then(r=>r.json()).catch(()=>({ok:false}));AIBUSY=false;AIS=j.ok?j:{items:[],error:j.error||"불러오지 못했어요"};if(VIEW==="ai"||VIEW==="perf")render()}
 function aiSection(){const s=el("section");s.id="ai";
   s.appendChild(el("div","sh",`<span class="eye">SUBSCRIPTIONS</span><h2>AI 구독 현황</h2><span class="meta">${AIS&&AIS.updated_at?"확인 "+new Date(AIS.updated_at).toLocaleString("ko-KR",{timeZone:"Asia/Seoul",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}):""}</span>`));
   if(!AIS){s.appendChild(el("div","loadmsg","<b>구독 현황 불러오는 중…</b>"));loadAi();return s}
@@ -1296,7 +1383,7 @@ function aiSection(){const s=el("section");s.id="ai";
   return s}
 /* 데이터 사이트 성과 (2026-12-05): playand_config.data_sites — 연결된 제휴·검색·수익·조회수. 갱신: "개선 루프"·"정보 업데이트" 때 Claude가 모아 저장 */
 let DS=null,DSBUSY=false;
-async function loadDs(){if(DSBUSY)return;DSBUSY=true;const j=await fetch(FN+"playn-admin",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"data_sites",key:KEY})}).then(r=>r.json()).catch(()=>({ok:false}));DSBUSY=false;DS=j.ok?j:{sites:[],error:j.error||"불러오지 못했어요"};if(VIEW==="data")render()}
+async function loadDs(){if(DSBUSY)return;DSBUSY=true;const j=await fetch(FN+"playn-admin",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"data_sites",key:KEY})}).then(r=>r.json()).catch(()=>({ok:false}));DSBUSY=false;DS=j.ok?j:{sites:[],error:j.error||"불러오지 못했어요"};if(VIEW==="data"||VIEW==="perf")render()}
 function dataSection(){const s=el("section");s.id="data";
   s.appendChild(el("div","sh",`<span class="eye">DATA SITES</span><h2>데이터 사이트 성과</h2><span class="meta">${DS&&DS.updated_at?"확인 "+new Date(DS.updated_at).toLocaleString("ko-KR",{timeZone:"Asia/Seoul",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}):""}</span>`));
   if(!DS){s.appendChild(el("div","loadmsg","<b>성과 불러오는 중…</b>"));loadDs();return s}
@@ -1515,6 +1602,7 @@ function render(force){if(!DATA)return;
   else if(VIEW==="data"){m.appendChild(dataSection())}
   else if(VIEW==="chan"){m.appendChild(chanSection())}
   else if(VIEW==="works"){m.appendChild(worksSection())}
+  else if(VIEW==="perf"){m.appendChild(perfSection())}
   else if(VIEW==="wk"){m.appendChild(wkSection())}
   else if(OPS_FRAMES[VIEW]){m.appendChild(frameSection(VIEW))}
   countUp(m);requestAnimationFrame(()=>m.querySelectorAll(".track i[data-w]").forEach(i=>i.style.width=i.dataset.w+"%"));
@@ -1536,7 +1624,7 @@ async function load(){clearTimeout(RETRY);const j=await post({action:"board"});
     RETRY=setTimeout(load,wait*1000);return}
   FAILS=0;st.set("pn_admin",KEY);showApp();DATA=j;try{localStorage.setItem("pn_hq_cache",JSON.stringify(j))}catch(e){try{localStorage.removeItem("pn_hq_cache")}catch(x){}}lastOk=Date.now();$("#liveDot").classList.remove("off");render();tick();loadMB();if(OPS_LIVE.includes(VIEW))loadOps()}
 function tick(){if(!lastOk)return;const s=Math.round((Date.now()-lastOk)/1000);$("#liveTxt").textContent=s<5?"실시간 · 방금 갱신":`실시간 · ${s}초 전 갱신`}
-function route(){const h=location.hash.replace("#","");VIEW=["all","auto","skills","music","maker","refs","rev","wk","ai","data","chan","works",...OPS_LIVE,...Object.keys(OPS_FRAMES),...BRANDS.map(b=>b.id)].includes(h)?h:(h==="issues"||h==="publish"||h==="activity"?VIEW:"all");
+function route(){const h=location.hash.replace("#","");VIEW=["all","auto","skills","music","maker","refs","rev","wk","ai","data","chan","works","perf",...OPS_LIVE,...Object.keys(OPS_FRAMES),...BRANDS.map(b=>b.id)].includes(h)?h:(h==="issues"||h==="publish"||h==="activity"?VIEW:"all");
   if(["issues","publish","activity"].includes(h))return;if(OPS_LIVE.includes(VIEW))loadOps();render(true);window.scrollTo({top:0,behavior:"smooth"})}
 window.addEventListener("hashchange",route);
 $("#gateForm").addEventListener("submit",e=>{e.preventDefault();KEY=$("#keyIn").value.trim();load()});
