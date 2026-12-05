@@ -42,6 +42,10 @@ if(sk)fetch("https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-settle"
  document.getElementById("rv").innerHTML='<a class="btn lamp" href="'+E(g.url)+'" target="_blank" rel="noopener">'+E(g.name)+'에 후기 쓰기</a><p style="font-size:14px;color:var(--mute);margin-top:4px">'+E(g.how)+'</p>'+(g.pf==="site"?'':'<a class="btn ghost" href="https://www.instagram.com/playn_no.1/" target="_blank" rel="noopener">인스타에 @playn_no.1 태그하기</a>')}).catch(()=>{});
 if(k&&!sk)fetch("https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-auto?t="+encodeURIComponent(k)).then(r=>r.json()).then(j=>{if(!j.ok)return;
  document.getElementById("lead").textContent=j.branch+"을 이용해 주셔서 감사해요. 짧은 후기 한 줄이 다음 손님에게 큰 도움이 되고, 저희에겐 정말 큰 힘이 돼요.";
- document.getElementById("rv").innerHTML='<a class="btn lamp" href="'+j.spacecloud+'" target="_blank" rel="noopener">스페이스클라우드로 예약했다면 → 후기 쓰기</a><a class="btn ghost" href="'+j.store+'" target="_blank" rel="noopener">네이버로 예약했다면 → 리뷰 쓰기</a>'+'<a class="btn ghost" href="https://map.naver.com/p/search/'+encodeURIComponent('게임파티룸 플레이앤 '+j.branch)+'" target="_blank" rel="noopener">네이버 지도 방문자 리뷰 쓰기</a>'+(GR[j.branch]?'<a class="btn ghost" href="'+GR[j.branch]+'" target="_blank" rel="noopener">Google review (English)</a>':'')}).catch(()=>{});
+ // 2026-12-05: 스클 손님은 스클 후기 먼저, 나머지는 네이버 플레이스 리뷰 먼저 (네이버 순위에 반영)
+ const nv=j.place?'https://m.place.naver.com/place/'+j.place+'/review/visitor':'https://map.naver.com/p/search/'+encodeURIComponent('게임파티룸 플레이앤 '+j.branch);
+ const bN='<a class="btn '+(j.src==="spacecloud"?'ghost':'lamp')+'" href="'+nv+'" target="_blank" rel="noopener">네이버 플레이스에 리뷰 쓰기</a>';
+ const bS='<a class="btn '+(j.src==="spacecloud"?'lamp':'ghost')+'" href="'+j.spacecloud+'" target="_blank" rel="noopener">스페이스클라우드에 후기 쓰기</a>';
+ document.getElementById("rv").innerHTML=(j.src==="spacecloud"?bS+bN:bN+(j.src==="smartstore"?'<a class="btn ghost" href="'+j.store+'" target="_blank" rel="noopener">스마트스토어 리뷰 쓰기</a>':''))+(GR[j.branch]?'<a class="btn ghost" href="'+GR[j.branch]+'" target="_blank" rel="noopener">Google review (English)</a>':'')}).catch(()=>{});
 </script>
 </body></html>
