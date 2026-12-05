@@ -120,6 +120,7 @@ BR_CSS = """
 
 .bh{padding:26px 0 8px}
 .bh h1{font-size:clamp(34px,7vw,60px)}
+.bh h1 .kw{display:block;font-family:inherit;font-size:clamp(14px,2.2vw,17px);font-weight:800;letter-spacing:0;color:var(--lamp);margin-bottom:6px}
 .bh .tag{color:var(--mute);font-size:17px;margin-top:8px}
 .facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .facts span{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:7px 11px;font-size:14px}
@@ -203,7 +204,11 @@ def branch_shots(b):
             f'<button class="nav prev" type="button" aria-label="이전 사진">‹</button><button class="nav next" type="button" aria-label="다음 사진">›</button>'
             f'<span class="cnt" aria-hidden="true">1 / {len(ph)}</span></div>{js}')
 
+SEO_KW = {"hongdae": "홍대 게임파티룸", "yeonnam": "연남동 게임파티룸", "yeontral": "연트럴파크 게임파티룸"}  # 2026-12-05 SEO: 지점마다 다른 검색어
+SEO_SUB = {"hongdae": "홍대입구역 루프탑 바베큐", "yeonnam": "홍대입구역 3번 출구 루프탑", "yeontral": "연남동 루프탑 바베큐"}
+
 def branch_page(b, prices):
+    kw = SEO_KW.get(b["slug"], "홍대 게임파티룸"); sub = SEO_SUB.get(b["slug"], "루프탑 바베큐")
     p = prices.get(b["name"], {})
     rows = ""
     for key, (nm, tm, du) in zip(["day", "night", "full"], PACKAGES):
@@ -215,11 +220,11 @@ def branch_page(b, prices):
     return f"""<!doctype html>
 <html lang="ko"><head>
 {HEAD_COMMON}
-<title>플레이앤 {b['name']} | 홍대 게임파티룸 · 루프탑 바베큐</title>
+<title>{kw} 플레이앤 {b['name']} | {sub}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{SITE}/{b['slug']}/">
 <meta property="og:type" content="website"><meta property="og:url" content="{SITE}/{b['slug']}/">
-<meta property="og:title" content="플레이앤 {b['name']} | 홍대 게임파티룸"><meta property="og:description" content="{E(desc)}">
+<meta property="og:title" content="{kw} 플레이앤 {b['name']}"><meta property="og:description" content="{E(desc)}">
 <meta property="og:image" content="{SITE}/assets/og.png">
 <script type="application/ld+json">{json.dumps(ld_business(b), ensure_ascii=False)}</script>
 <style>{BR_CSS}</style>
@@ -228,7 +233,7 @@ def branch_page(b, prices):
 <main class="wrap">
   <div class="crumb"><a href="/">플레이앤</a> / {b['name']}</div>
   <section class="bh">
-    <h1 class="disp">{b['name']}</h1>
+    <h1 class="disp"><span class="kw">{kw} 플레이앤</span>{b['name']}</h1>
     <p class="tag">{E(b['tagline'])}</p>
     <div class="facts"><span class="star">★ {b['rating']:.2f} · 후기 {b['reviews_n']}개</span><span>{b['cap']}</span><span>{b['floor']}</span><span>{b['area']}</span><span>24시간 운영</span></div>
     {branch_shots(b)}
@@ -298,6 +303,7 @@ fetch("{POSTS_API}?meta=1").then(r=>r.json()).then(j=>{{M=j;calc()}}).catch(()=>
 POST_CSS = """
 .pv{max-width:640px;margin:0 auto;padding:0 16px}
 .pv .ser{color:var(--lamp);font-weight:800;font-size:14px;margin-top:22px}
+.pv .hook{color:var(--mute);font-size:16px;margin-top:8px}
 .pv h1{font-size:clamp(26px,5.5vw,38px);line-height:1.25;margin-top:6px}
 .pv .date{color:var(--dim);font-size:13.5px;margin-top:6px}
 .pv .media{margin:20px -16px 0;background:#000}
@@ -313,17 +319,31 @@ POST_CSS = """
 .more img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block;margin-bottom:6px;background:var(--panel)}
 """
 
+EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿⬀-⯿️‍]+")
+def clean_txt(s): return re.sub(r"\s+", " ", EMOJI.sub(" ", s or "")).strip()
+def seo_title(p):
+    """2026-12-05 SEO: 인스타 캡션(친구 태그·이모지) 대신 시리즈 제목에서 검색용 제목을 만든다. 게임 이름을 앞에, 60자 안."""
+    s = clean_txt(re.sub(r"^(\s*\[[^\]]*\]\s*)+", "", p["series"] or "")) or clean_txt(p["headline"])
+    if ", " in s and (p["series"] or "").startswith("[데일리]"):  # 게임 소개 편만 '게임 이름 — 설명' 순서로
+        lead, name = s.rsplit(", ", 1)
+        if 2 <= len(name) <= 45: s = f"{name} — {lead}"
+    return s if len(s) <= 46 else s[:45].rstrip(" ,·—(") + "…"
+def seo_desc(p):
+    t = clean_txt(p["text"])
+    return t[:147].rstrip() + ("…" if len(t) > 147 else "")
+
 def post_page(p, cats, related):
     cat = next((c["name"] for c in cats if c["id"] == p["cat"]), "")
-    title = p["headline"] or p["series"]
-    desc = re.sub(r"\s+", " ", p["text"])[:150]
+    title = seo_title(p)
+    hook = clean_txt(p["headline"])
+    desc = seo_desc(p)
     if p["video"]:
         media = f'<video src="{E(p["video"])}" poster="{E(p["cover"] or "")}" controls playsinline preload="metadata"></video>'
     else:
         media = '<div class="cards">' + "".join(f'<img src="{E(u)}" alt="{E(p["series"])} {i+1}번째 카드" loading="{"eager" if i==0 else "lazy"}">' for i, u in enumerate(p["images"])) + "</div>"
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": title[:110], "datePublished": p["date"], "image": [p["cover"]] if p["cover"] else [],
           "author": {"@type": "Organization", "name": "플레이앤 Play N"}, "publisher": {"@type": "Organization", "name": "플레이앤 Play N"}, "mainEntityOfPage": f"{SITE}/m/{p['id']}/"}
-    rel = "".join(f'<a href="/m/{r["id"]}/"><img src="{E(r["cover"] or "")}" alt="" loading="lazy">{E(r["headline"][:40])}</a>' for r in related)
+    rel = "".join(f'<a href="/m/{r["id"]}/"><img src="{E(r["cover"] or "")}" alt="{E(seo_title(r))} 표지" loading="lazy">{E(seo_title(r)[:40])}</a>' for r in related)
     return f"""<!doctype html>
 <html lang="ko"><head>
 {HEAD_COMMON}
@@ -339,8 +359,9 @@ def post_page(p, cats, related):
 {TOP}
 <main class="pv">
   <div class="crumb"><a href="/">플레이앤</a> / <a href="/#magazine">게임 매거진</a> / {E(cat)}</div>
-  <div class="ser">{E(p['series'])}</div>
+  <div class="ser">{E(cat)}</div>
   <h1 class="disp">{E(title)}</h1>
+  {f'<p class="hook">{E(hook)}</p>' if hook and hook != title else ''}
   <div class="date">{p['date'].replace('-', '.')}</div>
   <div class="media">{media}</div>
   <div class="txt">{E(p['text'])}</div>
@@ -414,6 +435,7 @@ def for_page(f):
 <meta name="description" content="{E(f['desc'])}">
 <link rel="canonical" href="{SITE}/for/{f['slug']}/">
 <meta property="og:title" content="{E(f['title'])}"><meta property="og:description" content="{E(f['desc'])}"><meta property="og:image" content="{SITE}/assets/og.png"><meta property="og:url" content="{SITE}/for/{f['slug']}/">
+<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": f["title"], "description": f["desc"], "url": f"{SITE}/for/{f['slug']}/", "isPartOf": {"@type": "WebSite", "name": "플레이앤 Play N", "url": SITE + "/"}, "about": {"@type": "EntertainmentBusiness", "name": "게임파티룸 플레이앤", "url": SITE + "/"}}, ensure_ascii=False)}</script>
 <style>{FOR_CSS}</style>
 </head><body>
 {TOP}
@@ -436,9 +458,9 @@ def mag_index(data):
     cats = data["categories"]; posts = sorted(data["posts"], key=lambda x: (x["date"] or "", x["id"]), reverse=True)
     cname = {c["id"]: c["name"] for c in cats}
     tabs = '<button class="on" data-c="all">전체</button>' + "".join(f'<button data-c="{E(str(c["id"]))}">{E(c["name"])}</button>' for c in cats if any(p["cat"] == c["id"] for p in posts))
-    items = "".join(f'<a class="mi" href="/m/{p["id"]}/" data-c="{E(str(p["cat"]))}"><img src="{E(p["cover"] or "/assets/og.png")}" alt="" loading="lazy"><span class="mc">{E(cname.get(p["cat"], ""))}</span><b>{E((p["headline"] or p["series"])[:60])}</b><small>{E(p["date"] or "")}</small></a>' for p in posts)
+    items = "".join(f'<a class="mi" href="/m/{p["id"]}/" data-c="{E(str(p["cat"]))}"><img src="{E(p["cover"] or "/assets/og.png")}" alt="{E(seo_title(p))} 표지" loading="lazy"><span class="mc">{E(cname.get(p["cat"], ""))}</span><b>{E(seo_title(p))}</b><small>{E(p["date"] or "")}</small></a>' for p in posts)
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "플레이앤 게임 매거진", "url": f"{SITE}/m/",
-          "hasPart": [{"@type": "Article", "headline": (p["headline"] or p["series"])[:110], "url": f"{SITE}/m/{p['id']}/"} for p in posts[:30]]}
+          "hasPart": [{"@type": "Article", "headline": seo_title(p), "url": f"{SITE}/m/{p['id']}/"} for p in posts[:30]]}
     return f"""<!doctype html>
 <html lang="ko"><head>
 {HEAD_COMMON}
@@ -478,7 +500,7 @@ def main():
         open(os.path.join(d, "index.html"), "w").write(branch_page(b, meta["prices"]))
         urls.append((f"{SITE}/{b['slug']}/", "weekly", "0.9"))
     urls += [(f"{SITE}/gear/", "weekly", "0.8"), (f"{SITE}/plan/", "monthly", "0.8"), (f"{SITE}/league/", "daily", "0.8"),
-             (f"{SITE}/reviews/", "daily", "0.8"), (f"{SITE}/meet/", "weekly", "0.8"), (f"{SITE}/worlds/", "daily", "0.7"), (f"{SITE}/m/", "daily", "0.8")]
+             (f"{SITE}/reviews/", "daily", "0.8"), (f"{SITE}/worlds/", "monthly", "0.3"), (f"{SITE}/m/", "daily", "0.8")]  # 2026-12-05: /meet/ 는 noindex라 사이트맵에서 뺌, 롤드컵은 대회 끝나 우선순위 낮춤
     for f in FOR_PAGES:
         d = os.path.join(ROOT, "for", f["slug"]); os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w").write(for_page(f))
