@@ -519,7 +519,7 @@ footer{color:var(--dim);font-size:12.5px;padding-bottom:40px}
 .pf-k small{color:var(--mute);font-size:13px}.pf-k b{font-family:var(--f-disp);font-weight:400;font-size:26px;line-height:1.15;font-variant-numeric:tabular-nums}.pf-k em{font-style:normal;font-size:13px;color:var(--dim)}
 .pf-k i,.pf-tb i{font-style:normal;font-weight:700}.pf-w{font-family:Pretendard,sans-serif;font-size:15px;color:var(--dim)}
 .pf-tb{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);overflow-x:auto}
-.pf-tb table{width:100%;border-collapse:collapse;font-size:14px;min-width:760px}.pf-tb th,.pf-tb td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+.pf-tb table{width:100%;border-collapse:collapse;font-size:14px;min-width:860px}.pf-tb th,.pf-tb td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
 .pf-tb th{color:var(--dim);font-size:12.5px;font-weight:700}.pf-tb .n{text-align:right;font-variant-numeric:tabular-nums}.pf-tb a{color:var(--ink)}.pf-tb small{color:var(--dim);margin-left:4px}
 .pf-todo{list-style:none;margin:0;padding:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm)}
 .pf-todo li{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:14px}.pf-todo li:last-child{border-bottom:0}
@@ -1371,6 +1371,7 @@ function perfSection(){const s=el("section");s.id="perf";const t=kToday(),y=+t.s
    <h3>게시물</h3><div class="pf-k">
    ${tile("#works","7일 동안 올린 것",posts?`${fmt(p7.length)}편`:wait,posts?`그 전 7일 ${fmt(p14.length)}편`:"결과물·성과")}
    ${tile("#works","7일 게시물 조회 합",posts?fmt(v7):wait,posts?(pct(v7,v14)!=null?`그 전 7일에 올린 편보다 <i class="${v7>=v14?"up":"dn"}">${pct(v7,v14)>=0?"+":""}${pct(v7,v14)}%</i>`:"비교할 지난주 게시물 없음"):"인스타·유튜브")}
+   ${tile("#works","인스타 공유율 7일",(()=>{const q=p7.filter(p=>p.plat==="instagram"&&+p.reach>0),r=q.reduce((x,p)=>x+(+p.reach||0),0);return posts?(r?(q.reduce((x,p)=>x+(+p.shares||0),0)/r*100).toFixed(1)+"%":"–"):wait})(),"공유 ÷ 도달 · 1% 넘으면 새 사람에게 퍼짐")}
    ${tile("#works","편당 평균 조회",posts&&p7.length?fmt(Math.round(v7/p7.length)):posts?"–":wait,posts&&p14.length?`그 전 7일 평균 ${fmt(Math.round(v14/p14.length))}`:"7일 기준")}</div>`;
   s.appendChild(k);
   // 채널별 한눈에 (채널 현황 + 게시물 묶음)
@@ -1379,12 +1380,14 @@ function perfSection(){const s=el("section");s.id="perf";const t=kToday(),y=+t.s
     const L=G.map(g=>{const ps=by[g.g]||[],q7=ps.filter(p=>+new Date(p.published_at)>=ago7),last=ps.length?Math.max(...ps.map(p=>+new Date(p.published_at))):null;
       const a=g.rs.filter(r=>r.aud!=null),fresh=g.rs.filter(r=>r.plat!=="web").map(r=>r.at?+new Date(r.at):0),newest=fresh.length?Math.max(...fresh):Date.now();
       const best=q7.slice().sort((x,z)=>(+z.views||0)-(+x.views||0))[0];
+      const ig=ps.filter(p=>p.plat==="instagram"&&+p.reach>0),rc=ig.reduce((x,p)=>x+(+p.reach||0),0),sh=ig.reduce((x,p)=>x+(+p.shares||0),0),sr=rc?sh/rc*100:null;
       const st=fresh.length&&Date.now()-newest>48*36e5?["crit","숫자 안 들어옴"]:ps.length&&!q7.length?["warn","7일 넘게 안 올림"]:!posts?["info","확인 중"]:!ps.length?["info","게시물 수집 없음"]:["ok","좋음"];
-      return{g:g.g,aud:a.length?a.reduce((x,r)=>x+(+r.aud),0):null,d7:a.length?a.reduce((x,r)=>x+(r.aud_d7!=null?r.aud-r.aud_d7:0),0):null,n7:q7.length,v7:q7.reduce((x,p)=>x+(+p.views||0),0),best,last,st,url:(g.rs.find(r=>r.url)||{}).url}});
+      return{g:g.g,aud:a.length?a.reduce((x,r)=>x+(+r.aud),0):null,d7:a.length?a.reduce((x,r)=>x+(r.aud_d7!=null?r.aud-r.aud_d7:0),0):null,n7:q7.length,v7:q7.reduce((x,p)=>x+(+p.views||0),0),best,last,st,url:(g.rs.find(r=>r.url)||{}).url,sr,rc,ign:ig.length}});
     L.sort((a,b)=>b.v7-a.v7||(b.aud||0)-(a.aud||0));
-    const tb=el("div","pf-g");tb.innerHTML=`<h3>채널별 한눈에 <small>7일 조회 많은 순</small></h3><div class="pf-tb"><table><thead><tr><th>채널</th><th>상태</th><th class="n">구독·팔로워</th><th class="n">7일 증감</th><th class="n">7일 올린 편</th><th class="n">7일 조회</th><th>7일 가장 잘된 편</th><th class="n">마지막 게시</th></tr></thead><tbody>${L.map(x=>`<tr>
+    const tb=el("div","pf-g");tb.innerHTML=`<h3>채널별 한눈에 <small>7일 조회 많은 순</small></h3><div class="pf-tb"><table><thead><tr><th>채널</th><th>상태</th><th class="n">구독·팔로워</th><th class="n">7일 증감</th><th class="n">7일 올린 편</th><th class="n">7일 조회</th><th class="n" title="인스타 최근 게시물의 공유 수 ÷ 도달. 처음 보는 사람에게 퍼지는 힘(인스타 대표가 새 계정 1순위로 꼽은 숫자)">인스타 공유율</th><th>7일 가장 잘된 편</th><th class="n">마지막 게시</th></tr></thead><tbody>${L.map(x=>`<tr>
       <td><b>${H(x.g)}</b></td><td><span class="tag ${x.st[0]}">${x.st[1]}</span></td><td class="n">${x.aud==null?"–":fmt(x.aud)}</td>
       <td class="n">${x.d7==null?"–":`<i class="${x.d7>0?"up":x.d7<0?"dn":""}">${sg(x.d7)}</i>`}</td><td class="n">${posts&&by[x.g]?fmt(x.n7):"–"}</td><td class="n">${posts&&by[x.g]?fmt(x.v7):"–"}</td>
+      <td class="n">${x.sr==null?"–":`<i class="${x.sr>=1?"up":"dn"}">${x.sr.toFixed(1)}%</i><small>${x.ign}편</small>`}</td>
       <td class="tp">${x.best?`<a href="${H(x.best.url)}" target="_blank" rel="noopener">${H((x.best.title||"(제목 없음)").slice(0,24))}</a> <small>${fmt(x.best.views)}</small>`:"–"}</td>
       <td class="n">${x.last?ago(x.last):"–"}</td></tr>`).join("")}</tbody></table></div>`;s.appendChild(tb);
     // 손볼 곳
@@ -1392,6 +1395,7 @@ function perfSection(){const s=el("section");s.id="perf";const t=kToday(),y=+t.s
     L.filter(x=>x.st[0]==="crit").forEach(x=>todo.push(["crit",`${x.g}: 이틀 넘게 숫자가 안 들어와요`,"#auto","연결 센터"]));
     L.filter(x=>x.st[0]==="warn").forEach(x=>todo.push(["warn",`${x.g}: 마지막 게시 ${ago(x.last)}`,"#works","게시물 보기"]));
     rows.filter(r=>r.aud!=null&&r.aud_d7!=null&&r.aud<r.aud_d7).forEach(r=>todo.push(["warn",`${r.grp} ${r.name}: 7일 동안 ${fmt(r.aud_d7-r.aud)}명 줄었어요`,"#chan","채널 현황"]));
+    L.filter(x=>x.sr!=null&&x.sr<1&&x.rc>=500).forEach(x=>todo.push(["warn",`${x.g}: 인스타 공유율 ${x.sr.toFixed(1)}% (1% 아래) · "누가 누구한테 보낼까?"부터 다시 기획`,"#works","게시물 보기"]));
     (ai||[]).forEach(x=>todo.push([x.dd<=2?"warn":"info",`${x.name} 결제 ${x.dd===0?"오늘":"D-"+x.dd}${x.price?" · "+x.price:""}`,"#ai","AI 구독"]));
     const oc=issuesOf("all").filter(i=>i.severity==="crit").length;if(oc)todo.push(["crit",`오류 ${oc}건이 열려 있어요`,"#all","전체 화면"]);
     (WX&&WX.errors||[]).slice(0,3).forEach(e=>todo.push(["info","게시물 수집 경고: "+e,"#works","결과물·성과"]));
