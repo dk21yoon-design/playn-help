@@ -129,7 +129,7 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:40px 0 60px}
     </div>
     <div class="two">
       <div class="f"><label class="l" for="em">이메일 <i>(필수)</i></label><input class="i" id="em" type="email" maxlength="120" autocomplete="email" inputmode="email" required></div>
-      <div class="f"><label class="l" for="ph">연락처 (선택)</label><input class="i" id="ph" type="tel" maxlength="20" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000"></div>
+      <div class="f"><label class="l" for="ph">휴대폰 번호 <i>(필수)</i></label><input class="i" id="ph" type="tel" maxlength="20" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000" required></div>
     </div>
     <div class="f"><label class="l" for="url">제품 링크 (선택)</label><input class="i" id="url" type="url" maxlength="300" placeholder="https://"></div>
     <div class="two">
@@ -142,14 +142,15 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:40px 0 60px}
     <button type="submit" class="btn go" id="go" style="width:100%">문의 보내기</button>
     <div class="msg" id="out" role="status" aria-live="polite"></div>
   </form>
-  <div class="card done" id="done" hidden><b>문의 잘 받았어요</b><p>내용 확인 후 남겨 주신 이메일로 답장드릴게요.</p></div>
+  <div class="card done" id="done" hidden><b>문의 잘 받았어요</b><p>확인 문자를 보내드렸어요. 내용 확인 후 이메일이나 전화로 연락드릴게요.</p></div>
   <p class="cap" style="text-align:center;margin-top:16px">이메일로 바로 보내셔도 돼요 · <a href="mailto:dk21yoon@gmail.com?subject=%5BLOADOUT%20%ED%98%91%EC%97%85%5D%20">dk21yoon@gmail.com</a></p>
 </section>
 </main>
 <footer>© LOADOUT · 게이밍 기어 숏폼 채널</footer>
 </div>
 <script>
-const API="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/channel-collab";
+const API="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-community";
+const KN={review:"제품 리뷰·협찬",launch:"신제품 소개",ad:"브랜드 광고",affiliate:"제휴·기타"};
 const $=id=>document.getElementById(id);let K="review";
 document.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{K=b.dataset.k;document.querySelectorAll("[data-k]").forEach(x=>x.setAttribute("aria-pressed",x===b))});
 const q=new URLSearchParams(location.search);if(["review","launch","ad","affiliate"].includes(q.get("k")))document.querySelector(`[data-k="${q.get("k")}"]`).click();
@@ -158,9 +159,11 @@ $("form").onsubmit=async e=>{e.preventDefault();const o=$("out");o.className="ms
   if(!$("brand").value.trim())return bad("brand","브랜드·회사 이름을 적어 주세요");
   if($("nm").value.trim().length<2)return bad("nm","담당자 이름을 적어 주세요");
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($("em").value.trim()))return bad("em","이메일을 확인해 주세요");
+  if($("ph").value.replace(/\D/g,"").length<10)return bad("ph","휴대폰 번호를 확인해 주세요");
   if(!$("ag").checked)return bad("ag","필수 동의에 체크해 주세요");
   $("go").disabled=true;o.textContent="보내는 중…";
-  const r=await fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({channel:"loadout",kind:K,brand:$("brand").value,name:$("nm").value,email:$("em").value,phone:$("ph").value,product_url:$("url").value,timing:$("tm").value,budget:$("bd").value,message:$("msg").value,agree:true,hp:$("hp").value})}).then(r=>r.json()).catch(()=>({ok:false,error:"연결이 끊겼어요. 이메일로 보내 주세요 (dk21yoon@gmail.com)"}));
+  const detail={channel:"LOADOUT",type:KN[K],link:$("url").value,budget:$("bd").value,schedule:$("tm").value,email:$("em").value.trim()};
+  const r=await fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"inquiry",kind:"collab",name:$("nm").value,phone:$("ph").value,org:$("brand").value,detail,message:$("msg").value,agree:true,hp:$("hp").value})}).then(r=>r.json()).catch(()=>({ok:false,error:"연결이 끊겼어요. 이메일로 보내 주세요 (dk21yoon@gmail.com)"}));
   $("go").disabled=false;if(!r.ok){o.className="msg err";o.textContent=r.error||"보내지 못했어요";return}
   $("form").hidden=true;$("done").hidden=false;$("done").scrollIntoView({block:"center"})};
 </script>
