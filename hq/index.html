@@ -868,8 +868,10 @@ function brandKpis(id){const b=DATA.board,p=b.playn;
   if(id==="interior")return[{l:"블로그 누적 방문",v:W("naver","blog-life","visitors_total")},{l:"열린 채널",v:"4<small> / 4</small>"},{l:"준앤코 경로",v:"친구 셋팅 대기"}];
   if(id==="frame24")return[{l:"유튜브 구독",v:W("frame24","youtube","subscribers")},{l:"최근 10개 조회",v:W("frame24","youtube","views_recent10")},{l:"영상 수",v:W("frame24","youtube","videos")}];
   if(id==="hanta")return[{l:"유튜브 구독",v:W("hanta","youtube","subscribers")},{l:"최근 10개 조회",v:W("hanta","youtube","views_recent10")},{l:"인스타 팔로워",v:W("hanta","instagram","followers")}];
+  if(id==="loadout")return[{l:"인스타 팔로워",v:W("loadout","instagram","followers")},{l:"인스타 게시물",v:W("loadout","instagram","media")},{l:"광고 문의",v:N(ADQ?ADQ.items.filter(x=>(x.detail||{}).channel==="LOADOUT").length:null)}];
   if(id==="jeojangmap")return[{l:"인스타 팔로워",v:W("jeojangmap","instagram","followers")},{l:"인스타 게시물",v:W("jeojangmap","instagram","media")},{l:"광고 문의",v:N(ADQ?ADQ.items.filter(x=>(x.detail||{}).channel==="저장맵").length:null)}];
-  return[{l:"진짜였지롱 유튜브",v:W("lab","jirong-yt","subscribers")},{l:"최근 10개 조회",v:W("lab","jirong-yt","views_recent10")},{l:"범인은·힉스필드",v:"정보 필요"}]}
+  if(id==="lab")return[{l:"진짜였지롱 유튜브",v:W("lab","jirong-yt","subscribers")},{l:"최근 10개 조회",v:W("lab","jirong-yt","views_recent10")},{l:"범인은·힉스필드",v:"정보 필요"}];
+  return[{l:"숫자",v:"연결 대기"},{l:"",v:""},{l:"",v:""}]}
 
 function metCard(l,v,sub,f){return `<div class="met"><span class="l">${H(l)}</span><span class="v">${v}</span>${sub?`<span class="t">${sub}</span>`:""}${f?`<span class="f">${f}</span>`:""}</div>`}
 function genericMetrics(b,ch){const ms=metrics(b,ch);if(!ms.length)return"";return ms.map(m=>metCard(METRIC_LABEL[m.metric]||m.metric,m.value!=null?N(m.value):"–",m.text_value?H(m.text_value):"",`${ago(m.at)} 갱신 · ${m.source==="pc"?"PC 로그":m.source||""}`)).join("")}
