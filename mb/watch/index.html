@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>애플워치 클로드 활용법 6가지 · AI 문방구</title>
+<meta name="description" content="애플워치용 클로드 앱 설치법과 영상에 없는 활용법 6가지. 운동 중 질문, 대화 이어 하기, 한국어 설정, 위치·캘린더 권한, 승인 버튼, 잃어버렸을 때까지 공식 도움말 기준으로 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · CLAUDE FOR APPLE WATCH</p><h1>애플워치 클로드<br><em>활용법 6가지</em></h1><p class="lead">댓글 남겨주셔서 고마워요. 영상에서는 무엇이 생겼는지만 보여 드렸고, 여기엔 클로드 공식 도움말에서 찾은 설정과 쓰임을 모았어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button>
+<h2><b>01</b>설치</h2><div class="card"><ol class="steps"><li><strong>아이폰 클로드 앱 최신 버전으로 업데이트 후 로그인</strong></li><li><strong>워치에 안 보이면 아이폰 Watch 앱에서 설치</strong><p>워치 OS 26 이상이 필요해요.</p></li><li><strong>아이폰을 옆에 두고 워치에서 클로드 열기</strong><p>알아서 로그인되고 "새 애플워치 추가" 메일이 와요.</p></li></ol><img class="shot" src="img/new.jpg" alt="애플워치 클로드 새 세션 화면" loading="lazy"></div>
+<h2><b>02</b>영상에 없는 활용법 6</h2>
+<div class="card"><h3>① 운동·산책 중에 손 안 쓰고 묻기</h3><p>와이파이나 셀룰러에 연결돼 있으면 아이폰 없이 돼요. 달리다가 궁금한 걸 바로 물어보세요.</p><div class="copy" data-c>지금 (5km) 달렸는데 (30분) 걸렸어. 1km에 몇 분 페이스야?<button type="button">복사</button></div><div class="copy" data-c>(지금 위치) 근처에서 걸어서 10분 안에 갈 수 있는 (카페) 알려 줘.<button type="button">복사</button></div></div>
+<div class="card"><h3>② 폰에서 하던 대화 이어 하기</h3><p>새 세션 대신 최근 대화를 누르면 그 대화에 이어서 말할 수 있어요.</p></div>
+<div class="card"><h3>③ 한국어·목소리·속도 바꾸기</h3><p>대화 중 설정을 열면 목소리, 언어, 말하는 속도, 모델을 바꿀 수 있어요. 처음 한 번 한국어로 맞춰 두세요.</p></div>
+<div class="card"><h3>④ 위치·캘린더·미리 알림 권한</h3><p>아이폰 클로드 앱 <b>설정 → 커넥터</b>에서 항상·물어보기·안 함 중에 골라요. 캘린더는 <b>전체 캘린더</b>를 선택해야 워치에서 읽혀요. 워치에서는 일정이나 미리 알림을 만들거나 바꾸지는 못해요.</p><div class="copy" data-c>오늘 남은 일정 중에 다음 거 몇 시야?<button type="button">복사</button></div><div class="copy" data-c>미리 알림에 남아 있는 거 읽어 줘.<button type="button">복사</button></div><img class="shot" src="img/perm.jpg" alt="애플워치 클로드 캘린더 권한 요청 화면" loading="lazy"></div>
+<div class="card"><h3>⑤ 승인 카드 다루기</h3><p>메시지 보내기처럼 도구를 쓸 땐 카드가 떠요. 한 번 허용, 항상 허용, 거절 중에 고르는데 <b>항상 허용</b>은 클로드를 쓰는 모든 곳에 적용돼요.</p></div>
+<div class="card"><h3>⑥ 끊기거나 잃어버렸을 때</h3><p>음악이나 전화 때문에 대화가 멈추면 <b>다시 시작</b>을 누르세요. 14일쯤마다 아이폰 근처에서 다시 로그인돼요. 워치를 잃어버리면 claude.ai <b>설정 → 계정</b>에서 애플워치 세션을 종료하고 나의 찾기에서 분실 표시를 하세요.</p></div>
+<h2><b>03</b>알아 둘 것</h2><div class="card"><p>무료·Pro·Max·Team·Enterprise 전 요금제에서 돼요(Enterprise는 관리자가 켜야 함). 위치는 Team·Enterprise에선 안 돼요.</p></div>
+<h2><b>REF</b>출처</h2><div class="card"><p><a href="https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch" rel="noopener">Claude Help Center · Use Claude for Apple Watch</a><br><a href="https://www.macrumors.com/2026/12/01/claude-app-apple-watch/" rel="noopener">MacRumors · Anthropic Launches Claude App for Apple Watch (2026-12-01)</a></p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['애플워치 클로드 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='watch_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
