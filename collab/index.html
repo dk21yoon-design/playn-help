@@ -95,10 +95,11 @@ const CH={
  "life":{n:"생활공략집",s:"살림 팁",d:"계절 살림과 생활용품을 직접 비교하고 정리하는 채널이에요.",l:[]},
  "jeojang":{n:"저장맵",s:"맛집·가게 소개",d:"가게를 소개하는 영상 채널이에요. 매장 방문 촬영 협업을 받아요.",l:[]},
  "etc":{n:"여러 채널",s:"함께 묶어서",d:"채널 여러 개에 같이 올리는 구성도 상담해 드려요.",l:[]}};
+const DED={"30min":"/30min/","loadout":"/loadout/"};const q0=new URLSearchParams(location.search).get("c");if(DED[q0])location.replace(DED[q0]);
 const q=new URLSearchParams(location.search);let C=CH[q.get("c")]?q.get("c"):"30min";
 $("chs").innerHTML=Object.entries(CH).map(([k,v])=>`<button type="button" data-c="${k}" aria-pressed="false">${v.n}<small>${v.s}</small></button>`).join("");
 function setC(c){C=c;document.querySelectorAll("[data-c]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===c));const v=CH[c];
- $("chInfo").innerHTML=`<b>${v.n}</b><p>${v.d}</p>`+(v.l.length?`<p>${v.l.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join(" · ")}</p>`:"")}
+ $("chInfo").innerHTML=`<b>${v.n}</b><p>${v.d}</p>`+(v.l.length?`<p>${v.l.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join(" · ")}</p>`:"")+(DED[c]?`<p><a href="${DED[c]}">${v.n} 소개·문의 페이지 보기 →</a></p>`:"")}
 document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>setC(b.dataset.c));setC(C);
 $("ph").addEventListener("input",e=>{const d=e.target.value.replace(/\D/g,"").slice(0,11);e.target.value=d.length<4?d:d.length<8?d.slice(0,3)+"-"+d.slice(3):d.slice(0,3)+"-"+d.slice(3,d.length-4)+"-"+d.slice(-4)});
 $("form").onsubmit=async e=>{e.preventDefault();const o=$("out");o.className="msg";
