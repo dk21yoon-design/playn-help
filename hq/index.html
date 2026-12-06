@@ -706,8 +706,10 @@ const BRANDS=[
   plats:[{id:"instagram",name:"인스타 @loadout.gg",icon:"instagram",url:"https://www.instagram.com/loadout.gg/"}]},
  {id:"frame24",name:"Frame 24",tag:"AI 플레이리스트 · 유튜브",mono:"F24",monoBg:"#3B3A46",
   plats:[{id:"youtube",name:"유튜브 @frame24scenes",icon:"youtube",url:"https://www.youtube.com/@frame24scenes"}]},
- {id:"lab",name:"진짜였지롱",tag:"진짜였지롱 유튜브 · 지롱이 인스타 · 범인은 · 힉스필드 광고 실험",mono:"LAB",monoBg:"#1F5FD1",
-  plats:[{id:"jirong",name:"지롱이 인스타",icon:"instagram",url:"https://www.instagram.com/jirongejirong/"},{id:"jirong-yt",name:"진짜였지롱 유튜브",icon:"youtube"},{id:"beomin",name:"범인은",icon:"web"},{id:"higgs",name:"힉스필드 실험",icon:"web"}]},
+ {id:"lab",name:"진짜였지롱",tag:"진짜였지롱 유튜브 · 범인은 · 힉스필드 광고 실험 (지롱이 인스타·틱톡은 저장맵으로 바뀜)",mono:"LAB",monoBg:"#1F5FD1",
+  plats:[{id:"jirong-yt",name:"진짜였지롱 유튜브",icon:"youtube"},{id:"beomin",name:"범인은",icon:"web"},{id:"higgs",name:"힉스필드 실험",icon:"web"}]},
+ {id:"jeojangmap",name:"저장맵",tag:"서울 이색 맛집 · 무한리필 시리즈 · 인스타·유튜브·틱톡·네이버 클립",mono:"저장",monoBg:"#C2410C",
+  plats:[{id:"instagram",name:"인스타 @jeojang.map",icon:"instagram",url:"https://www.instagram.com/jeojang.map/"},{id:"youtube",name:"유튜브 @jeojangmap",icon:"youtube",url:"https://www.youtube.com/@jeojangmap"},{id:"tiktok",name:"틱톡",icon:"tiktok"},{id:"clip",name:"네이버 클립",icon:"naver"},{id:"ad",name:"광고 문의 페이지",icon:"web",url:"https://playn.kr/jeojangmap/"}]},
 ];
 const SYS={id:"system",name:"자동화·시스템"};
 const METRIC_LABEL={visitors_total:"누적 방문",posts:"글 수",published_today:"오늘 예약 발행",posts_today:"오늘 발행",views_recent15:"최근 15개 글 조회 합",top_post:"최고 조회 글",
@@ -731,7 +733,7 @@ const CONN=[
  {b:"yeokjeon",ch:"instagram",n:"갓나온 인스타",src:"서버 · 매일 06시·21시"},
  {b:"yeokjeon",ch:"tiktok",n:"갓나온 틱톡",src:"PC (준비 영상 수)",note:"틱톡은 조회수를 무료로 읽는 공식 방법이 없어 업로드 준비 현황만 보여줘요"},
  {b:"yeokjeon",ch:"clip",n:"갓나온 네이버 클립",src:"심사 대기",note:"크리에이터 승인 후 연결"},
- {b:"lab",ch:"jirong",n:"지롱이 인스타",src:"인스타 토큰",ig:"jirongejirong",how:IGHOW},
+ {b:"jeojangmap",ch:"instagram",n:"저장맵 인스타 @jeojang.map",src:"인스타 토큰 (옛 지롱이 계정 토큰)",ig:"jeojang.map",how:IGHOW},
  {b:"lab",ch:"jirong-yt",n:"진짜였지롱 유튜브",src:"PC (유튜브 API)",how:"PC 명령 프롬프트에 붙여넣고 브라우저에서 이 채널 선택 → 허용 (읽기 전용)",cmd:WSL("yt_auth_jr.py")},
  {b:"lab",ch:"beomin",n:"범인은",src:"정보 필요",note:"어느 플랫폼·계정인지 Claude에게 알려주세요"},
  {b:"lab",ch:"higgs",n:"힉스필드 광고 실험",src:"정보 필요",note:"채널(유튜브·인스타·틱톡) 계정 이름을 Claude에게 알려주세요"}];
@@ -866,7 +868,8 @@ function brandKpis(id){const b=DATA.board,p=b.playn;
   if(id==="interior")return[{l:"블로그 누적 방문",v:W("naver","blog-life","visitors_total")},{l:"열린 채널",v:"4<small> / 4</small>"},{l:"준앤코 경로",v:"친구 셋팅 대기"}];
   if(id==="frame24")return[{l:"유튜브 구독",v:W("frame24","youtube","subscribers")},{l:"최근 10개 조회",v:W("frame24","youtube","views_recent10")},{l:"영상 수",v:W("frame24","youtube","videos")}];
   if(id==="hanta")return[{l:"유튜브 구독",v:W("hanta","youtube","subscribers")},{l:"최근 10개 조회",v:W("hanta","youtube","views_recent10")},{l:"인스타 팔로워",v:W("hanta","instagram","followers")}];
-  return[{l:"지롱이 팔로워",v:W("lab","jirong","followers")},{l:"지롱이 유튜브",v:W("lab","jirong-yt","subscribers")},{l:"범인은·힉스필드",v:"정보 필요"}]}
+  if(id==="jeojangmap")return[{l:"인스타 팔로워",v:W("jeojangmap","instagram","followers")},{l:"인스타 게시물",v:W("jeojangmap","instagram","media")},{l:"광고 문의",v:N(ADQ?ADQ.items.filter(x=>(x.detail||{}).channel==="저장맵").length:null)}];
+  return[{l:"진짜였지롱 유튜브",v:W("lab","jirong-yt","subscribers")},{l:"최근 10개 조회",v:W("lab","jirong-yt","views_recent10")},{l:"범인은·힉스필드",v:"정보 필요"}]}
 
 function metCard(l,v,sub,f){return `<div class="met"><span class="l">${H(l)}</span><span class="v">${v}</span>${sub?`<span class="t">${sub}</span>`:""}${f?`<span class="f">${f}</span>`:""}</div>`}
 function genericMetrics(b,ch){const ms=metrics(b,ch);if(!ms.length)return"";return ms.map(m=>metCard(METRIC_LABEL[m.metric]||m.metric,m.value!=null?N(m.value):"–",m.text_value?H(m.text_value):"",`${ago(m.at)} 갱신 · ${m.source==="pc"?"PC 로그":m.source||""}`)).join("")}

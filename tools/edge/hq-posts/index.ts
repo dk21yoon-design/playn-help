@@ -1,3 +1,4 @@
+// hq-posts v2 (2026-12-06): 지롱이 인스타 → 저장맵(@jeojang.map) 그룹, 저장맵 유튜브 추가
 // hq-posts (2026-12-05): 채널별 게시물 단위 성과를 모아 hq_posts 에 넣고, 관제실 '결과물·성과' 화면에 돌려준다.
 // - {} 또는 {action:"collect"}: 수집(크론 12시간마다: 06:33·18:33 KST, 사장님 요청). 응답은 개수 요약만.
 // - {action:"list",key}: 관리 키 확인 후 최근 게시물 목록. {action:"refresh",key}: 수집 후 목록.
@@ -11,12 +12,14 @@ const Y = "https://www.googleapis.com/youtube/v3";
 
 // [brand, 그룹 이름, 인스타 아이디]
 const IG: [string, string, string][] = [
-  ["playn", "플레이앤", "playn_no.1"], ["yeokjeon", "갓나온", "yeokjeon.sillok"], ["lab", "진짜였지롱", "jirongejirong"],
+  ["playn", "플레이앤", "playn_no.1"], ["yeokjeon", "갓나온", "yeokjeon.sillok"], ["jeojangmap", "저장맵", "jirongejirong"],
   ["saenghwal", "생활공략집", "saenghwal.gongryak"], ["munbanggu", "AI 문방구", "ai.munbanggu"], ["loadout", "LOADOUT", "loadout.gg"],
   ["interior", "30분 인테리어", "30min.interior"], ["hanta", "세컨핏", "secondfit.kr"],
 ];
 // 유튜브: [brand, 그룹, 채널 id 또는 채널을 찾을 영상 id]
-const YT_BY_VIDEO: [string, string, string][] = [["yeokjeon", "갓나온", "mTUeeW3yEa0"], ["lab", "진짜였지롱", "LjBGdq0JCxs"], ["saenghwal", "생활공략집", "vhY6GLweSlI"]];
+const YT_BY_VIDEO: [string, string, string][] = [["yeokjeon", "갓나온", "mTUeeW3yEa0"], ["lab", "진짜였지롱", "LjBGdq0JCxs"], ["saenghwal", "생활공략집", "vhY6GLweSlI"], ["jeojangmap", "저장맵", "9EodYi_s718"]];
+// 토큰 이름(옛 아이디) → 화면에 보일 지금 아이디
+const IG_NOW: Record<string, string> = { jirongejirong: "jeojang.map" };
 
 async function getJ(url: string, init?: RequestInit) { const r = await fetch(url, { ...init, signal: AbortSignal.timeout(15000) }); const j = await r.json(); if (!r.ok || j.error) throw new Error(j?.error?.message ?? `HTTP ${r.status}`); return j; }
 const first = (s: string) => String(s ?? "").split("\n").map((x) => x.trim()).find((x) => x) ?? "";
@@ -38,7 +41,7 @@ async function collect() {
       const md = await getJ(`https://graph.instagram.com/v21.0/me/media?fields=id,caption,media_type,media_product_type,thumbnail_url,media_url,permalink,timestamp,like_count,comments_count&limit=30&access_token=${t}`);
       let insOk = true;
       for (const p of md.data ?? []) {
-        const row: any = { id: `ig:${p.id}`, brand, grp, plat: "instagram", account: "@" + u, ext_id: p.id,
+        const row: any = { id: `ig:${p.id}`, brand, grp, plat: "instagram", account: "@" + (IG_NOW[u] ?? u), ext_id: p.id,
           kind: p.media_product_type === "REELS" ? "릴스" : p.media_type === "CAROUSEL_ALBUM" ? "카드" : p.media_type === "VIDEO" ? "영상" : "사진",
           title: first(p.caption).slice(0, 120), thumb: p.thumbnail_url ?? p.media_url ?? null, url: p.permalink, published_at: p.timestamp,
           likes: p.like_count ?? null, comments: p.comments_count ?? null, fetched_at: new Date().toISOString() };

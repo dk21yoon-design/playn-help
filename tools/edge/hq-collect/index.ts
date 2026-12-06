@@ -11,7 +11,7 @@ const IG_ACCOUNTS: [string, string, string][] = [ // [brand, channel(HQ 플랫�
   ["saenghwal", "instagram", "saenghwal.gongryak"],
   ["hanta", "instagram", "secondfit.kr"], // 2026-12-04: 옛 @hantabgm 계정 이름이 secondfit.kr로 바뀜(같은 토큰)
   ["yeokjeon", "instagram", "yeokjeon.sillok"],
-  ["lab", "jirong", "jirongejirong"],
+  ["jeojangmap", "instagram", "jirongejirong"], // 2026-12-06: 지롱이 인스타가 저장맵(@jeojang.map)으로 바뀜. 토큰 이름은 그대로 ig:jirongejirong
   ["munbanggu", "instagram", "ai.munbanggu"], // 2026-12-02 추가: AI 문방구 (발행 토큰 munbanggu_config.ig_token 사용)
   ["loadout", "instagram", "loadout.gg"], // 2026-12-04: hq_tokens ig:loadout.gg 등록됨
   ["interior", "instagram", "30min.interior"], // 2026-12-04: hq_tokens ig:30min.interior 등록됨
