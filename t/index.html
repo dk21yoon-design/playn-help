@@ -15,6 +15,10 @@
 .rv{display:grid;gap:10px;margin-top:20px}.rv .btn{width:100%}
 .cr{margin-top:26px;background:linear-gradient(135deg,#2B1D5E,#4A1A55);border-radius:var(--r-lg);padding:20px}
 .cr h2{font-size:22px}.cr ul{list-style:none;margin-top:10px;display:grid;gap:6px;font-size:15px;color:#E3DCFF}
+.wf{display:grid;gap:10px;background:var(--deep);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px}
+.st{display:flex;gap:4px}.st button{background:none;border:0;font-size:34px;line-height:1;color:#4a4566;cursor:pointer;padding:2px;min-width:44px;min-height:44px}.st button.on{color:#FFC83D}
+.wf textarea{width:100%;border-radius:12px;border:1px solid var(--line);background:#120f30;color:#fff;padding:12px;font:inherit;font-size:16px;resize:vertical}
+.wm{font-size:14px;color:#E3DCFF;min-height:1em}
 .ev{margin-top:14px;background:var(--deep);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px;font-size:15px;line-height:1.6}
 </style>
 <script src="/assets/pv.js" defer></script>
@@ -36,12 +40,27 @@ const U=new URLSearchParams(location.search),k=U.get("k"),sk=U.get("s");
 // 구글 리뷰 링크: 구글 비즈니스 프로필 인증 후 지점별로 채움
 const GR={};
 const E=t=>String(t??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+// 2026-12-06: 홈페이지 예약 손님은 네이버에 리뷰를 못 남김(영수증·카드 결제 인증이 있어야 보임) → 여기서 바로 후기를 받아 playn.kr/reviews 에 올림
+const RV="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-reviews";
+function siteForm(auth){
+ const rv=document.getElementById("rv");
+ rv.innerHTML='<div class="wf"><b style="font-size:17px">플레이앤 홈페이지에 후기 남기기</b><div class="st" role="radiogroup" aria-label="별점">'+[1,2,3,4,5].map(n=>'<button type="button" role="radio" aria-label="별 '+n+'개" data-n="'+n+'">★</button>').join("")+'</div><textarea id="wt" rows="5" maxlength="1000" placeholder="어떤 게임을 했는지, 몇 명이 무슨 모임으로 왔는지, 루프탑·바베큐는 어땠는지 적어 주세요 (10자 이상)"></textarea><button class="btn lamp" id="ws" type="button">후기 올리기</button><p id="wm" class="wm" role="status"></p></div><a class="btn ghost" href="https://www.instagram.com/playn_no.1/" target="_blank" rel="noopener">인스타에 @playn_no.1 태그하기</a>';
+ let r=5;const paint=()=>rv.querySelectorAll(".st button").forEach(b=>b.classList.toggle("on",+b.dataset.n<=r));paint();
+ rv.querySelectorAll(".st button").forEach(b=>b.onclick=()=>{r=+b.dataset.n;paint()});
+ document.getElementById("ws").onclick=async e=>{const m=document.getElementById("wm"),t=document.getElementById("wt").value.trim();if(t.length<10){m.textContent="10자 이상 적어 주세요";return}
+  e.target.disabled=true;m.textContent="올리는 중…";
+  try{const j=await (await fetch(RV,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"write",rating:r,text:t,...auth})})).json();
+   if(!j.ok)throw new Error(j.error||"");rv.querySelector(".wf").innerHTML='<b style="font-size:17px">후기 고마워요 🙏</b><p style="margin-top:6px">'+(j.shown?'<a href="/reviews/" style="color:#FFC83D">플레이앤 후기 모음</a>에 바로 올라갔어요.':'남겨주신 내용은 사장님이 직접 읽고 더 나아질게요.')+'</p>'}
+  catch(err){m.textContent=err.message||"저장하지 못했어요. 잠시 뒤 다시 눌러 주세요";e.target.disabled=false}};
+}
 // 정산 링크 토큰(s)으로 오면: 예약한 플랫폼에 맞는 후기 안내 하나만
 if(sk)fetch("https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-settle",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"info",k:sk})}).then(r=>r.json()).then(j=>{if(!j.ok||!j.review)return;const g=j.review;
+ if(g.pf==="site"){document.getElementById("lead").textContent=j.branch+"을 이용해 주셔서 감사해요. 남겨주시는 후기 한 줄이 다음 손님에게 큰 도움이 되고, 저희에겐 정말 큰 힘이 돼요.";siteForm({s:sk});return}
  document.getElementById("lead").textContent=j.branch+"을 이용해 주셔서 감사해요. "+g.name+"에 남겨주시는 후기 한 줄이 다음 손님에게 큰 도움이 되고, 저희에겐 정말 큰 힘이 돼요.";
  document.getElementById("rv").innerHTML='<a class="btn lamp" href="'+E(g.url)+'" target="_blank" rel="noopener">'+E(g.name)+'에 후기 쓰기</a><p style="font-size:14px;color:var(--mute);margin-top:4px">'+E(g.how)+'</p>'+(g.pf==="site"?'':'<a class="btn ghost" href="https://www.instagram.com/playn_no.1/" target="_blank" rel="noopener">인스타에 @playn_no.1 태그하기</a>')}).catch(()=>{});
 if(k&&!sk)fetch("https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-auto?t="+encodeURIComponent(k)).then(r=>r.json()).then(j=>{if(!j.ok)return;
  document.getElementById("lead").textContent=j.branch+"을 이용해 주셔서 감사해요. 짧은 후기 한 줄이 다음 손님에게 큰 도움이 되고, 저희에겐 정말 큰 힘이 돼요.";
+ if(j.src==="site"){siteForm({t:k});return}
  // 2026-12-05: 스클 손님은 스클 후기 먼저, 나머지는 네이버 플레이스 리뷰 먼저 (네이버 순위에 반영)
  const nv=j.place?'https://m.place.naver.com/place/'+j.place+'/review/visitor':'https://map.naver.com/p/search/'+encodeURIComponent('게임파티룸 플레이앤 '+j.branch);
  const bN='<a class="btn '+(j.src==="spacecloud"?'ghost':'lamp')+'" href="'+nv+'" target="_blank" rel="noopener">네이버 플레이스에 리뷰 쓰기</a>';
