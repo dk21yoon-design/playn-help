@@ -93,9 +93,9 @@ const CH={
  "loadout":{n:"LOADOUT",s:"게이밍 기어",d:"키보드·마우스·헤드셋 같은 게이밍 기어 신제품과 순위를 소개해요.",l:[["인스타 @loadout.gg","https://www.instagram.com/loadout.gg/"]]},
  "gatnaon":{n:"갓나온",s:"신제품·신기한 물건",d:"막 나온 신제품과 기업 소식, 신기한 물건을 짧게 소개해요.",l:[["인스타 @gatnaon","https://www.instagram.com/gatnaon/"]]},
  "life":{n:"생활공략집",s:"살림 팁",d:"계절 살림과 생활용품을 직접 비교하고 정리하는 채널이에요.",l:[]},
- "jeojang":{n:"저장맵",s:"맛집·가게 소개",d:"가게를 소개하는 영상 채널이에요. 매장 방문 촬영 협업을 받아요.",l:[]},
+ "jeojang":{n:"저장맵",s:"맛집·가게 소개",d:"서울 이색 맛집·무한리필을 30초 영상으로 소개하는 채널이에요. 인스타·유튜브·틱톡·네이버 클립에 같은 날 올라가요.",l:[["인스타 @jeojang.map","https://www.instagram.com/jeojang.map/"],["유튜브 @jeojangmap","https://www.youtube.com/@jeojangmap"],["네이버 클립 @jeojangmap","https://clip.naver.com/@jeojangmap"]]},
  "etc":{n:"여러 채널",s:"함께 묶어서",d:"채널 여러 개에 같이 올리는 구성도 상담해 드려요.",l:[]}};
-const DED={"30min":"/30min/","loadout":"/loadout/"};const q0=new URLSearchParams(location.search).get("c");if(DED[q0])location.replace(DED[q0]);
+const DED={"30min":"/30min/","loadout":"/loadout/","jeojang":"/jeojangmap/"};const q0=new URLSearchParams(location.search).get("c");if(DED[q0])location.replace(DED[q0]);
 const q=new URLSearchParams(location.search);let C=CH[q.get("c")]?q.get("c"):"30min";
 $("chs").innerHTML=Object.entries(CH).map(([k,v])=>`<button type="button" data-c="${k}" aria-pressed="false">${v.n}<small>${v.s}</small></button>`).join("");
 function setC(c){C=c;document.querySelectorAll("[data-c]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===c));const v=CH[c];
