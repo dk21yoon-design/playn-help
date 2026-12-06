@@ -299,6 +299,6 @@ async function fxRender(){
     $("fxShare").onclick=async()=>{const t="플레이앤 N CREW 가입하고 우리 퇴실 1시간 무료로 연장하자! 1분이면 돼 👉 "+url;try{if(navigator.share)await navigator.share({text:t});else{await navigator.clipboard.writeText(t);$("fxShare").textContent="복사됨"}}catch(e){}}}
   clearTimeout(fxT);if(r.status==="open"||r.status==="completing")fxT=setTimeout(fxPoll,8000)}
 async function fxPoll(){const r=await post({action:"fx_status"}).catch(()=>null);if(r&&r.ok&&r.started){const t=$("fxBox").querySelector("p b");if(r.status!=="open"||!t||t.textContent!==`${r.joined}/${r.need}명`)return fxRender()}fxT=setTimeout(fxPoll,8000)}
-load().catch(()=>{}).finally(fxRender);
+load().catch(()=>{}).finally(()=>{fxRender();extRender()});
 </script>
 </body></html>
