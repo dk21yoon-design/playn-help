@@ -25,7 +25,10 @@ def fonts(W):
 def trailer(W,appid,movie=0):
     f=f'{W}/t{appid}_{movie}.mp4'
     if not os.path.exists(f):
-        d=json.load(urllib.request.urlopen(urllib.request.Request(f'https://store.steampowered.com/api/appdetails?appids={appid}&l=koreana&cc=KR',headers={'User-Agent':'Mozilla/5.0'}),timeout=30))[str(appid)]['data']
+        # 한국 스토어에서 막힌 게임(POE2 = 카카오게임즈 국내 서비스)은 US 스토어에서 트레일러를 받는다 (2026-12-06)
+        for cc in ('KR','US'):
+            r=json.load(urllib.request.urlopen(urllib.request.Request(f'https://store.steampowered.com/api/appdetails?appids={appid}&l=koreana&cc={cc}',headers={'User-Agent':'Mozilla/5.0'}),timeout=30))[str(appid)]
+            if r.get('success'): d=r['data'];break
         run(['ffmpeg','-y','-loglevel','error','-t','150','-i',d['movies'][movie]['hls_h264'],'-map','0:v:0','-vf','scale=-2:720','-c:v','libx264','-crf','20','-preset','veryfast','-an',f])
     return f
 def seg(W,name,src,ss,dur,vf,subcrop=False):
