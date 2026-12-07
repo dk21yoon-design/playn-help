@@ -65,13 +65,13 @@
   3.6
  ],
  "cover": {
+  "style": "smeller",
   "img": "/tmp/npw/cover_src.jpg",
   "cx": 960,
-  "title": "NORTH POLE ^WORKSHOP^",
-  "sub": "노스 폴 워크숍 · 1~4인 협동 · 6,080원(20%↓)",
-  "bubble": "포장해!",
-  "bubble_pos": "left:70px;top:640px",
-  "l1": "산타 공장 취직한",
-  "l2": "요정 넷의 크리스마스"
+  "hl": "산타 공장 취직!",
+  "lines": [
+   "요정 넷이",
+   "장난감 만들기"
+  ]
  }
 }

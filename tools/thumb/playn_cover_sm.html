@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- 플레이앤 릴스 커버 스멜러형 (2026-12-07 사장님 "글씨체랑 글 크기 스멜러랑 똑같이"): 사진 꽉 채움 + 가운데 큰 한글 3줄(첫 줄 상자) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:Pretendard,sans-serif;--c:#FFC83D;--ct:#111}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.sh{position:absolute;left:0;right:0;bottom:0;height:1100px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.35) 45%,rgba(0,0,0,.55))}
+.tx{position:absolute;left:40px;right:40px;bottom:400px;text-align:center}
+.ln{display:block;color:#fff;font-weight:800;font-size:136px;line-height:1.16;letter-spacing:-2px;white-space:nowrap;text-shadow:0 3px 14px rgba(0,0,0,.45)}
+.hl{display:inline-block;background:var(--c);color:var(--ct);text-shadow:none;padding:0 18px 6px;margin-bottom:10px;line-height:1.1}
+.brand{position:absolute;bottom:300px;width:100%;text-align:center;color:#fff;font-family:'Archivo Black';font-size:34px;letter-spacing:3px;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+</style></head><body>
+<div class="bg" id="bg"></div><div class="sh"></div>
+<div class="tx" id="tx"></div><div class="brand">PLAY N</div>
+<script>
+const C=JSON.parse(decodeURIComponent(location.hash.slice(1)));
+if(C.color)document.body.style.setProperty('--c',C.color);if(C.color_text)document.body.style.setProperty('--ct',C.color_text);
+bg.style.backgroundImage=`url(${C.img})`;
+const E=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+tx.innerHTML=(C.hl?`<span class="ln"><span class="hl">${E(C.hl)}</span></span>`:'')+(C.lines||[]).map(l=>`<span class="ln">${E(l)}</span>`).join('');
+document.fonts.ready.then(()=>{let w=0;tx.querySelectorAll('.ln').forEach(e=>{const r=document.createRange();r.selectNodeContents(e);w=Math.max(w,r.getBoundingClientRect().width)});
+ if(w>1000)tx.querySelectorAll('.ln').forEach(e=>e.style.fontSize=Math.floor(136*1000/w)+'px');document.body.dataset.ok=1});
+</script></body></html>

@@ -65,13 +65,13 @@
   3.4
  ],
  "cover": {
+  "style": "smeller",
   "img": "/tmp/npw/gd_cover_src.jpg",
   "cx": 960,
-  "title": "GOO ^DEER^",
-  "sub": "구 디어 · 1~4인 협동 · 체험판 무료",
-  "bubble": "털린다!",
-  "bubble_pos": "left:70px;top:640px",
-  "l1": "주유소 알바 넷이",
-  "l2": "밤마다 총 들고 버티기"
+  "hl": "털린다!",
+  "lines": [
+   "주유소 알바 넷",
+   "밤마다 버티기"
+  ]
  }
 }

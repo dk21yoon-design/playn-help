@@ -67,13 +67,13 @@
   3.4
  ],
  "cover": {
+  "style": "smeller",
   "img": "/tmp/poe/cover_src.jpg",
-  "cx": 1000,
-  "title": "PATH OF ^EXILE 2^",
-  "sub": "패스 오브 엑자일 2 · 12/12 무료 · 최대 6명",
-  "bubble": "0원!",
-  "bubble_pos": "left:70px;top:640px",
-  "l1": "돈 내고 하던 그 게임",
-  "l2": "토요일부터 공짜"
+  "cx": 960,
+  "hl": "이제 공짜!",
+  "lines": [
+   "POE2가",
+   "토요일부터 0원"
+  ]
  }
 }
