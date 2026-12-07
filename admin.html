@@ -286,7 +286,9 @@ async function loadSettle(){const x=await spost({action:"admin_settle_list"});if
  x.items.sort((a,b)=>({hold:0,submitted:1,checked_in:2}[a.status]??3)-({hold:0,submitted:1,checked_in:2}[b.status]??3)).forEach(s=>{
   const c=s.checkin||{},k=s.calc;const d=document.createElement("div");d.className="card"+(s.status==="checked_in"?" confirmed":"");
   d.innerHTML=`<b>${STS[s.status]||s.status} · ${H(s.branch)} ${H(String(s.use_date).slice(5))} · ${H(c.depositor||s.guest||"")} ${c.headcount?c.headcount+"명":""}</b>
-   <div class="meta">후기 ${c.review==="none"?"X":c.review==="early"?"조기입실":"음료"} · 바베큐 ${c.bbq?"O":"X"} · ${H(c.platform||"")}${s.phone?" · "+tel(s.phone):""}</div>`+
+   <div class="meta">후기 ${c.review==="none"?"X":c.review==="early"?"조기입실":"음료"} · 바베큐 ${c.bbq?"O":"X"} · ${H(c.platform||"")}</div>`+
+   // (2026-12-07 사장님) 추가요금·대화가 문자에 있어서 정산 카드에 손님 번호를 크게 + 문자 열기·복사
+   (s.phone?`<div class="acc" style="margin-top:6px">📱 <b>${H(tel(String(s.phone).replace(/\D/g,"")))}</b> <a class="no" href="sms:${H(String(s.phone).replace(/\D/g,""))}" style="padding:8px 12px;border-radius:10px;text-decoration:none">문자 보기</a> <a class="no" href="tel:${H(String(s.phone).replace(/\D/g,""))}" style="padding:8px 12px;border-radius:10px;text-decoration:none">전화</a> <button class="no" data-cpy="${H(tel(String(s.phone).replace(/\D/g,"")))}">번호 복사</button></div>`:"")+
    (c.account?`<div class="acc" style="margin-top:6px">🏦 <b>${H(c.bank||"")} ${H(c.account)}</b> <span>예금주 ${H(c.holder||c.depositor||"")}</span><button class="no" data-cpy="${H((c.bank||"")+" "+c.account)}">계좌 복사</button></div>`:c.account_purged?`<div class="meta">🏦 계좌는 송금 후 개인정보 보호로 지웠어요</div>`:"")+
    (k?`<div class="meta" style="margin-top:6px">${k.lines.map(l=>`${H(l.name)} ${W(l.amount)}`).join(" · ")}<br><b style="font-size:17px">환급 ${W(k.refund)}</b> (차감 ${W(k.total)})</div>`:`<div class="meta">퇴실 정산 전</div>`)+
    ((s.flags||[]).length?`<div class="tip" style="margin-top:6px">⚠️ ${s.flags.map(H).join("<br>⚠️ ")}</div>`:"")+

@@ -1244,7 +1244,7 @@ function calSection(){const s=el("section");s.id="cal";
   list.forEach(r=>{const s2=r.settle||{},q=r.request||{},m=r.member||{};const [c2,tg]=settleState(r);const d=el("div","rv2");d.style.setProperty("--c",BRC[r.branch]||"#888");
     const ph=String(r.phone||"").replace(/\D/g,"");
     d.innerHTML=`<div class="t"><b>${H(BRS2[r.branch]||r.branch)} · ${H((PKG2[r.pkg]||[r.pkg])[0])}</b><small>${H(startTxt(r))}</small><span class="tag ${c2}">${H(tg)}</span></div>
-     <div class="t"><b>${H(r.guest||"이름 없음")}</b><small>${ph?"010-****-"+ph.slice(-4):""} · ${H(r.source||"")}${r.title?" · "+H(r.title):""}</small></div>
+     <div class="t"><b>${H(r.guest||"이름 없음")}</b><small>${ph?`<a href="sms:${ph}" style="color:inherit">📱 ${H(ph.replace(/^(\d{3})(\d{3,4})(\d{4})$/,"$1-$2-$3"))}</a>`:""} · ${H(r.source||"")}${r.title?" · "+H(r.title):""}</small></div>
      <div class="kv2"><div>인원<b>${s2.headcount||q.people?H(s2.headcount||q.people)+"명":"체크인 때 입력"}</b></div><div>바베큐<b>${s2.bbq==null?"–":String(s2.bbq)==="true"?"함":"안 함"}</b></div>
       <div>보증금<b>${s2.deposit_exempt?"면제":s2.deposit_ok?"입금 ✓":"확인 전"}</b></div><div>환급<b>${s2.refund!=null?fmt(s2.refund)+"원":"–"}</b></div>
       ${q.price?`<div>예약금<b>${fmt(q.price)}원</b></div>`:""}${Number(s2.owed)>0?`<div>추가 정산<b>${fmt(s2.owed)}원</b></div>`:""}</div>
