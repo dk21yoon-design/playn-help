@@ -25,6 +25,8 @@ o{color:var(--c)}
 const C=JSON.parse(decodeURIComponent(location.hash.slice(1)));
 if(C.color)document.body.style.setProperty('--c',C.color);
 bg.style.backgroundImage=`url(${C.img})`;
+// (2026-12-07) 유튜브 쇼츠판: 쇼츠 목록은 아래 1/4에 제목·조회수가 덮여서 글자 틀 전체를 위로 올림(y285→y60)
+if(C.yt){document.querySelector('.f').style.top='60px';document.querySelector('.bgr').style.bottom='225px';document.querySelector('.tg').style.top='-225px'}
 const E=s=>String(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 t.innerHTML=E(C.title).replace(/\^(.+?)\^/g,'<o>$1</o>');s.textContent=C.sub||'';
 b.innerHTML=E(C.bubble).replace(/\n/g,'<br>')+`<i style="${C.tail||'left:60px'}"></i>`;b.style.cssText+=C.bubble_pos||'right:37px';
