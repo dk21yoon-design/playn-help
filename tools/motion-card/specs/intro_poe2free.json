@@ -67,13 +67,15 @@
   3.4
  ],
  "cover": {
-  "style": "smeller",
+  "style": "loadout",
   "img": "/tmp/poe/cover_src.jpg",
   "cx": 960,
-  "hl": "이제 공짜!",
-  "lines": [
-   "POE2가",
-   "토요일부터 0원"
-  ]
+  "title": "PATH OF ^EXILE 2^",
+  "sub": "패스 오브 엑자일 2 정식 출시",
+  "bubble": "이제\n공짜예요?!",
+  "bubble_pos": "right:37px",
+  "tail": "left:60px",
+  "l1": "돈 내던 그 게임",
+  "l2": "토요일부터 0원"
  }
 }

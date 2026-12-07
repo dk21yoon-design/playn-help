@@ -65,13 +65,15 @@
   3.6
  ],
  "cover": {
-  "style": "smeller",
+  "style": "loadout",
   "img": "/tmp/npw/cover_src.jpg",
   "cx": 960,
-  "hl": "산타 공장 취직!",
-  "lines": [
-   "요정 넷이",
-   "장난감 만들기"
-  ]
+  "title": "NORTH POLE ^WORKSHOP^",
+  "sub": "1~4인 협동 · 20% 할인 6,080원",
+  "bubble": "포장은\n누가 해요?!",
+  "bubble_pos": "left:37px",
+  "tail": "right:60px",
+  "l1": "요정 넷이",
+  "l2": "산타 공장 취직"
  }
 }
