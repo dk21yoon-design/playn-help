@@ -290,7 +290,7 @@ async function loadSettle(){const x=await spost({action:"admin_settle_list"});if
    // (2026-12-07 사장님) 추가요금·대화가 문자에 있어서 정산 카드에 손님 번호를 크게 + 문자 열기·복사
    (s.phone?`<div class="acc" style="margin-top:6px">📱 <b>${H(tel(String(s.phone).replace(/\D/g,"")))}</b> <a class="no" href="sms:${H(String(s.phone).replace(/\D/g,""))}" style="padding:8px 12px;border-radius:10px;text-decoration:none">문자 보기</a> <a class="no" href="tel:${H(String(s.phone).replace(/\D/g,""))}" style="padding:8px 12px;border-radius:10px;text-decoration:none">전화</a> <button class="no" data-cpy="${H(tel(String(s.phone).replace(/\D/g,"")))}">번호 복사</button></div>`:"")+
    (c.account?`<div class="acc" style="margin-top:6px">🏦 <b>${H(c.bank||"")} ${H(c.account)}</b> <span>예금주 ${H(c.holder||c.depositor||"")}</span><button class="no" data-cpy="${H((c.bank||"")+" "+c.account)}">계좌 복사</button></div>`:c.account_purged?`<div class="meta">🏦 계좌는 송금 후 개인정보 보호로 지웠어요</div>`:"")+
-   (k?`<div class="meta" style="margin-top:6px">${k.lines.map(l=>`${H(l.name)} ${W(l.amount)}`).join(" · ")}<br><b style="font-size:17px">환급 ${W(k.refund)}</b> (차감 ${W(k.total)})</div>`:`<div class="meta">퇴실 정산 전</div>`)+
+   (k?`<div class="meta" style="margin-top:6px">${(()=>{let mi=-1;return k.lines.map(l=>l.manual?(mi++,`<span style="white-space:nowrap">✍️ ${H(l.name)} ${W(l.amount)}${s.status!=="paid"?` <button class="no" data-rm="${mi}" title="이 차감 빼기" style="padding:2px 8px;min-height:0">✕</button>`:""}</span>`):`${H(l.name)} ${W(l.amount)}`).join(" · ")})()}<br><b style="font-size:17px">환급 ${W(k.refund)}</b> (차감 ${W(k.total)})</div>`:`<div class="meta">퇴실 정산 전</div>`)+
    ((s.flags||[]).length?`<div class="tip" style="margin-top:6px">⚠️ ${s.flags.map(H).join("<br>⚠️ ")}</div>`:"")+
    (s.proof_url?`<a href="${s.proof_url}" target="_blank" rel="noopener"><img src="${s.proof_url}" style="width:90px;border-radius:8px;margin-top:6px"></a>`+(c.review&&c.review!=="none"?`<div class="meta">📸 후기 캡처 ${s.review_ok===true?"✅ 수락함":s.review_ok===false?"❌ 반려함"+(s.review_note?" ("+H(s.review_note)+")":"")+" · 손님 재업로드 대기":"확인 대기 → 사진 눌러서 크게 보고 아래에서 수락·반려"}</div>`:""):"")+
    (s.clean?`<div class="meta" style="margin-top:6px">🧹 청소 점검: ${VL2[s.clean.verdict]||H(s.clean.verdict)}${s.clean.notes?" — "+H(s.clean.notes):""}</div><div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px">${s.clean.urls.map(u=>`<a href="${u}" target="_blank" rel="noopener"><img src="${u}" style="width:72px;height:72px;object-fit:cover;border-radius:8px"></a>`).join("")}</div>`:"")+
@@ -317,7 +317,9 @@ async function loadSettle(){const x=await spost({action:"admin_settle_list"});if
    const [ca,cm,,ex,rs,ad,pd]=a.children;
    ca.onclick=async()=>{try{await navigator.clipboard.writeText(acc.trim());ca.textContent="복사됨"}catch(e){}};
    cm.onclick=async()=>{try{await navigator.clipboard.writeText(String(k.refund));cm.textContent="복사됨"}catch(e){}};
-   ad.onclick=async()=>{const r=await spost({action:"admin_settle_adjust",id:s.id,extra:ex.value,reason:rs.value});if(!r.ok)alert0(a,r.error||"실패");loadSettle()};
+   // (2026-12-07 사장님) 차감 반영은 기존 차감에 더해짐. 잘못 넣은 줄은 위 ✕로 뺀다
+   ad.onclick=async()=>{if(!Number(ex.value)){alert0(a,"추가 차감 금액을 넣어 주세요");return}ad.disabled=true;const r=await spost({action:"admin_settle_adjust",id:s.id,extra:ex.value,reason:rs.value});if(!r.ok){alert0(a,r.error||"실패");ad.disabled=false;return}loadSettle()};
+   d.querySelectorAll("[data-rm]").forEach(b=>b.onclick=async()=>{if(!confirm("이 차감을 뺄까요?"))return;const r=await spost({action:"admin_settle_adjust",id:s.id,remove:+b.dataset.rm});if(!r.ok)alert0(a,r.error||"실패");loadSettle()});
    pd.onclick=async()=>{pd.disabled=true;pd.textContent="처리 중";let force=false;if(!s.deposit_ok){if(!confirm("보증금 입금이 확인 안 됐어요. 그래도 송금 완료 처리할까요?")){pd.disabled=false;pd.textContent="송금 완료";return}force=true}
      const r=await spost({action:"admin_settle_paid",id:s.id,force});if(!r.ok)alert0(a,r.error||"실패");loadSettle()};
    d.appendChild(a)}
