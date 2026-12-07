@@ -17,3 +17,10 @@
 
 실행: 같은 폴더에 그림(aiN.png), items.json, off.json 두고 `node cover.js`
 (playwright-core·pretendard는 /home/claude/thumb/node_modules 경로 — 환경에 맞게 바꿈)
+
+## v3 (2026-12-07, LOADOUT 새 규칙 반영)
+- 아래 두 줄 143px, 자간 0, 한 줄 7자 안팎
+- 첫 줄 글자 y 863~989, 박스 y 1027~1195(높이 168, 글자 좌우 여백 26)
+- 아래 그늘 640px (투명→#000a 35%→#000e 75%)
+- 출처는 `kickstarter.com`만 ("그림 AI" 뺌)
+- off.json: l1 859, bp 8

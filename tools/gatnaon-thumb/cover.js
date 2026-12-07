@@ -5,15 +5,15 @@ const head=`<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="${
 <style>*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:1350px;overflow:hidden;font-family:Pretendard;background:#000;position:relative}
 .bg{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover}
 .tg{position:absolute;left:0;right:0;top:0;height:300px;background:linear-gradient(#000b,#0000)}
-.bgr{position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(#0000,#000d 62%)}
+.bgr{position:absolute;left:0;right:0;bottom:0;height:640px;background:linear-gradient(#0000,#000a 35%,#000e 75%)}
 .t{position:absolute;left:0;right:0;top:${O.t}px;text-align:center;font-weight:800;font-size:66px;line-height:1;letter-spacing:-1.5px;color:#fff;white-space:nowrap}
 .s{position:absolute;left:0;right:0;top:${O.s}px;text-align:center;font-weight:700;font-size:29px;line-height:1;letter-spacing:8px;color:#cfcfcf}
 o{color:#FF5A2B}
 .bub{position:absolute;top:300px;background:#fff;color:#111;font-weight:800;font-size:44px;line-height:1.3;text-align:center;padding:26px 30px;border-radius:28px;min-height:162px;display:flex;align-items:center;justify-content:center}
 .bub i{position:absolute;bottom:-17px;width:0;height:0;border-left:11px solid transparent;border-right:11px solid transparent;border-top:18px solid #fff}
-.l1{position:absolute;left:0;right:0;top:${O.l1}px;text-align:center;font-weight:800;font-size:96px;line-height:1;letter-spacing:-2px;color:#fff;white-space:nowrap}
-.l2w{position:absolute;left:0;right:0;top:1074px;text-align:center}
-.l2{display:inline-flex;align-items:center;height:120px;background:#FF5A2B;color:#0b0b0b;font-weight:800;font-size:96px;letter-spacing:-2px;line-height:1;padding:0 24px 8px;white-space:nowrap}
+.l1{position:absolute;left:0;right:0;top:${O.l1}px;text-align:center;font-weight:800;font-size:143px;line-height:1;letter-spacing:0;color:#fff;white-space:nowrap}
+.l2w{position:absolute;left:0;right:0;top:1027px;text-align:center}
+.l2{display:inline-flex;align-items:center;height:168px;background:#FF5A2B;color:#0b0b0b;font-weight:800;font-size:143px;letter-spacing:0;line-height:1;padding:0 26px ${O.bp}px;white-space:nowrap}
 .wm{position:absolute;left:0;right:0;top:${O.wm}px;text-align:center;font-weight:800;font-size:30px;line-height:1;letter-spacing:16px;color:#fff;padding-left:16px}
 .cr{position:absolute;right:24px;top:${O.cr}px;font-size:18px;line-height:1;color:#c8c8c8;font-weight:600}
 </style>`;
