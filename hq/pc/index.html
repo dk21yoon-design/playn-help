@@ -88,7 +88,7 @@ input,select{min-height:44px;border-radius:var(--r-sm);border:1px solid var(--li
   <section class="sec" aria-labelledby="h-reg"><h2 id="h-reg">새 PC 등록</h2>
     <p class="sub">등록하면 토큰이 한 번만 나와요. 그 PC의 Install.ps1 에 붙여넣으면 연결 끝.</p>
     <form class="reg" id="reg">
-      <label>PC 아이디<input name="id" placeholder="hongdae-1" required pattern="[a-z0-9-]{3,30}"></label>
+      <label>PC 아이디<input name="pid" placeholder="hongdae-1" required pattern="[a-z0-9-]{3,30}"></label>
       <label>이름<input name="name" placeholder="홍대 1번 자리"></label>
       <label>지점<select name="branch" id="regb"></select></label>
       <button class="btn go">등록하고 토큰 받기</button>
@@ -170,7 +170,7 @@ document.addEventListener("click",async e=>{const t=e.target.closest("button,[da
   else if(t.id==="rf")load()});
 document.addEventListener("change",async e=>{const t=e.target;if(t.dataset.auto){await call({action:"auto",id:t.dataset.auto,on:t.checked});toast(t.checked?"빈 시간 자동 정비 켬":"자동 정비 끔")}});
 $("#reg").onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);
-  try{const j=await call({action:"register",id:f.get("id"),name:f.get("name"),branch:f.get("branch")});if(!j.ok)throw new Error(j.error);
+  try{const j=await call({action:"register",id:f.get("pid"),name:f.get("name"),branch:f.get("branch")});if(!j.ok)throw new Error(j.error);
     $("#tokbox").innerHTML=`<div class="tok" role="alert"><b>${H(j.id)}</b> 토큰 (지금 한 번만 보여요)<br><code id="tk">${H(j.token)}</code><br><button class="btn sm" id="cpt" type="button" style="margin-top:8px">복사</button></div>`;
     $("#cpt").onclick=()=>navigator.clipboard?.writeText(j.token).then(()=>toast("복사했어요"));e.target.reset();load()}catch(err){toast(err.message)}};
 load();setInterval(()=>{if(!document.hidden&&KEY&&!document.querySelector("details.more[open]"))load()},15000);
