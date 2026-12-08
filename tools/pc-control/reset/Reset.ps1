@@ -68,7 +68,7 @@ switch ($Action) {
     if (Test-Path $base) { throw "이미 원본이 있어요: $base (새로 만들려면 직접 지우고 다시 실행)" }
     $free = (Get-PSDrive C).Free / 1GB
     # VHDX 부팅은 부팅할 때 최대 크기까지 늘어날 자리가 있어야 한다 (원본 실제 크기 + 자식 최대 크기)
-    if ($free -lt ($SizeGB + 60)) { throw "C: 여유 공간 ${([math]::Round($free))}GB 로는 부족해요 (필요: ${SizeGB}GB + 60GB). -SizeGB 를 줄이거나 공간 확보" }
+    if ($free -lt 120) { throw "C: 여유 공간 $([math]::Round($free))GB 로는 부족해요 (120GB 이상 필요, 150GB 권장)" }
     if ($Index -eq 0) {
       $imgs = & dism /English /Get-WimInfo /WimFile:$Wim
       $cur = $null; $map = @{}
@@ -85,6 +85,10 @@ switch ($Action) {
       Write-Host '2/4 윈도우 설치 이미지 풀어 넣는 중 (10~20분)...'
       & dism /Apply-Image /ImageFile:$Wim /Index:$Index /ApplyDir:V:\
       if ($LASTEXITCODE -ne 0) { throw "dism 실패($LASTEXITCODE)" }
+      # 부팅할 때 VHDX를 최대 크기까지 미리 늘리지 않게 (첫 부팅 전에 원본 레지스트리에 넣어 둔다)
+      & reg load 'HKLM\PNSYS' 'V:\Windows\System32\config\SYSTEM' | Out-Null
+      & reg add 'HKLM\PNSYS\ControlSet001\Services\FsDepends\Parameters' /v VirtualDiskExpandOnMount /t REG_DWORD /d 4 /f | Out-Null
+      [gc]::Collect(); & reg unload 'HKLM\PNSYS' | Out-Null
       Write-Host '3/4 부팅 메뉴 등록...'
       $o = & bcdboot V:\Windows /l ko-KR 2>&1; if ($LASTEXITCODE -ne 0) { throw "bcdboot 실패: $o" }
     } finally {
