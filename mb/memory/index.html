@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>챗GPT 기억 확인하고 지우기 · AI 문방구</title>
+<meta name="description" content="챗GPT가 나에 대해 기억하는 내용을 확인하고 지우는 순서와 채팅 삭제와 메모리 삭제의 차이, 임시 채팅, 기억시켜 두면 편한 문장까지 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 챗GPT 메모리</p><h1>챗GPT가 기억하는 나</h1><p class="lead">댓글 남겨 주셔서 고마워요. 챗GPT가 기억하는 내용을 확인하고 지우는 순서, 영상에 없는 메모리 요령, 기억시켜 두면 편한 문장을 모았어요. 메뉴 이름은 요금제와 앱 버전에 따라 조금 다를 수 있어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>기억 정리 순서</h2><div class="card"><ol class="steps"><li><strong>확인하기</strong><p>설정 → 개인 맞춤 설정 → 메모리로 가요. 채팅창에 "나에 대해 뭘 기억하고 있어?"라고 물어봐도 돼요.</p></li><li><strong>하나씩 지우기</strong><p>메모리 관리(또는 저장된 메모리)에서 지울 항목만 골라 삭제해요. 챗GPT에게 "이건 잊어 줘"라고 해도 돼요.</p></li><li><strong>채팅방도 지우기</strong><p>채팅방을 지워도 그 채팅에서 저장된 메모리는 따로 남아요. 반대로 메모리를 지워도 채팅 기록은 남아요. 둘 다 지워야 깔끔해요.</p></li><li><strong>임시 채팅 쓰기</strong><p>기록을 남기기 싫은 대화는 임시 채팅으로 해요. 임시 채팅은 메모리를 만들거나 바꾸지 않아요.</p></li><li><strong>쓸 정보만 기억시키기</strong><p>직업, 원하는 말투, 자주 하는 일처럼 매번 설명하기 귀찮은 것만 기억해 달라고 해요.</p></li></ol></div><h2><b>02</b>영상에 없는 메모리 요령 7</h2><div class="card"><h3>① "채팅 기록 참고"는 따로 꺼요</h3><p>저장된 메모리와 별개로 지난 대화 전체를 참고하는 설정이 있어요. 이걸 끄면 지난 대화에서 기억한 내용은 30일 안에 지워지고, 채팅 기록 자체는 남아요.</p></div><div class="card"><h3>② 메모리를 꺼도 채팅은 안 지워져요</h3><p>메모리를 끈다고 지난 대화가 사라지지 않아요. 나중에 다시 켜면 남아 있는 대화에서 새로 기억할 수 있어요.</p></div><div class="card"><h3>③ 답 아래 출처를 눌러 봐요</h3><p>개인 맞춤 답 아래에 출처가 뜨면, 어떤 메모리나 지난 대화를 썼는지 보고 그 자리에서 고치거나 지울 수 있어요.</p></div><div class="card"><h3>④ 틀린 기억은 바로 고쳐요</h3><p>"나 이제 마포 말고 성수 살아"처럼 말하면 고쳐서 기억해요. 지우는 것보다 빠를 때가 많아요.</p></div><div class="card"><h3>⑤ "다시 말하지 마"도 돼요</h3><p>지우기는 애매하고 답에 안 나왔으면 하는 건 "이건 앞으로 언급하지 마"라고 해요. 원래 대화는 그대로 두고 답에서만 빠져요.</p></div><div class="card"><h3>⑥ 민감한 정보는 처음부터 말하지 않기</h3><p>주민번호, 계좌, 건강 정보 같은 건 대화에 넣지 않는 게 가장 확실해요. 필요하면 임시 채팅을 써요.</p></div><div class="card"><h3>⑦ 학습 사용은 다른 설정이에요</h3><p>메모리와 별개로 내 대화를 모델 개선에 쓸지 정하는 설정이 데이터 제어에 있어요. 원하지 않으면 거기서 꺼요.</p></div><h2><b>03</b>기억시켜 두면 편한 문장</h2><div class="card"><p><b>직업</b> · 나는 동네 카페를 운영하는 사장이야. 마케팅이나 글 부탁하면 이 상황에 맞춰 답해 줘. 기억해 줘.</p><p><b>말투</b> · 답은 존댓말로, 결론부터 세 줄 안으로 써 줘. 길어지면 끝에 요약을 붙여 줘. 기억해 줘.</p><p><b>자주 하는 일</b> · 내가 "인스타용"이라고 하면 300자 안의 캡션과 해시태그 5개로 만들어 줘. 기억해 줘.</p><p><b>정리 점검</b> · 나에 대해 기억하고 있는 걸 목록으로 보여 줘. 오래됐거나 틀린 건 내가 표시할게.</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
