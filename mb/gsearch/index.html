@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>구글 검색 기록 AI 학습 끄기 · AI 문방구</title>
+<meta name="description" content="구글 검색 기록은 켜 둔 채 AI 학습만 끄는 새 설정의 위치, 이미 쌓인 기록 처리, 예외와 적용 시기까지 활용법 7가지를 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 검색 기록 AI 학습</p><h1>검색 기록 활용법 7</h1><p class="lead">댓글 남겨 주셔서 고마워요. 영상에서는 무엇이 되는지만 보여 드렸고, 여기엔 공식 안내에서 확인한 쓰임을 모았어요. 화면은 업데이트에 따라 조금 다를 수 있어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>설정 찾는 순서</h2><div class="card"><ol class="steps"><li><strong>myactivity.google.com 열기</strong><p>구글 계정으로 로그인하면 검색 서비스 기록 설정으로 들어가는 링크가 있어요. 공식 블로그가 안내한 주소는 myactivity.google.com/search-services/settings 예요.</p></li><li><strong>검색 서비스 기록을 켠 상태로 두기</strong><p>기록을 끄면 새 활동이 저장되지 않아요. 기록을 남기고 싶다면 켜 둔 채로 다음 단계로 가요.</p></li><li><strong>생성형 AI 학습 체크 해제</strong><p>검색, 지도, 쇼핑 활동을 AI 학습에 쓰지 않게 하는 체크 칸이에요. 전 세계에 몇 달에 걸쳐 풀리는 중이라 아직 안 보일 수 있어요.</p></li></ol></div><h2><b>02</b>영상에 없는 활용법 7</h2><div class="card"><h3>① 바뀌는 건 앞으로의 활동만</h3><p>체크를 꺼도 이미 쌓인 기록은 그대로예요. 구글 도움말은 예전에 웹 및 앱 활동에 저장된 검색 기록이 지우지 않으면 학습 대상으로 남는다고 안내해요.</p></div><div class="card"><h3>② 지난 기록은 삭제나 자동 삭제로</h3><p>검색 서비스 기록 화면에서 직접 지우거나 자동 삭제 기간을 정해 둘 수 있어요. 기록을 끄지 않고도 오래된 활동을 정리하는 방법이에요.</p></div><div class="card"><h3>③ 미디어 저장은 따로 켜고 꺼요</h3><p>기록이 켜져 있으면 저장 미디어 체크 칸이 따로 있어요. 구글 렌즈로 올린 이미지, 음성 검색 녹음 같은 것이 여기에 해당해요.</p></div><div class="card"><h3>④ 학습 대상 기록 찾기</h3><p>구글 도움말에 학습 대상이 되는 기록을 찾는 방법이 따로 있어요. 무엇이 쌓여 있는지 보고 지울 것을 고를 수 있어요.</p></div><div class="card"><h3>⑤ 다른 서비스 기록은 따로예요</h3><p>이 설정은 크롬, 제미나이 앱, 구글 어시스턴트, 유튜브 기록을 바꾸지 않아요. 각각 자기 설정이 있고, 웹 및 앱 활동은 일부 다른 서비스를 계속 관리해요.</p></div><div class="card"><h3>⑥ 학교 계정은 학습에 안 써요</h3><p>교육 기관에서 받은 계정은 구글이 검색 서비스 기록을 생성형 AI 학습에 쓰지 않는다고 안내해요. 회사나 학교 계정은 관리자 설정에 따라 보이는 항목이 다를 수 있어요.</p></div><div class="card"><h3>⑦ 내 기록 열 때 한 단계 더</h3><p>마이 액티비티에서 전체 기록을 볼 때 추가 확인 단계를 요구하도록 설정할 수 있어요. 폰이나 컴퓨터를 같이 쓰는 경우에 도움이 돼요.</p></div><h2><b>03</b>알아 둘 것</h2><div class="card"><p>끄더라도 피드백을 보내거나 안전상 필요한 경우는 예외로 쓰일 수 있어요. 이미 학습에 쓰인 데이터는 계정과 분리되어 최대 4년 보관된다고 구글이 밝혔어요.</p></div><h2><b>REF</b>출처</h2><div class="card"><p><a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" rel="noopener">구글 블로그 · 검색 서비스 기록 학습 설정</a><br><a href="https://support.google.com/websearch/answer/17025248?hl=ko" rel="noopener">구글 검색 도움말 · 검색 서비스 기록 시작하기</a><br><a href="https://support.google.com/websearch/answer/17024959?hl=ko" rel="noopener">구글 검색 도움말 · 검색 서비스 기록 관리</a><br><a href="https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training" rel="noopener">Malwarebytes · 설정 소개</a></p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
