@@ -5,6 +5,7 @@ $ErrorActionPreference = 'Continue'
 . (Join-Path $PSScriptRoot 'lib\Common.ps1')
 . (Join-Path $PSScriptRoot 'lib\Display.ps1')
 . (Join-Path $PSScriptRoot 'lib\Games.ps1')
+. (Join-Path $PSScriptRoot 'lib\Optimize.ps1')
 
 Add-Type -TypeDefinition @'
 using System; using System.Runtime.InteropServices;
@@ -24,6 +25,8 @@ $cfg = Get-PNPublicConfig
 Start-Sleep -Seconds 8
 try { $r = Restore-PlayNDisplay $dispProfile; Write-PNLog "로그인 복원: $($r -replace "`n",' | ')" 'user' } catch { Write-PNLog "로그인 복원 실패: $_" 'user' }
 
+# 로그인할 때마다 게임용 사용자 설정을 다시 맞춘다 (손님이 바꾼 마우스 가속·주사율·고정키 되돌리기)
+if ($cfg.opt_on_logon -ne $false) { try { $o = Set-PNOptUser; Write-PNLog "로그인 최적화: $($o -join ' | ')" 'user' } catch { Write-PNLog "로그인 최적화 실패: $_" 'user' } }
 $lastState = [datetime]::MinValue
 while ($true) {
   try {
@@ -35,6 +38,8 @@ while ($true) {
         switch ($q.action) {
           'display_restore' { $res.out = Restore-PlayNDisplay $dispProfile }
           'display_save'    { $res.out = Save-PlayNDisplay $dispProfile }
+          'opt_audit_user'  { $res.out = (@(Get-PNOptUser) | ConvertTo-Json -Compress -Depth 3) }
+          'opt_apply_user'  { $res.out = ((Set-PNOptUser) -join "`n") }
           'monitors'        { $res.out = (Get-PlayNMonitors | ConvertTo-Json -Compress) }
           'launchers_update' { $mx = 90; if ($q.args -and $q.args.max_min) { $mx = [int]$q.args.max_min }; $res = Update-PNLaunchers $cfg $mx }
           default { $res = @{ ok = $false; out = "모르는 일: $($q.action)" } }
@@ -45,7 +50,8 @@ while ($true) {
     if (((Get-Date) - $lastState).TotalSeconds -ge 30) {
       $mons = @(Get-PlayNMonitors)
       @{ at = (Get-Date).ToString('o'); user = $env:USERNAME; idle_sec = [PNIdle]::Seconds(); monitors = $mons.Count
-         monitors_txt = (($mons | ForEach-Object { "$($_.W)x$($_.H)@$($_.Hz)" }) -join ' / ') } | ConvertTo-Json | Set-Content $stateFile -Encoding UTF8
+         hz_bad = @($mons | Where-Object { $_.Hz -lt $_.MaxHz }).Count
+         monitors_txt = (($mons | ForEach-Object { "$($_.W)x$($_.H) $($_.Hz)Hz" + $(if ($_.MaxHz -gt $_.Hz) { "(최대 $($_.MaxHz))" } else { '' }) }) -join ' / ') } | ConvertTo-Json | Set-Content $stateFile -Encoding UTF8
       $lastState = Get-Date
     }
   } catch { Write-PNLog "도우미 오류: $_" 'user' }

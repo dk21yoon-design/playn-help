@@ -86,6 +86,14 @@ $r.users = @(Get-LocalUser | Where-Object Enabled | ForEach-Object { "$($_.Name)
 $r.autologon = (Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon').DefaultUserName
 $r.remote_tools = @(Get-Process | Where-Object { $_.Name -match 'AnyDesk|TeamViewer|rustdesk|MeshAgent|ToDesk|RemoteView|ezHelp' } | Select-Object -ExpandProperty Name -Unique)
 
+# 게임 최적화 점검 (읽기만)
+try {
+  . (Join-Path $PSScriptRoot 'lib\Optimize.ps1')
+  $optItems = @(Get-PNOptMachine $null) + @(Get-PNOptUser)
+  $optF = Format-PNOpt $optItems
+  $r.specs = Get-PNSpecs; $r.opt_score = $optF.score; $r.opt = $optF.text
+} catch { $r.opt = "최적화 점검 실패: $_" }
+
 # 판정
 $fails = @($checks | Where-Object 결과 -eq '실패')
 $canVhd = ($r.edition -in 'Professional', 'Enterprise', 'Education', 'IoTEnterprise', 'IoTEnterpriseS', 'EnterpriseS') -and ($fwType -eq 'UEFI')
@@ -102,6 +110,7 @@ if ($Json) { return $jsonTxt }
 $lines = @("Play N PC 진단 · $($r.pc) · $($r.at)", "$($r.os) · $($r.cpu) · RAM $($r.ram_gb)GB", "GPU: $($r.gpu -join ' / ')", '')
 $lines += ($checks | Format-Table -AutoSize -Wrap | Out-String -Width 200)
 $lines += '[판정]'; $r.verdict.GetEnumerator() | ForEach-Object { $lines += "  $($_.Key): $($_.Value)" }
+$lines += '', '[게임 최적화]', $r.opt
 $lines += '', '[디스크]'; $lines += $r.disks; $lines += $r.volumes
 $lines += '', '[모니터]'; $lines += $r.monitors
 $lines += '', '[게임·런처]'; $lines += $r.games; if ($r.steam_libraries) { $lines += "스팀 라이브러리: $($r.steam_libraries -join ', ')" }

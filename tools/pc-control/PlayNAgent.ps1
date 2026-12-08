@@ -3,6 +3,7 @@
 $ErrorActionPreference = 'Continue'
 . (Join-Path $PSScriptRoot 'lib\Common.ps1')
 . (Join-Path $PSScriptRoot 'lib\Games.ps1')
+. (Join-Path $PSScriptRoot 'lib\Optimize.ps1')
 
 $cfg = Get-PNConfig
 $pub = Get-PNPublicConfig
@@ -40,10 +41,13 @@ if ($mode -in 'childA', 'childB') {
 $bootAt = $null; try { $bootAt = (Get-CimInstance Win32_OperatingSystem).LastBootUpTime.ToUniversalTime().ToString('o') } catch { }
 $monExpected = $null
 try { $dp = Join-Path $PN_ROOT 'display-profile.json'; if (Test-Path $dp) { $j = Get-Content $dp -Raw -Encoding UTF8 | ConvertFrom-Json; $monExpected = @($j).Count } } catch { }
+$specs = Get-PNSpecs
 Send-Event 'boot' "부팅 완료 (모드 $mode)"
 
 function Get-Status {
-  $s = [ordered]@{ mode = $mode; role = $pub.role; ver = $PN_VER; boot_at = $bootAt; monitors_expected = $monExpected }
+  $s = [ordered]@{ mode = $mode; role = $pub.role; ver = $PN_VER; boot_at = $bootAt; monitors_expected = $monExpected; spec = $specs }
+  $of = Join-Path $PN_STATE 'opt.json'
+  if (Test-Path $of) { try { $s.opt = Get-Content $of -Raw -Encoding UTF8 | ConvertFrom-Json } catch { } }
   try {
     $os = Get-CimInstance Win32_OperatingSystem
     $s.uptime_min = [int]((Get-Date) - $os.LastBootUpTime).TotalMinutes
@@ -64,7 +68,7 @@ function Get-Status {
   $u = Join-Path $PN_STATE 'user.json'
   if (Test-Path $u) {
     try { $j = Get-Content $u -Raw -Encoding UTF8 | ConvertFrom-Json
-      if (((Get-Date) - [datetime]$j.at).TotalSeconds -lt 120) { $s.idle_sec = [int]$j.idle_sec; $s.monitors = $j.monitors; $s.monitors_txt = $j.monitors_txt } } catch { }
+      if (((Get-Date) - [datetime]$j.at).TotalSeconds -lt 120) { $s.idle_sec = [int]$j.idle_sec; $s.monitors = $j.monitors; $s.monitors_txt = $j.monitors_txt; $s.hz_bad = $j.hz_bad } } catch { }
   }
   $procs = Get-Process -ErrorAction SilentlyContinue
   $games = @($procs | Where-Object { $KNOWN_GAMES -contains $_.Name } | Select-Object -ExpandProperty Name -Unique)
@@ -113,16 +117,60 @@ $mac = if ($nic) { $nic.MacAddress } else { $null }
 $ip = if ($nic) { (Get-NetIPAddress -InterfaceIndex $nic.ifIndex -AddressFamily IPv4 -ErrorAction SilentlyContinue | Select-Object -First 1).IPAddress } else { $null }
 
 # 오래 걸리는 일(게임 업데이트·동기화·진단)은 따로 돌려서 상태 보고가 끊기지 않게 한다
-$LONG = @('games_update', 'games_sync', 'diag')
+$LONG = @('games_update', 'games_sync', 'diag', 'opt_audit', 'opt_apply', 'frames')
 $script:Jobs = @()
 $here = $PSScriptRoot
 
 function Report($id, $ok, $out) {
+  if (-not $id) { Write-PNLog "  (자동) → $(if ($ok) {'성공'} else {'실패'}): $(("$out" -split "`n")[0])"; return }
   Write-PNLog "  #$id → $(if ($ok) {'성공'} else {'실패'}): $out"
   try { Invoke-PNApi @{ action = 'result'; id = $id; ok = $ok; out = "$out" } $cfg | Out-Null } catch { Write-PNLog "결과 보고 실패: $_" }
 }
 
-$fail = 0; $burstUntil = (Get-Date).AddMinutes(3)
+function Start-Long($cmd, $cargs) {
+  $mip = $null; if ($cargs -and $cargs.master_ip) { $mip = $cargs.master_ip } elseif ($script:Master) { $mip = $script:Master.lan_ip }
+  $game = $null; try { $game = @(Get-Process -ErrorAction SilentlyContinue | Where-Object { $KNOWN_GAMES -contains $_.Name } | Select-Object -ExpandProperty Name -Unique)[0] } catch { }
+  $aj = if ($cargs) { $cargs | ConvertTo-Json -Compress -Depth 5 } else { '{}' }
+  Start-Job -ArgumentList $here, $cmd, $aj, $mip, $game -ScriptBlock {
+    param($here, $cmd, $argsJson, $mip, $game)
+    . (Join-Path $here 'lib\Common.ps1'); . (Join-Path $here 'lib\Games.ps1'); . (Join-Path $here 'lib\Optimize.ps1')
+    $a = $argsJson | ConvertFrom-Json; $cfg = Get-PNConfig; $pub = Get-PNPublicConfig
+    function Audit {
+      $items = @(Get-PNOptMachine $pub.games_root); $note = ''
+      $u = Invoke-PNUserTask 'opt_audit_user' @{} 40
+      if ($u.ok) { $j = $u.out | ConvertFrom-Json; $items += @($j) } else { $note = "`n(화면 설정은 못 봤어요: 로그인된 사용자가 없음)" }
+      $f = Format-PNOpt $items
+      @{ at = (Get-Date).ToString('o'); score = $f.score; bad = $f.bad; bad_auto = $f.bad_auto; bad_manual = $f.bad_manual } | ConvertTo-Json | Set-Content (Join-Path $PN_STATE 'opt.json') -Encoding UTF8
+      $f.text + $note
+    }
+    switch ($cmd) {
+      'games_update' {
+        if ($pub.role -ne 'master') { throw '마스터 PC가 아니에요 (나머지 PC는 games_sync)' }
+        $mx = 90; if ($a.max_min) { $mx = [int]$a.max_min }
+        $r = Invoke-PNUserTask 'launchers_update' @{ max_min = $mx } (($mx + 5) * 60)
+        if (-not $r.ok) { throw $r.out }; $r.out
+      }
+      'games_sync' { if ($pub.role -eq 'master') { '마스터 PC는 동기화하지 않아요' } else { Sync-PNGames $cfg $mip } }
+      'diag' {
+        $d = & (Join-Path $here 'Diagnose.ps1') -Json
+        Invoke-PNApi @{ action = 'event'; kind = 'diag'; msg = '진단 결과'; data = ($d | ConvertFrom-Json) } $cfg | Out-Null
+        '진단 결과를 기록에 올림'
+      }
+      'opt_audit' { Audit }
+      'opt_apply' {
+        $m = Set-PNOptMachine; $u = Invoke-PNUserTask 'opt_apply_user' @{} 40
+        "적용: $($m -join ' / ') / $(if ($u.ok) { $u.out -replace "`n", ' / ' } else { '화면 설정은 로그인 때 적용됨' })`n" + (Audit)
+      }
+      'frames' {
+        $n = $game; if ($a.name) { $n = "$($a.name)" }
+        $sec = 60; if ($a.sec) { $sec = [int]$a.sec }
+        Measure-PNFrames $here $n $sec
+      }
+    }
+  }
+}
+
+$fail = 0; $loopN = 0; $burstUntil = (Get-Date).AddMinutes(3)
 while ($true) {
   try {
     # 끝난 긴 작업 보고
@@ -135,6 +183,8 @@ while ($true) {
         Remove-Job $j.job -Force; $script:Jobs = @($script:Jobs | Where-Object { $_.id -ne $j.id })
       }
     }
+    $loopN++
+    if ($loopN -eq 3 -and -not ($script:Jobs | Where-Object { $_.cmd -like 'opt_*' })) { $script:Jobs += @{ id = 0; cmd = 'opt_audit'; job = (Start-Long 'opt_audit' $null) } }
     $st = Get-Status
     $st.task = @($script:Jobs | ForEach-Object { $_.cmd }) -join ','
     $r = Invoke-PNApi @{ action = 'beat'; ver = $PN_VER; mode = $mode; status = $st; mac = $mac; lan_ip = $ip } $cfg
@@ -145,26 +195,7 @@ while ($true) {
       Write-PNLog "명령 #$($c.id) $($c.cmd)"
       if ($LONG -contains $c.cmd) {
         if ($script:Jobs | Where-Object { $_.cmd -eq $c.cmd }) { Report $c.id $false '같은 작업이 이미 돌고 있어요'; continue }
-        $mip = $null; if ($c.args.master_ip) { $mip = $c.args.master_ip } elseif ($script:Master) { $mip = $script:Master.lan_ip }
-        $job = Start-Job -ArgumentList $here, $c.cmd, ($c.args | ConvertTo-Json -Compress -Depth 5), $mip -ScriptBlock {
-          param($here, $cmd, $argsJson, $mip)
-          . (Join-Path $here 'lib\Common.ps1'); . (Join-Path $here 'lib\Games.ps1')
-          $a = $argsJson | ConvertFrom-Json; $cfg = Get-PNConfig; $pub = Get-PNPublicConfig
-          switch ($cmd) {
-            'games_update' {
-              if ($pub.role -ne 'master') { throw '마스터 PC가 아니에요 (나머지 PC는 games_sync)' }
-              $mx = 90; if ($a.max_min) { $mx = [int]$a.max_min }
-              $r = Invoke-PNUserTask 'launchers_update' @{ max_min = $mx } (($mx + 5) * 60)
-              if (-not $r.ok) { throw $r.out }; $r.out
-            }
-            'games_sync' { if ($pub.role -eq 'master') { '마스터 PC는 동기화하지 않아요' } else { Sync-PNGames $cfg $mip } }
-            'diag' {
-              $d = & (Join-Path $here 'Diagnose.ps1') -Json
-              Invoke-PNApi @{ action = 'event'; kind = 'diag'; msg = '진단 결과'; data = ($d | ConvertFrom-Json) } $cfg | Out-Null
-              '진단 결과를 기록에 올림'
-            }
-          }
-        }
+        $job = Start-Long $c.cmd $c.args
         $script:Jobs += @{ id = $c.id; cmd = $c.cmd; job = $job }
         continue
       }

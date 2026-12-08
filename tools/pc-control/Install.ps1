@@ -52,7 +52,7 @@ Write-Host '2/7 설정 저장'
 $cfgPath = Join-Path $PN_ROOT 'config.json'
 @{ device = $Device.Trim().ToLower(); token = $Token.Trim(); api = $PN_API_DEFAULT; sync_user = $SYNC_USER; sync_pass = $SyncPass; games_root = $GamesRoot } | ConvertTo-Json | Set-Content $cfgPath -Encoding UTF8
 & icacls $cfgPath /inheritance:r /grant:r 'SYSTEM:F' "${adminsGroup}:F" | Out-Null
-@{ role = $Role; games_root = $GamesRoot; soft_clean = [bool]$SoftClean; launchers = $null } | ConvertTo-Json | Set-Content (Join-Path $PN_ROOT 'public.json') -Encoding UTF8
+@{ role = $Role; games_root = $GamesRoot; soft_clean = [bool]$SoftClean; opt_on_logon = $true; launchers = $null } | ConvertTo-Json | Set-Content (Join-Path $PN_ROOT 'public.json') -Encoding UTF8
 & icacls $PN_STATE /grant "${usersGroup}:(OI)(CI)M" | Out-Null
 
 # 3) 서버 연결 확인

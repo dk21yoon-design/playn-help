@@ -1,4 +1,4 @@
-// pc-agent v0.2 (2026-12-09): Play N Control — 매장 PC 원격관리 서버
+// pc-agent v0.3 (2026-12-09): Play N Control — 매장 PC 원격관리 서버
 // 에이전트(PC)  : {action:"beat"|"result"|"event", device, token, ...}  → 토큰 해시 확인
 // 관제실(hq/pc) : {action:"list"|"send"|"register"|"remove"|"auto"|"cancel", key, ...} → playand_config.admin_key 확인
 // 예약 연동     : playand_reservations(3개 지점)·stay_bookings(스테이)로 사용 중/빈 시간을 계산한다.
@@ -13,7 +13,7 @@ const J = (o: unknown, s = 200) => new Response(JSON.stringify(o), { status: s, 
 const STAY = "플레이앤 스테이";
 const BRANCHES = ["홍대루프탑점", "연남루프탑점", "연트럴파크점", STAY];
 const CMDS = new Set(["reboot", "shutdown", "wake", "msg", "kill", "display_restore", "display_save", "maint_on", "maint_off",
-  "games_update", "games_sync", "diag", "agent_update", "reset_now"]);
+  "games_update", "games_sync", "diag", "agent_update", "reset_now", "opt_audit", "opt_apply", "frames"]);
 // 손님 화면을 끊는 명령: 손님이 있으면 자리가 빌 때까지 보류 (args.force 면 바로)
 const NEEDS_EMPTY = new Set(["reboot", "shutdown", "maint_on", "maint_off", "games_update", "games_sync", "reset_now"]);
 const ONLINE_MS = 150_000; // 상태 보고는 60초마다. 두 번 넘게 빠지면 꺼진 것으로 본다
