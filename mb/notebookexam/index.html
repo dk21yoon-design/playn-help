@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>시험 기간엔 제미나이 노트북 · AI 문방구</title>
+<meta name="description" content="제미나이 노트북으로 과목당 하루 공부하는 세팅 순서와 영상에 없는 활용법 7가지, 과목별로 바로 붙여 쓰는 공부 프롬프트까지 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 제미나이 노트북 시험공부</p><h1>시험공부 세팅</h1><p class="lead">댓글 남겨 주셔서 고마워요. 영상에서 말한 순서를 다시 정리하고, 영상에 없는 쓰임과 바로 붙여 쓰는 공부 프롬프트를 모았어요. 메뉴 이름은 앱 버전에 따라 조금 다를 수 있어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>시험공부 세팅 순서</h2><div class="card"><ol class="steps"><li><strong>과목별 노트북 만들기</strong><p>notebook.google.com에서 새 노트북을 과목마다 하나씩 만들어요. 과목을 섞으면 답이 흐려져요.</p></li><li><strong>소스 넣기</strong><p>강의 PDF, 기출, 필기 사진, 수업 녹음 파일, 유튜브 강의 링크까지 소스로 넣어요.</p></li><li><strong>질문하고 출처 확인</strong><p>답 옆의 번호를 누르면 근거가 된 원문 위치로 바로 가요.</p></li><li><strong>스튜디오에서 퀴즈·플래시카드</strong><p>난이도를 어려움으로 두고, 끝나면 틀린 카드만 다시 풀어요.</p></li><li><strong>이동 중엔 오디오 오버뷰</strong><p>두 진행자가 내 자료를 대화하듯 정리해 줘요. 한국어로도 만들 수 있어요.</p></li></ol></div><h2><b>02</b>영상에 없는 활용법 7</h2><div class="card"><h3>① 연필 아이콘으로 맞춤 생성</h3><p>스튜디오의 퀴즈·플래시카드 옆 연필 아이콘을 누르면 난이도와 함께 원하는 범위를 글로 적을 수 있어요. "3장, 5장 위주로" 처럼요.</p></div><div class="card"><h3>② 설명 버튼으로 오답 노트</h3><p>틀린 문제에서 설명을 누르면 왜 틀렸는지 소스 근거와 함께 알려 줘요. 그대로 오답 노트가 돼요.</p></div><div class="card"><h3>③ 카드 개수 조절</h3><p>플래시카드는 적게·보통·많이 중에 고를 수 있어요. 시험 전날엔 많이로 훑고, 당일 아침엔 틀린 카드만 봐요.</p></div><div class="card"><h3>④ 마인드맵으로 단원 연결 보기</h3><p>마인드맵을 만들면 소스 전체의 개념 연결이 한 장에 나와요. 서술형 대비에 좋아요.</p></div><div class="card"><h3>⑤ 플래시카드 CSV 내려받기</h3><p>만든 카드를 CSV로 내려받아 다른 암기 앱에 옮길 수 있어요.</p></div><div class="card"><h3>⑥ 진행 기록이 남아요</h3><p>플래시카드는 맞힘·틀림 표시가 저장돼서 나갔다 와도 이어서 풀 수 있어요.</p></div><div class="card"><h3>⑦ 자료가 틀리면 답도 틀려요</h3><p>노트북은 넣은 자료 안에서만 답해요. 오래된 슬라이드나 잘못 받아 적은 필기는 그대로 따라가니, 중요한 건 출처 번호로 원문을 확인해요.</p></div><h2><b>03</b>바로 붙여 쓰는 공부 프롬프트</h2><div class="card"><p><b>암기 과목</b> · 소스에서 시험에 나올 만한 개념 20개를 뽑아서, 개념마다 한 줄 정의와 헷갈리기 쉬운 비슷한 개념을 같이 표로 정리해 줘.</p><p><b>계산 과목</b> · 기출 문제 유형을 나눠서, 유형마다 풀이 순서를 3단계로 쓰고 비슷한 새 문제 2개씩 만들어 줘. 답은 맨 아래에 따로.</p><p><b>서술형</b> · 교수님 강의 녹음에서 강조한 표현을 찾아서, 예상 문제 5개와 모범 답안 개요를 만들어 줘. 근거 문장은 출처로 표시해 줘.</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
