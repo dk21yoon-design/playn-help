@@ -172,7 +172,7 @@ function Format-PNOpt($items) {
   $mark = { param($i) if ($i.ok -eq $true) { 'O' } elseif ($i.ok -eq $false) { if ($i.fix -eq 'auto') { 'X 자동' } else { 'X 손' } } else { '-' } }
   $bad = @($items | Where-Object { $_.ok -eq $false }); $judged = @($items | Where-Object { $null -ne $_.ok })
   $score = if ($judged.Count) { [int](100 * ($judged.Count - $bad.Count) / $judged.Count) } else { 0 }
-  $lines = @("최적화 점수 $score점 ($($judged.Count - $bad.Count)/$($judged.Count))")
+  $lines = @("최적화 점수 ${score}점 ($($judged.Count - $bad.Count)/$($judged.Count))")
   foreach ($i in $items) { $lines += "[$(& $mark $i)] $($i.name): $($i.cur)" + $(if ($i.ok -ne $true) { " → $($i.want) · $($i.why)" } else { '' }) }
   [pscustomobject]@{ score = $score; bad = @($bad | ForEach-Object { $_.name }); bad_auto = @($bad | Where-Object fix -eq 'auto').Count; bad_manual = @($bad | Where-Object fix -eq 'manual').Count; text = ($lines -join "`n") }
 }
