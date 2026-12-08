@@ -1,0 +1,163 @@
+﻿# Play N Control - 에이전트 (SYSTEM 권한, 부팅할 때 자동 시작)
+# 20초마다 서버에 상태를 보내고, 관제실 명령을 받아 실행한 뒤 결과를 돌려준다
+$ErrorActionPreference = 'Continue'
+. (Join-Path $PSScriptRoot 'lib\Common.ps1')
+. (Join-Path $PSScriptRoot 'lib\Games.ps1')
+
+$cfg = Get-PNConfig
+$pub = Get-PNPublicConfig
+New-Item -ItemType Directory -Path $PN_STATE -Force | Out-Null
+$KNOWN_GAMES = @('League of Legends', 'VALORANT-Win64-Shipping', 'TslGame', 'Overwatch', 'cs2', 'FC26', 'FCOnline', 'MapleStory', 'suddenattack', 'Lostark', 'eldenring', 'GTA5', 'r5apex', 'FortniteClient-Win64-Shipping', 'TFT')
+$script:Room = $null; $script:Master = $null
+
+function Send-Event([string]$kind, [string]$msg, $data = $null) {
+  try { Invoke-PNApi @{ action = 'event'; kind = $kind; msg = $msg; data = $data } $cfg | Out-Null } catch { Write-PNLog "event 실패: $_" }
+}
+
+# ── 부팅 직후 1회
+$mode = Get-PNBootMode
+Write-PNLog "에이전트 시작 v$PN_VER 모드=$mode"
+if ($mode -in 'childA', 'childB') {
+  # 다음 부팅을 반대쪽 새 자식으로 → 재부팅하면 지금 바뀐 것이 모두 사라진다
+  try { $r = & (Join-Path $PSScriptRoot 'reset\Reset.ps1') -Action rotate; Write-PNLog "rotate: $r" }
+  catch { Write-PNLog "rotate 실패: $_"; Send-Event 'error' "초기화 준비 실패: $_" }
+}
+if ($mode -eq 'normal' -and $pub.soft_clean) {
+  # 초기화 엔진이 없는 PC: 손님 계정 로그인 흔적만 지운다 (스팀·라이엇·디스코드·브라우저)
+  try { & (Join-Path $PSScriptRoot 'SoftClean.ps1') | ForEach-Object { Write-PNLog "soft-clean: $_" } } catch { Write-PNLog "soft-clean 실패: $_" }
+}
+Send-Event 'boot' "부팅 완료 (모드 $mode)"
+
+function Get-Status {
+  $s = [ordered]@{ mode = $mode; role = $pub.role; ver = $PN_VER }
+  try {
+    $os = Get-CimInstance Win32_OperatingSystem
+    $s.uptime_min = [int]((Get-Date) - $os.LastBootUpTime).TotalMinutes
+    $s.ram_pct = [int](100 - $os.FreePhysicalMemory * 100 / $os.TotalVisibleMemorySize)
+    $s.os = "$($os.Caption) $($os.BuildNumber)"
+    $s.cpu_pct = [int](Get-CimInstance Win32_Processor | Measure-Object -Property LoadPercentage -Average).Average
+    $s.user = (Get-CimInstance Win32_ComputerSystem).UserName
+  } catch { }
+  try {
+    $s.disks = @(Get-Volume | Where-Object { $_.DriveLetter -and $_.DriveType -eq 'Fixed' } | ForEach-Object { "$($_.DriveLetter): $([math]::Round($_.SizeRemaining/1GB))GB 남음" }) -join ' · '
+  } catch { }
+  $nv = 'C:\Windows\System32\nvidia-smi.exe'
+  if (Test-Path $nv) {
+    try { $g = (& $nv --query-gpu=name,temperature.gpu,utilization.gpu --format=csv,noheader,nounits) -split ',\s*'; $s.gpu = $g[0]; $s.gpu_temp = [int]$g[1]; $s.gpu_util = [int]$g[2] } catch { }
+  }
+  $u = Join-Path $PN_STATE 'user.json'
+  if (Test-Path $u) {
+    try { $j = Get-Content $u -Raw -Encoding UTF8 | ConvertFrom-Json
+      if (((Get-Date) - [datetime]$j.at).TotalSeconds -lt 120) { $s.idle_sec = [int]$j.idle_sec; $s.monitors = $j.monitors; $s.monitors_txt = $j.monitors_txt } } catch { }
+  }
+  $procs = Get-Process -ErrorAction SilentlyContinue
+  $games = @($procs | Where-Object { $KNOWN_GAMES -contains $_.Name } | Select-Object -ExpandProperty Name -Unique)
+  if ($pub.games_root) { $games += @($procs | Where-Object { $_.Path -and $_.Path.StartsWith($pub.games_root, 'OrdinalIgnoreCase') -and $_.MainWindowTitle } | Select-Object -ExpandProperty Name -Unique) }
+  $s.games = @($games | Select-Object -Unique)
+  # 손님이 쓰는 중: 게임 실행 중이거나 10분 안에 키보드·마우스 입력
+  $s.user_active = ($s.games.Count -gt 0) -or ($null -ne $s.idle_sec -and $s.idle_sec -lt 600)
+  try { $vg = Get-Service vgc -ErrorAction Stop; $s.vanguard = "$($vg.Status)" } catch { $s.vanguard = '없음' }
+  $s
+}
+
+function Invoke-Command1($c) {
+  $a = $c.args
+  switch ($c.cmd) {
+    'msg'    { & msg.exe * /TIME:120 "$($a.text)"; return '메시지 띄움' }
+    'kill'   { $n = "$($a.name)" -replace '\.exe$', ''; $p = Get-Process -Name $n -ErrorAction SilentlyContinue; if (-not $p) { return "$n 실행 중 아님" }; $p | Stop-Process -Force; return "$n 종료" }
+    'reboot' { & shutdown /r /t 15 /c 'Play N 관리: 15초 뒤 재부팅합니다'; return '15초 뒤 재부팅' }
+    'reset_now' { & shutdown /r /t 15 /c 'Play N 관리: 15초 뒤 초기화(재부팅)합니다'; return '15초 뒤 초기화 재부팅' }
+    'shutdown' { & shutdown /s /t 15 /c 'Play N 관리: 15초 뒤 꺼집니다'; return '15초 뒤 종료' }
+    'wol'    { Send-PNMagicPacket "$($a.mac)"; return "$($a.target) 켜기 신호 보냄" }
+    'display_restore' { $r = Invoke-PNUserTask 'display_restore' @{} 40; if (-not $r.ok) { throw $r.out }; return $r.out }
+    'display_save'    { $r = Invoke-PNUserTask 'display_save' @{} 40; if (-not $r.ok) { throw $r.out }; return $r.out }
+    'maint_on'  { $o = & (Join-Path $PSScriptRoot 'reset\Reset.ps1') -Action maint-on -Reboot; return "$o" }
+    'maint_off' { $o = & (Join-Path $PSScriptRoot 'reset\Reset.ps1') -Action maint-off -Reboot; return "$o" }
+    'agent_update' {
+      # args.files = [{name:'PlayNAgent.ps1', sha256:'...'}], 관제실이 해시를 함께 보낸다
+      $base = 'https://playn.kr/tools/pc-control/'; $out = @()
+      foreach ($f in $a.files) {
+        $tmp = Join-Path $env:TEMP ('pn-' + [guid]::NewGuid().ToString('N'))
+        Invoke-WebRequest -Uri ($base + $f.name) -OutFile $tmp -UseBasicParsing
+        $h = (Get-FileHash $tmp -Algorithm SHA256).Hash.ToLower()
+        if ($h -ne "$($f.sha256)".ToLower()) { Remove-Item $tmp -Force; throw "$($f.name) 해시 불일치(받은 $h)" }
+        $dst = Join-Path $PSScriptRoot $f.name; New-Item -ItemType Directory -Path (Split-Path $dst) -Force | Out-Null
+        Move-Item $tmp $dst -Force; $out += "$($f.name) 교체"
+      }
+      Start-Job { Start-Sleep 5; Restart-ScheduledTask -TaskPath '\PlayN\' -TaskName 'Agent' } | Out-Null
+      return ($out -join ', ') + ' → 에이전트 재시작'
+    }
+    default { throw "모르는 명령: $($c.cmd)" }
+  }
+}
+
+# 시작할 때 MAC·IP 한 번 확인 (켜기 신호용)
+$nic = Get-NetAdapter -Physical -ErrorAction SilentlyContinue | Where-Object Status -eq 'Up' | Sort-Object -Property LinkSpeed -Descending | Select-Object -First 1
+$mac = if ($nic) { $nic.MacAddress } else { $null }
+$ip = if ($nic) { (Get-NetIPAddress -InterfaceIndex $nic.ifIndex -AddressFamily IPv4 -ErrorAction SilentlyContinue | Select-Object -First 1).IPAddress } else { $null }
+
+# 오래 걸리는 일(게임 업데이트·동기화·진단)은 따로 돌려서 상태 보고가 끊기지 않게 한다
+$LONG = @('games_update', 'games_sync', 'diag')
+$script:Jobs = @()
+$here = $PSScriptRoot
+
+function Report($id, $ok, $out) {
+  Write-PNLog "  #$id → $(if ($ok) {'성공'} else {'실패'}): $out"
+  try { Invoke-PNApi @{ action = 'result'; id = $id; ok = $ok; out = "$out" } $cfg | Out-Null } catch { Write-PNLog "결과 보고 실패: $_" }
+}
+
+$fail = 0
+while ($true) {
+  try {
+    # 끝난 긴 작업 보고
+    foreach ($j in @($script:Jobs)) {
+      if ($j.job.State -in 'Completed', 'Failed', 'Stopped') {
+        $out = (Receive-Job $j.job -ErrorAction SilentlyContinue 2>&1 | Out-String).Trim()
+        $ok = ($j.job.State -eq 'Completed') -and -not ($j.job.ChildJobs[0].Error.Count)
+        if (-not $ok -and $j.job.ChildJobs[0].Error.Count) { $out = ($out + "`n" + ($j.job.ChildJobs[0].Error | Out-String)).Trim() }
+        Report $j.id $ok $out
+        Remove-Job $j.job -Force; $script:Jobs = @($script:Jobs | Where-Object { $_.id -ne $j.id })
+      }
+    }
+    $st = Get-Status
+    $st.task = @($script:Jobs | ForEach-Object { $_.cmd }) -join ','
+    $r = Invoke-PNApi @{ action = 'beat'; ver = $PN_VER; mode = $mode; status = $st; mac = $mac; lan_ip = $ip } $cfg
+    $script:Room = $r.room; $script:Master = $r.master; $fail = 0
+    foreach ($c in @($r.commands)) {
+      if (-not $c) { continue }
+      Write-PNLog "명령 #$($c.id) $($c.cmd)"
+      if ($LONG -contains $c.cmd) {
+        if ($script:Jobs | Where-Object { $_.cmd -eq $c.cmd }) { Report $c.id $false '같은 작업이 이미 돌고 있어요'; continue }
+        $mip = $null; if ($c.args.master_ip) { $mip = $c.args.master_ip } elseif ($script:Master) { $mip = $script:Master.lan_ip }
+        $job = Start-Job -ArgumentList $here, $c.cmd, ($c.args | ConvertTo-Json -Compress -Depth 5), $mip -ScriptBlock {
+          param($here, $cmd, $argsJson, $mip)
+          . (Join-Path $here 'lib\Common.ps1'); . (Join-Path $here 'lib\Games.ps1')
+          $a = $argsJson | ConvertFrom-Json; $cfg = Get-PNConfig; $pub = Get-PNPublicConfig
+          switch ($cmd) {
+            'games_update' {
+              if ($pub.role -ne 'master') { throw '마스터 PC가 아니에요 (나머지 PC는 games_sync)' }
+              $mx = 90; if ($a.max_min) { $mx = [int]$a.max_min }
+              $r = Invoke-PNUserTask 'launchers_update' @{ max_min = $mx } (($mx + 5) * 60)
+              if (-not $r.ok) { throw $r.out }; $r.out
+            }
+            'games_sync' { if ($pub.role -eq 'master') { '마스터 PC는 동기화하지 않아요' } else { Sync-PNGames $cfg $mip } }
+            'diag' {
+              $d = & (Join-Path $here 'Diagnose.ps1') -Json
+              Invoke-PNApi @{ action = 'event'; kind = 'diag'; msg = '진단 결과'; data = ($d | ConvertFrom-Json) } $cfg | Out-Null
+              '진단 결과를 기록에 올림'
+            }
+          }
+        }
+        $script:Jobs += @{ id = $c.id; cmd = $c.cmd; job = $job }
+        continue
+      }
+      $ok = $true; $out = ''
+      try { $out = Invoke-Command1 $c } catch { $ok = $false; $out = "$_" }
+      Report $c.id $ok $out
+    }
+  } catch {
+    $fail++
+    if ($fail -le 3 -or $fail % 30 -eq 0) { Write-PNLog "서버 연결 실패($fail): $_" }
+  }
+  Start-Sleep -Seconds $(if ($fail -gt 5) { 60 } else { 20 })
+}

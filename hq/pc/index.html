@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PC 관리 · Play N HQ</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0E0C2C">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--deep:#0E0C2C;--night:#16133F;--panel:#1C1850;--panel2:#241F63;--line:rgba(166,162,214,.16);--line2:rgba(166,162,214,.3);
+  --ink:#F3F1FF;--mute:#B3AFDF;--dim:#9E9AD6;--lamp:#FFB547;--brand:#FF2E6E;--ok:#3DDC97;--warn:#FFB547;--crit:#FF5A5F;--info:#8FA3FF;
+  --r:16px;--r-sm:10px;--f-body:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;--f-disp:"Black Han Sans",Pretendard,sans-serif;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}
+body{background:var(--deep);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.55;word-break:keep-all;-webkit-font-smoothing:antialiased;min-height:100vh}
+body.embed{background:transparent}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:20px max(16px,env(safe-area-inset-left,0px)) 80px}
+body.embed .wrap{padding-top:4px}
+h1{font-family:var(--f-disp);font-weight:400;font-size:28px;letter-spacing:-.01em}
+h2{font-family:var(--f-disp);font-weight:400;font-size:21px}
+.eye{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--brand)}
+.sub{color:var(--mute);font-size:14px}
+.head{display:flex;flex-wrap:wrap;align-items:end;gap:12px;justify-content:space-between;margin-bottom:18px}
+body.embed .head{display:none}
+.btn{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:var(--panel);font-weight:700;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:background .15s}
+.btn:hover{background:var(--panel2)}.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.go{background:var(--lamp);color:#1a1300;border-color:transparent}
+.btn.bad{border-color:rgba(255,90,95,.5);color:#FFC2C4}
+.btn.sm{min-height:36px;padding:0 12px;font-size:13px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 16px}
+.tab{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:transparent;font-weight:700;cursor:pointer}
+.tab.on{background:var(--lamp);color:#1a1300;border-color:transparent}
+.room{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--night);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;margin-bottom:14px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:700;background:rgba(255,255,255,.06)}
+.pill.ok{color:var(--ok)}.pill.warn{color:var(--warn)}.pill.crit{color:var(--crit)}.pill.info{color:var(--info)}
+.dot{width:9px;height:9px;border-radius:50%;background:currentColor;display:inline-block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px}
+.card.off{opacity:.72}
+.ct{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.ct b{font-size:17px}.ct small{color:var(--dim);font-size:12px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13px}
+.kv dt{color:var(--dim)}.kv dd{color:var(--ink);overflow-wrap:anywhere}
+.acts{display:flex;flex-wrap:wrap;gap:6px}
+details.more summary{cursor:pointer;color:var(--mute);font-size:13px;min-height:32px;display:flex;align-items:center}
+.sec{margin-top:28px}
+.list{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.row{display:grid;grid-template-columns:110px 110px 1fr auto;gap:10px;align-items:start;background:var(--night);border:1px solid var(--line);border-radius:var(--r-sm);padding:10px 12px;font-size:13px}
+.row pre{white-space:pre-wrap;font:12px/1.5 ui-monospace,Consolas,monospace;color:var(--mute);margin-top:4px;max-height:160px;overflow:auto}
+@media (max-width:640px){.row{grid-template-columns:1fr}}
+.st-done{color:var(--ok)}.st-failed{color:var(--crit)}.st-queued{color:var(--warn)}.st-sent{color:var(--info)}.st-cancelled{color:var(--dim)}
+form.reg{display:flex;flex-wrap:wrap;gap:8px;align-items:end;background:var(--night);border:1px solid var(--line);border-radius:var(--r);padding:14px}
+label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mute)}
+input,select{min-height:44px;border-radius:var(--r-sm);border:1px solid var(--line2);background:var(--deep);padding:0 12px;font-size:15px}
+.tok{margin-top:10px;background:rgba(255,181,71,.1);border:1px solid rgba(255,181,71,.4);border-radius:var(--r-sm);padding:12px;font-size:14px}
+.tok code{font:14px ui-monospace,Consolas,monospace;word-break:break-all;color:var(--lamp)}
+.gate{max-width:420px;margin:12vh auto;display:flex;flex-direction:column;gap:12px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--panel2);border:1px solid var(--line2);border-radius:999px;padding:12px 20px;font-weight:700;z-index:50;max-width:92vw}
+.empty{color:var(--mute);background:var(--night);border:1px dashed var(--line2);border-radius:var(--r);padding:18px}
+.sw{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);cursor:pointer;min-height:36px}
+.sw input{width:20px;height:20px;min-height:0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="gate wrap" id="gate" hidden>
+  <span class="eye">PLAY N CONTROL</span><h1>PC 관리</h1>
+  <p class="sub">관제실 관리 키를 넣어 주세요. 관제실에 이미 들어가 있으면 자동으로 이어져요.</p>
+  <form id="gf" style="display:flex;gap:8px"><input id="gk" type="password" autocomplete="off" placeholder="관리 키" style="flex:1" aria-label="관리 키"><button class="btn go">열기</button></form>
+</div>
+
+<div class="wrap" id="app" hidden>
+  <div class="head">
+    <div><span class="eye">PLAY N CONTROL v0.1</span><h1>매장 PC 관리</h1><p class="sub">재부팅하면 깨끗해지는 PC · 예약이 빈 시간에만 업데이트 · 밖에서 켜고 끄기</p></div>
+    <button class="btn" id="rf" type="button">새로고침</button>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="지점"></nav>
+  <div id="room"></div>
+  <div class="acts" id="bacts" style="margin-bottom:14px"></div>
+  <div class="grid" id="grid"></div>
+
+  <section class="sec" aria-labelledby="h-cmd"><h2 id="h-cmd">최근 명령</h2><p class="sub">손님이 쓰는 중이면 재부팅·정비 명령은 자리가 빌 때까지 대기해요.</p><div class="list" id="cmds"></div></section>
+  <section class="sec" aria-labelledby="h-ev"><h2 id="h-ev">PC 기록</h2><div class="list" id="evs"></div></section>
+  <section class="sec" aria-labelledby="h-reg"><h2 id="h-reg">새 PC 등록</h2>
+    <p class="sub">등록하면 토큰이 한 번만 나와요. 그 PC의 Install.ps1 에 붙여넣으면 연결 끝.</p>
+    <form class="reg" id="reg">
+      <label>PC 아이디<input name="id" placeholder="hongdae-1" required pattern="[a-z0-9-]{3,30}"></label>
+      <label>이름<input name="name" placeholder="홍대 1번 자리"></label>
+      <label>지점<select name="branch" id="regb"></select></label>
+      <button class="btn go">등록하고 토큰 받기</button>
+    </form>
+    <div id="tokbox"></div>
+  </section>
+</div>
+
+<script>
+const API="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/pc-agent";
+const $=s=>document.querySelector(s);
+const H=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const st={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const EMBED=/embed=1/.test(location.search);if(EMBED)document.body.classList.add("embed");
+let KEY=st.get("pn_admin")||"",D=null,BR=st.get("pc_branch")||"홍대루프탑점";
+const ago=t=>{if(!t)return"기록 없음";const s=(Date.now()-new Date(t))/1e3;if(s<60)return"방금";if(s<3600)return Math.floor(s/60)+"분 전";if(s<86400)return Math.floor(s/3600)+"시간 전";return Math.floor(s/86400)+"일 전"};
+const kst=t=>t?new Date(t).toLocaleString("ko-KR",{timeZone:"Asia/Seoul",month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}):"–";
+const MODE={childA:["초기화 모드","ok"],childB:["초기화 모드","ok"],base:["정비 모드(원본)","warn"],normal:["일반(초기화 없음)","info"],vhd:["VHDX","info"],unknown:["확인 불가","warn"]};
+const CMDN={reboot:"재부팅",reset_now:"초기화 재부팅",shutdown:"끄기",wake:"켜기",wol:"켜기 신호",msg:"메시지",kill:"프로그램 종료",display_restore:"모니터 복원",display_save:"모니터 배치 저장",maint_on:"정비 모드 켜기",maint_off:"정비 끝(초기화 복귀)",games_update:"게임 업데이트",games_sync:"게임 동기화",diag:"진단",agent_update:"에이전트 업데이트"};
+function toast(m){const t=document.createElement("div");t.className="toast";t.role="status";t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),3200)}
+async function call(b){const r=await fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({...b,key:KEY})});const j=await r.json().catch(()=>({ok:false,error:"응답 오류"}));if(r.status===401){st.set("pn_admin","");KEY="";gate();throw new Error(j.error)}return j}
+function gate(){$("#app").hidden=true;$("#gate").hidden=false}
+$("#gf").onsubmit=e=>{e.preventDefault();KEY=$("#gk").value.trim();st.set("pn_admin",KEY);load()};
+
+async function load(){if(!KEY)return gate();
+  try{const j=await call({action:"list"});if(!j.ok)throw new Error(j.error);D=j;$("#gate").hidden=true;$("#app").hidden=false;draw()}catch(e){toast(e.message||"불러오기 실패")}}
+
+function roomHTML(r){if(!r)return"";
+  const a=r.busy?`<span class="pill crit"><span class="dot"></span>손님 이용 중 · ${kst(r.busy_until)} 정리 끝</span>`:`<span class="pill ok"><span class="dot"></span>비어 있음</span>`;
+  const n=r.next_guest?`<span class="pill info">다음 손님 ${kst(r.next_guest)}</span>`:`<span class="pill info">다음 예약 없음(3일 안)</span>`;
+  const m=r.maint_ok?`<span class="pill ok">지금 정비 가능</span>`:`<span class="pill warn">지금은 정비 안 함</span>`;
+  return `<div class="room" role="status">${a}${n}${m}<span class="sub">예약표 기준 입실 1시간 전 ~ 퇴실 30분 뒤는 사용 중으로 봐요</span></div>`}
+
+function card(d){const [mn,mc]=MODE[d.mode]||[d.mode||"–","info"],s=d.status||{};
+  const on=d.online,active=s.user_active;
+  const head=`<div class="ct"><div><b>${H(d.name||d.id)}</b> <small>${H(d.id)}${s.role==="master"?" · 마스터":""}</small></div><span class="pill ${on?"ok":"crit"}"><span class="dot"></span>${on?"켜짐":"꺼짐"}</span></div>`;
+  const kv=[["상태",on?(active?`<span style="color:var(--warn)">손님 사용 중</span>${s.games&&s.games.length?" · "+H(s.games.join(", ")):""}`:`대기${s.idle_sec!=null?` (입력 없음 ${Math.round(s.idle_sec/60)}분)`:""}`):`마지막 연결 ${ago(d.last_seen)}`],
+    ["모드",`<span class="pill ${mc}" style="padding:2px 8px">${mn}</span>`],
+    ["모니터",s.monitors!=null?`${s.monitors}대 · ${H(s.monitors_txt||"")}`:"–"],
+    ["GPU",s.gpu?`${H(s.gpu)} · ${s.gpu_temp??"–"}℃ · ${s.gpu_util??"–"}%`:"–"],
+    ["CPU·RAM",s.cpu_pct!=null?`${s.cpu_pct}% · ${s.ram_pct}%`:"–"],["디스크",H(s.disks||"–")],["뱅가드",H(s.vanguard||"–")],
+    ["작업",s.task?`<span style="color:var(--info)">${H(s.task)} 진행 중</span>`:"없음"],["버전",`${H(d.agent_ver||"–")} · ${H(s.os||"")}`]];
+  const b=(cmd,label,cls="")=>`<button class="btn sm ${cls}" data-c="${cmd}" data-d="${H(d.id)}" type="button">${label}</button>`;
+  const main=on?b("display_restore","모니터 복원")+b("reset_now","초기화 재부팅")+b("shutdown","끄기","bad"):b("wake","켜기","go");
+  const more=(on?b("msg","메시지")+b("kill","프로그램 종료")+b("display_save","모니터 배치 저장")+(s.role==="master"?b("games_update","게임 업데이트"):b("games_sync","게임 동기화"))+b("maint_on","정비 모드 켜기")+b("maint_off","정비 끝")+b("diag","진단")+b("reboot","재부팅"):"")+
+    `<button class="btn sm bad" data-rm="${H(d.id)}" type="button">등록 삭제</button>`;
+  return `<article class="card${on?"":" off"}">${head}<dl class="kv">${kv.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
+   <div class="acts">${main}</div>
+   <label class="sw"><input type="checkbox" data-auto="${H(d.id)}" ${d.auto_maint?"checked":""}> 빈 시간 자동 정비 (${s.role==="master"?"게임 업데이트":"마스터에서 동기화"})</label>
+   <details class="more"><summary>더 보기</summary><div class="acts" style="margin-top:6px">${more}</div></details></article>`}
+
+function draw(){const brs=D.branches||[];if(!brs.includes(BR))BR=brs[0];
+  $("#tabs").innerHTML=brs.map(b=>{const n=D.devices.filter(d=>d.branch===b),o=n.filter(d=>d.online).length;return `<button class="tab${b===BR?" on":""}" data-b="${H(b)}" type="button" aria-pressed="${b===BR}">${H(b)} <span class="sub" style="color:inherit">${o}/${n.length}</span></button>`}).join("");
+  $("#room").innerHTML=roomHTML(D.rooms[BR]);
+  const devs=D.devices.filter(d=>d.branch===BR);
+  $("#bacts").innerHTML=devs.length?`<button class="btn sm go" data-bc="wake" type="button">지점 전체 켜기</button><button class="btn sm" data-bc="display_restore" type="button">전체 모니터 복원</button><button class="btn sm" data-bc="games_sync" type="button">전체 게임 동기화</button><button class="btn sm bad" data-bc="shutdown" type="button">지점 전체 끄기</button>`:"";
+  $("#grid").innerHTML=devs.length?devs.map(card).join(""):`<p class="empty">이 지점에 등록된 PC가 없어요. 아래 "새 PC 등록"으로 시작하세요.</p>`;
+  const nm=id=>(D.devices.find(d=>d.id===id)||{}).name||id||"관제실";
+  $("#cmds").innerHTML=D.commands.slice(0,30).map(c=>`<div class="row"><span>${kst(c.created_at)}</span><b>${H(nm(c.device_id))}</b><div>${H(CMDN[c.cmd]||c.cmd)}${c.created_by==="auto"?" · 자동":""}${c.result?`<pre>${H(c.result)}</pre>`:""}</div><span class="st-${c.status}">${({queued:"대기",sent:"실행 중",done:"완료",failed:"실패",cancelled:"취소"})[c.status]||c.status}${c.status==="queued"?` <button class="btn sm" data-cancel="${c.id}" type="button">취소</button>`:""}</span></div>`).join("")||`<p class="empty">아직 명령이 없어요.</p>`;
+  $("#evs").innerHTML=D.events.slice(0,30).map(e=>`<div class="row"><span>${kst(e.at)}</span><b>${H(nm(e.device_id))}</b><div>${H(e.msg)}</div><span class="sub">${H(e.kind)}</span></div>`).join("")||`<p class="empty">기록 없음</p>`;
+  $("#regb").innerHTML=brs.map(b=>`<option${b===BR?" selected":""}>${H(b)}</option>`).join("");
+  if(EMBED)parent.postMessage({pnFrameH:document.documentElement.scrollHeight},location.origin);
+}
+
+const DANGER={shutdown:1,reboot:1,reset_now:1,maint_on:1,maint_off:1};
+async function send(target,cmd){let args={};
+  if(cmd==="msg"){const t=prompt("손님 화면에 띄울 메시지");if(!t)return;args.text=t}
+  if(cmd==="kill"){const t=prompt("종료할 프로그램 이름 (예: LeagueClient)");if(!t)return;args.name=t}
+  if(cmd==="maint_on"&&!confirm("정비 모드로 재부팅합니다. 정비 중 바꾼 것은 원본에 그대로 남아요. 끝나면 꼭 '정비 끝'을 눌러 주세요."))return;
+  if(DANGER[cmd]){const r=D.rooms[BR];const msg=r&&r.busy?"지금 손님 이용 시간이에요. 자리가 빌 때까지 기다렸다 실행할까요?\n(취소 = 보내지 않음)":"보낼까요?";if(!confirm(`${CMDN[cmd]}: ${msg}`))return}
+  try{const j=await call({action:"send",cmd,args,...target});if(!j.ok)throw new Error(j.error);toast(`${CMDN[cmd]} 보냄 (${j.queued}대)${j.notes&&j.notes.length?" · "+j.notes.join(" / "):""}`);setTimeout(load,1500)}catch(e){toast(e.message)}}
+
+document.addEventListener("click",async e=>{const t=e.target.closest("button,[data-auto]");if(!t)return;
+  if(t.dataset.b){BR=t.dataset.b;st.set("pc_branch",BR);draw()}
+  else if(t.dataset.c){send({device:t.dataset.d},t.dataset.c)}
+  else if(t.dataset.bc){send({branch:BR},t.dataset.bc)}
+  else if(t.dataset.cancel){await call({action:"cancel",id:+t.dataset.cancel});load()}
+  else if(t.dataset.rm){if(!confirm(`${t.dataset.rm} 등록을 지울까요? (그 PC는 다시 등록해야 연결돼요)`))return;await call({action:"remove",id:t.dataset.rm});load()}
+  else if(t.id==="rf")load()});
+document.addEventListener("change",async e=>{const t=e.target;if(t.dataset.auto){await call({action:"auto",id:t.dataset.auto,on:t.checked});toast(t.checked?"빈 시간 자동 정비 켬":"자동 정비 끔")}});
+$("#reg").onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);
+  try{const j=await call({action:"register",id:f.get("id"),name:f.get("name"),branch:f.get("branch")});if(!j.ok)throw new Error(j.error);
+    $("#tokbox").innerHTML=`<div class="tok" role="alert"><b>${H(j.id)}</b> 토큰 (지금 한 번만 보여요)<br><code id="tk">${H(j.token)}</code><br><button class="btn sm" id="cpt" type="button" style="margin-top:8px">복사</button></div>`;
+    $("#cpt").onclick=()=>navigator.clipboard?.writeText(j.token).then(()=>toast("복사했어요"));e.target.reset();load()}catch(err){toast(err.message)}};
+load();setInterval(()=>{if(!document.hidden&&KEY&&!document.querySelector("details.more[open]"))load()},15000);
+</script>
+</body>
+</html>

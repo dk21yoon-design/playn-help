@@ -1,0 +1,53 @@
+﻿# Play N Control - 화면 도우미 (로그인한 손님 계정 세션에서 숨은 채로 실행)
+# 에이전트(SYSTEM)는 화면을 못 만지므로 모니터 복원·런처 업데이트는 이 도우미가 대신한다
+# 30초마다 상태(마지막 입력 후 지난 시간·모니터)를 state\user.json 에 기록
+$ErrorActionPreference = 'Continue'
+. (Join-Path $PSScriptRoot 'lib\Common.ps1')
+. (Join-Path $PSScriptRoot 'lib\Display.ps1')
+. (Join-Path $PSScriptRoot 'lib\Games.ps1')
+
+Add-Type -TypeDefinition @'
+using System; using System.Runtime.InteropServices;
+public static class PNIdle {
+  [StructLayout(LayoutKind.Sequential)] struct LII { public uint cbSize; public uint dwTime; }
+  [DllImport("user32.dll")] static extern bool GetLastInputInfo(ref LII p);
+  public static uint Seconds() { var l = new LII(); l.cbSize = (uint)Marshal.SizeOf(l); GetLastInputInfo(ref l); return ((uint)Environment.TickCount - l.dwTime) / 1000; }
+}
+'@
+
+$dispProfile = Join-Path $PN_ROOT 'display-profile.json'
+$req = Join-Path $PN_STATE 'user-req.json'
+$stateFile = Join-Path $PN_STATE 'user.json'
+$cfg = Get-PNPublicConfig
+
+# 로그인 직후: 모니터 배치 복원 (손님이 바꿔 놓은 듀얼모니터·주사율 되돌리기)
+Start-Sleep -Seconds 8
+try { $r = Restore-PlayNDisplay $dispProfile; Write-PNLog "로그인 복원: $($r -replace "`n",' | ')" 'user' } catch { Write-PNLog "로그인 복원 실패: $_" 'user' }
+
+$lastState = [datetime]::MinValue
+while ($true) {
+  try {
+    if (Test-Path $req) {
+      $q = Get-Content $req -Raw -Encoding UTF8 | ConvertFrom-Json
+      Remove-Item $req -Force -ErrorAction SilentlyContinue
+      $res = @{ ok = $true; out = '' }
+      try {
+        switch ($q.action) {
+          'display_restore' { $res.out = Restore-PlayNDisplay $dispProfile }
+          'display_save'    { $res.out = Save-PlayNDisplay $dispProfile }
+          'monitors'        { $res.out = (Get-PlayNMonitors | ConvertTo-Json -Compress) }
+          'launchers_update' { $mx = 90; if ($q.args -and $q.args.max_min) { $mx = [int]$q.args.max_min }; $res = Update-PNLaunchers $cfg $mx }
+          default { $res = @{ ok = $false; out = "모르는 일: $($q.action)" } }
+        }
+      } catch { $res = @{ ok = $false; out = "$_" } }
+      $res | ConvertTo-Json -Depth 4 | Set-Content (Join-Path $PN_STATE "user-res-$($q.id).json") -Encoding UTF8
+    }
+    if (((Get-Date) - $lastState).TotalSeconds -ge 30) {
+      $mons = @(Get-PlayNMonitors)
+      @{ at = (Get-Date).ToString('o'); user = $env:USERNAME; idle_sec = [PNIdle]::Seconds(); monitors = $mons.Count
+         monitors_txt = (($mons | ForEach-Object { "$($_.W)x$($_.H)@$($_.Hz)" }) -join ' / ') } | ConvertTo-Json | Set-Content $stateFile -Encoding UTF8
+      $lastState = Get-Date
+    }
+  } catch { Write-PNLog "도우미 오류: $_" 'user' }
+  Start-Sleep -Seconds 2
+}
