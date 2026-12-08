@@ -59,7 +59,8 @@ $nics = @(Get-NetAdapter -Physical | Where-Object Status -eq 'Up')
 $r.nic = @($nics | ForEach-Object { "$($_.InterfaceDescription) $($_.LinkSpeed) MAC $($_.MacAddress)" })
 foreach ($n in $nics) {
   $pm = Get-NetAdapterPowerManagement -Name $n.Name
-  $wol = Get-NetAdapterAdvancedProperty -Name $n.Name | Where-Object { $_.DisplayName -match 'Wake on Magic|Magic Packet|매직 패킷|WOL' } | Select-Object -First 1
+  $adv = @(Get-NetAdapterAdvancedProperty -Name $n.Name | Where-Object { $_.DisplayName -match 'Wake on Magic|Magic Packet|매직 패킷|WOL' })
+  $wol = @($adv | Where-Object { $_.DisplayName -notmatch 'S0ix|S0' }) + $adv | Select-Object -First 1   # S0ix(모던 대기) 항목보다 일반 항목 우선
   Check "원격 켜기(WOL) $($n.Name)" ("$($pm.WakeOnMagicPacket)" -eq 'Enabled') "윈도우 설정 $($pm.WakeOnMagicPacket) / 드라이버 $($wol.DisplayName)=$($wol.DisplayValue)" '꺼진 PC를 밖에서 켜려면 윈도우·BIOS 둘 다 켜야 함 (BIOS는 직접 확인)'
   Check "랜 속도 $($n.Name)" ($n.LinkSpeed -match 'Gbps') $n.LinkSpeed '게임 동기화는 1Gbps 이상 권장'
 }
