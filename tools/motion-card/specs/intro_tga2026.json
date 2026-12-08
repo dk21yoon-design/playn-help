@@ -102,16 +102,15 @@
  ],
  "cover": {
   "style": "loadout",
-  "appid": 3669870,
-  "shot": 1,
-  "cx": 1240,
   "title": "GAME OF THE ^YEAR^",
   "sub": "후보 6작품 · 투표 12/10 오전 11시 마감",
   "bubble": "내 픽은\n몇 번?!",
-  "bubble_pos": "right:37px",
-  "tail": "left:60px",
+  "bubble_pos": "left:37px",
+  "tail": "right:60px",
   "l1": "올해의 게임",
   "l2": "하나만 고른다면",
-  "src": "Steam 공식 스크린샷 · TGA 2026 후보"
+  "src": "TGA 2026 후보 · 그림 AI",
+  "img": "/tmp/claude-0/-home-claude/bce54a3f-f25b-5321-ba58-b17424ecd5aa/scratchpad/tga2/ai0.png",
+  "img_job": "8ac43a57"
  }
 }
