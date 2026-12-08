@@ -598,6 +598,7 @@ footer{color:var(--dim);font-size:13px;padding-bottom:40px}
 .chc-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.chc-h b{font-size:16px}.chc-h a{color:var(--ink)}.chc-h .at{margin-left:auto;font-size:13px;color:var(--dim)}
 .chc-n{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:10px}.chc-n small{display:block;color:var(--mute);font-size:13px}.chc-n b{font-size:18px;margin-right:6px}.chc-n em{font-style:normal;font-size:13px}
 .chc-n em.up{color:var(--ok)}.chc-n em.dn{color:#FF5A5F}.chc-n em.d0{color:var(--dim)}
+.chc-p{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}.chc-p>small{display:block;color:var(--mute);font-size:13px;margin-bottom:6px}.chc-p>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:8px}.chc-p span{background:var(--bg2,rgba(255,255,255,.03));border-radius:8px;padding:7px 9px}.chc-p span small{display:block;color:var(--mute);font-size:12.5px}.chc-p span b{font-size:16px}.chc-p span.na b{color:var(--dim);font-size:13px;font-weight:500}
 .chc-t{margin-top:10px;font-size:13.5px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.chc-t a{color:var(--ink)}.chc-t small{color:var(--dim)}
 @media (prefers-reduced-motion:reduce){.cg{transition:none}.cg:hover{transform:none}}
 
@@ -681,7 +682,8 @@ const fmt=n=>n==null||isNaN(n)?"–":Number(n).toLocaleString("ko-KR");
 const ago=t=>{if(!t)return"기록 없음";const s=(Date.now()-new Date(t))/1e3;if(s<60)return"방금";if(s<3600)return Math.floor(s/60)+"분 전";if(s<86400)return Math.floor(s/3600)+"시간 전";return Math.floor(s/86400)+"일 전"};
 const kst=t=>{const d=new Date(t);return d.toLocaleString("ko-KR",{timeZone:"Asia/Seoul",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false})};
 const hm=t=>new Date(t).toLocaleTimeString("ko-KR",{timeZone:"Asia/Seoul",hour:"2-digit",minute:"2-digit",hour12:false});
-const ico=(k,size=16,color)=>{const i=(window.ICONS||{})[k];if(!i)return"";return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" aria-hidden="true"><path fill="${color||i.c}" d="${i.p}"/></svg>`};
+const PLAT_NM={instagram:"인스타",youtube:"유튜브",tiktok:"틱톡",clip:"네이버 클립"},PLAT_IC={clip:"naver"};
+const ico=(k,size=16,color)=>{k=PLAT_IC[k]||k;const i=(window.ICONS||{})[k];if(!i)return"";return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" aria-hidden="true"><path fill="${color||i.c}" d="${i.p}"/></svg>`};
 
 /* 브랜드·채널 구조 (카테고리) */
 const BRANDS=[
@@ -1365,7 +1367,7 @@ let CHG=(()=>{try{return localStorage.getItem("pn_chg")||"all"}catch(e){return"a
 function setChg(g){CHG=g;try{localStorage.setItem("pn_chg",g)}catch(e){}render(true);window.scrollTo({top:0,behavior:"smooth"})}
 function wxCardEl(p){const a=el("a","wx-card");a.href=p.url;a.target="_blank";a.rel="noopener";
   const d1=p.views!=null&&p.views_d1!=null?Math.max(0,p.views-p.views_d1):null,fresh=Date.now()-new Date(p.published_at)<864e5;
-  a.setAttribute("aria-label",`${p.grp} ${p.plat==="youtube"?"유튜브":"인스타"} ${p.kind||""}: ${p.title||""}, 조회 ${fmt(p.views)}`);
+  a.setAttribute("aria-label",`${p.grp} ${PLAT_NM[p.plat]||p.plat} ${p.kind||""}: ${p.title||""}, 조회 ${fmt(p.views)}`);
   a.innerHTML=`<div class="wx-th">${p.thumb?`<img src="${H(p.thumb)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`:""}
     <span class="pl">${ico(p.plat,13)}${H(p.kind||"")}</span>${fresh?`<span class="nw">NEW</span>`:""}
     <span class="vw">${p.views!=null?fmt(p.views):"–"}<small>${d1?`+${fmt(d1)} 오늘`:""}</small></span></div>
@@ -1395,7 +1397,7 @@ function chanSection(){const s=el("section");s.id="chan";
     const audNow=rows.reduce((t,r)=>t+(+r.aud||0),0),aud1=rows.reduce((t,r)=>t+(r.aud!=null&&r.aud_d1!=null?r.aud-r.aud_d1:0),0);
     const p7=posts.filter(p=>+new Date(p.published_at)>=since7);
     const k=el("div","rv-ch");k.innerHTML=`<div><small>구독·팔로워 합</small><b>${N(audNow)}</b><em>어제보다 ${aud1>=0?"+":""}${fmt(aud1)}</em></div>
-     <div><small>7일 동안 올린 것</small><b>${N(p7.length)}</b><em>인스타·유튜브</em></div>
+     <div><small>7일 동안 올린 것</small><b>${N(p7.length)}</b><em>인스타·유튜브·틱톡·클립</em></div>
      <div><small>7일 게시물 조회 합</small><b>${N(p7.reduce((t,p)=>t+(+p.views||0),0))}</b><em>${WX?"게시물별 조회 합계":"불러오는 중"}</em></div>
      <div><small>홈페이지 방문자 (24시간)</small><b>${N(w.v1)}</b><em>7일 ${fmt(w.v7??0)}명</em></div>`;s.appendChild(k);
     const cg=el("div","cg-grid");
@@ -1411,10 +1413,17 @@ function chanSection(){const s=el("section");s.id="chan";
   // 묶음 페이지
   const x=gstat(CHG);const hasWeb=rows.some(r=>r.grp===CHG&&r.plat==="web");
   const k=el("div","rv-ch");k.innerHTML=`<div><small>구독·팔로워 합</small><b>${x.hasAud?N(x.aud):"–"}</b><em>${x.hasAud?`하루 ${x.a1>=0?"+":""}${fmt(x.a1)} · 7일 ${x.a7>=0?"+":""}${fmt(x.a7)}`:"숫자 없음"}</em></div>
-   <div><small>7일 동안 올린 것</small><b>${x.ps.length?N(x.p7.length):"–"}</b><em>${x.ps.length?"인스타·유튜브":"게시물 단위 미수집"}</em></div>
+   <div><small>7일 동안 올린 것</small><b>${x.ps.length?N(x.p7.length):"–"}</b><em>${x.ps.length?[...new Set(x.ps.map(p=>PLAT_NM[p.plat]||p.plat))].join("·"):"게시물 단위 미수집"}</em></div>
    <div><small>7일 게시물 조회 합</small><b>${x.ps.length?N(x.v7):"–"}</b><em>${x.best?`최고 ${fmt(x.best.views)}`:""}</em></div>
    <div><small>하루 새 조회</small><b>${x.hasD?N(x.g24):"–"}</b><em>${x.hasD?"게시물 전체, 어제 수집값과 비교":x.ps.length?"내일부터 계산돼요":"게시물 단위 미수집"}</em></div>`;s.appendChild(k);
-  const PL={youtube:"youtube",instagram:"instagram",facebook:"facebook",threads:"threads",naver:"naver",web:"web"};
+  {const qs=rows.filter(r=>r.grp===CHG&&r.p30&&r.p30.n).map(r=>r.p30);if(qs.length){const sm=f=>qs.reduce((t,q)=>t+(+q[f]||0),0),src=f=>qs.filter(q=>q["has_"+f]).length;
+    const k2=el("div","rv-ch");k2.innerHTML=`<div><small>30일 도달 합</small><b>${N(sm("reach"))}</b><em>${src("reach")}개 채널 기준 (유튜브·클립은 도달 미제공)</em></div>
+     <div><small>30일 좋아요 합</small><b>${N(sm("likes"))}</b><em>${qs.length}개 채널</em></div>
+     <div><small>30일 저장 합</small><b>${N(sm("saves"))}</b><em>${src("saves")}개 채널 기준</em></div>
+     <div><small>30일 댓글 · 공유</small><b>${N(sm("comments"))} · ${N(sm("shares"))}</b><em>첫 댓글 포함</em></div>`;s.appendChild(k2)}}
+  const PL={youtube:"youtube",instagram:"instagram",facebook:"facebook",threads:"threads",naver:"naver",web:"web",tiktok:"tiktok",clip:"naver"};
+  const p30El=(q,plat)=>{if(!q||!q.n)return"";const c=(l,v,ok,why)=>ok?`<span><small>${l}</small><b>${fmt(v??0)}</b></span>`:`<span class="na" title="${why}"><small>${l}</small><b>제공 안 함</b></span>`;
+    return `<div class="chc-p"><small>최근 30일 게시물 ${fmt(q.n)}편 합계</small><div>${c("조회",q.views,true)}${c("도달",q.reach,q.has_reach,plat==="youtube"?"유튜브 공개 통계에 없어요":"이 채널은 도달 수를 안 알려줘요")}${c("좋아요",q.likes,true)}${c("저장",q.saves,q.has_saves,"이 채널은 저장 수를 안 알려줘요")}${c("댓글",q.comments,true)}${c("공유",q.shares,q.has_shares,"이 채널은 공유 수를 안 알려줘요")}</div></div>`};
   const cl=el("div","ch-cards");
   rows.filter(r=>r.grp===CHG).forEach(r=>{const web=r.plat==="web";const d=el("div","chc");const top=r.top?String(r.top).split(" | "):null;
     d.innerHTML=`<div class="chc-h">${ico(PL[r.plat],18)}<b>${r.url?`<a href="${H(r.url)}" target="_blank" rel="noopener">${H(r.name)}</a>`:H(r.name)}</b><span class="at">${web?"실시간":r.at?ago(r.at)+" 갱신":"<span class=\"warn\">연결 대기</span>"}</span></div>
@@ -1424,6 +1433,7 @@ function chanSection(){const s=el("section");s.id="chan";
        <span><small>누적 조회·방문</small><b>${r.views==null?"–":fmt(r.views)}</b>${r.views==null?"":dv(dl(r.views,r.views_d1),true)}</span>
        <span><small>${r.recent_m==="views_recent15"?"최근 15개 조회":"최근 10편 조회"}</small><b>${r.recent==null?"–":fmt(r.recent)}</b></span>
        <span><small>게시물</small><b>${r.posts==null?"–":fmt(r.posts)}</b></span>`}</div>
+     ${web?"":p30El(r.p30,r.plat)}
      ${top?`<div class="chc-t">최고 반응 · ${top[1]?`<a href="${H(top[1])}" target="_blank" rel="noopener">${H(top[0].slice(0,40))}</a>`:H(top[0].slice(0,40))} <small>${fmt(r.top_n)}${r.plat==="instagram"?" 좋아요":" 조회"}</small></div>`:""}`;
     cl.appendChild(d)});
   s.appendChild(cl);
@@ -1454,13 +1464,13 @@ function worksSection(){const s=el("section");s.id="works";
   const gain=r=>r.views!=null&&r.views_d1!=null?Math.max(0,r.views-r.views_d1):null;
   const g24=inG.reduce((t,p)=>t+(gain(p)||0),0);
   const best=rows.slice().sort((a,b)=>(+b.views||0)-(+a.views||0))[0];
-  const k=el("div","rv-ch");k.innerHTML=`<div><small>${WXF.d}일 동안 올린 것</small><b>${N(rows.length)}</b><em>${WXF.p==="all"?"인스타·유튜브 합계":WXF.p==="youtube"?"유튜브":"인스타"}</em></div>
+  const k=el("div","rv-ch");k.innerHTML=`<div><small>${WXF.d}일 동안 올린 것</small><b>${N(rows.length)}</b><em>${WXF.p==="all"?"전체 합계":PLAT_NM[WXF.p]||WXF.p}</em></div>
    <div><small>${WXF.d}일 게시물 조회 합</small><b>${N(sumV)}</b><em>좋아요 ${fmt(sumL)} · 댓글 ${fmt(sumC)}</em></div>
    <div><small>하루 새 조회 (전체 게시물)</small><b>${inG.some(p=>p.views_d1!=null)?N(g24):"–"}</b><em>${inG.some(p=>p.views_d1!=null)?"약 24시간 전 수집값과 비교":"첫 수집이라 내일부터 계산돼요"}</em></div>
    <div><small>가장 잘된 편</small><b>${best?fmt(best.views):"–"}</b><em>${best?H((best.grp||"")+" · "+(best.title||"").slice(0,22)):"없음"}</em></div>`;s.appendChild(k);
   const bar=el("div","wx-bar");
   bar.innerHTML=`<div class="seg" role="group" aria-label="채널">${["all",...grps].map(g=>`<button class="f${WXF.g===g?" on":""}" type="button" data-g="${H(g)}" aria-pressed="${WXF.g===g}">${g==="all"?"전체":H(g)}</button>`).join("")}</div>
-   <div class="seg" role="group" aria-label="플랫폼">${[["all","전부"],["instagram","인스타"],["youtube","유튜브"]].map(([v,l])=>`<button class="f${WXF.p===v?" on":""}" type="button" data-p="${v}" aria-pressed="${WXF.p===v}">${v!=="all"?ico(v,15):""}${l}</button>`).join("")}</div>
+   <div class="seg" role="group" aria-label="플랫폼">${[["all","전부"],["instagram","인스타"],["youtube","유튜브"],["tiktok","틱톡"],["clip","클립"]].map(([v,l])=>`<button class="f${WXF.p===v?" on":""}" type="button" data-p="${v}" aria-pressed="${WXF.p===v}">${v!=="all"?ico(v,15):""}${l}</button>`).join("")}</div>
    <label class="sr-only" for="wxD">기간</label><select id="wxD">${[[1,"오늘·어제"],[7,"7일"],[14,"14일"],[30,"30일"],[45,"45일"]].map(([v,l])=>`<option value="${v}" ${WXF.d==v?"selected":""}>${l}</option>`).join("")}</select>
    <label class="sr-only" for="wxS">정렬</label><select id="wxS">${[["new","최신순"],["views","조회순"],["gain","하루 새 조회순"],["likes","좋아요순"]].map(([v,l])=>`<option value="${v}" ${WXF.s===v?"selected":""}>${l}</option>`).join("")}</select>`;
   bar.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>{WXF.g=b.dataset.g;render(true)});
@@ -1475,7 +1485,7 @@ function worksSection(){const s=el("section");s.id="works";
   if(!rows.length)g.appendChild(el("div","loadmsg","<b>이 기간에 올린 게시물이 없어요</b>기간을 늘리거나 다른 채널을 골라 보세요."));
   rows.slice().sort(so).slice(0,120).forEach(p=>{const a=el("a","wx-card");a.href=p.url;a.target="_blank";a.rel="noopener";
     const d1=gain(p),fresh=Date.now()-new Date(p.published_at)<36e5*24;
-    a.setAttribute("aria-label",`${p.grp} ${p.plat==="youtube"?"유튜브":"인스타"} ${p.kind||""}: ${p.title||""}, 조회 ${fmt(p.views)}`);
+    a.setAttribute("aria-label",`${p.grp} ${PLAT_NM[p.plat]||p.plat} ${p.kind||""}: ${p.title||""}, 조회 ${fmt(p.views)}`);
     a.innerHTML=`<div class="wx-th">${p.thumb?`<img src="${H(p.thumb)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`:""}
       <span class="pl">${ico(p.plat,13)}${H(p.kind||"")}</span>${fresh?`<span class="nw">NEW</span>`:""}
       <span class="vw">${p.views!=null?fmt(p.views):"–"}<small>${d1?`+${fmt(d1)} 오늘`:""}</small></span></div>
