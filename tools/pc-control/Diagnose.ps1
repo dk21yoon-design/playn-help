@@ -41,7 +41,7 @@ $vols = @(Get-Volume | Where-Object { $_.DriveLetter -and $_.DriveType -eq 'Fixe
 $r.disks = @(Get-PhysicalDisk | ForEach-Object { "$($_.FriendlyName) $([math]::Round($_.Size/1GB))GB $($_.MediaType) $($_.BusType)" })
 $r.volumes = @($vols | ForEach-Object { "$($_.DriveLetter): $($_.FileSystemLabel) 전체 $([math]::Round($_.Size/1GB))GB / 남은 $([math]::Round($_.SizeRemaining/1GB))GB" })
 $cFree = [math]::Round((Get-Volume -DriveLetter C).SizeRemaining / 1GB)
-Check 'C: 여유 공간' ($cFree -ge 220) "${cFree}GB" '초기화 엔진: 원본 VHDX(최대 128GB) + 부팅 때 늘어날 자리 + 여유 = 약 220GB 이상 권장'
+Check 'C: 여유 공간' ($cFree -ge 150) "${cFree}GB" '초기화 엔진: 원본 VHDX(윈도우+런처 약 60GB) + 손님 변경분 + 여유 = 150GB 이상 권장 (게임은 다른 폴더·드라이브)'
 $bl = Get-BitLockerVolume -MountPoint C:
 Check 'BitLocker' (-not $bl -or $bl.ProtectionStatus -eq 'Off') "$(if ($bl) { "$($bl.VolumeStatus) / 보호 $($bl.ProtectionStatus)" } else { '없음' })" 'VHDX 부팅은 BitLocker 볼륨에서 안 됨 → 켜져 있으면 끄고 진행'
 $hib = (Get-ItemProperty 'HKLM:\SYSTEM\CurrentControlSet\Control\Power').HibernateEnabled
@@ -90,7 +90,7 @@ $r.remote_tools = @(Get-Process | Where-Object { $_.Name -match 'AnyDesk|TeamVie
 $fails = @($checks | Where-Object 결과 -eq '실패')
 $canVhd = ($r.edition -in 'Professional', 'Enterprise', 'Education', 'IoTEnterprise', 'IoTEnterpriseS', 'EnterpriseS') -and ($fwType -eq 'UEFI')
 $r.verdict = [ordered]@{
-  '초기화 엔진(VHDX)' = $(if ($canVhd -and $cFree -ge 220) { '바로 가능' } elseif ($canVhd) { "가능하지만 C: 공간 확보 필요(지금 ${cFree}GB)" } else { '불가(에디션 또는 UEFI)' })
+  '초기화 엔진(VHDX)' = $(if ($canVhd -and $cFree -ge 150) { '바로 가능' } elseif ($canVhd) { "가능하지만 C: 공간 확보 필요(지금 ${cFree}GB)" } else { '불가(에디션 또는 UEFI)' })
   '뱅가드 온디맨드' = $(if ($sb -and $vbs -eq 2 -and $hvci -and $build -ge 26200) { '조건 충족' } else { '미충족 → 항상 켜짐 모드(원본에 미리 설치·업데이트 필수)' })
   '실패 항목' = $fails.Count
 }

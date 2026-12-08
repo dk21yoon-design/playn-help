@@ -15,7 +15,7 @@ $SYNC_USER = 'playnsync'
 
 if ($Uninstall) {
   'Agent', 'UserHelper', 'HostBoot' | ForEach-Object { Unregister-ScheduledTask -TaskPath '\PlayN\' -TaskName $_ -Confirm:$false -ErrorAction SilentlyContinue }
-  Get-SmbShare -Name 'PlayNGames' -ErrorAction SilentlyContinue | Remove-SmbShare -Force
+  'PlayNGames', 'PlayNRiotMeta' | ForEach-Object { Get-SmbShare -Name $_ -ErrorAction SilentlyContinue | Remove-SmbShare -Force }
   Get-LocalUser -Name $SYNC_USER -ErrorAction SilentlyContinue | Remove-LocalUser
   Remove-Item $PN_ROOT -Recurse -Force -ErrorAction SilentlyContinue
   '제거 완료 (초기화 엔진 C:\PlayN\vhd 는 그대로 둠)'; return
@@ -33,10 +33,19 @@ if (-not $SyncPass) { $SyncPass = Read-Host '게임 동기화 비밀번호 (같�
 if ($SyncPass.Length -lt 12) { throw '동기화 비밀번호는 12자 이상' }
 if (-not $PSBoundParameters.ContainsKey('SoftClean')) { $SoftClean = [bool]((Read-Host '부팅 때 손님 로그인 흔적 지우기(초기화 엔진 안 쓰는 PC용)? (y/n)') -match '^[yY]') }
 
+# 손님이 쓰는 계정이 관리자면 토큰·설정을 볼 수 있다 → 경고만 (계정 정리는 사장님 결정)
+try {
+  $auto = (Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon').DefaultUserName
+  if ($auto -and (Get-LocalGroupMember -SID 'S-1-5-32-544' -ErrorAction SilentlyContinue | Where-Object { $_.Name -match "\\$([regex]::Escape($auto))$" })) {
+    Write-Host "주의: 자동 로그인 계정 '$auto' 가 관리자입니다. 손님용은 표준 사용자 계정을 권장해요 (README '손님 계정' 참고)." -ForegroundColor Yellow
+  }
+} catch { }
+
 # 1) 파일 복사
 Write-Host '1/7 파일 복사'
 New-Item -ItemType Directory -Path $PN_BIN, $PN_STATE, $PN_LOG -Force | Out-Null
-Copy-Item (Join-Path $src '*') $PN_BIN -Recurse -Force -Exclude '*.md'
+if ((Resolve-Path $src).Path.TrimEnd('\') -ne $PN_BIN) { Copy-Item (Join-Path $src '*') $PN_BIN -Recurse -Force -Exclude '*.md', '*.zip' }
+else { Write-Host '   (설치 폴더에서 바로 실행: 복사 건너뜀)' }
 
 # 2) 설정: 비밀(토큰·동기화 비번)은 SYSTEM·관리자만, 공개 설정은 손님 계정도 읽기
 Write-Host '2/7 설정 저장'
@@ -65,6 +74,15 @@ foreach ($n in (Get-NetAdapter -Physical | Where-Object Status -eq 'Up')) {
     if ($v) { Set-NetAdapterAdvancedProperty -Name $n.Name -DisplayName $_.DisplayName -DisplayValue $v -ErrorAction SilentlyContinue }
   }
 }
+# 손님이 쓰는 중에 윈도우가 마음대로 재부팅하지 않게 + 업데이트가 게임 중에 대역폭을 먹지 않게
+$au = 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate\AU'; New-Item -Path $au -Force | Out-Null
+Set-ItemProperty -Path $au -Name 'NoAutoRebootWithLoggedOnUsers' -Value 1 -Type DWord
+$do = 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\DeliveryOptimization'; New-Item -Path $do -Force | Out-Null
+Set-ItemProperty -Path $do -Name 'DODownloadMode' -Value 1 -Type DWord        # 같은 매장 PC끼리만 업데이트 나눠 받기
+# VHDX 부팅 때 디스크를 최대 크기까지 미리 늘리지 않게 (C: 여유 공간 절약, 초기화 엔진용)
+$fd = 'HKLM:\SYSTEM\CurrentControlSet\Services\FsDepends\Parameters'
+if (Test-Path $fd) { Set-ItemProperty -Path $fd -Name 'VirtualDiskExpandOnMount' -Value 4 -Type DWord }
+& w32tm /resync /force 2>$null | Out-Null
 Get-NetConnectionProfile | Where-Object NetworkCategory -eq 'Public' | Set-NetConnectionProfile -NetworkCategory Private -ErrorAction SilentlyContinue
 
 # 5) 마스터 PC: 게임 폴더 공유 (읽기 전용, 전용 계정)
@@ -79,6 +97,12 @@ if ($Role -eq 'master') {
   Get-SmbShare -Name 'PlayNGames' -ErrorAction SilentlyContinue | Remove-SmbShare -Force
   New-SmbShare -Name 'PlayNGames' -Path $GamesRoot -ReadAccess "$env:COMPUTERNAME\$SYNC_USER" | Out-Null
   & icacls $GamesRoot /grant "${SYNC_USER}:(OI)(CI)RX" | Out-Null
+  $riotMeta = 'C:\ProgramData\Riot Games'
+  if (Test-Path $riotMeta) {
+    Get-SmbShare -Name 'PlayNRiotMeta' -ErrorAction SilentlyContinue | Remove-SmbShare -Force
+    New-SmbShare -Name 'PlayNRiotMeta' -Path $riotMeta -ReadAccess "$env:COMPUTERNAME\$SYNC_USER" | Out-Null
+    & icacls $riotMeta /grant "${SYNC_USER}:(OI)(CI)RX" | Out-Null
+  }
   Set-NetFirewallRule -Group '@FirewallAPI.dll,-28502' -Profile Private -Enabled True -ErrorAction SilentlyContinue   # 파일 및 프린터 공유
 } else { Write-Host '5/7 (클라이언트: 공유 없음)' }
 

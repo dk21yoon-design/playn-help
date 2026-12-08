@@ -75,7 +75,7 @@ input,select{min-height:44px;border-radius:var(--r-sm);border:1px solid var(--li
 
 <div class="wrap" id="app" hidden>
   <div class="head">
-    <div><span class="eye">PLAY N CONTROL v0.1</span><h1>매장 PC 관리</h1><p class="sub">재부팅하면 깨끗해지는 PC · 예약이 빈 시간에만 업데이트 · 밖에서 켜고 끄기</p></div>
+    <div><span class="eye">PLAY N CONTROL v0.2</span><h1>매장 PC 관리</h1><p class="sub">재부팅하면 깨끗해지는 PC · 예약이 빈 시간에만 업데이트 · 밖에서 켜고 끄기</p></div>
     <button class="btn" id="rf" type="button">새로고침</button>
   </div>
   <nav class="tabs" id="tabs" aria-label="지점"></nav>
@@ -127,9 +127,9 @@ function card(d){const [mn,mc]=MODE[d.mode]||[d.mode||"–","info"],s=d.status||
   const head=`<div class="ct"><div><b>${H(d.name||d.id)}</b> <small>${H(d.id)}${s.role==="master"?" · 마스터":""}</small></div><span class="pill ${on?"ok":"crit"}"><span class="dot"></span>${on?"켜짐":"꺼짐"}</span></div>`;
   const kv=[["상태",on?(active?`<span style="color:var(--warn)">손님 사용 중</span>${s.games&&s.games.length?" · "+H(s.games.join(", ")):""}`:`대기${s.idle_sec!=null?` (입력 없음 ${Math.round(s.idle_sec/60)}분)`:""}`):`마지막 연결 ${ago(d.last_seen)}`],
     ["모드",`<span class="pill ${mc}" style="padding:2px 8px">${mn}</span>`],
-    ["모니터",s.monitors!=null?`${s.monitors}대 · ${H(s.monitors_txt||"")}`:"–"],
+    ["모니터",s.monitors!=null?`${s.monitors_expected&&s.monitors<s.monitors_expected?`<span style="color:var(--crit)">${s.monitors}/${s.monitors_expected}대 (케이블 확인)</span>`:s.monitors+"대"} · ${H(s.monitors_txt||"")}`:"–"],
     ["GPU",s.gpu?`${H(s.gpu)} · ${s.gpu_temp??"–"}℃ · ${s.gpu_util??"–"}%`:"–"],
-    ["CPU·RAM",s.cpu_pct!=null?`${s.cpu_pct}% · ${s.ram_pct}%`:"–"],["디스크",H(s.disks||"–")],["뱅가드",H(s.vanguard||"–")],
+    ["CPU·RAM",s.cpu_pct!=null?`${s.cpu_pct}% · ${s.ram_pct}%`:"–"],["디스크",s.disk_low?`<span style="color:var(--crit)">${H(s.disks||"")} (부족)</span>`:H(s.disks||"–")],["뱅가드",H(s.vanguard||"–")],
     ["작업",s.task?`<span style="color:var(--info)">${H(s.task)} 진행 중</span>`:"없음"],["버전",`${H(d.agent_ver||"–")} · ${H(s.os||"")}`]];
   const b=(cmd,label,cls="")=>`<button class="btn sm ${cls}" data-c="${cmd}" data-d="${H(d.id)}" type="button">${label}</button>`;
   const main=on?b("display_restore","모니터 복원")+b("reset_now","초기화 재부팅")+b("shutdown","끄기","bad"):b("wake","켜기","go");
@@ -137,12 +137,14 @@ function card(d){const [mn,mc]=MODE[d.mode]||[d.mode||"–","info"],s=d.status||
     `<button class="btn sm bad" data-rm="${H(d.id)}" type="button">등록 삭제</button>`;
   return `<article class="card${on?"":" off"}">${head}<dl class="kv">${kv.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
    <div class="acts">${main}</div>
-   <label class="sw"><input type="checkbox" data-auto="${H(d.id)}" ${d.auto_maint?"checked":""}> 빈 시간 자동 정비 (${s.role==="master"?"게임 업데이트":"마스터에서 동기화"})</label>
+   <label class="sw"><input type="checkbox" data-auto="${H(d.id)}" data-kind="power" ${d.auto_power?"checked":""}> 전원 자동 (퇴실 뒤 초기화${s.role==="master"?"":"·끄기"}, 입실 1시간 전 켜기·점검)</label>
+   <label class="sw"><input type="checkbox" data-auto="${H(d.id)}" data-kind="maint" ${d.auto_maint?"checked":""}> 빈 시간 자동 정비 (${s.role==="master"?"게임 업데이트":"마스터에서 동기화"})</label>
    <details class="more"><summary>더 보기</summary><div class="acts" style="margin-top:6px">${more}</div></details></article>`}
 
 function draw(){const brs=D.branches||[];if(!brs.includes(BR))BR=brs[0];
   $("#tabs").innerHTML=brs.map(b=>{const n=D.devices.filter(d=>d.branch===b),o=n.filter(d=>d.online).length;return `<button class="tab${b===BR?" on":""}" data-b="${H(b)}" type="button" aria-pressed="${b===BR}">${H(b)} <span class="sub" style="color:inherit">${o}/${n.length}</span></button>`}).join("");
-  $("#room").innerHTML=roomHTML(D.rooms[BR]);
+  const allOn=D.devices.filter(d=>d.online).length,inUse=D.devices.filter(d=>d.online&&d.status&&d.status.user_active).length;
+  $("#room").innerHTML=`<p class="sub" style="margin-bottom:8px">전체 ${D.devices.length}대 · 켜짐 ${allOn}대 · 손님 사용 ${inUse}대</p>`+roomHTML(D.rooms[BR]);
   const devs=D.devices.filter(d=>d.branch===BR);
   $("#bacts").innerHTML=devs.length?`<button class="btn sm go" data-bc="wake" type="button">지점 전체 켜기</button><button class="btn sm" data-bc="display_restore" type="button">전체 모니터 복원</button><button class="btn sm" data-bc="games_sync" type="button">전체 게임 동기화</button><button class="btn sm bad" data-bc="shutdown" type="button">지점 전체 끄기</button>`:"";
   $("#grid").innerHTML=devs.length?devs.map(card).join(""):`<p class="empty">이 지점에 등록된 PC가 없어요. 아래 "새 PC 등록"으로 시작하세요.</p>`;
@@ -158,8 +160,12 @@ async function send(target,cmd){let args={};
   if(cmd==="msg"){const t=prompt("손님 화면에 띄울 메시지");if(!t)return;args.text=t}
   if(cmd==="kill"){const t=prompt("종료할 프로그램 이름 (예: LeagueClient)");if(!t)return;args.name=t}
   if(cmd==="maint_on"&&!confirm("정비 모드로 재부팅합니다. 정비 중 바꾼 것은 원본에 그대로 남아요. 끝나면 꼭 '정비 끝'을 눌러 주세요."))return;
-  if(DANGER[cmd]){const r=D.rooms[BR];const msg=r&&r.busy?"지금 손님 이용 시간이에요. 자리가 빌 때까지 기다렸다 실행할까요?\n(취소 = 보내지 않음)":"보낼까요?";if(!confirm(`${CMDN[cmd]}: ${msg}`))return}
-  try{const j=await call({action:"send",cmd,args,...target});if(!j.ok)throw new Error(j.error);toast(`${CMDN[cmd]} 보냄 (${j.queued}대)${j.notes&&j.notes.length?" · "+j.notes.join(" / "):""}`);setTimeout(load,1500)}catch(e){toast(e.message)}}
+  let force=false;
+  if(DANGER[cmd]){const r=D.rooms[BR];const dv=target.device?D.devices.find(d=>d.id===target.device):null;const inUse=(r&&r.busy)||(dv&&dv.status&&dv.status.user_active);
+    if(inUse){if(!confirm(`${CMDN[cmd]}: 지금 손님 이용 시간이거나 PC를 쓰는 중이에요.\n확인 = 자리가 빌 때까지 기다렸다 실행`))return;
+      if((cmd==="reboot"||cmd==="reset_now"||cmd==="shutdown")&&confirm("기다리지 않고 지금 바로 실행할까요? 손님 화면이 15초 뒤 끊겨요.\n(취소 = 빌 때까지 대기)"))force=true}
+    else if(!confirm(`${CMDN[cmd]}: 보낼까요?`))return}
+  try{const j=await call({action:"send",cmd,args,force,...target});if(!j.ok)throw new Error(j.error);toast(`${CMDN[cmd]} 보냄 (${j.queued}대)${j.notes&&j.notes.length?" · "+j.notes.join(" / "):""}`);setTimeout(load,1500)}catch(e){toast(e.message)}}
 
 document.addEventListener("click",async e=>{const t=e.target.closest("button,[data-auto]");if(!t)return;
   if(t.dataset.b){BR=t.dataset.b;st.set("pc_branch",BR);draw()}
@@ -168,7 +174,7 @@ document.addEventListener("click",async e=>{const t=e.target.closest("button,[da
   else if(t.dataset.cancel){await call({action:"cancel",id:+t.dataset.cancel});load()}
   else if(t.dataset.rm){if(!confirm(`${t.dataset.rm} 등록을 지울까요? (그 PC는 다시 등록해야 연결돼요)`))return;await call({action:"remove",id:t.dataset.rm});load()}
   else if(t.id==="rf")load()});
-document.addEventListener("change",async e=>{const t=e.target;if(t.dataset.auto){await call({action:"auto",id:t.dataset.auto,on:t.checked});toast(t.checked?"빈 시간 자동 정비 켬":"자동 정비 끔")}});
+document.addEventListener("change",async e=>{const t=e.target;if(t.dataset.auto){await call({action:"auto",id:t.dataset.auto,kind:t.dataset.kind,on:t.checked});toast((t.dataset.kind==="power"?"전원 자동 ":"빈 시간 자동 정비 ")+(t.checked?"켬":"끔"))}});
 $("#reg").onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);
   try{const j=await call({action:"register",id:f.get("pid"),name:f.get("name"),branch:f.get("branch")});if(!j.ok)throw new Error(j.error);
     $("#tokbox").innerHTML=`<div class="tok" role="alert"><b>${H(j.id)}</b> 토큰 (지금 한 번만 보여요)<br><code id="tk">${H(j.token)}</code><br><button class="btn sm" id="cpt" type="button" style="margin-top:8px">복사</button></div>`;

@@ -93,7 +93,7 @@ function Restore-PlayNDisplay([string]$Path) {
   Start-Sleep -Seconds 2
   $now = @(Get-PlayNMonitors)
   $saved = $null
-  if ($Path -and (Test-Path $Path)) { $saved = @(Get-Content $Path -Raw -Encoding UTF8 | ConvertFrom-Json) }
+  if ($Path -and (Test-Path $Path)) { $j = Get-Content $Path -Raw -Encoding UTF8 | ConvertFrom-Json; $saved = @($j) }
   if ($saved) {
     if ($saved.Count -ne $now.Count) { $log += "저장 $($saved.Count)대 / 지금 $($now.Count)대 (케이블 확인 필요)" }
     foreach ($s in $saved) {

@@ -68,6 +68,14 @@ function Sync-PNGames($Config, [string]$MasterIp) {
     $code = $LASTEXITCODE
     $tail = (Get-Content $logf -Tail 14 -ErrorAction SilentlyContinue) -join "`n"
     if ($code -ge 8) { throw "robocopy 오류 코드 $code`n$tail" }
-    "동기화 완료(코드 $code, 0=바뀐 것 없음 1=복사함)`n$tail"
+    $extra = ''
+    # 라이엇은 설치 정보를 C:\ProgramData\Riot Games 에 따로 둔다. 게임 파일만 복사하면 클라이언트가 다시 검사하므로 함께 맞춘다(실험)
+    $meta = "\\$MasterIp\PlayNRiotMeta"
+    & net use $meta $pw /user:$u /persistent:no 2>$null | Out-Null
+    if ($LASTEXITCODE -eq 0) {
+      & robocopy $meta 'C:\ProgramData\Riot Games' /MIR /R:1 /W:2 /NP /NFL /NDL /XF '*.log' 'RiotGamesPrivateSettings.yaml' | Out-Null
+      $extra = " · 라이엇 설치 정보 맞춤(코드 $LASTEXITCODE)"; & net use $meta /delete /y 2>$null | Out-Null
+    }
+    "동기화 완료(코드 $code, 0=바뀐 것 없음 1=복사함)$extra`n$tail"
   } finally { & net use $share /delete /y 2>$null | Out-Null }
 }

@@ -1,110 +1,192 @@
-// pc-agent v0.1 (2026-12-09): Play N Control — 매장 PC 원격관리 서버
+// pc-agent v0.2 (2026-12-09): Play N Control — 매장 PC 원격관리 서버
 // 에이전트(PC)  : {action:"beat"|"result"|"event", device, token, ...}  → 토큰 해시 확인
-// 관제실(hq/pc) : {action:"list"|"send"|"register"|"remove"|"auto", key, ...} → playand_config.admin_key 확인
-// 예약 연동     : playand_reservations 로 지점 사용 중/빈 시간을 계산해 정비(업데이트·동기화)를 빈 시간에만 돌린다.
+// 관제실(hq/pc) : {action:"list"|"send"|"register"|"remove"|"auto"|"cancel", key, ...} → playand_config.admin_key 확인
+// 예약 연동     : playand_reservations(3개 지점)·stay_bookings(스테이)로 사용 중/빈 시간을 계산한다.
+// 자동 운영     : PC가 보내는 상태 보고(beat)가 시계 역할을 한다. 별도 크론 없음.
+//   auto_maint  빈 시간에 마스터 PC 게임 업데이트 → 꺼진 PC를 깨워 동기화
+//   auto_power  퇴실 뒤 초기화 재부팅 → 끄기, 입실 1시간 전 켜기, 입실 30분 전 점검(문제면 관제실 이슈)
 import { createClient } from "npm:@supabase/supabase-js@2";
 const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 const CORS = { "access-control-allow-origin": "*", "access-control-allow-headers": "content-type", "access-control-allow-methods": "POST,OPTIONS" };
 const J = (o: unknown, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { ...CORS, "content-type": "application/json; charset=utf-8" } });
 
-const BRANCHES = ["홍대루프탑점", "연남루프탑점", "연트럴파크점"];
-// 관제실에서 보낼 수 있는 명령만 허용
+const STAY = "플레이앤 스테이";
+const BRANCHES = ["홍대루프탑점", "연남루프탑점", "연트럴파크점", STAY];
 const CMDS = new Set(["reboot", "shutdown", "wake", "msg", "kill", "display_restore", "display_save", "maint_on", "maint_off",
   "games_update", "games_sync", "diag", "agent_update", "reset_now"]);
-// 손님이 있을 때 막는 명령 (재부팅·정비처럼 손님 화면을 끊는 것)
+// 손님 화면을 끊는 명령: 손님이 있으면 자리가 빌 때까지 보류 (args.force 면 바로)
 const NEEDS_EMPTY = new Set(["reboot", "shutdown", "maint_on", "maint_off", "games_update", "games_sync", "reset_now"]);
-const ONLINE_MS = 90_000;
+const ONLINE_MS = 150_000; // 상태 보고는 60초마다. 두 번 넘게 빠지면 꺼진 것으로 본다
+const H = 3600_000;
 
 async function sha256(s: string) {
   const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
   return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 function newToken() { const b = new Uint8Array(24); crypto.getRandomValues(b); return [...b].map((x) => x.toString(16).padStart(2, "0")).join(""); }
+const isOn = (d: any, now = Date.now()) => !!d.last_seen && now - +new Date(d.last_seen) < ONLINE_MS;
 
 // 패키지별 이용 시간 (KST): 주간 11:00~17:30, 야간 19:00~익일 09:30, 통대관 12:00~익일 10:00
 const PKG_END: Record<string, [number, number]> = { day: [0, 17.5], night: [1, 9.5], full: [1, 10] };
 const kstMs = (date: string, h: number, addDays = 0) => {
   const [y, m, d] = date.split("-").map(Number);
-  return Date.UTC(y, m - 1, d + addDays, 0, 0, 0) + (h - 9) * 3600_000;
+  return Date.UTC(y, m - 1, d + addDays, 0, 0, 0) + (h - 9) * H;
 };
-type Room = { busy: boolean; maint_ok: boolean; free_until: string | null; busy_until: string | null; next_guest: string | null };
+type Room = { busy: boolean; maint_ok: boolean; free_until: string | null; busy_until: string | null; next_guest: string | null; cur_guest: string | null; last_end: string | null };
+const EMPTY_ROOM: Room = { busy: false, maint_ok: false, free_until: null, busy_until: null, next_guest: null, cur_guest: null, last_end: null };
+let roomCache: { at: number; v: Record<string, Room> } | null = null;
 async function roomStates(): Promise<Record<string, Room>> {
-  const { data } = await sb.from("playand_reservations").select("branch,pkg,use_date,start_h,status")
-    .gte("use_date", new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10))
-    .lte("use_date", new Date(Date.now() + 3 * 864e5).toISOString().slice(0, 10))
-    .neq("status", "cancelled");
+  if (roomCache && Date.now() - roomCache.at < 60_000) return roomCache.v;
+  const d0 = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10), d1 = new Date(Date.now() + 3 * 864e5).toISOString().slice(0, 10);
+  const [{ data }, { data: stay }] = await Promise.all([
+    sb.from("playand_reservations").select("branch,pkg,use_date,start_h,status").gte("use_date", d0).lte("use_date", d1).neq("status", "cancelled"),
+    sb.from("stay_bookings").select("in_date,out_date,status").gte("out_date", d0).lte("in_date", d1).neq("status", "cancelled"),
+  ]);
   const now = Date.now(); const out: Record<string, Room> = {};
   for (const b of BRANCHES) {
-    // 입실 1시간 전 ~ 퇴실 30분 뒤까지 "사용 중"으로 본다 (조기입실·연장 여유)
-    const wins = (data ?? []).filter((r) => r.branch === b && PKG_END[r.pkg]).map((r) => {
-      const [dd, eh] = PKG_END[r.pkg];
-      return { s: kstMs(r.use_date, r.start_h ?? 12) - 3600_000, e: kstMs(r.use_date, eh, dd) + 1800_000 };
-    }).sort((a, c) => a.s - c.s);
+    // 입실 1시간 전 ~ 퇴실 30분 뒤까지 "사용 중"으로 본다 (조기입실·연장 여유). g = 실제 입실 시각
+    const wins = b === STAY
+      // 스테이: 입실일 15시 ~ 퇴실일 11시로 가정
+      ? (stay ?? []).map((r) => ({ g: kstMs(r.in_date, 15), s: kstMs(r.in_date, 15) - H, e: kstMs(r.out_date, 11) + H / 2 }))
+      : (data ?? []).filter((r) => r.branch === b && PKG_END[r.pkg]).map((r) => {
+        const [dd, eh] = PKG_END[r.pkg]; const g = kstMs(r.use_date, r.start_h ?? 12);
+        return { g, s: g - H, e: kstMs(r.use_date, eh, dd) + H / 2 };
+      });
+    wins.sort((a, c) => a.s - c.s);
     const cur = wins.find((w) => w.s <= now && now < w.e);
     const next = wins.find((w) => w.s > now);
-    const freeUntil = next ? next.s : null;
+    const past = wins.filter((w) => w.e <= now).map((w) => w.e);
     out[b] = {
       busy: !!cur,
-      // 정비는 다음 손님까지 2시간 이상 남았을 때만
-      maint_ok: !cur && (!freeUntil || freeUntil - now > 2 * 3600_000),
-      free_until: freeUntil ? new Date(freeUntil).toISOString() : null,
+      maint_ok: !cur && (!next || next.s - now > 2 * H), // 정비는 다음 손님 준비 시작까지 2시간 넘게 남았을 때만
+      free_until: next ? new Date(next.s).toISOString() : null,
       busy_until: cur ? new Date(cur.e).toISOString() : null,
-      next_guest: next ? new Date(next.s + 3600_000).toISOString() : null,
+      next_guest: next ? new Date(next.g).toISOString() : null,
+      cur_guest: cur ? new Date(cur.g).toISOString() : null,
+      last_end: past.length ? new Date(Math.max(...past)).toISOString() : null,
     };
   }
+  roomCache = { at: now, v: out };
   return out;
 }
 
 async function log(device_id: string | null, kind: string, msg: string, data?: unknown) {
   await sb.from("pc_events").insert({ device_id, kind, msg: msg.slice(0, 500), data: data ?? null });
 }
+async function queue(device_id: string, cmd: string, args: Record<string, unknown>, why: string) {
+  await sb.from("pc_commands").insert({ device_id, cmd, args: { ...args, auto: true }, created_by: "auto" });
+  await log(device_id, "auto", why);
+}
+async function recent(device_id: string, cmd: string, sinceMs: number, tag?: string) {
+  let q = sb.from("pc_commands").select("id,status,done_at").eq("device_id", device_id).eq("cmd", cmd).gte("created_at", new Date(Date.now() - sinceMs).toISOString());
+  if (tag) q = q.eq("args->>tag", tag);
+  const { data } = await q.limit(5);
+  return data ?? [];
+}
 
-// ── 자동 정비: 빈 시간 + 하루 한 번. 마스터 PC는 게임 업데이트, 나머지는 마스터에서 동기화
-async function autoMaint(dev: any, room: Room) {
-  if (!dev.auto_maint || !room.maint_ok) return;
-  const hour = Number(new Date().toLocaleString("en-US", { timeZone: "Asia/Seoul", hour: "2-digit", hour12: false }));
-  if (hour < 3 || hour >= 15) return; // 새벽 3시 ~ 오후 3시 사이 빈 시간에만
-  const role = dev.status?.role ?? "client";
-  const cmd = role === "master" ? "games_update" : "games_sync";
-  const since = new Date(Date.now() - 20 * 3600_000).toISOString();
-  const { data: recent } = await sb.from("pc_commands").select("id").eq("device_id", dev.id).eq("cmd", cmd).gte("created_at", since).limit(1);
-  if (recent?.length) return;
-  if (role !== "master") {
-    // 마스터가 오늘 업데이트를 끝낸 뒤에만 동기화
-    const { data: m } = await sb.from("pc_devices").select("id,status").eq("branch", dev.branch);
-    const master = (m ?? []).find((x) => x.status?.role === "master");
-    if (!master) return;
-    const { data: done } = await sb.from("pc_commands").select("id").eq("device_id", master.id).eq("cmd", "games_update")
-      .eq("status", "done").gte("done_at", since).limit(1);
-    if (!done?.length) return;
+// ── 자동 운영 (이 PC가 방금 상태를 보냈을 때 한 번 돈다)
+async function autopilot(dev: any, st: any, room: Room, sibs: any[], pending: any[]) {
+  const now = Date.now(); const role = st.role ?? "client";
+  const master = sibs.find((x) => x.status?.role === "master");
+  const idle = !st.user_active && !st.task && !pending.length;
+
+  // 1) 빈 시간 게임 정비
+  if (dev.auto_maint && room.maint_ok && idle) {
+    if (role === "master") {
+      if (!(await recent(dev.id, "games_update", 20 * H)).length) await queue(dev.id, "games_update", {}, "빈 시간 자동 게임 업데이트");
+    } else if (master) {
+      const upd = (await recent(master.id, "games_update", 20 * H)).filter((c) => c.status === "done" && c.done_at);
+      if (upd.length) {
+        const last = Math.max(...upd.map((c) => +new Date(c.done_at)));
+        const mine = await recent(dev.id, "games_sync", now - last + 1000);
+        if (!mine.length) await queue(dev.id, "games_sync", {}, "마스터 업데이트 뒤 자동 게임 동기화");
+      }
+    }
   }
-  await sb.from("pc_commands").insert({ device_id: dev.id, cmd, args: { auto: true }, created_by: "auto" });
-  await log(dev.id, "auto", `빈 시간 자동 ${cmd === "games_update" ? "게임 업데이트" : "게임 동기화"} 예약`);
+  // 마스터가 업데이트를 끝냈으면 꺼져 있는 PC를 깨워 동기화시킨다
+  if (role === "master" && room.maint_ok) {
+    const upd = (await recent(dev.id, "games_update", 6 * H)).filter((c) => c.status === "done" && c.done_at);
+    if (upd.length) {
+      const last = Math.max(...upd.map((c) => +new Date(c.done_at)));
+      for (const t of sibs.filter((x) => x.id !== dev.id && x.auto_maint && x.mac && !isOn(x, now))) {
+        if ((await recent(t.id, "games_sync", now - last + 1000)).length) continue;
+        if ((await recent(dev.id, "wol", 20 * 60_000, `sync:${t.id}`)).length) continue;
+        await queue(dev.id, "wol", { mac: t.mac, target: t.id, tag: `sync:${t.id}` }, `${t.id} 동기화하려고 켜기`);
+      }
+    }
+  }
+
+  // 2) 전원 자동 운영
+  if (dev.auto_power && !room.busy && idle) {
+    const boot = st.boot_at ? +new Date(st.boot_at) : 0; const lastEnd = room.last_end ? +new Date(room.last_end) : 0;
+    if (lastEnd && boot && boot < lastEnd && now - lastEnd < 12 * H) {
+      // 퇴실 뒤 아직 재부팅 안 한 PC → 초기화 재부팅 (손님 로그인·설정 지우기)
+      const tag = `co:${room.last_end}`;
+      if (!(await recent(dev.id, "reset_now", 13 * H, tag)).length) await queue(dev.id, "reset_now", { tag }, "퇴실 뒤 자동 초기화 재부팅");
+    } else if (role !== "master" && (st.uptime_min ?? 0) >= 15 && (!room.free_until || +new Date(room.free_until) - now > H)) {
+      // 정리 끝난 PC는 끈다 (마스터는 켜 둔다: 업데이트·다른 PC 켜기 담당). 사장님이 방금 명령을 보냈으면 건드리지 않는다
+      const { data: manual } = await sb.from("pc_commands").select("id").eq("device_id", dev.id).eq("created_by", "hq").gte("created_at", new Date(now - H).toISOString()).limit(1);
+      if (!manual?.length && !(await recent(dev.id, "shutdown", 30 * 60_000)).length) await queue(dev.id, "shutdown", {}, "빈 시간 자동 끄기");
+    }
+  }
+  // 3) 입실 준비: 입실 1시간 전부터 꺼진 PC 켜기, 30분 전 점검
+  if (room.busy && room.cur_guest) {
+    const g = +new Date(room.cur_guest); const mine = sibs.filter((x) => x.auto_power);
+    if (now < g + 30 * 60_000) {
+      for (const t of mine.filter((x) => x.id !== dev.id && x.mac && !isOn(x, now))) {
+        if ((await recent(dev.id, "wol", 5 * 60_000, `in:${t.id}`)).length) continue;
+        await sb.from("pc_commands").insert({ device_id: dev.id, cmd: "wol", args: { mac: t.mac, target: t.id, tag: `in:${t.id}`, auto: true }, created_by: "auto" });
+      }
+    }
+    if (mine.length && now >= g - 30 * 60_000 && now < g + 10 * 60_000) {
+      const key = `pc:pre:${dev.branch}:${room.cur_guest}`;
+      const bad: string[] = [];
+      for (const t of mine) {
+        const s = t.id === dev.id ? st : t.status ?? {}; const on = t.id === dev.id || isOn(t, now);
+        if (!on) bad.push(`${t.name} 꺼져 있음`);
+        else if (s.mode === "base") bad.push(`${t.name} 정비 모드 그대로`);
+        else if (s.monitors_expected && s.monitors != null && s.monitors < s.monitors_expected) bad.push(`${t.name} 모니터 ${s.monitors}/${s.monitors_expected}대`);
+        else if (s.disk_low) bad.push(`${t.name} 디스크 부족`);
+      }
+      const { data: ex } = await sb.from("hq_issues").select("id,status").eq("dedupe_key", key).maybeSingle();
+      if (bad.length && !ex) {
+        await sb.from("hq_issues").insert({ dedupe_key: key, brand: "playn", channel: "pc", severity: "crit", status: "open", source: "pc-agent",
+          title: `${dev.branch} 입실 전 PC 점검 실패`, detail: `${new Date(g).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", hour: "2-digit", minute: "2-digit", hour12: false })} 입실 · ${bad.join(" / ")}` });
+        await log(dev.id, "precheck", `입실 전 점검 실패: ${bad.join(" / ")}`);
+      } else if (!bad.length && ex?.status === "open") {
+        await sb.from("hq_issues").update({ status: "resolved", resolved_at: new Date().toISOString(), fix_note: "PC 전부 정상으로 돌아옴" }).eq("id", ex.id);
+      } else if (!bad.length && !ex && now >= g - 5 * 60_000) {
+        const { data: done } = await sb.from("pc_events").select("id").eq("kind", "precheck").eq("data->>key", key).limit(1);
+        if (!done?.length) await log(dev.id, "precheck", `${dev.branch} 입실 전 점검 통과 (${mine.length}대)`, { key });
+      }
+    }
+  }
 }
 
 async function agent(b: any) {
   const { data: dev } = await sb.from("pc_devices").select("*").eq("id", String(b.device ?? "")).maybeSingle();
   if (!dev || !dev.token_hash || dev.token_hash !== await sha256(String(b.token ?? ""))) return J({ ok: false, error: "auth" }, 401);
-  const rooms = await roomStates(); const room = rooms[dev.branch] ?? { busy: false, maint_ok: false, free_until: null, busy_until: null, next_guest: null };
 
   if (b.action === "beat") {
     const st = typeof b.status === "object" && b.status ? b.status : {};
-    await sb.from("pc_devices").update({ last_seen: new Date().toISOString(), status: st, mode: String(b.mode ?? st.mode ?? ""),
-      agent_ver: String(b.ver ?? ""), mac: b.mac ?? dev.mac, lan_ip: b.lan_ip ?? dev.lan_ip }).eq("id", dev.id);
-    await autoMaint({ ...dev, status: st }, room);
-    // 대기 명령 꺼내기 (손님이 있으면 화면 끊는 명령은 보류)
+    const room = (await roomStates())[dev.branch] ?? EMPTY_ROOM;
+    const [, { data: sibs }, { data: open }] = await Promise.all([
+      sb.from("pc_devices").update({ last_seen: new Date().toISOString(), status: st, mode: String(b.mode ?? st.mode ?? ""),
+        agent_ver: String(b.ver ?? ""), mac: b.mac ?? dev.mac, lan_ip: b.lan_ip ?? dev.lan_ip }).eq("id", dev.id),
+      sb.from("pc_devices").select("id,name,mac,lan_ip,last_seen,status,auto_maint,auto_power").eq("branch", dev.branch),
+      sb.from("pc_commands").select("id,cmd,args,status").eq("device_id", dev.id).in("status", ["queued", "sent"]).order("id").limit(20),
+    ]);
+    try { await autopilot(dev, st, room, sibs ?? [], open ?? []); } catch (e) { await log(dev.id, "error", `자동 운영 오류: ${String((e as Error).message ?? e).slice(0, 200)}`); }
+    // 대기 명령 꺼내기 (자동 운영이 방금 넣은 것 포함)
     const { data: q } = await sb.from("pc_commands").select("id,cmd,args").eq("device_id", dev.id).eq("status", "queued").order("id").limit(5);
     const give: any[] = [];
     for (const c of q ?? []) {
-      const force = c.args?.force === true;
-      if (NEEDS_EMPTY.has(c.cmd) && !force && (room.busy || st.user_active)) continue;
+      if (NEEDS_EMPTY.has(c.cmd) && c.args?.force !== true && (room.busy || st.user_active)) continue;
       give.push(c);
     }
     if (give.length) await sb.from("pc_commands").update({ status: "sent", sent_at: new Date().toISOString() }).in("id", give.map((c) => c.id));
-    // 같은 지점 마스터 PC (게임 동기화 원본)
-    const { data: sib } = await sb.from("pc_devices").select("id,lan_ip,last_seen,status").eq("branch", dev.branch);
-    const m = (sib ?? []).find((x) => x.status?.role === "master");
-    const master = m ? { id: m.id, lan_ip: m.lan_ip, online: !!m.last_seen && Date.now() - +new Date(m.last_seen) < ONLINE_MS } : null;
+    const m = (sibs ?? []).find((x) => x.status?.role === "master");
+    const master = m ? { id: m.id, lan_ip: m.lan_ip, online: isOn(m) } : null;
     return J({ ok: true, commands: give, room, master, now: new Date().toISOString() });
   }
   if (b.action === "result") {
@@ -124,14 +206,20 @@ async function admin(b: any) {
   if (!k?.value || b.key !== k.value) return J({ ok: false, error: "관리 키가 맞지 않아요" }, 401);
 
   if (b.action === "list") {
+    // 3시간 넘게 결과가 안 온 명령은 실패 처리, 가끔 오래된 기록 정리
+    await sb.from("pc_commands").update({ status: "failed", result: "3시간 동안 결과가 오지 않음", done_at: new Date().toISOString() }).eq("status", "sent").lt("sent_at", new Date(Date.now() - 3 * H).toISOString());
+    if (Math.random() < 0.05) {
+      await sb.from("pc_events").delete().lt("at", new Date(Date.now() - 30 * 864e5).toISOString());
+      await sb.from("pc_commands").delete().lt("created_at", new Date(Date.now() - 60 * 864e5).toISOString());
+    }
     const [{ data: devs }, { data: cmds }, { data: evs }, rooms] = await Promise.all([
-      sb.from("pc_devices").select("id,branch,name,mac,lan_ip,mode,status,agent_ver,last_seen,auto_maint").order("branch").order("id"),
-      sb.from("pc_commands").select("id,device_id,cmd,args,status,result,created_by,created_at,done_at").order("id", { ascending: false }).limit(60),
+      sb.from("pc_devices").select("id,branch,name,mac,lan_ip,mode,status,agent_ver,last_seen,auto_maint,auto_power").order("branch").order("id"),
+      sb.from("pc_commands").select("id,device_id,cmd,args,status,result,created_by,created_at,done_at").neq("cmd", "wol").order("id", { ascending: false }).limit(60),
       sb.from("pc_events").select("id,device_id,kind,msg,at").order("id", { ascending: false }).limit(60),
       roomStates(),
     ]);
     const now = Date.now();
-    return J({ ok: true, branches: BRANCHES, rooms, devices: (devs ?? []).map((d) => ({ ...d, online: !!d.last_seen && now - +new Date(d.last_seen) < ONLINE_MS })), commands: cmds ?? [], events: evs ?? [] });
+    return J({ ok: true, branches: BRANCHES, rooms, devices: (devs ?? []).map((d) => ({ ...d, online: isOn(d, now) })), commands: cmds ?? [], events: evs ?? [] });
   }
 
   if (b.action === "register") {
@@ -139,7 +227,7 @@ async function admin(b: any) {
     if (!/^[a-z0-9-]{3,30}$/.test(id)) return J({ ok: false, error: "PC 아이디는 영문 소문자·숫자·- 3~30자 (예: hongdae-1)" }, 400);
     if (!BRANCHES.includes(b.branch)) return J({ ok: false, error: "지점을 골라 주세요" }, 400);
     const token = newToken();
-    const { error } = await sb.from("pc_devices").upsert({ id, branch: b.branch, name: String(b.name ?? id).slice(0, 40), token_hash: await sha256(token) });
+    const { error } = await sb.from("pc_devices").upsert({ id, branch: b.branch, name: String(b.name || id).slice(0, 40), token_hash: await sha256(token) });
     if (error) return J({ ok: false, error: error.message }, 500);
     await log(id, "admin", "PC 등록(토큰 새로 발급)");
     return J({ ok: true, id, token }); // 토큰은 이때 한 번만 보여준다
@@ -151,8 +239,9 @@ async function admin(b: any) {
   }
 
   if (b.action === "auto") {
-    await sb.from("pc_devices").update({ auto_maint: !!b.on }).eq("id", String(b.id ?? ""));
-    await log(String(b.id), "admin", `자동 정비 ${b.on ? "켬" : "끔"}`);
+    const col = b.kind === "power" ? "auto_power" : "auto_maint";
+    await sb.from("pc_devices").update({ [col]: !!b.on }).eq("id", String(b.id ?? ""));
+    await log(String(b.id), "admin", `${col === "auto_power" ? "전원 자동 운영" : "자동 정비"} ${b.on ? "켬" : "끔"}`);
     return J({ ok: true });
   }
 
@@ -163,18 +252,21 @@ async function admin(b: any) {
     const targets = (all ?? []).filter((d) => b.device ? d.id === b.device : d.branch === b.branch);
     if (!targets.length) return J({ ok: false, error: "대상 PC가 없어요" }, 400);
     const args = typeof b.args === "object" && b.args ? b.args : {};
+    if (b.force === true) args.force = true;
     const now = Date.now(); const rows: any[] = []; const notes: string[] = [];
     for (const t of targets) {
       if (cmd === "wake") {
+        if (isOn(t, now)) continue;
         // 꺼진 PC는 스스로 명령을 못 받으니, 같은 지점의 켜진 PC가 매직패킷을 보낸다
-        if (!t.mac) { notes.push(`${t.id}: MAC 주소 없음`); continue; }
-        const helper = (all ?? []).find((d) => d.branch === t.branch && d.id !== t.id && d.last_seen && now - +new Date(d.last_seen) < ONLINE_MS);
+        if (!t.mac) { notes.push(`${t.id}: MAC 주소 없음(한 번 켜서 연결돼야 해요)`); continue; }
+        const helper = (all ?? []).find((d) => d.branch === t.branch && d.id !== t.id && isOn(d, now));
         if (!helper) { notes.push(`${t.id}: 같은 지점에 켜진 PC가 없어요 → ipTIME WOL 앱으로 켜 주세요`); continue; }
         rows.push({ device_id: helper.id, cmd: "wol", args: { mac: t.mac, target: t.id }, created_by: "hq" });
+      } else if (!b.device && !isOn(t, now)) { continue; // 지점 전체 명령은 켜진 PC에만
       } else rows.push({ device_id: t.id, cmd, args, created_by: "hq" });
     }
     if (rows.length) { const { error } = await sb.from("pc_commands").insert(rows); if (error) return J({ ok: false, error: error.message }, 500); }
-    await log(null, "admin", `${cmd} → ${targets.map((t) => t.id).join(", ")}`);
+    await log(null, "admin", `${cmd}${args.force ? "(강제)" : ""} → ${targets.map((t) => t.id).join(", ")}`);
     return J({ ok: true, queued: rows.length, notes });
   }
 

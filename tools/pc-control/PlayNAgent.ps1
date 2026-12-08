@@ -26,10 +26,24 @@ if ($mode -eq 'normal' -and $pub.soft_clean) {
   # 초기화 엔진이 없는 PC: 손님 계정 로그인 흔적만 지운다 (스팀·라이엇·디스코드·브라우저)
   try { & (Join-Path $PSScriptRoot 'SoftClean.ps1') | ForEach-Object { Write-PNLog "soft-clean: $_" } } catch { Write-PNLog "soft-clean 실패: $_" }
 }
+# 초기화 모드에서는 윈도우 업데이트를 받아도 재부팅하면 사라진다 → 이번 부팅 동안만 멈춘다 (업데이트는 정비 모드에서)
+if ($mode -in 'childA', 'childB') {
+  try {
+    $until = (Get-Date).ToUniversalTime().AddDays(7).ToString('yyyy-MM-ddTHH:mm:ssZ'); $nowZ = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
+    $k = 'HKLM:\SOFTWARE\Microsoft\WindowsUpdate\UX\Settings'; New-Item -Path $k -Force | Out-Null
+    foreach ($n in 'PauseUpdatesExpiryTime', 'PauseFeatureUpdatesEndTime', 'PauseQualityUpdatesEndTime') { Set-ItemProperty -Path $k -Name $n -Value $until }
+    foreach ($n in 'PauseUpdatesStartTime', 'PauseFeatureUpdatesStartTime', 'PauseQualityUpdatesStartTime') { Set-ItemProperty -Path $k -Name $n -Value $nowZ }
+    Stop-Service wuauserv -Force -ErrorAction SilentlyContinue
+    Write-PNLog '초기화 모드: 윈도우 업데이트 일시 중지'
+  } catch { Write-PNLog "업데이트 중지 실패: $_" }
+}
+$bootAt = $null; try { $bootAt = (Get-CimInstance Win32_OperatingSystem).LastBootUpTime.ToUniversalTime().ToString('o') } catch { }
+$monExpected = $null
+try { $dp = Join-Path $PN_ROOT 'display-profile.json'; if (Test-Path $dp) { $j = Get-Content $dp -Raw -Encoding UTF8 | ConvertFrom-Json; $monExpected = @($j).Count } } catch { }
 Send-Event 'boot' "부팅 완료 (모드 $mode)"
 
 function Get-Status {
-  $s = [ordered]@{ mode = $mode; role = $pub.role; ver = $PN_VER }
+  $s = [ordered]@{ mode = $mode; role = $pub.role; ver = $PN_VER; boot_at = $bootAt; monitors_expected = $monExpected }
   try {
     $os = Get-CimInstance Win32_OperatingSystem
     $s.uptime_min = [int]((Get-Date) - $os.LastBootUpTime).TotalMinutes
@@ -39,7 +53,9 @@ function Get-Status {
     $s.user = (Get-CimInstance Win32_ComputerSystem).UserName
   } catch { }
   try {
-    $s.disks = @(Get-Volume | Where-Object { $_.DriveLetter -and $_.DriveType -eq 'Fixed' } | ForEach-Object { "$($_.DriveLetter): $([math]::Round($_.SizeRemaining/1GB))GB 남음" }) -join ' · '
+    $vols = @(Get-Volume | Where-Object { $_.DriveLetter -and $_.DriveType -eq 'Fixed' })
+    $s.disks = @($vols | ForEach-Object { "$($_.DriveLetter): $([math]::Round($_.SizeRemaining/1GB))GB 남음" }) -join ' · '
+    $s.disk_low = [bool](@($vols | Where-Object { $_.SizeRemaining -lt 15GB }).Count)
   } catch { }
   $nv = 'C:\Windows\System32\nvidia-smi.exe'
   if (Test-Path $nv) {
@@ -106,7 +122,7 @@ function Report($id, $ok, $out) {
   try { Invoke-PNApi @{ action = 'result'; id = $id; ok = $ok; out = "$out" } $cfg | Out-Null } catch { Write-PNLog "결과 보고 실패: $_" }
 }
 
-$fail = 0
+$fail = 0; $burstUntil = (Get-Date).AddMinutes(3)
 while ($true) {
   try {
     # 끝난 긴 작업 보고
@@ -123,6 +139,7 @@ while ($true) {
     $st.task = @($script:Jobs | ForEach-Object { $_.cmd }) -join ','
     $r = Invoke-PNApi @{ action = 'beat'; ver = $PN_VER; mode = $mode; status = $st; mac = $mac; lan_ip = $ip } $cfg
     $script:Room = $r.room; $script:Master = $r.master; $fail = 0
+    if (@($r.commands).Count) { $burstUntil = (Get-Date).AddMinutes(3) }   # 명령을 받은 뒤 3분은 자주 확인
     foreach ($c in @($r.commands)) {
       if (-not $c) { continue }
       Write-PNLog "명령 #$($c.id) $($c.cmd)"
@@ -159,5 +176,6 @@ while ($true) {
     $fail++
     if ($fail -le 3 -or $fail % 30 -eq 0) { Write-PNLog "서버 연결 실패($fail): $_" }
   }
-  Start-Sleep -Seconds $(if ($fail -gt 5) { 60 } else { 20 })
+  # 평소 60초(17대 기준 서버 호출 한도 안), 명령 직후·작업 중엔 15초, 서버가 안 잡히면 2분
+  Start-Sleep -Seconds $(if ($fail -gt 5) { 120 } elseif ((Get-Date) -lt $burstUntil -or $script:Jobs.Count) { 15 } else { 60 })
 }
