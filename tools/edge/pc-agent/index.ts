@@ -1,4 +1,4 @@
-// pc-agent v0.3 (2026-12-09): Play N Control — 매장 PC 원격관리 서버
+// pc-agent v0.4 (2026-12-09): Play N Control — 매장 PC 원격관리 서버
 // 에이전트(PC)  : {action:"beat"|"result"|"event", device, token, ...}  → 토큰 해시 확인
 // 관제실(hq/pc) : {action:"list"|"send"|"register"|"remove"|"auto"|"cancel", key, ...} → playand_config.admin_key 확인
 // 예약 연동     : playand_reservations(3개 지점)·stay_bookings(스테이)로 사용 중/빈 시간을 계산한다.
@@ -16,7 +16,7 @@ const CMDS = new Set(["reboot", "shutdown", "wake", "msg", "kill", "display_rest
   "games_update", "games_sync", "diag", "agent_update", "reset_now", "opt_audit", "opt_apply", "frames"]);
 // 손님 화면을 끊는 명령: 손님이 있으면 자리가 빌 때까지 보류 (args.force 면 바로)
 const NEEDS_EMPTY = new Set(["reboot", "shutdown", "maint_on", "maint_off", "games_update", "games_sync", "reset_now"]);
-const ONLINE_MS = 150_000; // 상태 보고는 60초마다. 두 번 넘게 빠지면 꺼진 것으로 본다
+const ONLINE_MS = 150_000; // 최소 기준. PC가 알려 준 보고 간격(beat_sec)의 2.5배까지는 켜진 것으로 본다
 const H = 3600_000;
 
 async function sha256(s: string) {
@@ -24,7 +24,16 @@ async function sha256(s: string) {
   return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 function newToken() { const b = new Uint8Array(24); crypto.getRandomValues(b); return [...b].map((x) => x.toString(16).padStart(2, "0")).join(""); }
-const isOn = (d: any, now = Date.now()) => !!d.last_seen && now - +new Date(d.last_seen) < ONLINE_MS;
+const isOn = (d: any, now = Date.now()) => !!d.last_seen && now - +new Date(d.last_seen) < Math.max(ONLINE_MS, Number(d.status?.beat_sec ?? 60) * 2500);
+// 관제실 PC 관리 화면이 열려 있는 동안만 PC가 자주(15초) 보고한다. 평소엔 5분
+let hqSeen = { at: 0, v: 0 };
+async function hqOpen() {
+  if (Date.now() - hqSeen.at > 30_000) {
+    const { data } = await sb.from("playand_config").select("value").eq("key", "pc_hq_seen").maybeSingle();
+    hqSeen = { at: Date.now(), v: data?.value ? +new Date(data.value) : 0 };
+  }
+  return Date.now() - hqSeen.v < 180_000;
+}
 
 // 패키지별 이용 시간 (KST): 주간 11:00~17:30, 야간 19:00~익일 09:30, 통대관 12:00~익일 10:00
 const PKG_END: Record<string, [number, number]> = { day: [0, 17.5], night: [1, 9.5], full: [1, 10] };
@@ -187,7 +196,7 @@ async function agent(b: any) {
     if (give.length) await sb.from("pc_commands").update({ status: "sent", sent_at: new Date().toISOString() }).in("id", give.map((c) => c.id));
     const m = (sibs ?? []).find((x) => x.status?.role === "master");
     const master = m ? { id: m.id, lan_ip: m.lan_ip, online: isOn(m) } : null;
-    return J({ ok: true, commands: give, room, master, now: new Date().toISOString() });
+    return J({ ok: true, commands: give, room, master, fast: await hqOpen(), now: new Date().toISOString() });
   }
   if (b.action === "result") {
     await sb.from("pc_commands").update({ status: b.ok ? "done" : "failed", result: String(b.out ?? "").slice(0, 4000), done_at: new Date().toISOString() })
@@ -206,6 +215,7 @@ async function admin(b: any) {
   if (!k?.value || b.key !== k.value) return J({ ok: false, error: "관리 키가 맞지 않아요" }, 401);
 
   if (b.action === "list") {
+    await sb.from("playand_config").upsert({ key: "pc_hq_seen", value: new Date().toISOString(), updated_at: new Date().toISOString() });
     // 3시간 넘게 결과가 안 온 명령은 실패 처리, 가끔 오래된 기록 정리
     await sb.from("pc_commands").update({ status: "failed", result: "3시간 동안 결과가 오지 않음", done_at: new Date().toISOString() }).eq("status", "sent").lt("sent_at", new Date(Date.now() - 3 * H).toISOString());
     if (Math.random() < 0.05) {

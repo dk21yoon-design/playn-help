@@ -170,7 +170,7 @@ function Start-Long($cmd, $cargs) {
   }
 }
 
-$fail = 0; $loopN = 0; $burstUntil = (Get-Date).AddMinutes(3)
+$fail = 0; $loopN = 0; $fast = $false; $burstUntil = (Get-Date).AddMinutes(3)
 while ($true) {
   try {
     # 끝난 긴 작업 보고
@@ -186,9 +186,10 @@ while ($true) {
     $loopN++
     if ($loopN -eq 3 -and -not ($script:Jobs | Where-Object { $_.cmd -like 'opt_*' })) { $script:Jobs += @{ id = 0; cmd = 'opt_audit'; job = (Start-Long 'opt_audit' $null) } }
     $st = Get-Status
+    $st.beat_sec = 300
     $st.task = @($script:Jobs | ForEach-Object { $_.cmd }) -join ','
     $r = Invoke-PNApi @{ action = 'beat'; ver = $PN_VER; mode = $mode; status = $st; mac = $mac; lan_ip = $ip } $cfg
-    $script:Room = $r.room; $script:Master = $r.master; $fail = 0
+    $script:Room = $r.room; $script:Master = $r.master; $fail = 0; $fast = [bool]$r.fast
     if (@($r.commands).Count) { $burstUntil = (Get-Date).AddMinutes(3) }   # 명령을 받은 뒤 3분은 자주 확인
     foreach ($c in @($r.commands)) {
       if (-not $c) { continue }
@@ -207,6 +208,6 @@ while ($true) {
     $fail++
     if ($fail -le 3 -or $fail % 30 -eq 0) { Write-PNLog "서버 연결 실패($fail): $_" }
   }
-  # 평소 60초(17대 기준 서버 호출 한도 안), 명령 직후·작업 중엔 15초, 서버가 안 잡히면 2분
-  Start-Sleep -Seconds $(if ($fail -gt 5) { 120 } elseif ((Get-Date) -lt $burstUntil -or $script:Jobs.Count) { 15 } else { 60 })
+  # 평소 5분, 관제실 화면이 열려 있거나 명령 직후·작업 중엔 15초, 서버가 안 잡히면 5분
+  Start-Sleep -Seconds $(if ($fail -gt 5) { 300 } elseif ($fast -or (Get-Date) -lt $burstUntil -or $script:Jobs.Count) { 15 } else { 300 })
 }
