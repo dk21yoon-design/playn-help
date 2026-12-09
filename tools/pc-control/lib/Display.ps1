@@ -85,7 +85,6 @@ namespace PlayN {
     }
     [DllImport("user32.dll")] static extern int GetDisplayConfigBufferSizes(uint flags, out uint np, out uint nm);
     [DllImport("user32.dll")] static extern int QueryDisplayConfig(uint flags, ref uint np, IntPtr paths, ref uint nm, IntPtr modes, IntPtr topo);
-    [DllImport("user32.dll")] static extern int SetDisplayConfig(uint np, IntPtr paths, uint nm, IntPtr modes, uint flags);
     [DllImport("user32.dll")] static extern int DisplayConfigGetDeviceInfo(IntPtr req);
     static string SrcName(long luid, int id) {
       IntPtr p = Marshal.AllocHGlobal(84);
