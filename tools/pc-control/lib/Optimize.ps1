@@ -139,11 +139,9 @@ function Get-PNOptUser {
 function Set-PNOptUser {
   $log = @()
   # 주사율: 해상도는 그대로 두고 최고 주사율로
-  $changed = $false
   foreach ($m in @(Get-PlayNMonitors)) {
-    if ($m.MaxHz -gt $m.Hz) { $r = [PlayN.Disp]::Set($m.Name, $m.W, $m.H, $m.MaxHz, $m.X, $m.Y, $m.Primary); $log += "$($m.Name) $($m.Hz)→$($m.MaxHz)Hz(코드 $r)"; $changed = $true }
+    if ($m.MaxHz -gt $m.Hz) { $r = [PlayN.Disp]::SetMode($m.Name, $m.W, $m.H, $m.MaxHz); $log += "$($m.Name) $($m.Hz)→$($m.MaxHz)Hz(코드 $r)" }
   }
-  if ($changed) { [void][PlayN.Disp]::Apply() }
   $k = 'HKCU:\Control Panel\Mouse'
   if ("$((Get-ItemProperty $k).MouseSpeed)" -ne '0') {
     Set-ItemProperty $k -Name MouseSpeed -Value '0'; Set-ItemProperty $k -Name MouseThreshold1 -Value '0'; Set-ItemProperty $k -Name MouseThreshold2 -Value '0'
