@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>제미나이 가이드 학습 · AI 문방구</title>
+<meta name="description" content="수학 답지를 봐도 모를 때 쓰는 제미나이 가이드 학습. 켜는 법, 막힌 곳 묻는 법, 그림·퀴즈 활용과 영상에 없는 요령 7가지, 과목별 질문 원문을 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 제미나이 가이드 학습</p><h1>답지 봐도 모를 때</h1><p class="lead">댓글 남겨 주셔서 고마워요. 가이드 학습 쓰는 순서와 영상에 없는 요령, 과목별 질문 원문을 모았어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>가이드 학습 쓰는 순서</h2><div class="card"><ol class="steps"><li><strong>켜기</strong><p>gemini.google.com 입력창 아래 파일 추가(＋) → 도구 더보기 → 가이드 학습. 모바일은 순차 적용이라 안 보이면 웹에서 써요.</p></li><li><strong>문제 올리기</strong><p>막힌 문제 사진을 올리고 어느 단계에서 막혔는지 같이 적어요.</p></li><li><strong>같이 풀기</strong><p>답을 한 번에 주지 않고 질문으로 다음 단계를 생각하게 해요.</p></li><li><strong>그림 요청</strong><p>"그래프로 보여 줘", "도표로 정리해 줘"라고 하면 이미지나 도표로 설명해요.</p></li><li><strong>확인</strong><p>비슷한 문제를 받아 혼자 풀고, 마지막에 퀴즈로 점검해요.</p></li></ol></div><h2><b>02</b>영상에 없는 요령 7</h2><div class="card"><h3>① 막힌 줄을 표시해요</h3><p>풀이 사진에서 막힌 줄에 동그라미를 치고 올리면 그 지점부터 설명해요.</p></div><div class="card"><h3>② 유튜브 영상도 돼요</h3><p>강의 영상 링크를 넣고 "이 영상으로 개념 정리하고 문제 내 줘"라고 할 수 있어요(Gemini 앱 활동이 켜져 있어야 해요).</p></div><div class="card"><h3>③ 답 먼저 말하지 말라고</h3><p>"정답은 내가 다 풀고 나서 알려 줘"를 붙이면 끝까지 같이 풀어요.</p></div><div class="card"><h3>④ 풀이를 내가 설명</h3><p>"내 풀이를 말할 테니 틀린 곳만 짚어 줘"로 바꾸면 실력이 더 빨리 늘어요.</p></div><div class="card"><h3>⑤ 퀴즈 힌트 버튼</h3><p>퀴즈를 만들면 힌트, 다음, 뒤로, 더 많은 질문 버튼이 있어요.</p></div><div class="card"><h3>⑥ 공식 암기는 플래시카드</h3><p>"이 단원 공식 플래시카드 만들어 줘"로 외울 것만 따로 빼요.</p></div><div class="card"><h3>⑦ 계산은 한 번 더</h3><p>답이 맞는지 계산기나 교과서 답지로 한 번 더 확인해요.</p></div><h2><b>03</b>과목별 질문</h2><div class="card"><p><b>수학</b> · (사진) 3번째 줄에서 왜 양변을 2로 나누는지 모르겠어. 답 말고 질문으로 같이 풀어 줘.</p><p><b>물리</b> · 등가속도 운동 그래프가 헷갈려. 그래프로 보여 주고, 내가 기울기 뜻을 설명해 보게 해 줘.</p><p><b>화학</b> · 몰 계산을 단계별로 같이 풀고, 비슷한 문제 두 개 내 줘.</p><p><b>경제</b> · 수요 곡선 이동이랑 곡선 위 이동 차이를 도표로 보여 주고 퀴즈 5문제 만들어 줘.</p></div><h2><b>NEXT</b>시험기간 시리즈</h2><div class="card"><p>1편 공부하기 모드 · 2편 가이드 학습 · 3편 예상문제 · 4편 발표 자료 · 5편 우리 아이 맞춤 문제 · 지난 편 제미나이 노트북 시험공부</p><p><a href="/mb/">AI 문방구 자료 모음 전체 보기 →</a></p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>

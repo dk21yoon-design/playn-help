@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>제미나이 캔버스로 발표 자료 · AI 문방구</title>
+<meta name="description" content="조별 과제 발표 자료를 제미나이 캔버스로 10분 안에 초안 만드는 순서, 구글 슬라이드 내보내기와 영상에 없는 요령 7가지, 프롬프트·대본 틀을 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 제미나이 캔버스 발표 자료</p><h1>조별 과제 PPT 10분 초안</h1><p class="lead">댓글 남겨 주셔서 고마워요. 캔버스로 발표 자료 만드는 순서와 영상에 없는 요령, 프롬프트와 대본 틀을 모았어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>발표 자료 만드는 순서</h2><div class="card"><ol class="steps"><li><strong>캔버스 켜기</strong><p>입력창 아래 파일 추가(＋) → Canvas를 켜요.</p></li><li><strong>요청하기</strong><p>"슬라이드 프레젠테이션 만들어 줘"와 주제를 적어요. 보고서·조사 자료를 같이 올리면 그 내용으로 만들어요.</p></li><li><strong>분량 정하기</strong><p>장수, 발표 시간, 듣는 사람을 적어요.</p></li><li><strong>고치기</strong><p>"3번 장 더 짧게", "그래프 넣어 줘"처럼 채팅으로 말해요.</p></li><li><strong>내보내기</strong><p>공유 및 내보내기에서 구글 슬라이드로 내보내 팀원과 같이 고쳐요.</p></li></ol></div><h2><b>02</b>영상에 없는 요령 7</h2><div class="card"><h3>① 목차부터 확정</h3><p>"슬라이드 만들기 전에 목차만 먼저 보여 줘"로 시작하면 다시 만들 일이 줄어요.</p></div><div class="card"><h3>② 한 장 한 메시지</h3><p>"슬라이드마다 핵심 문장 하나만"이라고 하면 글이 덜 빽빽해요.</p></div><div class="card"><h3>③ 발표 대본</h3><p>"슬라이드마다 30초 대본, 말하듯이"를 따로 요청해요.</p></div><div class="card"><h3>④ 예상 질문</h3><p>"교수님이 할 만한 질문 5개와 답"을 뽑아 Q&A를 준비해요.</p></div><div class="card"><h3>⑤ 역할 나누기</h3><p>"4명이 나눠 발표하게 장을 나눠 줘."</p></div><div class="card"><h3>⑥ 디자인은 슬라이드에서</h3><p>구글 슬라이드로 내보낸 뒤 학교 템플릿이나 색을 입혀요.</p></div><div class="card"><h3>⑦ 표절·출처</h3><p>통계와 인용은 원문을 찾아 출처를 달고, 과제 AI 사용 규칙을 확인해요.</p></div><h2><b>03</b>프롬프트와 대본 틀</h2><div class="card"><p><b>발표 자료</b> · 슬라이드 프레젠테이션 만들어 줘. 주제는 대학생 아르바이트 실태, 8장, 발표 5분, 교양 수업 동기들 대상. 올린 조사 보고서 내용만 써 줘.</p><p><b>수정</b> · 3번 장은 글을 반으로 줄이고, 5번 장에는 설문 결과를 막대그래프로 넣어 줘.</p><p><b>대본</b> · 각 슬라이드마다 30초 분량 발표 대본을 말하듯이 써 줘. 첫 장은 질문으로 시작해 줘.</p><p><b>Q&A</b> · 이 발표를 들은 교수님이 할 만한 질문 5개와 짧은 답을 만들어 줘.</p></div><h2><b>NEXT</b>시험기간 시리즈</h2><div class="card"><p>1편 공부하기 모드 · 2편 가이드 학습 · 3편 예상문제 · 4편 발표 자료 · 5편 우리 아이 맞춤 문제 · 지난 편 제미나이 노트북 시험공부</p><p><a href="/mb/">AI 문방구 자료 모음 전체 보기 →</a></p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
