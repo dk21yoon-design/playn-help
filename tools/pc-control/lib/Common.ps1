@@ -3,7 +3,7 @@ $script:PN_ROOT  = 'C:\ProgramData\PlayN'
 $script:PN_BIN   = Join-Path $PN_ROOT 'bin'
 $script:PN_STATE = Join-Path $PN_ROOT 'state'
 $script:PN_LOG   = Join-Path $PN_ROOT 'logs'
-$script:PN_VER   = '0.4.1'
+$script:PN_VER   = '0.4.2'
 $script:PN_API_DEFAULT = 'https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/pc-agent'
 
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
