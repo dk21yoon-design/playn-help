@@ -98,7 +98,10 @@ function Set-PNOptMachine {
   & powercfg /setactive SCHEME_CURRENT 2>$null
   $log += 'USB 선택적 절전 끔'
   $k = 'HKLM:\SYSTEM\CurrentControlSet\Control\GraphicsDrivers'
-  if ((Get-ItemProperty $k -ErrorAction SilentlyContinue).HwSchMode -ne 2) { Set-ItemProperty -Path $k -Name HwSchMode -Value 2 -Type DWord; $log += '하드웨어 가속 GPU 예약 켬 (재부팅 뒤 적용)' }
+  if ((Get-ItemProperty $k -ErrorAction SilentlyContinue).HwSchMode -ne 2) {
+    try { Set-ItemProperty -Path $k -Name HwSchMode -Value 2 -Type DWord -ErrorAction Stop; $log += '하드웨어 가속 GPU 예약 켬 (재부팅 뒤 적용)' }
+    catch { $log += '하드웨어 가속 GPU 예약: 못 바꿈(관리자 권한 필요)' }
+  }
   $log
 }
 
