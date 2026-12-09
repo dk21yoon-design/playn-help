@@ -15,11 +15,14 @@ const norm = (t: string) => t.replace(/[\s.,!~?'"`·\-_]+/g, "").toLowerCase();
 const tok = async (n: string) => (await sb.from("hq_tokens").select("token").eq("name", n).single()).data?.token ?? "";
 const DISCLOSE_CP = "\n\n이 메시지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.";
 const DISCLOSE_ALI = "\n\n이 메시지의 링크는 알리익스프레스 제휴 링크로, 구매 시 일정액의 수수료를 제공받을 수 있습니다.";
+// 캡션에 알리 고지를 이미 넣는 계정은 DM에 알리 고지를 붙이지 않는다(사장님 2026-12-09)
+const ALI_CAPTION_ONLY = new Set(["saenghwal.gongryak"]);
+let CUR_ACCT = "";
 function disclose(t: string) {
   if (/수수료/.test(t)) return "";
   const cp = /coupang\.com/i.test(t), ali = /aliexpress\.com/i.test(t);
   if (!cp && !ali) return DISCLOSE_CP;
-  return (cp ? DISCLOSE_CP : "") + (ali ? DISCLOSE_ALI : "");
+  return (cp ? DISCLOSE_CP : "") + (ali && !ALI_CAPTION_ONLY.has(CUR_ACCT) ? DISCLOSE_ALI : "");
 }
 const REPLY = [
   "DM으로 링크 보내드렸어요 📩 안 보이면 메시지 요청함도 확인해 주세요!",
@@ -122,6 +125,7 @@ Deno.serve(async (req) => {
   for (const a of accts ?? []) {
     if (only && a.account !== only) continue;
     if (inboxOnly && !a.follow_gate) continue;
+    CUR_ACCT = a.account;
     const token = await tok(`ig:${a.account}`);
     if (!token) { out.push({ account: a.account, error: "no token" }); continue; }
     const H = { Authorization: `Bearer ${token}` };
