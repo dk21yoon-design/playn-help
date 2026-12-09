@@ -132,6 +132,10 @@ function Restore-PlayNDisplay([string]$Path) {
   $saved = $null
   if ($Path -and (Test-Path $Path)) { $j = Get-Content $Path -Raw -Encoding UTF8 | ConvertFrom-Json; $saved = @($j) }
   $now = @(Get-PlayNMonitors)
+  # 이미 저장한 배치와 같으면 화면을 건드리지 않는다 (쓸데없는 신호 재연결로 모니터가 꺼지는 것 방지)
+  if ($saved -and $saved.Count -eq $now.Count -and -not @($saved | Where-Object { $s = $_; -not ($now | Where-Object { $_.Name -eq $s.Name -and $_.W -eq $s.W -and $_.H -eq $s.H -and $_.Hz -eq $s.Hz -and $_.X -eq $s.X -and $_.Y -eq $s.Y -and $_.Primary -eq $s.Primary }) }).Count) {
+    return '이미 저장한 배치와 같음 (바꾼 것 없음): ' + (($now | ForEach-Object { "$($_.W)x$($_.H)@$($_.Hz)Hz" + $(if ($_.Primary) { '(주)' } else { '' }) }) -join ' / ')
+  }
   # 확장 모드 강제는 화면이 복제·꺼짐으로 줄었을 때만 (이미 확장인데 부르면 주사율이 기본값으로 떨어진다)
   if (-not $saved -or $now.Count -lt $saved.Count) {
     $rc = [PlayN.Disp]::Extend(); $log += "확장 모드 적용(코드 $rc)"
