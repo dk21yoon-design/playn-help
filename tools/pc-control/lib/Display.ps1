@@ -1,6 +1,6 @@
 ﻿# Play N Control - 모니터 복원 모듈 (사용자 세션에서 실행)
 # 저장: 지금 모니터 배치(해상도·주사율·위치·주 모니터)를 profile.json 에 기록
-# 복원: 확장 모드 강제 → 저장한 배치 적용. 저장본이 없으면 각 모니터를 지금 해상도의 최고 주사율로
+# 복원: (줄었을 때만 확장 모드) → 위치·주 모니터 한 번에 → 해상도·주사율 → 실제 값이 저장본과 같은지 확인. 저장본이 없으면 각 모니터를 지금 해상도의 최고 주사율로
 $ErrorActionPreference = 'Stop'
 
 if (-not ('PlayN.Disp' -as [type])) {
@@ -73,6 +73,47 @@ namespace PlayN {
       return ChangeDisplaySettingsEx(dev, ref dm, IntPtr.Zero, f, IntPtr.Zero);
     }
     public static int Apply() { return ChangeDisplaySettingsEx(null, IntPtr.Zero, IntPtr.Zero, 0, IntPtr.Zero); }
+    // 해상도·주사율만 바꾼다 (위치는 Place 가 맡는다). 저장이 막히면 이번 세션에만 적용
+    public static int SetMode(string dev, int w, int h, int hz) {
+      var dm = NewDm();
+      if (!EnumDisplaySettings(dev, ENUM_CURRENT, ref dm)) return -99;
+      dm.dmPelsWidth = w; dm.dmPelsHeight = h; dm.dmDisplayFrequency = hz;
+      dm.dmFields = DM_PELSWIDTH | DM_PELSHEIGHT | DM_DISPLAYFREQUENCY;
+      int r = ChangeDisplaySettingsEx(dev, ref dm, IntPtr.Zero, CDS_UPDATEREGISTRY, IntPtr.Zero);
+      if (r != 0) r = ChangeDisplaySettingsEx(dev, ref dm, IntPtr.Zero, 0, IntPtr.Zero);
+      return r;
+    }
+    [DllImport("user32.dll")] static extern int GetDisplayConfigBufferSizes(uint flags, out uint np, out uint nm);
+    [DllImport("user32.dll")] static extern int QueryDisplayConfig(uint flags, ref uint np, IntPtr paths, ref uint nm, IntPtr modes, IntPtr topo);
+    [DllImport("user32.dll")] static extern int SetDisplayConfig(uint np, IntPtr paths, uint nm, IntPtr modes, uint flags);
+    [DllImport("user32.dll")] static extern int DisplayConfigGetDeviceInfo(IntPtr req);
+    static string SrcName(long luid, int id) {
+      IntPtr p = Marshal.AllocHGlobal(84);
+      try {
+        for (int i = 0; i < 84; i++) Marshal.WriteByte(p, i, 0);
+        Marshal.WriteInt32(p, 0, 1); Marshal.WriteInt32(p, 4, 84); Marshal.WriteInt64(p, 8, luid); Marshal.WriteInt32(p, 16, id);
+        if (DisplayConfigGetDeviceInfo(p) != 0) return "";
+        return Marshal.PtrToStringUni(new IntPtr(p.ToInt64() + 20));
+      } finally { Marshal.FreeHGlobal(p); }
+    }
+    // 모니터 위치·주 모니터를 한 번에 옮기고 윈도우 설정에 저장한다 (주 모니터 = 위치 0,0)
+    // 예전 방식(ChangeDisplaySettingsEx 로 하나씩)은 주 모니터가 바뀌는 배치에서 실패했다
+    public static int Place(string[] names, int[] xs, int[] ys) {
+      const int PATH = 72, MODE = 64; uint np, nm;
+      int rc = GetDisplayConfigBufferSizes(2, out np, out nm); if (rc != 0) return rc;
+      IntPtr pp = Marshal.AllocHGlobal((int)np * PATH), pm = Marshal.AllocHGlobal((int)nm * MODE);
+      try {
+        rc = QueryDisplayConfig(2, ref np, pp, ref nm, pm, IntPtr.Zero); if (rc != 0) return rc;
+        for (int i = 0; i < np; i++) {
+          long b = pp.ToInt64() + i * PATH;
+          int idx = Marshal.ReadInt32(new IntPtr(b + 12)); if (idx < 0 || idx >= nm) continue;
+          long m = pm.ToInt64() + (long)idx * MODE; if (Marshal.ReadInt32(new IntPtr(m)) != 1) continue;
+          int k = Array.IndexOf(names, SrcName(Marshal.ReadInt64(new IntPtr(b)), Marshal.ReadInt32(new IntPtr(b + 8)))); if (k < 0) continue;
+          Marshal.WriteInt32(new IntPtr(m + 28), xs[k]); Marshal.WriteInt32(new IntPtr(m + 32), ys[k]);
+        }
+        return SetDisplayConfig(np, pp, nm, pm, 0x80 | 0x20 | 0x200 | 0x400); // APPLY | USE_SUPPLIED | SAVE_TO_DATABASE | ALLOW_CHANGES
+      } finally { Marshal.FreeHGlobal(pp); Marshal.FreeHGlobal(pm); }
+    }
   }
 }
 '@
@@ -89,29 +130,49 @@ function Save-PlayNDisplay([string]$Path) {
 
 function Restore-PlayNDisplay([string]$Path) {
   $log = @()
-  $rc = [PlayN.Disp]::Extend(); $log += "확장 모드 적용(코드 $rc)"
-  Start-Sleep -Seconds 2
-  $now = @(Get-PlayNMonitors)
   $saved = $null
   if ($Path -and (Test-Path $Path)) { $j = Get-Content $Path -Raw -Encoding UTF8 | ConvertFrom-Json; $saved = @($j) }
+  $now = @(Get-PlayNMonitors)
+  # 확장 모드 강제는 화면이 복제·꺼짐으로 줄었을 때만 (이미 확장인데 부르면 주사율이 기본값으로 떨어진다)
+  if (-not $saved -or $now.Count -lt $saved.Count) {
+    $rc = [PlayN.Disp]::Extend(); $log += "확장 모드 적용(코드 $rc)"
+    Start-Sleep -Seconds 2
+    $now = @(Get-PlayNMonitors)
+  }
   if ($saved) {
     if ($saved.Count -ne $now.Count) { $log += "저장 $($saved.Count)대 / 지금 $($now.Count)대 (케이블 확인 필요)" }
-    foreach ($s in $saved) {
-      if (-not ($now | Where-Object { $_.Name -eq $s.Name })) { $log += "$($s.Name) 연결 안 됨"; continue }
-      $r = [PlayN.Disp]::Set($s.Name, [int]$s.W, [int]$s.H, [int]$s.Hz, [int]$s.X, [int]$s.Y, [bool]$s.Primary)
-      $log += "$($s.Name) $($s.W)x$($s.H)@$($s.Hz)Hz → 코드 $r"
+    $have = @($saved | Where-Object { $n = $_.Name; $now | Where-Object { $_.Name -eq $n } })
+    foreach ($s in $saved) { if ($have -notcontains $s) { $log += "$($s.Name) 연결 안 됨" } }
+    if ($have.Count) {
+      $names = [string[]]@($have | ForEach-Object { $_.Name }); $xs = [int[]]@($have | ForEach-Object { $_.X }); $ys = [int[]]@($have | ForEach-Object { $_.Y })
+      $p = [PlayN.Disp]::Place($names, $xs, $ys); $log += "위치·주 모니터 → 코드 $p"
+      Start-Sleep -Seconds 2
+      $changed = $false
+      foreach ($s in $have) {
+        $c = @(Get-PlayNMonitors) | Where-Object { $_.Name -eq $s.Name }
+        if ($c -and ($c.W -ne $s.W -or $c.H -ne $s.H -or $c.Hz -ne $s.Hz)) {
+          $r = [PlayN.Disp]::SetMode($s.Name, [int]$s.W, [int]$s.H, [int]$s.Hz); $changed = $true
+          $log += "$($s.Name) $($s.W)x$($s.H)@$($s.Hz)Hz → 코드 $r"
+        }
+      }
+      # 해상도가 바뀌면 위치가 밀릴 수 있어 한 번 더 맞추고 저장한다
+      if ($changed) { Start-Sleep -Seconds 2; $p = [PlayN.Disp]::Place($names, $xs, $ys); $log += "위치 다시 맞춤 → 코드 $p" }
     }
   } else {
     foreach ($m in $now) {
       if ($m.MaxHz -gt $m.Hz) {
-        $r = [PlayN.Disp]::Set($m.Name, $m.W, $m.H, $m.MaxHz, $m.X, $m.Y, $m.Primary)
+        $r = [PlayN.Disp]::SetMode($m.Name, $m.W, $m.H, $m.MaxHz)
         $log += "$($m.Name) 최고 주사율 $($m.MaxHz)Hz → 코드 $r"
       }
     }
   }
-  $a = [PlayN.Disp]::Apply(); $log += "적용(코드 $a, 0이면 정상)"
   Start-Sleep -Seconds 2
   $after = @(Get-PlayNMonitors)
   $log += "지금: " + (($after | ForEach-Object { "$($_.W)x$($_.H)@$($_.Hz)Hz" + $(if ($_.Primary) { '(주)' } else { '' }) }) -join ' / ')
+  if ($saved) {
+    $miss = @($saved | Where-Object { $s = $_; -not ($after | Where-Object { $_.Name -eq $s.Name -and $_.W -eq $s.W -and $_.H -eq $s.H -and $_.Hz -eq $s.Hz -and $_.X -eq $s.X -and $_.Y -eq $s.Y -and $_.Primary -eq $s.Primary }) })
+    if ($miss.Count) { throw (($log + "복원 실패: $(@($miss | ForEach-Object { $_.Name }) -join ', ') 가 저장한 배치와 달라요") -join "`n") }
+    $log += '저장한 배치와 일치'
+  }
   $log -join "`n"
 }
