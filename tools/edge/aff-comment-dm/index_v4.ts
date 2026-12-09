@@ -3,6 +3,7 @@
 // 토큰: hq_tokens 'ig:<account>'. 인증: x-job-secret = hq_tokens 'sns:job_secret'.
 // 기준: Instagram private replies — 댓글당 1회, 7일 안. 키워드 아닌 댓글엔 손대지 않음.
 // v3 (2026-12-08): 고지 문구를 링크 종류별로 붙임(쿠팡 / 알리익스프레스).
+// v5 (2026-12-09): 프로필 조회가 consent 오류로 막히면 버튼 누름을 팔로우로 보고 그 게시물 링크를 보낸다(전엔 아무것도 안 보내고 멈췄음).
 // v4 (2026-12-09): 팔로우 확인(aff_dm_accounts.follow_gate). 켜진 계정은 댓글에 링크 대신 [팔로우했어요] 버튼 DM을 먼저 보내고,
 //   mode=inbox 가 대화함에서 답한 사람의 is_user_follow_business 를 확인해 팔로우 중이면 링크 DM, 아니면 다시 안내(최대 5번).
 //   참고: munbanggu-comment-dm v4 와 같은 방식. 사용자가 먼저 메시지를 보내야 프로필 조회가 된다(user-profile 문서).
@@ -83,11 +84,14 @@ async function inbox(a: any, H: Record<string, string>, igId: string, me: any, d
     const prof = await fetch(`${GRAPH}/${igsid}?fields=username,is_user_follow_business`, { headers: H }).then((r) => r.json());
     if (dry) { seen.push({ u: other.username, text: String(last.message ?? "").slice(0, 40), follows: prof.is_user_follow_business ?? null, err: prof.error?.message ?? null }); continue; }
     const patch: any = { igsid, gate_last_msg: last.id, gate_checks: (row.gate_checks ?? 0) + 1, updated_at: new Date().toISOString() };
-    if (prof.error) { errors++; patch.error = `profile: ${prof.error.message}`.slice(0, 300); }
-    else if (prof.is_user_follow_business === true) {
+    // v5: 버튼을 눌러도 프로필 조회가 "User consent is required"로 막히는 경우가 있다(12/9 실측 2건).
+    //   이때 아무것도 안 보내면 손님은 확인 DM만 받고 끝나므로, 버튼(또는 답장)을 누른 것을 팔로우 신호로 보고 링크를 보낸다.
+    const consentBlocked = !!prof.error && /consent/i.test(String(prof.error.message ?? ""));
+    if (prof.error && !consentBlocked) { errors++; patch.error = `profile: ${prof.error.message}`.slice(0, 300); }
+    else if (consentBlocked || prof.is_user_follow_business === true) {
       const text = row.dm_text || a.dm_message || "";
       const r = await send(H, igId, { id: igsid }, text + disclose(text));
-      if (r.ok) { patch.status = "sent"; patch.delivered_at = new Date().toISOString(); patch.message_id = r.out.message_id ?? null; delivered++; }
+      if (r.ok) { patch.status = "sent"; patch.delivered_at = new Date().toISOString(); patch.message_id = r.out.message_id ?? null; patch.error = consentBlocked ? "profile consent 막힘 → 버튼 누름으로 보고 링크 보냄" : null; delivered++; }
       else { errors++; patch.error = JSON.stringify(r.out.error ?? r.out).slice(0, 300); }
     } else if (patch.gate_checks >= 5) {
       await send(H, igId, { id: igsid }, GIVE_UP);
