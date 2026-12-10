@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI로 연말 성과 정리 · AI 문방구</title>
+<meta name="description" content="연말 인사평가·자기평가서를 AI로 정리하는 순서와 상황·한 일·결과 쓰는 법, 영상에 없는 요령 7가지, 직무별로 바로 붙여 쓰는 성과정리 프롬프트를 모았어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · AI로 연말 성과 정리</p><h1>연말 평가 시즌 성과 정리</h1><p class="lead">댓글 남겨 주셔서 고마워요. 영상에서 말한 성과정리 순서와 영상에 없는 요령, 직무별 프롬프트 원문을 모았어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>성과정리 순서</h2><div class="card"><ol class="steps"><li><strong>한 일 다 적기</strong><p>캘린더, 메신저, 업무 일지, 메일 보낸함을 월별로 훑어서 날짜와 한 일만 적어요. 문장은 다듬지 않아요.</p></li><li><strong>세 가지로 나누기</strong><p>숫자로 남은 성과, 문제를 해결한 성과, 팀에 기여한 성과로 나눠 달라고 해요.</p></li><li><strong>한 문장씩</strong><p>성과마다 상황 → 한 일 → 결과 순서로 한 문장씩 써 달라고 해요.</p></li><li><strong>결과엔 숫자</strong><p>몇 %, 몇 시간, 몇 건, 몇 원처럼 결과를 숫자로 적어요.</p></li><li><strong>직급에 맞춰</strong><p>내 직급에서 기대하는 역할에 맞는 성과가 먼저 오도록 순서를 바꿔요.</p></li></ol></div><h2><b>02</b>영상에 없는 요령 7</h2><div class="card"><h3>① 숫자는 지어내지 않게</h3><p>"숫자가 없으면 지어내지 말고 나한테 물어봐"를 꼭 붙여요. 평가서에 틀린 숫자가 들어가면 신뢰를 잃어요.</p></div><div class="card"><h3>② 전후 비교가 가장 세요</h3><p>"전에는 ○○, 지금은 ○○"처럼 바뀐 폭을 보여 주면 숫자가 작아도 눈에 띄어요.</p></div><div class="card"><h3>③ 내 몫을 분명히</h3><p>팀 성과라면 "내가 맡은 부분"을 따로 한 줄로 적어 달라고 해요.</p></div><div class="card"><h3>④ 회사 목표와 연결</h3><p>올해 회사·팀 목표를 같이 붙여 넣고 "각 성과가 어느 목표에 기여했는지 짝지어 줘"라고 해요.</p></div><div class="card"><h3>⑤ 아쉬운 점도 한 줄</h3><p>"아쉬웠던 점과 내년에 바꿀 점"을 한 줄 넣으면 자기평가가 더 믿음직해 보여요.</p></div><div class="card"><h3>⑥ AI 티 지우기</h3><p>"요약하자면", "다양한", "효과적으로" 같은 말은 빼고 회사에서 쓰는 단어로 바꿔 달라고 해요.</p></div><div class="card"><h3>⑦ 회사 정보 주의</h3><p>고객 이름, 계약 금액 같은 민감한 정보는 지우거나 바꿔서 넣고, 회사 AI 사용 규칙을 먼저 확인해요.</p></div><h2><b>03</b>바로 붙여 쓰는 프롬프트</h2><div class="card"><p><b>1단계 정리</b> · 아래는 내가 올해 한 일을 날짜순으로 막 적은 목록이야. 성과를 ① 숫자로 남은 성과 ② 문제를 해결한 성과 ③ 팀에 기여한 성과로 나눠 줘. 숫자가 없으면 지어내지 말고 나한테 먼저 물어봐.</p><p><b>2단계 문장</b> · 각 성과를 상황 → 내가 한 일 → 결과 순서로 한 문장씩 써 줘. 결과에는 %, 시간, 건수, 금액 중 하나를 꼭 넣어 줘.</p><p><b>3단계 직급</b> · 나는 입사 3년 차 대리고, 우리 회사에서 대리에게 기대하는 건 실무 주도와 후배 지원이야. 이 기준에 맞게 성과 순서를 바꾸고, 가장 중요한 세 개만 굵게 표시해 줘.</p><p><b>마케터 예시</b> · 캠페인, 콘텐츠, 광고 집행 기록이야. 도달·전환·비용 중심으로 성과를 정리해 줘.</p><p><b>영업 예시</b> · 미팅, 계약, 재계약 기록이야. 신규 고객 수, 계약 금액, 재계약률 중심으로 정리해 줘.</p><p><b>개발자 예시</b> · 배포, 장애 대응, 리팩터링 기록이야. 처리 시간, 오류 감소, 비용 절감 중심으로 정리해 줘.</p></div><h2><b>NEXT</b>연말 직장인 시리즈</h2><div class="card"><p>1편 AI로 성과 정리 · 다음 편 준비 중</p><p><a href="/mb/">AI 문방구 자료 모음 전체 보기 →</a></p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
