@@ -3,6 +3,8 @@
 // 토큰: hq_tokens 'ig:<account>'. 인증: x-job-secret = hq_tokens 'sns:job_secret'.
 // 기준: Instagram private replies — 댓글당 1회, 7일 안. 키워드 아닌 댓글엔 손대지 않음.
 // v3 (2026-12-08): 고지 문구를 링크 종류별로 붙임(쿠팡 / 알리익스프레스).
+// v6 (2026-12-10): ANY_COMMENT 계정(생활공략집·30분 인테리어)은 상품 릴스(aff_dm_posts 등록) 댓글이면 키워드가 아니어도 보낸다
+//   (12/10 카플레이 릴스에 '카플레이' 댓글이 키워드 불일치로 빠짐).
 // v5 (2026-12-09): 프로필 조회가 consent 오류로 막히면 버튼 누름을 팔로우로 보고 그 게시물 링크를 보낸다(전엔 아무것도 안 보내고 멈췄음).
 // v4 (2026-12-09): 팔로우 확인(aff_dm_accounts.follow_gate). 켜진 계정은 댓글에 링크 대신 [팔로우했어요] 버튼 DM을 먼저 보내고,
 //   mode=inbox 가 대화함에서 답한 사람의 is_user_follow_business 를 확인해 팔로우 중이면 링크 DM, 아니면 다시 안내(최대 5번).
@@ -17,6 +19,7 @@ const DISCLOSE_CP = "\n\n이 메시지의 링크는 쿠팡 파트너스 활동�
 const DISCLOSE_ALI = "\n\n이 메시지의 링크는 알리익스프레스 제휴 링크로, 구매 시 일정액의 수수료를 제공받을 수 있습니다.";
 // 캡션에 알리 고지를 이미 넣는 계정은 DM에 알리 고지를 붙이지 않는다(사장님 2026-12-09)
 const ALI_CAPTION_ONLY = new Set(["saenghwal.gongryak"]);
+const ANY_COMMENT = new Set(["saenghwal.gongryak", "30min.interior"]);
 let CUR_ACCT = "";
 function disclose(t: string) {
   if (/수수료/.test(t)) return "";
@@ -152,7 +155,9 @@ Deno.serve(async (req) => {
         res.checked++;
         if (String(c.from?.id ?? "") === igId || c.username === me.username) continue;
         const t = norm(String(c.text ?? ""));
-        if (!kws.some((k) => t.includes(k))) continue;
+        // 상품 릴스(aff_dm_posts 등록)는 키워드가 아니어도 댓글이면 보낸다 (제품명·이모지 댓글도 손님)
+        const anyComment = !!p && ANY_COMMENT.has(a.account) && t.length > 0;
+        if (!anyComment && !kws.some((k) => t.includes(k))) continue;
         if (Date.now() - Date.parse(c.timestamp) > 7 * 864e5 - 36e5) continue;
         const { data: prev } = await sb.from("aff_dm_log").select("*").eq("comment_id", c.id).maybeSingle();
         if (dry) { res.list.push({ media: m.id, u: c.username, t: String(c.text).slice(0, 40), log: prev?.status ?? null }); continue; }
