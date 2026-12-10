@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI 공부법 6가지 · 컨닝 말고 이렇게 · AI 문방구</title>
+<meta name="description" content="AI 컨닝 대신 제미나이 노트북, 공부하기 모드, 가이드 학습, 예상문제 퀴즈, 플래시카드, 오디오 오버뷰, 매일 고치는 계획까지 AI 공부법 6가지와 첫 메시지를 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · AI 공부법</p><h1>컨닝 말고<br><em>AI 이렇게 써먹으세요</em></h1><p class="lead">영상 보고 찾아와 주셔서 고마워요. 영상에 나온 여섯 가지 순서와 그대로 붙여넣는 첫 메시지를 모았어요. 괄호 안만 내 과목과 날짜로 바꿔 쓰세요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>00</b>먼저 알아 둘 것</h2><div class="card"><p>요약만 읽으면 아는 것 같은 느낌만 남아요. 읽기는 알아보는 연습이고 시험은 떠올리는 일이에요. AI한테 대신 읽어 달라고 하지 말고, 나한테 문제를 내게 하세요.</p></div><h2><b>01</b>여섯 가지 순서</h2><div class="card"><h3>① 자료는 한곳에 · 제미나이 노트북</h3><p>과목마다 노트북을 하나 만들고 강의 자료, 기출, 수업 녹음을 소스로 넣어요. 질문하면 넣은 자료 안에서 답하고 근거를 출처로 달아 줘요.</p><div class="copy" data-c>이 소스만 기준으로 (3주차) 핵심 개념 다섯 개를 뽑고, 개념마다 근거가 나온 자료 위치를 같이 알려 줘.<button type="button">복사</button></div></div><div class="card"><h3>② 개념은 같이 풀기 · 공부하기 모드 / 가이드 학습</h3><p>챗GPT는 입력창에 @study를 쳐서 공부하기 모드를 켜요. 제미나이는 입력창 아래 도구에서 가이드 학습을 골라요. 메뉴 이름과 위치는 앱 버전마다 조금 달라요.</p><div class="copy" data-c>나는 (대학교 1학년)이고 (경제원론) 시험이 (금요일)이야. (탄력성)을 답 말고 질문으로 한 단계씩 이해시켜 줘. 너무 쉬우면 함정 위주로 어렵게 내 줘.<button type="button">복사</button></div></div><div class="card"><h3>③ 시험 전엔 예상문제</h3><p>기출과 강의 자료를 올리고, 만들 것을 먼저 쓰고 범위를 뒤에 써요. 막히면 힌트, 그래도 모르면 옆 채팅에 물어봐요. 다 풀면 약한 단원은 더 많은 질문으로 계속 연습해요.</p><div class="copy" data-c>이 자료로 퀴즈 만들어 줘, (3장부터 5장까지), 기출 유형대로.<button type="button">복사</button></div></div><div class="card"><h3>④ 틀린 것만 반복 · 플래시카드</h3><p>같은 자료로 플래시카드를 만들고 모르는 카드에 X를 눌러요. 틀린 카드만 골라 하루 뒤, 사흘 뒤, 일주일 뒤에 다시 보세요.</p><div class="copy" data-c>이 자료로 (용어) 플래시카드 만들어 줘. 앞면은 용어, 뒷면은 한 줄 뜻.<button type="button">복사</button></div></div><div class="card"><h3>⑤ 이동 중엔 귀로 · 오디오 오버뷰</h3><p>제미나이 노트북에서 오디오 오버뷰를 켜면 두 진행자가 내 자료를 팟캐스트처럼 정리해 줘요. 듣고 나서 바로 퀴즈를 풀면 확인까지 끝나요.</p></div><div class="card"><h3>⑥ 계획은 매일 고치기</h3><p>시험 날짜, 과목별 범위, 하루에 쓸 시간을 적고 약한 과목에 시간을 더 달라고 해요. 매일 끝나면 틀린 개념을 말하고 내일 계획을 고쳐 달라고 하세요.</p><div class="copy" data-c>시험은 (12월 19일), 범위는 (경제 3~5장, 통계 1~4장), 하루 (3시간) 공부할 수 있어. 약한 (통계)에 시간을 더 줘서 날짜별 계획 짜 줘.<button type="button">복사</button></div></div><h2><b>02</b>꼭 지킬 것 세 가지</h2><div class="card"><ol class="steps"><li><strong>AI도 틀려요</strong><p>숫자, 공식, 정답은 교재로 한 번 더 확인하세요.</p></li><li><strong>과제는 규칙부터</strong><p>성적에 들어가는 과제는 학교와 교수님의 AI 사용 규칙을 먼저 확인하세요.</p></li><li><strong>시험장엔 기기 없이</strong><p>어떤 기기도 들고 가지 마세요. 스마트 안경도 마찬가지예요.</p></li></ol></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
