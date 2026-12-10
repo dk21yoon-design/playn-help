@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>틀린 카드만 반복 · AI 플래시카드 공부법 · AI 문방구</title>
+<meta name="description" content="제미나이 노트북으로 강의 자료와 기출을 플래시카드로 만들고 모르는 카드에 X를 눌러 틀린 카드만 1일, 3일, 7일 뒤 다시 보는 공부법과 첫 메시지 3개를 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 시험기간 6편</p><h1>컨닝 말고<br><em>틀린 카드만 반복</em></h1><p class="lead">영상 보고 찾아와 주셔서 고마워요. 플래시카드 만드는 첫 메시지와 틀린 카드만 다시 보는 순서를 모았어요. 괄호 안만 내 과목으로 바꿔 쓰세요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>순서</h2><div class="card"><ol class="steps"><li><strong>자료 넣기</strong><p>제미나이 노트북에 과목별 노트북을 만들고 강의 자료, 기출을 소스로 넣어요.</p></li><li><strong>플래시카드 만들기</strong><p>스튜디오에서 플래시카드를 고르거나 아래 첫 메시지로 요청해요.</p></li><li><strong>모르는 건 X</strong><p>카드를 넘기면서 아는 건 체크, 모르는 건 X를 눌러요.</p></li><li><strong>틀린 카드만 다시</strong><p>다 넘기면 틀린 카드만 골라 다시 풀어요.</p></li><li><strong>1·3·7일 뒤</strong><p>하루 뒤, 사흘 뒤, 일주일 뒤에 틀린 카드만 다시 봐요. 간격을 두고 떠올릴수록 오래 남아요.</p></li></ol></div><h2><b>02</b>바로 쓰는 첫 메시지</h2><div class="card"><h3>개념 카드</h3><p>용어와 뜻을 한 장씩 외울 때</p><div class="copy" data-c>이 소스에서 (3~5장) 핵심 용어로 플래시카드 만들어 줘. 앞면은 용어, 뒷면은 한 줄 뜻과 시험에 나온 예시 하나.<button type="button">복사</button></div></div><div class="card"><h3>기출형 카드</h3><p>서술형·계산 문제 대비</p><div class="copy" data-c>기출 문제 유형대로 플래시카드 만들어 줘. 앞면은 짧은 질문, 뒷면은 풀이 핵심 두 줄. (계산 문제는 공식 먼저)<button type="button">복사</button></div></div><div class="card"><h3>틀린 것만 다시</h3><p>X 누른 카드를 다시 정리할 때</p><div class="copy" data-c>내가 틀린 카드: (탄력성, 표준편차). 이 개념만 더 쉬운 카드 3장, 헷갈리게 내는 카드 3장으로 다시 만들어 줘.<button type="button">복사</button></div></div><h2><b>03</b>영상에 없는 요령</h2><div class="card"><ul><li>카드 앞면 질문은 한 줄로 짧게. 길면 읽기만 하게 돼요.</li><li>뒷면을 보기 전에 답을 소리 내서 먼저 말해 보세요.</li><li>시험 전날엔 새 카드보다 틀린 카드만 다시 보세요.</li><li>AI가 만든 카드의 숫자와 공식은 교재로 한 번 확인하세요.</li></ul></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
