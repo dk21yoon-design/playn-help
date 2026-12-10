@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>전세 계약 전 AI 위험 점수 · 내집스캔 · AI 문방구</title>
+<meta name="description" content="서울시 전세사기 위험분석 보고서(내집스캔)로 주소만 넣어 24개 항목 위험 점수를 받는 법과 등기부등본을 챗GPT로 정리하는 첫 메시지, 계약 전 체크리스트를 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 돈 지키는 AI 2편</p><h1>전세 계약 전<br><em>AI 위험 점수</em></h1><p class="lead">영상 보고 찾아와 주셔서 고마워요. 전세 계약 전에 AI로 위험을 점검하는 순서와 등기부등본 정리 첫 메시지, 계약 전 체크리스트를 모았어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>서울시 전세사기 위험분석 보고서</h2><div class="card"><ol class="steps"><li><strong>대상</strong><p>서울에서 임대차 계약을 앞둔 만 39세 이하 청년, 1인 최대 2회 무료.</p></li><li><strong>들어가기</strong><p>서울주거포털 또는 청년몽땅정보통의 전세사기 위험분석 보고서 배너 → 내집스캔 → 서울시 무료 쿠폰 적용 → 집 주소 입력.</p></li><li><strong>보는 것</strong><p>임대인 정보 12종, 주택 정보 12종, 모두 24개 항목으로 종합 위험도 점수. 집주인 신용·부채, 근저당, 다가구 선순위 보증금 규모까지.</p></li><li><strong>쓰는 요령</strong><p>무료가 2회라서 마지막 후보 두 집에 쓰세요.</p></li></ol></div><h2><b>02</b>서울이 아니거나 나이가 넘으면</h2><div class="card"><h3>등기부등본 정리 첫 메시지</h3><p>인터넷등기소에서 등기부등본을 떼고 PDF로 올려요</p><div class="copy" data-c>이 등기부등본에서 소유자, 소유권 취득일, 근저당(채권자·채권최고액), 압류·가압류·신탁 여부를 표로 정리해 줘. 보증금 (2억) 전세 계약 전에 확인할 위험 신호도 같이 적어 줘.<button type="button">복사</button></div></div><h2><b>03</b>계약 전 체크리스트</h2><div class="card"><ul><li>계약하는 사람이 등기부 소유자 본인인지 신분증으로 확인</li><li>근저당 채권최고액 + 내 보증금이 집값보다 많이 낮은지</li><li>압류·가압류·신탁 등기가 없는지</li><li>다가구라면 앞 순위 보증금 합계</li><li>계약 당일 등기부를 한 번 더 떼서 바뀐 게 없는지</li><li>전입신고와 확정일자는 잔금 날 바로</li></ul><p>AI 결과는 참고용이에요. 큰돈이 걸린 계약은 공인중개사와 전문가 확인을 같이 받으세요.</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
