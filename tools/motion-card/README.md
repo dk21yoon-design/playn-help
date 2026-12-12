@@ -12,6 +12,10 @@ python3 tools/motion-card/build.py <spec> /tmp/work --voice <mNN.wav 폴더> --m
 - 필요한 것: node `playwright`, `/usr/bin/google-chrome`, ffmpeg. 글꼴은 처음 실행할 때 npm에서 받는다
 - 0.5초 이상 멈춘 화면이 있으면 종료 코드 2로 끝난다. 그 장면의 `ss`(트레일러 시작 초)를 옮겨 다시 만든다
 - 출력 JSON `qa`(길이·LUFS·TP·video_kbps·builder_version)와 `src_share`(트레일러별 시간 비중), `warn`(한 원본 40% 초과·kbps 8000 미만·LUFS ±0.5 이탈)을 그대로 playn_reel_qa에 옮겨 적는다 (2026-12-06)
+- 렌더 전 멈춤 사전 검사(type intro, 2026-12-13): 트레일러 원본에서 장면 구간 [ss, ss+장면 길이]에 1초 이상 멈춘 곳이 있으면 출력 JSON `pre_freeze`와 `warn`에 적는다. 렌더를 끝까지 기다리지 않고 ss를 고칠 수 있다
+- spec `"auto_ss": true`: 사전 검사에 걸린 장면의 ss를 앞뒤 0.5초씩(최대 ±8초) 옮겨 멈춤 없고 같은 트레일러의 다른 장면과 안 겹치는 곳으로 자동 이동, `ss_moved`에 기록. 고른 순간이 바뀔 수 있으니 1fps 시트로 문구와 장면이 맞는지 본다
+- spec `"kb_full": true`: 게임 화면 천천히 확대를 5초 고정 대신 장면 길이만큼(목소리로 5초 넘는 장면 끝이 멈추는 것 방지)
+- 테스트(한강 편의점 트레일러, 멈춘 구간 2곳에 장면 배치): 옛 빌더·새 빌더 기본값 모두 멈춤 1건으로 실패(렌더 프레임 435장 중 434장 같음, PSNR 54.9dB) → auto_ss+kb_full 은 멈춤 0건
 - spec `"enc": "vbr"`: 릴스 최종 영상을 VBR 9.5M(minrate 8.5M)로 만든다. 기본 CRF 17은 등불 판 화면에서 5Mbps 안팎이라 q_hd(8000 이상)에 못 미친다(R244 테스트 5,013k → vbr 9,839k). 데일리 릴스는 넣는 것을 권장 (2026-12-06)
 
 ## spec

@@ -4,10 +4,15 @@
 결과: <작업폴더>/out/ 에 카드뉴스 장별 mp4, 릴스 mp4. 멈춘 화면(0.5초 이상)이 있으면 실패로 끝난다.
 2026-12-06 추가(기본값은 예전과 같음):
   spec "enc": "vbr" → 릴스 최종 영상을 VBR 9.5M(minrate 8.5M)로 인코딩(q_hd 기준, 손으로 하던 재인코딩 흡수). 없으면 예전처럼 CRF 17
-  출력 JSON "qa" → 길이·LUFS·TP·video_kbps 자동 측정, "src_share" → 트레일러(key)별 시간 비중, "warn" → 한 원본 40% 초과·kbps 8000 미만·LUFS ±0.5 벗어남"""
+  출력 JSON "qa" → 길이·LUFS·TP·video_kbps 자동 측정, "src_share" → 트레일러(key)별 시간 비중, "warn" → 한 원본 40% 초과·kbps 8000 미만·LUFS ±0.5 벗어남
+2026-12-13 추가(아침 사다리 주간 빌더 개선, 기본값은 예전과 같은 결과):
+  type intro 장면 멈춤 사전 검사 → 렌더 전에 트레일러 원본에서 freezedetect(n=0.003, d=1.0)로 각 장면 구간 [ss, ss+장면 길이]의 멈춤을 찾아
+  출력 JSON "pre_freeze" 와 warn 에 적는다(1차 빌드가 끝까지 렌더된 뒤에야 멈춤을 알던 것: R242·R244·R264·R265 재빌드 반복)
+  spec "kb_full": true → 게임 화면 천천히 확대(kb)를 5초 고정 대신 장면 길이만큼 늘린다(목소리 때문에 5초 넘는 장면 끝이 멈추는 것 방지)
+  spec "auto_ss": true → 멈춤이 걸린 장면의 ss 를 앞뒤 0.5초 단위(최대 ±8초)로 옮겨 멈춤 없고 다른 장면과 안 겹치는 곳으로 자동 이동, "ss_moved" 에 기록"""
 import json,os,sys,subprocess,shutil,urllib.request,glob,wave,re
 HERE=os.path.dirname(os.path.abspath(__file__))
-BUILDER_VERSION='motion-card 20261206'
+BUILDER_VERSION='motion-card 20261213'
 def run(c,**k): return subprocess.run(c,check=True,**k)
 def hl(t,d=None):
     out='';on=False
@@ -67,6 +72,34 @@ def share(used):
 def freeze(f):
     r=subprocess.run(['ffmpeg','-hide_banner','-i',f,'-vf','freezedetect=n=0.003:d=0.5','-an','-f','null','-'],capture_output=True,text=True).stderr
     return [l.split('freeze_start: ')[1] for l in r.splitlines() if 'freeze_start' in l]
+_FZ={}
+def src_freezes(src):
+    """트레일러 원본의 1초 이상 멈춤 구간 [(시작,끝)]. 화면의 천천히 확대(kb)가 1초 아래 멈춤은 대부분 가려서 d=1.0
+    (R265 최종 spec 검증: 0.5초 기준이면 통과한 장면 3곳이 걸려 오탐, 1.0초 기준은 1곳)"""
+    if src in _FZ: return _FZ[src]
+    r=subprocess.run(['ffmpeg','-hide_banner','-i',src,'-vf','freezedetect=n=0.003:d=1.0','-an','-f','null','-'],capture_output=True,text=True).stderr
+    st=[float(x) for x in re.findall(r'freeze_start: ([\d.]+)',r)];en=[float(x) for x in re.findall(r'freeze_end: ([\d.]+)',r)]
+    dur=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',src],capture_output=True,text=True).stdout.strip() or 0)
+    _FZ[src]=([(a,(en[i] if i<len(en) else dur)) for i,a in enumerate(st)],dur);return _FZ[src]
+def hits(fz,a,b): return [(round(x,2),round(y,2)) for x,y in fz if x<b and y>a]
+def precheck(W,spec,D):
+    """type intro: 렌더 전 장면별 원본 멈춤 검사. auto_ss 면 ss 를 옮긴다."""
+    sc=spec['scenes'];rep=[];moved=[]
+    def key(s): return (s.get('appid',spec['appid']),s.get('movie',spec.get('movie',0)))
+    for i,s in enumerate(sc):
+        src=trailer(W,*key(s));fz,dur=src_freezes(src);h=hits(fz,s['ss'],s['ss']+D[i])
+        if not h: continue
+        rep.append({'scene':i,'ss':s['ss'],'freeze':h})
+        if not spec.get('auto_ss'): continue
+        others=[(o['ss'],o['ss']+D[j]) for j,o in enumerate(sc) if j!=i and key(o)==key(s)]
+        for k in range(1,17):
+            ok=None
+            for c in (s['ss']+k*.5,s['ss']-k*.5):
+                c=round(c,2)
+                if c<0 or c+D[i]>dur-0.2 or hits(fz,c,c+D[i]) or any(c<b and c+D[i]>a for a,b in others): continue
+                ok=c;break
+            if ok is not None: moved.append({'scene':i,'from':s['ss'],'to':ok});s['ss']=ok;break
+    return rep,moved
 def wavlen(f):
     w=wave.open(f);return w.getnframes()/w.getframerate()
 def voice_durs(vdir,n,gap=.35,tail=.5):
@@ -95,7 +128,7 @@ def main():
     spec=json.load(open(sys.argv[1]));W=os.path.abspath(sys.argv[2]);os.makedirs(f'{W}/out',exist_ok=True)
     vdir=sys.argv[sys.argv.index('--voice')+1] if '--voice' in sys.argv else None
     music=sys.argv[sys.argv.index('--music')+1] if '--music' in sys.argv else None
-    fonts(W);O=f'{W}/out';src=spec.get('source','영상: 공식 Steam 트레일러');bad=[]
+    fonts(W);O=f'{W}/out';src=spec.get('source','영상: 공식 Steam 트레일러');bad=[];pre=[];moved=[]
     if spec['type']=='calendar':
         G=spec['games'];n=len(G)+2
         for g in G:
@@ -121,12 +154,14 @@ def main():
         page(W,'reel.html',''.join(R),'reel');render(W,'reel.html','freel',1080,1920)
     else:
         sc=spec['scenes'];n=len(sc)
-        for i,s in enumerate(sc): seg(W,f'i_{i}',trailer(W,s.get('appid',spec['appid']),s.get('movie',spec.get('movie',0))),s['ss'],9,V_BLEED,s.get('subcrop',spec.get('subcrop')))
         fs,D=voice_durs(vdir,n) if vdir else (None,spec.get('durs',[3.4]*n))
+        pre,moved=precheck(W,spec,D)
+        for i,s in enumerate(sc): seg(W,f'i_{i}',trailer(W,s.get('appid',spec['appid']),s.get('movie',spec.get('movie',0))),s['ss'],9,V_BLEED,s.get('subcrop',spec.get('subcrop')))
         N=[]
         for i,s in enumerate(sc):
             ca=' class="sq"' if spec.get('chip_anim')=='squash' else '';chips=''.join(f'<b{ca} style="animation-delay:{.6+j*.18:.2f}s">{c}</b>' for j,c in enumerate(s.get('chips',[])))
-            N.append(f'<section class="s" data-dur="{D[i]}"><div class="bleed"><img data-seg="i_{i}"></div><div class="kick">{spec["kick"]}</div>{stage(i+1,n)}<div class="panel"><h2>{hl(s["a"],.55)}<br>{hl(s["b"],.75)}</h2><div class="chips">{chips}</div><div class="ft">Play N · {src}</div></div></section>')
+            kb=f' style="--kb:{D[i]}s"' if spec.get('kb_full') else ''
+            N.append(f'<section class="s" data-dur="{D[i]}"{kb}><div class="bleed"><img data-seg="i_{i}"></div><div class="kick">{spec["kick"]}</div>{stage(i+1,n)}<div class="panel"><h2>{hl(s["a"],.55)}<br>{hl(s["b"],.75)}</h2><div class="chips">{chips}</div><div class="ft">Play N · {src}</div></div></section>')
         page(W,'reel.html',''.join(N),'intro');render(W,'reel.html','freel',1080,1920)
     used=[]
     if spec['type']=='calendar':
@@ -143,6 +178,8 @@ def main():
     warn=[f'한 원본 {int(v*100)}%: {k}' for k,v in ss.items() if v>0.40]
     if qa.get('video_kbps') and qa['video_kbps']<8000: warn.append(f"video_kbps {qa['video_kbps']} < 8000 (spec \"enc\":\"vbr\")")
     if 'lufs' in qa and abs(qa['lufs']+14)>0.5: warn.append(f"LUFS {qa['lufs']} (목표 -14±0.5)")
+    left=[p for p in pre if p['scene'] not in {m['scene'] for m in moved}]
+    if left: warn.append('원본 멈춤 구간에 걸친 장면: '+', '.join(f"{p['scene']+1}번(ss {p['ss']} · {p['freeze']})" for p in left)+(' → spec "auto_ss": true 로 자동 이동 가능' if not spec.get('auto_ss') else ' → 옮길 자리 없음'))
     # 커버: 첫 장면 2.4초. 프로필 그리드는 3:4라 위아래 240px씩 잘린다 → 핵심 글자는 y 300~1620 안
     run(['ffmpeg','-y','-loglevel','error','-ss','2.4','-i',f'{O}/reel.mp4','-frames:v','1','-q:v','2',f'{O}/cover.jpg'])
     # 2026-12-05 사장님 확정: 커버는 LOADOUT 틀(tools/thumb/playn_cover.py). spec["cover"]가 있으면 그걸로 덮어쓴다
@@ -151,6 +188,6 @@ def main():
         json.dump(cv,open(cj,'w'),ensure_ascii=False)
         run(['python3',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','thumb','playn_cover.py'),cj,f'{O}/cover.jpg'])
     reg='skip' if bad else reg_save(spec.get('reel_id'),used)
-    print(json.dumps({'out':O,'durs':D,'voice':bool(vdir),'freeze':bad,'clips':reg,'used':used,'qa':qa,'src_share':ss,'warn':warn},ensure_ascii=False))
+    print(json.dumps({'out':O,'durs':D,'voice':bool(vdir),'freeze':bad,'clips':reg,'used':used,'qa':qa,'src_share':ss,'warn':warn,'pre_freeze':pre,'ss_moved':moved},ensure_ascii=False))
     if bad: sys.exit(2)
 main()
