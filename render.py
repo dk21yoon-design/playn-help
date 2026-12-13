@@ -9,7 +9,7 @@ SRC = os.path.join(EP, 'src')
 os.makedirs(WK, exist_ok=True)
 W, H, FPS = 1080, 1920, 30
 GREEN = (57, 255, 20)
-TEMPO = 1.06
+TEMPO = 1.08
 GAP = 0.14
 HOLD = 1.15
 FADE = 0.45
@@ -306,16 +306,24 @@ for f in range(NF):
     elif sp[0] == 'i':
         bg, big, cw, ch = image_shot(sp[1])
         fr = bg.copy()
-        z = 1.0 + 0.07 * lt
+        z = 1.0 + 0.16 * lt
         cwz, chz = round(cw * z), round(ch * z)
         card = big.resize((cwz, chz), Image.BICUBIC)
         cy = 950 - chz // 2
-        fr.paste(card, (W // 2 - cwz // 2, cy), round_mask(cwz, chz, 28))
+        dx = round((-1 if si % 2 else 1) * 40 * (lt - 0.5))
+        fr.paste(card, (W // 2 - cwz // 2 + dx, cy), round_mask(cwz, chz, 28))
     else:
-        z = 1.0 + 0.035 * lt
+        z = 1.0 + 0.07 * lt
         g = GRID_BASE.resize((round(W * z), round(H * z)), Image.BICUBIC)
         fr = g.crop(((g.width - W) // 2, (g.height - H) // 2, (g.width - W) // 2 + W, (g.height - H) // 2 + H))
 
+    # 바탕 전체 천천히 밀기 (멈춘 화면 방지)
+    if sp[0] in 'vi':
+        zf = 1.0 + 0.07 * lt
+        gw, gh = round(W * zf), round(H * zf)
+        g = fr.resize((gw, gh), Image.BILINEAR)
+        ox = (gw - W) // 2 + round((1 if si % 2 else -1) * (gw - W) * 0.3 * (lt - 0.5))
+        fr = g.crop((ox, (gh - H) // 2, ox + W, (gh - H) // 2 + H))
     # 겹침
     if li == 0:
         a = ease((t - 0.0) / 0.25)
@@ -407,10 +415,10 @@ fc = ('[2:a]aresample=48000,volume=0.20[m];[0:a]asplit=2[v1][v2];'
 mix = os.path.join(WK, 'mix.wav')
 run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(WK, 'vo.wav'), '-i', os.path.join(WK, 'sfx.wav'),
      '-stream_loop', '-1', '-i', MUSIC, '-filter_complex', fc, '-map', '[mix]', '-t', f'{TOTAL:.3f}', '-ac', '2', mix])
-r = subprocess.run(['ffmpeg', '-hide_banner', '-i', mix, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'],
+r = subprocess.run(['ffmpeg', '-hide_banner', '-i', mix, '-af', 'loudnorm=I=-14:TP=-2.0:LRA=11:print_format=json', '-f', 'null', '-'],
                    capture_output=True, text=True)
 js = json.loads(r.stderr[r.stderr.rfind('{'):r.stderr.rfind('}') + 1])
-ln = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}"
+ln = (f"loudnorm=I=-14:TP=-2.0:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}"
       f":measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,afade=t=out:st={TOTAL - FADE:.3f}:d={FADE}")
 run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(WK, 'v.mp4'), '-i', mix, '-af', ln, '-ar', '48000',
      '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', OUT])
