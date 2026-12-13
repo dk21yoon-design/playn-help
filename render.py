@@ -42,13 +42,13 @@ def cut_tail(a, sr=48000):
     e = np.sqrt(np.convolve(a ** 2, np.ones(win) / win, mode='same'))
     thr = 10 ** (-38 / 20)
     quiet = e < thr
-    i = int(0.9 * sr)
+    i = int(1.8 * sr)
     best = None
     while i < len(a):
         if quiet[i]:
             j = i
             while j < len(a) and quiet[j]: j += 1
-            if (j - i) / sr >= 0.16:
+            if (j - i) / sr >= 0.10:
                 best = i; break
             i = j
         i += 1
