@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>정시 원서 실수 AI로 점검 · AI 문방구</title>
+<meta name="description" content="정시 원서접수 전 모집요강 PDF 세 개를 챗GPT·제미나이에 올려 마감 시각·반영 비율·제출 서류를 한 장으로 비교하는 문장과 마감 전 점검표를 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 정시 2편</p><h1>원서 실수<br><em>AI로 점검</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 원서 쓰기 전에 지원 대학 세 곳을 한 장으로 비교하고 실수를 막는 문장과 점검표를 모았어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>순서</h2><div class="card"><ol class="steps"><li><strong>모집요강 받기</strong><p>지원할 가 · 나 · 다군 대학 모집요강 PDF를 대학 입학처에서 내려받아요.</p></li><li><strong>AI에 올리기</strong><p>세 파일을 같이 올리고 아래 문장을 붙여 넣어요.</p></li><li><strong>원문 대조</strong><p>마감 시각 · 반영 비율 · 서류는 꼭 모집요강 원문과 맞춰 봐요.</p></li><li><strong>하루 일찍</strong><p>원서접수는 1월 4일~7일 중 대학별 3일 이상이에요. 마감 날은 몰려요.</p></li></ol></div><h2><b>02</b>보내는 문장</h2><div class="card"><h3>1. 한 장 비교표</h3><p>모집요강 3개 올린 뒤</p><div class="copy" data-c>올린 세 대학 모집요강에서 내가 지원할 (학과)만 보고 표로 비교해 줘. 군, 모집인원, 원서 마감 날짜와 시각, 수능 반영 영역과 비율, 영어 · 한국사 반영 방식, 제출 서류와 마감, 면접 · 실기 여부. 모집요강에 없는 내용은 비워 두고 쪽 번호를 같이 적어 줘.<button type="button">복사</button></div></div><div class="card"><h3>2. 실수 점검</h3><p>다 쓴 뒤</p><div class="copy" data-c>위 표 기준으로 원서 내기 전에 확인할 것을 체크리스트로 만들어 줘. 대학마다 다른 것 위주로.<button type="button">복사</button></div></div><h2><b>03</b>마감 전 점검표</h2><div class="card"><ul><li>군별로 한 곳씩, 같은 군 두 곳 지원하지 않았나</li><li>원서 마감 날짜와 시각(대학마다 다름)</li><li>결제까지 끝나야 접수 완료</li><li>제출 서류가 있다면 마감일과 제출 방법</li><li>수험번호 · 접수증 저장</li></ul></div><div class="card"><p>AI가 만든 표는 참고용이에요. 최종 확인은 대학 모집요강 원문으로 하세요.</p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>

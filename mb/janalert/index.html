@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>1월 돈 챙길 날 AI 알림 · AI 문방구</title>
+<meta name="description" content="정시 원서접수, 연말정산 간소화 오픈, 자동차세 연납까지 1월에 챙길 날을 AI로 캘린더에 넣고 하루 전 알림을 거는 문장을 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 1월 일정</p><h1>돈 챙길 날<br><em>AI 알림</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 1월에 챙길 날을 캘린더에 한 번에 넣고 하루 전 알림까지 거는 문장을 모았어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>1월에 챙길 날</h2><div class="card"><ul><li><strong>정시 원서접수</strong> 1월 4일(월)~7일(목) 중 대학별 3일 이상. 마감 시각은 대학마다 달라요.</li><li><strong>연말정산 간소화 서비스</strong> 1월 15일 오픈 예정(국세청 홈택스).</li><li><strong>자동차세 연납</strong> 1월 중순~말. 할인율과 기간은 위택스·구청 공지로 확인하세요.</li></ul></div><h2><b>02</b>보내는 문장</h2><div class="card"><h3>1. 캘린더에 넣기</h3><p>제미나이 + 구글 캘린더</p><div class="copy" data-c>1월에 챙길 일정을 내 구글 캘린더에 넣어 줘. 정시 원서접수 1월 4~7일, 연말정산 간소화 서비스 1월 15일, 자동차세 연납 (1월 16~31일). 일정마다 하루 전 오전 9시 알림을 걸어 줘.<button type="button">복사</button></div></div><div class="card"><h3>2. 우리 집만 고르기</h3><p>해당 없는 건 빼기</p><div class="copy" data-c>우리 집은 (직장인 2명, 고3 아이 1명, 차 1대)야. 위 일정 중 우리 집에 해당하는 것만 골라서 누가 뭘 해야 하는지 표로 정리해 줘.<button type="button">복사</button></div></div><div class="card"><h3>3. 챗GPT로 할 때</h3><p>캘린더 파일로 받기</p><div class="copy" data-c>위 일정을 하루 전 알림이 들어간 캘린더 파일(.ics)로 만들어 줘. 휴대폰 캘린더에 바로 넣을 수 있게.<button type="button">복사</button></div></div><h2><b>03</b>주의</h2><div class="card"><ul><li>날짜는 해마다 조금씩 달라요. 홈택스·위택스·대학 모집요강 공지로 꼭 다시 확인하세요.</li><li>AI가 캘린더에 넣은 뒤엔 날짜와 알림이 맞게 들어갔는지 한 번 열어 보세요.</li></ul></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
