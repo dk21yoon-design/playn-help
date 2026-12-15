@@ -2,7 +2,7 @@
  "type": "intro",
  "appid": 3196640,
  "movie": 0,
- "name": "SUPERIOT 배드 히어로즈",
+ "name": "히어로 회사 좀비 소탕 게임",
  "reel_id": "R275",
  "kick": "친구랑 · 출시 예정",
  "chip_anim": "squash",
@@ -55,7 +55,7 @@
  "cover": {
   "style": "loadout",
   "img": "/tmp/ai_sr.png",
-  "title": "SUPER ^RIOT^",
+  "title": "HERO ^COMPANY^",
   "sub": "히어로 회사 좀비 소탕 · 1~4인",
   "bubble": "내가\n히어로다!!",
   "bubble_pos": "right:37px",
