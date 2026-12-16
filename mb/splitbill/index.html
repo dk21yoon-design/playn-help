@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>송년회 모임 정산 AI로 1분 · AI 문방구</title>
+<meta name="description" content="영수증 사진 한 장으로 술 안 마신 사람, 늦게 온 사람, 2차까지 나눠 사람별 보낼 금액을 정리하는 챗GPT·제미나이 문장을 모았어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 송년회</p><h1>모임 정산<br><em>AI로 1분</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 영수증 사진 한 장으로 모임 정산을 끝내는 문장을 모았어요. 괄호만 바꿔 쓰세요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>순서</h2><div class="card"><ol class="steps"><li><strong>영수증 찍기</strong><p>카드번호·승인번호는 가리고 메뉴와 금액만 보이게.</p></li><li><strong>누가 뭘 먹었나</strong><p>술 안 마신 사람, 늦게 온 사람, 2차 간 사람을 적어요.</p></li><li><strong>정산표 받기</strong><p>사람별 보낼 금액까지.</p></li><li><strong>단톡방에 붙이기</strong><p>계좌는 직접 적어 넣으세요.</p></li></ol></div><h2><b>02</b>보내는 문장</h2><div class="card"><h3>1. 정산 부탁</h3><p>영수증 올린 뒤</p><div class="copy" data-c>이 영수증으로 모임 정산해 줘. 참석자는 (민수, 지연, 하늘, 도윤, 서아, 준호) 6명이야. 음식은 다 같이 나누고, 술(소주·맥주)은 (서아, 준호)를 빼고 나눠 줘. (도윤)은 9시에 와서 음식은 절반만 내게 해 줘. 사람별 보낼 금액을 100원 단위로 올려서 표로 만들어 줘.<button type="button">복사</button></div></div><div class="card"><h3>2. 2차까지</h3><p>차수가 여러 번일 때</p><div class="copy" data-c>1차 영수증과 2차 영수증을 같이 올릴게. 2차는 (민수, 지연, 하늘)만 갔어. 1차·2차를 합친 사람별 최종 금액을 표로 보여 주고, 계산한 과정도 한 줄씩 적어 줘.<button type="button">복사</button></div></div><div class="card"><h3>3. 단톡방용</h3><p>마지막</p><div class="copy" data-c>위 결과를 단톡방에 바로 붙여 넣을 수 있게 짧게 정리해 줘. 맨 위에 "송금 부탁해요 🙏", 사람별 금액, 맨 아래 계좌 자리는 (은행 계좌)로 비워 둬.<button type="button">복사</button></div></div><h2><b>03</b>주의</h2><div class="card"><ul><li>AI가 영수증 숫자를 잘못 읽을 수 있어요. 합계가 영수증 총액과 맞는지 꼭 확인하세요.</li><li>카드번호·승인번호는 가리고 올리세요.</li></ul></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>

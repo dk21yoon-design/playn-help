@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>난방비 고지서 AI로 분석 · AI 문방구</title>
+<meta name="description" content="관리비 고지서 사진을 챗GPT·제미나이에 올려 지난달과 항목별로 비교하고, 평수·난방 방식에 맞는 절약법만 고르는 문장을 정리했어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 관리비</p><h1>난방비 고지서<br><em>AI로 분석</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 관리비 고지서 사진으로 난방비가 왜 늘었는지 보고 우리 집에 맞는 절약법만 고르는 문장을 모았어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>순서</h2><div class="card"><ol class="steps"><li><strong>고지서 두 장</strong><p>이번 달과 지난달(또는 작년 같은 달) 고지서를 준비해요. 아파트 앱이나 관리사무소에서 볼 수 있어요.</p></li><li><strong>가리기</strong><p>동·호수, 이름, 납부 계좌는 가려요.</p></li><li><strong>항목별 비교</strong><p>난방·급탕·전기·공용 중 어디서 늘었는지 봐요.</p></li><li><strong>우리 집 절약법</strong><p>평수·난방 방식·생활 패턴을 알려 주고 바로 할 수 있는 것만.</p></li></ol></div><h2><b>02</b>보내는 문장</h2><div class="card"><h3>1. 고지서 비교</h3><p>두 장 올린 뒤</p><div class="copy" data-c>이번 달과 지난달 관리비 고지서야. 항목별 금액과 늘어난 금액·비율을 표로 정리하고, 많이 늘어난 순서대로 이유가 될 만한 것을 알려 줘. 사용량(㎥·kWh)이 적혀 있으면 사용량도 비교해 줘.<button type="button">복사</button></div></div><div class="card"><h3>2. 우리 집 절약법</h3><p>상황 알려 주기</p><div class="copy" data-c>우리 집은 (24평 아파트, 개별난방 가스보일러)이고 (맞벌이라 낮엔 비어 있어). 비용이 거의 안 드는 것부터 바로 해 볼 수 있는 난방비 절약법 5개만 골라 줘. 효과가 큰 순서로, 하면 안 되는 것도 같이.<button type="button">복사</button></div></div><div class="card"><h3>3. 다음 달 점검</h3><p>한 달 뒤</p><div class="copy" data-c>다음 달 고지서가 나오면 이번 달과 비교해서 절약법이 효과가 있었는지 확인해 줘.<button type="button">복사</button></div></div><h2><b>03</b>알아 둘 것</h2><div class="card"><ul><li>중앙난방·지역난방은 세대에서 조절할 수 있는 범위가 다르니 난방 방식을 꼭 알려 주세요.</li><li>AI 설명은 참고용이에요. 요금이 이상하게 많이 나왔다면 관리사무소에 검침값을 확인하세요.</li></ul></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
