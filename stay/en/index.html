@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16133F">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<link rel="stylesheet" href="/assets/base.css">
+<title>Play N Stay Guest Guide | Seocho, Seoul</title>
+<meta name="description" content="Play N Stay guest guide: getting here, how to use the PCs, washer-dryer, rolling pan and food waste dryer, check-out checklist and troubleshooting on one page.">
+<style>
+
+.gw{max-width:620px;margin:0 auto;padding-bottom:56px;font-size:16px}
+.gw h1{font-size:30px;margin-top:20px}
+.addr{margin-top:6px;color:var(--mute);line-height:1.55}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px}
+.tabs a{min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:var(--panel);color:var(--mute);text-decoration:none;font:700 14.5px Pretendard,sans-serif;text-align:center;padding:0 6px}
+.tabs a[aria-current=page]{background:var(--ink);color:var(--night)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.fact{background:var(--panel);border-radius:14px;padding:12px 14px}
+.fact b{display:block;font:400 22px "Black Han Sans",Pretendard,sans-serif;color:var(--ink);margin-top:2px}
+.fact small{color:var(--mute);font-size:13px;font-weight:600}
+.fact.wide{grid-column:1/-1}
+.fact.wide b{font:700 15px/1.6 Pretendard,sans-serif}
+.must{margin-top:18px;border-radius:18px;padding:18px;background:linear-gradient(160deg,#2A2560,#211D57);border:1.5px solid rgba(255,181,71,.5)}
+.must h2{font-size:21px;color:var(--lamp)}
+.must ol{list-style:none;margin:12px 0 0;padding:0;counter-reset:m}
+.must li{counter-increment:m;position:relative;padding:0 0 14px 40px;line-height:1.55}
+.must li:last-child{padding-bottom:0}
+.must li::before{content:counter(m);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--lamp);color:#1a1300;font:800 15px/28px Pretendard,sans-serif;text-align:center}
+.must li b{display:block;font-size:16.5px}
+.must li span{color:var(--mute);font-size:15px}
+.must .btn{margin-top:8px}
+.steps{position:sticky;top:58px;z-index:5;background:var(--night);display:flex;gap:6px;overflow-x:auto;margin:22px -16px 0;padding:8px 16px;border-bottom:1px solid var(--line)}
+.steps a{flex:none;min-height:40px;display:inline-flex;align-items:center;gap:6px;padding:0 14px;border-radius:999px;background:var(--panel);color:var(--mute);text-decoration:none;font:700 14px Pretendard,sans-serif}
+.steps a i{font-style:normal;color:var(--lamp);font-family:"Black Han Sans",sans-serif}
+.sec{margin-top:30px;scroll-margin-top:120px}
+.sec>h2{display:flex;align-items:baseline;gap:10px;font-size:25px}
+.sec>h2 i{font-style:normal;color:var(--brand)}
+.sec>p.lead{margin-top:6px;color:var(--mute);line-height:1.6}
+.rows{margin-top:12px;border-radius:16px;background:var(--panel);overflow:hidden}
+.row{display:flex;gap:12px;padding:14px 16px;border-top:1px solid var(--line);line-height:1.6}
+.row:first-child{border-top:0}
+.row svg{flex:none;width:22px;height:22px;margin-top:2px;stroke:var(--lamp);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.row b{display:block}
+.row span{color:var(--mute);font-size:15px}
+details.sp{margin-top:10px;border-radius:16px;background:var(--panel);overflow:hidden}
+details.sp>summary{list-style:none;cursor:pointer;min-height:56px;display:flex;align-items:center;gap:12px;padding:12px 16px;font:800 17px Pretendard,sans-serif}
+details.sp>summary::-webkit-details-marker{display:none}
+details.sp>summary svg{width:24px;height:24px;stroke:var(--lamp);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+details.sp>summary em{margin-left:auto;font-style:normal;color:var(--dim);font-size:13px;font-weight:600}
+details.sp>summary::after{content:"";width:10px;height:10px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);margin:-4px 4px 0 6px;transition:transform .2s}
+details.sp[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
+.sp .in{padding:0 16px 16px}
+.sp ul{margin:0;padding:0;list-style:none}
+.sp ul li{position:relative;padding:9px 0 9px 18px;border-top:1px solid var(--line);line-height:1.6}
+.sp ul li:first-child{border-top:0}
+.sp ul li::before{content:"";position:absolute;left:2px;top:19px;width:6px;height:6px;border-radius:50%;background:var(--brand)}
+.sp ul li.no::before{background:#FF5A5F;width:8px;height:2px;border-radius:0;top:21px}
+.sp h3{font:800 15px Pretendard,sans-serif;color:var(--lamp);margin:14px 0 4px}
+.sp ol.how{margin:6px 0 0;padding:0;list-style:none;counter-reset:h}
+.sp ol.how li{counter-increment:h;position:relative;padding:8px 0 8px 32px;line-height:1.55}
+.sp ol.how li::before{content:counter(h);position:absolute;left:0;top:8px;width:22px;height:22px;border-radius:6px;background:var(--panel2,#241F63);border:1px solid var(--line);color:var(--ink);font:800 13px/22px Pretendard,sans-serif;text-align:center}
+.sp img{width:100%;height:auto;border-radius:12px;margin-top:10px;display:block;background:var(--night)}
+.ph{margin-top:8px}
+.ph summary{cursor:pointer;color:var(--lamp);font-weight:700;font-size:14.5px;min-height:40px;display:flex;align-items:center}
+.ck{margin-top:12px;border-radius:16px;background:var(--panel);padding:6px 0}
+.ck label{display:flex;gap:12px;align-items:flex-start;padding:12px 16px;line-height:1.55;cursor:pointer;min-height:44px}
+.ck input{flex:none;width:22px;height:22px;margin-top:1px;accent-color:var(--lamp)}
+.ck input:checked+span{color:var(--dim);text-decoration:line-through}
+.prog{margin-top:10px;color:var(--mute);font-size:14px;font-weight:600}
+table.t{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px;background:var(--panel);border-radius:16px;overflow:hidden}
+table.t th,table.t td{padding:11px 12px;text-align:left;vertical-align:top;line-height:1.5;border-top:1px solid var(--line)}
+table.t tr:first-child th,table.t tr:first-child td{border-top:0}
+table.t thead th{color:var(--mute);font-size:13px;font-weight:700;background:rgba(255,255,255,.03)}
+table.t td.n{white-space:nowrap;font-weight:800;text-align:right}
+table.t td.bad{color:#FF8A8E;font-weight:700}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+.flow div{background:var(--panel);border-radius:12px;padding:10px 8px;text-align:center;font-size:13.5px;line-height:1.4;font-weight:600;color:var(--mute)}
+.flow div b{display:block;color:var(--lamp);font:400 18px "Black Han Sans",sans-serif;margin-bottom:2px}
+.note{margin-top:10px;border-radius:14px;padding:13px 15px;line-height:1.6;background:var(--panel);font-size:15px}
+.note.r{background:rgba(255,90,95,.14)}.note.b{background:rgba(143,163,255,.14)}.note.p{background:rgba(255,46,110,.12)}.note.y{background:rgba(255,181,71,.14)}
+.note a{color:var(--lamp);font-weight:700}
+.perk{display:grid;gap:8px;margin-top:12px}
+.perk div{background:var(--panel);border-radius:14px;padding:14px 16px;line-height:1.55}
+.perk b{color:var(--ink)}
+.perk span{display:block;color:var(--mute);font-size:14.5px;margin-top:2px}
+.sig{margin-top:30px;color:var(--mute);font-size:14.5px;line-height:1.75;border-top:1px solid var(--line);padding-top:16px}
+.btn:focus-visible,.tabs a:focus-visible,.steps a:focus-visible,summary:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){details.sp>summary::after{transition:none}}
+
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+@media(min-width:700px){.vg{grid-template-columns:repeat(3,1fr)}}
+.vc{background:var(--panel);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.vc img{width:100%;height:auto;display:block;aspect-ratio:900/678}
+.vc b{font-size:15.5px;line-height:1.35;padding:10px 12px 0}
+.vc span{font-size:13.5px;color:var(--mute);line-height:1.45;padding:4px 12px 12px}
+.vc.warn{outline:1.5px solid rgba(255,90,95,.55)}
+.dv{background:var(--panel);border-radius:18px;padding:14px;margin-top:12px}
+.dvh{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:10px}
+.dvh h3{font-size:19px}.dvh small{color:var(--dim);font-size:12.5px;font-weight:600;text-align:right}
+.dv>img{width:100%;height:auto;border-radius:12px;display:block}
+.dv ol.how{list-style:none;margin:10px 0 0;padding:0;counter-reset:h}
+.dv ol.how li{counter-increment:h;position:relative;padding:7px 0 7px 32px;line-height:1.5;font-size:15.5px}
+.dv ol.how li::before{content:counter(h);position:absolute;left:0;top:7px;width:22px;height:22px;border-radius:50%;background:var(--lamp);color:#1a1300;font:800 13px/22px Pretendard,sans-serif;text-align:center}
+.dv .bad{margin-top:8px;border-radius:12px;background:rgba(255,90,95,.14);padding:10px 12px;font-size:14.5px;line-height:1.55}
+details.mr{margin-top:8px}details.mr>summary{cursor:pointer;color:var(--lamp);font-weight:700;font-size:14.5px;min-height:40px;display:flex;align-items:center}
+details.mr ul{list-style:none;margin:0;padding:0}details.mr li{padding:6px 0 6px 16px;position:relative;font-size:14.5px;line-height:1.55;color:var(--mute)}
+details.mr li::before{content:"";position:absolute;left:2px;top:15px;width:6px;height:6px;border-radius:50%;background:var(--brand)}
+details.mr li.no::before{background:#FF5A5F;width:8px;height:2px;border-radius:0;top:17px}
+.mini{display:grid;gap:8px;margin-top:12px}.mini>div{background:var(--panel);border-radius:14px;padding:12px 14px;display:flex;gap:12px;align-items:flex-start;line-height:1.5}
+.mini svg{flex:none;width:22px;height:22px;stroke:var(--lamp);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+.mini b{display:block}.mini span{color:var(--mute);font-size:14.5px}
+
+.shots{display:flex;gap:10px;margin-top:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.shots::-webkit-scrollbar{display:none}.ph img{width:100%;height:auto;border-radius:12px;margin-top:10px;display:block;background:var(--panel)}.shots img{flex:none;height:clamp(170px,46vw,300px);width:auto;border-radius:14px;scroll-snap-align:start;background:var(--panel)}</style>
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+<symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16h14M6 16l1.5-5h9L18 16M6 16v2.5M18 16v2.5"/><circle cx="8" cy="16" r="1"/><circle cx="16" cy="16" r="1"/></symbol>
+<symbol id="i-bike" viewBox="0 0 24 24"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17l4-8h5l3 8M10 9H8"/></symbol>
+<symbol id="i-game" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="11" rx="4"/><path d="M8 11v3M6.5 12.5h3M15 12h.01M17 14h.01"/></symbol>
+<symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+<symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 21a6 6 0 0 0 6-6c0-4-3-6-4-9-1 3-3 3-3 6-1-1-2-2-2-4-2 2-3 4-3 7a6 6 0 0 0 6 6z"/></symbol>
+<symbol id="i-sofa" viewBox="0 0 24 24"><path d="M4 11V9a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v2"/><path d="M3 12a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v5H3z"/><path d="M5 17v2M19 17v2"/></symbol>
+<symbol id="i-wc" viewBox="0 0 24 24"><path d="M6 4h12v5H6zM8 9v3a4 4 0 0 0 8 0V9M12 16v4M9 20h6"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/></symbol>
+<symbol id="i-wash" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="13" r="4.5"/><path d="M7.5 6.5h.01M10.5 6.5h.01"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+<symbol id="i-shoe" viewBox="0 0 24 24"><path d="M3 16h18v3H3zM3 16l1-7 5 1 3 3 7 1a2 2 0 0 1 2 2"/></symbol>
+<symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5h.01"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></symbol>
+</defs></svg>
+<header class="top"><div class="wrap"><a class="logo" href="/"><img src="/assets/brand/logo/playn_logo.svg" alt="Play N" style="height:1.15em;width:auto;display:block"></a></div></header>
+<main class="wrap"><div class="gw">
+ <p style="margin-top:14px;font-size:14px"><a href="/stay/" id="ko" style="color:var(--lamp);font-weight:700">한국어</a></p>
+ <h1 class="disp">Play N Stay Guest Guide</h1>
+ <p class="addr">Room 409, Hyundai Officetel, 33 Banpo-daero 12-gil, Seocho-gu, Seoul<br>(서울 서초구 반포대로12길 33 현대오피스텔 409호)<br>5 min walk from Nambu Bus Terminal and Seoul Nat'l Univ. of Education stations</p>
+ <div class="shots" role="group" aria-label="Photos of Play N Stay"><img src="/assets/stay/room-desk.webp" alt="The room with the PC desk and fridge" width="1200" height="800" decoding="async"><img src="/assets/stay/room-wide.webp" alt="Wide view of the room" width="1200" height="800" loading=lazy decoding="async"><img src="/assets/stay/desk-bed.webp" alt="PC desk and bed" width="1200" height="800" loading=lazy decoding="async"><img src="/assets/stay/pc-monitors.webp" alt="PC desk with dual monitors" width="1200" height="800" loading=lazy decoding="async"><img src="/assets/stay/fridge-corner.webp" alt="Corner with the fridge and air purifier" width="1200" height="800" loading=lazy decoding="async"></div>
+ <div class="facts">
+  <div class="fact"><small>Check-in</small><b>2:00 PM</b></div>
+  <div class="fact"><small>Check-out</small><b>10:00 AM</b></div>
+  <div class="fact wide"><small>Questions</small><b>33m2 app chat</b></div>
+ </div>
+
+ <section class="must" id="secret" aria-labelledby="sh" hidden>
+  <h2 class="disp" id="sh">Entry info</h2>
+  <div class="mini">
+   <div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-alert"/></svg><div><b>Door lock</b><span id="s_door"></span></div></div>
+   <div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-game"/></svg><div><b>PC password</b><span id="s_pc"></span></div></div>
+   <div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wifi"/></svg><div><b>Wi-Fi</b><span id="s_wifi"></span></div></div>
+  </div>
+ </section>
+
+ <nav class="steps" aria-label="Guide sections"><a href="#s1"><i>1</i>House rules</a><a href="#s2"><i>2</i>Appliances</a><a href="#s3"><i>3</i>Check-out</a><a href="#s4"><i>4</i>Help</a></nav>
+
+ <section class="sec" id="s1"><h2 class="disp"><i>1</i>House rules</h2>
+  <div class="vg">
+   <div class="vc"><img src="/assets/stay/g/door-lock.webp" alt="Entering the door code, then pressing # or *" width="900" height="678" loading=lazy decoding="async"><b>Door lock</b><span><span class=sd>Enter the code, then press # or *</span></span></div>
+   <div class="vc"><img src="/assets/stay/g/shoes-in.webp" alt="Putting shoes in the shoe cabinet and changing into slippers" width="900" height="678" loading=lazy decoding="async"><b>Shoes off at the entrance</b><span>Leave shoes in the cabinet by the door and wear the indoor slippers. No shoes inside</span></div>
+   <div class="vc warn"><img src="/assets/stay/g/slippers-stay.webp" alt="Sign: do not wear the slippers outside" width="900" height="678" loading=lazy decoding="async"><b>Slippers stay inside</b><span>Please don't wear them outdoors</span></div>
+   <div class="vc warn"><img src="/assets/stay/g/shower-buttons.webp" alt="Shower head buttons: use the second one; the third is a cleaning spray" width="900" height="678" loading=lazy decoding="async"><b>Shower: use the 2nd button</b><span>The 3rd button is for cleaning and sprays water upward</span></div>
+   <div class="vc"><img src="/assets/stay/g/shower-curtain.webp" alt="Closing the shower curtain before showering" width="900" height="678" loading=lazy decoding="async"><b>Always close the shower curtain</b><span>Otherwise water leaks out of the bathroom</span></div>
+   <div class="vc warn"><img src="/assets/stay/g/rollpan-wash.webp" alt="Removing the rolling pan motor and washing only the pan and lid" width="900" height="678" loading=lazy decoding="async"><b>Please wash your dishes</b><span>The rolling pan motor breaks if it gets wet</span></div>
+   <div class="vc"><img src="/assets/stay/g/recycle.webp" alt="Sorting cans, PET bottles, glass, paper and general waste" width="900" height="678" loading=lazy decoding="async"><b>Sort your recycling</b><span>Take smelly trash to the recycling area on the 1st floor now and then</span></div>
+   <div class="vc warn"><img src="/assets/stay/g/no-take.webp" alt="Sign: do not pack the towels or slippers" width="900" height="678" loading=lazy decoding="async"><b>Leave towels and supplies</b><span>We count them after every stay</span></div>
+  </div>
+  <div class="mini">
+   <div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wc"/></svg><div><b>Bathroom light = bidet, water heater and fan</b><span>One switch turns on all three. Switch the bathroom light on <b>10 minutes before</b> you shower for hot water. If you leave it on, you may hear the fan</span></div></div>
+   <div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-alert"/></svg><div><b>Quiet hours from 10 PM</b><span>Please keep noise down late at night</span></div></div>
+   <div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-box"/></svg><div><b>Building noise</b><span>Other units may have move-ins or repair work during your stay. Thanks for understanding</span></div></div>
+   <div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-alert"/></svg><div><b>No smoking indoors</b><span>Cigarettes and e-cigarettes included</span></div></div>
+   <div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wifi"/></svg><div><b>Wi-Fi</b><span>Scan the QR code in the room, or use the name and password on the back of the router</span></div></div>
+   <div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-car"/></svg><div><b>No parking</b><span>Take the elevator to the 4th floor, room 409. A convenience store is 1 minute away</span></div></div>
+  </div>
+ </section>
+
+ <section class="sec" id="s2"><h2 class="disp"><i>2</i>Appliances</h2>
+  <article class="dv"><div class="dvh"><h3>Washer-dryer</h3><small>Midea Wash Combo · wash 15 kg / dry 9 kg</small></div><img src="/assets/stay/g/washer.webp" alt="Adding detergent and laundry to the black drum washer-dryer" width="900" height="678" loading=lazy decoding="async"><ol class="how"><li>Empty pockets (coins, lighters)</li><li>Load the laundry and close the door until it clicks</li><li>Detergent goes in the <b>main wash</b> slot, softener in the <b>softener</b> slot</li><li>Choose <b>Wash + Dry</b> and press start</li></ol><p class="bad">To dry as well, load <b>9 kg or less</b>. Don't tumble-dry wool, silk or rubber-backed items</p><details class="mr"><summary>More</summary><div class="in"><ul><li>The glass door gets hot. Open it after the cycle ends and the lock releases</li><li>If drying stops halfway, take the laundry out and spread it right away</li><li>E30 means the door isn't fully closed. Close it firmly and start again</li><li>Take laundry out as soon as it's done, or it may smell</li></ul></div></details></article>
+
+  <article class="dv"><div class="dvh"><h3>Induction cooktop</h3><small>Home Planet, 2 burners</small></div><img src="/assets/stay/g/induction.webp" alt="Pressing the power button on the white 2-burner induction and turning a dial" width="900" height="678" loading=lazy decoding="async"><ol class="how"><li>Press the <b>power button</b> on the left</li><li>Turn the <b>dial</b> in front of the burner to set the heat</li><li>When done, turn the dial all the way off, then press power</li></ol><p class="bad">Induction-ready pots only. Don't leave it on unattended. The surface stays hot for a while after use</p></article>
+
+  <article class="dv"><div class="dvh"><h3>Rolling pan (auto-rotating)</h3><small>Vital Plant</small></div><img src="/assets/stay/g/rollpan-wash.webp" alt="Motor removed and set on a dry cloth; only the pan and lid are washed" width="900" height="678" loading=lazy decoding="async"><ol class="how"><li>Place the pan in the <b>center</b> of the induction</li><li>Add food and close the lid, lining up the groove with the blade post</li><li>Turn on the <b>rotation switch</b> on the motor; use <b>medium</b> heat</li><li>When done, turn off <b>both the heat and the rotation switch</b></li></ol><p class="bad"><b>Before washing: turn the locking pin counterclockwise and remove the motor first.</b> The motor breaks if it's soaked or splashed. Wipe it with a dry cloth only</p><details class="mr"><summary>More</summary><div class="in"><ul><li>To pour off oil, hold both handles and tilt toward the oil spout</li><li>When reattaching, turn the pin clockwise all the way (if loose, the blade spins freely)</li><li>No preheating needed. High heat burns the pan</li><li>Steam from the handles and lid vent is hot</li></ul></div></details></article>
+
+  <article class="dv"><div class="dvh"><h3>Food waste dryer</h3><small>Minix The Plender MAX</small></div>
+   <img src="/assets/stay/g/minix-anim.webp" alt="Press OPEN on the front, the lid opens, add food waste, close the lid and it runs by itself" width="480" height="368" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;display:block">
+   <ol class="how"><li>Press the <b>OPEN button</b> on the front and the lid opens slowly</li><li>Fill only <b>below the max line</b></li><li>Close the lid and it <b>starts by itself</b>. No other button needed</li></ol>
+   <img src="/assets/stay/g/minix-steps.webp" alt="1 press OPEN 2 add food waste 3 close the lid and it runs" width="1200" height="671" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;display:block;margin-top:10px">
+   <p class="bad"><b>Only when it's nearly full</b>, lift out the drying bin by its handle and empty the powder into a regular trash bag. Otherwise just leave it as is when you check out</p>
+   <details class="mr"><summary>Do not put in</summary><div class="in"><ul><li class=no>Shellfish and crab shells, large fish bones, big bones</li><li class=no>Green onion roots, onion, garlic and corn husks</li><li class=no>Walnut and chestnut shells, peach and persimmon pits, eggshells</li><li class=no>Tea leaves, bottle caps, wooden chopsticks, pure cooking oil</li><li>To add more while it's running, press OPEN and add</li><li>Mix sticky food like rice or rice cakes with other waste</li><li>Never put your hand inside while it's running. If an error shows, send a photo in the chat</li></ul></div></details>
+  </article>
+
+  <article class="dv"><div class="dvh"><h3>Two PCs</h3><small>Dual monitors · standing desk</small></div><img src="/assets/stay/pc-monitors.webp" alt="PC desk with dual monitors" width="1200" height="800" loading=lazy decoding="async"><ol class="how"><li>Password: <b class=sp>shown when you open the link from your booking message</b></li><li>Log in with <b>your own accounts</b></li><li>Please log out before you leave</li></ol><details class="mr"><summary>More</summary><div class="in"><ul><li>If only one monitor shows, press Windows key + P → Extend</li><li>Adjust the desk height with its buttons. Clear things under the desk first</li><li>One of the chairs is a Herman Miller</li></ul></div></details></article>
+ </section>
+
+ <section class="sec" id="s3"><h2 class="disp"><i>3</i>Check-out (10:00 AM)</h2>
+  <p class="lead">Tap each item as you go.</p>
+  <div class="ck" id="ck"><label><input type="checkbox" data-i="0"><span>Wash the dishes (keep the rolling pan motor dry)</span></label><label><input type="checkbox" data-i="1"><span>Check the recycling is sorted</span></label><label><input type="checkbox" data-i="2"><span>Food waste dryer: empty only if nearly full</span></label><label><input type="checkbox" data-i="3"><span>Take laundry out of the machine</span></label><label><input type="checkbox" data-i="4"><span>Put towels and slippers back</span></label><label><input type="checkbox" data-i="5"><span>Log out of the PCs and shut them down</span></label><label><input type="checkbox" data-i="6"><span>Turn off the air conditioner</span></label><label><input type="checkbox" data-i="7"><span>Leave by 10:00 AM and make sure the door locks</span></label></div>
+  <p class="prog" id="prog" aria-live="polite"></p>
+ </section>
+
+ <section class="sec" id="s4"><h2 class="disp"><i>4</i>Help</h2>
+  <div class="mini">
+   <div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-alert"/></svg><div><b>The door won't open</b><span>Check you pressed # or * after the code → if not, message us right away</span></div></div>
+   <div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tv"/></svg><div><b>No picture on the monitor</b><span>Move the mouse → check monitor power → Windows key + P → Extend</span></div></div>
+   <div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wash"/></svg><div><b>Washer shows E30</b><span>Close the door firmly and start again. For other codes, send a photo in the chat</span></div></div>
+   <div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fire"/></svg><div><b>Rolling pan blade spins freely</b><span>Turn the motor locking pin clockwise all the way</span></div></div>
+   <div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg><div><b>Still stuck?</b><span>Message us in the 33m2 app chat. Please report any damage or stains with a photo right away</span></div></div>
+  </div>
+  <p class="note r"><b>Fire, smoke, gas smell or a water leak:</b> get out first → call 119 → then message us</p>
+  <details class="mr"><summary>Fees and deposit</summary><div class="in"><ul><li>Rent, deposit and refunds follow your 33m2 booking. 33m2 holds the deposit and returns it after check-out</li><li>Electricity and water are included in the maintenance fee. We may ask for an extra charge for very heavy use</li><li>Gas is not included in the maintenance fee</li></ul></div></details>
+ </section>
+
+ <div class="sig">The host stayed here and fixed the small annoyances one by one. Make yourself at home, and thank you.<br><br>Play N Stay · Instagram @playn_no.1</div>
+ <p style="margin-top:20px"><a class="btn lamp" href="https://web.33m2.co.kr/guest/room/132363" rel="noopener" style="width:100%">View Play N Stay on 33m2</a></p>
+</div></main>
+<script>
+(function(){var ck=document.getElementById("ck"),prog=document.getElementById("prog"),SK="pn_ck_stay4_en",st={};
+try{st=JSON.parse(localStorage.getItem(SK)||"{}")}catch(e){}
+function upd(){var b=[].slice.call(ck.querySelectorAll("input")),n=b.filter(function(x){return x.checked}).length;
+prog.textContent=n===b.length?"All done. Have a safe trip home!":n+" / "+b.length+" done";
+try{var o={};b.forEach(function(x){o[x.dataset.i]=x.checked});localStorage.setItem(SK,JSON.stringify(o))}catch(e){}}
+ck.querySelectorAll("input").forEach(function(x){x.checked=!!st[x.dataset.i];x.onchange=upd});upd();})();
+</script>
+<script>
+(function(){var ko=document.getElementById("ko");if(ko)ko.href="/stay/"+location.hash;var m=(location.hash||"").match(/k=([A-Za-z0-9]+)/);if(!m)return;
+fetch("https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/stay-info",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({k:m[1]})}).then(function(r){return r.json()}).then(function(d){if(!d||!d.ok)return;
+document.getElementById("s_door").textContent=d.door;document.getElementById("s_pc").textContent=d.pc;document.getElementById("s_wifi").textContent=d.wifi;document.getElementById("secret").hidden=false;
+document.querySelectorAll(".sd").forEach(function(e){e.textContent=d.door});document.querySelectorAll(".sp").forEach(function(e){e.textContent=d.pc});}).catch(function(){});})();
+</script>
+</body></html>

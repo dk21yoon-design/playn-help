@@ -135,6 +135,7 @@ details.mr li.no::before{background:#FF5A5F;width:8px;height:2px;border-radius:0
 </defs></svg>
 <header class="top"><div class="wrap"><a class="logo" href="/"><img src="/assets/brand/logo/playn_logo.svg" alt="플레이앤 PlayN" style="height:1.15em;width:auto;display:block"></a></div></header>
 <main class="wrap"><div class="gw">
+ <p style="margin-top:14px;font-size:14px"><a href="/stay/en/" id="en" style="color:var(--lamp);font-weight:700">English</a></p>
  <h1 class="disp">플레이앤 스테이 이용 안내</h1>
  <p class="addr">서울 서초구 반포대로12길 33 현대오피스텔 409호<br>남부터미널·서울교대역에서 걸어서 5분</p>
  <div class="shots" role="group" aria-label="플레이앤 스테이 공간 사진"><img src="/assets/stay/room-desk.webp" alt="플레이앤 스테이 방 전경, 컴퓨터 책상과 냉장고" width="1200" height="800" decoding="async"><img src="/assets/stay/room-wide.webp" alt="플레이앤 스테이 방 전체 모습" width="1200" height="800" loading=lazy decoding="async"><img src="/assets/stay/desk-bed.webp" alt="컴퓨터 책상과 침대" width="1200" height="800" loading=lazy decoding="async"><img src="/assets/stay/pc-monitors.webp" alt="듀얼 모니터가 놓인 컴퓨터 자리" width="1200" height="800" loading=lazy decoding="async"><img src="/assets/stay/fridge-corner.webp" alt="냉장고와 공기청정기가 있는 코너" width="1200" height="800" loading=lazy decoding="async"></div>
@@ -224,7 +225,7 @@ try{var o={};b.forEach(function(x){o[x.dataset.i]=x.checked});localStorage.setIt
 ck.querySelectorAll("input").forEach(function(x){x.checked=!!st[x.dataset.i];x.onchange=upd});upd();})();
 </script>
 <script>
-(function(){var m=(location.hash||"").match(/k=([A-Za-z0-9]+)/);if(!m)return;
+(function(){var en=document.getElementById("en");if(en)en.href="/stay/en/"+location.hash;var m=(location.hash||"").match(/k=([A-Za-z0-9]+)/);if(!m)return;
 fetch("https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/stay-info",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({k:m[1]})}).then(function(r){return r.json()}).then(function(d){if(!d||!d.ok)return;
 document.getElementById("s_door").textContent=d.door;document.getElementById("s_pc").textContent=d.pc;document.getElementById("s_wifi").textContent=d.wifi;document.getElementById("secret").hidden=false;
 document.querySelectorAll(".sd").forEach(function(e){e.textContent=d.door});document.querySelectorAll(".sp").forEach(function(e){e.textContent=d.pc});}).catch(function(){});})();
