@@ -227,7 +227,7 @@ ck.querySelectorAll("input").forEach(function(x){x.checked=!!st[x.dataset.i];x.o
 <script>
 (function(){var ko=document.getElementById("ko");if(ko)ko.href="/stay/"+location.hash;var m=(location.hash||"").match(/k=([A-Za-z0-9]+)/);if(!m)return;
 fetch("https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/stay-info",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({k:m[1]})}).then(function(r){return r.json()}).then(function(d){if(!d||!d.ok)return;
-document.getElementById("s_door").textContent=d.door;document.getElementById("s_pc").textContent=d.pc;document.getElementById("s_wifi").textContent=d.wifi;document.getElementById("secret").hidden=false;
+var tr=function(t){return String(t||"").replace(/\s*누른 뒤\s*/g,", then press ").replace(/또는/g,"or").replace(/실내/g,"In-room").replace(/공유기 뒷면/g,"back of the router").replace(/\s+/g," ").trim()};d.door=tr(d.door);d.pc=tr(d.pc);d.wifi=tr(d.wifi);document.getElementById("s_door").textContent=d.door;document.getElementById("s_pc").textContent=d.pc;document.getElementById("s_wifi").textContent=d.wifi;document.getElementById("secret").hidden=false;
 document.querySelectorAll(".sd").forEach(function(e){e.textContent=d.door});document.querySelectorAll(".sp").forEach(function(e){e.textContent=d.pc});}).catch(function(){});})();
 </script>
 </body></html>
