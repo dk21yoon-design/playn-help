@@ -28,7 +28,7 @@ bg.style.backgroundImage=`url(${C.img})`;
 // (2026-12-07) 유튜브 쇼츠판: 쇼츠 목록은 아래 1/4에 제목·조회수가 덮여서 글자 틀 전체를 위로 올림(y285→y60)
 if(C.yt){document.querySelector('.f').style.top='60px';document.querySelector('.bgr').style.bottom='225px';document.querySelector('.tg').style.top='-225px'}
 // (2026-12-19) lay: 'strong' 아래 글자 더 크게·검정 테두리·어둠 강화 / 'top' 글자를 위 벽 쪽으로(인물·물건 가리지 않게)
-if(C.lay){const q=x=>document.querySelector(x);l1.style.cssText+='-webkit-text-stroke:12px #000;paint-order:stroke fill;font-size:150px';q('.l2').style.cssText+='font-size:150px;height:170px;box-shadow:0 10px 30px rgba(0,0,0,.6)';
+if(C.lay){const q=x=>document.querySelector(x);t.style.cssText+='font-weight:900;font-size:100px;letter-spacing:-0.045em;top:30px;-webkit-text-stroke:8px #000;paint-order:stroke fill';q('.wm').style.cssText+='font-weight:900;font-size:44px;letter-spacing:12px';l1.style.cssText+='-webkit-text-stroke:12px #000;paint-order:stroke fill;font-size:150px';q('.l2').style.cssText+='font-size:150px;height:170px;box-shadow:0 10px 30px rgba(0,0,0,.6)';
  if(C.lay==='strong'){q('.bgr').style.height='1000px';q('.bgr').style.background='linear-gradient(#0000,#000e 35%,#000)';l1.style.top='880px';q('.l2w').style.top='1050px'}
  if(C.lay==='top'){bg.style.transform='translateY(330px) scale(1.0)';q('.tg').style.height='900px';q('.tg').style.background='linear-gradient(#000e 0%,#000b 50%,#0000)';l1.style.top='20px';q('.l2w').style.top='190px';q('.bgr').style.height='420px'}}
 const E=s=>String(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
@@ -36,5 +36,5 @@ t.innerHTML=E(C.title).replace(/\^(.+?)\^/g,'<o>$1</o>');s.textContent=C.sub||''
 b.innerHTML=E(C.bubble).replace(/\n/g,'<br>')+`<i style="${C.tail||'left:60px'}"></i>`;b.style.cssText+=C.bubble_pos||'right:37px';
 if(!C.bubble)b.style.display='none';
 l1.textContent=C.l1||'';l2.textContent=C.l2||'';cr.textContent=C.src||'Steam 공식 트레일러';
-document.fonts.ready.then(()=>{for(const [e,fs] of [[t,66],[l1,C.lay?150:132],[l2,C.lay?150:132]]){const w=e.scrollWidth;if(w>1030)e.style.fontSize=Math.floor(fs*1030/w)+'px'}document.body.dataset.ok=1});
+document.fonts.ready.then(()=>{for(const [e,fs] of [[t,C.lay?100:66],[l1,C.lay?150:132],[l2,C.lay?150:132]]){const w=e.scrollWidth;if(w>1030)e.style.fontSize=Math.floor(fs*1030/w)+'px'}document.body.dataset.ok=1});
 </script></body></html>
