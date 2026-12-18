@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>부가세 확정신고 전 카드 내역 공제 후보 AI로 고르기 · AI 문방구</title>
+<meta name="description" content="부가세 확정신고는 1월 25일까지예요. 홈택스가 불공제로 분류한 카드 내역 중 사업 용도인 것을 AI로 골라내는 순서와 붙여 넣을 문장을 모았어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 부가세</p><h1>카드 내역 속<br><em>돌려받을 돈</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 부가세 확정신고 전에 카드 내역 속 공제 후보를 AI로 골라내는 순서와 붙여 넣을 문장을 모았어요. 괄호만 바꿔 쓰세요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>먼저 알아 둘 것</h2><div class="card"><ul><li>개인 일반사업자 2기 확정신고·납부: 1월 1일~1월 25일 (간이과세자도 1월 25일까지)</li><li>기한을 넘기면 신고불성실·납부지연 가산세가 붙을 수 있어요.</li><li>국세청은 음식·숙박·주유·차량유지 같은 카드 내역을 일단 <b>선택 불공제</b>로 분류해 둬요. 사업 용도로 쓴 거라면 공제로 바꿀 수 있어요.</li><li>반대로 사업과 무관·접대성·가사 지출, 비영업용 승용차 관련 비용을 공제로 잘못 넣으면 나중에 추징될 수 있어요.</li><li>간이과세자·면세사업자와의 거래는 처음부터 공제가 안 돼요(당연 불공제).</li></ul></div><h2><b>02</b>순서</h2><div class="card"><ol class="steps"><li><strong>내역 보기</strong><p>홈택스 › 계산서·영수증·카드 › 신용카드 매입 › 사업용신용카드 사용내역에서 기간을 고르고 조회해요.</p></li><li><strong>AI에 올리기</strong><p>화면을 캡처하거나 내려받은 파일을 AI에 올리고 아래 문장을 붙여 넣어요. 카드번호·이름은 가리세요.</p></li><li><strong>표 확인</strong><p>"공제로 바꿀 후보"와 "추징 위험"을 한 줄씩 직접 확인해요.</p></li><li><strong>홈택스에서 바꾸기</strong><p>같은 메뉴의 <b>매입세액 공제 확인/변경</b>에서 공제·불공제를 고르고 저장해요.</p></li></ol></div><h2><b>03</b>붙여 넣을 문장</h2><div class="card"><h3>1. 분류 첫 문장</h3><p>공제 후보 · 추징 위험</p><div class="copy" data-c>나는 (카페)를 하는 개인 일반사업자야. 첨부한 사업용 카드 사용 내역을 한 줄씩 보고 ① 지금 불공제지만 사업 용도라면 공제로 바꿀 수 있는 후보 ② 지금 공제지만 사업 무관·접대성·가사 지출이라 추징 위험이 있는 항목 ③ 판단이 애매해서 내가 확인해야 할 항목으로 나눠 표로 만들어 줘. 각 줄마다 이유를 한 줄로 적고, 확실하지 않으면 확실하지 않다고 써 줘.<button type="button">복사</button></div></div><div class="card"><h3>2. 애매한 것 질문</h3><p>확인 질문 만들기</p><div class="copy" data-c>③번 애매한 항목마다 내가 대답하면 판단이 되도록 예/아니오 질문을 하나씩 만들어 줘. 예: 이 식사는 직원만 먹었나요?<button type="button">복사</button></div></div><div class="card"><h3>3. 세무사 상담용</h3><p>질문지로 정리</p><div class="copy" data-c>위 표에서 내가 공제로 바꾸려는 항목만 모아서 세무사에게 보낼 확인 질문 목록으로 정리해 줘. 금액·날짜·용도를 같이 적어 줘.<button type="button">복사</button></div></div><h2><b>04</b>주의</h2><div class="card"><ul><li>AI 표는 후보 정리용이에요. 최종 판단은 본인이 하거나 세무 전문가에게 확인하세요.</li><li>개인정보(카드번호·주민번호)는 올리기 전에 가리세요.</li><li>일정·기준은 국세청 공지가 우선이에요.</li></ul></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
