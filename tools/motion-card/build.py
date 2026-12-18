@@ -40,6 +40,11 @@ def seg(W,name,src,ss,dur,vf,subcrop=False):
     d=f'{W}/{name}';shutil.rmtree(d,ignore_errors=True);os.makedirs(d)
     run(['ffmpeg','-y','-loglevel','error','-ss',str(ss),'-t',str(dur),'-i',src,'-vf','fps=30,'+(f'crop={subcrop},' if isinstance(subcrop,str) else 'crop=iw:ih*0.84:0:0,' if subcrop else '')+vf,'-q:v','3',f'{d}/%04d.jpg'])
 V_CAR='scale=960:540:force_original_aspect_ratio=increase,crop=960:540';V_REEL='scale=-2:900,crop=984:900';V_BLEED='scale=-2:1180,crop=1080:1180'
+# 사장님 2026-12-18 "게임 화면이 확대돼서 잘 안 보임": 꽉 채우면 가로 51%만 보임 → frame=mid(가로 80%)·fit(전체) 선택
+def v_bleed(mode):
+    if mode not in ('mid','fit'): return V_BLEED
+    fg='scale=1080:-2' if mode=='fit' else 'scale=1350:-2,crop=1080:ih'
+    return f'split[a][b];[a]scale=-2:1180,crop=1080:1180,gblur=sigma=30,eq=brightness=-0.12[bg];[b]{fg}[fg];[bg][fg]overlay=0:(H-h)/2'
 def page(W,name,body,cls):
     css=open(f'{HERE}/style.css').read()
     open(f'{W}/{name}','w').write(f'<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>{css}</style></head><body class="{cls}">{body}</body></html>')
@@ -156,7 +161,7 @@ def main():
         sc=spec['scenes'];n=len(sc)
         fs,D=voice_durs(vdir,n) if vdir else (None,spec.get('durs',[3.4]*n))
         pre,moved=precheck(W,spec,D)
-        for i,s in enumerate(sc): seg(W,f'i_{i}',trailer(W,s.get('appid',spec['appid']),s.get('movie',spec.get('movie',0))),s['ss'],9,V_BLEED,s.get('subcrop',spec.get('subcrop')))
+        for i,s in enumerate(sc): seg(W,f'i_{i}',trailer(W,s.get('appid',spec['appid']),s.get('movie',spec.get('movie',0))),s['ss'],9,v_bleed(s.get('frame',spec.get('frame'))),s.get('subcrop',spec.get('subcrop')))
         N=[]
         for i,s in enumerate(sc):
             ca=' class="sq"' if spec.get('chip_anim')=='squash' else '';chips=''.join(f'<b{ca} style="animation-delay:{.6+j*.18:.2f}s">{c}</b>' for j,c in enumerate(s.get('chips',[])))
