@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI 면접관이랑 실전 모의면접 · AI 문방구</title>
+<meta name="description" content="채용 공고와 자기소개서를 붙여 넣고 AI를 면접관으로 세워 한 번에 한 질문, 꼬리 질문까지 말로 연습하는 문장과 피드백 받는 문장을 모았어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 면접</p><h1>거울 말고<br><em>AI 면접관</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. AI를 면접관으로 세워 실전처럼 연습하는 순서와 붙여 넣을 문장을 모았어요. 괄호만 바꿔 쓰세요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>순서</h2><div class="card"><ol class="steps"><li><strong>자료 붙여 넣기</strong><p>채용 공고와 내 자기소개서를 AI에 붙여 넣어요. 이름·연락처·회사 내부 자료는 빼요.</p></li><li><strong>면접관 세우기</strong><p>아래 1번 문장으로 역할과 규칙을 정해요.</p></li><li><strong>말로 하기</strong><p>제미나이 라이브나 챗GPT 음성 모드를 켜고 실제처럼 소리 내어 답해요.</p></li><li><strong>피드백 받기</strong><p>끝나면 2번 문장으로 피드백을 받고, 같은 질문으로 두세 번 다시 해요.</p></li></ol></div><h2><b>02</b>붙여 넣을 문장</h2><div class="card"><h3>1. 면접관 세우기</h3><p>한 번에 한 질문 · 꼬리 질문</p><div class="copy" data-c>너는 (회사명) (직무) 1차 면접관이야. 위 채용 공고와 내 자기소개서를 바탕으로 실제 면접처럼 질문해 줘. 규칙: ① 한 번에 질문 하나만 ② 내 답을 듣고 애매한 부분은 꼬리 질문 ③ 칭찬이나 정답 설명은 면접이 끝날 때까지 하지 마 ④ 총 (8)개 질문 후 "면접 끝"이라고 말해 줘.<button type="button">복사</button></div></div><div class="card"><h3>2. 피드백</h3><p>길이 · 결론 · 말버릇</p><div class="copy" data-c>면접 끝났어. 내 답마다 ① 너무 길었던 답 ② 결론이 늦게 나온 답 ③ 자주 쓴 말버릇 ④ 근거가 약했던 부분을 표로 정리해 줘. 마지막에 가장 먼저 고칠 것 3가지만 골라 줘.<button type="button">복사</button></div></div><div class="card"><h3>3. 압박 면접 연습</h3><p>어려운 질문만</p><div class="copy" data-c>이번엔 압박 면접관이야. 내 자기소개서에서 가장 약한 부분 3곳을 골라 날카롭게 물어봐 줘. 내가 답하면 왜 약했는지 한 줄로 알려 주고 다음 질문으로 넘어가.<button type="button">복사</button></div></div><div class="card"><h3>4. 1분 자기소개 다듬기</h3><p>시간 맞추기</p><div class="copy" data-c>내 1분 자기소개를 붙여 넣을게. 소리 내어 읽으면 1분 안에 끝나도록 줄이고, 첫 문장에 결론이 오게 고쳐 줘. 고친 이유도 한 줄씩.
+
+[자기소개 붙여 넣기]<button type="button">복사</button></div></div><h2><b>03</b>주의</h2><div class="card"><ul><li>AI 질문이 실제 면접과 같지는 않아요. 회사 인재상·직무 설명은 공식 공고로 확인하세요.</li><li>회사 내부 자료, 주민번호·연락처·주소는 붙여 넣지 마세요.</li></ul></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
