@@ -1,4 +1,6 @@
-// stay-clean v1 (2026-11-27): 플레이앤 스테이(삼삼엠투) 청소 체크리스트
+// stay-clean v2 (2026-12-21): 플레이앤 스테이(삼삼엠투) 청소 체크리스트 + 삼삼엠투 메일 자동 등록
+// - ingest: 지메일 앱스 스크립트(stay_ingest_key)가 삼삼엠투 계약 메일을 보내면 예약 등록 → 청소 일정 문자 + 손님 안내 문자(국내 번호) + 사장님 알림
+// v1 (2026-11-27):
 // - board: 예약 일정·지난 보고·입실 정보(도어락·컴퓨터 비밀번호). 청소 링크 열쇠(stay_clean_key) 또는 사장님 열쇠(admin_key)
 // - photo: 사진 1장 업로드(비공개 저장소 playn-private/stay-clean/) → 경로 반환
 // - report: 체크리스트 보고 저장 → 사장님께 문자, 부족한 소모품은 관제실 할 일로
@@ -19,7 +21,7 @@ const PHOTO_KINDS = ["before", "after"];
 const LINK = (k: string) => `https://playn.kr/stay/clean/#k=${k}`;
 
 async function cfg() {
-  const { data } = await sb.from("playand_config").select("key,value").in("key", ["stay_clean_key", "admin_key", "owner_phone", "stay_cleaner_phone", "macrodroid_webhook"]);
+  const { data } = await sb.from("playand_config").select("key,value").in("key", ["stay_clean_key", "admin_key", "owner_phone", "stay_cleaner_phone", "macrodroid_webhook", "stay_ingest_key"]);
   const o: Record<string, string> = {};
   for (const r of data ?? []) o[r.key] = String(r.value ?? "");
   return o;
@@ -29,6 +31,25 @@ async function sms(c: Record<string, string>, to: string, msg: string) {
   const u = new URL(c.macrodroid_webhook);
   u.searchParams.set("phone", String(to).replace(/\D/g, "")); u.searchParams.set("msg", msg);
   try { return (await fetch(u.toString())).ok; } catch { return false; }
+}
+const isKrMobile = (p: string) => /^01[016789]\d{7,8}$/.test(p);
+const guestLink = async (en = false) => {
+  const { data } = await sb.from("stay_guest_secrets").select("access_key").eq("id", "stay1").maybeSingle();
+  return data?.access_key ? `https://playn.kr/stay/${en ? "en/" : ""}#k=${data.access_key}` : `https://playn.kr/stay/${en ? "en/" : ""}`;
+};
+const guestMsg = (name: string, b: { in_date: string; out_date: string }, link: string) =>
+  `[플레이앤 스테이] ${name ? name + "님, " : ""}예약해 주셔서 고맙습니다.\n${md(b.in_date)} 오후 2시 입실, ${md(b.out_date)} 오전 10시 퇴실이에요.\n도어락 번호·컴퓨터 비밀번호·와이파이와 이용 방법은 아래 링크에 모아 두었어요.\n${link}\n궁금한 점은 삼삼엠투 채팅으로 편하게 물어보세요.`;
+// 삼삼엠투 메일 본문에서 계약 정보 뽑기
+function parse33(text: string) {
+  const t = String(text ?? "").replace(/\s+/g, " ");
+  const g = (re: RegExp) => (t.match(re)?.[1] ?? "").trim();
+  const ymd = (label: string) => { const m = t.match(new RegExp(label + "\\s*:\\s*(\\d{4})년\\s*(\\d{1,2})월\\s*(\\d{1,2})일")); return m ? `${m[1]}-${m[2].padStart(2, "0")}-${m[3].padStart(2, "0")}` : ""; };
+  return {
+    name: g(/계약자\s*:\s*(.+?)\s*ㆍ/).slice(0, 60),
+    phone: g(/연락처\s*:\s*([\d\-\s+]{8,20})/).replace(/\D/g, ""),
+    in_date: ymd("입주일"), out_date: ymd("퇴실일"),
+    amount: Number(g(/이용금액\s*:\s*([\d,]+)\s*원/).replace(/,/g, "")) || null,
+  };
 }
 const sign = async (p: string) => (await sb.storage.from("playn-private").createSignedUrl(p, 7 * 86400)).data?.signedUrl ?? null;
 const scheduleMsg = (b: { in_date: string; out_date: string }, k: string) =>
@@ -41,6 +62,51 @@ Deno.serve(async (req) => {
   try { b = await req.json(); } catch { return J({ ok: false }, 400); }
   const c = await cfg();
   const k = String(b.k ?? "");
+  if (String(b.action ?? "") === "ingest") {
+    if (!c.stay_ingest_key || k !== c.stay_ingest_key) { await new Promise((r) => setTimeout(r, 400)); return J({ ok: false }, 403); }
+    const ref = "gmail:" + String(b.id ?? "").replace(/[^A-Za-z0-9]/g, "").slice(0, 40);
+    if (ref === "gmail:") return J({ ok: false, error: "no id" }, 400);
+    const subject = String(b.subject ?? ""), info = parse33(String(b.body ?? ""));
+    const owner = (m: string) => sms(c, c.owner_phone, m);
+    // 이미 처리한 메일
+    const { data: seen } = await sb.from("stay_bookings").select("id").eq("ext_ref", ref).maybeSingle();
+    if (seen) return J({ ok: true, skipped: "seen", id: seen.id });
+    if (/취소/.test(subject)) {
+      let q = sb.from("stay_bookings").select("id,in_date,out_date,notified_at").neq("status", "cancelled");
+      q = isYmd(info.in_date) && isYmd(info.out_date) ? q.eq("in_date", info.in_date).eq("out_date", info.out_date) : info.name ? q.eq("guest_name", info.name) : q.eq("id", -1);
+      const { data: rows } = await q;
+      if (!rows?.length) { await owner(`[스테이 메일 확인 필요] ${subject.slice(0, 60)}\n예약을 못 찾았어요. 삼삼엠투 앱에서 확인해 주세요.`); return J({ ok: true, unmatched: true }); }
+      for (const row of rows) {
+        await sb.from("stay_bookings").update({ status: "cancelled" }).eq("id", row.id);
+        if (row.notified_at && c.stay_cleaner_phone) await sms(c, c.stay_cleaner_phone, `[플레이앤 스테이]\n${md(row.in_date)}부터 ${md(row.out_date)}까지 예약이 취소됐습니다.\n${md(row.out_date)} 청소는 없습니다.`);
+        await owner(`[스테이 예약 취소] ${md(row.in_date)}~${md(row.out_date)}\n청소 일정 취소 문자를 보냈어요.`);
+      }
+      return J({ ok: true, cancelled: rows.length });
+    }
+    if (!/계약이 완료/.test(subject) || !isYmd(info.in_date) || !isYmd(info.out_date) || info.out_date <= info.in_date) {
+      if (/삼삼엠투/.test(subject)) await owner(`[스테이 메일 확인 필요] ${subject.slice(0, 60)}\n자동으로 못 읽었어요. 삼삼엠투 앱에서 확인해 주세요.`);
+      return J({ ok: true, skipped: "not a contract" });
+    }
+    // 사장님이 손으로 먼저 넣은 같은 날짜 예약이 있으면 그 줄에 붙인다
+    const { data: same } = await sb.from("stay_bookings").select("id,notified_at,guest_notified_at").eq("in_date", info.in_date).eq("out_date", info.out_date).neq("status", "cancelled").is("ext_ref", null).maybeSingle();
+    const fields = { in_date: info.in_date, out_date: info.out_date, status: "confirmed", ext_ref: ref, guest_name: info.name || null, guest_phone: info.phone || null, amount: info.amount, memo: `삼삼엠투 자동 등록${info.name ? " (" + info.name + " 님)" : ""}` };
+    const { data: row, error } = same
+      ? await sb.from("stay_bookings").update(fields).eq("id", same.id).select("id,in_date,out_date,notified_at,guest_notified_at").single()
+      : await sb.from("stay_bookings").insert(fields).select("id,in_date,out_date,notified_at,guest_notified_at").single();
+    if (error || !row) return J({ ok: false, error: "save failed" }, 500);
+    const done: string[] = [];
+    if (!row.notified_at && c.stay_cleaner_phone && c.stay_clean_key && await sms(c, c.stay_cleaner_phone, scheduleMsg(row, c.stay_clean_key))) {
+      await sb.from("stay_bookings").update({ notified_at: new Date().toISOString() }).eq("id", row.id); done.push("청소 일정 문자 ✔");
+    }
+    const kr = isKrMobile(info.phone);
+    if (!row.guest_notified_at && kr && await sms(c, info.phone, guestMsg(info.name, row, await guestLink()))) {
+      await sb.from("stay_bookings").update({ guest_notified_at: new Date().toISOString() }).eq("id", row.id); done.push("손님 안내 문자 ✔");
+    }
+    const lines = [`[스테이 새 예약] ${info.name || "손님"} · ${md(row.in_date)}~${md(row.out_date)}${info.amount ? " · " + info.amount.toLocaleString("ko-KR") + "원" : ""}`, done.join(" · ") || "문자 못 보냄, 확인 필요"];
+    if (!kr) lines.push(`해외 번호라 손님 문자는 안 보냈어요. 삼삼엠투 채팅에 영어 안내를 보내 주세요:\n${await guestLink(true)}`);
+    await owner(lines.join("\n"));
+    return J({ ok: true, id: row.id, sent: done });
+  }
   const isOwner = !!c.admin_key && k === c.admin_key;
   const isCleaner = isOwner || (!!c.stay_clean_key && k === c.stay_clean_key);
   if (!isCleaner) { await new Promise((r) => setTimeout(r, 400)); return J({ ok: false, error: "링크를 다시 확인해 주세요" }, 403); }
@@ -145,7 +211,16 @@ Deno.serve(async (req) => {
         await sb.from("stay_bookings").update({ reminded_at: new Date().toISOString() }).eq("id", r.id); sent++;
       }
     }
-    return J({ ok: true, sent });
+    // 내일 입실하는 손님(국내 번호)에게 하루 전 안내
+    const { data: ins } = await sb.from("stay_bookings").select("id,in_date,out_date,guest_name,guest_phone").eq("status", "confirmed").eq("in_date", tomorrow).is("guest_reminded_at", null);
+    let guests = 0;
+    for (const r of ins ?? []) {
+      if (!r.guest_phone || !isKrMobile(r.guest_phone)) continue;
+      if (await sms(c, r.guest_phone, `[플레이앤 스테이] ${r.guest_name ? r.guest_name + "님, " : ""}내일 ${md(r.in_date)} 오후 2시부터 입실하실 수 있어요.\n도어락 번호와 이용 안내: ${await guestLink()}\n퇴실은 ${md(r.out_date)} 오전 10시예요.`)) {
+        await sb.from("stay_bookings").update({ guest_reminded_at: new Date().toISOString() }).eq("id", r.id); guests++;
+      }
+    }
+    return J({ ok: true, sent, guests });
   }
   return J({ ok: false, error: "unknown action" }, 400);
 });
