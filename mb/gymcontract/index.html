@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>헬스장 계약서 AI로 확인하는 문장 · AI 문방구</title>
+<meta name="description" content="새해 헬스장·필라테스 등록 전에 계약서 사진을 AI한테 올려 불리한 문장과 환불 금액을 확인하는 문장, 등록 전 체크리스트를 모았어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 헬스</p><h1>등록 전에<br><em>계약서 사진 한 장</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 헬스장·필라테스 계약서를 사진으로 찍어 AI한테 물어볼 때 쓰는 문장과 등록 전 체크리스트예요. 그대로 복사해서 쓰세요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>계약서 사진 올리고 이렇게</h2><div class="card"><h3>불리한 문장 찾기</h3><p>첫 질문</p><div class="copy" data-c>이 계약서를 소비자 입장에서 읽어 줘. 나한테 불리한 문장만 골라서, 원래 문장 / 쉬운 말 풀이 / 왜 불리한지 순서로 표로 정리해 줘.<button type="button">복사</button></div></div><div class="card"><h3>환불 계산</h3><p>중간에 그만두면</p><div class="copy" data-c>이 계약서 기준으로 (몇)개월 등록하고 (몇)개월 다닌 뒤 그만두면 얼마 돌려받는지 계산해 줘. 계약서 조건으로 계산한 금액과, 소비자분쟁해결기준(이용한 만큼 + 위약금 10%)으로 계산한 금액을 나란히 보여 줘.<button type="button">복사</button></div></div><div class="card"><h3>물어볼 질문 뽑기</h3><p>사인 전에</p><div class="copy" data-c>이 계약서를 보고 사인하기 전에 직원한테 꼭 물어봐야 할 질문 5개를 뽑아 줘. 답을 들으면 어떤 걸 계약서에 적어 달라고 해야 하는지도 같이 알려 줘.<button type="button">복사</button></div></div><h2><b>02</b>등록 전 체크리스트</h2><div class="card"><ul><li>환불 기준이 계약서에 적혀 있는지 (말로만 들은 건 계약서에 적어 달라고 하기)</li><li>회원권 양도·일시정지 가능 여부와 횟수</li><li>기간이 끝나면 자동으로 연장·결제되는지, 끄는 방법</li><li>PT·락커·운동복 같은 추가 비용이 따로 빠지는지</li><li>할인가로 등록했을 때 환불을 정가로 계산하는지</li><li>가능하면 3개월 안쪽 짧은 기간부터</li></ul></div><h2><b>03</b>알아 둘 것</h2><div class="card"><ul><li>한국소비자원이 체인형 헬스장·필라테스·요가 20곳 계약서를 조사했더니 20곳 모두 소비자에게 불리한 내용이 있었어요(2025년 6월 발표).</li><li>AI 계산은 참고용이에요. 다툼이 생기면 1372 소비자상담센터에 문의하세요.</li><li>계약서 사진에 이름·전화번호·카드번호가 보이면 가리고 올리세요.</li></ul></div><h2><b>REF</b>출처</h2><div class="card"><p></p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
