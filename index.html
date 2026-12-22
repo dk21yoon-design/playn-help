@@ -846,7 +846,7 @@ a,button{-webkit-tap-highlight-color:rgba(255,181,71,.18)}
   <div class="perk-head"><h3 class="disp">N CREW 혜택 한눈에</h3></div>
   <p class="perk-lead">방문할수록 등급이 올라가요.</p>
   <ol class="lvl" id="lvl">
-    <li><span class="n">가입</span><em>루키</em><b>빈자리 특가 20%</b><small>당일 ⚡번개 1자리 35%</small></li>
+    <li><span class="n">가입</span><em>루키</em><b>빈자리 특가 20%</b><small>당일 ⚡번개 하루 2자리 35%</small></li>
     <li><span class="n">2번</span><em>레귤러</em><b>음료 2 + 물 2</b><small>올 때마다 1.5L 음료·물 2병씩</small></li>
     <li><span class="n">5번</span><em>에이스</em><b>평일 나이트 50%</b><small>월~목 야간 할인권 1장</small></li>
     <li class="lgd"><span class="n">10번</span><em>레전드</em><b>매주 평일 50%</b><small>월~목 할인권 매주 1장</small></li>
@@ -894,7 +894,7 @@ a,button{-webkit-tap-highlight-color:rgba(255,181,71,.18)}
     <details><summary>시간 연장이나 짐을 미리 맡길 수 있나요?</summary><p>연장은 1시간 2만원이고, 같이 온 친구 전원이 N CREW에 가입하면 1시간 무료예요(체크인 화면에서 QR로 신청). 짐 보관은 다음 예약을 확인해야 해서 호스트에게 먼저 연락 주세요 (010-8339-5818).</p></details>
     <details><summary>환불은 어떻게 돼요?</summary><p>이용 8일 전까지 취소하면 100% 환불되고, 7일 전부터는 환불이 어려워요. 홈페이지 예약은 <a href="/me/#mine">내 예약</a>에서 바로 취소하거나 8일 전까지 날짜를 무료로 바꿀 수 있어요. 스페이스클라우드는 결제 후 2시간 안에 취소하면 100% 환불돼요.</p></details>
 <details><summary>회사·단체로 크게 빌릴 수 있나요?</summary><p>돼요. <a href="/inquiry/">단체 견적 문의</a>에 인원과 날짜를 남겨 주시면 맞는 지점과 구성을 찾아 연락드려요. 가맹·전수창업 문의도 같은 곳에서 받아요.</p></details>
-    <details><summary>N CREW 할인끼리 같이 쓸 수 있어요?</summary><p>할인과 쿠폰은 playn.kr 홈페이지 예약(내 N CREW → 멤버 예약하기, 빈자리 보드)에서만 적용되고, 한 예약에 가장 큰 것 1개만 적용돼요. 음료·물 서비스와 연장권은 어느 예약이든 받을 수 있어요.</p></details>
+    <details><summary>N CREW 할인끼리 같이 쓸 수 있어요?</summary><p>할인과 쿠폰은 playn.kr 홈페이지 예약(내 N CREW → 멤버 예약하기, 빈자리 보드)에서만 적용되고, 일~목은 특가와 할인권 1장을 같이 써서 최대 50%까지, 금·토는 가장 큰 할인 1개만 적용돼요. 음료·물 서비스와 연장권은 어느 예약이든 받을 수 있어요.</p></details>
     <details><summary>왜 홈페이지 예약만 할인돼요?</summary><p>예약 플랫폼 수수료가 들지 않는 직접 예약이라, 그만큼을 멤버 할인으로 돌려드리는 거예요. 날짜를 고르면 내 레벨·쿠폰 중 가장 좋은 가격을 바로 계산해 드려요.</p></details>
     <details><summary>연장권은 어떻게 써요?</summary><p>예약 입실 시간 전이나 퇴실 시간 후로 쓸 수 있어요. 앞뒤 예약을 확인해야 해서 미리 호스트에게 문자 주세요. 예약이 겹쳐 못 쓰게 되면 4만원 할인으로 바꿔드려요 (그 예약이 홈페이지 예약이면 바로, 아니면 다음 홈페이지 예약에서).</p></details>
     <details><summary>군인 인증은 어떻게 해요?</summary><p>N CREW 가입 → 내 N CREW에서 인증 코드를 받아 종이에 적고, 밀리패스 화면(다른 폰으로 촬영)이나 군 신분증 옆에 두고 찍어 올리면 돼요. AI가 바로 확인해서 배지와 5만원 할인권을 드려요. 애매하면 호스트가 하루 안에 확인해요. 사진은 확인이 끝나면 자동으로 지워져요.</p></details>
@@ -1103,7 +1103,8 @@ const loadMag=()=>{if(loadMag.done)return;loadMag.done=1;fetch(POSTS_API).then(r
 const ymd=d=>d.toISOString().slice(0,10),add=(s,n)=>ymd(new Date(new Date(s+"T00:00:00Z").getTime()+n*864e5));
 function tier(d){if(M.force_c.includes(d.slice(5)))return"C";const off=x=>M.holidays.includes(x)||[0,6].includes(new Date(x+"T00:00:00Z").getUTCDay());const a=off(d),b=off(add(d,1));return!a&&!b?"A":!a&&b?"B":a&&b?"C":"D"}
 function calc(){if(!M)return;const br=$("cBr").value,d=$("cDate").value,pk=$("cPk").value,ppl=Math.max(1,+$("cPpl").value||1);const o=$("cOut");
-  if(!d){o.textContent="날짜를 골라주세요.";return}const t=tier(d),base=M.prices?.[br]?.[pk]?.[t];
+  if(!d){o.textContent="날짜를 골라주세요.";return}if(ppl>(br==="연트럴파크점"?7:16)){o.textContent=br==="연트럴파크점"?"연트럴파크점은 최대 7명이에요. 8명부터는 홍대·연남루프탑점을 골라 주세요.":"최대 16명까지 이용할 수 있어요.";return}
+  const t=tier(d),base=M.prices?.[br]?.[pk]?.[t];
   if(!base){o.innerHTML="이 지점 요금은 호스트에게 문의해 주세요 (010-8339-5818).";return}
   const extra=Math.max(0,ppl-5)*20000,total=base+extra,deal=Math.round(base*(100-M.discount)/100/1000)*1000+extra;
   const dt=new Date(d+"T00:00:00");const lab=`${dt.getMonth()+1}/${dt.getDate()}(${"일월화수목금토"[dt.getDay()]})`;
@@ -1213,7 +1214,8 @@ if(dock&&"IntersectionObserver" in window)new IntersectionObserver(es=>dock.clas
  function label(ds){const d=new Date(ds+"T00:00:00Z");return`${d.getUTCMonth()+1}/${d.getUTCDate()}(${"일월화수목금토"[d.getUTCDay()]})`}
  const BRC={"홍대루프탑점":"hongdae","연남루프탑점":"yeonnam","연트럴파크점":"yeontral"};
  function slotNow(){const p=S.slot;return p&&p.br===S.br&&p.pk===S.pk&&p.date===S.d?p:null}
- function draw(){window.pnPpl=S.ppl;$q("qPpl").textContent=S.ppl+"명";bar.querySelector('[data-d="-1"]').disabled=S.ppl<=1;bar.querySelector('[data-d="1"]').disabled=S.ppl>=16;
+ const cap=()=>S.br==="연트럴파크점"?7:16;
+ function draw(){S.ppl=Math.min(cap(),S.ppl);window.pnPpl=S.ppl;$q("qPpl").textContent=S.ppl+"명";bar.querySelector('[data-d="-1"]').disabled=S.ppl<=1;bar.querySelector('[data-d="1"]').disabled=S.ppl>=cap();
   bar.querySelectorAll(".qrow").forEach(r=>r.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===String(S[r.dataset.k]))));
   const ds=/^\d{4}-/.test(S.d)?S.d:dateOf(S.d),sl=slotNow(),go=$q("qGo"),bd=$q("qBadge");
   const base=sl?{total:sl.s.deal+Math.max(0,S.ppl-5)*20000}:window.pnQuote&&window.pnQuote(S.br,ds,S.pk,S.ppl);
@@ -1234,7 +1236,7 @@ if(dock&&"IntersectionObserver" in window)new IntersectionObserver(es=>dock.clas
   qToast(ok?"복사했어요. 단톡방에 붙여넣기 하세요":"복사가 안 됐어요. 다시 눌러 주세요")});
  function qToast(m){let t=document.getElementById("qToast");if(!t){t=document.createElement("div");t.id="qToast";t.className="qtoast";t.setAttribute("role","status");document.body.appendChild(t)}t.textContent=m;t.classList.add("on");clearTimeout(qToast.h);qToast.h=setTimeout(()=>t.classList.remove("on"),2600)}
  function syncCalc(){if(!cBr)return;cBr.value=S.br;cPk.value=S.pk;cPpl.value=S.ppl;cDate.value=/^\d{4}-/.test(S.d)?S.d:dateOf(S.d);cPpl.dispatchEvent(new Event("input"))}
- bar.querySelectorAll(".qstep button").forEach(b=>b.addEventListener("click",()=>{S.ppl=Math.min(16,Math.max(1,S.ppl+(+b.dataset.d)));draw();syncCalc()}));
+ bar.querySelectorAll(".qstep button").forEach(b=>b.addEventListener("click",()=>{S.ppl=Math.min(cap(),Math.max(1,S.ppl+(+b.dataset.d)));draw();syncCalc()}));
  bar.querySelectorAll(".qrow").forEach(r=>r.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S[r.dataset.k]=b.dataset.v;draw();syncCalc()}));
  const sum=$q("qSum"),panel=$q("qPanel");sum.addEventListener("click",()=>{const o=panel.hidden;panel.hidden=!o;sum.setAttribute("aria-expanded",o)});
  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!panel.hidden){panel.hidden=true;sum.setAttribute("aria-expanded","false");sum.focus()}});

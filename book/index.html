@@ -156,10 +156,12 @@ const fmtTel=v=>{const d=v.replace(/\D/g,"").slice(0,11);return d.length<4?d:d.l
 const q=new URLSearchParams(location.search);
 const S={br:(BR.find(b=>b[2]===q.get("b")||b[0]===q.get("branch"))||BR[0])[0],date:/^\d{4}-\d{2}-\d{2}$/.test(q.get("date")||"")&&q.get("date")>=today?q.get("date"):null,pkg:["day","night","full"].includes(q.get("pkg"))?q.get("pkg"):null,ppl:Math.min(16,Math.max(1,+q.get("people")||5)),slots:{},me:null,quote:null,wlWant:null};
 const code=()=>BR.find(b=>b[0]===S.br)[2];
+/* 지점 정원: 연트럴파크점 7명, 홍대·연남 16명 */
+const cap=()=>S.br==="연트럴파크점"?7:16;S.ppl=Math.min(cap(),S.ppl);
 
 /* 지점 */
 function drawBr(){$("brSeg").innerHTML=BR.map(b=>`<button type="button" data-v="${b[0]}" aria-pressed="${b[0]===S.br}">${b[1]}</button>`).join("");
-  $("brSeg").querySelectorAll("button").forEach(x=>x.onclick=()=>{S.br=x.dataset.v;S.quote=null;drawBr();loadSlots()});
+  $("brSeg").querySelectorAll("button").forEach(x=>x.onclick=()=>{S.br=x.dataset.v;S.quote=null;S.ppl=Math.min(cap(),S.ppl);drawBr();drawPpl();loadSlots()});
   const e=EXT[code()];$("extN").href=e[0];$("extS").href=e[1]}
 /* 날짜 14일 */
 function drawDays(){let h="";for(let i=0;i<14;i++){const d=addD(today,i),dt=new Date(d+"T00:00:00Z"),w=dt.getUTCDay();
@@ -196,10 +198,10 @@ async function waitlist(k,btn){S.wlWant=k;const t=P.token();
   btn.disabled=true;const r=await P.post({action:"waitlist_add",token:t,branch:S.br,date:S.date,pkg:k});btn.disabled=false;
   btn.textContent=r.ok?"알림 등록됨 ✓":(r.error||"다시 눌러 주세요");if(r.ok){btn.disabled=true;S.wlWant=null}}
 /* 인원·바베큐 */
-function drawPpl(){$("ppl").textContent=S.ppl+"명";$("pMinus").disabled=S.ppl<=1;$("pPlus").disabled=S.ppl>=16;
+function drawPpl(){$("ppl").textContent=S.ppl+"명";$("pMinus").disabled=S.ppl<=1;$("pPlus").disabled=S.ppl>=cap();
   const cur=$("bbq").value;$("bbq").innerHTML='<option value="">아직 몰라요</option><option value="0">안 해요</option>'+Array.from({length:S.ppl},(_,i)=>`<option value="${i+1}">${i+1}명 (${P.won((i+1)*10000)})</option>`).join("");
   if(cur&&+cur<=S.ppl)$("bbq").value=cur}
-$("pMinus").onclick=()=>{S.ppl=Math.max(1,S.ppl-1);S.quote=null;drawPpl();drawPks()};$("pPlus").onclick=()=>{S.ppl=Math.min(16,S.ppl+1);S.quote=null;drawPpl();drawPks()};
+$("pMinus").onclick=()=>{S.ppl=Math.max(1,S.ppl-1);S.quote=null;drawPpl();drawPks()};$("pPlus").onclick=()=>{S.ppl=Math.min(cap(),S.ppl+1);S.quote=null;drawPpl();drawPks()};
 $("bbq").onchange=()=>{S.quote=null;sum()};
 function sum(){const s=S.pkg&&S.slots[S.pkg],e=est(s);
   $("sumV").textContent=e?P.won(e):"–";$("sumP").textContent=e?`${S.ppl}명이면 1인 ${P.won(Math.ceil(e/S.ppl/100)*100)}`:"";
