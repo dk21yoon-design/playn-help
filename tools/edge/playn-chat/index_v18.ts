@@ -186,6 +186,14 @@ async function priceFacts(branch: string | null, msgs: { role: string; content: 
   }
   // v18: 오늘·내일·모레도 날짜로 풀고, 그 날짜의 빈자리를 표에서 뽑아 같이 넘김
   for (const [w, i] of [["오늘", 0], ["내일", 1], ["모레", 2]] as [string, number][]) if (last.includes(w) && !dates.includes(add(today, i))) dates.push(add(today, i));
+  // v18.1: '이번 주 토요일'·'다음 주 금요일'·'토요일'도 날짜로 (한 주는 월~일)
+  for (const m of [...last.matchAll(/(이번\s*주|다음\s*주|담주)?\s*([월화수목금토일])요일/g)].slice(0, 2)) {
+    const want = "월화수목금토일".indexOf(m[2]), now = (new Date(today + "T00:00:00Z").getUTCDay() + 6) % 7;
+    let off = want - now;
+    if (m[1] && /다음|담/.test(m[1])) off += 7; else if (off < 0) off += 7;
+    const d = add(today, off);
+    if (!dates.includes(d)) dates.push(d);
+  }
   if (dates.length) {
     wantLive = true;
     const days: any[] = (await live().catch(() => null))?.days ?? [];
@@ -196,8 +204,9 @@ async function priceFacts(branch: string | null, msgs: { role: string; content: 
       if (!day) { out.push(`${md} 빈자리는 표(오늘부터 7일)에 없어. 빈자리 여부는 playn.kr/book 에서 날짜를 고르면 바로 보인다고 안내해.`); continue; }
       for (const b of Object.keys(day.branches ?? {})) {
         if (branch && b !== branch) continue;
-        const f = Object.entries(day.branches[b]).filter(([, s]: any) => s.free).map(([k, s]: any) => `${PK[k]} ${Number(s.deal).toLocaleString("en-US")}원${s.rate > 0 ? `(N CREW 특가 ${s.rate}%)` : ""}`);
-        out.push(`${md} ${b} 빈자리(5명 기준): ${f.length ? f.join(", ") : "없음(마감)"}. 빈자리를 물으면 이 줄로 바로 답해.`);
+        // v18.1: 패키지마다 '예약 가능'·'마감'을 따로 적는다 (빠진 패키지를 빈자리로 읽는 오답 방지)
+        const f = Object.entries(day.branches[b]).map(([k, s]: any) => s.free ? `${PK[k]} = 예약 가능 ${Number(s.deal).toLocaleString("en-US")}원${s.rate > 0 ? `(N CREW 특가 ${s.rate}%)` : ""}` : `${PK[k]} = 마감(예약 불가)`);
+        out.push(`${md} ${b} (5명 기준): ${f.join(" / ")}. 빈자리를 물으면 이 줄 그대로 답하고, 마감인 패키지를 가능하다고 말하지 마.`);
       }
     }
   }
@@ -511,6 +520,8 @@ Deno.serve(async (req) => {
       const h = Number(em[1]);
       if (h > 0 && h <= 12 && (xinfo.maxH === null || h <= xinfo.maxH)) { await extRequest(branch, xinfo, h, String(body.sid ?? "")); escalate = false; }
     }
+    // v18.1: 반려동물 규정에 지어낸 이유(청결·알레르기·위생)를 붙인 문장은 뺀다
+    if (/강아지|반려|고양이|애완|펫/.test(msgs[msgs.length - 1].content)) text = text.replace(/[^.!?\n]*(알레르기|청결|위생)[^.!?\n]*[.!?]?[ \t]*/g, "").replace(/\n{3,}/g, "\n\n").trim() || "반려동물은 함께 올 수 없어요. 양해 부탁드려요 🐶";
     const toks = await secretTokens().catch(() => [] as string[]);
     if (toks.some((t) => text.includes(t))) { text = SAFE_PW; usage = { ...(usage ?? {}), redacted: true }; }
     const answer = text.replaceAll("[[ESCALATE]]", "").replace(/\[\[EXT:[^\]]*\]\]/g, "").replace(/\*\*/g, "").replace(/^#+\s*/gm, "").replace(/^(\s*)[-*]\s+/gm, "$1· ").trim();
