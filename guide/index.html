@@ -91,6 +91,17 @@ table.t td.bad{color:#FF8A8E;font-weight:700}
 .btn:focus-visible,.tabs a:focus-visible,.steps a:focus-visible,summary:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){details.sp>summary::after{transition:none}}
 .pk{list-style:none;margin:10px 0;padding:0;display:grid;gap:8px}.pk li{background:var(--panel2,#241F63);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.5}.pk a{color:var(--lamp,#FFB547);font-weight:700}.pk em{font-style:normal;color:var(--mute,#B3AFDF)}.pk small{color:var(--mute,#B3AFDF)}
+.near{margin-top:18px}.near h3{font-size:19px;font-weight:800}.near .nsub{color:var(--mute,#B3AFDF);font-size:14.5px;margin-top:4px}
+.nchips{display:flex;gap:8px;overflow-x:auto;margin:12px -16px 0;padding:0 16px 2px;scrollbar-width:none}.nchips::-webkit-scrollbar{display:none}
+.nchips button{flex:none;min-height:44px;font:700 14.5px Pretendard,sans-serif;color:var(--ink,#F3F1FF);background:var(--panel,#1C1850);border:1px solid rgba(166,162,214,.28);border-radius:999px;padding:0 15px;display:flex;align-items:center;gap:7px;cursor:pointer}
+.nchips button i{width:9px;height:9px;border-radius:50%;background:var(--c)}.nchips button[aria-pressed=true]{background:var(--lamp,#FFB547);color:#1a1300;border-color:var(--lamp,#FFB547)}.nchips button[aria-pressed=true] i{background:#1a1300}
+.nmap{margin-top:12px;background:var(--deep,#0E0C2C);border:1px solid rgba(166,162,214,.16);border-radius:18px;overflow:hidden;position:relative}.nmap svg{display:block;width:100%;height:auto}
+.nmap small{position:absolute;left:12px;bottom:9px;font-size:12px;color:var(--dim,#9E9AD6)}
+.nlist{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}.nlist li{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;background:var(--panel,#1C1850);border:1px solid rgba(166,162,214,.16);border-radius:14px;padding:11px 12px;min-height:64px}
+.nlist .no{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:15px;color:#16133F;background:var(--c)}
+.nlist b{display:block;font-size:15.5px}.nlist p{color:var(--mute,#B3AFDF);font-size:13.5px;margin:1px 0 0}.nlist em{font-style:normal;color:var(--lamp,#FFB547);font-weight:800}
+.nlist a{min-width:44px;min-height:44px;display:grid;place-items:center;border-radius:12px;border:1px solid rgba(166,162,214,.28);color:var(--ink,#F3F1FF)}.nlist a svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.near .nnote{color:var(--dim,#9E9AD6);font-size:12.5px;margin-top:10px}
 </style>
 </head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/"><img src="/assets/brand/logo/playn_logo.svg" alt="플레이앤 PlayN" style="height:1.15em;width:auto;display:block"></a></div></header>
@@ -104,7 +115,7 @@ const IMG="https://bjrgtoyjrggxmdexnwib.supabase.co/storage/v1/object/public/pla
 const HOST="010-8339-5818";
 const NM="https://map.naver.com/p/entry/place/";
 const B={
- hongdae:{place:"1550596186",park:[["새물결 노상공영주차장", "36010860", "350m · 걸어서 5분", "5분당 500원 (1시간 6,000원)", "매일 11:00~22:00 유료, 그 밖엔 무료"], ["경남1 노상공영주차장", "37060270", "320m · 걸어서 4분", "5분당 250원 (1시간 3,000원)", "월~토 11:00~21:00 유료, 일요일·공휴일 무료"], ["홍대 와이즈파크", "1200804429", "400m · 걸어서 5분", "모두의주차장 앱 24시간권 20,000원 · 심야권(17시~다음 날 10시) 12,000원", "통대관이면 가장 싸요. 앱에서 먼저 구매 후 입차"]],name:"홍대루프탑점",pc:"게이밍 PC 5대, 전 좌석 더블모니터 · 27인치 QHD 165Hz · 라이젠 5800X · RTX 3070 · RAM 16GB · SSD 1TB · KT 1기가 인터넷",short:"홍대루프탑",help:"hongdae",addr:"서울 마포구 동교동 158-19 몽달건물 4층",addr2:"몽달 출입문 왼쪽 유리문으로 들어와서 4층",map:IMG+"329f13b4-9cff-80c9-818c-dffbb000f06b.png",
+ hongdae:{place:"1550596186",ll:[37.55673863, 126.92235563],near:{"conv":[["CU 홍대입구역점","1023784602",37.556653,126.922214,""],["CU 홍대동교로점","1212361333",37.557093,126.92248,""],["이마트24 홍대역점","2037439634",37.555957,126.921479,""]],"mart":[["오아시스약국","1325080441",37.556754,126.92156,"약국"],["올리브영 홍대입구역점","1986689210",37.556266,126.923489,"화장품·생활"],["충남슈퍼","30991088",37.555442,126.924143,"슈퍼·마트"],["하모니마트 홍대입구점","1495794063",37.556781,126.924967,"슈퍼·마트"],["다이소 홍대입구점","1077222894",37.554532,126.922004,"생활용품"]],"cafe":[["메가MGC커피 동교삼거리점","1317905617",37.557991,126.92285,""],["컴포즈커피 홍대동교점","1929929891",37.556199,126.920645,""],["빽다방 홍대입구점","1129237664",37.554799,126.923628,""],["매머드익스프레스 연남점","1985707656",37.560052,126.921362,""]],"food":[["훠궈먹고 홍대점","2031832347",37.556778,126.924699,"중식당"],["레이몬드 홍대점","1126882398",37.556889,126.925411,"피자"],["오밀 홍대","2076798335",37.557461,126.925462,"양식"],["오쭈꾸미 홍대본점","2069011005",37.555796,126.925369,"주꾸미요리"]]},park:[["새물결 노상공영주차장", "36010860", "350m · 걸어서 5분", "5분당 500원 (1시간 6,000원)", "매일 11:00~22:00 유료, 그 밖엔 무료"], ["경남1 노상공영주차장", "37060270", "320m · 걸어서 4분", "5분당 250원 (1시간 3,000원)", "월~토 11:00~21:00 유료, 일요일·공휴일 무료"], ["홍대 와이즈파크", "1200804429", "400m · 걸어서 5분", "모두의주차장 앱 24시간권 20,000원 · 심야권(17시~다음 날 10시) 12,000원", "통대관이면 가장 싸요. 앱에서 먼저 구매 후 입차"]],name:"홍대루프탑점",pc:"게이밍 PC 5대, 전 좌석 더블모니터 · 27인치 QHD 165Hz · 라이젠 5800X · RTX 3070 · RAM 16GB · SSD 1TB · KT 1기가 인터넷",short:"홍대루프탑",help:"hongdae",addr:"서울 마포구 동교동 158-19 몽달건물 4층",addr2:"몽달 출입문 왼쪽 유리문으로 들어와서 4층",map:IMG+"329f13b4-9cff-80c9-818c-dffbb000f06b.png",
   door:"입실 비밀번호 · 컴퓨터 비밀번호 · 와이파이",
   game:[],
   gameImg:[IMG+"224f13b4-9cff-80c7-8994-d24738cf8acd.png",IMG+"224f13b4-9cff-8055-95f7-d89f58a5a313.png"],
@@ -117,7 +128,7 @@ const B={
   trouble:[["3대 있는 쪽 맨 오른쪽 PC 모니터가 가끔 안 들어와요","모니터 뒤 DC 전원선(동그란 플러그)을 뽑고 10초 기다린 뒤 다시 꽂아주세요. 바로 들어와요.",IMG+"playn_dc.jpg"]],
   light:"루프탑 조명 끄기 (켜두면 건물 정전·화재 위험)",
   trash:"싱크대 위쪽에 일반·음식물 쓰레기봉투가 있어요."},
- yeonnam:{place:"1212816279",park:[["홍대 와이즈파크", "1200804429", "320m · 걸어서 4분", "모두의주차장 앱 24시간권 20,000원 · 심야권(17시~다음 날 10시) 12,000원", "통대관이면 가장 싸요. 앱에서 먼저 구매 후 입차"], ["새물결 노상공영주차장", "36010860", "370m · 걸어서 5분", "5분당 500원 (1시간 6,000원)", "매일 11:00~22:00 유료, 그 밖엔 무료"], ["연남3 공영주차장", "1412725698", "640m · 걸어서 9분", "5분당 250원 (1시간 3,000원)", "11:00~22:00 유료, 그 밖엔 무료"]],name:"연남루프탑점",pc:"게이밍 PC 5대, 더블모니터 · 27인치 QHD 165Hz + 27인치 FHD 240Hz · 라이젠 7500F · RTX 4070 · RAM 32GB · SSD 2TB · 기업용 1기가 광랜",short:"연남루프탑",help:"yeonnam",addr:"서울 마포구 동교동 147-6 꼬꼬순이건물 3층",addr2:"꼬꼬순이 2층 계단으로 올라와서 3층",map:IMG+"329f13b4-9cff-8094-8ceb-f1be1c67110a.png",
+ yeonnam:{place:"1212816279",ll:[37.55890269, 126.92607798],near:{"conv":[["CU 홍익인간점","18358795",37.558264,126.92518,""],["GS25 홍대동교점","21731986",37.559125,126.924868,""],["이마트24 에너비스동교점","1884904949",37.559848,126.926829,""]],"mart":[["행복약국","19535200",37.559204,126.926234,"약국"],["올리브영 홍대공항철도역점","1773784892",37.558403,126.92532,"화장품·생활"],["홍대마트24시","1415963479",37.55886,126.927363,"슈퍼·마트"],["다이소 홍대2호점","1290667688",37.55779,126.92555,"생활용품"],["롯데마이슈퍼 창천점","18242434",37.558375,126.928483,"슈퍼·마트"]],"cafe":[["빽다방 연남숲길점","1904397600",37.558764,126.924816,""],["메가MGC커피 연남숲길1호점","1913335346",37.5587,126.924783,""],["매머드익스프레스 홍대경의선숲길점","1268474889",37.557499,126.927225,""],["컴포즈커피 홍대연남동점","1238384298",37.559882,126.921335,""]],"food":[["오밀 홍대","2076798335",37.557461,126.925462,"양식"],["테이커테이블 연남점","1858568345",37.560541,126.92462,"양식"],["연하동 연남본점","1668003266",37.560499,126.923536,"일식당"],["양식구옥","1129896368",37.561691,126.925552,"양식"]]},park:[["홍대 와이즈파크", "1200804429", "320m · 걸어서 4분", "모두의주차장 앱 24시간권 20,000원 · 심야권(17시~다음 날 10시) 12,000원", "통대관이면 가장 싸요. 앱에서 먼저 구매 후 입차"], ["새물결 노상공영주차장", "36010860", "370m · 걸어서 5분", "5분당 500원 (1시간 6,000원)", "매일 11:00~22:00 유료, 그 밖엔 무료"], ["연남3 공영주차장", "1412725698", "640m · 걸어서 9분", "5분당 250원 (1시간 3,000원)", "11:00~22:00 유료, 그 밖엔 무료"]],name:"연남루프탑점",pc:"게이밍 PC 5대, 더블모니터 · 27인치 QHD 165Hz + 27인치 FHD 240Hz · 라이젠 7500F · RTX 4070 · RAM 32GB · SSD 2TB · 기업용 1기가 광랜",short:"연남루프탑",help:"yeonnam",addr:"서울 마포구 동교동 147-6 꼬꼬순이건물 3층",addr2:"꼬꼬순이 2층 계단으로 올라와서 3층",map:IMG+"329f13b4-9cff-8094-8ceb-f1be1c67110a.png",
   door:"입실 비밀번호 · 컴퓨터 비밀번호 · 와이파이",
   game:["장비 USB에는 기호·알파벳·숫자가 표시돼 있어요. 같은 표시끼리 모아 진열대에 두고, 키보드는 짝을 맞춰 꽂아주세요"],
   gameExtraImg:IMG+"224f13b4-9cff-80a3-ac30-c6028760bcac.jpg",
@@ -131,7 +142,7 @@ const B={
   trouble:[],
   light:"루프탑 조명 플러그 뽑기 (켜두면 정전·화재 위험)",
   trash:"들어오자마자 있는 선반에 일반·음식물 쓰레기봉투가 있어요. 봉투가 없으면 분리수거 봉투에 담아 3층 입구에 두세요 (음식물은 분리수거 봉투 2장을 겹쳐서)."},
- yeontral:{place:"2088720565",park:[["연남3 공영주차장", "1412725698", "240m · 걸어서 3분", "5분당 250원 (1시간 3,000원)", "11:00~22:00 유료, 그 밖엔 무료"], ["연남4 노상공영주차장", "1870324421", "350m · 걸어서 5분", "5분당 250원 (1시간 3,000원)", "11:00~22:00 유료, 그 밖엔 무료"], ["홍대 와이즈파크", "1200804429", "630m · 걸어서 8분", "모두의주차장 앱 24시간권 20,000원 · 심야권(17시~다음 날 10시) 12,000원", "통대관이면 가장 싸요. 앱에서 먼저 구매 후 입차"]],name:"연트럴파크점",pc:"게이밍 PC 5대, 더블모니터 · 24인치 FHD 320Hz + 34인치 QHD 165Hz · 라이젠 9600X / i7-13700K · RTX 5070 / 4070 · RAM 32GB · SSD 1TB · 기업용 1기가 광랜",short:"연트럴파크",help:"yeontral",addr:"서울 마포구 연남동 260-28 계림빌딩 5층",addr2:"1층 유키모찌 연남점, 2층 유언비어가 있는 건물의 맨 위층(5층)",map:IMG+"329f13b4-9cff-8043-8853-e21c0d5502c3.png",
+ yeontral:{place:"2088720565",ll:[37.56129859, 126.92445428],near:{"conv":[["CU 연남아지트점","1370806865",37.561723,126.924128,""],["세븐일레븐 연남동교로점","1728701372",37.561802,126.924789,""],["세븐일레븐 동교숲길점","1740270699",37.560603,126.924429,""]],"mart":[["연남약국","1714018114",37.559504,126.924527,"약국"],["올리브영 동교동점","677003187",37.558556,126.923307,"화장품·생활"],["럭키할인마트","18801190",37.560054,126.921019,"슈퍼·마트"],["홈플러스익스프레스 연남점","18373102",37.563458,126.921224,"슈퍼·마트"],["다이소 홍대2호점","1290667688",37.55779,126.92555,"생활용품"]],"cafe":[["빽다방 연남센트럴점","1813514769",37.562344,126.924506,""],["메가MGC커피 경의선숲길점","2056377712",37.560238,126.92457,""],["매머드익스프레스 연남점","1985707656",37.560052,126.921362,""],["컴포즈커피 홍대연남동점","1238384298",37.559882,126.921335,""]],"food":[["테이커테이블 연남점","1858568345",37.560541,126.92462,"양식"],["연하동 연남본점","1668003266",37.560499,126.923536,"일식당"],["카쿠시타","1331305271",37.561879,126.926116,"일식당"],["미쁘동 본점","1685805793",37.562112,126.926205,"일식당"]]},park:[["연남3 공영주차장", "1412725698", "240m · 걸어서 3분", "5분당 250원 (1시간 3,000원)", "11:00~22:00 유료, 그 밖엔 무료"], ["연남4 노상공영주차장", "1870324421", "350m · 걸어서 5분", "5분당 250원 (1시간 3,000원)", "11:00~22:00 유료, 그 밖엔 무료"], ["홍대 와이즈파크", "1200804429", "630m · 걸어서 8분", "모두의주차장 앱 24시간권 20,000원 · 심야권(17시~다음 날 10시) 12,000원", "통대관이면 가장 싸요. 앱에서 먼저 구매 후 입차"]],name:"연트럴파크점",pc:"게이밍 PC 5대, 더블모니터 · 24인치 FHD 320Hz + 34인치 QHD 165Hz · 라이젠 9600X / i7-13700K · RTX 5070 / 4070 · RAM 32GB · SSD 1TB · 기업용 1기가 광랜",short:"연트럴파크",help:"yeontral",addr:"서울 마포구 연남동 260-28 계림빌딩 5층",addr2:"1층 유키모찌 연남점, 2층 유언비어가 있는 건물의 맨 위층(5층)",map:IMG+"329f13b4-9cff-8043-8853-e21c0d5502c3.png",
   door:"1층·5층 출입문 · 2층 화장실 · 컴퓨터 비밀번호 · 와이파이",
   toilet:"실내에는 소변기만 있어요 (사용 후 물 내리기). 좌변기는 2층 유언비어 층 플레이앤 전용 화장실을 써주세요. 비밀번호는 체크인 화면에 같이 나와요",
   game:["모든 게이밍 장비는 벽면의 '게이밍 장비 허브'에만 연결해 주세요","모니터암은 화면을 손가락으로 누르지 말고 테두리를 손바닥으로 잡고 조절해 주세요"],
@@ -163,6 +174,23 @@ const ICON={
  alert:'<path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/>'
 };
 const ic=n=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+ICON[n]+'</svg>';
+/* 2026-12-23 주변 편의시설 약도: 지점을 가운데 두고 100m 간격 원으로 거리를 보여줌 */
+const NCAT={conv:["편의점","#FFB547"],mart:["마트·생활","#3DDC97"],cafe:["가성비 커피","#8FA3FF"],food:["맛집","#FF7AA2"]};
+let NG=null;
+function nearHTML(g,cur){NG=g;const rad=x=>x*Math.PI/180,xy=p=>[(p[3]-g.ll[1])*Math.cos(rad(g.ll[0]))*111320,(p[2]-g.ll[0])*111320];
+ const all=k=>g.near[k].map(p=>{const [x,y]=xy(p),d=Math.round(Math.hypot(x,y)*1.3/10)*10;return{p,x,y,d,min:Math.max(1,Math.ceil(d/67))}}).sort((a,b)=>a.d-b.d);
+ const L=all(cur),col=NCAT[cur][1],far=Math.max(250,...Object.keys(NCAT).flatMap(k=>all(k).map(i=>Math.hypot(i.x,i.y)))),S=128/far,cx=179,cy=150;
+ let s=`<rect width="358" height="300" fill="#0E0C2C"/>`;for(let r=100;r<=far+60;r+=100)s+=`<circle cx="${cx}" cy="${cy}" r="${(r*S).toFixed(1)}" fill="none" stroke="rgba(166,162,214,.22)" stroke-dasharray="3 5"/>`;
+ Object.keys(NCAT).filter(k=>k!==cur).forEach(k=>all(k).forEach(i=>s+=`<circle cx="${(cx+i.x*S).toFixed(1)}" cy="${(cy-i.y*S).toFixed(1)}" r="4" fill="rgba(166,162,214,.3)"/>`));
+ L.forEach((i,n)=>{const X=(cx+i.x*S).toFixed(1),Y=(cy-i.y*S).toFixed(1);s+=`<line x1="${cx}" y1="${cy}" x2="${X}" y2="${Y}" stroke="${col}" stroke-opacity=".35" stroke-width="1.5"/><circle cx="${X}" cy="${Y}" r="13" fill="${col}"/><text x="${X}" y="${+Y+5}" text-anchor="middle" font-size="14" font-weight="800" fill="#16133F">${n+1}</text>`});
+ s+=`<circle cx="${cx}" cy="${cy}" r="20" fill="rgba(255,46,110,.25)"/><circle cx="${cx}" cy="${cy}" r="9" fill="#FF2E6E" stroke="#fff" stroke-width="2.5"/><rect x="${cx-34}" y="${cy-44}" width="68" height="22" rx="11" fill="#F3F1FF"/><text x="${cx}" y="${cy-29}" text-anchor="middle" font-size="12" font-weight="800" fill="#16133F">플레이앤</text>`;
+ return `<h3>걸어서 갈 수 있는 주변 가게</h3><p class="nsub">장 볼 곳, 커피, 약국, 밥집까지. 화살표를 누르면 네이버 지도가 열려요.</p>
+ <div class="nchips" role="group" aria-label="주변 시설 종류">${Object.entries(NCAT).map(([k,v])=>`<button type="button" style="--c:${v[1]}" aria-pressed="${k===cur}" data-nc="${k}"><i></i>${v[0]}</button>`).join("")}</div>
+ <div class="nmap"><svg viewBox="0 0 358 300" role="img" aria-label="${g.name} 주변 ${NCAT[cur][0]} 약도">${s}</svg><small>원 하나 = 100m · 위쪽이 북쪽</small></div>
+ <ul class="nlist">${L.map((i,n)=>`<li style="--c:${col}"><span class="no">${n+1}</span><div><b>${i.p[0]}</b><p><em>걸어서 ${i.min}분</em> · 약 ${i.d}m${i.p[4]?" · "+i.p[4]:""}</p></div><a href="${NM}${i.p[1]}" target="_blank" rel="noopener" aria-label="${i.p[0]} 네이버 지도에서 보기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></li>`).join("")}</ul>
+ <p class="nnote">${cur==="food"?"맛집은 네이버 방문자 리뷰가 많은 가까운 식당이에요. ":""}거리와 시간은 어림값이에요 (2026년 12월 네이버 지도 기준). 영업시간은 지도에서 확인해 주세요.</p>`}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-nc]");if(!b||!NG)return;const el=document.getElementById("near");if(el){el.innerHTML=nearHTML(NG,b.dataset.nc);const on=el.querySelector('[aria-pressed="true"]');if(on)on.focus({preventScroll:true})}});
+
 const Q=new URLSearchParams(location.search),key=Q.get("b");let tok=Q.get("k");
 if(!tok){try{tok=localStorage.getItem("pn_in_k")||""}catch(e){}}
 const li=(a,c)=>a.map(x=>'<li'+(c?' class="'+c+'"':'')+'>'+x+'</li>').join("");
@@ -211,6 +239,7 @@ if(g){
    <div class="row">${ic("bag")}<div><b>입실 전 짐 보관</b><span>앞 예약 상황에 따라 가능해요. 호스트에게 먼저 연락 주세요</span></div></div>
    ${g.toilet?`<div class="row">${ic("wc")}<div><b>화장실</b><span>${g.toilet}</span></div></div>`:""}
   </div>
+  ${g.near?`<div class="near" id="near">${nearHTML(g,"conv")}</div>`:""}
   ${tok?`<details class="ph"><summary>건물 입구 사진 보기</summary><img src="${g.map}" alt="${g.name} 건물 입구 사진" loading="lazy"></details>`:`<p class="note">건물 입구 사진은 예약 확정 문자로 받은 안내 링크에서 보여요.</p>`}
  </section>
 
