@@ -268,7 +268,7 @@ def branch_page(b, prices):
     <div style="overflow-x:auto"><table class="price"><thead><tr><th>패키지</th><th>평일</th><th>금요일·<br>공휴일 전날</th><th>토요일·<br>연휴 중</th><th>일요일·<br>공휴일 당일</th></tr></thead><tbody>{rows}</tbody></table></div>
     <p class="note">표가 잘리면 옆으로 밀어보세요 · 5명까지 기본, 6번째 사람부터 1명당 2만원 · 바베큐 1인 1만원 · N CREW 멤버는 빈 날짜를 특가로 신청할 수 있어요.</p>
     <div class="pcalc"><h3>우리 몇 명이면 1인 얼마?</h3>
-      <div class="pc-row"><label>날짜<input type="date" id="pcD"></label><label>패키지<select id="pcK"><option value="night">야간 19:00~익일 09:30</option><option value="day">주간 11:00~17:30</option><option value="full">통대관 12:00~익일 10:00</option></select></label><label>인원<input type="number" id="pcN" min="1" max="16" value="6" inputmode="numeric"></label><label class="pc-bbq"><input type="checkbox" id="pcB"> 바베큐</label></div>
+      <div class="pc-row"><label>날짜<input type="date" id="pcD"></label><label>패키지<select id="pcK"><option value="night">야간 19:00~익일 09:30</option><option value="day">주간 11:00~17:30</option><option value="full">통대관 12:00~익일 10:00</option></select></label><label>인원<input type="number" id="pcN" min="1" max="{7 if b['slug'] == 'yeontral' else 16}" value="{5 if b['slug'] == 'yeontral' else 6}" inputmode="numeric"></label><label class="pc-bbq"><input type="checkbox" id="pcB"> 바베큐</label></div>
       <div class="pc-out" id="pcO" aria-live="polite">요금을 불러오는 중이에요</div>
       <a class="btn pink" href="/me/?b={b['code']}#book" style="margin-top:12px">이 날짜 홈페이지로 예약 →</a>
     </div>
@@ -276,7 +276,7 @@ def branch_page(b, prices):
 <script>(function(){{const BRN="{b['name']}",$=i=>document.getElementById(i),ymd=d=>d.toISOString().slice(0,10),add=(s,n)=>ymd(new Date(new Date(s+"T00:00:00Z").getTime()+n*864e5));let M=null;
 const TN={{A:"평일",B:"금요일·공휴일 전날",C:"토요일·연휴 중",D:"일요일·공휴일 당일"}};
 function tier(d){{if((M.force_c||[]).includes(d.slice(5)))return"C";const off=x=>(M.holidays||[]).includes(x)||[0,6].includes(new Date(x+"T00:00:00Z").getUTCDay());const a=off(d),b=off(add(d,1));return!a&&!b?"A":!a&&b?"B":a&&b?"C":"D"}}
-function calc(){{if(!M)return;const d=$("pcD").value,k=$("pcK").value,n=Math.max(1,Math.min(16,+$("pcN").value||1)),o=$("pcO");if(!d){{o.textContent="날짜를 골라주세요";return}}
+function calc(){{if(!M)return;const d=$("pcD").value,k=$("pcK").value,n=Math.max(1,Math.min(BRN==="연트럴파크점"?7:16,+$("pcN").value||1)),o=$("pcO");if(+$("pcN").value>n)$("pcN").value=n;if(!d){{o.textContent="날짜를 골라주세요";return}}
 const t=tier(d),base=M.prices?.[BRN]?.[k]?.[t];if(!base){{o.textContent="요금은 010-8339-5818로 문의해 주세요";return}}
 const extra=Math.max(0,n-5)*20000,bbq=$("pcB").checked?n*10000:0,tot=base+extra+bbq,per=Math.ceil(tot/n/100)*100;
 o.innerHTML=`<span class="tier">${{TN[t]}} 요금</span> 총 <b>${{tot.toLocaleString()}}원</b><br><span class="per">${{n}}명이면 1인 <b>${{per.toLocaleString()}}원</b></span><br><small>기본 ${{base.toLocaleString()}}원${{extra?` + 인원 추가 ${{extra.toLocaleString()}}원`:""}}${{bbq?` + 바베큐 ${{bbq.toLocaleString()}}원`:""}} · 보증금 별도(퇴실 후 환급)</small>`}}
