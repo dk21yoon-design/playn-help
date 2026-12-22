@@ -187,7 +187,11 @@ async function priceFacts(branch: string | null, msgs: { role: string; content: 
     else {
       const ex = Math.max(0, n - 5) * 20000;
       out.push(`${n}명 추가 요금 = ${ex.toLocaleString("en-US")}원. 아래는 추가 요금까지 더한 ${n}명 정가 총액이야(보증금 20만원은 따로 맡겼다가 돌려받는 돈이라 총액에 더하지 마).`);
+      // v17.1: 이미 고른 지점은 되묻지 않음
+      const mine = !!branch && !(branch === "연트럴파크점" && n > 7);
+      if (branch) out.push(mine ? `손님은 이미 ${branch}을 골랐어. 지점을 다시 묻지 말고 ${branch} 금액으로 바로 답해.` : `손님이 고른 연트럴파크점은 정원을 넘어. 지점을 되묻지 말고 홍대·연남루프탑점 금액을 바로 알려줘.`);
       for (const b of Object.keys(P)) {
+        if (mine && b !== branch) continue;
         if (b === "연트럴파크점" && n > 7) { out.push(`연트럴파크점: 최대 7명이라 ${n}명은 이용할 수 없어.`); continue; }
         out.push(`${b}: ` + Object.keys(PK).map((k) => `${PK[k]}(` + ["A", "B", "C", "D"].map((g) => `${TN[g]} ${(Number(P[b]?.[k]?.[g] ?? 0) + ex).toLocaleString("en-US")}원`).join(", ") + ")").join(" / "));
       }
