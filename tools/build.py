@@ -321,9 +321,14 @@ POST_CSS = """
 
 EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿⬀-⯿️‍]+")
 def clean_txt(s): return re.sub(r"\s+", " ", EMOJI.sub(" ", s or "")).strip()
+def strip_labels(s):
+    """2026-12-23 SEO: 제작용 꼬리표를 손님이 보는 제목에서 뺀다. '(게임 이름 DM)' '(투표형 카드뉴스)' '(빌드ID …)', 앞의 'C '·'WM12 '"""
+    if "카드뉴스)" in s: s = re.sub(r"^C\s+", "", s)
+    s = re.sub(r"^WM\d+\s+", "", s)
+    return re.sub(r"\s*\((?:게임 이름 DM|[^()]*카드뉴스|빌드ID[^()]*)\)", "", s).strip()
 def seo_title(p, full=False):
     """2026-12-05 SEO: 인스타 캡션(친구 태그·이모지) 대신 시리즈 제목에서 검색용 제목을 만든다. 게임 이름을 앞에, 60자 안."""
-    s = clean_txt(re.sub(r"^(\s*\[[^\]]*\]\s*)+", "", p["series"] or "")) or clean_txt(p["headline"])
+    s = strip_labels(clean_txt(re.sub(r"^(\s*\[[^\]]*\]\s*)+", "", p["series"] or ""))) or clean_txt(p["headline"])
     if ", " in s and (p["series"] or "").startswith("[데일리]"):  # 게임 소개 편만 '게임 이름 — 설명' 순서로
         lead, name = s.rsplit(", ", 1)
         if 2 <= len(name) <= 45: s = f"{name} — {lead}"
@@ -340,7 +345,7 @@ def post_page(p, cats, related):
     if p["video"]:
         media = f'<video src="{E(p["video"])}" poster="{E(p["cover"] or "")}" controls playsinline preload="metadata"></video>'
     else:
-        media = '<div class="cards">' + "".join(f'<img src="{E(u)}" alt="{E(p["series"])} {i+1}번째 카드" loading="{"eager" if i==0 else "lazy"}">' for i, u in enumerate(p["images"])) + "</div>"
+        media = '<div class="cards">' + "".join(f'<img src="{E(u)}" alt="{E(seo_title(p, True))} {i+1}번째 카드" loading="{"eager" if i==0 else "lazy"}">' for i, u in enumerate(p["images"])) + "</div>"
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": title[:110], "datePublished": p["date"], "image": [p["cover"]] if p["cover"] else [],
           "author": {"@type": "Organization", "name": "플레이앤 Play N"}, "publisher": {"@type": "Organization", "name": "플레이앤 Play N"}, "mainEntityOfPage": f"{SITE}/m/{p['id']}/"}
     rel = "".join(f'<a href="/m/{r["id"]}/"><img src="{E(r["cover"] or "")}" alt="{E(seo_title(r))} 표지" loading="lazy">{E(seo_title(r)[:40])}</a>' for r in related)
@@ -509,7 +514,7 @@ def main():
         d = os.path.join(ROOT, b["slug"]); os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w").write(branch_page(b, meta["prices"]))
         urls.append((f"{SITE}/{b['slug']}/", "weekly", "0.9"))
-    urls += [(f"{SITE}/gear/", "weekly", "0.8"), (f"{SITE}/plan/", "monthly", "0.8"), (f"{SITE}/league/", "daily", "0.8"),
+    urls += [(f"{SITE}/book/", "weekly", "0.9"), (f"{SITE}/gear/", "weekly", "0.8"), (f"{SITE}/plan/", "monthly", "0.8"), (f"{SITE}/league/", "daily", "0.8"),
              (f"{SITE}/reviews/", "daily", "0.8"), (f"{SITE}/worlds/", "monthly", "0.3"), (f"{SITE}/m/", "daily", "0.8")]  # 2026-12-05: /meet/ 는 noindex라 사이트맵에서 뺌, 롤드컵은 대회 끝나 우선순위 낮춤
     for f in FOR_PAGES:
         d = os.path.join(ROOT, "for", f["slug"]); os.makedirs(d, exist_ok=True)
