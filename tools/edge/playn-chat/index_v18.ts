@@ -1,4 +1,4 @@
-// playn-chat v18 (2026-12-23): 오늘·내일·날짜가 나오면 요일과 그 날 빈자리를 서버가 뽑아 AI에 넘김
+// playn-chat v18.2 (2026-12-23): 날짜가 정해지면 금액을 하나씩만 넘김 / v18: 오늘·내일·날짜가 나오면 요일과 그 날 빈자리를 서버가 뽑아 AI에 넘김
 // playn-chat v17 (2026-12-23): 인원·날짜가 나오면 서버가 요금을 먼저 계산해 AI에 넘김(암산 오류 방지)
 // playn-chat v16 (2026-12-23): 예비 답변(FAQ 엔진)을 실제 판매 물품·N CREW 혜택에 맞춤, 시험 모드에서 gemini 모델 비교 가능
 // playn-chat v15.4 (2026-11-15): 비밀번호 값 유출 차단(지식 줄 제거 + 답변 최종 검사) / v15.2 (2026-11-15): 무효 키 건너뛰기·AI 12초 넘으면 FAQ로 / v15 (2026-11-14): 무료 운영
@@ -194,36 +194,41 @@ async function priceFacts(branch: string | null, msgs: { role: string; content: 
     const d = add(today, off);
     if (!dates.includes(d)) dates.push(d);
   }
-  if (dates.length) {
+  // v18.2: 날짜가 정해지면 그 날짜·지점·패키지의 금액을 하나씩만 넘긴다 (AI가 다시 더하지 않게)
+  const N = n && n > 0 && n <= 16 ? n : 0;
+  const ex = Math.max(0, (N || 5) - 5) * 20000;
+  const who = N ? `${N}명 총액` : "5명 기준";
+  const fits = (b: string) => !(b === "연트럴파크점" && N > 7);
+  const mine = !!branch && fits(branch);
+  const W = (v: number) => v.toLocaleString("en-US") + "원";
+  if (n && n > 16) out.push(`${n}명은 한 지점 최대 인원(16명)을 넘어. 요금을 계산하지 말고 단체 문의(playn.kr/inquiry)나 호스트로 안내해.`);
+  if (N && branch) out.push(mine ? `손님은 이미 ${branch}을 골랐어. 지점을 다시 묻지 말고 ${branch} 금액으로 바로 답해.` : `손님이 고른 연트럴파크점은 정원을 넘어. 지점을 되묻지 말고 홍대·연남루프탑점 금액을 바로 알려줘.`);
+  if (N > 7) out.push(`연트럴파크점: 최대 7명이라 ${N}명은 이용할 수 없어.`);
+  if (dates.length && !(n && n > 16)) {
     wantLive = true;
     const days: any[] = (await live().catch(() => null))?.days ?? [];
     for (const d of dates.slice(0, 3)) {
-      const md = `${Number(d.slice(5, 7))}/${Number(d.slice(8))}`;
-      out.push(`${md}(${d})은 ${"일월화수목금토"[new Date(d + "T00:00:00Z").getUTCDay()]}요일이고 ${TN[tier(d)]} 요금이야. 요일은 이대로 말해.`);
+      const md = `${Number(d.slice(5, 7))}/${Number(d.slice(8))}`, g = tier(d);
+      out.push(`${md}(${d})은 ${"일월화수목금토"[new Date(d + "T00:00:00Z").getUTCDay()]}요일이고 ${TN[g]} 요금이야. 날짜와 요일은 이대로 말해.`);
       const day = days.find((x) => x.date === d);
-      if (!day) { out.push(`${md} 빈자리는 표(오늘부터 7일)에 없어. 빈자리 여부는 playn.kr/book 에서 날짜를 고르면 바로 보인다고 안내해.`); continue; }
-      for (const b of Object.keys(day.branches ?? {})) {
-        if (branch && b !== branch) continue;
-        // v18.1: 패키지마다 '예약 가능'·'마감'을 따로 적는다 (빠진 패키지를 빈자리로 읽는 오답 방지)
-        const f = Object.entries(day.branches[b]).map(([k, s]: any) => s.free ? `${PK[k]} = 예약 가능 ${Number(s.deal).toLocaleString("en-US")}원${s.rate > 0 ? `(N CREW 특가 ${s.rate}%)` : ""}` : `${PK[k]} = 마감(예약 불가)`);
-        out.push(`${md} ${b} (5명 기준): ${f.join(" / ")}. 빈자리를 물으면 이 줄 그대로 답하고, 마감인 패키지를 가능하다고 말하지 마.`);
-      }
-    }
-  }
-  if (n && n > 0) {
-    if (n > 16) out.push(`${n}명은 한 지점 최대 인원(16명)을 넘어. 요금을 계산하지 말고 단체 문의(playn.kr/inquiry)나 호스트로 안내해.`);
-    else {
-      const ex = Math.max(0, n - 5) * 20000;
-      out.push(`${n}명 추가 요금 = ${ex.toLocaleString("en-US")}원. 아래는 추가 요금까지 더한 ${n}명 정가 총액이야(보증금 20만원은 따로 맡겼다가 돌려받는 돈이라 총액에 더하지 마).`);
-      // v17.1: 이미 고른 지점은 되묻지 않음
-      const mine = !!branch && !(branch === "연트럴파크점" && n > 7);
-      if (branch) out.push(mine ? `손님은 이미 ${branch}을 골랐어. 지점을 다시 묻지 말고 ${branch} 금액으로 바로 답해.` : `손님이 고른 연트럴파크점은 정원을 넘어. 지점을 되묻지 말고 홍대·연남루프탑점 금액을 바로 알려줘.`);
       for (const b of Object.keys(P)) {
-        if (mine && b !== branch) continue;
-        if (b === "연트럴파크점" && n > 7) { out.push(`연트럴파크점: 최대 7명이라 ${n}명은 이용할 수 없어.`); continue; }
-        out.push(`${b}: ` + Object.keys(PK).map((k) => `${PK[k]}(` + ["A", "B", "C", "D"].map((g) => `${TN[g]} ${(Number(P[b]?.[k]?.[g] ?? 0) + ex).toLocaleString("en-US")}원`).join(", ") + ")").join(" / "));
+        if ((mine && b !== branch) || !fits(b)) continue;
+        const parts = Object.keys(PK).map((k) => {
+          const reg = Number(P[b]?.[k]?.[g] ?? 0) + ex, s = day?.branches?.[b]?.[k];
+          if (!s) return `${PK[k]} 정가 ${W(reg)}`;
+          if (!s.free) return `${PK[k]} = 마감(예약 불가)`;
+          return `${PK[k]} = 예약 가능, 정가 ${W(reg)}` + (s.rate > 0 ? `, N CREW 특가 ${s.rate}%면 ${W(Number(s.deal) + ex)}` : "");
+        });
+        out.push(`${md} ${b} (${who}): ${parts.join(" / ")}.`);
       }
-      if (ex) out.push(`특가 가격(5명 기준)으로 답할 때는 특가 가격에 ${ex.toLocaleString("en-US")}원을 더해.`);
+      if (!day) out.push(`${md}은 빈자리 표(오늘부터 7일) 밖이야. 빈자리는 playn.kr/book 에서 날짜를 고르면 바로 보인다고 안내해.`);
+    }
+    out.push("빈자리와 요금은 위 줄의 숫자를 그대로 써. 마감인 패키지를 가능하다고 말하지 마. 금액을 다시 더하거나 빼지 마(인원 추가 요금은 이미 들어 있어). 보증금 20만원은 따로 맡겼다가 돌려받는 돈이라 총액에 더하지 마.");
+  } else if (N) {
+    out.push(`${N}명 추가 요금 = ${W(ex)}. 아래는 추가 요금까지 더한 ${N}명 정가 총액이야(보증금 20만원은 따로 맡겼다가 돌려받는 돈이라 총액에 더하지 마).`);
+    for (const b of Object.keys(P)) {
+      if ((mine && b !== branch) || !fits(b)) continue;
+      out.push(`${b}: ` + Object.keys(PK).map((k) => `${PK[k]}(` + ["A", "B", "C", "D"].map((g) => `${TN[g]} ${W(Number(P[b]?.[k]?.[g] ?? 0) + ex)}`).join(", ") + ")").join(" / "));
     }
   }
   return out.length ? `[서버가 미리 계산한 값 - 요금은 직접 계산하지 말고 반드시 이 숫자를 그대로 써]\n${out.join("\n")}` : "";
