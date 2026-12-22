@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>필기를 팟캐스트로 만드는 문장 7개 · AI 문방구</title>
+<meta name="description" content="수업 필기 사진을 제미나이 노트북에 올려 한국어 팟캐스트로 듣는 순서와 과목별로 바로 붙여 넣는 문장 7개, 듣기 전에 확인할 점을 모았어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 필기</p><h1>필기 한 장이<br><em>팟캐스트로</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 과목에 맞는 문장을 골라 붙여 넣으세요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>필기를 팟캐스트로 만드는 순서</h2><div class="card"><ol class="steps"><li><strong>제미나이 노트북 열기</strong><p>notebook.google.com 에서 구글 계정으로 로그인해요. 무료 계정도 쓸 수 있고 하루 생성량에 한도가 있어요.</p></li><li><strong>필기 사진 올리기</strong><p>소스 추가 → 파일 업로드. 손글씨 사진, PDF, 수업 녹음도 돼요.</p></li><li><strong>스튜디오 → AI 오디오 오버뷰</strong><p>형식을 고르고 언어를 한국어로 맞춰요.</p></li><li><strong>한 줄 적고 지금 생성</strong><p>몇 분에서 십몇 분 정도 걸려요. 그동안 다른 창을 봐도 돼요.</p></li></ol></div><h2><b>02</b>형식 고르기</h2><div class="card"><ul><li>심층 분석: 두 사람이 대화하며 길게 풀어 줘요</li><li>요약: 2분 이내로 핵심만 들려줘요</li><li>몰입형(베타): 음악과 효과음이 들어가요</li></ul></div><h2><b>03</b>바로 붙여 넣는 문장</h2><div class="card"><h3>① 시험 하루 전</h3><p>영상에 나온 문장</p><div class="copy" data-c>시험 하루 전이라고 생각하고, 헷갈리기 쉬운 부분을 먼저 짚어 줘. 고등학생이 듣기 쉽게 비유를 넣어 줘.<button type="button">복사</button></div></div><div class="card"><h3>② 과학</h3><p>순서가 있는 단원</p><div class="copy" data-c>과정이 일어나는 순서대로 설명해 줘. 단계마다 들어가는 것과 나오는 것을 말하고, 마지막에 순서를 한 번 더 정리해 줘.<button type="button">복사</button></div></div><div class="card"><h3>③ 역사</h3><p>연도보다 흐름</p><div class="copy" data-c>연도를 나열하지 말고 왜 그 일이 일어났는지 이야기처럼 이어 줘. 시험에 나올 인물과 사건 이름은 두 번씩 말해 줘.<button type="button">복사</button></div></div><div class="card"><h3>④ 영어 단어</h3><p>듣고 따라 하기</p><div class="copy" data-c>단어를 하나씩 읽고, 뜻을 말하기 전에 3초 쉬어 줘. 단어마다 짧은 예문을 하나씩 넣어 줘.<button type="button">복사</button></div></div><div class="card"><h3>⑤ 사회·법</h3><p>비슷한 개념 구분</p><div class="copy" data-c>헷갈리는 개념끼리 짝을 지어 차이를 설명해 줘. 짝마다 생활 속 예시를 하나씩 넣어 줘.<button type="button">복사</button></div></div><div class="card"><h3>⑥ 묻고 답하기</h3><p>복습용</p><div class="copy" data-c>한 사람이 문제를 내고 다른 사람이 잠깐 생각한 뒤 답하는 식으로 진행해 줘. 문제는 5개, 내가 넣은 필기 안에서만 내 줘.<button type="button">복사</button></div></div><div class="card"><h3>⑦ 발표 연습</h3><p>조별 과제</p><div class="copy" data-c>이 자료를 처음 듣는 사람이 물어볼 만한 질문을 던지고 답하는 대화로 만들어 줘.<button type="button">복사</button></div></div><h2><b>04</b>듣기 전에</h2><div class="card"><ul><li>AI가 만든 소리라 틀린 내용이 섞일 수 있어요. 숫자와 용어는 교과서로 확인하세요</li><li>사진이 흐리면 글자를 잘못 읽어요. 올린 뒤 요약이 필기와 맞는지 먼저 보기</li><li>쉬는 시간이나 문제 수는 부탁한 대로 안 나올 때가 있어요. 다시 만들어 보세요</li><li>다운로드해 두면 이동할 때도 들을 수 있어요</li><li>친구 필기나 유료 교재는 허락을 받고 올리기</li></ul></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
