@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>사진으로 줌 영상 만드는 클로드 문장 · AI 문방구</title>
+<meta name="description" content="사진 5~10장을 올리면 앞 사진이 다음 사진 위 액자가 되며 이어지는 세로 영상을 MP4로 받는 클로드 문장과 파일이 안 나올 때 고치는 법을 모았어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 줌</p><h1>사진 몇 장으로<br><em>줌 영상</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 사진을 먼저 올리고 문장을 그대로 붙여 넣으세요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>순서</h2><div class="card"><ol class="steps"><li><strong>사진 고르기</strong><p>5~10장이 보기 좋아요. 파일 이름을 1, 2, 3 순서로 바꿔 두면 순서가 섞이지 않아요.</p></li><li><strong>클로드 채팅창에 올리기</strong><p>사진을 한꺼번에 올리고 ①번 문장을 붙여 넣어요.</p></li><li><strong>기다렸다가 받기</strong><p>저희는 사진 6장으로 3분쯤 걸렸고 12초짜리 세로 영상이 나왔어요.</p></li></ol></div><h2><b>02</b>바로 붙여 넣는 문장</h2><div class="card"><h3>① 줄어드는 액자</h3><p>영상에 나온 문장</p><div class="copy" data-c>이 사진 (6)장으로 세로 9:16 영상을 만들어 줘. 지금 보이는 사진이 점점 작아져서 다음 사진 위의 작은 액자가 되고, 다음 사진이 화면을 꽉 채우는 걸 끝까지 이어 줘. 순서는 1번부터 (6)번, 한 장에 2초, 멈추지 말고 부드럽게. 파이썬 코드를 직접 돌려서 내려받을 수 있는 MP4 파일로 줘. 다른 앱은 쓰지 마.<button type="button">복사</button></div></div><div class="card"><h3>② 반대로, 사진 속으로 들어가기</h3><p>시작 장면이 가까워지게</p><div class="copy" data-c>이 사진 (6)장으로 세로 9:16 영상을 만들어 줘. 사진 위의 작은 액자가 점점 커져서 화면을 꽉 채우고, 그 안에 또 다음 사진 액자가 있는 걸 끝까지 이어 줘. 순서는 1번부터 (6)번, 한 장에 2초, 멈추지 말고 부드럽게. 파이썬 코드를 직접 돌려서 내려받을 수 있는 MP4 파일로 줘. 다른 앱은 쓰지 마.<button type="button">복사</button></div></div><div class="card"><h3>③ 달 이름 넣기</h3><p>한 해 정리용</p><div class="copy" data-c>방금 만든 영상에서 사진이 화면을 꽉 채울 때마다 아래쪽 가운데에 글자를 넣어 줘. 1번은 (4월), 2번은 (7월), 3번은 (8월). 흰색 굵은 글씨, 한글이 깨지지 않는지 확인하고 MP4로 다시 줘.<button type="button">복사</button></div></div><div class="card"><h3>고칠 때</h3><p>한 가지만</p><div class="copy" data-c>액자가 얼굴을 가려. (3)번 사진에서는 액자를 오른쪽 위로 옮기고 나머지는 그대로 두고 다시 만들어 줘.<button type="button">복사</button></div></div><h2><b>03</b>안 될 때</h2><div class="card"><ul><li>영상 대신 버튼이나 코드만 나오면 "코드를 직접 돌려서 MP4 파일로 줘"를 한 번 더 보내세요. 저희도 이 말을 빼고 해 봤을 때 파일이 안 나왔어요</li><li>설정 › 기능에서 "파일 생성 및 편집"이 켜져 있는지 보세요. 무료 계정에도 있는 설정이에요</li><li>무료 계정은 한 번에 쓸 수 있는 양이 적어서 중간에 멈출 수 있어요. 사진을 5장으로 줄이고 용량을 낮춰 보세요</li><li>파일 하나는 30MB까지 올릴 수 있어요</li></ul></div><h2><b>04</b>쓰기 전에</h2><div class="card"><ul><li>소리는 안 들어가요. 인스타에 올릴 때 음악을 고르세요</li><li>다른 사람 얼굴이 나온 사진은 허락을 받고 올리세요</li><li>①은 유료 계정에서 직접 돌려 본 문장이에요. ②와 ③, 고칠 때 문장은 같은 방식으로 정리했어요</li></ul></div><h2><b>REF</b>출처</h2><div class="card"><p><a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude" rel="noopener">클로드 파일 만들기 안내</a></p></div><footer>정리 <a href="https://www.instagram.com/ai.munbanggu/" rel="noopener">@ai.munbanggu</a> · <a href="../">자료실 전체 보기</a></footer></main><script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+document.getElementById('dl').addEventListener('click',function(){var out=['피클 쓰기 전에 · AI 문방구 (@ai.munbanggu)',''];document.querySelectorAll('main h2, .card h3, .steps strong, .copy').forEach(function(e){if(e.tagName==='H2')out.push('','■ '+e.textContent.replace(/^[A-Z]+/,'').trim());else if(e.classList&&e.classList.contains('copy'))out.push('  '+e.firstChild.textContent.trim());else out.push('- '+e.textContent.trim())});var blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pickle_AI문방구.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)});
+</script>
+</body>
+</html>
