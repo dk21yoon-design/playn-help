@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>SECOND FIT 매물 도구</title>
+<title>SECOND FIT 판매자 도구</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/pretendard.css">
@@ -65,7 +65,10 @@ textarea{min-height:220px;resize:vertical;line-height:1.6;border:1px solid var(-
 .gal .big .lb{position:absolute;left:12px;bottom:12px}
 .lb{font-size:11px;font-weight:600;background:#fffffff0;padding:3px 8px;border-radius:2px}
 .lb.ai{background:#222;color:#fff}
-.thumbs{display:flex;gap:8px;overflow-x:auto;padding:10px 0 4px;scrollbar-width:thin}
+.thumbs{display:flex;gap:8px;overflow-x:auto;padding:10px 0 4px;scrollbar-width:thin;position:relative;cursor:grab;user-select:none;-webkit-user-select:none;overscroll-behavior-x:contain}
+.thumbs.drag{cursor:grabbing}.thumbs.drag button{pointer-events:none}
+.gnav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fffffff0;font-size:20px;line-height:1;display:grid;place-items:center}
+.gnav.pv{left:10px}.gnav.nx{right:10px}.gnav:hover{background:#fff;border-color:var(--line2)}
 .thumbs button{flex:none;width:68px;height:68px;border-radius:8px;border:1px solid transparent;background:var(--tile) center/cover no-repeat;padding:0;position:relative}
 .thumbs button[aria-current=true]{border-color:var(--ink)}
 .thumbs button i{position:absolute;right:3px;bottom:3px;font:700 9px Manrope,sans-serif;background:#222;color:#fff;padding:1px 4px;border-radius:2px}
@@ -126,7 +129,7 @@ td small{color:var(--sub);display:block}
 <div id="gate" class="wrap" hidden>
   <form class="gate" id="gateForm">
     <h1 class="en" style="font-size:30px;font-style:italic">SECOND FIT</h1>
-    <p class="hint" style="margin-top:6px">매물 도구예요. 관제실과 같은 관리 키로 들어와요.</p>
+    <p class="hint" style="margin-top:6px">판매자만 들어오는 매물 도구예요. 관제실과 같은 관리 키로 들어와요.</p>
     <label for="keyIn">관리 키</label>
     <input id="keyIn" type="password" autocomplete="current-password">
     <p class="err" id="gateErr" hidden></p>
@@ -137,7 +140,7 @@ td small{color:var(--sub);display:block}
 <div id="app" hidden>
   <header class="top"><div class="wrap">
     <a class="logo en" href="#" aria-label="SECOND FIT 매물 목록">SECOND FIT</a>
-    <nav class="nav en" aria-label="주요"><a href="#" id="navShop" aria-current="page">SHOP</a></nav>
+    <nav class="nav en" aria-label="주요"><a href="#" id="navShop" aria-current="page">SHOP</a><a href="/secondfit/shop/" target="_blank" rel="noopener" style="font-family:inherit;font-weight:500;font-size:14px;align-self:center">손님 화면 ↗</a></nav>
     <button class="btn pri sm" id="newBtn" type="button">새 매물</button>
   </div></header>
   <main class="wrap" id="main"></main>
@@ -146,6 +149,7 @@ td small{color:var(--sub);display:block}
 
 <script>
 const API="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/secondfit";
+const SHOP_API=API+"-shop";
 const $=s=>document.querySelector(s);
 const H=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const st={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
@@ -207,12 +211,33 @@ $("#newBtn").onclick=async()=>{
   await load();location.hash="i"+j.id;
 };
 
-let GI=0;
+let GI=0,GAL=[];
+// 사진 넘기기: 작은 사진 줄은 휠·끌기로 옆으로 밀고, 큰 사진은 화살표·방향키로 넘긴다. 화면을 다시 그리지 않아 줄 위치가 유지된다.
+function galInit(root,gal,onChange){
+  const big=root.querySelector(".big"),th=root.querySelector(".thumbs"),bs=[...th.children];
+  if(!gal.length)return;
+  let gi=bs.findIndex(b=>b.getAttribute("aria-current")==="true");if(gi<0)gi=0;
+  const center=smooth=>{const b=bs[gi];th.scrollTo({left:b.offsetLeft-(th.clientWidth-b.offsetWidth)/2,behavior:smooth?"smooth":"auto"})};
+  const show=x=>{gi=(x+gal.length)%gal.length;const p=gal[gi],img=big.querySelector("img"),lb=big.querySelector(".lb");
+    img.src=p.url;img.alt=(p.label||"매물")+" 사진";lb.className="lb"+(p.kind==="ai"?" ai":"");lb.textContent=(p.kind==="ai"?"AI 연출 · ":"실물 · ")+(p.label||"");
+    bs.forEach((b,k)=>b.setAttribute("aria-current",k===gi));center(true);onChange&&onChange(gi)};
+  let moved=false,down=null;
+  th.addEventListener("wheel",e=>{if(th.scrollWidth<=th.clientWidth)return;const d=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY,b=th.scrollLeft;th.scrollLeft+=d;if(th.scrollLeft!==b)e.preventDefault()},{passive:false});
+  th.addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse"||e.button!==0)return;down={x:e.clientX,l:th.scrollLeft};moved=false});
+  const mv=e=>{if(!down)return;const dx=e.clientX-down.x;if(Math.abs(dx)>4&&!moved){moved=true;th.classList.add("drag")}if(moved)th.scrollLeft=down.l-dx};
+  const up=()=>{if(!down)return;down=null;th.classList.remove("drag");setTimeout(()=>moved=false,0)};
+  galInit.off&&galInit.off();addEventListener("pointermove",mv);addEventListener("pointerup",up);
+  galInit.off=()=>{removeEventListener("pointermove",mv);removeEventListener("pointerup",up)};
+  th.addEventListener("click",e=>{if(moved){e.preventDefault();e.stopPropagation();return}const b=e.target.closest("[data-gi]");if(b)show(Number(b.dataset.gi))},true);
+  big.querySelectorAll("[data-step]").forEach(b=>b.onclick=()=>show(gi+Number(b.dataset.step)));
+  root.tabIndex=-1;root.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"){show(gi-1);e.preventDefault()}else if(e.key==="ArrowRight"){show(gi+1);e.preventDefault()}});
+  center(false);
+}
 function detail(){
   const i=CUR,s=STATUS[i.status]||[i.status,""],idf=i.identify||{},mk=i.market||{},comps=mk.comps||[];
   const all=(i.photos||[]).filter(p=>safeUrl(p.url)),real=(i.photos||[]).filter(p=>p.kind!=="ai");
   const gal=[...all.filter(p=>p.kind==="ai"),...all.filter(p=>p.kind!=="ai")];
-  if(GI>=gal.length)GI=0;const g=gal[GI];
+  if(GI>=gal.length)GI=0;const g=gal[GI];GAL=gal;
   const have=new Set(real.map(p=>p.label));
   const sg=suggestGrade(i.grade_checks),rec=mk.avg&&i.grade?Math.round(mk.avg*FACTOR[i.grade]/1000)*1000:null;
   const L=i.listing||{},pr=i.post_requests||{};
@@ -220,9 +245,9 @@ function detail(){
   const m=$("#main");m.className="wrap";
   m.innerHTML=`<div class="pd">
   <div class="gal">
-    <div class="big">${g?`<img src="${H(g.url)}" alt="${H(g.label||"매물")} 사진"><span class="lb ${g.kind==="ai"?"ai":""}">${g.kind==="ai"?"AI 연출 · ":"실물 · "}${H(g.label||"")}</span>`:""}</div>
+    <div class="big">${g?`<img src="${H(g.url)}" alt="${H(g.label||"매물")} 사진"><span class="lb ${g.kind==="ai"?"ai":""}">${g.kind==="ai"?"AI 연출 · ":"실물 · "}${H(g.label||"")}</span>${gal.length>1?`<button class="gnav pv" type="button" data-step="-1" aria-label="이전 사진">‹</button><button class="gnav nx" type="button" data-step="1" aria-label="다음 사진">›</button>`:""}`:""}</div>
     <div class="thumbs">${gal.map((p,x)=>`<button type="button" data-gi="${x}" aria-current="${x===GI}" aria-label="${H(p.label||"사진")} 보기" style="background-image:url('${H(p.url)}')">${p.kind==="ai"?"<i>AI</i>":""}</button>`).join("")}</div>
-    <p class="note">AI 표시가 붙은 컷은 연출 이미지예요. 상태는 실물 사진으로 봐요.</p>
+    <p class="note">AI 표시가 붙은 컷은 연출 이미지예요. 상태는 실물 사진으로 봐요. 작은 사진 줄은 마우스 휠이나 끌기로 넘겨요.</p>
   </div>
   <div class="info">
     <p class="crumb"><a href="#">내 매물</a> › ${H(i.code||"")} <span class="chip ${s[1]}">${H(s[0])}</span></p>
@@ -282,6 +307,8 @@ function detail(){
     <p class="hint">번개장터·중고나라는 요청하면 Claude가 웨일로 대신 올려요. 당근은 휴대폰 화면에서 올려요.</p>
     ${["bunjang","joongna"].map(k=>{const q=pr[k];return `<div class="post"><b>${H(SITE[k])}</b>${q?.done_at?`<span class="chip ok">올라감</span><span class="sp"></span>${safeUrl(q.url)?`<a href="${H(q.url)}" target="_blank" rel="noopener">매물 보기</a>`:""}`:q?`<span class="chip warn">요청됨 · ${won(q.price)}</span><span class="sp"></span><button class="btn sm" type="button" data-cancel="${k}">요청 취소</button>`:`<span class="sp"></span><button class="btn sm pri" type="button" data-post="${k}">${i.price?won(i.price)+"에 ":""}등록 요청</button>`}</div>`}).join("")}
     <div class="post"><b>당근</b><span style="color:var(--sub);font-size:13px">판매글에서 당근 글을 복사해 앱에 붙여요.</span></div>
+    <div class="post"><b>손님 화면</b><span class="chip ${i.shop_public?"ok":""}">${i.shop_public?"공개 중":"비공개"}</span><span class="sp"></span><a class="btn sm" href="/secondfit/shop/${i.shop_public?"":"?preview=1"}#i${i.id}" target="_blank" rel="noopener" style="display:grid;place-items:center;text-decoration:none">${i.shop_public?"손님 화면 보기":"미리보기"}</a><button class="btn sm ${i.shop_public?"":"pri"}" type="button" id="pubBtn">${i.shop_public?"내리기":"공개하기"}</button></div>
+    <p class="hint" style="margin-top:10px">공개하면 playn.kr/secondfit/shop 에 사진·가격·등급·하자가 보여요. 시세 조사, 메모, 판매글은 손님에게 안 보여요.</p>
     </section>
   </div></div>`;
   bind();
@@ -289,7 +316,7 @@ function detail(){
 
 function bind(){
   const i=CUR,m=$("#main");
-  m.querySelectorAll("[data-gi]").forEach(b=>b.onclick=()=>{GI=Number(b.dataset.gi);const y=scrollY;detail();scrollTo(0,y)});
+  galInit(m.querySelector(".gal"),GAL,x=>GI=x);
   const re=async(j,msg)=>{if(!j.ok)return toast(j.error||"실패했어요");const y=scrollY;await load();scrollTo(0,y);if(msg)toast(msg)};
   $("#upBtn").onclick=async()=>{
     const fs=[...$("#fileIn").files];if(!fs.length)return toast("사진을 골라 주세요");
@@ -320,6 +347,7 @@ function bind(){
   const cp=async t=>{try{await navigator.clipboard.writeText(t);toast("복사했어요")}catch(e){toast("복사하지 못했어요")}};
   $("#cpT").onclick=()=>cp($("#lTitle").value);$("#cpB").onclick=()=>cp($("#lBody").value);
   m.querySelectorAll("[data-post]").forEach(b=>b.onclick=async()=>{if(confirm(`${SITE[b.dataset.post]}에 ${won(i.price)}으로 등록을 요청할까요?`))re(await api("request_post",{id:i.id,site:b.dataset.post}),"등록 요청을 넣었어요")});
+  $("#pubBtn").onclick=async()=>{const on=!i.shop_public;if(on&&!confirm("이 매물을 손님 화면에 공개할까요?"))return;const r=await fetch(SHOP_API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({key:KEY,action:"publish",id:i.id,on})});re(await r.json().catch(()=>({ok:false})),on?"손님 화면에 공개했어요":"손님 화면에서 내렸어요")};
   m.querySelectorAll("[data-cancel]").forEach(b=>b.onclick=async()=>re(await api("cancel_post",{id:i.id,site:b.dataset.cancel}),"요청을 취소했어요"));
 }
 
