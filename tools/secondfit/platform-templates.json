@@ -1,0 +1,46 @@
+{
+  "_note": "세컨핏 플랫폼별 등록 양식. 실제 등록 화면을 열어 확인한 값만 적는다. checked_at 뒤에 화면이 바뀌면 다시 확인.",
+  "joongna_web": {
+    "name": "중고나라 (web.joongna.com)",
+    "checked_at": "2026-12-24",
+    "status": "등록 직전까지 확인 (등록 완료는 안 누름)",
+    "form_url": "https://web.joongna.com/product/form?type=regist",
+    "login": "네이버로 시작하기 (웨일 작업용에 로그인돼 있음)",
+    "photos": {"max": 10, "accept": "png, jpg, 동영상", "first_is_cover": true, "thumb": "정사각", "reorder": "길게 눌러 순서 바꿈", "upload": "파일 칸 1개에 한 장씩 넣으면 뒤에 붙음"},
+    "fields": [
+      {"key": "title", "label": "상품명", "required": true, "selector": "#product-name"},
+      {"key": "category", "label": "카테고리", "required": true, "how": "사진·상품명으로 추천 버튼이 뜸. 예: 가방/핸드백 > 크로스백"},
+      {"key": "condition", "label": "상품 상태", "options": ["중고 상품", "새상품"]},
+      {"key": "parts", "label": "구성품", "options": ["없음", "일부 포함", "전체 포함"]},
+      {"key": "body", "label": "상품 설명", "required": true, "max": 5000, "selector": "#product-description", "site_hint": ["상품명(브랜드)", "구매 시기", "착용 기간", "오염 여부", "하자 여부"]},
+      {"key": "price", "label": "가격", "required": true, "selector": "#productPrice"},
+      {"key": "delivery", "label": "문앞택배", "default_on": true, "needs": ["수거지 주소(사장님이 직접)", "택배 규격"], "parcel": ["80cm 이하 · 2kg 이하", "100cm 이하 · 5kg 이하", "120cm 이하 · 10kg 이하", "140cm 이하 · 20kg 이하"]}
+    ],
+    "rules": ["메신저 아이디 등 개인 연락처를 쓰면 삭제·이용 제한", "판매 정보가 실제와 다르면 책임은 판매자"],
+    "human_only": ["수거지 주소 입력", "가격 확정", "등록 완료 누르기 전 확인"]
+  },
+  "joongna_cafe": {
+    "name": "중고나라 네이버 카페",
+    "checked_at": "2026-12-24",
+    "status": "쓰지 않음",
+    "reason": "[수입명품]가방/핸드백 게시판 글쓰기 화면에 '카페 게시글 작성 시, 자동 삭제될 수 있습니다. (셀러 회원은 별도 정책)' 안내가 뜸. 중고나라 웹 등록으로 대신한다."
+  },
+  "bunjang": {
+    "name": "번개장터",
+    "checked_at": "2026-12-24",
+    "status": "로그인 필요 (카카오·네이버·페이스북·본인인증 중 사장님 계정 방식 확인 전)",
+    "form_url": "https://m.bunjang.co.kr/products/new"
+  },
+  "daangn": {
+    "name": "당근",
+    "checked_at": "2026-12-03",
+    "status": "웹 글쓰기 없음. 휴대폰 화면 연결 뒤 확인"
+  },
+  "photo_pack": {
+    "size": "1200x1200 정사각, 회색(#F4F4F4) 여백으로 채움 (잘리지 않게)",
+    "ai_label": "AI 컷은 사진 안 왼쪽 아래에 'AI 연출 이미지 · 상태는 실물 사진 기준' 글자를 넣는다",
+    "order_10": ["AI 제품컷(대표)", "실물 정면", "실물 후면", "실물 측면", "실물 내부", "AI 착용 정면", "AI 착용 측면", "AI 착용 165cm", "AI 착용 185cm", "AI 디테일"],
+    "body_line": "사진 2~5번이 실물 사진입니다. 1번과 6~10번은 AI로 만든 연출 이미지라 상태는 실물 사진으로 봐 주세요.",
+    "script": "tools/secondfit/listing_pack.py"
+  }
+}
