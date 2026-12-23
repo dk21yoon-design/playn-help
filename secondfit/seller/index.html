@@ -98,7 +98,7 @@ textarea{min-height:220px;resize:vertical;line-height:1.6;border:1px solid var(-
 table{width:100%;border-collapse:collapse;font-size:13px}
 th{font-size:12px;color:var(--sub);font-weight:400;text-align:left;padding:8px 0;border-bottom:1px solid var(--line)}
 td{padding:9px 0;vertical-align:top}
-td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.st td,table.st th{padding-left:8px}td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 td a{text-decoration:none}td a:hover{text-decoration:underline}
 td small{color:var(--sub);display:block}
 .tw{overflow-x:auto}
@@ -242,6 +242,13 @@ function detail(){
   const sg=suggestGrade(i.grade_checks),rec=mk.avg&&i.grade?Math.round(mk.avg*FACTOR[i.grade]/1000)*1000:null;
   const L=i.listing||{},pr=i.post_requests||{};
   const diff=i.price&&mk.avg?Math.round((i.price-mk.avg)/mk.avg*1000)/10:null;
+  const bySite={};for(const c of comps){if(!c.price)continue;const k=c.site||"기타";(bySite[k]=bySite[k]||{site:k,ps:[],ex:true});bySite[k].ps.push(Number(c.price));if(!c.ex)bySite[k].ex=false}
+  const stat=ps=>({n:ps.length,min:Math.min(...ps),max:Math.max(...ps),avg:Math.round(ps.reduce((a,b)=>a+b,0)/ps.length/1000)*1000});
+  const sites=Object.values(bySite).map(s=>({...s,...stat(s.ps)})).sort((a,b)=>a.ex-b.ex||b.n-a.n);
+  const allPs=sites.filter(s=>!s.ex).flatMap(s=>s.ps),tot=allPs.length?stat(allPs):null;
+  const man=n=>(Math.round(n/1000)/10).toLocaleString("ko-KR")+"만";
+  const gain=p=>{if(!i.cost)return"–";const g=p-i.cost;return `<b style="color:var(--${g>=0?"up":"down"})">${g>=0?"+":"−"}${man(Math.abs(g))}</b>`};
+  const myGain=i.price&&i.cost?i.price-i.cost:null;
   const m=$("#main");m.className="wrap";
   m.innerHTML=`<div class="pd">
   <div class="gal">
@@ -253,6 +260,7 @@ function detail(){
     <p class="crumb"><a href="#">내 매물</a> › ${H(i.code||"")} <span class="chip ${s[1]}">${H(s[0])}</span></p>
     <p class="sm1">${mk.avg?"시세 평균 "+won(mk.avg):"시세 확인 전"}</p>
     <p class="price">${i.price?won(i.price):"판매가 미정"} ${diff!=null?`<small style="color:var(--${diff>0?"up":"down"})">평균보다 ${Math.abs(diff)}% ${diff>0?"높음":"낮음"}</small>`:""}</p>
+    ${i.cost?`<p class="sm1" style="margin:-4px 0 8px">원가 ${won(i.cost)}${myGain!=null?` · 예상 이익 <b style="color:var(--${myGain>=0?"up":"down"})">${myGain>=0?"+":"−"}${won(Math.abs(myGain))}</b> (${Math.round(myGain/i.cost*100)}%)`:""}</p>`:""}
     <h1 class="t1">${H(i.title||"이름 확인 전")}</h1>
     <p class="t2">${H([idf.brand,idf.code||i.product_code].filter(Boolean).join(" · "))}</p>
     <div class="act"><button class="btn lg" id="idBtn" type="button" ${i.status==="identify_wait"?"disabled":""}>${i.status==="identify_wait"?"확인 요청됨":idf.model?"다시 확인":"제품 확인 요청"}</button><a class="btn pri lg" href="#secPost" style="display:grid;place-items:center;text-decoration:none">판매하기</a></div>
@@ -265,11 +273,16 @@ function detail(){
     ${(i.need_photos||[]).length?`<p class="err" style="font-weight:600;margin-top:12px">더 찍어 주세요: ${i.need_photos.map(H).join(" · ")}</p>`:""}
 
     <section class="sec"><h2>시세 <span class="more">${comps.length}건${mk.checked_at?" · "+H(mk.checked_at):""}</span></h2>
-    ${comps.length?`<div class="kpis"><div><span>평균</span><b>${won(mk.avg)}</b></div><div><span>최저 ~ 최고</span><b>${Number(mk.min/10000).toLocaleString()}만 ~ ${Number(mk.max/10000).toLocaleString()}만</b></div><div><span>${i.grade?H(i.grade)+"급 참고가":"참고가"}</span><b>${rec?won(rec):"등급 먼저"}</b></div></div>
-    <div class="tw"><table><thead><tr><th>매물</th><th>어디</th><th class="num">가격</th></tr></thead><tbody>${comps.map(c=>`<tr><td>${safeUrl(c.url)?`<a href="${H(c.url)}" target="_blank" rel="noopener">${H(c.title)}</a>`:H(c.title)}${c.state?`<small>${H(c.state)}</small>`:""}</td><td>${H(c.site)}</td><td class="num">${won(c.price)}</td></tr>`).join("")}</tbody></table></div>
-    <p class="hint" style="margin-top:10px">${H(mk.note||"참고가는 평균에 등급 비율을 곱한 어림값이에요.")}</p>`
+    ${comps.length?`<div class="tw"><table class="st"><thead><tr><th>판매처</th><th class="num">최저</th><th class="num">평균</th><th class="num">최고</th><th class="num">최저가 이익</th><th class="num">최고가 이익</th></tr></thead><tbody>
+    ${sites.map(s=>`<tr${s.ex?' style="color:var(--sub)"':""}><td>${H(s.site)} <small style="display:inline">${s.n}건${s.ex?" · 참고":""}</small></td><td class="num">${man(s.min)}</td><td class="num">${man(s.avg)}</td><td class="num">${man(s.max)}</td><td class="num">${gain(s.min)}</td><td class="num">${gain(s.max)}</td></tr>`).join("")}
+    ${tot&&sites.filter(s=>!s.ex).length>1?`<tr style="border-top:1px solid var(--line);font-weight:700"><td>전체 <small style="display:inline;font-weight:400">${tot.n}건</small></td><td class="num">${man(tot.min)}</td><td class="num">${man(tot.avg)}</td><td class="num">${man(tot.max)}</td><td class="num">${gain(tot.min)}</td><td class="num">${gain(tot.max)}</td></tr>`:""}
+    </tbody></table></div>
+    <p class="hint" style="margin:8px 0 16px">${i.cost?`이익은 원가 ${won(i.cost)} 기준이고 수수료·택배비는 빼기 전이에요.`:"원가를 넣으면 최저가·최고가에 팔 때 이익이 보여요."}${rec?` ${H(i.grade)}급 참고가 ${won(rec)}.`:""} "참고" 줄은 전체 계산에서 뺐어요.</p>
+    <details><summary style="cursor:pointer;font-size:13px;min-height:36px">매물 ${comps.length}건 보기</summary>
+    <div class="tw"><table><thead><tr><th>매물</th><th>어디</th><th class="num">가격</th></tr></thead><tbody>${comps.map(c=>`<tr><td>${safeUrl(c.url)?`<a href="${H(c.url)}" target="_blank" rel="noopener">${H(c.title)}</a>`:H(c.title)}${c.state?`<small>${H(c.state)}</small>`:""}</td><td>${H(c.site)}</td><td class="num">${won(c.price)}</td></tr>`).join("")}</tbody></table></div></details>
+    <p class="hint" style="margin-top:10px">${H(mk.note||"")}</p>`
     :`<p class="hint">제품이 확인되면 크림·번개장터·중고나라 가격과 링크가 채워져요.</p>`}
-    <div class="row f"><div><label for="priceIn">내 판매가 (원)</label><input id="priceIn" type="number" inputmode="numeric" min="0" step="1000" value="${i.price??""}" placeholder="예: 1100000"></div><div class="fix"><button class="btn pri" id="savePrice" type="button">저장</button></div></div>
+    <div class="row f"><div><label for="priceIn">내 판매가 (원)</label><input id="priceIn" type="number" inputmode="numeric" min="0" step="1000" value="${i.price??""}" placeholder="예: 1100000"></div><div><label for="costIn">원가 (원, 손님에게 안 보임)</label><input id="costIn" type="number" inputmode="numeric" min="0" step="1000" value="${i.cost??""}" placeholder="예: 427000"></div><div class="fix"><button class="btn pri" id="savePrice" type="button">저장</button></div></div>
     </section>
 
     <section class="sec"><h2>상태 등급 <span class="more">제안 <b class="en" id="sgOut" style="color:var(--ink)">${sg||"–"}</b></span></h2>
@@ -341,7 +354,7 @@ function bind(){
   const readChk=()=>{const c={};m.querySelectorAll("[data-chk]").forEach(s=>{if(s.value!=="")c[s.dataset.chk]=Number(s.value)});return c};
   m.querySelectorAll("[data-chk]").forEach(s=>s.onchange=async()=>{const c=readChk();$("#sgOut").textContent=suggestGrade(c)||"–";const j=await api("update",{id:i.id,grade_checks:c});if(j.ok)i.grade_checks=c;else toast(j.error||"저장 실패")});
   m.querySelectorAll("[data-g]").forEach(b=>b.onclick=async()=>re(await api("update",{id:i.id,grade:b.dataset.g}),b.dataset.g+"급으로 정했어요"));
-  $("#savePrice").onclick=async()=>re(await api("update",{id:i.id,price:$("#priceIn").value}),"판매가를 저장했어요");
+  $("#savePrice").onclick=async()=>re(await api("update",{id:i.id,price:$("#priceIn").value,cost:$("#costIn").value}),"판매가와 원가를 저장했어요");
   m.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{TAB=b.dataset.tab;const y=scrollY;detail();scrollTo(0,y)});
   $("#saveL").onclick=async()=>re(await api("update",{id:i.id,listing:{[TAB]:{title:$("#lTitle").value,body:$("#lBody").value}}}),"판매글을 저장했어요");
   const cp=async t=>{try{await navigator.clipboard.writeText(t);toast("복사했어요")}catch(e){toast("복사하지 못했어요")}};

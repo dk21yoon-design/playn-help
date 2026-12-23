@@ -82,6 +82,7 @@ Deno.serve(async (req) => {
     if ("grade" in b) u.grade = ["S", "A", "B", "C", "D"].includes(b.grade) ? b.grade : null;
     if ("grade_checks" in b && b.grade_checks && typeof b.grade_checks === "object") u.grade_checks = b.grade_checks;
     if ("price" in b) { const p = Math.round(Number(b.price)); u.price = Number.isFinite(p) && p > 0 && p < 1e9 ? p : null; }
+    if ("cost" in b) { const c = Math.round(Number(b.cost)); u.cost = Number.isFinite(c) && c > 0 && c < 1e9 ? c : null; } // 매입 원가: 판매자 도구에서만
     if ("listing" in b && b.listing && typeof b.listing === "object") {
       const l: any = { ...(cur.listing ?? {}) };
       for (const s of SITES) if (b.listing[s]) l[s] = { title: S(b.listing[s].title, 100), body: S(b.listing[s].body, 4000) };
