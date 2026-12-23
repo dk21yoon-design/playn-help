@@ -13,6 +13,6 @@ for name,path,ai in order:
     bg=Image.new('RGB',(S,S),(244,244,244)); bg.paste(im,((S-im.width)//2,(S-im.height)//2))
     if ai:
         d=ImageDraw.Draw(bg); f=ImageFont.truetype(font,30); t='AI 연출 이미지 · 상태는 실물 사진 기준'
-        w=d.textlength(t,font=f); d.rounded_rectangle((24,S-24-54,24+w+36,S-24),8,fill=(34,34,34)); d.text((42,S-24-46),t,font=f,fill=(255,255,255))
+        w=d.textlength(t,font=f); d.rounded_rectangle((24,24,24+w+36,78),8,fill=(34,34,34)); d.text((42,32),t,font=f,fill=(255,255,255))
     bg.save(name+'.jpg','JPEG',quality=88)
     print(name, os.path.getsize(name+'.jpg')//1024,'KB')
