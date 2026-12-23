@@ -1,4 +1,4 @@
-# secondfit (playn.kr/secondfit) 페이지 덮어쓰기
+# secondfit 페이지 덮어쓰기 — 손님 화면 playn.kr/secondfit, 판매자 도구 playn.kr/secondfit/seller (2026-12-24 주소 바꿈)
 
 MASTER.md 위에 이 값만 덮어쓴다. 레퍼런스: 크림(kream.co.kr) 상품 화면 (사장님 지정, 2026-12-24).
 로고·색 버튼(코랄·초록)은 가져오지 않고 화면 틀만 따른다.
