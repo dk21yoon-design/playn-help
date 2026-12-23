@@ -91,6 +91,59 @@ td.r{text-align:right;white-space:nowrap}
 .shot img{width:100%;height:100%;object-fit:cover;display:block}
 .shot .lb{position:absolute;left:5px;bottom:5px}
 .how{padding-left:18px;margin:0;font-size:14px}.how li{margin:6px 0}
+
+.nav{display:flex;gap:22px;font-size:17px;margin-left:auto}
+.nav a{text-decoration:none;min-height:44px;display:grid;place-items:center}.nav a[aria-current=page]{font-weight:800}
+@media(max-width:600px){.nav{gap:16px;font-size:15px}}
+.hero{position:relative;margin:20px 0 0;border-radius:16px;overflow:hidden;background:#e9e8e4}
+.hero .tr{display:flex;transition:transform .5s var(--ease)}
+.hero .sl{flex:none;width:100%;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;min-height:420px;text-decoration:none}
+.hero .tx{padding:40px clamp(24px,6vw,72px)}
+.hero .tx small{font:800 12px Manrope,sans-serif;letter-spacing:.12em;color:var(--sub2)}
+.hero .tx h2{font-size:clamp(28px,4.4vw,48px);font-weight:800;line-height:1.15;margin:10px 0 12px;letter-spacing:-.03em}
+.hero .tx p{font-size:15px;color:var(--sub2);max-width:34em}
+.hero .tx b.go{display:inline-grid;place-items:center;margin-top:22px;min-height:44px;padding:0 20px;border-radius:var(--r);background:var(--ink);color:#fff;font-size:14px}
+.hero .im{height:420px;position:relative}
+.hero .im img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.hero .im .lb{position:absolute;right:12px;bottom:12px}
+.hero .dots{position:absolute;left:0;right:0;bottom:14px;display:flex;justify-content:center;gap:6px}
+.hero .dots button{width:24px;height:24px;border:0;background:none;padding:0;display:grid;place-items:center}
+.hero .dots button::before{content:"";width:6px;height:6px;border-radius:50%;background:#22222240}
+.hero .dots button[aria-current=true]::before{background:#222;width:18px;border-radius:3px}
+@media(max-width:760px){.hero .sl{grid-template-columns:1fr;min-height:0}.hero .im{height:300px;order:-1}.hero .tx{padding:24px 20px 44px}}
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(84px,1fr));gap:8px;padding:28px 0 4px}
+.quick a,.quick button{display:block;border:0;background:none;padding:0;text-align:center;text-decoration:none;font-size:13px}
+.quick .ic{display:grid;place-items:center;aspect-ratio:1;max-width:84px;margin:0 auto 8px;border-radius:14px;background:var(--tile) center/cover no-repeat;font:800 18px Manrope,sans-serif;color:var(--sub2)}
+.quick [aria-pressed=true] .ic{outline:2px solid var(--ink);outline-offset:2px}
+.hs{padding:44px 0 0}
+.hs>.hh{display:flex;align-items:end;gap:12px;margin-bottom:16px}
+.hs>.hh h2{font-size:20px;font-weight:700}.hs>.hh p{font-size:14px;color:var(--sub);margin-top:2px}
+.hs>.hh .more{margin-left:auto;font-size:13px;color:var(--sub2);text-decoration:none;min-height:44px;display:grid;place-items:center}
+.grid{padding:0 0 8px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+@media(min-width:1100px){.grid{grid-template-columns:repeat(5,1fr)}}
+.pills{display:flex;gap:8px;overflow-x:auto;padding:2px 0 16px;scrollbar-width:none}
+.pills button{flex:none;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:#fff;font-size:14px}
+.pills button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:700}
+.eds{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:760px){.eds{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.eds a{flex:none;width:78%;scroll-snap-align:start}}
+.eds a{position:relative;display:block;aspect-ratio:4/5;border-radius:14px;overflow:hidden;color:#fff;text-decoration:none;background:#222}
+.eds img{width:100%;height:100%;object-fit:cover;display:block}
+.eds a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 40%,#000000b3)}
+.eds .t{position:absolute;left:18px;right:18px;bottom:18px;z-index:1}
+.eds .t b{display:block;font-size:20px;line-height:1.3}.eds .t span{font-size:13px;opacity:.85}
+.eds .lb{position:absolute;left:12px;top:12px;z-index:1}
+.gt{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+@media(max-width:760px){.gt{grid-template-columns:1fr}}
+.gt>div{border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.gt b{font:800 26px/1 Manrope,sans-serif;display:block;margin-bottom:8px}
+.gt span{font-size:13px;color:var(--sub2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;counter-reset:s}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.steps>div{background:#fafafa;border-radius:var(--r);padding:20px;counter-increment:s}
+.steps>div::before{content:"0" counter(s);font:800 13px Manrope,sans-serif;color:var(--sub)}
+.steps b{display:block;font-size:16px;margin:6px 0 4px}.steps span{font-size:14px;color:var(--sub2)}
+.none{padding:48px 0;text-align:center;color:var(--sub);background:#fafafa;border-radius:var(--r);font-size:14px}
+main{padding-bottom:80px}
 footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--sub);font-size:12px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -99,7 +152,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--sub);fon
 <div class="pvbar" id="pv" hidden>판매자 미리보기예요. 공개 전 매물도 보여요. 손님에게는 공개한 매물만 보여요.</div>
 <header class="top"><div class="wrap">
   <a class="logo en" href="#" aria-label="SECOND FIT 처음으로">SECOND FIT</a>
-  <span class="tag">착용 느낌은 AI 컷으로, 상태는 실물 사진으로</span>
+  <nav class="nav en" aria-label="주요"><a href="#" id="nvHome">HOME</a><a href="#shop" id="nvShop">SHOP</a><a href="#grade" id="nvGrade" style="font-family:inherit;font-weight:500">등급 안내</a></nav>
 </div></header>
 <main class="wrap" id="main"><p class="empty">불러오는 중이에요.</p></main>
 <footer><div class="wrap">SECOND FIT 세컨핏 · AI 표시가 붙은 사진은 연출 이미지이고 상태 판단은 실물 사진과 등급표 기준이에요.</div></footer>
@@ -148,18 +201,70 @@ async function load(){
   if(!j.ok){$("#main").innerHTML=`<p class="empty">지금은 불러오지 못했어요. 잠시 뒤 새로고침해 주세요.</p>`;return}
   ITEMS=j.items||[];PREVIEW=j.preview===true;$("#pv").hidden=!PREVIEW;route();
 }
-function route(){const m=location.hash.match(/^#i(\d+)/),i=m?ITEMS.find(x=>x.id==m[1]):null;i?detail(i):list();if(m&&i)scrollTo(0,0)}
+function route(){
+  const m=location.hash.match(/^#i(\d+)/),i=m?ITEMS.find(x=>x.id==m[1]):null,v=location.hash.replace(/^#/,"");
+  $("#nvHome").toggleAttribute("aria-current",false);$("#nvShop").toggleAttribute("aria-current",false);
+  if(i){detail(i);scrollTo(0,0);return}
+  if(v==="shop"){$("#nvShop").setAttribute("aria-current","page");shop();scrollTo(0,0);return}
+  $("#nvHome").setAttribute("aria-current","page");home();
+  if(v==="grade"||v==="how"){const e=document.getElementById("sec-"+v);e&&e.scrollIntoView()}else if(!m)scrollTo(0,0);
+}
 addEventListener("hashchange",route);
 
-function list(){
-  document.title="SECOND FIT 세컨핏 | 착용컷과 실물 사진으로 보는 중고 명품";
-  const m=$("#main");
-  m.innerHTML=`<div class="lhead"><h1>지금 살 수 있는 매물</h1><p>한 점씩만 있어요. 착용 느낌은 AI 연출 컷으로, 상태와 하자는 실물 사진으로 확인해요.</p></div>`+
-  (ITEMS.length?`<div class="grid">${ITEMS.map(i=>{const t=thumb(i);return `<a class="it${i.sold?" sold":""}" href="#i${i.id}">
+const CATS=[["bag","가방",/가방|백(?![가-힣])|파우치|토트|숄더|크로스|보스턴|키폴|클러치/],["shoes","신발",/스니커|신발|로퍼|부츠|슈즈|샌들/],["wear","의류",/니트|가디건|자켓|재킷|셔츠|코트|패딩|후드|팬츠|티셔츠|스웨터/],["acc","지갑·소품",/지갑|카드|벨트|머플러|모자|키링|선글라스|시계/]];
+const catOf=i=>{const t=i.title||"";for(const [k,,re] of CATS)if(re.test(t))return k;return"etc"};
+let F={cat:"all",brand:"all"};
+const card=i=>{const t=thumb(i);return `<a class="it${i.sold?" sold":""}" href="#i${i.id}">
     <span class="ph" ${t?`style="background-image:url('${H(t)}')"`:""} role="img" aria-label="${H(i.title||"매물")} 사진">${i.sold?`<span class="chip dark">판매 완료</span>`:PREVIEW&&!i.is_public?`<span class="chip">공개 전</span>`:""}</span>
     <span class="br">${H(i.brand||"")}</span><span class="nm">${H(i.title||"")}</span>
-    <span class="pr">${i.price?won(i.price):"가격 준비 중"}</span><span class="mt">${i.grade?H(i.grade)+"급 · "+H(GRADE[i.grade]||""):""}</span></a>`}).join("")}</div>`
-  :`<p class="empty">지금은 판매 중인 매물이 없어요. 새 매물이 준비되면 여기에 올라와요.</p>`);
+    <span class="pr">${i.price?won(i.price):"가격 준비 중"}</span><span class="mt">${i.grade?H(i.grade)+"급 · "+H(GRADE[i.grade]||""):"등급 확인 중"}</span></a>`};
+const brands=()=>[...new Set(ITEMS.map(i=>i.brand).filter(Boolean))];
+const filtered=()=>ITEMS.filter(i=>(F.cat==="all"||catOf(i)===F.cat)&&(F.brand==="all"||i.brand===F.brand));
+const pills=()=>`<div class="pills" role="group" aria-label="종류">${[["all","전체"],...CATS.map(c=>[c[0],c[1]])].map(([k,n])=>`<button type="button" data-cat="${k}" aria-pressed="${F.cat===k}">${H(n)}</button>`).join("")}${brands().map(b=>`<button type="button" data-brand="${H(b)}" aria-pressed="${F.brand===b}">${H(b)}</button>`).join("")}</div>`;
+const gridOf=(arr,empty)=>arr.length?`<div class="grid">${arr.map(card).join("")}</div>`:`<p class="none">${empty}</p>`;
+function bindPills(root,redraw){root.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{F.cat=b.dataset.cat;redraw()});root.querySelectorAll("[data-brand]").forEach(b=>b.onclick=()=>{F.brand=F.brand===b.dataset.brand?"all":b.dataset.brand;redraw()})}
+
+const SLIDES=[
+  {k:"WEAR IT FIRST",h:"입어 본 느낌까지<br>보고 고르는 중고 명품",p:"키와 체형이 다른 모델 착용 컷으로 크기와 길이를 먼저 봐요.",go:"매물 보기",href:"#shop",img:"assets/hero-model.jpg",alt:"검은 니트를 입은 모델이 작은 크로스백을 멘 착용 컷"},
+  {k:"REAL CONDITION",h:"상태는 보정 없는<br>실물 사진 그대로",p:"하자는 번호를 붙여 가까이 찍고 S부터 D까지 등급으로 알려 드려요.",go:"등급 안내",href:"#grade",img:"assets/hero-product.jpg",alt:"연회색 배경에 떠 있는 검은 자카드 파우치 제품 컷"}];
+let heroT=null;
+function home(){
+  document.title="SECOND FIT 세컨핏 | 착용컷과 실물 사진으로 보는 중고 명품";
+  const live=ITEMS.filter(i=>!i.sold),sold=ITEMS.filter(i=>i.sold),m=$("#main");
+  m.innerHTML=`
+  <section class="hero" aria-roledescription="carousel" aria-label="세컨핏 소개">
+    <div class="tr">${SLIDES.map(s=>`<a class="sl" href="${s.href}"><div class="tx"><small>${s.k}</small><h2>${s.h}</h2><p>${s.p}</p><b class="go">${s.go}</b></div><div class="im"><img src="${s.img}" alt="${s.alt}" width="880" height="1100"><span class="lb ai">AI 연출</span></div></a>`).join("")}</div>
+    <div class="dots">${SLIDES.map((s,x)=>`<button type="button" data-sl="${x}" aria-current="${x===0}" aria-label="${x+1}번 배너"></button>`).join("")}</div>
+  </section>
+  <nav class="quick" aria-label="바로가기">
+    ${[["all","전체","ALL"],...CATS.map(c=>[c[0],c[1],""])].map(([k,n,tx])=>{const s=ITEMS.find(i=>k!=="all"&&catOf(i)===k),t=s?thumb(s):"";return `<button type="button" data-q="${k}"><span class="ic" ${t?`style="background-image:url('${H(t)}')"`:""}>${t?"":tx||H(n[0])}</span>${H(n)}</button>`}).join("")}
+    <a href="#grade"><span class="ic">S–D</span>등급 안내</a><a href="#how"><span class="ic">?</span>구매 방법</a>
+  </nav>
+  <section class="hs"><div class="hh"><div><h2>Just Dropped</h2><p>새로 들어온 매물</p></div><a class="more" href="#shop">전체 보기</a></div>
+    ${gridOf(live.slice(0,10),"첫 매물을 준비하고 있어요. 곧 올라와요.")}</section>
+  <section class="hs"><div class="hh"><div><h2>세컨핏이 다른 점</h2><p>사진 한 장으로 사지 않게</p></div></div>
+    <div class="eds">
+      <a href="#shop"><img src="assets/ed-fit.jpg" alt="옆에서 본 착용 컷" loading="lazy" width="821" height="1100"><span class="lb ai">AI 연출</span><span class="t"><b>메면 이 정도 크기</b><span>체형별 착용 컷</span></span></a>
+      <a href="#grade"><img src="assets/ed-real.jpg" alt="자카드 원단을 가까이 찍은 컷" loading="lazy" width="880" height="1100"><span class="lb ai">AI 연출</span><span class="t"><b>하자는 숨기지 않아요</b><span>번호 붙인 실물 사진</span></span></a>
+      <a href="#how"><img src="assets/ed-grade.jpg" alt="받침대 위에 놓인 파우치" loading="lazy" width="880" height="1100"><span class="lb ai">AI 연출</span><span class="t"><b>한 점씩만 팔아요</b><span>직접 확인한 물건만</span></span></a>
+    </div></section>
+  <section class="hs" id="sec-cat"><div class="hh"><div><h2>종류별로 보기</h2><p>${ITEMS.length}점</p></div></div><div id="catBox"></div></section>
+  <section class="hs" id="sec-grade"><div class="hh"><div><h2>등급 안내</h2><p>실물을 보고 일곱 가지를 확인해 정해요</p></div></div>
+    <div class="gt">${Object.entries(GRADE).map(([g,t])=>`<div><b>${g}</b><span>${H(t)}</span></div>`).join("")}</div>
+    <p class="hint" style="margin-top:12px">확인 항목: ${CHECKS.map(c=>H(c[1])).join(" · ")}</p></section>
+  <section class="hs" id="sec-how"><div class="hh"><div><h2>구매 방법</h2></div></div>
+    <div class="steps"><div><b>사진으로 확인</b><span>착용 컷으로 크기를 보고 실물 사진과 하자 표로 상태를 봐요.</span></div><div><b>구매 버튼</b><span>매물마다 번개장터·중고나라 판매 글로 이어져요.</span></div><div><b>안전결제로 거래</b><span>결제와 배송은 그 판매 글에서 진행해요.</span></div></div></section>
+  ${sold.length?`<section class="hs"><div class="hh"><div><h2>Sold Out</h2><p>판매가 끝난 매물</p></div></div>${gridOf(sold.slice(0,10),"")}</section>`:""}`;
+  const box=$("#catBox"),draw=()=>{box.innerHTML=pills()+gridOf(filtered(),"이 종류는 아직 매물이 없어요.");bindPills(box,draw)};draw();
+  m.querySelectorAll("[data-q]").forEach(b=>b.onclick=()=>{F={cat:b.dataset.q,brand:"all"};draw();$("#sec-cat").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});
+  const tr=m.querySelector(".hero .tr"),ds=[...m.querySelectorAll("[data-sl]")];let si=0;
+  const go=x=>{si=(x+SLIDES.length)%SLIDES.length;tr.style.transform=`translateX(${-100*si}%)`;ds.forEach((d,k)=>d.setAttribute("aria-current",k===si))};
+  ds.forEach(d=>d.onclick=()=>{go(Number(d.dataset.sl));clearInterval(heroT)});
+  clearInterval(heroT);if(!matchMedia("(prefers-reduced-motion:reduce)").matches)heroT=setInterval(()=>{document.querySelector(".hero .tr")===tr?go(si+1):clearInterval(heroT)},5000);
+}
+function shop(){
+  document.title="전체 매물 | SECOND FIT 세컨핏";
+  const m=$("#main"),draw=()=>{const a=filtered();m.innerHTML=`<section class="hs" style="padding-top:28px"><div class="hh"><div><h1 style="font-size:22px">SHOP</h1><p>${a.length}점 · 한 점씩만 있어요</p></div></div>${pills()}${gridOf(a,ITEMS.length?"이 종류는 아직 매물이 없어요.":"첫 매물을 준비하고 있어요. 곧 올라와요.")}</section>`;bindPills(m,draw)};draw();
 }
 
 function detail(i){
@@ -175,7 +280,7 @@ function detail(i){
     <p class="note">AI 표시가 붙은 컷은 착용 느낌을 보여 주는 연출 이미지예요. 상태는 실물 사진으로 확인해 주세요.</p>
   </div>
   <div class="info">
-    <p class="crumb"><a href="#">전체 매물</a> › ${H(i.code||"")} ${i.sold?`<span class="chip dark">판매 완료</span>`:PREVIEW&&!i.is_public?`<span class="chip">공개 전</span>`:`<span class="chip ok">판매 중</span>`}</p>
+    <p class="crumb"><a href="#shop">전체 매물</a> › ${H(i.code||"")} ${i.sold?`<span class="chip dark">판매 완료</span>`:PREVIEW&&!i.is_public?`<span class="chip">공개 전</span>`:`<span class="chip ok">판매 중</span>`}</p>
     <span class="brand">${H(i.brand||"")}</span>
     <h1 class="t1">${H(i.title||"")}</h1>
     <p class="t2">${H(i.pcode||"")}</p>
