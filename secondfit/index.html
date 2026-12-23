@@ -95,7 +95,7 @@ td.r{text-align:right;white-space:nowrap}
 .nav{display:flex;gap:22px;font-size:17px;margin-left:auto}
 .nav a{text-decoration:none;min-height:44px;display:grid;place-items:center}.nav a[aria-current=page]{font-weight:800}
 @media(max-width:600px){.nav{gap:16px;font-size:15px}}
-.hero{position:relative;margin:20px 0 0;border-radius:16px;overflow:hidden;background:#e9e8e4}
+.hero{position:relative;margin:20px 0 0;border-radius:16px;overflow:hidden;background:#ebebed}
 .hero .tr{display:flex;transition:transform .5s var(--ease)}
 .hero .sl{flex:none;width:100%;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;min-height:420px;text-decoration:none}
 .hero .tx{padding:40px clamp(24px,6vw,72px)}
@@ -104,7 +104,7 @@ td.r{text-align:right;white-space:nowrap}
 .hero .tx p{font-size:15px;color:var(--sub2);max-width:34em}
 .hero .tx b.go{display:inline-grid;place-items:center;margin-top:22px;min-height:44px;padding:0 20px;border-radius:var(--r);background:var(--ink);color:#fff;font-size:14px}
 .hero .im{height:420px;position:relative}
-.hero .im img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.hero .im img{width:100%;height:100%;object-fit:cover;object-position:50% 6%;display:block}
 .hero .im .lb{position:absolute;right:12px;bottom:12px}
 .hero .dots{position:absolute;left:0;right:0;bottom:14px;display:flex;justify-content:center;gap:6px}
 .hero .dots button{width:24px;height:24px;border:0;background:none;padding:0;display:grid;place-items:center}
@@ -113,7 +113,7 @@ td.r{text-align:right;white-space:nowrap}
 @media(max-width:760px){.hero .sl{grid-template-columns:1fr;min-height:0}.hero .im{height:300px;order:-1}.hero .tx{padding:24px 20px 44px}}
 .quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(84px,1fr));gap:8px;padding:28px 0 4px}
 .quick a,.quick button{display:block;border:0;background:none;padding:0;text-align:center;text-decoration:none;font-size:13px}
-.quick .ic{display:grid;place-items:center;aspect-ratio:1;max-width:84px;margin:0 auto 8px;border-radius:14px;background:var(--tile) center/cover no-repeat;font:800 18px Manrope,sans-serif;color:var(--sub2)}
+.quick .ic{display:grid;place-items:center;aspect-ratio:1;max-width:84px;margin:0 auto 8px;border-radius:14px;background:var(--tile) center/cover no-repeat;font:800 14px Manrope,sans-serif;letter-spacing:.02em;color:var(--sub2)}
 .quick [aria-pressed=true] .ic{outline:2px solid var(--ink);outline-offset:2px}
 .hs{padding:44px 0 0}
 .hs>.hh{display:flex;align-items:end;gap:12px;margin-bottom:16px}
@@ -237,7 +237,7 @@ function home(){
     <div class="dots">${SLIDES.map((s,x)=>`<button type="button" data-sl="${x}" aria-current="${x===0}" aria-label="${x+1}번 배너"></button>`).join("")}</div>
   </section>
   <nav class="quick" aria-label="바로가기">
-    ${[["all","전체","ALL"],...CATS.map(c=>[c[0],c[1],""])].map(([k,n,tx])=>{const s=ITEMS.find(i=>k!=="all"&&catOf(i)===k),t=s?thumb(s):"";return `<button type="button" data-q="${k}"><span class="ic" ${t?`style="background-image:url('${H(t)}')"`:""}>${t?"":tx||H(n[0])}</span>${H(n)}</button>`}).join("")}
+    ${[["all","전체","ALL"],...CATS.map(c=>[c[0],c[1],{bag:"BAG",shoes:"SHOES",wear:"WEAR",acc:"ACC"}[c[0]]])].map(([k,n,tx])=>{const s=ITEMS.find(i=>k!=="all"&&catOf(i)===k),t=s?thumb(s):"";return `<button type="button" data-q="${k}"><span class="ic" ${t?`style="background-image:url('${H(t)}')"`:""}>${t?"":tx}</span>${H(n)}</button>`}).join("")}
     <a href="#grade"><span class="ic">S–D</span>등급 안내</a><a href="#how"><span class="ic">?</span>구매 방법</a>
   </nav>
   <section class="hs"><div class="hh"><div><h2>Just Dropped</h2><p>새로 들어온 매물</p></div><a class="more" href="#shop">전체 보기</a></div>
