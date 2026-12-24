@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>캡처하면 사라지는 글자 만들기 · AI 문방구</title>
+<meta name="description" content="내 글자를 넣으면 움직일 때만 보이고 캡처하면 점만 남는 착시 화면을 바로 만들어 볼 수 있어요. AI한테 그대로 붙여 넣는 문장과 잘 보이게 만드는 요령도 같이 담았어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 착시</p><h1>캡처하면<br><em>사라지는 글자</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 숨기고 싶은 글자를 적고 시작을 눌러 보세요.</p>
+<div class="tool"><label for="tx">숨길 글자 (8자까지)</label><div class="row"><input id="tx" maxlength="8" value="새해 복" autocomplete="off"><button class="dl" id="go" type="button">시작</button><button class="dl s" id="fs" type="button">크게 보기</button></div><canvas id="cv" role="img" aria-label="움직일 때만 글자가 보이는 점 화면"></canvas></div>
+<p class="lead" style="font-size:15px;margin-top:10px">점이 빠르게 움직여요. 눈이 예민하거나 깜박이는 화면이 불편하신 분은 시작하지 마세요.</p>
+<h2><b>01</b>영상으로 저장하기</h2><ol class="steps"><li><strong>시작을 누른 다음 크게 보기를 눌러요</strong></li><li><strong>휴대폰 화면 녹화를 켜요</strong><br>5초면 충분해요</li><li><strong>녹화한 영상을 그대로 보내요</strong><br>캡처한 사진을 보내면 점만 보여요</li></ol>
+<h2><b>02</b>AI한테 직접 시키는 문장</h2><div class="card"><h3>제미나이, 챗GPT, 클로드에 그대로</h3><p>따옴표 안 글자만 바꾸면 돼요</p><div class="copy" data-c>캡처하면 사라지는 착시 화면을 HTML 파일 하나로 만들어 줘.
+- 화면 전체를 9픽셀 네모 점으로 꽉 채우고, 점 색은 여섯 가지 색 중에서 무작위로 골라 줘.
+- 배경 점은 매 프레임 한 칸씩 위로, 글자 모양 안쪽 점은 한 칸씩 아래로 움직여 줘.
+- 글자 안과 밖의 색, 밝기, 점 크기는 똑같이 해서 멈춘 화면에서는 글자가 절대 안 보이게 해 줘.
+- 글자는 "새해 복"이고 화면 가운데에 아주 굵고 크게 넣어 줘.<button type="button">복사</button></div></div>
+<div class="card"><h3>하트를 숨기고 싶을 때</h3><p>위 결과가 나온 다음에 이어서 붙여 넣으세요</p><div class="copy" data-c>글자 대신 하트 모양을 숨겨 줘. 하트가 심장처럼 천천히 커졌다 작아지게 해 줘.<button type="button">복사</button></div></div>
+<h2><b>03</b>잘 안 보일 때</h2><div class="card"><h3>글자를 줄여요</h3><p>두세 글자가 제일 잘 보여요. 획이 많은 글자보다 굵고 단순한 글자가 좋아요.</p></div><div class="card"><h3>점을 키워요</h3><p>SNS에 올리면 화질이 줄어요. 점이 너무 작으면 뭉개지니 9픽셀 밑으로는 줄이지 마세요.</p></div><div class="card"><h3>왜 사라질까요</h3><p>글자 점과 배경 점은 색도 크기도 똑같고 움직이는 방향만 반대예요. 멈추면 방향이 없어져서 구분할 수 없어요.</p></div>
+<footer>AI 문방구 · 인스타 @ai.munbanggu</footer></main>
+<script>
+document.querySelectorAll('.copy').forEach(function(box){var b=box.querySelector('button');b.addEventListener('click',function(){var t=box.firstChild.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).finally(function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1500)})})});
+
+(function(){var c=document.getElementById('cv'),x=c.getContext('2d'),t=document.getElementById('tx'),go=document.getElementById('go'),run=false,P=[[255,92,122],[255,196,61],[64,196,170],[72,118,255],[255,232,205],[96,72,170]],w,h,m,g,o=0,last=0,im;
+function build(){var r=c.getBoundingClientRect();w=Math.max(40,Math.round(r.width/5));h=Math.max(50,Math.round(r.height/5));c.width=w;c.height=h;im=x.createImageData(w,h);g=new Uint8Array(w*h*2);for(var i=0;i<g.length;i++)g[i]=Math.random()*6|0;
+var a=document.createElement('canvas');a.width=w;a.height=h;var q=a.getContext('2d',{willReadFrequently:true}),s=t.value.trim()||'캡처',L=s.indexOf(' ')>0?s.split(/\s+/):(s.length>3?[s.slice(0,Math.ceil(s.length/2)),s.slice(Math.ceil(s.length/2))]:[s]);
+var z=Math.floor(h*.8/L.length),f=function(n){return '900 '+n+'px Pretendard,sans-serif'};L.forEach(function(l){q.font=f(z);var k=q.measureText(l).width;if(k>w*.9)z=Math.floor(z*w*.9/k)});q.font=f(z);q.textAlign='center';q.textBaseline='middle';q.fillStyle='#fff';L.forEach(function(l,i){q.fillText(l,w/2,h/2+(i-(L.length-1)/2)*z*1.02)});
+var d=q.getImageData(0,0,w,h).data;m=new Uint8Array(w*h);for(i=0;i<m.length;i++)m[i]=d[i*4+3]>127?1:0;draw()}
+function draw(){for(var y=0;y<h;y++){var a=(y+o)%h,b=((y-o)%h+h)%h;for(var i=0;i<w;i++){var k=y*w+i,p=P[m[k]?g[w*h+b*w+i]:g[a*w+i]],j=k*4;im.data[j]=p[0];im.data[j+1]=p[1];im.data[j+2]=p[2];im.data[j+3]=255}}x.putImageData(im,0,0)}
+function loop(n){if(!run)return;if(n-last>32){last=n;o=(o+1)%h;draw()}requestAnimationFrame(loop)}
+go.onclick=function(){run=!run;go.textContent=run?'멈춤':'시작';if(run)requestAnimationFrame(loop)};t.oninput=build;document.getElementById('fs').onclick=function(){if(c.requestFullscreen)c.requestFullscreen();else c.scrollIntoView({block:'center'})};addEventListener('resize',build);document.fonts.load('900 40px Pretendard','새해').then(build,build)})();
+</script>
+</body>
+</html>
