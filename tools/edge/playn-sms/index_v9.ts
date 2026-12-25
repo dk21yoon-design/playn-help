@@ -8,6 +8,8 @@
 //   2) MacroDroid 서버가 429·5xx로 거절하면 1·2·3·4분 뒤 다시 시도(거절된 건 안 나간 것이라 중복 없음), 5번 실패해야 failed
 //   3) 30분 넘게 확인 없으면 1번만 자동 재발송(지난 30일 늦은 확인은 최대 24분). 광고·시각이 지난 안내·밤 22~09시는 제외
 //   4) 푸시 경보는 사람이 봐야 할 때만: 폰이 멈춘 듯할 때(확인 없는 문자 2건 이상 + 그 뒤 확인 0건) / 재발송까지 안 됐을 때
+// v9.1 (2026-12-25): 사장님이 운영폰에서 확인 → 미확인이던 문자가 실제로는 나가 있었음(확인 신호만 빠짐). 그래서 자동 재발송은 꺼 둠(sms_auto_resend='0'),
+//   한 건짜리 미확인은 바로 알리지 않고 저녁에 모아서 1번. 비밀번호 문자와 폰 멈춤만 바로 알림
 //   끄기: playand_config sms_auto_resend='0'. 되돌리기: index_v8.ts 배포
 // v8 (2026-12-01): 토스 앱 입금 알림(src=toss) 인식 — 받은 돈만 입금으로(출금·결제·보낸 돈 제외), 같은 알림 2분 안 중복 무시. 되돌리기: 배포 v7(이 파일에서 kindOf·중복 검사 이전)
 // v8.1 (2026-12-01): 토스 알림 전용 키(toss_relay_key)로도 a=in 받음 — 이 키로 온 건 src=toss로 고정, 다른 동작은 못 함
@@ -104,11 +106,19 @@ Deno.serve(async (req) => {
       if (!r.resent && day && !stale && cfg.sms_auto_resend !== "0") {
         await sb.from("playn_sms_out").update({ status: "waiting", resent: true, tries: 0, next_at: null }).eq("id", r.id).eq("status", "unacked");
         resent++;
-      } else if (!r.alerted) bad.push(r);
+      } else if (!r.alerted && (r.resent || /입실 비밀번호예요|도어락 번호/.test(r.msg))) bad.push(r); // v9.1: 폰이 살아 있으면 비밀번호 문자(또는 재발송까지 한 문자)만 바로 알림
     }
     if (bad.length && !dead) {
       pushed = await push(cfg, "손님·운영 문자가 안 나갔을 수 있어요", `${bad.length}건이 발송 확인이 없어요. 운영폰 문자 앱에서 확인해 주세요.\n${bad.slice(0, 5).map(line).join("\n")}`);
       if (pushed) await sb.from("playn_sms_out").update({ alerted: true }).in("id", bad.map((r) => r.id));
+    }
+    // ④ v9.1: 나머지 확인 없는 손님 문자는 저녁 8시 50분대에 하루 한 번 모아서 알림
+    if (kh === 20 && new Date(now).getUTCMinutes() >= 50) {
+      const own = String(cfg.owner_phone ?? "").replace(/\D/g, "");
+      const { data: dayUn } = await sb.from("playn_sms_out").select("id,phone,msg").eq("status", "unacked").eq("alerted", false).gte("sent_at", iso(24 * 60)).lt("sent_at", iso(30)).neq("phone", own).not("msg", "like", "(광고)%").order("id");
+      if (dayUn?.length && await push(cfg, "오늘 발송 확인이 빠진 손님 문자", `${dayUn.length}건. 대부분 나갔는데 확인 신호만 빠진 경우예요. 걱정되면 운영폰 문자 앱에서 봐 주세요.\n${dayUn.slice(0, 8).map(line).join("\n")}`)) {
+        await sb.from("playn_sms_out").update({ alerted: true }).in("id", dayUn.map((r) => r.id)); pushed = true;
+      }
     }
     if (resent) later(drain(cfg));
     if (resent || pushed) await sb.from("playand_log").insert({ source: "sms_watch", payload: { unacked: un?.length ?? 0, resent, dead, bad: bad.length, pushed } });
