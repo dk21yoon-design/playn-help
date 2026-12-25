@@ -72,21 +72,24 @@ Deno.serve(async (req) => {
   const out: unknown[] = [];
   for (const r of rows || []) {
     if (opt.preview_id) { const token = await settleToken(r, false); out.push({ id: r.id, preview: buildMsg(r, token, await customTime(r)) }); continue; }
-    // v9: 같은 예약이 두 번 기록된 것(2박·세부공간)만 건너뜀. 판단은 DB 함수 playn_guide_dup 한 곳에서 (자가 점검도 같은 기준)
-    const { data: dupId, error: dupErr } = await sb.rpc("playn_guide_dup", { p_id: r.id });
-    if (dupErr) { out.push({ id: r.id, error: dupErr.message }); continue; } // 판단 못 하면 보내지 않고 다음 회차에
-    if (dupId && mode === "live") { await sb.from("playand_reservations").update({ sms_status: "skipped" }).eq("id", r.id); out.push({ id: r.id, skipped: "dup " + dupId }); continue; }
+    // v9: 같은 예약이 두 번 기록된 것(2박·세부공간)만 건너뜀. DB 함수가 한 건씩 잡아 줘서 발송기가 겹쳐 돌아도 한 번만 나감
+    if (mode === "live" && !opt.preview) {
+      const { data: c, error: ce } = await sb.rpc("playn_guide_claim", { p_id: r.id });
+      if (ce || c !== "send") { out.push({ id: r.id, skipped: ce ? "claim " + ce.message : c ?? "taken" }); continue; }
+    }
     const token = await settleToken(r, mode === "live" && !opt.preview);
     const msg = buildMsg(r, token, await customTime(r));
     const to = mode === "live" ? r.phone : cfg.owner_phone;
+    if (mode === "live" && !opt.preview && !cfg.macrodroid_webhook) await sb.from("playand_reservations").update({ sms_status: "pending" }).eq("id", r.id).eq("sms_status", "sending");
     if (mode === "off" || opt.preview || !cfg.macrodroid_webhook || !to) { out.push({ id: r.id, mode, to: mode === "live" ? "고객" : "운영폰", preview: msg }); continue; }
     const u = new URL(cfg.macrodroid_webhook);
     u.searchParams.set("phone", to.replace(/-/g, ""));
     u.searchParams.set("msg", mode === "test" ? `[테스트 - 실제 고객 ${r.phone.slice(-4)}]\n` + msg : msg);
-    const res = await fetch(u.toString());
-    const ok = res.ok;
+    const res = await fetch(u.toString()).catch(() => null);
+    const ok = !!res?.ok;
+    if (mode === "live" && !ok) await sb.from("playand_reservations").update({ sms_status: "pending" }).eq("id", r.id).eq("sms_status", "sending"); // 다음 회차에 다시
     if (mode === "live" && ok) await sb.from("playand_reservations").update({ sms_status: "sent", sms_sent_at: new Date().toISOString() }).eq("id", r.id);
-    await sb.from("playand_log").insert({ source: "sms_" + mode, payload: { id: r.id, ok, status: res.status } });
+    await sb.from("playand_log").insert({ source: "sms_" + mode, payload: { id: r.id, ok, status: res?.status ?? 0 } });
     out.push({ id: r.id, mode, ok });
     if (mode === "test") break; // 테스트는 1건만
   }
