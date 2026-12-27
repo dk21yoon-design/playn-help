@@ -10,7 +10,7 @@
 설정: 같은 폴더 .env (COMMERCE_CLIENT_ID, COMMERCE_CLIENT_SECRET, SS_KEY)
 실행: python3 ss_sync.py --loop     (한 번만: python3 ss_sync.py)
 """
-import base64, json, os, re, sys, time, datetime as dt, traceback
+import base64, copy, json, os, re, sys, time, datetime as dt, traceback
 import bcrypt, requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -139,6 +139,8 @@ def sync_orders(c, key, cat, st):
     if not ids:
         return 0
     items, to_ship = [], []
+    addons, main_ok, order_of = [], set(), {}  # 추가상품(인원추가·바베큐)은 본 예약이 처리되면 같이 발송처리
+    held = set(st.get("held") or [])
     for i in range(0, len(ids), 300):
         r = c.req("POST", "/v1/pay-order/seller/product-orders/query", json={"productOrderIds": ids[i:i + 300]})
         if r.status_code != 200:
@@ -157,12 +159,20 @@ def sync_orders(c, key, cat, st):
             if not info:
                 continue  # 플레이앤 대관 상품이 아님 (추가옵션 등)
             opt = po.get("productOption") or ""
+            oid = str(od.get("orderId") or "")
+            if po.get("productClass") == "추가구성상품":
+                if stt == "PAYED" and po.get("claimStatus") is None:
+                    addons.append((oid, str(po.get("productOrderId")), opt[:40]))
+                continue
             pkg = info.get("pkg") or parse_pkg(opt) or parse_pkg(po.get("productName"))
             date = parse_date(opt, now.date())
             if not pkg or not date:
                 log("주문 해석 실패", po.get("productOrderId"), ch, opt[:60]); continue
             sig = f"{status}|{date}|{pkg}"
             pid = str(po.get("productOrderId"))
+            order_of[pid] = oid
+            if status == "confirmed":
+                main_ok.add(oid)
             if st["seen"].get(pid) == sig:
                 continue
             if status == "confirmed" and stt == "PAYED":
@@ -176,10 +186,16 @@ def sync_orders(c, key, cat, st):
         log("주문 반영", len(items), [(i["id"], i["status"], i["branch"], i["use_date"], i["pkg"]) for i in items], json.dumps(res.get("results"), ensure_ascii=False)[:300])
         bad = {str(x.get("id", ""))[3:] for x in (res.get("results") or []) if x.get("conflict") or x.get("error") or x.get("skipped")}
         ship = [p for p in to_ship if p not in bad]
+        held |= {order_of[p] for p in bad if p in order_of}
+        st["held"] = sorted(held)[-200:]
         if bad & set(to_ship):
             log("발송처리 보류(겹침·오류)", sorted(bad & set(to_ship)))
         if ship:
             dispatch(c, ship)
+    extra = [a for a in addons if a[0] in main_ok and a[0] not in held]
+    if extra:
+        log("추가상품 같이 처리", [(a[1], a[2]) for a in extra])
+        dispatch(c, [a[1] for a in extra])
     return len(items)
 
 
@@ -221,7 +237,8 @@ def sync_stock(c, key, cat, st):
             d = parse_date(cb.get("optionName1"), today)
             if not d:
                 continue
-            busy = p["pkg"] in booked.get((p["branch"], d), set())  # 서버가 겹치는 패키지까지 펼쳐서 줌
+            pk = p["pkg"] or parse_pkg(cb.get("optionName2"))
+            busy = pk in booked.get((p["branch"], d), set())  # 서버가 겹치는 패키지까지 펼쳐서 줌
             want = 0 if (busy or d < today.isoformat()) else 1
             oid = str(cb["id"])
             if want == 0 and busy: closed.add(oid)
@@ -250,10 +267,12 @@ def sync_stock(c, key, cat, st):
 
 def once(c, key, cat):
     st = load_state()
+    before = copy.deepcopy(st)
     try:
         sync_orders(c, key, cat, st)
     except Exception as e:
         log("주문 오류", e)
+        st = before  # 중간에 끊기면 읽은 위치를 되돌려 다음 분에 같은 주문을 다시 봄 (주문 누락 방지)
     save_state(st)
     if time.time() - st.get("stock_at", 0) > 55:
         try:
