@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>평면도로 3D 집 만들고 가구 맞춰 보기 · AI 문방구</title>
+<meta name="description" content="평면도 한 장을 클로드에 올려 걸어 다니는 3D 집을 만들고, 내 가구 치수를 넣어 문을 막는지 앞에 얼마나 남는지 확인하는 문장이에요. 영상 속 집도 직접 걸어 볼 수 있어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 평면도</p><h1>이사 갈 집,<br><em>미리 걸어 보기</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 영상 속 집을 만든 순서를 그대로 문장으로 옮겼어요. 클로드에 평면도 사진을 올리고 붙여 넣으면 돼요.</p>
+<a class="dl" href="walk.html">영상 속 집 걸어 보기</a><p class="lead" style="font-size:15px;margin-top:10px">위에서 보기에서 소파를 끌어 옮겨 보세요. 문을 막으면 몇 cm인지 바로 떠요.</p>
+<img class="shot" style="aspect-ratio:auto;height:auto" src="plan.jpg" alt="영상에 쓴 예시 평면도. 거실, 주방, 방, 욕실, 현관이 있는 가로 6.8미터 세로 8미터 집" width="940" height="1080">
+<h2><b>영상 속 결과</b></h2><div class="res"><div><b>230cm</b><span>방문 옆 벽 길이</span></div><div><b>10cm</b><span>240cm 소파가 문을 막은 길이</span></div><div><b>225cm</b><span>옮긴 뒤 TV장까지 남은 자리</span></div></div>
+<h2><b>01</b>준비</h2><ol class="steps"><li><strong>평면도 사진 한 장</strong><br>분양 안내문, 부동산 앱 화면, 손으로 그린 그림 모두 괜찮아요. 숫자가 잘 보이게 찍으세요</li><li><strong>확실한 치수 하나</strong><br>전체 가로세로나 직접 잰 벽 하나면 돼요. 이게 없으면 집 크기가 실제와 달라져요</li><li><strong>가구 치수</strong><br>길이, 폭, 높이를 cm로 적어 두세요. 상품 페이지에 다 나와 있어요</li></ol>
+<h2><b>02</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>3D 집 만들기</h3><p>대괄호와 가구 치수를 내 것으로 바꾸세요</p><div class="copy" data-c>첨부한 평면도로 내가 직접 걸어 다닐 수 있는 3D 집을 만들어 줘. 아래 순서대로 해.
+
+기준 치수: 집 전체 가로 [6.8m], 세로 [8.0m]. 다른 숫자와 안 맞으면 이 치수를 믿어.
+
+1. 평면도 읽기
+- 방 이름, 벽, 문, 창문, 적힌 숫자를 표로 먼저 정리해 줘.
+- 숫자끼리 안 맞거나 안 보이는 곳은 짐작하지 말고 나한테 물어봐.
+
+2. 좌표로 바꾸기
+- 집 안쪽 모서리를 0으로 두고 벽마다 시작점과 끝점을 미터로 적어 줘.
+- 문은 자리와 너비, 열리는 방향까지 적고, 문이 열리는 자리는 비워 둘 곳으로 따로 표시해 줘.
+- 벽 길이를 더해서 기준 치수와 맞는지 확인해 줘.
+
+3. 3D 집 만들기
+- HTML 파일 하나로 만들어 줘. 천장 높이는 2.3m, 눈높이는 1.55m.
+- '위에서 보기'와 '걸어 보기'를 버튼으로 바꿀 수 있게 해 줘.
+- 걸어 볼 때 벽과 가구는 통과하지 못하게 해 줘. 휴대폰에서도 움직일 수 있게 버튼을 넣어 줘.
+
+4. 내 가구 넣기 (길이 x 폭 x 높이, cm)
+- 소파 240 x 95 x 80
+- TV장 160 x 40 x 45
+- 침대 210 x 160 x 50
+- 옷장 240 x 60 x 210
+위에서 볼 때 끌어서 옮기고, 돌리고, 치수를 바꿀 수 있게 해 줘.
+
+5. 들어가는지 계산하기
+- 벽과 겹치는지, 문이나 문 여는 자리를 막는지, 다른 가구와 겹치는지 계산해서 "방문을 10cm 막아요"처럼 cm로 보여 줘.
+- 가구마다 앞뒤 양옆에 몇 cm가 남는지도 같이 보여 줘.
+
+6. 마지막 확인
+현관에서 방마다 걸어갈 수 있는지, 문이 다 열리는지 확인하고 틀린 곳은 고쳐 줘. 내가 실제로 재 봐야 할 곳을 세 군데만 알려 줘.<button type="button">복사</button></div></div><div class="card"><h3>소파 자리 찾기</h3><p>집이 다 만들어진 다음 이어서 붙여 넣으세요</p><div class="copy" data-c>이 집에서 소파를 놓을 수 있는 자리를 세 군데 찾아 줘.
+- 문 여는 자리와 창문 앞은 막지 마.
+- 사람이 지나갈 자리를 최소 80cm 남겨 줘.
+- 자리마다 TV까지 거리, 앞에 남는 자리, 아쉬운 점을 표로 적어 줘.
+- 제일 나은 자리에 놓고 3D 화면도 바꿔 줘.<button type="button">복사</button></div></div><div class="card"><h3>들고 들어갈 수 있는지</h3><p>배송 전에 확인하기 좋아요</p><div class="copy" data-c>소파가 현관문과 복도를 지나 거실까지 들어갈 수 있는지 계산해 줘.
+- 세우거나 눕혔을 때를 나눠서, 문 너비와 높이, 꺾이는 곳마다 남는 cm를 적어 줘.
+- 내가 실제로 재야 할 곳을 순서대로 알려 줘.<button type="button">복사</button></div></div><h2><b>03</b>이건 조심하세요</h2><div class="card"><h3>사기 전에는 줄자로 재세요</h3><p>평면도 숫자는 벽 가운데를 기준으로 적힌 것도 있어서 안쪽 길이가 더 짧을 수 있어요. 몰딩이나 콘센트, 보일러 배관도 평면도에는 잘 안 나와요.</p></div><div class="card"><h3>주소는 가리고 올리세요</h3><p>동호수나 이름이 적힌 평면도라면 그 부분은 지우고 올리는 게 좋아요.</p></div><h2><b>04</b>잘 안 될 때</h2><div class="card"><h3>방 크기가 이상해요</h3><p>"거실 안쪽 폭은 3.6m야. 이 숫자에 맞춰서 전체를 다시 계산해 줘"처럼 아는 치수를 하나 더 주세요.</p></div><div class="card"><h3>문이 벽에 막혀 있어요</h3><p>캡처한 화면을 올리고 "여기가 문이야"라고 알려 주면 고쳐 줘요.</p></div><div class="card"><h3>가구가 상자처럼 보여요</h3><p>크기를 보려고 만든 집이라 그래요. "소파는 등받이랑 팔걸이까지 만들어 줘"라고 하면 더 비슷해져요.</p></div>
+<footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br>영상 속 집은 예시로 그린 평면도예요. 결과는 평면도마다 달라져요. 2026년 12월 27일에 확인했어요.</footer></main>
+<script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script>
+</body></html>
