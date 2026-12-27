@@ -771,10 +771,10 @@ function logoHTML(B,cls="blogo"){return B.logo?`<img class="${cls}" src="${B.log
 /* ── 렌더 ── */
 function renderCats(){const c=$("#cats");c.innerHTML="";
   const all=issuesOf("all");
-  const TI={ad:"M3 11v2a1 1 0 001 1h2l5 4V6L6 10H4a1 1 0 00-1 1zM15 9a3 3 0 010 6M18 6a7 7 0 010 12",perf:"M4 19V5M4 19h16M8 15l3-4 3 2 5-6",data:"M3 12h4l3-8 4 16 3-8h4",wk:"M4 20V12M9 20V6M14 20v-9M19 20V9M2 20h20",aboard:"M4 5h16v14H4zM4 10h16M10 5v14",stats:"M3 17l5-5 4 3 7-8M21 7v5h-5",crew:"M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5",event:"M7 4h10v5a5 5 0 01-10 0zM12 14v4M8 20h8",content:"M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",ai:"M12 3l2.2 5.3L20 9l-4.5 3.8L17 19l-5-3-5 3 1.5-6.2L4 9l5.8-.7z",rev:"M4 20V10M10 20V4M16 20v-7M22 20H2",cpay:"M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h3",cal:"M7 3v3M17 3v3M4 8h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1zM8 12h3v3H8z",clean:"M4 20h16M7 20l2-9h6l2 9M10 11V4h4v7",settle:"M4 7h16v10H4zM4 11h16M8 15h3",req:"M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",cmgr:"M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5",admin:"M4 6h16M4 12h16M4 18h16",auto:"M12 8a4 4 0 100 8 4 4 0 000-8zm8.9 5.3l1.6 1.2-2 3.5-1.9-.7a8 8 0 01-2.2 1.3L16 20.5h-4l-.4-1.9a8 8 0 01-2.2-1.3l-1.9.7-2-3.5 1.6-1.2a8 8 0 010-2.6L5.5 9.5l2-3.5 1.9.7a8 8 0 012.2-1.3L12 3.5h4l.4 1.9a8 8 0 012.2 1.3l1.9-.7 2 3.5-1.6 1.2a8 8 0 010 2.6z",maker:"M8 5v14l11-7z",music:"M9 18V6l11-2v12M9 18a3 3 0 11-3-3 3 3 0 013 3zm11-2a3 3 0 11-3-3 3 3 0 013 3z",skills:"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z",works:"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",chan:"M3 20h18M6 16V9M11 16V5M16 16v-4M21 16V8",refs:"M12 3a9 9 0 100 18 9 9 0 000-18zm0 4a5 5 0 100 10 5 5 0 000-10zm0 3a2 2 0 100 4 2 2 0 000-4z",pcs:"M3 5h18v11H3zM8 20h8M12 16v4"};
+  const TI={shop:"M4 9l1.5-5h13L20 9M4 9v11h16V9M4 9h16M9 20v-6h6v6",ad:"M3 11v2a1 1 0 001 1h2l5 4V6L6 10H4a1 1 0 00-1 1zM15 9a3 3 0 010 6M18 6a7 7 0 010 12",perf:"M4 19V5M4 19h16M8 15l3-4 3 2 5-6",data:"M3 12h4l3-8 4 16 3-8h4",wk:"M4 20V12M9 20V6M14 20v-9M19 20V9M2 20h20",aboard:"M4 5h16v14H4zM4 10h16M10 5v14",stats:"M3 17l5-5 4 3 7-8M21 7v5h-5",crew:"M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5",event:"M7 4h10v5a5 5 0 01-10 0zM12 14v4M8 20h8",content:"M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",ai:"M12 3l2.2 5.3L20 9l-4.5 3.8L17 19l-5-3-5 3 1.5-6.2L4 9l5.8-.7z",rev:"M4 20V10M10 20V4M16 20v-7M22 20H2",cpay:"M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h3",cal:"M7 3v3M17 3v3M4 8h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1zM8 12h3v3H8z",clean:"M4 20h16M7 20l2-9h6l2 9M10 11V4h4v7",settle:"M4 7h16v10H4zM4 11h16M8 15h3",req:"M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",cmgr:"M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5",admin:"M4 6h16M4 12h16M4 18h16",auto:"M12 8a4 4 0 100 8 4 4 0 000-8zm8.9 5.3l1.6 1.2-2 3.5-1.9-.7a8 8 0 01-2.2 1.3L16 20.5h-4l-.4-1.9a8 8 0 01-2.2-1.3l-1.9.7-2-3.5 1.6-1.2a8 8 0 010-2.6L5.5 9.5l2-3.5 1.9.7a8 8 0 012.2-1.3L12 3.5h4l.4 1.9a8 8 0 012.2 1.3l1.9-.7 2 3.5-1.6 1.2a8 8 0 010 2.6z",maker:"M8 5v14l11-7z",music:"M9 18V6l11-2v12M9 18a3 3 0 11-3-3 3 3 0 013 3zm11-2a3 3 0 11-3-3 3 3 0 013 3z",skills:"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z",works:"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",chan:"M3 20h18M6 16V9M11 16V5M16 16v-4M21 16V8",refs:"M12 3a9 9 0 100 18 9 9 0 000-18zm0 4a5 5 0 100 10 5 5 0 000-10zm0 3a2 2 0 100 4 2 2 0 000-4z",pcs:"M3 5h18v11H3zM8 20h8M12 16v4"};
   const tool=(id,name,bg)=>({id,name,svg:TI[id],monoBg:bg});
   const groups=[["오늘",[{id:"all",name:"전체",logo:"img/playn.webp"},tool("perf","성과판","#E0185E"),tool("cal","예약·정산 캘린더","#4A1830"),tool("req","예약 신청","#241F63"),tool("aboard","예약 현황 표","#241F63"),tool("clean","청소 캘린더","#123A2C"),tool("cmgr","청소 매니저","#173247")]],
-   ["돈",[tool("rev","월 매출","#4A1830"),tool("wk","주간 매출","#4A1830"),tool("settle","보증금 정산","#3A2A00"),tool("cpay","청소비 정산","#3A2A00"),tool("ai","AI 구독","#2B2770"),tool("data","데이터 사이트","#123A2C")]],
+   ["돈",[tool("rev","월 매출","#4A1830"),tool("shop","데스크픽 매출·손익","#123A2C"),tool("wk","주간 매출","#4A1830"),tool("settle","보증금 정산","#3A2A00"),tool("cpay","청소비 정산","#3A2A00"),tool("ai","AI 구독","#2B2770"),tool("data","데이터 사이트","#123A2C")]],
    ["콘텐츠",[tool("works","결과물·성과","#E0185E"),tool("chan","채널 현황","#1F5FD1"),tool("ad","광고 문의","#5A1A00"),tool("maker","릴스 생성기","#3A1F00"),tool("music","릴스 음악","#3A0F2A"),tool("refs","레퍼런스 랩","#123A2C")]],
    ["채널",BRANDS],
    ["관리",[tool("pcs","매장 PC 관리","#123A2C"),tool("auto","자동화","#241F63"),tool("skills","스킬 레이더","#3A2A00"),tool("stats","방문 분석","#2B2770"),tool("crew","멤버·군인","#2B2770"),tool("event","이벤트·리그","#2B2770"),tool("content","후기·재고","#2B2770")]]];
@@ -1628,6 +1628,71 @@ function dataSection(){const s=el("section");s.id="data";
     s.appendChild(w)});
   s.appendChild(el("p","",`<span style="color:var(--dim);font-size:13px">숫자는 각 서비스 화면에서 모아 저장한 값이에요. Claude에게 "데이터 사이트 성과 업데이트해줘"라고 하면 다시 모아요.</span>`));
   return s}
+/* 데스크픽 매출·손익 (2026-12-28): 스마트스토어+쿠팡 주문. PC hq_sales.py가 하루 한 번 deskpick-hq로 보냄. 숫자는 관리 키로만 읽힘 */
+let DP=null,DPBUSY=false,DPR="m",DPMORE=false;
+async function dpCall(o){return fetch(FN+"deskpick-hq",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({...o,key:KEY})}).then(r=>r.json()).catch(()=>({ok:false,error:"인터넷 연결을 확인하고 다시 눌러 주세요"}))}
+async function loadDp(){if(DPBUSY)return;DPBUSY=true;const j=await dpCall({action:"view"});DPBUSY=false;DP=j.ok?{...j,t:Date.now()}:{error:j.error||"불러오지 못했어요"};if(VIEW==="shop")render(true)}
+function dpRange(){const t=kToday(),d=n=>new Date(Date.parse(t)-n*864e5).toISOString().slice(0,10),pm=new Date(Date.UTC(+t.slice(0,4),+t.slice(5,7)-1,0)).toISOString().slice(0,10);
+  return DPR==="d"?[t,t]:DPR==="w"?[d(6),t]:DPR==="p"?[pm.slice(0,8)+"01",pm]:DPR==="a"?["2026-12-14",t]:[t.slice(0,8)+"01",t]}
+function shopSection(){const s=el("section");s.id="shop";
+  s.appendChild(el("div","sh",`<span class="eye">DESKPICK</span><h2>데스크픽 매출·손익</h2><span class="meta">${DP&&DP.last_sync?"갱신 "+kst(DP.last_sync)+" · 하루 한 번":""}</span>`));
+  if(!DP){s.appendChild(el("div","loadmsg","<b>매출 불러오는 중…</b>"));loadDp();return s}
+  if(DP.error){const e=el("div","loadmsg",`<b>${H(DP.error)}</b><button type="button" class="btn-ghost" style="min-height:44px">다시 불러오기</button>`);e.querySelector("button").onclick=()=>{DP=null;render(true)};s.appendChild(e);return s}
+  if(DP.t&&Date.now()-DP.t>6e5)loadDp();
+  const W=v=>v==null?"–":(v<0?"-":"")+"₩"+fmt(Math.abs(v)),pc=(a,b)=>b?(a/b*100).toFixed(1)+"%":"–",CH={coupang:["쿠팡","var(--lamp)"],naver:["네이버","var(--info)"]};
+  const [a,z]=dpRange(),inr=d=>d>=a&&d<=z,O=DP.orders.filter(o=>inr(o.day)),L=O.filter(o=>!o.canceled),X=DP.expenses.filter(e=>inr(e.day));
+  const net=o=>o.cost==null?null:o.sales-o.discount-(o.fee||0)-o.cost,sum=(A,f)=>A.reduce((t,x)=>t+(f(x)||0),0);
+  const PL=(A,E)=>{const K=A.filter(o=>o.cost!=null),ad=sum(E.filter(e=>/광고/.test(e.kind)),e=>e.amount),etc=sum(E.filter(e=>!/광고/.test(e.kind)),e=>e.amount);
+    const r={n:A.length,sales:sum(A,o=>o.sales),disc:sum(A,o=>o.discount),cost:sum(A,o=>o.cost),fee:sum(A,o=>o.fee),ks:sum(K,o=>o.sales),item:sum(K,net),ad,etc};r.net=r.item-ad-etc;return r};
+  const T=PL(L,X),C=PL(L.filter(o=>o.ch==="coupang"),X.filter(e=>e.kind==="쿠팡 광고")),N=PL(L.filter(o=>o.ch==="naver"),X.filter(e=>e.kind==="네이버 광고"));
+  const bar=el("div","ops-bar");bar.setAttribute("role","group");bar.setAttribute("aria-label","기간");
+  [["d","오늘"],["w","최근 7일"],["m","이번 달"],["p","지난달"],["a","전체"]].forEach(([k,l])=>{const b=el("button","ops-chip",l);b.type="button";b.style.minHeight="44px";b.setAttribute("aria-pressed",DPR===k);b.onclick=()=>{DPR=k;DPMORE=false;render(true)};bar.appendChild(b)});
+  s.appendChild(bar);
+  const noc=L.filter(o=>o.cost==null).length,est=L.filter(o=>o.fee_est).length,ads=DP.expenses.filter(e=>/광고/.test(e.kind)).map(e=>e.day).sort().pop();
+  const k=el("div","rv-hero");k.style.marginTop="12px";
+  k.innerHTML=`<div class="big"><small>매출</small><b>${W(T.sales)}</b><em style="color:var(--mute)">${H(a.slice(5).replace("-","/"))}${a===z?"":" ~ "+H(z.slice(5).replace("-","/"))} · 주문 ${fmt(T.n)}건</em></div>
+   <div><small>순이익 (광고비까지 뺀 돈)</small><b class="${T.net<0?"dn":""}">${W(T.net)}</b><em style="color:var(--mute)">매출의 ${pc(T.net,T.ks)}</em></div>
+   <div><small>상품 이익 (광고비 빼기 전)</small><b>${W(T.item)}</b><em style="color:var(--mute)">매출의 ${pc(T.item,T.ks)}</em></div>
+   <div><small>광고비</small><b>${W(T.ad)}</b><em style="color:var(--mute)">${ads?H(ads.slice(5).replace("-","/"))+"까지 입력됨":"아직 입력 전"}</em></div>
+   <div><small>주문 1건 평균</small><b>${T.n?W(Math.round(T.sales/T.n)):"–"}</b><em style="color:var(--mute)">취소·반품 ${fmt(O.length-L.length)}건</em></div>`;
+  s.appendChild(k);
+  // 일별 매출 (최대 31일)
+  const days=[];for(let t=Math.max(Date.parse(a),Date.parse("2026-12-14"),Date.parse(z)-30*864e5);t<=Date.parse(z);t+=864e5)days.push(new Date(t).toISOString().slice(0,10));
+  if(days.length>1){const D=days.map(d=>{const A=L.filter(o=>o.day===d);return{d,c:sum(A.filter(o=>o.ch==="coupang"),o=>o.sales),n:sum(A.filter(o=>o.ch==="naver"),o=>o.sales),k:A.length}}),mx=Math.max(1,...D.map(x=>x.c+x.n)),w=900,h=210,gw=w/D.length,bw=Math.min(34,gw*.62),y=v=>v/mx*140;
+    const g=D.map((x,i)=>{const cx=gw*i+gw/2,hc=y(x.c),hn=y(x.n),top=180-hc-hn-(hc&&hn?2:0),v=x.c+x.n;return `<g><title>${x.d.slice(5).replace("-","/")} 매출 ₩${fmt(v)} · ${x.k}건 (쿠팡 ₩${fmt(x.c)}, 네이버 ₩${fmt(x.n)})</title><rect x="${gw*i}" y="10" width="${gw}" height="190" fill="transparent"/>${hc?`<rect x="${cx-bw/2}" y="${180-hc}" width="${bw}" height="${hc}" rx="3" fill="var(--lamp)"/>`:""}${hn?`<rect x="${cx-bw/2}" y="${top}" width="${bw}" height="${hn}" rx="3" fill="var(--info)"/>`:""}${v?`<text x="${cx}" y="${top-7}" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">${v>=1e4?(v/1e4).toFixed(1).replace(".0","")+"만":fmt(v)}</text>`:""}${D.length<=14||i%Math.ceil(D.length/12)===0||i===D.length-1?`<text x="${cx}" y="201" text-anchor="middle" font-size="13" fill="var(--mute)">${+x.d.slice(5,7)}/${+x.d.slice(8)}</text>`:""}</g>`}).join("");
+    const c=el("div","rv-chart");c.style.marginTop="14px";c.tabIndex=0;c.innerHTML=`<div class="lg"><b style="color:var(--ink)">일별 매출</b><span><i style="background:var(--lamp)"></i>쿠팡</span><span><i style="background:var(--info)"></i>네이버</span></div><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="일별 매출 막대그래프. 합계 ${W(T.sales)}"><line x1="0" x2="${w}" y1="180" y2="180" stroke="var(--line2)"/>${g}</svg>`;s.appendChild(c);requestAnimationFrame(()=>{c.scrollLeft=c.scrollWidth})}
+  // 손익표
+  const row=(l,f,o={})=>`<tr${o.b?' class="cur"':""}><td>${o.b?`<b>${l}</b>`:l}${o.s?`<small>${o.s}</small>`:""}</td>${[T,C,N].map((x,i)=>{const v=i&&o.t?null:f(x);return `<td${v<0&&o.b?' class="dn"':""}>${o.b?"<b>":""}${v==null?"–":o.f?o.f(v):W(v)}${o.b?"</b>":""}</td>`}).join("")}</tr>`;
+  const p=el("div","rv-st");p.innerHTML=`<h3>손익표</h3><div class="rv-tbl" tabindex="0" style="border:0"><table style="min-width:420px"><thead><tr><th scope="col">항목</th><th scope="col">합계</th><th scope="col">쿠팡</th><th scope="col">네이버</th></tr></thead><tbody>
+   ${row("매출",x=>x.sales)}${T.disc?row("할인·쿠폰",x=>-x.disc):""}${row("공급가",x=>-x.cost,{s:"도매처에 낸 돈, 배송비 포함"})}${row("판매 수수료",x=>-x.fee,{s:est?`쿠팡 ${est}건은 정산 전이라 11.8% 추정`:""})}${row("상품 이익",x=>x.item,{b:1})}${row("광고비",x=>-x.ad)}${row("기타 비용",x=>-x.etc,{t:1})}${row("순이익",x=>x.net,{b:1})}
+   </tbody></table></div>${noc?`<p style="margin-top:8px;color:var(--warn);font-size:14px">공급가를 아직 모르는 주문 ${noc}건은 이익에서 뺐어요.</p>`:""}`;s.appendChild(p);
+  // 비용 입력
+  const x=el("div","rv-st");const fs="min-height:44px;border-radius:10px;background:var(--deep);color:var(--ink);border:1px solid var(--line2);padding:0 12px;font:inherit;font-size:16px;width:100%;min-width:0";
+  x.innerHTML=`<h3>비용 넣기</h3><p style="margin:0 0 12px;color:var(--mute);font-size:14px">쿠팡·네이버 광고비는 자동으로 못 가져와요. 광고센터 금액을 넣으면 순이익에 바로 반영돼요.</p>
+   <form style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;align-items:end">
+    <label style="font-size:14px;color:var(--mute)">날짜<input name="day" type="date" required max="${kToday()}" value="${kToday()}" style="${fs};color-scheme:dark"></label>
+    <label style="font-size:14px;color:var(--mute)">종류<select name="kind" style="${fs}">${DP.kinds.map(v=>`<option>${H(v)}</option>`).join("")}</select></label>
+    <label style="font-size:14px;color:var(--mute)">금액(원)<input name="amount" inputmode="numeric" required autocomplete="off" style="${fs}"></label>
+    <label style="font-size:14px;color:var(--mute)">메모<input name="memo" maxlength="200" autocomplete="off" style="${fs}"></label>
+    <button type="submit" style="min-height:44px;border-radius:999px;background:var(--lamp);color:#1a1300;font-weight:800;font-size:15px;cursor:pointer">저장</button></form><p role="alert" style="color:#FF8A8D;font-size:14px;min-height:20px;margin:6px 0 0"></p>
+   ${X.length?`<div class="ai-tb"><table style="min-width:420px"><thead><tr><th>날짜</th><th>종류</th><th>금액</th><th>메모</th><th></th></tr></thead><tbody>${X.slice(0,60).map(e=>`<tr><td>${H(e.day.slice(5).replace("-","/"))}</td><td>${H(e.kind)}</td><td>${W(e.amount)}</td><td><small>${H(e.memo||"")}</small></td><td><button type="button" class="btn-ghost" data-del="${e.id}" style="min-height:44px" aria-label="${H(e.day)} ${H(e.kind)} 지우기">지우기</button></td></tr>`).join("")}</tbody></table></div>`:""}`;
+  const fm=x.querySelector("form"),er=x.querySelector('[role="alert"]');
+  fm.onsubmit=async ev=>{ev.preventDefault();const am=fm.amount.value.replace(/[^\d]/g,"");if(!+am){er.textContent="금액을 숫자로 넣어 주세요";fm.amount.focus();return}
+    const b=fm.querySelector("button");b.disabled=true;b.textContent="저장 중…";const j=await dpCall({action:"expense_add",day:fm.day.value,kind:fm.kind.value,amount:+am,memo:fm.memo.value});
+    if(j.ok){DP={...j,t:Date.now()};fm.reset();document.activeElement?.blur();toast("비용을 넣었어요");render(true)}else{b.disabled=false;b.textContent="저장";er.textContent=j.error||"저장하지 못했어요"}};
+  x.querySelectorAll("[data-del]").forEach(b=>b.onclick=async()=>{if(b.dataset.ok!=="1"){b.dataset.ok="1";b.textContent="정말 지울까요?";return}b.disabled=true;const j=await dpCall({action:"expense_del",id:+b.dataset.del});if(j.ok){DP={...j,t:Date.now()};toast("지웠어요");render(true)}else{b.disabled=false;er.textContent=j.error||"지우지 못했어요"}});
+  s.appendChild(x);
+  // 많이 팔린 상품
+  const G={};L.forEach(o=>{const g=G[o.sku||o.name]||(G[o.sku||o.name]={name:o.name,q:0,sales:0,net:0,u:0});g.q+=o.qty;g.sales+=o.sales;const v=net(o);v==null?g.u++:g.net+=v});
+  const top=Object.values(G).sort((p,q)=>q.sales-p.sales).slice(0,10),nm=v=>`<span style="display:block;max-width:clamp(130px,38vw,300px);white-space:normal;line-height:1.45">${H(v)}</span>`;
+  if(top.length){const t=el("div","rv-st");t.innerHTML=`<h3>많이 팔린 상품</h3><div class="rv-tbl" tabindex="0" style="border:0"><table style="min-width:400px"><thead><tr><th scope="col">상품</th><th scope="col">수량</th><th scope="col">매출</th><th scope="col">상품 이익</th></tr></thead><tbody>${top.map(g=>`<tr><td>${nm(g.name)}</td><td>${fmt(g.q)}</td><td>${W(g.sales)}</td><td>${g.u?"확인 중":W(g.net)}</td></tr>`).join("")}</tbody></table></div>`;s.appendChild(t)}
+  // 주문 목록
+  const o=el("div","rv-st"),show=DPMORE?O:O.slice(0,20);o.innerHTML=`<h3>주문 ${fmt(O.length)}건</h3>`+(O.length?`<div class="rv-tbl" tabindex="0" style="border:0"><table style="min-width:720px"><thead><tr><th scope="col">상품</th><th scope="col">매출</th><th scope="col">이익</th><th scope="col">공급가</th><th scope="col">수수료</th><th scope="col">상태</th><th scope="col">채널</th><th scope="col">날짜</th></tr></thead><tbody>${show.map(r=>{const v=net(r);return `<tr${r.canceled?' style="opacity:.6"':""}><td>${nm(r.name)}<small>${H(r.opt||"")}${r.qty>1?` · ${r.qty}개`:""}</small></td><td>${W(r.sales)}</td><td>${r.canceled?"–":v==null?"확인 중":`<b class="${v<0?"dn":""}">${W(v)}</b><small>${pc(v,r.sales)}</small>`}</td><td>${r.cost==null?"확인 중":W(r.cost)}</td><td>${W(r.fee)}${r.fee_est?"<small>추정</small>":""}</td><td><span class="tag ${r.canceled?"crit":/요청/.test(r.status)?"warn":/완료|확정/.test(r.status)&&r.status!=="결제완료"?"ok":"info"}">${H(r.status||"-")}</span></td><td>${CH[r.ch][0]}</td><td>${kst(r.ordered_at)}</td></tr>`}).join("")}</tbody></table></div>`:`<div class="empty">이 기간에는 주문이 없어요.</div>`);
+  if(O.length>show.length){const b=el("button","btn-ghost",`나머지 ${fmt(O.length-show.length)}건 더 보기`);b.type="button";b.style.cssText="min-height:44px;margin-top:10px";b.onclick=()=>{DPMORE=true;render(true)};o.appendChild(b)}
+  s.appendChild(o);
+  // 상품·품절 감시
+  const S=(DP.daily[0]||{}).data;if(S){const old=S.stock_at&&new Date(DP.last_sync)-new Date(S.stock_at)>6*36e5,q=el("div","rv-st");q.innerHTML=`<h3>상품과 품절 감시 <span class="tag ${old?"warn":"ok"}" style="margin-left:6px">${old?"재고 확인 늦어짐":"정상"}</span></h3><div class="ds-k"><div><small>쿠팡 상품</small><b>${fmt(S.cp_products)}</b><span>옵션 ${fmt(S.cp_items)}개</span></div><div><small>네이버 상품</small><b>${fmt(S.nv_products)}</b><span>등록 한도 1,000개</span></div><div><small>품절로 멈춘 옵션</small><b>${fmt(S.stopped)}</b><span>다시 들어오면 자동 재개</span></div><div><small>마지막 재고 확인</small><b style="font-size:20px">${S.stock_at?kst(S.stock_at):"–"}</b><span>2시간마다 확인</span></div></div>`;s.appendChild(q)}
+  return s}
 /* 주간 매출 (2026-12-02): 예약 사이트별 주 단위(월~일, 이용일 기준). 매주 월요일 09시 지난주 요약 문자 */
 function wkSection(){const s=el("section");s.id="wk";const t=kToday();if(!REVY)REVY=+t.slice(0,4);
   s.appendChild(el("div","sh",`<span class="eye">WEEKLY</span><h2>예약 사이트별 주간 매출</h2><span class="meta">이용일 기준 · 월~일 · 매주 월요일 09시에 지난주 요약 문자</span>`));
@@ -1879,6 +1944,7 @@ function render(force){if(!DATA)return;
   else if(VIEW==="rev"){m.appendChild(revSection())}
   else if(VIEW==="ai"){m.appendChild(aiSection())}
   else if(VIEW==="data"){m.appendChild(dataSection())}
+  else if(VIEW==="shop"){m.appendChild(shopSection())}
   else if(VIEW==="chan"){m.appendChild(chanSection())}
   else if(VIEW==="works"){m.appendChild(worksSection())}
   else if(VIEW==="perf"){m.appendChild(perfSection())}
@@ -1903,7 +1969,7 @@ async function load(){clearTimeout(RETRY);const j=await post({action:"board"});
     RETRY=setTimeout(load,wait*1000);return}
   FAILS=0;st.set("pn_admin",KEY);showApp();DATA=j;try{localStorage.setItem("pn_hq_cache",JSON.stringify(j))}catch(e){try{localStorage.removeItem("pn_hq_cache")}catch(x){}}lastOk=Date.now();$("#liveDot").classList.remove("off");render();tick();loadMB();loadAdq();if(OPS_LIVE.includes(VIEW))loadOps()}
 function tick(){if(!lastOk)return;const s=Math.round((Date.now()-lastOk)/1000);$("#liveTxt").textContent=s<5?"실시간 · 방금 갱신":`실시간 · ${s}초 전 갱신`}
-function route(){const h=location.hash.replace("#","");VIEW=["all","auto","skills","music","maker","refs","ad","rev","wk","ai","data","chan","works","perf",...OPS_LIVE,...Object.keys(OPS_FRAMES),...BRANDS.map(b=>b.id)].includes(h)?h:(h==="issues"||h==="publish"||h==="activity"?VIEW:"all");
+function route(){const h=location.hash.replace("#","");VIEW=["all","auto","skills","music","maker","refs","ad","rev","shop","wk","ai","data","chan","works","perf",...OPS_LIVE,...Object.keys(OPS_FRAMES),...BRANDS.map(b=>b.id)].includes(h)?h:(h==="issues"||h==="publish"||h==="activity"?VIEW:"all");
   if(["issues","publish","activity"].includes(h))return;if(OPS_LIVE.includes(VIEW))loadOps();render(true);window.scrollTo({top:0,behavior:"smooth"})}
 window.addEventListener("hashchange",route);
 $("#gateForm").addEventListener("submit",e=>{e.preventDefault();KEY=$("#keyIn").value.trim();load()});
