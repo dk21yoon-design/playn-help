@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>소파가 현관을 통과하는지 계산하기 · AI 문방구</title>
+<meta name="description" content="소파를 사기 전에 현관문, 복도, 엘리베이터를 통과하는지 클로드로 계산하는 문장이에요. 치수만 넣으면 바로 알려 주는 계산기도 함께 있어요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style>
+</head>
+<body>
+<main><p class="brand"><i></i>AI 문방구 · 현관</p><h1>소파 사기 전에,<br><em>들어가는지 계산하기</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 영상 속 소파를 계산한 순서를 그대로 문장으로 옮겼어요. 급하면 계산기에 치수만 넣어도 돼요.</p>
+<a class="dl" href="calc.html">치수 넣고 바로 계산하기</a>
+<h2><b>영상 속 결과</b></h2><div class="res"><div><b>5cm</b><span>그대로 들면 현관문에서 모자란 폭</span></div><div><b>36,060</b><span>집 안에서 옮기고 돌려 본 자세</span></div><div><b>200cm</b><span>이 집에 들어오는 가장 긴 소파(약)</span></div></div>
+<h2><b>01</b>먼저 잴 곳</h2><ol class="steps"><li><strong>현관문</strong><br>문틀 안쪽에서 가장 좁은 폭과 높이. 문을 끝까지 열었을 때 문짝이 막는 만큼은 빼세요</li><li><strong>복도와 신발장</strong><br>신발장이 튀어나온 곳의 폭, 꺾는 곳까지 거리와 꺾는 곳의 폭</li><li><strong>엘리베이터</strong><br>문 폭과 높이, 안쪽 폭과 깊이와 높이, 대각선 길이</li><li><strong>포장 치수</strong><br>포장된 채로 오면 소파보다 커요. 판매처에 물어보세요</li></ol>
+<h2><b>02</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>현관에서 거실까지</h3><p>숫자만 우리 집 것으로 바꾸세요. 영상에서 쓴 방법이에요</p><div class="copy" data-c>소파가 현관문에서 거실까지 들어갈 수 있는지 계산해 줘. 눈대중으로 답하지 말고 코드를 짜서 계산해 줘.
+
+[소파] 길이 240, 폭 95, 높이 80 (cm)
+[현관문] 폭 90, 높이 205
+[복도] 폭 148, 현관문에서 맞은편 벽까지 268
+[신발장] 깊이 30, 길이 95, 현관문 바로 옆
+[꺾는 곳] 현관문에서 80 떨어진 곳부터 폭 140, 거실 쪽으로 열려 있음
+[천장] 230
+
+1. 위에서 본 그림을 좌표로 옮겨 줘. 벽과 신발장은 못 지나가는 곳이야. 내가 준 숫자로 부족한 게 있으면 먼저 물어봐.
+2. 소파를 드는 방법을 나눠 줘. 그대로 들기, 앞으로 눕히기, 세우기. 방법마다 바닥에서 차지하는 폭과 길이를 적고, 현관문이나 천장에 걸리는 방법은 빼 줘.
+3. 남은 방법마다 소파를 1cm씩 옮기고 1도씩 돌려 보면서 현관문 밖에서 거실까지 이어지는 길이 있는지 전부 찾아 줘.
+4. 길이 있으면 옮기는 순서를 그림으로 보여 줘. 없으면 가장 깊이 들어간 자세와 걸린 곳을 표시해 줘.
+5. 소파 길이를 줄여 가면서 이 집에 들어오는 가장 긴 길이를 찾아 줘.
+6. 결과를 한 줄로 먼저 말하고, 내가 다시 재야 할 곳을 세 군데만 알려 줘.<button type="button">복사</button></div></div><div class="card"><h3>엘리베이터</h3><p>세워서 싣는 것까지 봐요</p><div class="copy" data-c>이 소파를 엘리베이터에 실을 수 있는지 계산해 줘.
+- 소파: 길이 240, 폭 95, 높이 80 (cm). 포장하면 사방으로 [5]cm 커져.
+- 엘리베이터 문: 폭 [80], 높이 [210]. 안쪽: 폭 [135], 깊이 [140], 높이 [230].
+- 세우기, 기울여 세우기, 대각선으로 넣기를 나눠서 계산하고 문을 지나는 순간까지 확인해 줘.
+- 방법마다 남는 cm를 적고, 5cm보다 적게 남으면 어렵다고 표시해 줘.<button type="button">복사</button></div></div><div class="card"><h3>창문으로 올릴 때</h3><p>판매처나 사다리차 업체에 물어볼 말까지</p><div class="copy" data-c>소파를 창문으로 넣으려고 해. 창문 한 짝을 열었을 때 폭 [110], 높이 [170]cm야. 소파는 길이 240, 폭 95, 높이 80이야.
+- 그대로 넣을 때와 눕혀 넣을 때 남는 cm를 계산해 줘.
+- 창틀, 방충망, 난간 때문에 줄어드는 폭을 내가 어떻게 재야 하는지 알려 줘.
+- 판매처와 사다리차 업체에 전화해서 물어볼 말을 순서대로 써 줘.<button type="button">복사</button></div></div><h2><b>03</b>이건 조심하세요</h2><div class="card"><h3>5cm보다 적게 남으면 어렵다고 보세요</h3><p>손이 들어갈 자리, 몰딩, 문손잡이, 문짝 두께가 계산에 안 들어가 있어요. 배송 기사님께 사진을 먼저 보내는 게 제일 확실해요.</p></div><div class="card"><h3>눕히거나 세워도 되는지 물어보세요</h3><p>리클라이너처럼 안에 기계가 든 소파는 눕히면 안 되는 제품도 있어요.</p></div><div class="card"><h3>못 들어가면 누가 부담하는지 확인하세요</h3><p>반품비나 사다리차 비용을 누가 내는지 사기 전에 글로 받아 두세요.</p></div><h2><b>04</b>우리 집에 안 들어간다면</h2><div class="card"><h3>나뉘는 소파</h3><p>2인용 두 개로 나뉘거나 팔걸이가 빠지는 제품은 긴 쪽이 짧아져요.</p></div><div class="card"><h3>조금 더 짧은 소파</h3><p>계산기에 나온 길이보다 10cm쯤 짧게 고르면 마음이 편해요.</p></div>
+<footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br>영상 속 집과 소파는 예시예요. 1편: <a href="/mb/floorplan/">평면도로 집 미리 걸어 보기</a><br>2026년 12월 28일에 확인했어요.</footer></main>
+<script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script>
+</body></html>
