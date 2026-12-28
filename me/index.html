@@ -62,6 +62,10 @@
 .stp .dots i{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:24px;background:var(--deep);border:2px dashed var(--line);color:var(--dim)}
 .stp .dots i.on{background:var(--lamp);border:2px solid var(--lamp);color:var(--night)}
 .stp p{color:var(--mute);font-size:14px;margin-top:10px;line-height:1.55}.stp b.g{color:var(--lamp)}
+.goals{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:620px){.goals{grid-template-columns:1fr}}.goals .stp{margin-top:0}.goals h3{font-size:18px}
+.tour{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.tour span{padding:8px 12px;border-radius:999px;font-size:14px;font-weight:700;background:var(--deep);border:2px dashed var(--dim);color:var(--mute)}.tour span.on{background:var(--lamp);border:2px solid var(--lamp);color:#1a1300}
+.gbar{height:10px;border-radius:999px;background:var(--deep);margin-top:12px;overflow:hidden}.gbar i{display:block;height:100%;background:var(--lamp);border-radius:999px}
+.stp .btn{margin-top:12px;width:100%}
 .inv{margin-top:14px;background:var(--deep);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px}
 .inv .code{font:400 34px "Black Han Sans",sans-serif;letter-spacing:.06em;color:var(--lamp)}
 .inv .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
@@ -89,9 +93,12 @@
   <div id="prof" hidden>
     <div class="card"><div class="lv" id="lvTag"></div><h2 class="disp" id="lvName"></h2><div class="nm" id="nm"></div>
       <div class="bar"><i id="bar"></i></div><div class="nx" id="nx"></div><div class="perk" id="perk"></div><div class="rate" id="rate"></div></div>
+    <section class="s" id="goalSec" hidden><h2 class="disp">다음 혜택까지</h2><div class="goals">
+      <div class="stp" id="stpSec" hidden><h3>N CREW 스탬프</h3><div class="dots" id="stpDots"></div><p id="stpTx"></p></div>
+      <div class="stp" id="tourSec" hidden><h3>3개 지점 투어</h3><div class="tour" id="tourChips"></div><div class="gbar" role="progressbar" aria-label="3개 지점 투어 진행" aria-valuemin="0" aria-valuemax="3" id="tourBar"><i></i></div><p id="tourTx"></p><a class="btn lamp" id="tourGo" hidden></a></div>
+    </div></section>
     <section class="s" id="mine"><h2 class="disp">내 예약</h2><div id="mineList"><p class="sub">불러오는 중</p></div><div id="mineWl"></div><a class="btn lamp" href="/book/" style="margin-top:14px">새로 예약하기</a></section>
-    <section class="s" id="stpSec" hidden><h2 class="disp">N CREW 스탬프</h2><div class="stp"><div class="dots" id="stpDots"></div><p id="stpTx"></p></div></section>
-    <section class="s"><h2 class="disp">내 쿠폰</h2><div class="cp" id="cp"></div><p class="sub" id="stack" style="font-size:13px;margin-top:10px"></p></section>
+        <section class="s"><h2 class="disp">내 쿠폰</h2><div class="cp" id="cp"></div><p class="sub" id="stack" style="font-size:13px;margin-top:10px"></p></section>
     <section class="s" id="bookGo"><h2 class="disp">쿠폰·시간 혜택 써서 예약</h2><p class="sub">쿠폰·시간 쿠폰·패스는 예약하기 마지막 단계에서 고를 수 있어요. 가장 큰 할인은 자동으로 적용돼요.</p><a class="btn lamp" href="/book/" style="margin-top:12px">예약하러 가기</a></section>
     <section class="s" id="book" hidden><h2 class="disp">쿠폰·시간 혜택 골라 예약</h2>
       <p class="sub">할인·쿠폰은 여기(홈페이지 예약)에서만 적용돼요. 날짜를 고르면 내 혜택 중 가장 좋은 가격을 바로 계산해 드려요.</p>
@@ -189,8 +196,10 @@ async function load(){const t=st.get("pn_token");if(!t)return;const p=await post
  const cps=p.coupons.filter(c=>c.status!=="void"&&c.status!=="expired");
  $("cp").innerHTML=cps.length?cps.map(c=>`<div class="${c.status==="active"?"":"off"}"><span class="amt">${c.amount?(c.amount/10000)+"만원":c.kind==="night50"||c.kind==="wk50"?"50%":c.kind==="ext3"?"3시간":c.kind==="ext2"?"2시간":c.kind==="ext1"?"1시간":c.kind==="full_free"?"통대관":c.kind==="day_free"?"평일주간":c.kind==="bbq"?"바베큐":"서비스"}</span><span><b>${esc(c.title)}${c.status==="used"?" · 사용함":c.status==="held"?" · 예약에 사용 중":c.status==="expired"?" · 기간 지남":""}</b><small>${esc(c.detail)}</small><small>${c.expires_at} 까지</small>${c.status==="active"&&/^ext[123]$/.test(c.kind)?`<button type="button" class="xuse" data-xid="${c.id}">예약에 쓰기 (조기입실·늦은퇴실)</button><span class="xbox" id="xb${c.id}"></span>`:""}</span></div>`).join(""):'<p class="sub">아직 쿠폰이 없어요. 5번 방문하면 3시간 연장권, 친구가 첫 예약하면 2시간 연장권이 자동으로 들어와요.</p>';
  $("stack").textContent=p.stack||"";
- if(p.stamp){const S=p.stamp;$("stpSec").hidden=false;$("stpDots").innerHTML=Array.from({length:S.every},(_,i)=>`<i class="${i<S.have?"on":""}">${i<S.have?"✓":i===S.every-1?"🍖":""}</i>`).join("");
+ if(p.stamp){const S=p.stamp;$("stpSec").hidden=false;$("stpDots").innerHTML=Array.from({length:S.every},(_,i)=>`<i class="${i<S.have?"on":""}">${i<S.have?"✓":i===S.every-1?"<small style=\"font-size:13px;font-weight:800\">BBQ</small>":""}</i>`).join("");
   $("stpTx").innerHTML=`어느 지점이든 ${S.every}번 오면 <b class="g">테라스 바베큐 ${S.people}인분 무료</b>. 지금 ${S.have}/${S.every} · ${S.every-S.have}번 더 오면 돼요.`+(S.done?` 지금까지 무료권 ${S.done}장 받았어요.`:"")+`<br>무료권은 체크인 때 '바베큐 사용'을 고르면 퇴실 정산에서 자동으로 빠져요.`}
+ if(p.stamp)$("goalSec").hidden=false;
+ renderTour(p.tour);
  initBook(p);
  renderAd(p.ad);
  $("levels").innerHTML=p.levels.map(l=>`<div class="${l.lv===p.level.lv?"on":""}"><b>Lv.${l.lv} ${l.name}</b>${l.min?l.min+"회 방문":"가입"}<br>${l.perk}</div>`).join("");
@@ -200,6 +209,19 @@ async function load(){const t=st.get("pn_token");if(!t)return;const p=await post
  $("share").onclick=async()=>{const u=`https://playn.kr/?ref=${p.ref_code}#crew`;const tx=`플레이앤 N CREW 초대장이에요. 이 링크로 가입하고 첫 예약하면 우리 둘 다 혜택 받아요 🎮`;
   try{if(navigator.share)await navigator.share({title:"플레이앤 N CREW 초대",text:tx,url:u});else{await navigator.clipboard.writeText(tx+" "+u);$("share").textContent="복사했어요"}}catch(e){}};
 }
+
+/* 3개 지점 투어 진행 (playn-community v27 tour). 서버가 아직 tour를 안 주면 숨김 */
+const SLUG={"홍대루프탑점":"hongdae","연남루프탑점":"yeonnam","연트럴파크점":"yeontral"};
+function renderTour(T){if(!T||!Array.isArray(T.done)||!Array.isArray(T.left))return;
+ const all=[...T.done,...T.left].sort((a,b)=>Object.keys(SLUG).indexOf(a)-Object.keys(SLUG).indexOf(b));
+ const n=T.done.length,amt=(Number(T.amount)||50000)/10000+"만원";
+ $("goalSec").hidden=false;$("tourSec").hidden=false;
+ $("tourChips").innerHTML=all.map(b=>`<span class="${T.done.includes(b)?"on":""}">${T.done.includes(b)?"✓ ":""}${esc(b.replace("점",""))}</span>`).join("");
+ const bar=$("tourBar");bar.setAttribute("aria-valuenow",n);bar.firstElementChild.style.width=(n/3*100)+"%";
+ const go=$("tourGo");go.hidden=true;
+ if(!T.left.length){$("tourTx").innerHTML=`3개 지점을 모두 다녀가셨어요. <b class="g">${amt} 할인권</b>은 내 쿠폰에서 확인하세요.`;return}
+ if(T.left.length===1){const b=T.left[0];$("tourTx").innerHTML=`${n}/3 · <b class="g">${esc(b)}</b>만 남았어요. 다녀가면 <b class="g">${amt} 할인권</b>이 자동으로 들어와요.`;go.href="/book/?b="+SLUG[b];go.textContent=b+" 예약하기";go.hidden=false;return}
+ $("tourTx").innerHTML=`${n}/3 · 홍대·연남·연트럴을 모두 다녀가면 <b class="g">${amt} 할인권</b>이 자동으로 들어와요. ${T.left.length}곳 남았어요.`}
 
 /* 광고 알림 끄기: 로그인 세션으로 서버가 본인 확인 (번호를 보내지 않음) */
 function renderAd(ad){const st=$("adSt"),b=$("adOff");
