@@ -1,0 +1,61 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>이 집 겨울에 해 몇 시간 들어와요? · AI 문방구</title><meta name="description" content="창문 방향과 앞 건물 층수로 겨울 햇빛 시간을 계산하는 문장과 계산기예요."><link rel="stylesheet" href="/assets/pretendard.css"><style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style></head><body><main><p class="brand"><i></i>AI 문방구 · 햇빛</p><h1>이 집, 겨울에<br><em>해 몇 시간 들어와요?</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 집 보러 가서 세 가지만 적어 오면 햇빛 시간을 계산할 수 있어요.</p><a class="dl" href="calc.html">햇빛 시간 계산하기</a><h2><b>영상 속 결과</b></h2><div class="res"><div><b>9시간</b><span>앞이 트인 남향</span></div><div><b>4시간</b><span>같은 집을 서향으로</span></div><div><b>3시간 반</b><span>앞에 15층이 선 5층</span></div></div><h2><b>01</b>집 보러 가서 적어 올 것</h2><ol class="steps"><li><strong>창문 방향</strong><br>휴대폰 나침반을 창문 쪽으로 대고 숫자를 적으세요. 180도면 정남향이에요</li><li><strong>앞 건물 층수</strong><br>안 보이면 거리뷰로 세도 돼요</li><li><strong>건물 사이 거리</strong><br>지도 앱 거리 재기로 창문에서 앞 건물까지</li></ol><h2><b>02</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>방마다 햇빛 시간</h3><p>평면도 사진을 같이 올리면 방 이름까지 맞춰 줘요</p><div class="copy" data-c>평면도 사진이야. 1월 15일에 방마다 햇빛이 직접 들어오는 시간을 계산해 줘. 눈대중 말고 코드를 짜서 계산해 줘.
+
+[위치] 서울
+[거실 창문 방향] 나침반 180도
+[내 층] 5층
+[앞 건물] 15층, 거리 45m, 가로 길이 80m
+[발코니] 없음 (있으면 깊이 [1.5]m)
+
+1. 평면도에서 창문이 있는 방을 찾고 창문마다 방향을 적어 줘. 헷갈리면 나한테 물어봐.
+2. 해 위치를 10분 간격으로 구하고, 창문에 해가 비스듬히 스치는 경우(8도 미만)는 빼 줘.
+3. 앞 건물에 가리는 시간을 빼고 방마다 몇 시부터 몇 시까지 드는지 표로 보여 줘.
+4. 1월, 4월, 7월을 비교해 줘.
+5. 같은 동에서 몇 층부터 하루 6시간이 넘는지 알려 줘.<button type="button">복사</button></div></div><div class="card"><h3>집 두 곳 비교</h3><p></p><div class="copy" data-c>집 두 곳을 겨울 햇빛으로 비교해 줘.
+A: 창문 [남향], [5]층, 앞 건물 [15]층, 거리 [45]m
+B: 창문 [남동향], [3]층, 앞 건물 [4]층, 거리 [12]m
+- 1월 15일 햇빛 시간과 드는 시간대를 표로 보여 줘.
+- 거실 안쪽 몇 m까지 들어오는지도 계산해 줘. 창문 위쪽 높이는 [2.05]m야.
+- 내가 현장에서 다시 확인할 것 세 가지를 알려 줘.<button type="button">복사</button></div></div><div class="card"><h3>집 보러 가서 물어볼 말</h3><p></p><div class="copy" data-c>집을 보러 가. 햇빛이랑 습기 때문에 꼭 물어봐야 할 것을 다섯 개만 짧은 문장으로 써 줘.
+- 겨울 오전과 오후에 해가 언제 들어오는지
+- 앞에 새로 지어질 건물이 있는지
+- 결로나 곰팡이로 벽지를 바꾼 적이 있는지
+중개사에게 물을 것과 지금 사는 분에게 물을 것을 나눠 줘.<button type="button">복사</button></div></div><h2><b>03</b>이건 알고 보세요</h2><div class="card"><h3>발코니와 처마는 빠져 있어요</h3><p>발코니가 깊으면 방 안까지 들어오는 시간은 더 짧아요.</p></div><div class="card"><h3>흐린 날은 못 세요</h3><p>맑은 날 기준이에요. 실제로는 낮에 한 번 가 보는 게 제일 확실해요.</p></div><div class="card"><h3>앞 빈 땅도 확인하세요</h3><p>지금 비어 있어도 건물이 들어설 수 있어요. 토지이음 사이트에서 주소로 찾아볼 수 있어요.</p></div><footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br>영상 속 집은 예시로 그린 평면도예요. 숫자는 서울 1월 15일, 맑은 날 기준이에요. 앞 편: <a href="/mb/floorplan/">평면도로 집 미리 걸어 보기</a><br>2026년 12월 28일에 확인했어요.</footer></main><script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script></body></html>
