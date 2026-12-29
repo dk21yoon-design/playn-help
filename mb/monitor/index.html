@@ -1,0 +1,55 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>모니터 자리 찾기 · AI 문방구</title><meta name="description" content="책상 깊이와 모니터 크기를 넣으면 눈에서 거리와 높이를 cm로 알려 주는 화면과 붙여 넣는 문장이에요."><link rel="stylesheet" href="/assets/pretendard.css"><style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style></head><body><main><p class="brand"><i></i>AI 문방구 · 책상</p><h1>책상 크기를 넣으면<br><em>모니터 자리를 찾아요</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 책상 깊이와 모니터 크기를 넣으면 받침대로 놓을 때와 암으로 붙일 때를 비교해 드려요.</p><a class="dl" href="calc.html">내 책상으로 재 보기</a><h2><b>영상 속 결과</b></h2><div class="res"><div><b>44cm</b><span>깊이 50cm 책상, 받침대로 놓을 때</span></div><div><b>55cm</b><span>모니터 암으로 벽에 붙일 때</span></div><div><b>50~70cm</b><span>흔히 권하는 눈과 화면 거리</span></div></div><h2><b>01</b>바로 해 보는 순서</h2><ol class="steps"><li><strong>팔을 앞으로 뻗어 보기</strong><br>손끝이 화면에 겨우 닿으면 알맞은 거리예요</li><li><strong>화면 위쪽 끝을 눈높이에</strong><br>눈높이와 같거나 조금 아래로</li><li><strong>책상 깊이가 60cm보다 얕으면</strong><br>받침대보다 모니터 암이 나아요</li></ol><h2><b>02</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>내 책상에 맞는 자리 찾기</h3><p>영상에서 쓴 방법이에요. 대괄호 안만 바꾸세요</p><div class="copy" data-c>내 책상에 모니터를 어디에 두면 좋을지 계산해 줘. 코드로 가능한 자리를 전부 따져 봐.
+
+[책상] 깊이 50cm, 폭 105cm, 높이 72cm
+[모니터] 27인치 16:9, 받침대로 놓으면 화면이 책상 뒤에서 10.5cm 앞에 와
+[나] 앉았을 때 눈높이 바닥에서 120cm, 눈은 책상 앞 모서리에서 5cm 뒤
+
+1. 앞뒤, 좌우, 높이를 1cm씩 옮기면서 눈과 화면 거리, 화면 위쪽 끝을 볼 때 내려다보는 각도를 계산해 줘.
+2. 거리 50~70cm, 위쪽 끝이 눈높이에서 8도 아래까지, 가운데에서 3cm 안쪽인 자리만 남겨 줘.
+3. 받침대로 놓을 때와 모니터 암으로 벽에 붙일 때를 표로 비교해 줘.
+4. 안 맞으면 책상 깊이가 몇 cm 이상이어야 하는지도 알려 줘.<button type="button">복사</button></div></div><div class="card"><h3>모니터 암 사기 전에</h3><p>제품 설명서 사진을 같이 올리세요</p><div class="copy" data-c>모니터 암을 사려고 해. 맞는지 확인해 줘.
+- 모니터: [모델명]. 무게와 베사(VESA) 규격을 공식 사양에서 찾아 줘.
+- 책상: 상판 두께 [2cm], 뒤쪽 여유 [벽에 붙어 있음]
+- 후보 제품: [제품 링크]
+- 무게, 베사, 상판 두께, 벽에 붙었을 때 팔이 접히는 자리까지 맞는지 표로 알려 줘. 확인 못 한 건 모른다고 써 줘.<button type="button">복사</button></div></div><div class="card"><h3>모니터 두 대 놓기</h3><p></p><div class="copy" data-c>[27인치] 두 대를 [폭 120cm, 깊이 60cm] 책상에 놓으려고 해.
+- 둘 다 똑같이 쓸 때와 하나를 주로 쓸 때로 나눠서 자리와 각도를 알려 줘.
+- 위에서 본 그림으로 그리고 cm를 적어 줘.<button type="button">복사</button></div></div><h2><b>03</b>이건 알고 보세요</h2><div class="card"><h3>거리 기준은 권장값이에요</h3><p>50~70cm는 인체공학 글에서 흔히 쓰는 범위예요. 미국 산업안전보건청(OSHA)은 50~100cm를 권해요.</p></div><div class="card"><h3>눈높이는 사람마다 달라요</h3><p>영상은 앉은 눈높이 120cm로 계산했어요. 의자에 앉아서 바닥부터 눈까지 재 보세요.</p></div><div class="card"><h3>눈이나 목이 계속 아프면</h3><p>자리만의 문제가 아닐 수 있어요. 병원에서 확인하세요.</p></div><footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br>기준: <a href="https://www.osha.gov/etools/computer-workstations/components/monitors">OSHA 모니터 배치 안내</a>, <a href="https://www.itworld.co.kr/news/352503">ITWorld</a>. 앞 편: <a href="/mb/room/">원룸 가구 배치 찾기</a><br>2026년 12월 28일에 확인했어요.</footer></main><script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script></body></html>

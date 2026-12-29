@@ -1,0 +1,55 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>안방 가구 배치 찾기 · AI 문방구</title><meta name="description" content="안방 크기와 침대, 옷장 치수를 넣으면 양쪽으로 내려오는 배치와 제일 넓은 배치를 찾아 주는 화면이에요."><link rel="stylesheet" href="/assets/pretendard.css"><style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style></head><body><main><p class="brand"><i></i>AI 문방구 · 안방</p><h1>안방 크기를 넣으면<br><em>침대 자리를 찾아요</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 방 크기와 가구 치수를 넣으면 둘 다 옆으로 내려올 수 있는 배치와 제일 넓은 배치를 나란히 보여 드려요.</p><a class="dl" href="calc.html">우리 안방 배치 찾기</a><h2><b>영상 속 결과</b></h2><div class="res"><div><b>154,791</b><span>넣어 본 배치</span></div><div><b>2,140</b><span>양쪽으로 내려오는 배치</span></div><div><b>5.7 → 4.3㎡</b><span>벽에 붙일 때와 띄울 때 빈자리</span></div></div><h2><b>01</b>먼저 잴 것</h2><ol class="steps"><li><strong>방 안쪽 가로와 세로</strong><br>창이 있는 벽을 가로로 보세요</li><li><strong>방문 위치와 폭</strong><br>왼쪽 벽에서 문까지</li><li><strong>옷장은 문 여는 방식까지</strong><br>여닫이는 앞에 60cm가 비어야 해요</li></ol><h2><b>02</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>배치 전부 넣어 보기</h3><p>영상에서 쓴 방법이에요. 대괄호 안만 바꾸세요</p><div class="copy" data-c>안방 가구 배치를 찾아 줘. 코드를 짜서 가능한 자리를 전부 넣어 봐.
+
+[방] 가로 3.3m, 세로 3.6m, 창은 위쪽 벽
+[방문] 아래쪽 벽, 왼쪽에서 230cm, 폭 90cm
+[가구] 퀸 침대 200×150, 옷장 240×60(여닫이), 화장대 80×45 (cm)
+
+1. 침대 머리와 옷장, 화장대 뒤는 벽에 붙이고 10cm 간격으로 옮기면서 90도씩 돌려 줘.
+2. 옷장 앞 60cm, 화장대 앞 60cm를 비워 줘.
+3. 침대 옆으로 60cm가 한쪽만 나오는 배치와 양쪽 다 나오는 배치를 나눠서 세어 줘.
+4. 각각 빈 바닥이 제일 넓은 배치를 하나씩 위에서 본 그림으로 그리고 차이를 제곱미터로 알려 줘.<button type="button">복사</button></div></div><div class="card"><h3>아기 침대까지 넣기</h3><p></p><div class="copy" data-c>안방에 아기 침대 [120×60cm]를 같이 놓으려고 해.
+- 방 [3.3×3.6m], 퀸 침대, 옷장 [240×60]
+- 어른 침대에서 손이 닿는 자리와 떨어진 자리로 나눠서 가능한 배치를 찾아 줘.
+- 창문, 커튼 줄, 옷장 문에서 떨어뜨려 줘.
+- 다 안 들어가면 무엇을 빼면 되는지 알려 줘.<button type="button">복사</button></div></div><div class="card"><h3>침대 크기 고르기</h3><p></p><div class="copy" data-c>[3.3×3.6m] 안방에 퀸(150), 킹(160~165), 라지킹(180)을 놓아 보고 비교해 줘.
+- 양쪽 60cm 통로가 나오는지, 옷장 문이 열리는지 표로 정리해 줘.
+- 매트리스 폭에 프레임 폭이 몇 cm 더해지는지도 넣어 줘.<button type="button">복사</button></div></div><h2><b>03</b>이건 알고 보세요</h2><div class="card"><h3>벽에 붙이면 더 넓어요</h3><p>아이 매트를 깔거나 운동할 자리가 먼저면 붙이는 게 맞아요.</p></div><div class="card"><h3>프레임 크기로 재세요</h3><p>퀸 매트리스는 150cm지만 프레임은 5~15cm 더 커요.</p></div><div class="card"><h3>콘센트와 에어컨은 계산에 없어요</h3><p>에어컨 바람이 바로 닿는 자리는 빼고 고르세요.</p></div><footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br>영상 속 방은 예시로 만든 3.3×3.6m 공간이에요. 앞 편: <a href="/mb/room/">원룸 가구 배치 찾기</a><br>2026년 12월 28일에 확인했어요.</footer></main><script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script></body></html>

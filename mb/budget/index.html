@@ -1,0 +1,54 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>예산으로 자취방 가구 맞추기 · AI 문방구</title><meta name="description" content="쓸 수 있는 금액을 넣으면 침대부터 책장까지 일곱 가지를 맞춰 주는 화면과 붙여 넣는 문장이에요."><link rel="stylesheet" href="/assets/pretendard.css"><style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style></head><body><main><p class="brand"><i></i>AI 문방구 · 예산</p><h1>예산을 넣으면<br><em>자취방 가구를 맞춰요</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 금액을 넣으면 침대부터 책장까지 일곱 가지를 예산 안에서 골라 드려요. 제품 링크도 같이 나와요.</p><a class="dl" href="calc.html">내 예산으로 맞추기</a><h2><b>영상 속 결과</b></h2><div class="res"><div><b>4,800</b><span>더해 본 조합</span></div><div><b>453</b><span>50만 원 안에 드는 조합</span></div><div><b>492,700원</b><span>영상 속 세트 합계</span></div></div><h2><b>01</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>예산 안에서 전부 더해 보기</h3><p>영상에서 쓴 방법이에요. 대괄호 안만 바꾸세요</p><div class="copy" data-c>자취방 가구를 [50만 원] 안에서 맞추고 싶어. [이케아 코리아] 공식 사이트에서 지금 가격을 확인하고 코드로 계산해 줘.
+
+[살 것] 침대, 매트리스, 책상, 의자, 옷장이나 행거, 조명, 책장
+[꼭 필요한 것] 문 달린 옷장
+
+1. 종류마다 싼 제품을 3~6개씩 찾아서 이름, 크기, 가격, 링크를 표로 정리해 줘.
+2. 침대와 매트리스는 크기가 맞는 것끼리만 묶어 줘.
+3. 가능한 조합을 전부 더해 보고 모두 몇 가지인지, 예산 안에 드는 게 몇 가지인지 알려 줘.
+4. 예산 안에서 [책상이 제일 넓은] 세트 세 개를 보여 줘.
+5. 배송비와 조립비는 따로 적고, 기간 할인 가격이면 언제까지인지 표시해 줘.<button type="button">복사</button></div></div><div class="card"><h3>무엇을 포기할지 정하기</h3><p></p><div class="copy" data-c>예산 [50만 원]에 [120cm 침대]와 [문 달린 옷장]을 둘 다 넣고 싶은데 안 맞아.
+- 얼마가 모자라는지 계산해 줘.
+- 하나만 고른다면 각각 어떤 세트가 되는지 비교해 줘.
+- 중고로 사도 괜찮은 것과 새것으로 사야 하는 걸 나눠서, 중고를 섞으면 얼마에 되는지 알려 줘. 매트리스는 새것으로.<button type="button">복사</button></div></div><div class="card"><h3>방에 들어가는지 확인하기</h3><p></p><div class="copy" data-c>이 가구들을 [3.0×4.6m] 방에 놓으려고 해.
+- 가구 크기를 표로 정리하고 다 들어가는지 확인해 줘.
+- 폭 60cm 통로가 안 나오면 어떤 걸 작은 걸로 바꾸면 되는지 알려 줘.<button type="button">복사</button></div></div><h2><b>02</b>이건 알고 보세요</h2><div class="card"><h3>가격은 2026년 12월 30일 기준이에요</h3><p>이케아 코리아 공식 사이트에서 확인했어요. 바뀔 수 있으니 사기 전에 링크에서 다시 보세요.</p></div><div class="card"><h3>배송비, 이불, 조립비는 빠졌어요</h3><p>가구가 크면 배송비가 몇 만 원 더 들어요.</p></div><div class="card"><h3>광고가 아니에요</h3><p>가격표가 공개돼 있고 자취 가구로 많이 사서 예로 들었어요.</p></div><footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br>가격 출처: <a href="https://www.ikea.com/kr/ko/">IKEA 코리아</a> (2026-12-30 확인). 앞 편: <a href="/mb/room/">원룸 가구 배치 찾기</a><br>2026년 12월 28일에 확인했어요.</footer></main><script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script></body></html>

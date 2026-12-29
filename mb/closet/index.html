@@ -1,0 +1,56 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>옷장 칸 짜기 · AI 문방구</title><meta name="description" content="옷장 폭과 옷 개수를 넣으면 긴 옷 칸, 두 줄 칸, 선반과 서랍을 나눠 주는 화면과 붙여 넣는 문장이에요."><link rel="stylesheet" href="/assets/pretendard.css"><style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style></head><body><main><p class="brand"><i></i>AI 문방구 · 옷장</p><h1>옷 개수를 넣으면<br><em>옷장 칸을 짜요</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 옷장 폭과 옷 개수를 넣으면 칸을 어떻게 나누면 다 들어가는지 그려 드려요.</p><a class="dl" href="calc.html">내 옷장 칸 짜기</a><h2><b>영상 속 결과</b></h2><div class="res"><div><b>616,650</b><span>만들어 본 칸 나누기</span></div><div><b>68,465</b><span>옷이 다 들어가는 방법</span></div><div><b>77벌</b><span>영상 속 옷 개수</span></div></div><h2><b>01</b>먼저 셀 것</h2><ol class="steps"><li><strong>긴 옷</strong><br>패딩과 코트처럼 허벅지 아래로 내려오는 옷</li><li><strong>거는 짧은 옷</strong><br>셔츠, 자켓, 반으로 접어 거는 바지</li><li><strong>개는 옷</strong><br>니트는 선반에, 티셔츠는 서랍에</li></ol><h2><b>02</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>칸 나누기 전부 만들어 보기</h3><p>영상에서 쓴 방법이에요. 대괄호 안만 바꾸세요</p><div class="copy" data-c>옷장 칸을 어떻게 나눌지 코드로 전부 만들어 보고 골라 줘.
+
+[옷장] 안쪽 폭 200cm, 높이 200cm
+[옷] 패딩 4, 코트 4, 셔츠 20, 바지 14, 니트 15, 티셔츠 20
+[옷 두께] 패딩 8cm, 코트 5cm, 셔츠와 바지 2.5cm
+
+1. 세로 칸을 2~4개로, 폭은 30~100cm 사이에서 5cm씩 바꿔 줘.
+2. 칸마다 종류를 정해 줘: 긴 옷 칸(아래 서랍 2개), 두 줄로 거는 칸, 선반과 서랍 칸, 짧은 옷 한 줄과 선반 칸, 짧은 옷 한 줄과 서랍 칸.
+3. 모두 몇 가지인지, 옷이 다 들어가는 게 몇 가지인지 알려 줘.
+4. 제일 모자란 칸도 여유가 가장 많은 순서로 세 개를 앞에서 본 그림으로 그려 줘. 칸 폭을 cm로 적어 줘.<button type="button">복사</button></div></div><div class="card"><h3>안 입는 옷 고르기</h3><p>옷장 사진을 올리세요</p><div class="copy" data-c>옷장 사진이야. 정리를 도와줘.
+- 보이는 옷을 종류별로 세고, 잘 안 보이는 건 모른다고 해 줘.
+- 비슷한 옷이 여러 벌이면 묶어서 알려 줘.
+- 남길 옷을 고를 수 있게 나한테 물어볼 질문을 5개만 해 줘. 버리라고 정하지는 마.<button type="button">복사</button></div></div><div class="card"><h3>시스템장 견적 받기 전에</h3><p></p><div class="copy" data-c>시스템장 견적을 받으려고 해. 업체에 보낼 메모를 써 줘.
+- 안쪽 폭 [200], 높이 [230], 깊이 [60]cm
+- 칸 구성: [긴 옷 85, 두 줄 55, 선반 30, 선반과 서랍 30]
+- 확인할 것: 봉 하중, 선반 두께, 서랍 레일, 벽 고정 방식, 배송과 설치비
+- 짧고 정중하게.<button type="button">복사</button></div></div><h2><b>03</b>이건 알고 보세요</h2><div class="card"><h3>옷 두께는 어림값이에요</h3><p>두꺼운 옷걸이를 쓰거나 겨울옷이 많으면 숫자를 올리세요.</p></div><div class="card"><h3>꽉 채우지 마세요</h3><p>옷 사이가 조금 비어야 꺼내기 쉽고 구김도 덜해요. 여유가 20% 이상이면 좋아요.</p></div><div class="card"><h3>긴 옷 칸 높이를 확인하세요</h3><p>롱코트는 130cm 안팎이에요. 제일 긴 옷을 옷걸이째 재 보세요.</p></div><footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br>영상 속 옷장은 예시로 만든 폭 200cm 옷장이에요. 앞 편: <a href="/mb/bedroom/">안방 가구 배치 찾기</a><br>2026년 12월 28일에 확인했어요.</footer></main><script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script></body></html>
