@@ -5,6 +5,7 @@ $ErrorActionPreference = 'Continue'
 . (Join-Path $PSScriptRoot 'lib\Games.ps1')
 . (Join-Path $PSScriptRoot 'lib\Optimize.ps1')
 . (Join-Path $PSScriptRoot 'lib\Clean.ps1')
+. (Join-Path $PSScriptRoot 'lib\Remote.ps1')
 
 $cfg = Get-PNConfig
 $pub = Get-PNPublicConfig
@@ -49,6 +50,8 @@ Send-Event 'boot' "부팅 완료 (모드 $mode)"
 
 function Get-Status {
   $s = [ordered]@{ mode = $mode; role = $pub.role; ver = $PN_VER; boot_at = $bootAt; monitors_expected = $monExpected; spec = $specs }
+  $rf = Join-Path $PN_STATE 'remote.json'
+  if (Test-Path $rf) { try { $s.remote = Get-Content $rf -Raw -Encoding UTF8 | ConvertFrom-Json } catch { } }
   $of = Join-Path $PN_STATE 'opt.json'
   if (Test-Path $of) { try { $s.opt = Get-Content $of -Raw -Encoding UTF8 | ConvertFrom-Json } catch { } }
   try {
@@ -120,7 +123,7 @@ $mac = if ($nic) { $nic.MacAddress } else { $null }
 $ip = if ($nic) { (Get-NetIPAddress -InterfaceIndex $nic.ifIndex -AddressFamily IPv4 -ErrorAction SilentlyContinue | Select-Object -First 1).IPAddress } else { $null }
 
 # 오래 걸리는 일(게임 업데이트·동기화·진단)은 따로 돌려서 상태 보고가 끊기지 않게 한다
-$LONG = @('games_update', 'games_sync', 'diag', 'opt_audit', 'opt_apply', 'frames', 'clean_scan')
+$LONG = @('games_update', 'games_sync', 'diag', 'opt_audit', 'opt_apply', 'frames', 'clean_scan', 'remote_install', 'remote_info')
 $script:Jobs = @()
 $here = $PSScriptRoot
 
@@ -136,7 +139,7 @@ function Start-Long($cmd, $cargs) {
   $aj = if ($cargs) { $cargs | ConvertTo-Json -Compress -Depth 5 } else { '{}' }
   Start-Job -ArgumentList $here, $cmd, $aj, $mip, $game -ScriptBlock {
     param($here, $cmd, $argsJson, $mip, $game)
-    . (Join-Path $here 'lib\Common.ps1'); . (Join-Path $here 'lib\Games.ps1'); . (Join-Path $here 'lib\Optimize.ps1'); . (Join-Path $here 'lib\Clean.ps1')
+    . (Join-Path $here 'lib\Common.ps1'); . (Join-Path $here 'lib\Games.ps1'); . (Join-Path $here 'lib\Optimize.ps1'); . (Join-Path $here 'lib\Clean.ps1'); . (Join-Path $here 'lib\Remote.ps1')
     $a = $argsJson | ConvertFrom-Json; $cfg = Get-PNConfig; $pub = Get-PNPublicConfig
     function Audit {
       $items = @(Get-PNOptMachine $pub.games_root); $note = ''
@@ -160,6 +163,8 @@ function Start-Long($cmd, $cargs) {
         '진단 결과를 기록에 올림'
       }
       'opt_audit' { Audit }
+      'remote_install' { Install-PNRemote }
+      'remote_info' { $i = Get-PNRemoteInfo; $i | ConvertTo-Json | Set-Content (Join-Path $PN_STATE 'remote.json') -Encoding UTF8; "RustDesk 설치 $($i.installed) · 접속 번호 $($i.id) · 버전 $($i.ver) · 서비스 $($i.service)" }
       'clean_scan' {
         $d = 30; if ($a.days) { $d = [int]$a.days }
         $r = Get-PNCleanScan $d
