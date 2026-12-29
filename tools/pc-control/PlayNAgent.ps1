@@ -4,6 +4,7 @@ $ErrorActionPreference = 'Continue'
 . (Join-Path $PSScriptRoot 'lib\Common.ps1')
 . (Join-Path $PSScriptRoot 'lib\Games.ps1')
 . (Join-Path $PSScriptRoot 'lib\Optimize.ps1')
+. (Join-Path $PSScriptRoot 'lib\Clean.ps1')
 
 $cfg = Get-PNConfig
 $pub = Get-PNPublicConfig
@@ -119,7 +120,7 @@ $mac = if ($nic) { $nic.MacAddress } else { $null }
 $ip = if ($nic) { (Get-NetIPAddress -InterfaceIndex $nic.ifIndex -AddressFamily IPv4 -ErrorAction SilentlyContinue | Select-Object -First 1).IPAddress } else { $null }
 
 # 오래 걸리는 일(게임 업데이트·동기화·진단)은 따로 돌려서 상태 보고가 끊기지 않게 한다
-$LONG = @('games_update', 'games_sync', 'diag', 'opt_audit', 'opt_apply', 'frames')
+$LONG = @('games_update', 'games_sync', 'diag', 'opt_audit', 'opt_apply', 'frames', 'clean_scan')
 $script:Jobs = @()
 $here = $PSScriptRoot
 
@@ -135,7 +136,7 @@ function Start-Long($cmd, $cargs) {
   $aj = if ($cargs) { $cargs | ConvertTo-Json -Compress -Depth 5 } else { '{}' }
   Start-Job -ArgumentList $here, $cmd, $aj, $mip, $game -ScriptBlock {
     param($here, $cmd, $argsJson, $mip, $game)
-    . (Join-Path $here 'lib\Common.ps1'); . (Join-Path $here 'lib\Games.ps1'); . (Join-Path $here 'lib\Optimize.ps1')
+    . (Join-Path $here 'lib\Common.ps1'); . (Join-Path $here 'lib\Games.ps1'); . (Join-Path $here 'lib\Optimize.ps1'); . (Join-Path $here 'lib\Clean.ps1')
     $a = $argsJson | ConvertFrom-Json; $cfg = Get-PNConfig; $pub = Get-PNPublicConfig
     function Audit {
       $items = @(Get-PNOptMachine $pub.games_root); $note = ''
@@ -159,6 +160,13 @@ function Start-Long($cmd, $cargs) {
         '진단 결과를 기록에 올림'
       }
       'opt_audit' { Audit }
+      'clean_scan' {
+        $d = 30; if ($a.days) { $d = [int]$a.days }
+        $r = Get-PNCleanScan $d
+        $r | ConvertTo-Json -Depth 5 | Set-Content (Join-Path $PN_STATE 'clean-scan.json') -Encoding UTF8
+        Invoke-PNApi @{ action = 'event'; kind = 'clean'; msg = "정리 후보 (${d}일)"; data = @{ days = $d; games = @($r.games); folders = @($r.folders); files = @($r.files | Select-Object -First 80) } } $cfg | Out-Null
+        Format-PNCleanScan $r
+      }
       'opt_apply' {
         $m = Set-PNOptMachine; $u = Invoke-PNUserTask 'opt_apply_user' @{} 40
         "적용: $($m -join ' / ') / $(if ($u.ok) { $u.out -replace "`n", ' / ' } else { '화면 설정은 로그인 때 적용됨' })`n" + (Audit)
