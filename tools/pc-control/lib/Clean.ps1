@@ -80,10 +80,10 @@ function Get-PNCleanScan([int]$Days = 30) {
 
   # 자료 폴더: 맨 위 항목 단위로, 만든 날·고친 날이 모두 N일 전인 것
   $files = @(); $folders = @()
-  Get-ChildItem 'C:\Users' -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -notin 'Public', 'Default', 'Default User', 'All Users', 'defaultuser0', 'playnsync' } | ForEach-Object {
+  Get-ChildItem 'C:\Users' -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -notin 'Public', 'Default', 'Default User', 'All Users', 'defaultuser0', 'playnsync', 'WsiAccount', 'WDAGUtilityAccount' } | ForEach-Object {
     $u = $_
     foreach ($sub in 'Downloads', 'Desktop', 'Videos', 'Pictures', 'Documents') {
-      $d = Join-Path $u.FullName $sub; if (-not (Test-Path $d)) { continue }
+      $d = Join-Path $u.FullName $sub; if (-not (Test-Path -LiteralPath $d -ErrorAction SilentlyContinue)) { continue }
       $oldB = [long]0; $allB = [long]0; $oldN = 0
       Get-ChildItem -LiteralPath $d -Force -ErrorAction SilentlyContinue | Where-Object { $_.Name -ne 'desktop.ini' -and $_.Extension -notin '.lnk', '.url' -and -not ($_.Attributes -band [IO.FileAttributes]::ReparsePoint) } | ForEach-Object {
         $b = if ($_.PSIsContainer) { Get-PNDirSize $_.FullName } else { $_.Length }
