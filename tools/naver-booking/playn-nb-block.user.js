@@ -1,8 +1,10 @@
 // ==UserScript==
 // @name         플레이앤 네이버 예약 자동막음
 // @namespace    https://playn.kr
-// @version      1.1.0
-// @description  (1.1) 네이버 예약 내역도 10분마다 플레이앤 장부로 보내요(확정·취소·금액). 스페이스클라우드 캘린더·예약에 막힌 날을 네이버 예약에서도 막고, 비면 다시 열어요. 네이버 예약 관리 탭이 열려 있을 때 3분마다 돌아요.
+// @version      1.2.0
+// @updateURL    https://playn.kr/tools/naver-booking/playn-nb-block.user.js
+// @downloadURL  https://playn.kr/tools/naver-booking/playn-nb-block.user.js
+// @description  (1.2) 주간·나이트·통대관을 가격 항목의 예약 수량으로 읽어요. (1.1) 네이버 예약 내역도 10분마다 플레이앤 장부로 보내요(확정·취소·금액). 스페이스클라우드 캘린더·예약에 막힌 날을 네이버 예약에서도 막고, 비면 다시 열어요. 네이버 예약 관리 탭이 열려 있을 때 3분마다 돌아요.
 // @match        https://partner.booking.naver.com/*
 // @grant        GM_getValue
 // @grant        GM_setValue
@@ -56,6 +58,14 @@
 
   // (1.1) 네이버 예약 내역 수집 → 플레이앤 장부(nb:예약번호). 이용일 기준 어제~93일 뒤, 10분마다
   const BIZ = { 865471: '홍대루프탑점', 1792939: '홍대루프탑점', 1011728: '연남루프탑점', 1792942: '연남루프탑점', 1516843: '연트럴파크점' };
+  // (1.2) 상품명은 전부 '대관'이라 종류를 알 수 없음 → 예약 수량이 있는 가격 항목 이름으로 판단. 주간+나이트를 같이 잡으면 통대관
+  const pkgFromPrice = (b) => {
+    let sj = b.snapshotJson; try { if (typeof sj === 'string') sj = JSON.parse(sj); } catch (e) { sj = null; }
+    const names = ((sj && sj.priceTypeJson) || []).filter((p) => Number(p.bookingCount) > 0).map((p) => String(p.name || p.originalName || ''));
+    const kinds = new Set(names.filter((n) => /통대관|종일|주간|데이|나이트|야간/.test(n)).map(pkgOf));
+    if (!kinds.size) return null;
+    return kinds.has('full') || kinds.size > 1 ? 'full' : [...kinds][0];
+  };
   const pkgOf = (n) => /통대관|종일/.test(n) ? 'full' : /주간|데이/.test(n) ? 'day' : 'night';
   async function collect(key) {
     const last = Number(GM_getValue('nb_collect_at') || 0);
@@ -69,7 +79,8 @@
         const r = await fetch('/api/businesses/' + biz + '/bookings?' + q, { credentials: 'include' });
         if (!r.ok) throw new Error('네이버 예약 목록 ' + r.status);
         for (const b of await r.json()) {
-          items.push({ id: 'nb:' + b.bookingId, code: b.bookingStatusCode, branch: BIZ[biz], pkg: pkgOf(String(b.bizItemName || '')), use_date: String(b.startDate || '').slice(0, 10),
+          const nm = String(b.bizItemName || ''), pk = pkgFromPrice(b) || (/통대관|종일|주간|데이|나이트|야간/.test(nm) ? pkgOf(nm) : null);
+          items.push({ id: 'nb:' + b.bookingId, code: b.bookingStatusCode, branch: BIZ[biz], pkg: pk || 'full', pkg_ok: !!pk, pv: 2, use_date: String(b.startDate || '').slice(0, 10),
             title: String(b.bizItemName || '네이버 예약').slice(0, 100), guest_name: b.name || null, phone: b.phone || null, amount: Number(b.totalPrice ?? b.price) || 0, pay: (b.payments && b.payments[0] && b.payments[0].status) || null });
         }
       }
