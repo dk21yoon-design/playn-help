@@ -312,8 +312,10 @@ async function loadSettle(){const x=await spost({action:"admin_settle_list"});if
    bq.innerHTML=`<span class="meta">🍖 바베큐 ${k.bbq.people}명 · 손님 신고 결제 ${k.bbq.paid}명 ${k.bbq.verified!=null?"✅ 확인됨":"(미확인)"} → 스클 결제 인원:</span>`+[...Array(k.bbq.people+1).keys()].map(n=>`<button class="${k.bbq.verified===n?"ok":"no"}" data-n="${n}" style="min-width:40px">${n}</button>`).join("")+sc;
    bq.querySelectorAll("[data-n]").forEach(b=>b.onclick=async()=>{const r=await spost({action:"admin_bbq_verify",id:s.id,paid:+b.dataset.n});if(!r.ok)alert0(bq,r.error||"실패");loadSettle()});d.appendChild(bq)}
   if(k&&s.status!=="paid"){const acc=`${c.bank||""} ${c.account||""}`;
+   // (2026-12-29) 토스 송금 화면을 은행·계좌·금액이 채워진 채로 연다. 환급 0원이거나 계좌가 없으면 앱만 연다
+   const accNo=String(c.account||"").replace(/\D/g,""),tossUrl=k.refund>0&&c.bank&&accNo?`supertoss://send?amount=${k.refund}&bank=${encodeURIComponent(c.bank)}&accountNo=${accNo}`:"supertoss://";
    const a=document.createElement("div");a.className="act";a.style.flexWrap="wrap";
-   a.innerHTML=`<button class="no">계좌 복사</button><button class="no">금액 복사</button><a class="no" href="supertoss://" style="padding:10px;border-radius:10px;text-decoration:none">토스 열기</a><input type="number" step="1000" placeholder="추가 차감(원)"><input type="text" placeholder="사유 (예: 실내화 오염)"><button class="no">차감 반영</button><button class="ok">송금 완료</button>`;
+   a.innerHTML=`<button class="no">계좌 복사</button><button class="no">금액 복사</button><a class="no" href="${H(tossUrl)}" style="padding:10px;border-radius:10px;text-decoration:none">토스로 ${W(k.refund)} 보내기</a><input type="number" step="1000" placeholder="추가 차감(원)"><input type="text" placeholder="사유 (예: 실내화 오염)"><button class="no">차감 반영</button><button class="ok">송금 완료</button>`;
    const [ca,cm,,ex,rs,ad,pd]=a.children;
    ca.onclick=async()=>{try{await navigator.clipboard.writeText(acc.trim());ca.textContent="복사됨"}catch(e){}};
    cm.onclick=async()=>{try{await navigator.clipboard.writeText(String(k.refund));cm.textContent="복사됨"}catch(e){}};
