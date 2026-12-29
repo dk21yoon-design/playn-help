@@ -275,15 +275,15 @@ async function loadSettle(){const x=await spost({action:"admin_settle_list"});if
  const PF=(await fetch("https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-settle-guard",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"admin_proofs",key:KEY,ids:x.items.map(s=>s.id)})}).then(r=>r.json()).catch(()=>({}))).proofs||{};
  const E=$("settleList");E.innerHTML=x.items.length||(x.cleans||[]).length?"":'<p class="sub">정산할 건이 없어요.</p>';
  // ✅ 바로 송금 가능 묶음
- const ready=x.items.filter(s=>s.calc&&s.status==="submitted"&&!(s.flags||[]).length&&(s.deposit_ok||s.deposit_exempt)&&!(s.clean&&s.clean.verdict==="charge"));
+ const ready=x.items.filter(s=>s.calc&&s.status==="submitted"&&!(s.flags||[]).length&&(s.deposit_ok||s.deposit_exempt)&&!(s.clean&&s.clean.verdict==="charge")).sort((a,b)=>String(a.use_date).localeCompare(String(b.use_date))||a.id-b.id);
  if(ready.length){const sum=ready.reduce((a,s)=>a+(s.calc.exempt?0:s.calc.refund),0),own=ready.reduce((a,s)=>a+(s.calc.exempt?s.calc.owed:0),0);
   const R=document.createElement("div");R.className="card confirmed";R.style.opacity=1;
-  R.innerHTML=`<b>✅ 바로 송금 가능 ${ready.length}건 · 보낼 돈 ${W(sum)}${own?` · 받을 돈(레전드) ${W(own)}`:""}</b><div class="meta">토스로 아래 순서대로 보내고, 다 보냈으면 한 번에 완료를 눌러주세요.</div>`+
-   ready.map(s=>{const c=s.checkin||{};return `<div class="act" style="flex-wrap:wrap;margin-top:6px"><span class="meta" style="min-width:150px">${H(s.branch).replace("점","")} ${H(c.depositor||s.guest||"")} · <b>${s.calc.exempt?"받을 돈 "+W(s.calc.owed):W(s.calc.refund)}</b></span>${s.calc.exempt?"":`<button class="no" data-cp="${H((c.bank||"")+" "+(c.account||""))}">계좌</button><button class="no" data-cp="${s.calc.refund}">금액</button><a class="ok" href="${H(tossLink(s))}" style="padding:10px;border-radius:10px;text-decoration:none">토스로 보내기</a>`}</div>`}).join("")+
+  R.innerHTML=`<b>✅ 바로 송금 가능 ${ready.length}건 · 보낼 돈 ${W(sum)}${own?` · 받을 돈(레전드) ${W(own)}`:""}</b><div class="meta">은행을 확인하고 계좌번호·금액을 복사해 위에서부터 보내세요. 아래 완료 버튼은 전부 보냈을 때만 누르고, 일부만 보냈으면 각 카드의 송금 완료를 누르세요.</div>`+
+   ready.map(s=>{const c=s.checkin||{};return `<div class="act" style="flex-wrap:wrap;margin-top:6px"><span class="meta" style="min-width:150px">${H(String(s.use_date||"").slice(5).replace("-","/"))} ${H(s.branch).replace("점","")} ${H(c.depositor||s.guest||"")} · <b>${s.calc.exempt?"받을 돈 "+W(s.calc.owed):W(s.calc.refund)}</b></span>${s.calc.exempt?"":`<button class="no" data-cp="${H(String(c.account||"").replace(/\D/g,""))}">${H(c.bank||"")} 계좌번호</button><button class="no" data-cp="${s.calc.refund}">금액</button><a class="ok" href="${H(tossLink(s))}" style="padding:10px;border-radius:10px;text-decoration:none">토스로 보내기</a>`}</div>`}).join("")+
    `<div class="act" style="margin-top:10px"><a class="no" href="supertoss://" style="padding:10px;border-radius:10px;text-decoration:none">토스 열기</a><button class="ok" id="batchPaid">${ready.length}건 한 번에 송금 완료</button></div>`;
   R.querySelectorAll("[data-cp]").forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.cp.trim());b.textContent="복사됨"}catch(e){}});
   E.appendChild(R);
-  $("batchPaid").onclick=async()=>{if(!confirm(`${ready.length}건 모두 토스로 보냈나요? 완료 처리하면 손님들께 환급 문자가 나가요.`))return;$("batchPaid").disabled=true;$("batchPaid").textContent="처리 중";
+  $("batchPaid").onclick=async()=>{if(!confirm(`${ready.length}건 모두 보냈나요? 완료 처리하면 손님들께 환급 문자가 나가요.`))return;$("batchPaid").disabled=true;$("batchPaid").textContent="처리 중";
    const r=await spost({action:"admin_settle_paid_batch",ids:ready.map(s=>s.id)});alert0(R,r.ok?`${r.done}건 완료`:(r.error||"실패"));loadSettle()}}
  x.items.sort((a,b)=>({hold:0,submitted:1,checked_in:2}[a.status]??3)-({hold:0,submitted:1,checked_in:2}[b.status]??3)).forEach(s=>{
   const c=s.checkin||{},k=s.calc;const d=document.createElement("div");d.className="card"+(s.status==="checked_in"?" confirmed":"");
