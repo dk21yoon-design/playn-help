@@ -1,4 +1,4 @@
-// pc-agent v0.4 (2026-12-09): Play N Control — 매장 PC 원격관리 서버
+// pc-agent v0.5 (2026-12-29): Play N Control — 매장 PC 원격관리 서버
 // 에이전트(PC)  : {action:"beat"|"result"|"event", device, token, ...}  → 토큰 해시 확인
 // 관제실(hq/pc) : {action:"list"|"send"|"register"|"remove"|"auto"|"cancel", key, ...} → playand_config.admin_key 확인
 // 예약 연동     : playand_reservations(3개 지점)·stay_bookings(스테이)로 사용 중/빈 시간을 계산한다.
@@ -210,6 +210,23 @@ async function agent(b: any) {
   return J({ ok: false, error: "unknown action" }, 400);
 }
 
+// 한 줄 설치: PC가 스스로 만든 토큰의 해시만 올리고 승인을 기다린다 (토큰은 PC 밖으로 나오지 않는다)
+// 승인 = 관리자가 그 해시로 pc_devices 행을 만드는 것. 승인되면 PC가 자기 아이디를 받아 설치를 이어 간다
+async function enroll(b: any) {
+  const hash = String(b.hash ?? "").toLowerCase();
+  if (!/^[0-9a-f]{64}$/.test(hash)) return J({ ok: false, error: "bad hash" }, 400);
+  const { data: d } = await sb.from("pc_devices").select("id").eq("token_hash", hash).maybeSingle();
+  if (d) return J({ ok: true, device: d.id });
+  const { data: ex } = await sb.from("pc_events").select("id").eq("kind", "enroll").eq("data->>hash", hash).limit(1);
+  if (!ex?.length) {
+    const { count } = await sb.from("pc_events").select("id", { count: "exact", head: true }).eq("kind", "enroll").gte("at", new Date(Date.now() - 864e5).toISOString());
+    if ((count ?? 0) >= 60) return J({ ok: false, error: "busy" }, 429);
+    const host = String(b.host ?? "").slice(0, 40);
+    await log(null, "enroll", `설치 승인 대기: ${host}`, { hash, host, mac: String(b.mac ?? "").slice(0, 20), os: String(b.os ?? "").slice(0, 80), want: String(b.want ?? "").slice(0, 30) });
+  }
+  return J({ ok: true, device: null });
+}
+
 async function admin(b: any) {
   const { data: k } = await sb.from("playand_config").select("value").eq("key", "admin_key").maybeSingle();
   if (!k?.value || b.key !== k.value) return J({ ok: false, error: "관리 키가 맞지 않아요" }, 401);
@@ -291,6 +308,7 @@ Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
   let b: any = {}; try { b = await req.json(); } catch { return J({ ok: false, error: "bad json" }, 400); }
   try {
+    if (b.action === "enroll") return await enroll(b);
     if (["beat", "result", "event"].includes(b.action)) return await agent(b);
     return await admin(b);
   } catch (e) { return J({ ok: false, error: String((e as Error).message ?? e) }, 500); }

@@ -2,7 +2,7 @@
 #   powershell -ExecutionPolicy Bypass -File Install.ps1
 #   지우기: powershell -ExecutionPolicy Bypass -File Install.ps1 -Uninstall
 # 정비(원본) 모드에서 설치하면 초기화 모드에서도 계속 남는다
-param([switch]$Uninstall, [string]$Device, [string]$Token, [ValidateSet('master', 'client')][string]$Role, [string]$GamesRoot, [string]$SyncPass, [switch]$SoftClean)
+param([switch]$Uninstall, [string]$Device, [string]$Token, [ValidateSet('master', 'client')][string]$Role, [string]$GamesRoot, [string]$SyncPass, [switch]$SoftClean, [switch]$Quick)
 $ErrorActionPreference = 'Stop'
 $src = $PSScriptRoot
 . (Join-Path $src 'lib\Common.ps1')
@@ -24,14 +24,19 @@ if ($Uninstall) {
 Write-Host '=== Play N Control 설치 ===' -ForegroundColor Yellow
 if (-not $Device) { $Device = Read-Host 'PC 아이디 (관제실 PC 관리에서 등록한 이름, 예: hongdae-1)' }
 if (-not $Token) { $Token = Read-Host 'PC 토큰 (등록할 때 한 번 보여준 값 붙여넣기)' }
+if ($Quick) {
+  # 한 줄 설치: 묻지 않고 기본값으로 (공유 없는 일반 PC, 게임 폴더 비움, 흔적 지우기 끔)
+  if (-not $Role) { $Role = 'client' }
+  if (-not $SyncPass) { $rb = New-Object byte[] 18; [Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($rb); $SyncPass = [Convert]::ToBase64String($rb) }
+}
 if (-not $Role) { $Role = $(if ((Read-Host '이 PC가 게임 업데이트 기준(마스터) PC인가요? (y/n)') -match '^[yY]') { 'master' } else { 'client' }) }
-if (-not $GamesRoot) {
+if (-not $GamesRoot -and -not $Quick) {
   $guess = @('D:\Games', 'P:\Games', 'D:\') | Where-Object { Test-Path $_ } | Select-Object -First 1
   $GamesRoot = Read-Host "게임 폴더 (지점 PC 모두 같은 경로, 엔터=$guess)"; if (-not $GamesRoot) { $GamesRoot = $guess }
 }
 if (-not $SyncPass) { $SyncPass = Read-Host '게임 동기화 비밀번호 (같은 지점 PC 모두 같은 값, 12자 이상)' }
 if ($SyncPass.Length -lt 12) { throw '동기화 비밀번호는 12자 이상' }
-if (-not $PSBoundParameters.ContainsKey('SoftClean')) { $SoftClean = [bool]((Read-Host '부팅 때 손님 로그인 흔적 지우기(초기화 엔진 안 쓰는 PC용)? (y/n)') -match '^[yY]') }
+if (-not $Quick -and -not $PSBoundParameters.ContainsKey('SoftClean')) { $SoftClean = [bool]((Read-Host '부팅 때 손님 로그인 흔적 지우기(초기화 엔진 안 쓰는 PC용)? (y/n)') -match '^[yY]') }
 
 # 손님이 쓰는 계정이 관리자면 토큰·설정을 볼 수 있다 → 경고만 (계정 정리는 사장님 결정)
 try {

@@ -21,7 +21,7 @@ $r.board = "$((Get-CimInstance Win32_BaseBoard).Manufacturer) $((Get-CimInstance
 Check '관리자 권한' $isAdmin $(if ($isAdmin) { '관리자' } else { '일반 권한' }) '관리자로 실행해야 보안 부팅·디스크·부팅 메뉴를 읽을 수 있어요'
 Check '윈도우 에디션' ($r.edition -in 'Professional', 'Enterprise', 'Education', 'IoTEnterprise', 'IoTEnterpriseS', 'EnterpriseS') $r.edition 'Pro 이상이어야 VHDX 부팅(우리 초기화 엔진) 가능. Home 이면 불가'
 $uwf = $r.edition -in 'Enterprise', 'Education', 'IoTEnterprise', 'IoTEnterpriseS', 'EnterpriseS'
-Check 'UWF(윈도우 내장 초기화)' $(if ($uwf) { $true } else { $null }) $(if ($uwf) { '사용 가능 에디션' } else { 'Pro 라서 없음 → 우리 엔진(VHDX) 사용' }) 'Enterprise/IoT 이면 마이크로소프트 공식 쓰기 필터도 선택지'
+Check 'UWF(윈도우 내장 초기화)' $(if ($uwf) { $true } else { $null }) $(if ($uwf) { '사용 가능 에디션' } else { $(if ($r.edition -in 'Core', 'CoreSingleLanguage', 'CoreCountrySpecific') { 'Home 이라 없음' } else { 'Pro 라서 없음 → 우리 엔진(VHDX) 사용' }) }) 'Enterprise/IoT 이면 마이크로소프트 공식 쓰기 필터도 선택지'
 $build = [int]$os.BuildNumber
 Check '윈도우 버전' ($build -ge 26200) $r.os '뱅가드 온디맨드는 25H2(빌드 26200) 이상 필요'
 
