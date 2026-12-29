@@ -3,7 +3,7 @@ $script:PN_ROOT  = 'C:\ProgramData\PlayN'
 $script:PN_BIN   = Join-Path $PN_ROOT 'bin'
 $script:PN_STATE = Join-Path $PN_ROOT 'state'
 $script:PN_LOG   = Join-Path $PN_ROOT 'logs'
-$script:PN_VER   = '0.4.3'
+$script:PN_VER   = '0.4.4'
 $script:PN_API_DEFAULT = 'https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/pc-agent'
 
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -58,6 +58,12 @@ function Invoke-PNUserTask([string]$Action, [hashtable]$ArgsIn = @{}, [int]$Time
   }
   Remove-Item $req -Force -ErrorAction SilentlyContinue
   return [pscustomobject]@{ ok = $false; out = '화면 도우미가 응답하지 않아요 (사용자 로그인 상태 확인)' }
+}
+
+# 이 PC가 공유기 없이 인터넷에 직접 물려 있는지 (사설 대역이 아닌 IPv4 주소가 있으면 직접 연결)
+function Test-PNPublicLan {
+  $ips = @(Get-NetIPAddress -AddressFamily IPv4 -ErrorAction SilentlyContinue | Where-Object { $_.IPAddress -ne '127.0.0.1' -and $_.IPAddress -notlike '169.254.*' } | ForEach-Object { $_.IPAddress })
+  [bool](@($ips | Where-Object { $_ -notmatch '^(10\.|192\.168\.|172\.(1[6-9]|2[0-9]|3[01])\.|100\.(6[4-9]|[7-9][0-9]|1[01][0-9]|12[0-7])\.)' }).Count)
 }
 
 function Send-PNMagicPacket([string]$Mac) {

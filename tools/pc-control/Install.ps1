@@ -88,10 +88,16 @@ Set-ItemProperty -Path $do -Name 'DODownloadMode' -Value 1 -Type DWord        # 
 $fd = 'HKLM:\SYSTEM\CurrentControlSet\Services\FsDepends\Parameters'
 if (Test-Path $fd) { Set-ItemProperty -Path $fd -Name 'VirtualDiskExpandOnMount' -Value 4 -Type DWord }
 & w32tm /resync /force 2>$null | Out-Null
-Get-NetConnectionProfile | Where-Object NetworkCategory -eq 'Public' | Set-NetConnectionProfile -NetworkCategory Private -ErrorAction SilentlyContinue
+if (Test-PNPublicLan) {
+  # 공유기 없이 인터넷에 직접 물린 PC: 방화벽이 가장 닫힌 '공용'으로 둔다
+  Get-NetConnectionProfile | Set-NetConnectionProfile -NetworkCategory Public -ErrorAction SilentlyContinue
+  Write-Host '   주의: 이 PC는 공유기 없이 인터넷에 직접 연결돼 있어요. 네트워크를 공용으로 두고 공유는 만들지 않습니다.' -ForegroundColor Yellow
+} else { Get-NetConnectionProfile | Where-Object NetworkCategory -eq 'Public' | Set-NetConnectionProfile -NetworkCategory Private -ErrorAction SilentlyContinue }
 
 # 5) 마스터 PC: 게임 폴더 공유 (읽기 전용, 전용 계정)
-if ($Role -eq 'master') {
+if ($Role -eq 'master' -and (Test-PNPublicLan)) {
+  Write-Host '5/7 게임 폴더 공유 건너뜀: 공유기 없이 인터넷에 직접 연결된 PC라 공유를 만들면 바깥에 노출돼요 (공유기 설치 뒤 다시 설치)' -ForegroundColor Yellow
+} elseif ($Role -eq 'master') {
   Write-Host '5/7 게임 폴더 공유(마스터)'
   $sec = ConvertTo-SecureString $SyncPass -AsPlainText -Force
   if (Get-LocalUser -Name $SYNC_USER -ErrorAction SilentlyContinue) { Set-LocalUser -Name $SYNC_USER -Password $sec }

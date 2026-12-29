@@ -9,7 +9,7 @@ $cfg = Get-PNConfig
 $pub = Get-PNPublicConfig
 New-Item -ItemType Directory -Path $PN_STATE -Force | Out-Null
 $KNOWN_GAMES = @('League of Legends', 'VALORANT-Win64-Shipping', 'TslGame', 'Overwatch', 'cs2', 'FC26', 'FCOnline', 'MapleStory', 'suddenattack', 'Lostark', 'eldenring', 'GTA5', 'r5apex', 'FortniteClient-Win64-Shipping', 'TFT')
-$script:Room = $null; $script:Master = $null
+$script:Room = $null; $script:Master = $null; $script:Respawn = $false
 
 function Send-Event([string]$kind, [string]$msg, $data = $null) {
   try { Invoke-PNApi @{ action = 'event'; kind = $kind; msg = $msg; data = $data } $cfg | Out-Null } catch { Write-PNLog "event 실패: $_" }
@@ -38,6 +38,8 @@ if ($mode -in 'childA', 'childB') {
     Write-PNLog '초기화 모드: 윈도우 업데이트 일시 중지'
   } catch { Write-PNLog "업데이트 중지 실패: $_" }
 }
+# 공유기 없이 인터넷에 직접 물린 PC는 네트워크를 '공용'으로 되돌린다 (개인이면 공유·검색 규칙이 바깥에 열림)
+try { if (Test-PNPublicLan) { $pv = @(Get-NetConnectionProfile | Where-Object NetworkCategory -eq 'Private'); if ($pv.Count) { $pv | Set-NetConnectionProfile -NetworkCategory Public; Write-PNLog '공인 주소 직접 연결: 네트워크를 공용으로 되돌림' } } } catch { Write-PNLog "네트워크 확인 실패: $_" }
 $bootAt = $null; try { $bootAt = (Get-CimInstance Win32_OperatingSystem).LastBootUpTime.ToUniversalTime().ToString('o') } catch { }
 $monExpected = $null
 try { $dp = Join-Path $PN_ROOT 'display-profile.json'; if (Test-Path $dp) { $j = Get-Content $dp -Raw -Encoding UTF8 | ConvertFrom-Json; $monExpected = @($j).Count } } catch { }
@@ -104,7 +106,7 @@ function Invoke-Command1($c) {
         $dst = Join-Path $PSScriptRoot $f.name; New-Item -ItemType Directory -Path (Split-Path $dst) -Force | Out-Null
         Move-Item $tmp $dst -Force; $out += "$($f.name) 교체"
       }
-      Start-Job { Start-Sleep 5; Restart-ScheduledTask -TaskPath '\PlayN\' -TaskName 'Agent' } | Out-Null
+      $script:Respawn = $true   # 결과를 보고한 뒤 새 파일로 다시 뜬다
       return ($out -join ', ') + ' → 에이전트 재시작'
     }
     default { throw "모르는 명령: $($c.cmd)" }
@@ -187,6 +189,7 @@ while ($true) {
     if ($loopN -eq 3 -and -not ($script:Jobs | Where-Object { $_.cmd -like 'opt_*' })) { $script:Jobs += @{ id = 0; cmd = 'opt_audit'; job = (Start-Long 'opt_audit' $null) } }
     $st = Get-Status
     $st.beat_sec = 300
+    try { $st.net = (@(Get-NetConnectionProfile | ForEach-Object { "$($_.NetworkCategory)" }) -join ','); $st.public_lan = (Test-PNPublicLan) } catch { }
     $st.task = @($script:Jobs | ForEach-Object { $_.cmd }) -join ','
     $r = Invoke-PNApi @{ action = 'beat'; ver = $PN_VER; mode = $mode; status = $st; mac = $mac; lan_ip = $ip } $cfg
     $script:Room = $r.room; $script:Master = $r.master; $fail = 0; $fast = [bool]$r.fast
@@ -203,6 +206,11 @@ while ($true) {
       $ok = $true; $out = ''
       try { $out = Invoke-Command1 $c } catch { $ok = $false; $out = "$_" }
       Report $c.id $ok $out
+      if ($script:Respawn) {
+        Write-PNLog '새 파일로 에이전트 다시 시작'
+        Start-Process "$env:WINDIR\System32\WindowsPowerShell\v1.0\powershell.exe" -WindowStyle Hidden -ArgumentList "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$PSCommandPath`""
+        exit 0
+      }
     }
   } catch {
     $fail++
