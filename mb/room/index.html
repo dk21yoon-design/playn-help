@@ -1,0 +1,58 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>원룸 가구 배치 찾기 · AI 문방구</title><meta name="description" content="방 크기와 가구 치수를 넣으면 빈자리가 제일 넓은 배치를 찾아 주는 화면과 붙여 넣는 문장이에요."><link rel="stylesheet" href="/assets/pretendard.css"><style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style></head><body><main><p class="brand"><i></i>AI 문방구 · 원룸</p><h1>가구 크기를 넣으면<br><em>최적의 위치를 찾아요</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 방 크기와 가구 치수를 넣으면 놓을 수 있는 자리를 전부 넣어 보고, 빈자리가 제일 넓은 배치를 그려 드려요.</p><a class="dl" href="calc.html">내 방 배치 찾기</a><h2><b>영상 속 결과</b></h2><div class="res"><div><b>884,400</b><span>넣어 본 배치 수</span></div><div><b>168,510</b><span>문이 열리고 지나갈 수 있는 배치</span></div><div><b>6.2 → 8.7㎡</b><span>침대만 1m 옮겼을 때</span></div></div><h2><b>01</b>먼저 잴 것</h2><ol class="steps"><li><strong>방 안쪽 가로와 세로</strong><br>벽에서 벽까지 재요. 화장실과 싱크대 자리는 빼고요</li><li><strong>문이 열리는 쪽</strong><br>왼쪽 벽에서 문까지 거리와 문 폭</li><li><strong>가구 치수</strong><br>침대는 프레임까지 재세요. 매트리스보다 5~10cm 커요</li></ol><h2><b>02</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>배치 전부 넣어 보기</h3><p>영상에서 쓴 방법이에요. 대괄호 안만 바꾸세요</p><div class="copy" data-c>원룸 가구 배치를 찾아 줘. 눈대중 말고 코드를 짜서 가능한 자리를 전부 넣어 봐.
+
+[방] 가로 3.0m, 세로 4.6m
+[문] 아래쪽 벽, 왼쪽에서 20cm 떨어진 곳, 폭 90cm, 안으로 열림
+[창] 위쪽 벽 가운데, 폭 1.8m
+[가구] 침대 110×200cm, 책상 120×60cm, 옷장 100×60cm
+
+1. 10cm 간격으로 가구를 옮기고 90도씩 돌려 가며 전부 확인해 줘. 모두 몇 가지인지도 알려 줘.
+2. 이런 배치는 빼 줘: 가구끼리 겹침, 문이 안 열림, 옷장이 창을 가림.
+3. 책상 앞은 70cm, 옷장 앞은 60cm를 비워 줘. 문에서 침대, 책상, 옷장까지 폭 60cm로 걸어갈 수 있어야 해.
+4. 남은 바닥에서 제일 큰 네모 하나의 넓이로 순위를 매겨 줘.
+5. 서로 많이 다른 배치 세 개를 위에서 본 그림으로 그려 주고, 어떤 점이 좋고 나쁜지 한 줄씩 적어 줘.<button type="button">복사</button></div></div><div class="card"><h3>지금 배치가 몇 등인지 보기</h3><p>방 사진이나 손으로 그린 그림을 같이 올리세요</p><div class="copy" data-c>지금 우리 방 배치야. 그림을 같이 올릴게.
+- 그림에서 가구 위치를 읽고, 헷갈리는 곳은 먼저 물어봐.
+- 지금 배치에서 남는 바닥 중 제일 큰 네모가 몇 제곱미터인지 계산해 줘.
+- 가구를 하나만 옮긴다면 무엇을 어디로 옮기는 게 제일 이득인지 알려 줘.
+- 옮기기 전과 후를 위에서 본 그림으로 나란히 그려 줘.<button type="button">복사</button></div></div><div class="card"><h3>가구 사기 전에 물어보기</h3><p></p><div class="copy" data-c>이 방에 [소파 180×80cm]를 새로 넣고 싶어.
+- 지금 가구를 그대로 두고 들어갈 자리가 있는지 전부 넣어 보고 확인해 줘.
+- 안 되면 들어갈 수 있는 제일 큰 크기를 알려 줘.
+- 현관문 폭 [80cm], 복도 폭 [100cm]를 지나서 방까지 들어오는지도 확인해 줘.<button type="button">복사</button></div></div><h2><b>03</b>이건 알고 보세요</h2><div class="card"><h3>바닥 전체 넓이가 늘어나는 건 아니에요</h3><p>가구가 차지하는 넓이는 똑같아요. 흩어진 자리를 한 덩어리로 모아서 넓게 쓰는 거예요.</p></div><div class="card"><h3>콘센트와 에어컨은 따로 보세요</h3><p>책상 옆 콘센트, 침대 머리 위 에어컨 바람은 계산에 없어요.</p></div><div class="card"><h3>창가에 침대를 붙이면 겨울에 추워요</h3><p>결로가 있는 방이면 벽에서 5cm쯤 띄우세요.</p></div><footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br>영상 속 방은 예시로 만든 3.0×4.6m 방이에요. 앞 편: <a href="/mb/sunlight/">이 집, 겨울에 해 몇 시간 들어와요</a><br>2026년 12월 28일에 확인했어요.</footer></main><script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script></body></html>
