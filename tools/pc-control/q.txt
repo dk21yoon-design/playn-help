@@ -1,0 +1,12 @@
+# Play N Control quick install bootstrap (ASCII only). Run in an elevated PowerShell:
+#   irm https://playn.kr/tools/pc-control/q.txt | iex
+$ErrorActionPreference = 'Stop'
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+$ver = '0.4.3'
+$zip = Join-Path $env:TEMP 'playn-kit.zip'; $dir = Join-Path $env:TEMP 'playn-kit'
+Write-Host 'Play N Control: downloading kit...'
+Invoke-WebRequest "https://playn.kr/tools/pc-control/PlayN-Control-v$ver.zip" -OutFile $zip -UseBasicParsing
+if (Test-Path $dir) { Remove-Item $dir -Recurse -Force }
+Expand-Archive $zip $dir -Force
+& "$env:WINDIR\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -ExecutionPolicy Bypass -File (Join-Path $dir 'PlayN-Control\QuickInstall.ps1')
+Remove-Item $zip -Force -ErrorAction SilentlyContinue; Remove-Item $dir -Recurse -Force -ErrorAction SilentlyContinue
