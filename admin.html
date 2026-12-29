@@ -268,6 +268,8 @@ const SAPI="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-settle";
 const spost=b=>fetch(SAPI,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({...b,key:KEY})}).then(r=>r.json());
 const STS={checked_in:"🟡 이용 중",submitted:"🟢 송금 대기",hold:"⚠️ 확인 필요",paid:"✅ 완료"};
 const W=n=>Number(n||0).toLocaleString()+"원";
+// (2026-12-29) 토스 송금 화면을 은행·계좌·금액이 채워진 채로 연다. 보류 건·0원·계좌 없음이면 앱만 연다
+const tossLink=s=>{const c=s.checkin||{},n=String(c.account||"").replace(/\D/g,""),r=Number((s.calc||{}).refund||0);return s.status==="submitted"&&r>0&&c.bank&&n?`supertoss://send?amount=${r}&bank=${encodeURIComponent(c.bank)}&accountNo=${n}`:"supertoss://"};
 const VL2={ok:"깨끗함",minor:"보통",charge:"⚠️ 차감 검토",unknown:"판독 실패"};
 async function loadSettle(){const x=await spost({action:"admin_settle_list"});if(!x.ok)return;
  const PF=(await fetch("https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-settle-guard",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"admin_proofs",key:KEY,ids:x.items.map(s=>s.id)})}).then(r=>r.json()).catch(()=>({}))).proofs||{};
@@ -277,7 +279,7 @@ async function loadSettle(){const x=await spost({action:"admin_settle_list"});if
  if(ready.length){const sum=ready.reduce((a,s)=>a+(s.calc.exempt?0:s.calc.refund),0),own=ready.reduce((a,s)=>a+(s.calc.exempt?s.calc.owed:0),0);
   const R=document.createElement("div");R.className="card confirmed";R.style.opacity=1;
   R.innerHTML=`<b>✅ 바로 송금 가능 ${ready.length}건 · 보낼 돈 ${W(sum)}${own?` · 받을 돈(레전드) ${W(own)}`:""}</b><div class="meta">토스로 아래 순서대로 보내고, 다 보냈으면 한 번에 완료를 눌러주세요.</div>`+
-   ready.map(s=>{const c=s.checkin||{};return `<div class="act" style="flex-wrap:wrap;margin-top:6px"><span class="meta" style="min-width:150px">${H(s.branch).replace("점","")} ${H(c.depositor||s.guest||"")} · <b>${s.calc.exempt?"받을 돈 "+W(s.calc.owed):W(s.calc.refund)}</b></span>${s.calc.exempt?"":`<button class="no" data-cp="${H((c.bank||"")+" "+(c.account||""))}">계좌</button><button class="no" data-cp="${s.calc.refund}">금액</button>`}</div>`}).join("")+
+   ready.map(s=>{const c=s.checkin||{};return `<div class="act" style="flex-wrap:wrap;margin-top:6px"><span class="meta" style="min-width:150px">${H(s.branch).replace("점","")} ${H(c.depositor||s.guest||"")} · <b>${s.calc.exempt?"받을 돈 "+W(s.calc.owed):W(s.calc.refund)}</b></span>${s.calc.exempt?"":`<button class="no" data-cp="${H((c.bank||"")+" "+(c.account||""))}">계좌</button><button class="no" data-cp="${s.calc.refund}">금액</button><a class="ok" href="${H(tossLink(s))}" style="padding:10px;border-radius:10px;text-decoration:none">토스로 보내기</a>`}</div>`}).join("")+
    `<div class="act" style="margin-top:10px"><a class="no" href="supertoss://" style="padding:10px;border-radius:10px;text-decoration:none">토스 열기</a><button class="ok" id="batchPaid">${ready.length}건 한 번에 송금 완료</button></div>`;
   R.querySelectorAll("[data-cp]").forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.cp.trim());b.textContent="복사됨"}catch(e){}});
   E.appendChild(R);
@@ -312,10 +314,9 @@ async function loadSettle(){const x=await spost({action:"admin_settle_list"});if
    bq.innerHTML=`<span class="meta">🍖 바베큐 ${k.bbq.people}명 · 손님 신고 결제 ${k.bbq.paid}명 ${k.bbq.verified!=null?"✅ 확인됨":"(미확인)"} → 스클 결제 인원:</span>`+[...Array(k.bbq.people+1).keys()].map(n=>`<button class="${k.bbq.verified===n?"ok":"no"}" data-n="${n}" style="min-width:40px">${n}</button>`).join("")+sc;
    bq.querySelectorAll("[data-n]").forEach(b=>b.onclick=async()=>{const r=await spost({action:"admin_bbq_verify",id:s.id,paid:+b.dataset.n});if(!r.ok)alert0(bq,r.error||"실패");loadSettle()});d.appendChild(bq)}
   if(k&&s.status!=="paid"){const acc=`${c.bank||""} ${c.account||""}`;
-   // (2026-12-29) 토스 송금 화면을 은행·계좌·금액이 채워진 채로 연다. 환급 0원이거나 계좌가 없으면 앱만 연다
-   const accNo=String(c.account||"").replace(/\D/g,""),tossUrl=k.refund>0&&c.bank&&accNo?`supertoss://send?amount=${k.refund}&bank=${encodeURIComponent(c.bank)}&accountNo=${accNo}`:"supertoss://";
+   const tossUrl=tossLink(s);
    const a=document.createElement("div");a.className="act";a.style.flexWrap="wrap";
-   a.innerHTML=`<button class="no">계좌 복사</button><button class="no">금액 복사</button><a class="no" href="${H(tossUrl)}" style="padding:10px;border-radius:10px;text-decoration:none">토스로 ${W(k.refund)} 보내기</a><input type="number" step="1000" placeholder="추가 차감(원)"><input type="text" placeholder="사유 (예: 실내화 오염)"><button class="no">차감 반영</button><button class="ok">송금 완료</button>`;
+   a.innerHTML=`<button class="no">계좌 복사</button><button class="no">금액 복사</button><a class="no" href="${H(tossUrl)}" style="padding:10px;border-radius:10px;text-decoration:none">${tossUrl.includes("send?")?"토스로 "+W(k.refund)+" 보내기":"토스 열기"}</a><input type="number" step="1000" placeholder="추가 차감(원)"><input type="text" placeholder="사유 (예: 실내화 오염)"><button class="no">차감 반영</button><button class="ok">송금 완료</button>`;
    const [ca,cm,,ex,rs,ad,pd]=a.children;
    ca.onclick=async()=>{try{await navigator.clipboard.writeText(acc.trim());ca.textContent="복사됨"}catch(e){}};
    cm.onclick=async()=>{try{await navigator.clipboard.writeText(String(k.refund));cm.textContent="복사됨"}catch(e){}};
