@@ -94,6 +94,21 @@ function Invoke-Command1($c) {
     'reboot' { & shutdown /r /t 15 /c 'Play N 관리: 15초 뒤 재부팅합니다'; return '15초 뒤 재부팅' }
     'reset_now' { & shutdown /r /t 15 /c 'Play N 관리: 15초 뒤 초기화(재부팅)합니다'; return '15초 뒤 초기화 재부팅' }
     'shutdown' { & shutdown /s /t 15 /c 'Play N 관리: 15초 뒤 꺼집니다'; return '15초 뒤 종료' }
+    'login_nopass' {
+      # 손님 계정 비밀번호를 없애고 켜면 바로 로그인되게 한다 (사장님이 정한 방식). 마이크로소프트 계정은 건드리지 않는다
+      $n = "$($a.user)"
+      if (-not $n) { $u = (Get-CimInstance Win32_ComputerSystem).UserName; if ($u) { $n = ($u -split '\\')[-1] } }
+      if (-not $n) { throw '로그인된 계정을 못 찾았어요 (계정 이름을 지정해 주세요)' }
+      $lu = Get-LocalUser -Name $n -ErrorAction Stop
+      if ("$($lu.PrincipalSource)" -ne 'Local') { throw "$n 계정은 마이크로소프트 계정($($lu.PrincipalSource))이라 비밀번호를 없앨 수 없어요. 자동 로그인 방식으로 해야 해요" }
+      Set-LocalUser -Name $n -Password (New-Object System.Security.SecureString) -ErrorAction Stop
+      & net.exe user $n /passwordreq:no | Out-Null
+      $wl = 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon'
+      Set-ItemProperty $wl -Name AutoAdminLogon -Value '1'; Set-ItemProperty $wl -Name DefaultUserName -Value $n
+      Set-ItemProperty $wl -Name DefaultDomainName -Value $env:COMPUTERNAME; Set-ItemProperty $wl -Name DefaultPassword -Value ''
+      $others = @(Get-LocalUser | Where-Object { $_.Enabled -and $_.Name -ne $n } | ForEach-Object { $_.Name })
+      return "$n 비밀번호 없앰 · 켜면 바로 로그인" + $(if ($others.Count) { " · 다른 계정: $($others -join ', ')" } else { '' })
+    }
     'wol'    { Send-PNMagicPacket "$($a.mac)"; return "$($a.target) 켜기 신호 보냄" }
     'display_restore' { $r = Invoke-PNUserTask 'display_restore' @{} 40; if (-not $r.ok) { throw $r.out }; return $r.out }
     'display_save'    { $r = Invoke-PNUserTask 'display_save' @{} 40; if (-not $r.ok) { throw $r.out }; return $r.out }
