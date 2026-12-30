@@ -10,8 +10,9 @@ button{margin-top:12px;min-height:48px;background:#E0185E;color:#fff;border:0;bo
 button:focus-visible,input:focus-visible{outline:3px solid #FFB547;outline-offset:2px}.m{margin:10px 0 0;min-height:1.6em}.ok{color:#2BE07A}.err{color:#ff9d9d}
 </style></head><body><main>
 <h1>토큰 붙여넣기</h1><p>복사한 토큰을 해당 칸에 넣고 저장을 누르세요. 서버에만 저장되고 화면에는 남지 않아요.</p>
+<section><label for="igs">인스타 앱 시크릿 코드 (한 번만)</label><input id="igs" type="password" autocomplete="off"><button data-c="igs">저장</button><p class="m" id="m-igs" role="status"></p></section>
 <section><label for="fb">페이스북 페이지 (플레이앤)</label><input id="fb" type="password" autocomplete="off"><button data-c="fb">저장</button><p class="m" id="m-fb" role="status"></p></section>
-<section><label for="ig">인스타 (생활공략집)</label><input id="ig" type="password" autocomplete="off"><button data-c="ig">저장</button><p class="m" id="m-ig" role="status"></p></section>
+<section><label for="ig">인스타 (모든 채널)</label><input id="ig" type="password" autocomplete="off"><button data-c="ig">저장</button><p class="m" id="m-ig" role="status"></p></section>
 <section><label for="th">스레드 (30분 인테리어)</label><input id="th" type="password" autocomplete="off"><button data-c="th">저장</button><p class="m" id="m-th" role="status"></p></section>
 </main><script>
 const t=new URLSearchParams(location.hash.slice(1)).get("t")||"";
