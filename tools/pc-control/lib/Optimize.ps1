@@ -181,7 +181,15 @@ function Format-PNOpt($items) {
 # ── 프레임 측정: 인텔 PresentMon(무료·공개)으로 실행 중인 게임의 프레임 시간을 잰다. 관리자 권한 필요
 function Measure-PNFrames([string]$BinDir, [string]$ProcName, [int]$Seconds = 60) {
   $exe = Get-ChildItem (Join-Path $BinDir 'tools') -Filter 'PresentMon*.exe' -ErrorAction SilentlyContinue | Select-Object -First 1
-  if (-not $exe) { throw "PresentMon이 없어요. github.com/GameTechDev/PresentMon/releases 에서 PresentMon-x64.exe 를 받아 $BinDir\tools 에 넣어 주세요" }
+  if (-not $exe) {
+    # 인텔 공식 깃허브 릴리스에서 정해 둔 버전만 받고, 파일 지문이 맞을 때만 쓴다
+    $td = Join-Path $BinDir 'tools'; New-Item -ItemType Directory -Path $td -Force | Out-Null
+    $dst = Join-Path $td 'PresentMon-2.6.1-x64.exe'
+    [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+    Invoke-WebRequest -Uri 'https://github.com/GameTechDev/PresentMon/releases/download/v2.6.1/PresentMon-2.6.1-x64.exe' -OutFile $dst -UseBasicParsing
+    if ((Get-FileHash $dst -Algorithm SHA256).Hash.ToLower() -ne '809c339627136cb618b1c702a330045614d90bed42a9a4c74f0d817d8142845a') { Remove-Item $dst -Force; throw '측정 도구 파일 지문이 달라 쓰지 않았어요' }
+    $exe = Get-Item $dst
+  }
   if (-not $ProcName) { throw '실행 중인 게임을 못 찾았어요 (게임을 켠 뒤 다시)' }
   $csv = Join-Path $env:TEMP ('pn-frames-' + [guid]::NewGuid().ToString('N') + '.csv')
   $pn = if ($ProcName -match '\.exe$') { $ProcName } else { "$ProcName.exe" }

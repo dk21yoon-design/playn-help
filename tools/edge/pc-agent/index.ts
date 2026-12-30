@@ -1,4 +1,4 @@
-// pc-agent v0.6 (2026-12-30): Play N Control — 매장 PC 원격관리 서버
+// pc-agent v0.7 (2026-12-30): Play N Control — 매장 PC 원격관리 서버
 // 에이전트(PC)  : {action:"beat"|"result"|"event", device, token, ...}  → 토큰 해시 확인
 // 관제실(hq/pc) : {action:"list"|"send"|"register"|"remove"|"auto"|"cancel", key, ...} → playand_config.admin_key 확인
 // 예약 연동     : playand_reservations(3개 지점)·stay_bookings(스테이)로 사용 중/빈 시간을 계산한다.
@@ -13,7 +13,7 @@ const J = (o: unknown, s = 200) => new Response(JSON.stringify(o), { status: s, 
 const STAY = "플레이앤 스테이";
 const BRANCHES = ["홍대루프탑점", "연남루프탑점", "연트럴파크점", STAY];
 const CMDS = new Set(["reboot", "shutdown", "wake", "msg", "kill", "display_restore", "display_save", "maint_on", "maint_off",
-  "games_update", "games_sync", "diag", "agent_update", "reset_now", "opt_audit", "opt_apply", "frames", "clean_scan", "remote_install", "remote_info", "login_nopass", "logs"]);
+  "games_update", "games_sync", "diag", "agent_update", "reset_now", "opt_audit", "opt_apply", "frames", "clean_scan", "remote_install", "remote_info", "login_nopass", "logs", "clean_apply", "apps_close"]);
 // 손님 화면을 끊는 명령: 손님이 있으면 자리가 빌 때까지 보류 (args.force 면 바로)
 const NEEDS_EMPTY = new Set(["reboot", "shutdown", "maint_on", "maint_off", "games_update", "games_sync", "reset_now"]);
 const ONLINE_MS = 150_000; // 최소 기준. PC가 알려 준 보고 간격(beat_sec)의 2.5배까지는 켜진 것으로 본다
@@ -188,6 +188,33 @@ async function autopilot(dev: any, st: any, room: Room, sibs: any[], pending: an
   }
 }
 
+// ── 이용 시간 기록 + 알림 (부품이 바뀜, 디스크 부족, 그래픽카드 과열). 알림은 관제실 이슈로 하루 한 번
+async function issue(key: string, severity: string, title: string, detail: string) {
+  const { data: ex } = await sb.from("hq_issues").select("id").eq("dedupe_key", key).maybeSingle();
+  if (ex) return;
+  await sb.from("hq_issues").insert({ dedupe_key: key, brand: "playn", channel: "pc", severity, status: "open", source: "pc-agent", title, detail });
+}
+async function watch(dev: any, st: any) {
+  const now = Date.now(); const day = new Date(now + 9 * H).toISOString().slice(0, 10);
+  // 이용 시간: 손님이 쓰는 동안 지난 보고 이후 흐른 시간을 더한다 (보고가 끊겼던 구간은 6분까지만 인정)
+  if (st.user_active && dev.last_seen) {
+    const min = Math.min(6, Math.max(0, (now - +new Date(dev.last_seen)) / 60_000));
+    const games: string[] = Array.isArray(st.games) && st.games.length ? st.games.slice(0, 3).map(String) : ["(게임 외)"];
+    if (min > 0.05) for (const g of games) await sb.rpc("pc_usage_add", { p_dev: dev.id, p_day: day, p_game: g, p_min: +(min / games.length).toFixed(2) });
+  }
+  const a = dev.status?.spec, c = st.spec;
+  if (a && c) {
+    const diff: string[] = [];
+    if (a.ram_gb && c.ram_gb && a.ram_gb !== c.ram_gb) diff.push(`램 ${a.ram_gb}GB → ${c.ram_gb}GB`);
+    if (a.ram_sticks && c.ram_sticks && a.ram_sticks !== c.ram_sticks) diff.push(`램 ${a.ram_sticks}개 → ${c.ram_sticks}개`);
+    if (a.gpu && c.gpu && a.gpu !== c.gpu) diff.push(`그래픽카드 ${a.gpu} → ${c.gpu}`);
+    if (a.cpu && c.cpu && a.cpu !== c.cpu) diff.push(`CPU ${a.cpu} → ${c.cpu}`);
+    if (diff.length) { await issue(`pc:hw:${dev.id}:${day}`, "crit", `${dev.name ?? dev.id} 부품이 바뀜`, diff.join(" / ")); await log(dev.id, "hw", `부품 변경 감지: ${diff.join(" / ")}`); }
+  }
+  if (st.disk_low) await issue(`pc:disk:${dev.id}:${day}`, "warn", `${dev.name ?? dev.id} 디스크 부족`, String(st.disks ?? ""));
+  if (Number(st.gpu_temp) >= 88) await issue(`pc:temp:${dev.id}:${day}`, "warn", `${dev.name ?? dev.id} 그래픽카드 ${st.gpu_temp}℃`, "먼지·팬 확인이 필요해 보여요");
+}
+
 async function agent(b: any) {
   const { data: dev } = await sb.from("pc_devices").select("*").eq("id", String(b.device ?? "")).maybeSingle();
   if (!dev || !dev.token_hash || dev.token_hash !== await sha256(String(b.token ?? ""))) return J({ ok: false, error: "auth" }, 401);
@@ -201,6 +228,7 @@ async function agent(b: any) {
       sb.from("pc_devices").select("id,name,mac,lan_ip,last_seen,status,auto_maint,auto_power,auto_notice").eq("branch", dev.branch),
       sb.from("pc_commands").select("id,cmd,args,status").eq("device_id", dev.id).in("status", ["queued", "sent"]).order("id").limit(20),
     ]);
+    try { await watch(dev, st); } catch (e) { await log(dev.id, "error", `점검 기록 오류: ${String((e as Error).message ?? e).slice(0, 200)}`); }
     try { await autopilot(dev, st, room, sibs ?? [], open ?? []); } catch (e) { await log(dev.id, "error", `자동 운영 오류: ${String((e as Error).message ?? e).slice(0, 200)}`); }
     // 대기 명령 꺼내기 (자동 운영이 방금 넣은 것 포함)
     const { data: q } = await sb.from("pc_commands").select("id,cmd,args").eq("device_id", dev.id).eq("status", "queued").order("id").limit(5);
@@ -295,6 +323,16 @@ async function admin(b: any) {
     if (error) return J({ ok: false, error: error.message }, 500);
     await log(id, "admin", `설치 승인 (${e.data.host ?? ""})`);
     return J({ ok: true, id });
+  }
+
+  if (b.action === "usage") {
+    const d0 = new Date(Date.now() + 9 * H - 13 * 864e5).toISOString().slice(0, 10);
+    const { data } = await sb.from("pc_usage").select("device_id,day,game,minutes").gte("day", d0).order("day", { ascending: false }).limit(3000);
+    return J({ ok: true, rows: data ?? [] });
+  }
+  if (b.action === "clean_get") {
+    const { data } = await sb.from("pc_events").select("at,data").eq("device_id", String(b.device ?? "")).eq("kind", "clean").order("id", { ascending: false }).limit(1);
+    return J({ ok: true, at: data?.[0]?.at ?? null, scan: data?.[0]?.data ?? null });
   }
 
   if (b.action === "remove") {

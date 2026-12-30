@@ -62,6 +62,11 @@ input,select{min-height:44px;border-radius:var(--r-sm);border:1px solid var(--li
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--panel2);border:1px solid var(--line2);border-radius:999px;padding:12px 20px;font-weight:700;z-index:50;max-width:92vw}
 .empty{color:var(--mute);background:var(--night);border:1px dashed var(--line2);border-radius:var(--r);padding:18px}
 .sw{display:flex;flex-direction:row;align-items:center;gap:8px;line-height:1.4;font-size:13px;color:var(--mute);cursor:pointer;min-height:36px}
+.grp{margin-top:10px}.grp>span{display:block;font-size:12px;color:var(--mute);margin-bottom:4px}
+.wl{margin:8px 0;padding:8px 12px;border-radius:var(--r-sm);background:rgba(255,181,71,.12);color:var(--warn);font-size:13px}
+.bar{display:block;height:10px;border-radius:5px;background:var(--lamp)}
+dialog{margin:auto;width:min(720px,94vw);max-height:86vh;overflow:auto;border:1px solid var(--line2);border-radius:var(--r);background:var(--night);color:inherit;padding:18px}
+dialog::backdrop{background:rgba(0,0,0,.6)}dialog h3{font-size:14px;margin:14px 0 6px}dialog small{color:var(--mute);word-break:break-all}dialog .sw{align-items:flex-start;margin:6px 0}
 .sw input{width:20px;height:20px;min-height:0;flex:none;padding:0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -75,16 +80,18 @@ input,select{min-height:44px;border-radius:var(--r-sm);border:1px solid var(--li
 
 <div class="wrap" id="app" hidden>
   <div class="head">
-    <div><span class="eye">PLAY N CONTROL v0.5.0</span><h1>매장 PC 관리</h1><p class="sub">재부팅하면 깨끗해지는 PC · 예약이 빈 시간에만 업데이트 · 밖에서 켜고 끄기</p></div>
+    <div><span class="eye">PLAY N CONTROL v0.6.0</span><h1>매장 PC 관리</h1><p class="sub">재부팅하면 깨끗해지는 PC · 예약이 빈 시간에만 업데이트 · 밖에서 켜고 끄기</p></div>
     <button class="btn" id="rf" type="button">새로고침</button>
   </div>
   <nav class="tabs" id="tabs" aria-label="지점"></nav>
   <div id="room"></div>
+  <div id="todo"></div>
   <div class="acts" id="bacts" style="margin-bottom:14px"></div>
   <div class="grid" id="grid"></div>
 
   <section class="sec" aria-labelledby="h-cmd"><h2 id="h-cmd">최근 명령</h2><p class="sub">손님이 쓰는 중이면 재부팅·정비 명령은 자리가 빌 때까지 대기해요. PC는 평소 5분마다 확인하고, 이 화면을 열어 두면 15초마다 확인해요(처음 열었을 땐 최대 5분).</p><div class="list" id="cmds"></div></section>
   <section class="sec" aria-labelledby="h-ev"><h2 id="h-ev">PC 기록</h2><div class="list" id="evs"></div></section>
+  <section class="sec" aria-labelledby="h-use"><h2 id="h-use">이용 통계 (최근 7일)</h2><p class="sub">손님이 PC를 쓴 시간과 많이 한 게임이에요. 설치한 날부터 쌓여요.</p><div class="list" id="use"></div></section>
   <section class="sec" aria-labelledby="h-enr"><h2 id="h-enr">새 PC 설치</h2>
     <p class="sub">새 PC에서 시작 버튼 우클릭 → 터미널(관리자)에 아래 한 줄을 넣으면 여기에 승인 대기로 떠요. 아이디와 지점을 정해 승인하면 그 PC에서 설치가 끝까지 진행돼요.</p>
     <div class="tok"><code>irm https://playn.kr/tools/pc-control/q.txt | iex</code></div>
@@ -101,6 +108,8 @@ input,select{min-height:44px;border-radius:var(--r-sm);border:1px solid var(--li
     <div id="tokbox"></div>
   </section>
 </div>
+<dialog id="cl" aria-labelledby="clh"><h2 id="clh">오래된 게임·자료 정리</h2><div id="clb"></div>
+  <div class="acts" style="margin-top:14px"><button class="btn sm" id="cla" type="button">전부 고르기</button><button class="btn sm bad" id="cld" type="button">고른 것 삭제</button><button class="btn sm" id="clx" type="button">닫기</button></div></dialog>
 
 <script>
 const API="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/pc-agent";
@@ -112,14 +121,15 @@ let KEY=st.get("pn_admin")||"",D=null,BR=st.get("pc_branch")||"홍대루프탑�
 const ago=t=>{if(!t)return"기록 없음";const s=(Date.now()-new Date(t))/1e3;if(s<60)return"방금";if(s<3600)return Math.floor(s/60)+"분 전";if(s<86400)return Math.floor(s/3600)+"시간 전";return Math.floor(s/86400)+"일 전"};
 const kst=t=>t?new Date(t).toLocaleString("ko-KR",{timeZone:"Asia/Seoul",month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}):"–";
 const MODE={childA:["초기화 모드","ok"],childB:["초기화 모드","ok"],base:["정비 모드(원본)","warn"],normal:["일반(초기화 없음)","info"],vhd:["VHDX","info"],unknown:["확인 불가","warn"]};
-const CMDN={reboot:"재부팅",reset_now:"초기화 재부팅",shutdown:"끄기",wake:"켜기",wol:"켜기 신호",msg:"메시지",kill:"프로그램 종료",display_restore:"모니터 복원",display_save:"모니터 배치 저장",maint_on:"정비 모드 켜기",maint_off:"정비 끝(초기화 복귀)",games_update:"게임 업데이트",games_sync:"게임 동기화",diag:"진단",agent_update:"에이전트 업데이트",opt_audit:"최적화 점검",opt_apply:"최적화 적용",frames:"프레임 측정",clean_scan:"정리 후보 찾기",remote_install:"원격 화면 설치",remote_info:"원격 화면 확인",login_nopass:"로그인 비밀번호 없애기",logs:"기록 보기"};
+const CMDN={reboot:"재부팅",reset_now:"초기화 재부팅",shutdown:"끄기",wake:"켜기",wol:"켜기 신호",msg:"메시지",kill:"프로그램 종료",display_restore:"모니터 복원",display_save:"모니터 배치 저장",maint_on:"정비 모드 켜기",maint_off:"정비 끝(초기화 복귀)",games_update:"게임 업데이트",games_sync:"게임 동기화",diag:"진단",agent_update:"에이전트 업데이트",opt_audit:"최적화 점검",opt_apply:"최적화 적용",frames:"프레임 측정",clean_scan:"정리 후보 찾기",remote_install:"원격 화면 설치",remote_info:"원격 화면 확인",login_nopass:"로그인 비밀번호 없애기",logs:"기록 보기",clean_apply:"고른 것 삭제",apps_close:"게임·런처 닫기"};
 function toast(m){const t=document.createElement("div");t.className="toast";t.role="status";t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),3200)}
 async function call(b){const r=await fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({...b,key:KEY})});const j=await r.json().catch(()=>({ok:false,error:"응답 오류"}));if(r.status===401){st.set("pn_admin","");KEY="";gate();throw new Error(j.error)}return j}
 function gate(){$("#app").hidden=true;$("#gate").hidden=false}
 $("#gf").onsubmit=e=>{e.preventDefault();KEY=$("#gk").value.trim();st.set("pn_admin",KEY);load()};
 
 async function load(){if(!KEY)return gate();
-  try{const j=await call({action:"list"});if(!j.ok)throw new Error(j.error);D=j;$("#gate").hidden=true;$("#app").hidden=false;draw()}catch(e){toast(e.message||"불러오기 실패")}}
+  try{const j=await call({action:"list"});if(!j.ok)throw new Error(j.error);D=j;$("#gate").hidden=true;$("#app").hidden=false;draw();
+    if(!load.t||Date.now()-load.t>12e4){load.t=Date.now();call({action:"usage"}).then(u=>{if(u.ok){U=u.rows;drawUse()}}).catch(()=>{})}}catch(e){toast(e.message||"불러오기 실패")}}
 
 function roomHTML(r){if(!r)return"";
   const a=r.busy?`<span class="pill crit"><span class="dot"></span>손님 이용 중 · ${kst(r.busy_until)} 정리 끝</span>`:`<span class="pill ok"><span class="dot"></span>비어 있음</span>`;
@@ -130,7 +140,7 @@ function roomHTML(r){if(!r)return"";
 function card(d){const [mn,mc]=MODE[d.mode]||[d.mode||"–","info"],s=d.status||{};
   const on=d.online,active=s.user_active;
   const head=`<div class="ct"><div><b>${H(d.name||d.id)}</b> <small>${H(d.id)}${s.role==="master"?" · 마스터":""}</small></div><span class="pill ${on?"ok":"crit"}"><span class="dot"></span>${on?"켜짐":"꺼짐"}</span></div>`;
-  const kv=[["상태",on?(active?`<span style="color:var(--warn)">손님 사용 중</span>${s.games&&s.games.length?" · "+H(s.games.join(", ")):""}`:`대기${s.idle_sec!=null?` (입력 없음 ${Math.round(s.idle_sec/60)}분)`:""}`):`마지막 연결 ${ago(d.last_seen)}`],
+  const kv=[["상태",on?(active?`<span style="color:var(--warn)">손님 사용 중</span>${s.games&&s.games.length?" · "+H(s.games.map(g=>GN[g]||g).join(", ")):""}`:`대기${s.idle_sec!=null?` (입력 없음 ${Math.round(s.idle_sec/60)}분)`:""}`):`마지막 연결 ${ago(d.last_seen)}`],
     ["모드",`<span class="pill ${mc}" style="padding:2px 8px">${mn}</span>`],
     ["모니터",s.monitors!=null?`${s.monitors_expected&&s.monitors<s.monitors_expected?`<span style="color:var(--crit)">${s.monitors}/${s.monitors_expected}대 (케이블 확인)</span>`:s.monitors+"대"} · ${s.hz_bad?`<span style="color:var(--warn)">${H(s.monitors_txt||"")}</span>`:H(s.monitors_txt||"")}`:"–"],
     ["사양",s.spec?`${H(s.spec.cpu||"")}<br>${H(s.spec.gpu||"")} · 램 ${s.spec.ram_gb||"–"}GB(${s.spec.ram_sticks||"–"}개, ${s.spec.ram_mhz||"–"}MHz)`:"–"],
@@ -141,10 +151,17 @@ function card(d){const [mn,mc]=MODE[d.mode]||[d.mode||"–","info"],s=d.status||
     ["네트워크",s.net?`${s.net==="Public"?"공용":s.net==="Private"?"개인":H(s.net)}${s.public_lan?` · <span style="color:var(--warn)">인터넷 직접 연결</span>`:""}`:"–"],
     ["작업",s.task?`<span style="color:var(--info)">${H(s.task)} 진행 중</span>`:"없음"],["버전",`${H(d.agent_ver||"–")} · ${H(s.os||"")}`]];
   const b=(cmd,label,cls="")=>`<button class="btn sm ${cls}" data-c="${cmd}" data-d="${H(d.id)}" type="button">${label}</button>`;
-  const main=on?b("display_restore","모니터 복원")+b("reset_now","초기화 재부팅")+b("shutdown","끄기","bad"):b("wake","켜기","go");
-  const more=(on?b("msg","메시지")+b("kill","프로그램 종료")+b("display_save","모니터 배치 저장")+(s.role==="master"?b("games_update","게임 업데이트"):b("games_sync","게임 동기화"))+b("maint_on","정비 모드 켜기")+b("maint_off","정비 끝")+b("opt_audit","최적화 점검")+b("opt_apply","최적화 적용")+b("frames","프레임 측정(60초)")+b("diag","진단")+b("logs","기록 보기")+b("clean_scan","정리 후보 찾기")+b("remote_install","원격 화면 설치")+b("login_nopass","로그인 비밀번호 없애기","bad")+b("reboot","재부팅"):"")+
-    `<button class="btn sm bad" data-rm="${H(d.id)}" type="button">등록 삭제</button>`;
-  return `<article class="card${on?"":" off"}">${head}<dl class="kv">${kv.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
+  const main=on?b("display_restore","모니터 복원")+b("msg","메시지")+b("apps_close","게임·런처 닫기")+b("reboot","재부팅")+b("shutdown","끄기","bad"):b("wake","켜기","go");
+  const grp=(t,h)=>`<div class="grp"><span>${t}</span><div class="acts">${h}</div></div>`;
+  const more=(on?grp("화면",b("display_save","모니터 배치 저장")+b("kill","프로그램 하나 종료"))+
+    grp("게임",(s.role==="master"?b("games_update","게임 업데이트"):b("games_sync","게임 동기화"))+b("frames","프레임 측정(60초)"))+
+    grp("점검",b("opt_audit","최적화 점검")+b("opt_apply","최적화 적용")+b("diag","진단")+b("logs","기록 보기"))+
+    grp("정리",b("clean_scan","오래된 게임·자료 찾기")+`<button class="btn sm" data-clean="${H(d.id)}" type="button">찾은 목록 보고 지우기</button>`)+
+    grp("설정",b("remote_install","원격 화면 설치")+b("login_nopass","로그인 비밀번호 없애기","bad")+b("reset_now","초기화 재부팅")+b("maint_on","정비 모드 켜기")+b("maint_off","정비 끝")):"")+
+    grp("등록",`<button class="btn sm bad" data-rm="${H(d.id)}" type="button">등록 삭제</button>`);
+  const warn=[];if(on){if(s.disk_low)warn.push("디스크 부족");if(s.gpu_temp>=85)warn.push(`그래픽카드 ${s.gpu_temp}℃`);if(s.monitors_expected&&s.monitors<s.monitors_expected)warn.push("모니터 연결");if(s.opt&&s.opt.score<70)warn.push("최적화 점수 낮음");if(s.remote&&s.remote.installed&&s.remote.service!=="Running")warn.push("원격 화면 멈춤")}
+  d._warn=warn;
+  return `<article class="card${on?"":" off"}">${head}${warn.length?`<p class="wl" role="status">확인: ${warn.map(H).join(" · ")}</p>`:""}<dl class="kv">${kv.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
    <div class="acts">${main}</div>
    <label class="sw"><input type="checkbox" data-auto="${H(d.id)}" data-kind="power" ${d.auto_power?"checked":""}> 전원 자동 (퇴실 뒤 초기화${s.role==="master"?"":"·끄기"}, 입실 1시간 전 켜기·점검)</label>
    <label class="sw"><input type="checkbox" data-auto="${H(d.id)}" data-kind="maint" ${d.auto_maint?"checked":""}> 빈 시간 자동 정비 (${s.role==="master"?"게임 업데이트":"마스터에서 동기화"})</label>
@@ -156,23 +173,43 @@ function draw(){const brs=D.branches||[];if(!brs.includes(BR))BR=brs[0];
   const allOn=D.devices.filter(d=>d.online).length,inUse=D.devices.filter(d=>d.online&&d.status&&d.status.user_active).length;
   $("#room").innerHTML=`<p class="sub" style="margin-bottom:8px">전체 ${D.devices.length}대 · 켜짐 ${allOn}대 · 손님 사용 ${inUse}대</p>`+roomHTML(D.rooms[BR]);
   const devs=D.devices.filter(d=>d.branch===BR);
-  $("#bacts").innerHTML=devs.length?`<button class="btn sm go" data-bc="wake" type="button">지점 전체 켜기</button><button class="btn sm" data-bc="display_restore" type="button">전체 모니터 복원</button><button class="btn sm" data-bc="games_sync" type="button">전체 게임 동기화</button><button class="btn sm" data-bc="opt_audit" type="button">전체 최적화 점검</button><button class="btn sm bad" data-bc="shutdown" type="button">지점 전체 끄기</button>`:"";
+  const off=devs.filter(d=>!d.online).length,r0=D.rooms[BR],soon=r0&&r0.next_guest&&(new Date(r0.next_guest)-Date.now())<36e5;
+  $("#todo").innerHTML=(soon&&off?`<p class="wl" role="alert">1시간 안에 손님이 오는데 꺼진 PC가 ${off}대 있어요.</p>`:"");
+  $("#bacts").innerHTML=devs.length?`<button class="btn sm go" data-bc="wake" type="button">지점 전체 켜기</button><button class="btn sm" data-bc="display_restore" type="button">전체 모니터 복원</button><button class="btn sm" data-bc="games_sync" type="button">전체 게임 동기화</button><button class="btn sm" data-bc="msg" type="button">전체 메시지</button><button class="btn sm" data-bc="apps_close" type="button">전체 게임·런처 닫기</button><button class="btn sm" data-bc="opt_audit" type="button">전체 최적화 점검</button><button class="btn sm bad" data-bc="shutdown" type="button">지점 전체 끄기</button>`:"";
   $("#grid").innerHTML=devs.length?devs.map(card).join(""):`<p class="empty">이 지점에 등록된 PC가 없어요. 아래 "새 PC 등록"으로 시작하세요.</p>`;
   const nm=id=>(D.devices.find(d=>d.id===id)||{}).name||id||"관제실";
   $("#cmds").innerHTML=D.commands.slice(0,30).map(c=>`<div class="row"><span>${kst(c.created_at)}</span><b>${H(nm(c.device_id))}</b><div>${H(CMDN[c.cmd]||c.cmd)}${c.created_by==="auto"?" · 자동":""}${c.result?`<pre>${H(c.result)}</pre>`:""}</div><span class="st-${c.status}">${({queued:"대기",sent:"실행 중",done:"완료",failed:"실패",cancelled:"취소"})[c.status]||c.status}${c.status==="queued"?` <button class="btn sm" data-cancel="${c.id}" type="button">취소</button>`:""}</span></div>`).join("")||`<p class="empty">아직 명령이 없어요.</p>`;
   $("#evs").innerHTML=D.events.slice(0,30).map(e=>`<div class="row"><span>${kst(e.at)}</span><b>${H(nm(e.device_id))}</b><div>${H(e.msg)}</div><span class="sub">${H(e.kind)}</span></div>`).join("")||`<p class="empty">기록 없음</p>`;
   const en=D.enrolls||[];const act=document.activeElement&&document.activeElement.closest&&document.activeElement.closest("#enr");
   if(!act)$("#enr").innerHTML=en.length?en.map(e=>`<div class="row"><span>${kst(e.at)}</span><b>${H(e.host||"이름 없음")}</b><div>${H(e.os||"")} · ${H(e.mac||"")}<br><span style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px"><input aria-label="PC 아이디" placeholder="yeonnam-3" pattern="[a-z0-9-]{3,30}" data-eid="${e.id}"><input aria-label="이름" placeholder="연남 3번" data-ename="${e.id}"><select aria-label="지점" data-ebr="${e.id}">${brs.map(b=>`<option${b===BR?" selected":""}>${H(b)}</option>`).join("")}</select></span></div><span><button class="btn sm go" data-ap="${e.id}" type="button">승인</button></span></div>`).join(""):`<p class="empty">승인을 기다리는 PC가 없어요.</p>`;
+  drawUse();
   $("#regb").innerHTML=brs.map(b=>`<option${b===BR?" selected":""}>${H(b)}</option>`).join("");
   if(EMBED)parent.postMessage({pnFrameH:document.documentElement.scrollHeight},location.origin);
 }
 
+let U=[];const GN={"TslGame":"배틀그라운드","VALORANT-Win64-Shipping":"발로란트","cs2":"카운터 스트라이크 2","FCOnline":"FC 온라인","FC26":"FC 26","suddenattack":"서든어택","Lostark":"로스트아크","r5apex":"에이펙스 레전드","FortniteClient-Win64-Shipping":"포트나이트","GTA5":"GTA 5","eldenring":"엘든 링","TFT":"전략적 팀 전투","MapleStory":"메이플스토리","Overwatch":"오버워치","League of Legends":"리그 오브 레전드"};
+function drawUse(){const ids=new Set(D.devices.filter(d=>d.branch===BR).map(d=>d.id));const d0=new Date(Date.now()+9*36e5-6*864e5).toISOString().slice(0,10);
+  const rows=U.filter(r=>ids.has(r.device_id)&&r.day>=d0);const nm=id=>(D.devices.find(d=>d.id===id)||{}).name||id;
+  if(!rows.length){$("#use").innerHTML=`<p class="empty">아직 쌓인 이용 기록이 없어요.</p>`;return}
+  const by=(k)=>{const m={};rows.forEach(r=>{const key=k(r);m[key]=(m[key]||0)+ +r.minutes});return Object.entries(m).sort((a,b)=>b[1]-a[1])};
+  const hr=m=>m>=60?(m/60).toFixed(1)+"시간":Math.round(m)+"분";const top=by(r=>r.device_id)[0][1]||1,gt=by(r=>r.game)[0][1]||1;
+  const bar=(l,m,mx)=>`<div class="row"><b>${H(l)}</b><div><span class="bar" style="width:${Math.max(3,Math.round(m/mx*100))}%"></span></div><span>${hr(m)}</span></div>`;
+  $("#use").innerHTML=`<p class="sub" style="margin:4px 0">PC별</p>`+by(r=>r.device_id).map(([k,m])=>bar(nm(k),m,top)).join("")+`<p class="sub" style="margin:10px 0 4px">게임별</p>`+by(r=>r.game).slice(0,8).map(([k,m])=>bar(GN[k]||k,m,gt)).join("")}
+async function openClean(id){const dl=$("#cl");dl.dataset.d=id;$("#clb").innerHTML=`<p class="empty">불러오는 중…</p>`;dl.showModal();
+  try{const j=await call({action:"clean_get",device:id});const c=j.scan;if(!c){$("#clb").innerHTML=`<p class="empty">아직 찾은 목록이 없어요. 먼저 "오래된 게임·자료 찾기"를 눌러 주세요.</p>`;return}
+    const old=Date.now()-new Date(j.at)>864e5;const g=(c.games||[]),f=(c.files||[]).filter(x=>x.folder!=="Documents");
+    const ck=(p,dis)=>`<input type="checkbox" value="${H(p)}" ${dis?"disabled":""} aria-label="고르기">`;
+    $("#clb").innerHTML=`<p class="sub">${kst(j.at)}에 찾은 목록 · ${c.days}일 넘게 안 쓴 것만 고를 수 있어요${old?` · <span style="color:var(--crit)">하루가 지나 다시 찾아야 지울 수 있어요</span>`:""}</p>
+      <h3>게임</h3>${g.length?g.map(x=>`<label class="sw">${ck(x.path,!x.old)}<span><b>${H(x.name)}</b> · ${x.gb}GB · 마지막 실행 ${x.last?H(x.last):"기록 없음"}${x.old?"":" · 최근에 켬"}<br><small>${H(x.path)}</small></span></label>`).join(""):`<p class="empty">없음</p>`}
+      <h3>자료 (다운로드·바탕화면·동영상·사진)</h3>${f.length?f.map(x=>`<label class="sw">${ck(x.path)}<span>${H(x.folder)} · <b>${H(x.name)}</b> · ${x.mb}MB · ${H(x.date)}</span></label>`).join(""):`<p class="empty">없음</p>`}`}
+  catch(e){$("#clb").innerHTML=`<p class="empty">${H(e.message)}</p>`}}
 const DANGER={shutdown:1,reboot:1,reset_now:1,maint_on:1,maint_off:1};
 async function send(target,cmd){let args={};
   if(cmd==="msg"){const t=prompt("손님 화면에 띄울 메시지");if(!t)return;args.text=t}
   if(cmd==="frames"){const t=prompt("측정할 게임 프로세스 이름 (비워 두면 실행 중인 게임 자동)","");if(t===null)return;if(t)args.name=t}
   if(cmd==="opt_apply"&&!confirm("전원 고성능·GPU 예약·마우스 가속 끔·고정키 끔·최고 주사율을 적용합니다. GPU 예약은 재부팅 뒤 적용돼요."))return;
   if(cmd==="kill"){const t=prompt("종료할 프로그램 이름 (예: LeagueClient)");if(!t)return;args.name=t}
+  if(cmd==="apps_close"&&!confirm("켜져 있는 게임·런처·브라우저를 닫습니다. 손님이 쓰는 중이면 하던 게임이 꺼져요. 계속할까요?"))return;
   if(cmd==="login_nopass"&&!confirm("지금 로그인된 윈도우 계정의 비밀번호를 없앱니다. 켜면 바로 바탕화면으로 들어가요.\n이 PC 앞에 앉은 사람은 누구나 로그인됩니다. 계속할까요?"))return;
   if(cmd==="remote_install"&&!confirm("원격 화면 프로그램(RustDesk)을 설치합니다. 접속 비밀번호는 설치 뒤 그 PC에서 직접 정해야 해요."))return;
   if(cmd==="maint_on"&&!confirm("정비 모드로 재부팅합니다. 정비 중 바꾼 것은 원본에 그대로 남아요. 끝나면 꼭 '정비 끝'을 눌러 주세요."))return;
@@ -192,6 +229,12 @@ document.addEventListener("click",async e=>{const t=e.target.closest("button,[da
   else if(t.dataset.ap){const k=t.dataset.ap,id=(document.querySelector(`[data-eid="${k}"]`).value||"").trim(),name=document.querySelector(`[data-ename="${k}"]`).value.trim(),branch=document.querySelector(`[data-ebr="${k}"]`).value;
     if(!id){toast("PC 아이디를 적어 주세요 (예: yeonnam-3)");return}
     try{const j=await call({action:"approve",enroll:+k,id,name,branch});if(!j.ok)throw new Error(j.error);toast(`${j.id} 승인했어요. 그 PC에서 설치가 이어집니다`);document.activeElement.blur();load()}catch(err){toast(err.message)}}
+  else if(t.dataset.clean){openClean(t.dataset.clean)}
+  else if(t.id==="clx"){$("#cl").close()}
+  else if(t.id==="cla"){document.querySelectorAll("#clb input:not(:disabled)").forEach(c=>c.checked=true)}
+  else if(t.id==="cld"){const ps=[...document.querySelectorAll("#clb input:checked")].map(c=>c.value);if(!ps.length){toast("지울 것을 골라 주세요");return}
+    if(!confirm(`고른 ${ps.length}개를 그 PC에서 완전히 지웁니다. 휴지통으로 가지 않아 되돌릴 수 없어요.\n계속할까요?`))return;
+    try{const j=await call({action:"send",cmd:"clean_apply",args:{paths:ps},device:$("#cl").dataset.d});if(!j.ok)throw new Error(j.error);toast("삭제 명령을 보냈어요. 결과는 최근 명령에 나와요");$("#cl").close();setTimeout(load,1500)}catch(e){toast(e.message)}}
   else if(t.id==="rf")load()});
 document.addEventListener("change",async e=>{const t=e.target;if(t.dataset.auto){await call({action:"auto",id:t.dataset.auto,kind:t.dataset.kind,on:t.checked});toast(({power:"전원 자동 ",notice:"퇴실 안내 "}[t.dataset.kind]||"빈 시간 자동 정비 ")+(t.checked?"켬":"끔"))}});
 $("#reg").onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);

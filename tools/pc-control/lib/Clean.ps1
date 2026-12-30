@@ -112,3 +112,42 @@ function Format-PNCleanScan($r) {
   foreach ($f in @($r.files | Select-Object -First 25)) { $o += "  $($f.mb)MB · $($f.user)\$($f.folder)\$($f.name) · $($f.date)" }
   $o -join "`n"
 }
+
+# 고른 것만 지운다. 마지막으로 뽑은 목록(clean-scan.json)에 있는 경로만 받고, 지우기 직전에 한 번 더 확인한다
+# 게임: 목록에서 "오래됨"으로 나온 것만. 자료: 문서 폴더는 게임 설정이 섞여 있어 지우지 않는다
+function Remove-PNCleanItems([string[]]$Paths, [string]$ScanFile) {
+  if (-not (Test-Path $ScanFile)) { throw '먼저 정리 후보 찾기를 돌려 주세요' }
+  $scan = Get-Content $ScanFile -Raw -Encoding UTF8 | ConvertFrom-Json
+  if (((Get-Date) - [datetime]$scan.at).TotalHours -gt 24) { throw '목록이 하루 넘게 지났어요. 정리 후보 찾기를 다시 돌려 주세요' }
+  $cut = (Get-Date).AddDays(-[int]$scan.days)
+  $g = @{}; foreach ($x in @($scan.games)) { $g["$($x.path)".TrimEnd('\').ToLower()] = $x }
+  $f = @{}; foreach ($x in @($scan.files)) { $f["$($x.path)".TrimEnd('\').ToLower()] = $x }
+  $log = @(); $freed = [long]0; $done = 0
+  foreach ($p in $Paths) {
+    $k = "$p".TrimEnd('\').ToLower()
+    try {
+      if ($k.Length -lt 8 -or $k -match '^[a-z]:\\(windows|program files( \(x86\))?|users|programdata)?$') { $log += "건너뜀(보호 경로): $p"; continue }
+      if (-not (Test-Path -LiteralPath $p)) { $log += "이미 없음: $p"; continue }
+      if ($g.ContainsKey($k)) {
+        $x = $g[$k]; if (-not $x.old) { $log += "건너뜀(최근에 켠 게임): $($x.name)"; continue }
+        $b = Get-PNDirSize $p
+        Remove-Item -LiteralPath $p -Recurse -Force -ErrorAction Stop
+        # 스팀 게임은 설치 기록(appmanifest)도 같이 지워야 스팀이 깨진 설치로 보지 않는다
+        if ($p -match '\\steamapps\\common\\([^\\]+)$') {
+          $dir = $Matches[1]; $sa = Split-Path (Split-Path $p -Parent) -Parent
+          Get-ChildItem $sa -Filter 'appmanifest_*.acf' -ErrorAction SilentlyContinue | Where-Object { (Get-Content $_.FullName -Raw) -match ('"installdir"\s+"' + [regex]::Escape($dir) + '"') } | Remove-Item -Force -ErrorAction SilentlyContinue
+        }
+        $freed += $b; $done++; $log += "지움(게임): $($x.name) $([math]::Round($b / 1GB, 1))GB"
+      } elseif ($f.ContainsKey($k)) {
+        $x = $f[$k]; if ($x.folder -eq 'Documents') { $log += "건너뜀(문서 폴더): $($x.name)"; continue }
+        $it = Get-Item -LiteralPath $p -Force
+        $newest = if ($it.CreationTime -gt $it.LastWriteTime) { $it.CreationTime } else { $it.LastWriteTime }
+        if ($newest -ge $cut) { $log += "건너뜀(그새 바뀜): $($x.name)"; continue }
+        $b = if ($it.PSIsContainer) { Get-PNDirSize $p } else { $it.Length }
+        Remove-Item -LiteralPath $p -Recurse -Force -ErrorAction Stop
+        $freed += $b; $done++; $log += "지움: $($x.folder)\$($x.name) $([math]::Round($b / 1MB))MB"
+      } else { $log += "건너뜀(목록에 없음): $p" }
+    } catch { $log += "실패: $p · $_" }
+  }
+  "지운 것 $done개 · 비운 공간 $([math]::Round($freed / 1GB, 1))GB`n" + ($log -join "`n")
+}

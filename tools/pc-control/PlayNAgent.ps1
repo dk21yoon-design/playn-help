@@ -96,6 +96,14 @@ function Invoke-Command1($c) {
       if (-not $r.ok) { throw "안내 창을 못 띄웠어요: $($r.out)" }
       return '안내 창 띄움'
     }
+    'apps_close' {
+      # 손님이 켜 둔 게임과 런처를 닫는다 (퇴실 뒤 정리용). 윈도우·드라이버·우리 프로그램은 건드리지 않는다
+      $names = @($KNOWN_GAMES) + @('steam', 'steamwebhelper', 'EpicGamesLauncher', 'RiotClientServices', 'RiotClientUx', 'RiotClientUxRender', 'LeagueClient', 'LeagueClientUx', 'LeagueClientUxRender', 'Battle.net', 'NGM64', 'NexonPlug', 'KakaoGamesLauncher', 'STOVE', 'Discord', 'chrome', 'msedge', 'whale')
+      if ($a.keep) { $names = @($names | Where-Object { @($a.keep) -notcontains $_ }) }
+      $closed = @()
+      foreach ($n in ($names | Select-Object -Unique)) { $p = Get-Process -Name $n -ErrorAction SilentlyContinue; if ($p) { $p | Stop-Process -Force -ErrorAction SilentlyContinue; $closed += "$n($(@($p).Count))" } }
+      return $(if ($closed.Count) { "닫음: $($closed -join ', ')" } else { '닫을 게임·런처가 없어요' })
+    }
     'logs'   {
       $n = 40; if ($a.lines) { $n = [math]::Min(200, [int]$a.lines) }
       $o = @()
@@ -153,7 +161,7 @@ $mac = if ($nic) { $nic.MacAddress } else { $null }
 $ip = if ($nic) { (Get-NetIPAddress -InterfaceIndex $nic.ifIndex -AddressFamily IPv4 -ErrorAction SilentlyContinue | Select-Object -First 1).IPAddress } else { $null }
 
 # 오래 걸리는 일(게임 업데이트·동기화·진단)은 따로 돌려서 상태 보고가 끊기지 않게 한다
-$LONG = @('games_update', 'games_sync', 'diag', 'opt_audit', 'opt_apply', 'frames', 'clean_scan', 'remote_install', 'remote_info')
+$LONG = @('games_update', 'games_sync', 'diag', 'opt_audit', 'opt_apply', 'frames', 'clean_scan', 'remote_install', 'remote_info', 'clean_apply')
 $script:Jobs = @()
 $here = $PSScriptRoot
 
@@ -193,6 +201,7 @@ function Start-Long($cmd, $cargs) {
         '진단 결과를 기록에 올림'
       }
       'opt_audit' { Audit }
+      'clean_apply' { Remove-PNCleanItems @($a.paths | ForEach-Object { "$_" }) (Join-Path $PN_STATE 'clean-scan.json') }
       'remote_install' { Install-PNRemote }
       'remote_info' { $i = Get-PNRemoteInfo; $i | ConvertTo-Json | Set-Content (Join-Path $PN_STATE 'remote.json') -Encoding UTF8; "RustDesk 설치 $($i.installed) · 접속 번호 $($i.id) · 버전 $($i.ver) · 서비스 $($i.service)" }
       'clean_scan' {
