@@ -1,4 +1,4 @@
-// pc-agent v0.7 (2026-12-30): Play N Control — 매장 PC 원격관리 서버
+// pc-agent v0.8 (2026-12-30): Play N Control — 매장 PC 원격관리 서버
 // 에이전트(PC)  : {action:"beat"|"result"|"event", device, token, ...}  → 토큰 해시 확인
 // 관제실(hq/pc) : {action:"list"|"send"|"register"|"remove"|"auto"|"cancel", key, ...} → playand_config.admin_key 확인
 // 예약 연동     : playand_reservations(3개 지점)·stay_bookings(스테이)로 사용 중/빈 시간을 계산한다.
@@ -13,7 +13,7 @@ const J = (o: unknown, s = 200) => new Response(JSON.stringify(o), { status: s, 
 const STAY = "플레이앤 스테이";
 const BRANCHES = ["홍대루프탑점", "연남루프탑점", "연트럴파크점", STAY];
 const CMDS = new Set(["reboot", "shutdown", "wake", "msg", "kill", "display_restore", "display_save", "maint_on", "maint_off",
-  "games_update", "games_sync", "diag", "agent_update", "reset_now", "opt_audit", "opt_apply", "frames", "clean_scan", "remote_install", "remote_info", "login_nopass", "logs", "clean_apply", "apps_close"]);
+  "games_update", "games_sync", "diag", "agent_update", "reset_now", "opt_audit", "opt_apply", "frames", "clean_scan", "remote_install", "remote_info", "login_nopass", "logs", "clean_apply", "apps_close", "screenshot", "volume", "file_push"]);
 // 손님 화면을 끊는 명령: 손님이 있으면 자리가 빌 때까지 보류 (args.force 면 바로)
 const NEEDS_EMPTY = new Set(["reboot", "shutdown", "maint_on", "maint_off", "games_update", "games_sync", "reset_now"]);
 const ONLINE_MS = 150_000; // 최소 기준. PC가 알려 준 보고 간격(beat_sec)의 2.5배까지는 켜진 것으로 본다
@@ -249,6 +249,12 @@ async function agent(b: any) {
       .eq("id", Number(b.id)).eq("device_id", dev.id);
     return J({ ok: true });
   }
+  if (b.action === "shot") {
+    const jpg = String(b.jpg ?? "");
+    if (!/^[A-Za-z0-9+/=]+$/.test(jpg) || jpg.length > 900_000) return J({ ok: false, error: "bad image" }, 400);
+    await sb.from("pc_shots").upsert({ device_id: dev.id, at: new Date().toISOString(), w: Number(b.w) || null, h: Number(b.h) || null, jpg });
+    return J({ ok: true });
+  }
   if (b.action === "event") {
     await log(dev.id, String(b.kind ?? "info").slice(0, 30), String(b.msg ?? ""), b.data);
     return J({ ok: true });
@@ -325,6 +331,11 @@ async function admin(b: any) {
     return J({ ok: true, id });
   }
 
+  if (b.action === "shot_get") {
+    const ids = Array.isArray(b.devices) ? b.devices.map(String).slice(0, 20) : [String(b.device ?? "")];
+    const { data } = await sb.from("pc_shots").select("device_id,at,w,h,jpg").in("device_id", ids);
+    return J({ ok: true, shots: data ?? [] });
+  }
   if (b.action === "usage") {
     const d0 = new Date(Date.now() + 9 * H - 13 * 864e5).toISOString().slice(0, 10);
     const { data } = await sb.from("pc_usage").select("device_id,day,game,minutes").gte("day", d0).order("day", { ascending: false }).limit(3000);
@@ -354,6 +365,12 @@ async function admin(b: any) {
     const targets = (all ?? []).filter((d) => b.device ? d.id === b.device : d.branch === b.branch);
     if (!targets.length) return J({ ok: false, error: "대상 PC가 없어요" }, 400);
     const args = typeof b.args === "object" && b.args ? b.args : {};
+    if (cmd === "file_push") {
+      let u: URL; try { u = new URL(String(args.url ?? "")); } catch { return J({ ok: false, error: "주소가 올바르지 않아요" }, 400); }
+      if (u.protocol !== "https:" || !["playn.kr", "bjrgtoyjrggxmdexnwib.supabase.co"].includes(u.hostname)) return J({ ok: false, error: "playn.kr 또는 우리 서버 저장소 주소만 보낼 수 있어요" }, 400);
+      if (!/\.(png|jpe?g|webp|pdf|txt)$/i.test(u.pathname)) return J({ ok: false, error: "그림(png·jpg·webp)·pdf·txt 만 보낼 수 있어요" }, 400);
+    }
+    if (cmd === "screenshot") await log(b.device ? String(b.device) : null, "admin", `화면 보기 요청${b.device ? "" : ` (${b.branch} 전체)`}`);
     if (b.force === true) args.force = true;
     const now = Date.now(); const rows: any[] = []; const notes: string[] = [];
     for (const t of targets) {
@@ -384,7 +401,7 @@ Deno.serve(async (req) => {
   let b: any = {}; try { b = await req.json(); } catch { return J({ ok: false, error: "bad json" }, 400); }
   try {
     if (b.action === "enroll") return await enroll(b);
-    if (["beat", "result", "event"].includes(b.action)) return await agent(b);
+    if (["beat", "result", "event", "shot"].includes(b.action)) return await agent(b);
     return await admin(b);
   } catch (e) { return J({ ok: false, error: String((e as Error).message ?? e) }, 500); }
 });

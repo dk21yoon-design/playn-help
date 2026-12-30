@@ -104,6 +104,38 @@ function Invoke-Command1($c) {
       foreach ($n in ($names | Select-Object -Unique)) { $p = Get-Process -Name $n -ErrorAction SilentlyContinue; if ($p) { $p | Stop-Process -Force -ErrorAction SilentlyContinue; $closed += "$n($(@($p).Count))" } }
       return $(if ($closed.Count) { "닫음: $($closed -join ', ')" } else { '닫을 게임·런처가 없어요' })
     }
+    'screenshot' {
+      $r = Invoke-PNUserTask 'screenshot' @{} 25
+      if (-not $r.ok) { throw "화면을 못 찍었어요: $($r.out)" }
+      $sp = Join-Path $PN_STATE 'shot.jpg'; $wh = "$($r.out)" -split ','
+      $b64 = [Convert]::ToBase64String([IO.File]::ReadAllBytes($sp)); Remove-Item $sp -Force -ErrorAction SilentlyContinue
+      $u = Invoke-PNApi @{ action = 'shot'; jpg = $b64; w = [int]$wh[0]; h = [int]$wh[1] } $cfg
+      if (-not $u.ok) { throw "화면을 못 올렸어요: $($u.error)" }
+      return "화면 한 장 올림 ($($wh[0])x$($wh[1]), $([int]($b64.Length / 1366))KB)"
+    }
+    'volume' {
+      $q = @{}; if ($null -ne $a.level) { $q.level = [int]$a.level }; if ($null -ne $a.mute) { $q.mute = [bool]$a.mute }
+      $r = Invoke-PNUserTask 'volume' $q 20; if (-not $r.ok) { throw $r.out }; return $r.out
+    }
+    'file_push' {
+      # 우리 사이트·서버 저장소의 그림·문서만 받아 공용 바탕화면에 놓거나 바탕화면 그림으로 쓴다 (실행 파일은 안 받는다)
+      $uri = [Uri]"$($a.url)"
+      if ($uri.Scheme -ne 'https' -or @('playn.kr', 'bjrgtoyjrggxmdexnwib.supabase.co') -notcontains $uri.Host) { throw '허용된 주소가 아니에요' }
+      $ext = [IO.Path]::GetExtension($uri.AbsolutePath).ToLower()
+      if (@('.png', '.jpg', '.jpeg', '.webp', '.pdf', '.txt') -notcontains $ext) { throw '그림·pdf·txt 만 받을 수 있어요' }
+      $name = "$($a.name)"; if (-not $name) { $name = [IO.Path]::GetFileName($uri.AbsolutePath) }
+      $name = ($name -replace '[\\/:*?"<>|]', '_'); if ([IO.Path]::GetExtension($name).ToLower() -ne $ext) { $name += $ext }
+      [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+      if ("$($a.to)" -eq 'wallpaper') {
+        if (@('.png', '.jpg', '.jpeg') -notcontains $ext) { throw '바탕화면 그림은 png·jpg 만 돼요' }
+        $dir = Join-Path $PN_ROOT 'files'; New-Item -ItemType Directory -Path $dir -Force | Out-Null
+        $dst = Join-Path $dir "wallpaper$ext"; Invoke-WebRequest -Uri $uri -OutFile $dst -UseBasicParsing
+        $r = Invoke-PNUserTask 'wallpaper' @{ path = $dst } 20; if (-not $r.ok) { throw $r.out }; return "바탕화면 그림 바꿈 ($name)"
+      }
+      $dst = Join-Path ([Environment]::GetFolderPath('CommonDesktopDirectory')) $name
+      Invoke-WebRequest -Uri $uri -OutFile $dst -UseBasicParsing
+      return "바탕화면에 놓음: $name ($([int]((Get-Item $dst).Length / 1KB))KB)"
+    }
     'logs'   {
       $n = 40; if ($a.lines) { $n = [math]::Min(200, [int]$a.lines) }
       $o = @()
