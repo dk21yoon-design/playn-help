@@ -89,7 +89,22 @@ function Get-Status {
 function Invoke-Command1($c) {
   $a = $c.args
   switch ($c.cmd) {
-    'msg'    { & msg.exe * /TIME:120 "$($a.text)"; return '메시지 띄움' }
+    'msg'    {
+      if (-not "$($a.text)".Trim()) { throw '보낼 글이 비어 있어요' }
+      $sec = 40; if ($a.sec) { $sec = [int]$a.sec }
+      $r = Invoke-PNUserTask 'notice' @{ text = "$($a.text)"; sec = $sec } 20
+      if (-not $r.ok) { throw "안내 창을 못 띄웠어요: $($r.out)" }
+      return '안내 창 띄움'
+    }
+    'logs'   {
+      $n = 40; if ($a.lines) { $n = [math]::Min(200, [int]$a.lines) }
+      $o = @()
+      foreach ($k in 'agent', 'user') {
+        $f = Get-ChildItem $PN_LOG -Filter "$k-*.log" -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+        if ($f) { $o += "== $($f.Name)"; $o += @(Get-Content $f.FullName -Encoding UTF8 -Tail $n) }
+      }
+      return (($o -join "`n") -replace '[\x00-\x08\x0B\x0C\x0E-\x1F]', ' ')
+    }
     'kill'   { $n = "$($a.name)" -replace '\.exe$', ''; $p = Get-Process -Name $n -ErrorAction SilentlyContinue; if (-not $p) { return "$n 실행 중 아님" }; $p | Stop-Process -Force; return "$n 종료" }
     'reboot' { & shutdown /r /t 15 /c 'Play N 관리: 15초 뒤 재부팅합니다'; return '15초 뒤 재부팅' }
     'reset_now' { & shutdown /r /t 15 /c 'Play N 관리: 15초 뒤 초기화(재부팅)합니다'; return '15초 뒤 초기화 재부팅' }

@@ -38,6 +38,7 @@ function Get-PNCleanScan([int]$Days = 30) {
     $run = Get-PNLastRun $path $pf
     if ($run -and (-not $last -or $run -gt $last)) { $last = $run }
     if (-not $bytes) { $bytes = Get-PNDirSize $path }
+    $name = ("$name" -replace '[\x00-\x1F]', ' ').Trim(); if ($name.Length -gt 60) { $name = $name.Substring(0, 60) }
     $script:__games += [pscustomobject]@{ name = $name; path = $path; gb = [math]::Round($bytes / 1GB, 1); last = $(if ($last) { $last.ToString('yyyy-MM-dd') } else { $null }); src = $src
       old = [bool]((-not $last) -or $last -lt $cut); known = [bool]$last }
   }

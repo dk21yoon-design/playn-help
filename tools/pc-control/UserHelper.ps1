@@ -23,7 +23,7 @@ $cfg = Get-PNPublicConfig
 
 # 로그인 직후: 모니터 배치 복원 (손님이 바꿔 놓은 듀얼모니터·주사율 되돌리기)
 Start-Sleep -Seconds 8
-try { $r = Restore-PlayNDisplay $dispProfile; Write-PNLog "로그인 복원: $($r -replace "`n",' | ')" 'user' } catch { Write-PNLog "로그인 복원 실패: $_" 'user' }
+if ($cfg.display_on_logon -ne $false) { try { $r = Restore-PlayNDisplay $dispProfile; Write-PNLog "로그인 복원: $($r -replace "`n",' | ')" 'user' } catch { Write-PNLog "로그인 복원 실패: $_" 'user' } }
 
 # 로그인할 때마다 게임용 사용자 설정을 다시 맞춘다 (손님이 바꾼 마우스 가속·주사율·고정키 되돌리기)
 if ($cfg.opt_on_logon -ne $false) { try { $o = Set-PNOptUser; Write-PNLog "로그인 최적화: $($o -join ' | ')" 'user' } catch { Write-PNLog "로그인 최적화 실패: $_" 'user' } }
@@ -40,6 +40,14 @@ while ($true) {
           'display_save'    { $res.out = Save-PlayNDisplay $dispProfile }
           'opt_audit_user'  { $res.out = (@(Get-PNOptUser) | ConvertTo-Json -Compress -Depth 3) }
           'opt_apply_user'  { $res.out = ((Set-PNOptUser) -join "`n") }
+          'notice' {
+            # 안내 창은 따로 띄운다 (창이 떠 있는 동안 도우미가 멈추지 않게)
+            $tf = Join-Path $env:TEMP ('pn-notice-' + [guid]::NewGuid().ToString('N') + '.txt')
+            Set-Content -LiteralPath $tf -Value "$($q.args.text)" -Encoding UTF8
+            $sec = 40; if ($q.args.sec) { $sec = [int]$q.args.sec }
+            Start-Process "$env:WINDIR\System32\WindowsPowerShell\v1.0\powershell.exe" -WindowStyle Hidden -ArgumentList "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$(Join-Path $PSScriptRoot 'Notice.ps1')`" -TextFile `"$tf`" -Sec $sec"
+            $res.out = '안내 창 띄움'
+          }
           'monitors'        { $res.out = (Get-PlayNMonitors | ConvertTo-Json -Compress) }
           'launchers_update' { $mx = 90; if ($q.args -and $q.args.max_min) { $mx = [int]$q.args.max_min }; $res = Update-PNLaunchers $cfg $mx }
           default { $res = @{ ok = $false; out = "모르는 일: $($q.action)" } }

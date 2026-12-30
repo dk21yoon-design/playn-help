@@ -1,4 +1,4 @@
-// pc-agent v0.5 (2026-12-29): Play N Control — 매장 PC 원격관리 서버
+// pc-agent v0.6 (2026-12-30): Play N Control — 매장 PC 원격관리 서버
 // 에이전트(PC)  : {action:"beat"|"result"|"event", device, token, ...}  → 토큰 해시 확인
 // 관제실(hq/pc) : {action:"list"|"send"|"register"|"remove"|"auto"|"cancel", key, ...} → playand_config.admin_key 확인
 // 예약 연동     : playand_reservations(3개 지점)·stay_bookings(스테이)로 사용 중/빈 시간을 계산한다.
@@ -13,7 +13,7 @@ const J = (o: unknown, s = 200) => new Response(JSON.stringify(o), { status: s, 
 const STAY = "플레이앤 스테이";
 const BRANCHES = ["홍대루프탑점", "연남루프탑점", "연트럴파크점", STAY];
 const CMDS = new Set(["reboot", "shutdown", "wake", "msg", "kill", "display_restore", "display_save", "maint_on", "maint_off",
-  "games_update", "games_sync", "diag", "agent_update", "reset_now", "opt_audit", "opt_apply", "frames", "clean_scan", "remote_install", "remote_info", "login_nopass"]);
+  "games_update", "games_sync", "diag", "agent_update", "reset_now", "opt_audit", "opt_apply", "frames", "clean_scan", "remote_install", "remote_info", "login_nopass", "logs"]);
 // 손님 화면을 끊는 명령: 손님이 있으면 자리가 빌 때까지 보류 (args.force 면 바로)
 const NEEDS_EMPTY = new Set(["reboot", "shutdown", "maint_on", "maint_off", "games_update", "games_sync", "reset_now"]);
 const ONLINE_MS = 150_000; // 최소 기준. PC가 알려 준 보고 간격(beat_sec)의 2.5배까지는 켜진 것으로 본다
@@ -79,8 +79,10 @@ async function roomStates(): Promise<Record<string, Room>> {
   return out;
 }
 
+const clean = (x: string) => x.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, " ");
+const cleanJson = (d: unknown) => { if (d == null) return null; try { return JSON.parse(clean(JSON.stringify(d)).replace(/\\u0000/g, " ")); } catch { return null; } };
 async function log(device_id: string | null, kind: string, msg: string, data?: unknown) {
-  await sb.from("pc_events").insert({ device_id, kind, msg: msg.slice(0, 500), data: data ?? null });
+  await sb.from("pc_events").insert({ device_id, kind, msg: clean(msg).slice(0, 500), data: cleanJson(data) });
 }
 async function queue(device_id: string, cmd: string, args: Record<string, unknown>, why: string) {
   await sb.from("pc_commands").insert({ device_id, cmd, args: { ...args, auto: true }, created_by: "auto" });
@@ -121,6 +123,20 @@ async function autopilot(dev: any, st: any, room: Room, sibs: any[], pending: an
         if ((await recent(t.id, "games_sync", now - last + 1000)).length) continue;
         if ((await recent(dev.id, "wol", 20 * 60_000, `sync:${t.id}`)).length) continue;
         await queue(dev.id, "wol", { mac: t.mac, target: t.id, tag: `sync:${t.id}` }, `${t.id} 동기화하려고 켜기`);
+      }
+    }
+  }
+
+  // 1-2) 퇴실 안내: 이용 종료 30분 전·10분 전에 손님 화면에 한 번씩 (스테이 제외)
+  if (dev.auto_notice && room.busy && room.busy_until && dev.branch !== STAY) {
+    const end = +new Date(room.busy_until) - H / 2; // busy_until 은 퇴실 30분 뒤(정리 여유)까지라 실제 종료는 30분 앞
+    const left = (end - now) / 60_000;
+    const step = left <= 30 && left > 20 ? 30 : left <= 10 && left > 3 ? 10 : 0;
+    if (step) {
+      const tag = `end${step}:${room.busy_until}`;
+      if (!(await recent(dev.id, "msg", 2 * H, tag)).length) {
+        await sb.from("pc_commands").insert({ device_id: dev.id, cmd: "msg", created_by: "auto",
+          args: { auto: true, tag, sec: 40, text: step === 30 ? "이용 시간이 30분 남았습니다." : "이용 시간이 10분 남았습니다. 퇴실 준비 부탁드립니다." } });
       }
     }
   }
@@ -182,7 +198,7 @@ async function agent(b: any) {
     const [, { data: sibs }, { data: open }] = await Promise.all([
       sb.from("pc_devices").update({ last_seen: new Date().toISOString(), status: st, mode: String(b.mode ?? st.mode ?? ""),
         agent_ver: String(b.ver ?? ""), mac: b.mac ?? dev.mac, lan_ip: b.lan_ip ?? dev.lan_ip }).eq("id", dev.id),
-      sb.from("pc_devices").select("id,name,mac,lan_ip,last_seen,status,auto_maint,auto_power").eq("branch", dev.branch),
+      sb.from("pc_devices").select("id,name,mac,lan_ip,last_seen,status,auto_maint,auto_power,auto_notice").eq("branch", dev.branch),
       sb.from("pc_commands").select("id,cmd,args,status").eq("device_id", dev.id).in("status", ["queued", "sent"]).order("id").limit(20),
     ]);
     try { await autopilot(dev, st, room, sibs ?? [], open ?? []); } catch (e) { await log(dev.id, "error", `자동 운영 오류: ${String((e as Error).message ?? e).slice(0, 200)}`); }
@@ -199,7 +215,7 @@ async function agent(b: any) {
     return J({ ok: true, commands: give, room, master, fast: await hqOpen(), now: new Date().toISOString() });
   }
   if (b.action === "result") {
-    await sb.from("pc_commands").update({ status: b.ok ? "done" : "failed", result: String(b.out ?? "").slice(0, 4000), done_at: new Date().toISOString() })
+    await sb.from("pc_commands").update({ status: b.ok ? "done" : "failed", result: clean(String(b.out ?? "")).slice(0, 4000), done_at: new Date().toISOString() })
       .eq("id", Number(b.id)).eq("device_id", dev.id);
     return J({ ok: true });
   }
@@ -240,13 +256,17 @@ async function admin(b: any) {
       await sb.from("pc_commands").delete().lt("created_at", new Date(Date.now() - 60 * 864e5).toISOString());
     }
     const [{ data: devs }, { data: cmds }, { data: evs }, rooms] = await Promise.all([
-      sb.from("pc_devices").select("id,branch,name,mac,lan_ip,mode,status,agent_ver,last_seen,auto_maint,auto_power").order("branch").order("id"),
+      sb.from("pc_devices").select("id,branch,name,mac,lan_ip,mode,status,agent_ver,last_seen,auto_maint,auto_power,auto_notice").order("branch").order("id"),
       sb.from("pc_commands").select("id,device_id,cmd,args,status,result,created_by,created_at,done_at").neq("cmd", "wol").order("id", { ascending: false }).limit(60),
       sb.from("pc_events").select("id,device_id,kind,msg,at").order("id", { ascending: false }).limit(60),
       roomStates(),
     ]);
+    const { data: en } = await sb.from("pc_events").select("id,at,data").eq("kind", "enroll").gte("at", new Date(Date.now() - 864e5).toISOString()).order("id", { ascending: false }).limit(30);
+    const { data: hs } = await sb.from("pc_devices").select("token_hash");
+    const used = new Set((hs ?? []).map((x) => x.token_hash));
+    const enrolls = (en ?? []).filter((e) => e.data?.hash && !used.has(e.data.hash)).map((e) => ({ id: e.id, at: e.at, host: e.data.host, mac: e.data.mac, os: e.data.os }));
     const now = Date.now();
-    return J({ ok: true, branches: BRANCHES, rooms, devices: (devs ?? []).map((d) => ({ ...d, online: isOn(d, now) })), commands: cmds ?? [], events: evs ?? [] });
+    return J({ ok: true, enrolls, branches: BRANCHES, rooms, devices: (devs ?? []).map((d) => ({ ...d, online: isOn(d, now) })), commands: cmds ?? [], events: evs ?? [] });
   }
 
   if (b.action === "register") {
@@ -260,15 +280,30 @@ async function admin(b: any) {
     return J({ ok: true, id, token }); // 토큰은 이때 한 번만 보여준다
   }
 
+  // 한 줄 설치 승인: 대기 중인 PC 에 아이디·지점을 붙여 등록한다 (토큰은 그 PC 만 안다)
+  if (b.action === "approve") {
+    const id = String(b.id ?? "").trim().toLowerCase();
+    if (!/^[a-z0-9-]{3,30}$/.test(id)) return J({ ok: false, error: "PC 아이디는 영문 소문자·숫자·- 3~30자 (예: yeonnam-3)" }, 400);
+    if (!BRANCHES.includes(b.branch)) return J({ ok: false, error: "지점을 골라 주세요" }, 400);
+    const { data: e } = await sb.from("pc_events").select("data").eq("id", Number(b.enroll)).eq("kind", "enroll").maybeSingle();
+    if (!e?.data?.hash) return J({ ok: false, error: "대기 중인 설치를 못 찾았어요" }, 400);
+    const { data: dup } = await sb.from("pc_devices").select("id").eq("id", id).maybeSingle();
+    if (dup) return J({ ok: false, error: "이미 쓰는 아이디예요" }, 400);
+    const { error } = await sb.from("pc_devices").insert({ id, branch: b.branch, name: String(b.name || id).slice(0, 40), token_hash: e.data.hash, mac: e.data.mac || null });
+    if (error) return J({ ok: false, error: error.message }, 500);
+    await log(id, "admin", `설치 승인 (${e.data.host ?? ""})`);
+    return J({ ok: true, id });
+  }
+
   if (b.action === "remove") {
     await sb.from("pc_devices").delete().eq("id", String(b.id ?? ""));
     return J({ ok: true });
   }
 
   if (b.action === "auto") {
-    const col = b.kind === "power" ? "auto_power" : "auto_maint";
+    const col = b.kind === "power" ? "auto_power" : b.kind === "notice" ? "auto_notice" : "auto_maint";
     await sb.from("pc_devices").update({ [col]: !!b.on }).eq("id", String(b.id ?? ""));
-    await log(String(b.id), "admin", `${col === "auto_power" ? "전원 자동 운영" : "자동 정비"} ${b.on ? "켬" : "끔"}`);
+    await log(String(b.id), "admin", `${col === "auto_power" ? "전원 자동 운영" : col === "auto_notice" ? "퇴실 안내" : "자동 정비"} ${b.on ? "켬" : "끔"}`);
     return J({ ok: true });
   }
 

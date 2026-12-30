@@ -61,8 +61,8 @@ input,select{min-height:44px;border-radius:var(--r-sm);border:1px solid var(--li
 .gate{max-width:420px;margin:12vh auto;display:flex;flex-direction:column;gap:12px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--panel2);border:1px solid var(--line2);border-radius:999px;padding:12px 20px;font-weight:700;z-index:50;max-width:92vw}
 .empty{color:var(--mute);background:var(--night);border:1px dashed var(--line2);border-radius:var(--r);padding:18px}
-.sw{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);cursor:pointer;min-height:36px}
-.sw input{width:20px;height:20px;min-height:0}
+.sw{display:flex;flex-direction:row;align-items:center;gap:8px;line-height:1.4;font-size:13px;color:var(--mute);cursor:pointer;min-height:36px}
+.sw input{width:20px;height:20px;min-height:0;flex:none;padding:0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -75,7 +75,7 @@ input,select{min-height:44px;border-radius:var(--r-sm);border:1px solid var(--li
 
 <div class="wrap" id="app" hidden>
   <div class="head">
-    <div><span class="eye">PLAY N CONTROL v0.4.2</span><h1>매장 PC 관리</h1><p class="sub">재부팅하면 깨끗해지는 PC · 예약이 빈 시간에만 업데이트 · 밖에서 켜고 끄기</p></div>
+    <div><span class="eye">PLAY N CONTROL v0.5.0</span><h1>매장 PC 관리</h1><p class="sub">재부팅하면 깨끗해지는 PC · 예약이 빈 시간에만 업데이트 · 밖에서 켜고 끄기</p></div>
     <button class="btn" id="rf" type="button">새로고침</button>
   </div>
   <nav class="tabs" id="tabs" aria-label="지점"></nav>
@@ -85,7 +85,12 @@ input,select{min-height:44px;border-radius:var(--r-sm);border:1px solid var(--li
 
   <section class="sec" aria-labelledby="h-cmd"><h2 id="h-cmd">최근 명령</h2><p class="sub">손님이 쓰는 중이면 재부팅·정비 명령은 자리가 빌 때까지 대기해요. PC는 평소 5분마다 확인하고, 이 화면을 열어 두면 15초마다 확인해요(처음 열었을 땐 최대 5분).</p><div class="list" id="cmds"></div></section>
   <section class="sec" aria-labelledby="h-ev"><h2 id="h-ev">PC 기록</h2><div class="list" id="evs"></div></section>
-  <section class="sec" aria-labelledby="h-reg"><h2 id="h-reg">새 PC 등록</h2>
+  <section class="sec" aria-labelledby="h-enr"><h2 id="h-enr">새 PC 설치</h2>
+    <p class="sub">새 PC에서 시작 버튼 우클릭 → 터미널(관리자)에 아래 한 줄을 넣으면 여기에 승인 대기로 떠요. 아이디와 지점을 정해 승인하면 그 PC에서 설치가 끝까지 진행돼요.</p>
+    <div class="tok"><code>irm https://playn.kr/tools/pc-control/q.txt | iex</code></div>
+    <div class="list" id="enr" style="margin-top:10px"></div>
+  </section>
+  <section class="sec" aria-labelledby="h-reg"><h2 id="h-reg">토큰으로 직접 등록 (예전 방식)</h2>
     <p class="sub">등록하면 토큰이 한 번만 나와요. 그 PC의 Install.ps1 에 붙여넣으면 연결 끝.</p>
     <form class="reg" id="reg">
       <label>PC 아이디<input name="pid" placeholder="hongdae-1" required pattern="[a-z0-9-]{3,30}"></label>
@@ -107,7 +112,7 @@ let KEY=st.get("pn_admin")||"",D=null,BR=st.get("pc_branch")||"홍대루프탑�
 const ago=t=>{if(!t)return"기록 없음";const s=(Date.now()-new Date(t))/1e3;if(s<60)return"방금";if(s<3600)return Math.floor(s/60)+"분 전";if(s<86400)return Math.floor(s/3600)+"시간 전";return Math.floor(s/86400)+"일 전"};
 const kst=t=>t?new Date(t).toLocaleString("ko-KR",{timeZone:"Asia/Seoul",month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}):"–";
 const MODE={childA:["초기화 모드","ok"],childB:["초기화 모드","ok"],base:["정비 모드(원본)","warn"],normal:["일반(초기화 없음)","info"],vhd:["VHDX","info"],unknown:["확인 불가","warn"]};
-const CMDN={reboot:"재부팅",reset_now:"초기화 재부팅",shutdown:"끄기",wake:"켜기",wol:"켜기 신호",msg:"메시지",kill:"프로그램 종료",display_restore:"모니터 복원",display_save:"모니터 배치 저장",maint_on:"정비 모드 켜기",maint_off:"정비 끝(초기화 복귀)",games_update:"게임 업데이트",games_sync:"게임 동기화",diag:"진단",agent_update:"에이전트 업데이트",opt_audit:"최적화 점검",opt_apply:"최적화 적용",frames:"프레임 측정"};
+const CMDN={reboot:"재부팅",reset_now:"초기화 재부팅",shutdown:"끄기",wake:"켜기",wol:"켜기 신호",msg:"메시지",kill:"프로그램 종료",display_restore:"모니터 복원",display_save:"모니터 배치 저장",maint_on:"정비 모드 켜기",maint_off:"정비 끝(초기화 복귀)",games_update:"게임 업데이트",games_sync:"게임 동기화",diag:"진단",agent_update:"에이전트 업데이트",opt_audit:"최적화 점검",opt_apply:"최적화 적용",frames:"프레임 측정",clean_scan:"정리 후보 찾기",remote_install:"원격 화면 설치",remote_info:"원격 화면 확인",login_nopass:"로그인 비밀번호 없애기",logs:"기록 보기"};
 function toast(m){const t=document.createElement("div");t.className="toast";t.role="status";t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),3200)}
 async function call(b){const r=await fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({...b,key:KEY})});const j=await r.json().catch(()=>({ok:false,error:"응답 오류"}));if(r.status===401){st.set("pn_admin","");KEY="";gate();throw new Error(j.error)}return j}
 function gate(){$("#app").hidden=true;$("#gate").hidden=false}
@@ -132,15 +137,18 @@ function card(d){const [mn,mc]=MODE[d.mode]||[d.mode||"–","info"],s=d.status||
     ["최적화",s.opt?`<span style="color:var(--${s.opt.score>=90?"ok":s.opt.score>=70?"warn":"crit"})">${s.opt.score}점</span>${s.opt.bad&&s.opt.bad.length?` · 고칠 것: ${H([].concat(s.opt.bad).join(", "))}`:" · 전부 통과"}`:"점검 전"],
     ["GPU",s.gpu?`${H(s.gpu)} · ${s.gpu_temp??"–"}℃ · ${s.gpu_util??"–"}%`:"–"],
     ["CPU·RAM",s.cpu_pct!=null?`${s.cpu_pct}% · ${s.ram_pct}%`:"–"],["디스크",s.disk_low?`<span style="color:var(--crit)">${H(s.disks||"")} (부족)</span>`:H(s.disks||"–")],["뱅가드",H(s.vanguard||"–")],
+    ["원격 화면",s.remote&&s.remote.installed?`RustDesk <b>${H(String(s.remote.id||"번호 확인 중").replace(/(\d{3})(?=\d)/g,"$1 "))}</b> · ${s.remote.service==="Running"?"실행 중":H(s.remote.service||"멈춤")}`:"미설치"],
+    ["네트워크",s.net?`${s.net==="Public"?"공용":s.net==="Private"?"개인":H(s.net)}${s.public_lan?` · <span style="color:var(--warn)">인터넷 직접 연결</span>`:""}`:"–"],
     ["작업",s.task?`<span style="color:var(--info)">${H(s.task)} 진행 중</span>`:"없음"],["버전",`${H(d.agent_ver||"–")} · ${H(s.os||"")}`]];
   const b=(cmd,label,cls="")=>`<button class="btn sm ${cls}" data-c="${cmd}" data-d="${H(d.id)}" type="button">${label}</button>`;
   const main=on?b("display_restore","모니터 복원")+b("reset_now","초기화 재부팅")+b("shutdown","끄기","bad"):b("wake","켜기","go");
-  const more=(on?b("msg","메시지")+b("kill","프로그램 종료")+b("display_save","모니터 배치 저장")+(s.role==="master"?b("games_update","게임 업데이트"):b("games_sync","게임 동기화"))+b("maint_on","정비 모드 켜기")+b("maint_off","정비 끝")+b("opt_audit","최적화 점검")+b("opt_apply","최적화 적용")+b("frames","프레임 측정(60초)")+b("diag","진단")+b("reboot","재부팅"):"")+
+  const more=(on?b("msg","메시지")+b("kill","프로그램 종료")+b("display_save","모니터 배치 저장")+(s.role==="master"?b("games_update","게임 업데이트"):b("games_sync","게임 동기화"))+b("maint_on","정비 모드 켜기")+b("maint_off","정비 끝")+b("opt_audit","최적화 점검")+b("opt_apply","최적화 적용")+b("frames","프레임 측정(60초)")+b("diag","진단")+b("logs","기록 보기")+b("clean_scan","정리 후보 찾기")+b("remote_install","원격 화면 설치")+b("login_nopass","로그인 비밀번호 없애기","bad")+b("reboot","재부팅"):"")+
     `<button class="btn sm bad" data-rm="${H(d.id)}" type="button">등록 삭제</button>`;
   return `<article class="card${on?"":" off"}">${head}<dl class="kv">${kv.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
    <div class="acts">${main}</div>
    <label class="sw"><input type="checkbox" data-auto="${H(d.id)}" data-kind="power" ${d.auto_power?"checked":""}> 전원 자동 (퇴실 뒤 초기화${s.role==="master"?"":"·끄기"}, 입실 1시간 전 켜기·점검)</label>
    <label class="sw"><input type="checkbox" data-auto="${H(d.id)}" data-kind="maint" ${d.auto_maint?"checked":""}> 빈 시간 자동 정비 (${s.role==="master"?"게임 업데이트":"마스터에서 동기화"})</label>
+   <label class="sw"><input type="checkbox" data-auto="${H(d.id)}" data-kind="notice" ${d.auto_notice?"checked":""}> 퇴실 안내 (종료 30분·10분 전 화면에 "이용 시간이 N분 남았습니다")</label>
    <details class="more"><summary>더 보기</summary><div class="acts" style="margin-top:6px">${more}</div></details></article>`}
 
 function draw(){const brs=D.branches||[];if(!brs.includes(BR))BR=brs[0];
@@ -153,6 +161,8 @@ function draw(){const brs=D.branches||[];if(!brs.includes(BR))BR=brs[0];
   const nm=id=>(D.devices.find(d=>d.id===id)||{}).name||id||"관제실";
   $("#cmds").innerHTML=D.commands.slice(0,30).map(c=>`<div class="row"><span>${kst(c.created_at)}</span><b>${H(nm(c.device_id))}</b><div>${H(CMDN[c.cmd]||c.cmd)}${c.created_by==="auto"?" · 자동":""}${c.result?`<pre>${H(c.result)}</pre>`:""}</div><span class="st-${c.status}">${({queued:"대기",sent:"실행 중",done:"완료",failed:"실패",cancelled:"취소"})[c.status]||c.status}${c.status==="queued"?` <button class="btn sm" data-cancel="${c.id}" type="button">취소</button>`:""}</span></div>`).join("")||`<p class="empty">아직 명령이 없어요.</p>`;
   $("#evs").innerHTML=D.events.slice(0,30).map(e=>`<div class="row"><span>${kst(e.at)}</span><b>${H(nm(e.device_id))}</b><div>${H(e.msg)}</div><span class="sub">${H(e.kind)}</span></div>`).join("")||`<p class="empty">기록 없음</p>`;
+  const en=D.enrolls||[];const act=document.activeElement&&document.activeElement.closest&&document.activeElement.closest("#enr");
+  if(!act)$("#enr").innerHTML=en.length?en.map(e=>`<div class="row"><span>${kst(e.at)}</span><b>${H(e.host||"이름 없음")}</b><div>${H(e.os||"")} · ${H(e.mac||"")}<br><span style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px"><input aria-label="PC 아이디" placeholder="yeonnam-3" pattern="[a-z0-9-]{3,30}" data-eid="${e.id}"><input aria-label="이름" placeholder="연남 3번" data-ename="${e.id}"><select aria-label="지점" data-ebr="${e.id}">${brs.map(b=>`<option${b===BR?" selected":""}>${H(b)}</option>`).join("")}</select></span></div><span><button class="btn sm go" data-ap="${e.id}" type="button">승인</button></span></div>`).join(""):`<p class="empty">승인을 기다리는 PC가 없어요.</p>`;
   $("#regb").innerHTML=brs.map(b=>`<option${b===BR?" selected":""}>${H(b)}</option>`).join("");
   if(EMBED)parent.postMessage({pnFrameH:document.documentElement.scrollHeight},location.origin);
 }
@@ -163,6 +173,8 @@ async function send(target,cmd){let args={};
   if(cmd==="frames"){const t=prompt("측정할 게임 프로세스 이름 (비워 두면 실행 중인 게임 자동)","");if(t===null)return;if(t)args.name=t}
   if(cmd==="opt_apply"&&!confirm("전원 고성능·GPU 예약·마우스 가속 끔·고정키 끔·최고 주사율을 적용합니다. GPU 예약은 재부팅 뒤 적용돼요."))return;
   if(cmd==="kill"){const t=prompt("종료할 프로그램 이름 (예: LeagueClient)");if(!t)return;args.name=t}
+  if(cmd==="login_nopass"&&!confirm("지금 로그인된 윈도우 계정의 비밀번호를 없앱니다. 켜면 바로 바탕화면으로 들어가요.\n이 PC 앞에 앉은 사람은 누구나 로그인됩니다. 계속할까요?"))return;
+  if(cmd==="remote_install"&&!confirm("원격 화면 프로그램(RustDesk)을 설치합니다. 접속 비밀번호는 설치 뒤 그 PC에서 직접 정해야 해요."))return;
   if(cmd==="maint_on"&&!confirm("정비 모드로 재부팅합니다. 정비 중 바꾼 것은 원본에 그대로 남아요. 끝나면 꼭 '정비 끝'을 눌러 주세요."))return;
   let force=false;
   if(DANGER[cmd]){const r=D.rooms[BR];const dv=target.device?D.devices.find(d=>d.id===target.device):null;const inUse=(r&&r.busy)||(dv&&dv.status&&dv.status.user_active);
@@ -177,13 +189,16 @@ document.addEventListener("click",async e=>{const t=e.target.closest("button,[da
   else if(t.dataset.bc){send({branch:BR},t.dataset.bc)}
   else if(t.dataset.cancel){await call({action:"cancel",id:+t.dataset.cancel});load()}
   else if(t.dataset.rm){if(!confirm(`${t.dataset.rm} 등록을 지울까요? (그 PC는 다시 등록해야 연결돼요)`))return;await call({action:"remove",id:t.dataset.rm});load()}
+  else if(t.dataset.ap){const k=t.dataset.ap,id=(document.querySelector(`[data-eid="${k}"]`).value||"").trim(),name=document.querySelector(`[data-ename="${k}"]`).value.trim(),branch=document.querySelector(`[data-ebr="${k}"]`).value;
+    if(!id){toast("PC 아이디를 적어 주세요 (예: yeonnam-3)");return}
+    try{const j=await call({action:"approve",enroll:+k,id,name,branch});if(!j.ok)throw new Error(j.error);toast(`${j.id} 승인했어요. 그 PC에서 설치가 이어집니다`);document.activeElement.blur();load()}catch(err){toast(err.message)}}
   else if(t.id==="rf")load()});
-document.addEventListener("change",async e=>{const t=e.target;if(t.dataset.auto){await call({action:"auto",id:t.dataset.auto,kind:t.dataset.kind,on:t.checked});toast((t.dataset.kind==="power"?"전원 자동 ":"빈 시간 자동 정비 ")+(t.checked?"켬":"끔"))}});
+document.addEventListener("change",async e=>{const t=e.target;if(t.dataset.auto){await call({action:"auto",id:t.dataset.auto,kind:t.dataset.kind,on:t.checked});toast(({power:"전원 자동 ",notice:"퇴실 안내 "}[t.dataset.kind]||"빈 시간 자동 정비 ")+(t.checked?"켬":"끔"))}});
 $("#reg").onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);
   try{const j=await call({action:"register",id:f.get("pid"),name:f.get("name"),branch:f.get("branch")});if(!j.ok)throw new Error(j.error);
     $("#tokbox").innerHTML=`<div class="tok" role="alert"><b>${H(j.id)}</b> 토큰 (지금 한 번만 보여요)<br><code id="tk">${H(j.token)}</code><br><button class="btn sm" id="cpt" type="button" style="margin-top:8px">복사</button></div>`;
     $("#cpt").onclick=()=>navigator.clipboard?.writeText(j.token).then(()=>toast("복사했어요"));e.target.reset();load()}catch(err){toast(err.message)}};
-load();setInterval(()=>{if(!document.hidden&&KEY&&!document.querySelector("details.more[open]"))load()},15000);
+load();setInterval(()=>{if(!document.hidden&&KEY&&!document.querySelector("details.more[open]")&&!(document.activeElement&&document.activeElement.closest&&document.activeElement.closest("#enr")))load()},15000);
 </script>
 </body>
 </html>
