@@ -13,7 +13,7 @@ const J = (o: unknown, s = 200) => new Response(JSON.stringify(o), { status: s, 
 const STAY = "플레이앤 스테이";
 const BRANCHES = ["홍대루프탑점", "연남루프탑점", "연트럴파크점", STAY];
 const CMDS = new Set(["reboot", "shutdown", "wake", "msg", "kill", "display_restore", "display_save", "maint_on", "maint_off",
-  "games_update", "games_sync", "diag", "agent_update", "reset_now", "opt_audit", "opt_apply", "frames", "clean_scan", "remote_install", "remote_info", "login_nopass", "logs", "clean_apply", "apps_close", "screenshot", "volume", "file_push"]);
+  "games_update", "games_sync", "diag", "agent_update", "reset_now", "opt_audit", "opt_apply", "frames", "clean_scan", "remote_install", "remote_info", "login_nopass", "logs", "clean_apply", "apps_close", "volume", "file_push"]);
 // 손님 화면을 끊는 명령: 손님이 있으면 자리가 빌 때까지 보류 (args.force 면 바로)
 const NEEDS_EMPTY = new Set(["reboot", "shutdown", "maint_on", "maint_off", "games_update", "games_sync", "reset_now"]);
 const ONLINE_MS = 150_000; // 최소 기준. PC가 알려 준 보고 간격(beat_sec)의 2.5배까지는 켜진 것으로 본다
@@ -370,7 +370,7 @@ async function admin(b: any) {
       if (u.protocol !== "https:" || !["playn.kr", "bjrgtoyjrggxmdexnwib.supabase.co"].includes(u.hostname)) return J({ ok: false, error: "playn.kr 또는 우리 서버 저장소 주소만 보낼 수 있어요" }, 400);
       if (!/\.(png|jpe?g|webp|pdf|txt)$/i.test(u.pathname)) return J({ ok: false, error: "그림(png·jpg·webp)·pdf·txt 만 보낼 수 있어요" }, 400);
     }
-    if (cmd === "screenshot") await log(b.device ? String(b.device) : null, "admin", `화면 보기 요청${b.device ? "" : ` (${b.branch} 전체)`}`);
+
     if (b.force === true) args.force = true;
     const now = Date.now(); const rows: any[] = []; const notes: string[] = [];
     for (const t of targets) {

@@ -104,15 +104,6 @@ function Invoke-Command1($c) {
       foreach ($n in ($names | Select-Object -Unique)) { $p = Get-Process -Name $n -ErrorAction SilentlyContinue; if ($p) { $p | Stop-Process -Force -ErrorAction SilentlyContinue; $closed += "$n($(@($p).Count))" } }
       return $(if ($closed.Count) { "닫음: $($closed -join ', ')" } else { '닫을 게임·런처가 없어요' })
     }
-    'screenshot' {
-      $r = Invoke-PNUserTask 'screenshot' @{} 25
-      if (-not $r.ok) { throw "화면을 못 찍었어요: $($r.out)" }
-      $sp = Join-Path $PN_STATE 'shot.jpg'; $wh = "$($r.out)" -split ','
-      $b64 = [Convert]::ToBase64String([IO.File]::ReadAllBytes($sp)); Remove-Item $sp -Force -ErrorAction SilentlyContinue
-      $u = Invoke-PNApi @{ action = 'shot'; jpg = $b64; w = [int]$wh[0]; h = [int]$wh[1] } $cfg
-      if (-not $u.ok) { throw "화면을 못 올렸어요: $($u.error)" }
-      return "화면 한 장 올림 ($($wh[0])x$($wh[1]), $([int]($b64.Length / 1366))KB)"
-    }
     'volume' {
       $q = @{}; if ($null -ne $a.level) { $q.level = [int]$a.level }; if ($null -ne $a.mute) { $q.mute = [bool]$a.mute }
       $r = Invoke-PNUserTask 'volume' $q 20; if (-not $r.ok) { throw $r.out }; return $r.out

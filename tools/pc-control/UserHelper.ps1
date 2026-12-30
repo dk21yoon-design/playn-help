@@ -58,14 +58,13 @@ while ($true) {
             Start-Process "$env:WINDIR\System32\WindowsPowerShell\v1.0\powershell.exe" -WindowStyle Hidden -ArgumentList "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$(Join-Path $PSScriptRoot 'Notice.ps1')`" -TextFile `"$tf`" -Sec $sec"
             $res.out = '안내 창 띄움'
           }
-          'screenshot' { . (Join-Path $PSScriptRoot 'lib\Screen.ps1'); $sp = Join-Path $PN_STATE 'shot.jpg'; $res.out = Save-PNScreenShot $sp }
           'volume' {
-            . (Join-Path $PSScriptRoot 'lib\Screen.ps1')
+            . (Join-Path $PSScriptRoot 'lib\Desk.ps1')
             if ($null -ne $q.args.level) { [PlayN.Av]::SetVolume([int]$q.args.level) }
             if ($null -ne $q.args.mute) { [PlayN.Av]::SetMute([bool]$q.args.mute) }
             $res.out = "소리 $([PlayN.Av]::GetVolume())%" + $(if ([PlayN.Av]::GetMute()) { ' · 음소거' } else { '' })
           }
-          'wallpaper' { . (Join-Path $PSScriptRoot 'lib\Screen.ps1'); Set-PNWallpaper "$($q.args.path)"; $res.out = '바탕화면 그림 바꿈' }
+          'wallpaper' { . (Join-Path $PSScriptRoot 'lib\Desk.ps1'); Set-PNWallpaper "$($q.args.path)"; $res.out = '바탕화면 그림 바꿈' }
           'monitors'        { $res.out = (Get-PlayNMonitors | ConvertTo-Json -Compress) }
           'launchers_update' { $mx = 90; if ($q.args -and $q.args.max_min) { $mx = [int]$q.args.max_min }; $res = Update-PNLaunchers $cfg $mx }
           default { $res = @{ ok = $false; out = "모르는 일: $($q.action)" } }
