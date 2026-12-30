@@ -1,0 +1,58 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>새해 첫 해, 우리 집에서 보이는 시각 · AI 문방구</title><meta name="description" content="2027년 1월 1일 첫 해가 우리 집 창문에 몇 시에 들어오는지 계산하는 문장과 계산기예요."><link rel="stylesheet" href="/assets/pretendard.css"><style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style></head><body><main><p class="brand"><i></i>AI 문방구 · 해돋이</p><h1>새해 첫 해,<br><em>우리 집에선 몇 시?</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 층수랑 앞 동까지 거리만 알면 1월 1일 해가 창문에 닿는 시각이 나와요.</p><a class="dl" href="calc.html">우리 집 시각 계산하기</a><h2><b>영상 속 결과</b></h2><div class="res"><div><b>7:47</b><span>서울 해 뜨는 시각</span></div><div><b>9:43</b><span>앞 동에 가린 3층 창문</span></div><div><b>7:55</b><span>같은 동 15층</span></div></div><h2><b>01</b>먼저 알아 둘 것</h2><ol class="steps"><li><strong>내 층수와 앞 동 층수</strong><br>한 층은 3m쯤으로 잡아요</li><li><strong>앞 동까지 거리</strong><br>지도 앱의 거리 재기로 창문에서 앞 건물까지 재면 돼요</li><li><strong>창문 방향</strong><br>휴대폰 나침반을 창문 쪽으로 대 보세요. 북향이나 서향 창에는 아침 해가 안 들어와요</li></ol><h2><b>02</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>우리 집 창문에 해가 닿는 시각</h3><p>대괄호 안만 바꾸세요. 영상에서 쓴 방법이에요</p><div class="copy" data-c>2027년 1월 1일 해가 우리 집 창문에 처음 들어오는 시각을 계산해 줘. 눈대중 말고 코드를 짜서 계산해 줘.
+
+[위치] 서울 마포구 (동 이름까지만)
+[내 창문] 3층, 남향
+[앞 동] 15층, 우리 동과 나란함, 거리 45m, 가로 길이 60m
+[옆 동] 앞 동과 20m 떨어져서 같은 크기로 하나 더 있음
+
+1. 이 날짜의 해 방위각과 고도를 1분 간격으로 구해 줘. 한국천문연구원 해 뜨는 시각과 1분 안으로 맞는지 먼저 확인해 줘.
+2. 건물을 상자로 놓고 내 창문에서 해 쪽으로 선을 그어서, 어느 건물에도 안 걸리는 첫 시각을 찾아 줘.
+3. 1층부터 꼭대기 층까지 같은 계산을 해서 표로 보여 줘.
+4. 위에서 본 그림에 해가 지나는 방향과 가리는 건물을 표시해 줘.
+5. 내가 준 숫자로 부족한 게 있으면 계산하기 전에 물어봐.<button type="button">복사</button></div></div><div class="card"><h3>단지 안에서 제일 먼저 보이는 자리</h3><p>지도 화면을 캡처해서 같이 올리세요</p><div class="copy" data-c>우리 단지 지도 캡처야. 2027년 1월 1일 해가 제일 먼저 보이는 자리를 세 군데 찾아 줘.
+- 건물 모양을 상자로 옮기고, 지도 축척으로 길이를 맞춰 줘. 층수는 [15]층이야.
+- 단지 바닥을 5m 간격으로 나눠서 자리마다 해가 보이는 첫 시각을 계산해 줘.
+- 우리 동 입구에서 걸어서 몇 분인지 같이 적어 줘.
+- 단지 밖의 산이나 높은 건물 때문에 달라질 수 있는 방향도 알려 줘.<button type="button">복사</button></div></div><div class="card"><h3>해 보러 나갈 시간 짜기</h3><p></p><div class="copy" data-c>1월 1일 [남산]에서 해돋이를 보려고 해. 출발지는 [합정역]이야.
+- 그날 해 뜨는 시각과 해가 뜨는 방향을 알려 줘.
+- 해 뜨기 40분 전에 도착하도록 집에서 나갈 시간을 거꾸로 계산해 줘.
+- 출입 통제나 대중교통 첫차는 공식 안내를 찾아보고 링크를 붙여 줘. 못 찾으면 못 찾았다고 말해 줘.<button type="button">복사</button></div></div><h2><b>03</b>이건 알고 보세요</h2><div class="card"><h3>산과 단지 밖 건물은 빠져 있어요</h3><p>동쪽에 산이 있으면 몇 분에서 몇십 분까지 늦어져요. 구름도 당연히 계산 밖이에요.</p></div><div class="card"><h3>해가 뜨는 쪽은 정동쪽이 아니에요</h3><p>1월 1일 서울에서는 동쪽에서 남쪽으로 29도쯤 치우쳐서 떠요. 동쪽 창보다 남동쪽 창이 잘 보여요.</p></div><div class="card"><h3>해를 맨눈으로 오래 보지 마세요</h3><p>떠오른 뒤에는 금방 눈부셔져요. 카메라 망원으로 들여다보는 것도 위험해요.</p></div><footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br>영상 속 단지는 예시로 만든 모형이에요. 해 뜨는 시각은 한국천문연구원 발표와 맞춰 봤어요. 앞 편: <a href="/mb/door/">소파가 현관을 통과할까</a><br>2026년 12월 28일에 확인했어요.</footer></main><script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script></body></html>

@@ -1,0 +1,57 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>매장 테이블 배치 찾기 · AI 문방구</title><meta name="description" content="홀 크기를 넣으면 4인 테이블과 2인 테이블이 몇 개 들어가는지 그려 주는 화면과 붙여 넣는 문장이에요."><link rel="stylesheet" href="/assets/pretendard.css"><style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style></head><body><main><p class="brand"><i></i>AI 문방구 · 매장</p><h1>매장 크기를 넣으면<br><em>테이블을 놓아요</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 홀 가로, 세로와 주방 자리만 넣으면 4인과 2인 테이블을 놓았을 때 자리 수를 비교해 드려요.</p><a class="dl" href="calc.html">우리 매장 놓아 보기</a><h2><b>영상 속 결과</b></h2><div class="res"><div><b>6천만</b><span>다시 놓아 본 횟수</span></div><div><b>28석</b><span>4인 테이블 7개</span></div><div><b>32석</b><span>2인 테이블 16개</span></div></div><h2><b>01</b>먼저 잴 것</h2><ol class="steps"><li><strong>홀 안쪽 가로와 세로</strong><br>주방과 화장실은 빼고 재세요</li><li><strong>출입문 위치와 폭</strong><br>왼쪽 벽에서 문까지</li><li><strong>주로 몇 명이 오는지</strong><br>영수증이나 예약 기록에서 2명, 3명, 4명 비율을 세 보세요</li></ol><h2><b>02</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>테이블 배치 찾기</h3><p>영상에서 쓴 방법이에요. 대괄호 안만 바꾸세요</p><div class="copy" data-c>매장 홀에 테이블을 놓으려고 해. 코드를 짜서 아주 많이 놓아 보고 골라 줘.
+
+[홀] 가로 6.0m, 세로 5.5m
+[출입문] 아래쪽 벽, 왼쪽에서 2.6m, 폭 90cm
+[카운터와 주방] 오른쪽 위 1.8×0.8m
+[테이블] 4인 120×70, 2인 60×70 (cm)
+
+1. 의자는 앉았을 때 테이블 끝에서 50cm를 쓰는 걸로 잡아 줘.
+2. 출입문에서 카운터까지 폭 90cm, 나머지는 폭 60cm로 모든 자리까지 갈 수 있어야 해.
+3. 4인만, 2인만, 섞어서 놓을 때 각각 최대 몇 석인지 표로 비교해 줘. 몇 번 놓아 봤는지도 알려 줘.
+4. 2명 팀이 [60%], 4명 팀이 [30%]일 때 실제로 몇 팀이 앉는지도 계산해 줘.
+5. 제일 좋은 배치를 위에서 본 그림으로 그리고 벽에서 떨어진 거리를 cm로 적어 줘.<button type="button">복사</button></div></div><div class="card"><h3>어떤 테이블을 몇 개 살지</h3><p></p><div class="copy" data-c>지난달 손님 인원수야. [2명 180팀, 3명 40팀, 4명 60팀, 5명 이상 20팀]
+- 바쁜 시간에 몰리는 걸 생각해서 2인 테이블과 4인 테이블을 몇 개씩 사면 좋을지 계산해 줘.
+- 2인 테이블을 붙여서 4인으로 쓸 때 안 맞는 점도 알려 줘.
+- 계산에 쓴 가정을 따로 적어 줘.<button type="button">복사</button></div></div><div class="card"><h3>문 열기 전에 확인할 것</h3><p></p><div class="copy" data-c>[지역]에서 [업종] 매장을 준비해. 테이블 배치에 걸리는 규정을 찾아 줘.
+- 비상구와 피난 통로 폭, 소화기 위치, 휠체어 접근
+- 관할 소방서, 구청, 법령 사이트 같은 공식 자료에서만 찾고 링크를 붙여 줘.
+- 확인 못 한 건 어디에 전화해서 물어보면 되는지 알려 줘.<button type="button">복사</button></div></div><h2><b>03</b>이건 알고 보세요</h2><div class="card"><h3>자리 수가 많다고 늘 좋은 건 아니에요</h3><p>간격이 좁으면 오래 앉기 불편해요. 의자를 실제로 빼 보고 정하세요.</p></div><div class="card"><h3>통로 폭은 공식 기준을 꼭 확인하세요</h3><p>영상의 90cm는 두 사람이 비켜 가기 위한 계산값이에요. 업종과 면적에 따라 정해진 기준은 소방서와 구청에서 확인하세요.</p></div><div class="card"><h3>기둥과 냉장고는 계산에 없어요</h3><p>홀에 기둥이 있으면 그 자리를 빼고 다시 놓아 보세요.</p></div><footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br>영상 속 매장은 예시로 만든 6.0×5.5m 홀이에요. 앞 편: <a href="/mb/house/">평면도에 가구 놓기</a><br>2026년 12월 30일에 확인했어요.</footer></main><script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script></body></html>
