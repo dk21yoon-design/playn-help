@@ -83,7 +83,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}dialog h3{font-size:14px;margin:14px 
 
 <div class="wrap" id="app" hidden>
   <div class="head">
-    <div><span class="eye">PLAY N CONTROL v0.8.0</span><h1>매장 PC 관리</h1><p class="sub">재부팅하면 깨끗해지는 PC · 예약이 빈 시간에만 업데이트 · 밖에서 켜고 끄기</p></div>
+    <div><span class="eye">PLAY N CONTROL v0.8.1</span><h1>매장 PC 관리</h1><p class="sub">재부팅하면 깨끗해지는 PC · 예약이 빈 시간에만 업데이트 · 밖에서 켜고 끄기</p></div>
     <button class="btn" id="rf" type="button">새로고침</button>
   </div>
   <nav class="tabs" id="tabs" aria-label="지점"></nav>
@@ -127,7 +127,7 @@ let KEY=st.get("pn_admin")||"",D=null,BR=st.get("pc_branch")||"홍대루프탑�
 const ago=t=>{if(!t)return"기록 없음";const s=(Date.now()-new Date(t))/1e3;if(s<60)return"방금";if(s<3600)return Math.floor(s/60)+"분 전";if(s<86400)return Math.floor(s/3600)+"시간 전";return Math.floor(s/86400)+"일 전"};
 const kst=t=>t?new Date(t).toLocaleString("ko-KR",{timeZone:"Asia/Seoul",month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}):"–";
 const MODE={childA:["초기화 모드","ok"],childB:["초기화 모드","ok"],base:["정비 모드(원본)","warn"],normal:["일반(초기화 없음)","info"],vhd:["VHDX","info"],unknown:["확인 불가","warn"]};
-const CMDN={reboot:"재부팅",reset_now:"초기화 재부팅",shutdown:"끄기",sleep:"절전",wake:"켜기",wol:"켜기 신호",msg:"메시지",kill:"프로그램 종료",display_restore:"모니터 복원",display_save:"모니터 배치 저장",maint_on:"정비 모드 켜기",maint_off:"정비 끝(초기화 복귀)",games_update:"게임 업데이트",games_sync:"게임 동기화",diag:"진단",agent_update:"에이전트 업데이트",opt_audit:"최적화 점검",opt_apply:"최적화 적용",frames:"프레임 측정",clean_scan:"정리 후보 찾기",remote_install:"원격 화면 설치",remote_info:"원격 화면 확인",login_nopass:"로그인 비밀번호 없애기",logs:"기록 보기",clean_apply:"고른 것 삭제",apps_close:"게임·런처 닫기",volume:"소리 크기",file_push:"파일 보내기"};
+const CMDN={reboot:"재부팅",reset_now:"초기화 재부팅",shutdown:"끄기",sleep:"절전",drv_check:"드라이버 점검",drv_apply:"드라이버 업데이트",wake:"켜기",wol:"켜기 신호",msg:"메시지",kill:"프로그램 종료",display_restore:"모니터 복원",display_save:"모니터 배치 저장",maint_on:"정비 모드 켜기",maint_off:"정비 끝(초기화 복귀)",games_update:"게임 업데이트",games_sync:"게임 동기화",diag:"진단",agent_update:"에이전트 업데이트",opt_audit:"최적화 점검",opt_apply:"최적화 적용",frames:"프레임 측정",clean_scan:"정리 후보 찾기",remote_install:"원격 화면 설치",remote_info:"원격 화면 확인",login_nopass:"로그인 비밀번호 없애기",logs:"기록 보기",clean_apply:"고른 것 삭제",apps_close:"게임·런처 닫기",volume:"소리 크기",file_push:"파일 보내기"};
 function toast(m){const t=document.createElement("div");t.className="toast";t.role="status";t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),3200)}
 async function call(b){const r=await fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({...b,key:KEY})});const j=await r.json().catch(()=>({ok:false,error:"응답 오류"}));if(r.status===401){st.set("pn_admin","");KEY="";gate();throw new Error(j.error)}return j}
 function gate(){$("#app").hidden=true;$("#gate").hidden=false}
@@ -162,7 +162,7 @@ function card(d){const [mn,mc]=MODE[d.mode]||[d.mode||"–","info"],s=d.status||
   const grp=(t,h)=>`<div class="grp"><span>${t}</span><div class="acts">${h}</div></div>`;
   const more=(on?grp("화면",b("display_save","모니터 배치 저장")+b("volume","소리 크기")+b("file_push","파일·바탕화면 그림 보내기")+b("kill","프로그램 하나 종료"))+
     grp("게임",(s.role==="master"?b("games_update","게임 업데이트"):b("games_sync","게임 동기화"))+b("frames","프레임 측정(60초)"))+
-    grp("점검",b("opt_audit","최적화 점검")+b("opt_apply","최적화 적용")+b("diag","진단")+b("logs","기록 보기"))+
+    grp("점검",b("opt_audit","최적화 점검")+b("opt_apply","최적화 적용")+b("drv_check","드라이버 점검")+b("drv_apply","드라이버 업데이트")+b("diag","진단")+b("logs","기록 보기"))+
     grp("정리",b("clean_scan","오래된 게임·자료 찾기")+`<button class="btn sm" data-clean="${H(d.id)}" type="button">찾은 목록 보고 지우기</button>`)+
     grp("설정",b("remote_install","원격 화면 설치")+b("login_nopass","로그인 비밀번호 없애기","bad")+b("reset_now","초기화 재부팅")+b("maint_on","정비 모드 켜기")+b("maint_off","정비 끝")):"")+
     grp("등록",`<button class="btn sm bad" data-rm="${H(d.id)}" type="button">등록 삭제</button>`);
@@ -210,7 +210,7 @@ async function openClean(id){const dl=$("#cl");dl.dataset.d=id;$("#clb").innerHT
       <h3>게임</h3>${g.length?g.map(x=>`<label class="sw">${ck(x.path,!x.old)}<span><b>${H(x.name)}</b> · ${x.gb}GB · 마지막 실행 ${x.last?H(x.last):"기록 없음"}${x.old?"":" · 최근에 켬"}<br><small>${H(x.path)}</small></span></label>`).join(""):`<p class="empty">없음</p>`}
       <h3>자료 (다운로드·바탕화면·동영상·사진)</h3>${f.length?f.map(x=>`<label class="sw">${ck(x.path)}<span>${H(x.folder)} · <b>${H(x.name)}</b> · ${x.mb}MB · ${H(x.date)}</span></label>`).join(""):`<p class="empty">없음</p>`}`}
   catch(e){$("#clb").innerHTML=`<p class="empty">${H(e.message)}</p>`}}
-const DANGER={shutdown:1,sleep:1,reboot:1,reset_now:1,maint_on:1,maint_off:1};
+const DANGER={shutdown:1,sleep:1,drv_apply:1,reboot:1,reset_now:1,maint_on:1,maint_off:1};
 async function send(target,cmd){let args={};
   if(cmd==="msg"){const t=prompt("손님 화면에 띄울 메시지");if(!t)return;args.text=t}
   if(cmd==="frames"){const t=prompt("측정할 게임 프로세스 이름 (비워 두면 실행 중인 게임 자동)","");if(t===null)return;if(t)args.name=t}

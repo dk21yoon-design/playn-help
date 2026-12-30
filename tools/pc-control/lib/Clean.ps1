@@ -65,7 +65,8 @@ function Get-PNCleanScan([int]$Days = 30) {
   }
   # 런처별 기본 폴더
   foreach ($root in 'C:\Nexon', 'C:\Riot Games', 'C:\Program Files\Epic Games', 'D:\Games', 'C:\Games') {
-    Get-ChildItem $root -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -notmatch '^(Launcher|DirectXRedist|Riot Client)$' } | ForEach-Object { Add-Game $_.Name $_.FullName $null (Split-Path $root -Leaf) 0 }
+    if (-not (Test-Path -LiteralPath $root)) { continue }   # 없는 드라이브(D: 등)면 건너뛴다
+    Get-ChildItem -LiteralPath $root -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -notmatch '^(Launcher|DirectXRedist|Riot Client)$' } | ForEach-Object { Add-Game $_.Name $_.FullName $null (Split-Path $root -Leaf) 0 }
   }
   # 설치 목록에서 2GB 넘는 것 (배틀넷·카카오·스토브 게임 등)
   foreach ($k in 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*', 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*') {

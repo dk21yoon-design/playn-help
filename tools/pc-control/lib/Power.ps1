@@ -32,7 +32,7 @@ function Start-PNSleep([string]$WakeAt) {
     $at = ([datetime]::Parse($WakeAt, [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::RoundtripKind)).ToLocalTime()
     if ($at -lt (Get-Date).AddMinutes(3)) { throw '깨어날 시각이 너무 가까워 재우지 않았어요' }
     Set-PNWakeTask $at
-    $msg += " · $($at.ToString('M월 d일 HH:mm'))에 깨어남"
+    $msg += " · $($at.ToString('M월 d일 HH:mm:ss'))에 깨어남"
   } else {
     Unregister-ScheduledTask -TaskName $PN_WAKE_TASK -Confirm:$false -ErrorAction SilentlyContinue
     $msg += ' · 깨어날 시각 없음(키보드·마우스로 깨움)'

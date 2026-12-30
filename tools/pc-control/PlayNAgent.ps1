@@ -11,7 +11,7 @@ $cfg = Get-PNConfig
 $pub = Get-PNPublicConfig
 New-Item -ItemType Directory -Path $PN_STATE -Force | Out-Null
 $KNOWN_GAMES = @('League of Legends', 'VALORANT-Win64-Shipping', 'TslGame', 'Overwatch', 'cs2', 'FC26', 'FCOnline', 'MapleStory', 'suddenattack', 'Lostark', 'eldenring', 'GTA5', 'r5apex', 'FortniteClient-Win64-Shipping', 'TFT')
-$script:Room = $null; $script:Master = $null; $script:Respawn = $false; $script:WokeAt = $null
+$script:Room = $null; $script:Master = $null; $script:Respawn = $false; $script:WokeAt = $null; $script:HelperKick = [datetime]::MinValue
 
 function Send-Event([string]$kind, [string]$msg, $data = $null) {
   try { Invoke-PNApi @{ action = 'event'; kind = $kind; msg = $msg; data = $data } $cfg | Out-Null } catch { Write-PNLog "event 실패: $_" }
@@ -95,7 +95,7 @@ function Invoke-Command1($c) {
       if (-not "$($a.text)".Trim()) { throw '보낼 글이 비어 있어요' }
       $sec = 40; if ($a.sec) { $sec = [int]$a.sec }
       $r = Invoke-PNUserTask 'notice' @{ text = "$($a.text)"; sec = $sec } 20
-      if (-not $r.ok) { throw "안내 창을 못 띄웠어요: $($r.out)" }
+      if (-not $r.ok) { throw "안내 창을 못 띄웠어요: $(if (-not (Get-CimInstance Win32_ComputerSystem).UserName) { '아직 로그인 전이에요 (윈도우 로그인 화면)' } else { $r.out })" }
       return '안내 창 띄움'
     }
     'apps_close' {
@@ -187,7 +187,7 @@ $mac = if ($nic) { $nic.MacAddress } else { $null }
 $ip = if ($nic) { (Get-NetIPAddress -InterfaceIndex $nic.ifIndex -AddressFamily IPv4 -ErrorAction SilentlyContinue | Select-Object -First 1).IPAddress } else { $null }
 
 # 오래 걸리는 일(게임 업데이트·동기화·진단)은 따로 돌려서 상태 보고가 끊기지 않게 한다
-$LONG = @('games_update', 'games_sync', 'diag', 'opt_audit', 'opt_apply', 'frames', 'clean_scan', 'remote_install', 'remote_info', 'clean_apply')
+$LONG = @('games_update', 'games_sync', 'diag', 'opt_audit', 'opt_apply', 'frames', 'clean_scan', 'remote_install', 'remote_info', 'clean_apply', 'drv_check', 'drv_apply')
 $script:Jobs = @()
 $here = $PSScriptRoot
 
@@ -203,7 +203,7 @@ function Start-Long($cmd, $cargs) {
   $aj = if ($cargs) { $cargs | ConvertTo-Json -Compress -Depth 5 } else { '{}' }
   Start-Job -ArgumentList $here, $cmd, $aj, $mip, $game -ScriptBlock {
     param($here, $cmd, $argsJson, $mip, $game)
-    . (Join-Path $here 'lib\Common.ps1'); . (Join-Path $here 'lib\Games.ps1'); . (Join-Path $here 'lib\Optimize.ps1'); . (Join-Path $here 'lib\Clean.ps1'); . (Join-Path $here 'lib\Remote.ps1')
+    . (Join-Path $here 'lib\Common.ps1'); . (Join-Path $here 'lib\Games.ps1'); . (Join-Path $here 'lib\Optimize.ps1'); . (Join-Path $here 'lib\Clean.ps1'); . (Join-Path $here 'lib\Remote.ps1'); . (Join-Path $here 'lib\Drivers.ps1')
     $a = $argsJson | ConvertFrom-Json; $cfg = Get-PNConfig; $pub = Get-PNPublicConfig
     function Audit {
       $items = @(Get-PNOptMachine $pub.games_root); $note = ''
@@ -214,6 +214,8 @@ function Start-Long($cmd, $cargs) {
       $f.text + $note
     }
     switch ($cmd) {
+      'drv_check' { Get-PNDriverReport }
+      'drv_apply' { Install-PNDriverUpdates }
       'games_update' {
         if ($pub.role -ne 'master') { throw '마스터 PC가 아니에요 (나머지 PC는 games_sync)' }
         $mx = 90; if ($a.max_min) { $mx = [int]$a.max_min }
@@ -266,6 +268,14 @@ while ($true) {
     $loopN++
     if ($loopN -eq 3 -and -not ($script:Jobs | Where-Object { $_.cmd -like 'opt_*' })) { $script:Jobs += @{ id = 0; cmd = 'opt_audit'; job = (Start-Long 'opt_audit' $null) } }
     $st = Get-Status
+    if ($st.user -and $null -eq $st.idle_sec -and ((Get-Date) - $script:HelperKick).TotalSeconds -gt 120) {
+      $script:HelperKick = Get-Date
+      try {
+        $ti = Get-ScheduledTaskInfo -TaskPath '\PlayN\' -TaskName 'UserHelper' -ErrorAction Stop
+        Write-PNLog "화면 도우미가 안 돌아 다시 띄움 (마지막 실행 $($ti.LastRunTime), 결과 $($ti.LastTaskResult))"
+        Start-ScheduledTask -TaskPath '\PlayN\' -TaskName 'UserHelper'
+      } catch { Write-PNLog "화면 도우미 다시 띄우기 실패: $_" }
+    }
     $st.beat_sec = 300
     try { $st.net = (@(Get-NetConnectionProfile | ForEach-Object { "$($_.NetworkCategory)" }) -join ','); $st.public_lan = (Test-PNPublicLan) } catch { }
     $st.task = @($script:Jobs | ForEach-Object { $_.cmd }) -join ','
