@@ -207,6 +207,8 @@ async function agent(b: any) {
     const give: any[] = [];
     for (const c of q ?? []) {
       if (NEEDS_EMPTY.has(c.cmd) && c.args?.force !== true && (room.busy || st.user_active)) continue;
+      // 프로그램 업데이트는 혼자 보낸다 (업데이트 뒤 에이전트가 다시 뜨면서 같이 받은 명령이 사라지지 않게)
+      if (c.cmd === "agent_update") { if (!give.length) give.push(c); break; }
       give.push(c);
     }
     if (give.length) await sb.from("pc_commands").update({ status: "sent", sent_at: new Date().toISOString() }).in("id", give.map((c) => c.id));

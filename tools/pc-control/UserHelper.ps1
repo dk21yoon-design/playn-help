@@ -28,8 +28,18 @@ if ($cfg.display_on_logon -ne $false) { try { $r = Restore-PlayNDisplay $dispPro
 # 로그인할 때마다 게임용 사용자 설정을 다시 맞춘다 (손님이 바꾼 마우스 가속·주사율·고정키 되돌리기)
 if ($cfg.opt_on_logon -ne $false) { try { $o = Set-PNOptUser; Write-PNLog "로그인 최적화: $($o -join ' | ')" 'user' } catch { Write-PNLog "로그인 최적화 실패: $_" 'user' } }
 $lastState = [datetime]::MinValue
+$selfTime = (Get-Item $PSCommandPath).LastWriteTimeUtc; $lastSelf = Get-Date
 while ($true) {
   try {
+    # 업데이트로 이 파일이 바뀌면 새 파일로 다시 뜬다 (다음 로그인까지 기다리지 않게)
+    if (((Get-Date) - $lastSelf).TotalSeconds -ge 60) {
+      $lastSelf = Get-Date
+      if ((Get-Item $PSCommandPath).LastWriteTimeUtc -ne $selfTime) {
+        Write-PNLog '도우미 파일이 바뀌어 다시 시작' 'user'
+        Start-Process "$env:WINDIR\System32\WindowsPowerShell\v1.0\powershell.exe" -WindowStyle Hidden -ArgumentList "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$PSCommandPath`""
+        exit 0
+      }
+    }
     if (Test-Path $req) {
       $q = Get-Content $req -Raw -Encoding UTF8 | ConvertFrom-Json
       Remove-Item $req -Force -ErrorAction SilentlyContinue
