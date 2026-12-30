@@ -365,7 +365,7 @@ Deno.serve(async (req) => {
       const all = await cfgMap("");
       if (all.macrodroid_webhook && all.owner_phone) { const u = new URL(all.macrodroid_webhook); u.searchParams.set("phone", all.owner_phone.replace(/-/g, "")); u.searchParams.set("msg", `[플레이앤] 네이버 새 예약의 주간·나이트·통대관을 못 읽어서 하루 전체를 막아뒀어요. 네이버에서 확인해 주세요\n${unsure.slice(0, 5).join("\n")}`); await fetch(u.toString()).catch(() => null); }
     }
-    await sb.from("playand_config").upsert({ key: "nb_collect_last", value: JSON.stringify({ at: new Date().toISOString(), n: list.length, added, changed, clash: clash.length }), updated_at: new Date().toISOString() });
+    await sb.from("playand_config").upsert({ key: "nb_collect_last", value: JSON.stringify({ at: new Date().toISOString(), n: list.length, added, changed, clash: clash.length, pv: Number(list[0]?.pv) || 1, pkg_ok: list.filter((i: any) => i.pkg_ok === true).length }), updated_at: new Date().toISOString() });
     return new Response(JSON.stringify({ ok: true, new: added, changed, clash: clash.length }), { headers: JH });
   }
   if (body.source === "ss_orders") {
