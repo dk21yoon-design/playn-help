@@ -20,6 +20,8 @@ function Send-Event([string]$kind, [string]$msg, $data = $null) {
 # ── 부팅 직후 1회
 $mode = Get-PNBootMode
 Write-PNLog "에이전트 시작 v$PN_VER 모드=$mode"
+# 예전 업데이트로 권한이 좁아진 파일을 고친다 (화면 도우미가 스크립트를 못 읽어 바로 꺼지던 문제)
+try { & icacls $PSScriptRoot /reset /T /C /Q 2>$null | Out-Null } catch { }
 if ($mode -in 'childA', 'childB') {
   # 다음 부팅을 반대쪽 새 자식으로 → 재부팅하면 지금 바뀐 것이 모두 사라진다
   try { $r = & (Join-Path $PSScriptRoot 'reset\Reset.ps1') -Action rotate; Write-PNLog "rotate: $r" }
@@ -173,6 +175,8 @@ function Invoke-Command1($c) {
         if ($h -ne "$($f.sha256)".ToLower()) { Remove-Item $tmp -Force; throw "$($f.name) 해시 불일치(받은 $h)" }
         $dst = Join-Path $PSScriptRoot $f.name; New-Item -ItemType Directory -Path (Split-Path $dst) -Force | Out-Null
         Move-Item $tmp $dst -Force; $out += "$($f.name) 교체"
+        # 임시 폴더에서 옮긴 파일은 SYSTEM 만 읽을 수 있어서 화면 도우미(손님 계정)가 못 읽는다. 폴더 권한을 다시 물려받게 한다
+        & icacls $dst /reset /Q 2>$null | Out-Null
       }
       $script:Respawn = $true   # 결과를 보고한 뒤 새 파일로 다시 뜬다
       return ($out -join ', ') + ' → 에이전트 재시작'
