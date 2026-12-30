@@ -95,7 +95,10 @@ dialog::backdrop{background:rgba(0,0,0,.6)}dialog h3{font-size:14px;margin:14px 
   <section class="sec" aria-labelledby="h-ev"><h2 id="h-ev">PC 기록</h2><div class="list" id="evs"></div></section>
   <section class="sec" aria-labelledby="h-use"><h2 id="h-use">이용 통계 (최근 7일)</h2><p class="sub">손님이 PC를 쓴 시간과 많이 한 게임이에요. 설치한 날부터 쌓여요.</p><div class="list" id="use"></div></section>
   <section class="sec" aria-labelledby="h-enr"><h2 id="h-enr">새 PC 설치</h2>
-    <p class="sub">새 PC에서 시작 버튼 우클릭 → 터미널(관리자)에 아래 한 줄을 넣으면 여기에 승인 대기로 떠요. 아이디와 지점을 정해 승인하면 그 PC에서 설치가 끝까지 진행돼요.</p>
+    <p class="sub">새 PC에서 설치 파일을 받아 두 번 누르면 여기에 승인 대기로 떠요. 아이디와 지점을 정해 승인하면 그 PC에서 설치가 끝까지 진행돼요.</p>
+    <p><a class="btn go" href="/tools/pc-control/PlayN-Control-Setup.exe" download>설치 파일 받기</a></p>
+    <p class="sub">파란 "Windows의 PC 보호" 창이 뜨면 추가 정보 → 실행을 누르고, 관리자 확인 창에서 예를 눌러요. 새 PC에서 바로 받는 주소: playn.kr/tools/pc-control/PlayN-Control-Setup.exe</p>
+    <p class="sub">파일 대신 명령으로 하려면 시작 버튼 우클릭 → 터미널(관리자)에 아래 한 줄을 넣어요.</p>
     <div class="tok"><code>irm https://playn.kr/tools/pc-control/q.txt | iex</code></div>
     <div class="list" id="enr" style="margin-top:10px"></div>
   </section>
