@@ -11,7 +11,7 @@ $cfg = Get-PNConfig
 $pub = Get-PNPublicConfig
 New-Item -ItemType Directory -Path $PN_STATE -Force | Out-Null
 $KNOWN_GAMES = @('League of Legends', 'VALORANT-Win64-Shipping', 'TslGame', 'Overwatch', 'cs2', 'FC26', 'FCOnline', 'MapleStory', 'suddenattack', 'Lostark', 'eldenring', 'GTA5', 'r5apex', 'FortniteClient-Win64-Shipping', 'TFT')
-$script:Room = $null; $script:Master = $null; $script:Respawn = $false
+$script:Room = $null; $script:Master = $null; $script:Respawn = $false; $script:WokeAt = $null
 
 function Send-Event([string]$kind, [string]$msg, $data = $null) {
   try { Invoke-PNApi @{ action = 'event'; kind = $kind; msg = $msg; data = $data } $cfg | Out-Null } catch { Write-PNLog "event 실패: $_" }
@@ -82,6 +82,8 @@ function Get-Status {
   $s.games = @($games | Select-Object -Unique)
   # 손님이 쓰는 중: 게임 실행 중이거나 10분 안에 키보드·마우스 입력
   $s.user_active = ($s.games.Count -gt 0) -or ($null -ne $s.idle_sec -and $s.idle_sec -lt 600)
+  # 절전에서 깨어나며 우리가 화면을 켠 것은 손님 입력으로 치지 않는다 (그 뒤로 입력이 없을 때)
+  if ($script:WokeAt -and -not $s.games.Count -and $null -ne $s.idle_sec -and $s.idle_sec -ge (((Get-Date) - $script:WokeAt).TotalSeconds - 30)) { $s.user_active = $false }
   try { $vg = Get-Service vgc -ErrorAction Stop; $s.vanguard = "$($vg.Status)" } catch { $s.vanguard = '없음' }
   $s
 }
@@ -140,6 +142,7 @@ function Invoke-Command1($c) {
     'reboot' { & shutdown /r /t 15 /c 'Play N 관리: 15초 뒤 재부팅합니다'; return '15초 뒤 재부팅' }
     'reset_now' { & shutdown /r /t 15 /c 'Play N 관리: 15초 뒤 초기화(재부팅)합니다'; return '15초 뒤 초기화 재부팅' }
     'shutdown' { & shutdown /s /t 15 /c 'Play N 관리: 15초 뒤 꺼집니다'; return '15초 뒤 종료' }
+    'sleep'  { . (Join-Path $PSScriptRoot 'lib\Power.ps1'); return (Start-PNSleep "$($a.wake_at)") }
     'login_nopass' {
       # 손님 계정 비밀번호를 없애고 켜면 바로 로그인되게 한다 (사장님이 정한 방식). 마이크로소프트 계정은 건드리지 않는다
       $n = "$($a.user)"
@@ -292,5 +295,17 @@ while ($true) {
     if ($fail -le 3 -or $fail % 30 -eq 0) { Write-PNLog "서버 연결 실패($fail): $_" }
   }
   # 평소 5분, 관제실 화면이 열려 있거나 명령 직후·작업 중엔 15초, 서버가 안 잡히면 5분
-  Start-Sleep -Seconds $(if ($fail -gt 5) { 300 } elseif ($fast -or (Get-Date) -lt $burstUntil -or $script:Jobs.Count) { 15 } else { 300 })
+  $wait = $(if ($fail -gt 5) { 300 } elseif ($fast -or (Get-Date) -lt $burstUntil -or $script:Jobs.Count) { 15 } else { 300 })
+  # 5초씩 끊어 기다린다. 시계가 갑자기 뛰었으면 절전에서 깨어난 것이라 바로 보고하고 화면을 켠다
+  $t0 = Get-Date; $prev = $t0
+  while (((Get-Date) - $t0).TotalSeconds -lt $wait) {
+    Start-Sleep -Seconds 5; $nowT = Get-Date
+    if (($nowT - $prev).TotalSeconds -gt 60) {
+      Write-PNLog '절전에서 깨어남'; $burstUntil = $nowT.AddMinutes(3); $script:WokeAt = $nowT
+      try { [void](Invoke-PNUserTask 'screen_on' @{} 15) } catch { }
+      Start-Sleep -Seconds 10   # 랜이 다시 붙을 시간
+      break
+    }
+    $prev = $nowT
+  }
 }

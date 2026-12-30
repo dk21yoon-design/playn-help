@@ -64,6 +64,7 @@ while ($true) {
             if ($null -ne $q.args.mute) { [PlayN.Av]::SetMute([bool]$q.args.mute) }
             $res.out = "소리 $([PlayN.Av]::GetVolume())%" + $(if ([PlayN.Av]::GetMute()) { ' · 음소거' } else { '' })
           }
+          'screen_on' { . (Join-Path $PSScriptRoot 'lib\Power.ps1'); $res.out = Invoke-PNScreenOn }
           'wallpaper' { . (Join-Path $PSScriptRoot 'lib\Desk.ps1'); Set-PNWallpaper "$($q.args.path)"; $res.out = '바탕화면 그림 바꿈' }
           'monitors'        { $res.out = (Get-PlayNMonitors | ConvertTo-Json -Compress) }
           'launchers_update' { $mx = 90; if ($q.args -and $q.args.max_min) { $mx = [int]$q.args.max_min }; $res = Update-PNLaunchers $cfg $mx }

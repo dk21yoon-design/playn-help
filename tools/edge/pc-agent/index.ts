@@ -4,7 +4,7 @@
 // 예약 연동     : playand_reservations(3개 지점)·stay_bookings(스테이)로 사용 중/빈 시간을 계산한다.
 // 자동 운영     : PC가 보내는 상태 보고(beat)가 시계 역할을 한다. 별도 크론 없음.
 //   auto_maint  빈 시간에 마스터 PC 게임 업데이트 → 꺼진 PC를 깨워 동기화
-//   auto_power  퇴실 뒤 초기화 재부팅 → 끄기, 입실 1시간 전 켜기, 입실 30분 전 점검(문제면 관제실 이슈)
+//   auto_power  퇴실 뒤 초기화 재부팅 → 절전(다음 손님 1시간 전에 스스로 깨어남), 입실 1시간 전 켜기, 입실 30분 전 점검(문제면 관제실 이슈)
 import { createClient } from "npm:@supabase/supabase-js@2";
 const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 const CORS = { "access-control-allow-origin": "*", "access-control-allow-headers": "content-type", "access-control-allow-methods": "POST,OPTIONS" };
@@ -12,10 +12,10 @@ const J = (o: unknown, s = 200) => new Response(JSON.stringify(o), { status: s, 
 
 const STAY = "플레이앤 스테이";
 const BRANCHES = ["홍대루프탑점", "연남루프탑점", "연트럴파크점", STAY];
-const CMDS = new Set(["reboot", "shutdown", "wake", "msg", "kill", "display_restore", "display_save", "maint_on", "maint_off",
+const CMDS = new Set(["reboot", "shutdown", "sleep", "wake", "msg", "kill", "display_restore", "display_save", "maint_on", "maint_off",
   "games_update", "games_sync", "diag", "agent_update", "reset_now", "opt_audit", "opt_apply", "frames", "clean_scan", "remote_install", "remote_info", "login_nopass", "logs", "clean_apply", "apps_close", "volume", "file_push"]);
 // 손님 화면을 끊는 명령: 손님이 있으면 자리가 빌 때까지 보류 (args.force 면 바로)
-const NEEDS_EMPTY = new Set(["reboot", "shutdown", "maint_on", "maint_off", "games_update", "games_sync", "reset_now"]);
+const NEEDS_EMPTY = new Set(["reboot", "shutdown", "sleep", "maint_on", "maint_off", "games_update", "games_sync", "reset_now"]);
 const ONLINE_MS = 150_000; // 최소 기준. PC가 알려 준 보고 간격(beat_sec)의 2.5배까지는 켜진 것으로 본다
 const H = 3600_000;
 
@@ -29,6 +29,12 @@ const sameNet = (a: any, b: any) => {
   const x = String(a?.lan_ip ?? "").split("."), y = String(b?.lan_ip ?? "").split(".");
   if (x.length !== 4 || y.length !== 4 || a?.status?.public_lan || b?.status?.public_lan) return false;
   return x[0] === y[0] && x[1] === y[1] && x[2] === y[2];
+};
+// 절전에서 깨어날 시각: 다음 손님 1시간 전. 예약이 없거나 멀면 6시간 뒤에 한 번 깨어나 예약을 다시 확인한다
+const wakeAt = (room: any, now: number): string | null => {
+  const g = room?.next_guest ? +new Date(room.next_guest) - 60 * 60_000 : Infinity;
+  const at = Math.min(g, now + 6 * 60 * 60_000);
+  return at - now < 10 * 60_000 ? null : new Date(at).toISOString();
 };
 const isOn = (d: any, now = Date.now()) => !!d.last_seen && now - +new Date(d.last_seen) < Math.max(ONLINE_MS, Number(d.status?.beat_sec ?? 60) * 2500);
 // 관제실 PC 관리 화면이 열려 있는 동안만 PC가 자주(15초) 보고한다. 평소엔 5분
@@ -157,7 +163,9 @@ async function autopilot(dev: any, st: any, room: Room, sibs: any[], pending: an
     } else if (role !== "master" && (st.uptime_min ?? 0) >= 15 && (!room.free_until || +new Date(room.free_until) - now > H)) {
       // 정리 끝난 PC는 끈다 (마스터는 켜 둔다: 업데이트·다른 PC 켜기 담당). 사장님이 방금 명령을 보냈으면 건드리지 않는다
       const { data: manual } = await sb.from("pc_commands").select("id").eq("device_id", dev.id).eq("created_by", "hq").gte("created_at", new Date(now - H).toISOString()).limit(1);
-      if (!manual?.length && !(await recent(dev.id, "shutdown", 30 * 60_000)).length) await queue(dev.id, "shutdown", {}, "빈 시간 자동 끄기");
+      // 끄지 않고 재운다: 꺼진 PC는 밖에서 못 켜지만 절전은 정해 둔 시각에 스스로 깨어난다
+      const at = wakeAt(room, now);
+      if (at && !manual?.length && !(await recent(dev.id, "sleep", 30 * 60_000)).length) await queue(dev.id, "sleep", { wake_at: at }, "빈 시간 자동 절전");
     }
   }
   // 3) 입실 준비: 입실 1시간 전부터 꺼진 PC 켜기, 30분 전 점검
@@ -253,6 +261,14 @@ async function agent(b: any) {
   if (b.action === "result") {
     await sb.from("pc_commands").update({ status: b.ok ? "done" : "failed", result: clean(String(b.out ?? "")).slice(0, 4000), done_at: new Date().toISOString() })
       .eq("id", Number(b.id)).eq("device_id", dev.id);
+    if (b.ok) {
+      // 절전 명령이 끝났으면 관제실에 "절전 중"으로 보이게 표시한다 (깨어나 다시 보고하면 지워진다)
+      const { data: c } = await sb.from("pc_commands").select("cmd,args").eq("id", Number(b.id)).eq("device_id", dev.id).maybeSingle();
+      if (c?.cmd === "sleep") {
+        const { data: d } = await sb.from("pc_devices").select("status").eq("id", dev.id).maybeSingle();
+        await sb.from("pc_devices").update({ status: { ...(d?.status ?? {}), user_active: false, sleep: { at: new Date().toISOString(), wake_at: c.args?.wake_at ?? null } } }).eq("id", dev.id);
+      }
+    }
     return J({ ok: true });
   }
   if (b.action === "event") {
@@ -368,6 +384,7 @@ async function admin(b: any) {
 
     if (b.force === true) args.force = true;
     const now = Date.now(); const rows: any[] = []; const notes: string[] = [];
+    const rs: Record<string, any> = cmd === "sleep" ? await roomStates() : {};
     for (const t of targets) {
       if (cmd === "wake") {
         if (isOn(t, now)) continue;
@@ -376,6 +393,10 @@ async function admin(b: any) {
         const helper = (all ?? []).find((d) => d.branch === t.branch && d.id !== t.id && isOn(d, now) && sameNet(d, t));
         if (!helper) { notes.push(`${t.id}: 같은 공유기에 켜진 PC가 없어 켜기 신호를 보낼 수 없어요`); continue; }
         rows.push({ device_id: helper.id, cmd: "wol", args: { mac: t.mac, target: t.id }, created_by: "hq" });
+      } else if (cmd === "sleep") {
+        if (!isOn(t, now)) continue;
+        const at = wakeAt(rs[t.branch], now);
+        rows.push({ device_id: t.id, cmd, args: { ...args, ...(at ? { wake_at: at } : {}) }, created_by: "hq" });
       } else if (!b.device && !isOn(t, now)) { continue; // 지점 전체 명령은 켜진 PC에만
       } else rows.push({ device_id: t.id, cmd, args, created_by: "hq" });
     }
