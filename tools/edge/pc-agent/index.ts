@@ -24,6 +24,12 @@ async function sha256(s: string) {
   return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 function newToken() { const b = new Uint8Array(24); crypto.getRandomValues(b); return [...b].map((x) => x.toString(16).padStart(2, "0")).join(""); }
+// 켜기 신호(매직패킷)는 같은 공유기 안에서만 닿는다. 주소 앞 세 자리가 같고 둘 다 공유기 뒤에 있을 때만 같은 망으로 본다
+const sameNet = (a: any, b: any) => {
+  const x = String(a?.lan_ip ?? "").split("."), y = String(b?.lan_ip ?? "").split(".");
+  if (x.length !== 4 || y.length !== 4 || a?.status?.public_lan || b?.status?.public_lan) return false;
+  return x[0] === y[0] && x[1] === y[1] && x[2] === y[2];
+};
 const isOn = (d: any, now = Date.now()) => !!d.last_seen && now - +new Date(d.last_seen) < Math.max(ONLINE_MS, Number(d.status?.beat_sec ?? 60) * 2500);
 // 관제실 PC 관리 화면이 열려 있는 동안만 PC가 자주(15초) 보고한다. 평소엔 5분
 let hqSeen = { at: 0, v: 0 };
@@ -158,7 +164,7 @@ async function autopilot(dev: any, st: any, room: Room, sibs: any[], pending: an
   if (room.busy && room.cur_guest) {
     const g = +new Date(room.cur_guest); const mine = sibs.filter((x) => x.auto_power);
     if (now < g + 30 * 60_000) {
-      for (const t of mine.filter((x) => x.id !== dev.id && x.mac && !isOn(x, now))) {
+      for (const t of mine.filter((x) => x.id !== dev.id && x.mac && !isOn(x, now) && sameNet(dev, x))) {
         if ((await recent(dev.id, "wol", 5 * 60_000, `in:${t.id}`)).length) continue;
         await sb.from("pc_commands").insert({ device_id: dev.id, cmd: "wol", args: { mac: t.mac, target: t.id, tag: `in:${t.id}`, auto: true }, created_by: "auto" });
       }
@@ -249,12 +255,6 @@ async function agent(b: any) {
       .eq("id", Number(b.id)).eq("device_id", dev.id);
     return J({ ok: true });
   }
-  if (b.action === "shot") {
-    const jpg = String(b.jpg ?? "");
-    if (!/^[A-Za-z0-9+/=]+$/.test(jpg) || jpg.length > 900_000) return J({ ok: false, error: "bad image" }, 400);
-    await sb.from("pc_shots").upsert({ device_id: dev.id, at: new Date().toISOString(), w: Number(b.w) || null, h: Number(b.h) || null, jpg });
-    return J({ ok: true });
-  }
   if (b.action === "event") {
     await log(dev.id, String(b.kind ?? "info").slice(0, 30), String(b.msg ?? ""), b.data);
     return J({ ok: true });
@@ -331,11 +331,6 @@ async function admin(b: any) {
     return J({ ok: true, id });
   }
 
-  if (b.action === "shot_get") {
-    const ids = Array.isArray(b.devices) ? b.devices.map(String).slice(0, 20) : [String(b.device ?? "")];
-    const { data } = await sb.from("pc_shots").select("device_id,at,w,h,jpg").in("device_id", ids);
-    return J({ ok: true, shots: data ?? [] });
-  }
   if (b.action === "usage") {
     const d0 = new Date(Date.now() + 9 * H - 13 * 864e5).toISOString().slice(0, 10);
     const { data } = await sb.from("pc_usage").select("device_id,day,game,minutes").gte("day", d0).order("day", { ascending: false }).limit(3000);
@@ -378,8 +373,8 @@ async function admin(b: any) {
         if (isOn(t, now)) continue;
         // 꺼진 PC는 스스로 명령을 못 받으니, 같은 지점의 켜진 PC가 매직패킷을 보낸다
         if (!t.mac) { notes.push(`${t.id}: MAC 주소 없음(한 번 켜서 연결돼야 해요)`); continue; }
-        const helper = (all ?? []).find((d) => d.branch === t.branch && d.id !== t.id && isOn(d, now));
-        if (!helper) { notes.push(`${t.id}: 같은 지점에 켜진 PC가 없어요 → ipTIME WOL 앱으로 켜 주세요`); continue; }
+        const helper = (all ?? []).find((d) => d.branch === t.branch && d.id !== t.id && isOn(d, now) && sameNet(d, t));
+        if (!helper) { notes.push(`${t.id}: 같은 공유기에 켜진 PC가 없어 켜기 신호를 보낼 수 없어요`); continue; }
         rows.push({ device_id: helper.id, cmd: "wol", args: { mac: t.mac, target: t.id }, created_by: "hq" });
       } else if (!b.device && !isOn(t, now)) { continue; // 지점 전체 명령은 켜진 PC에만
       } else rows.push({ device_id: t.id, cmd, args, created_by: "hq" });
@@ -401,7 +396,7 @@ Deno.serve(async (req) => {
   let b: any = {}; try { b = await req.json(); } catch { return J({ ok: false, error: "bad json" }, 400); }
   try {
     if (b.action === "enroll") return await enroll(b);
-    if (["beat", "result", "event", "shot"].includes(b.action)) return await agent(b);
+    if (["beat", "result", "event"].includes(b.action)) return await agent(b);
     return await admin(b);
   } catch (e) { return J({ ok: false, error: String((e as Error).message ?? e) }, 500); }
 });

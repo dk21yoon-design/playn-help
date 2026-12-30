@@ -63,11 +63,12 @@ input,select{min-height:44px;border-radius:var(--r-sm);border:1px solid var(--li
 .empty{color:var(--mute);background:var(--night);border:1px dashed var(--line2);border-radius:var(--r);padding:18px}
 .sw{display:flex;flex-direction:row;align-items:center;gap:8px;line-height:1.4;font-size:13px;color:var(--mute);cursor:pointer;min-height:36px}
 a.btn{text-decoration:none;display:inline-flex;align-items:center}
+.steps{margin:10px 0 0;padding-left:20px;color:var(--mute);font-size:14px;line-height:1.7}.steps b{color:inherit;word-break:break-all}
+details.alt{margin-top:16px}details.alt>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--mute);font-size:14px}
 .grp{margin-top:10px}.grp>span{display:block;font-size:12px;color:var(--mute);margin-bottom:4px}
 .wl{margin:8px 0;padding:8px 12px;border-radius:var(--r-sm);background:rgba(255,181,71,.12);color:var(--warn);font-size:13px}
 .bar{display:block;height:10px;border-radius:5px;background:var(--lamp)}
 dialog{margin:auto;width:min(720px,94vw);max-height:86vh;overflow:auto;border:1px solid var(--line2);border-radius:var(--r);background:var(--night);color:inherit;padding:18px}
-dialog.wide{width:min(1100px,96vw)}.shots{display:grid;gap:14px}.shots figure{margin:0}.shots figcaption{font-size:13px;color:var(--mute);margin-bottom:6px}.shots img{display:block;width:100%;height:auto;border-radius:var(--r-sm);border:1px solid var(--line)}
 dialog::backdrop{background:rgba(0,0,0,.6)}dialog h3{font-size:14px;margin:14px 0 6px}dialog small{color:var(--mute);word-break:break-all}dialog .sw{align-items:flex-start;margin:6px 0}
 .sw input{width:20px;height:20px;min-height:0;flex:none;padding:0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -95,15 +96,14 @@ dialog::backdrop{background:rgba(0,0,0,.6)}dialog h3{font-size:14px;margin:14px 
   <section class="sec" aria-labelledby="h-ev"><h2 id="h-ev">PC 기록</h2><div class="list" id="evs"></div></section>
   <section class="sec" aria-labelledby="h-use"><h2 id="h-use">이용 통계 (최근 7일)</h2><p class="sub">손님이 PC를 쓴 시간과 많이 한 게임이에요. 설치한 날부터 쌓여요.</p><div class="list" id="use"></div></section>
   <section class="sec" aria-labelledby="h-enr"><h2 id="h-enr">새 PC 설치</h2>
-    <p class="sub">새 PC에서 설치 파일을 받아 두 번 누르면 여기에 승인 대기로 떠요. 아이디와 지점을 정해 승인하면 그 PC에서 설치가 끝까지 진행돼요.</p>
+    <p class="sub">새 PC에서 설치 파일을 받아 두 번 누르면 아래에 승인 대기로 떠요. 아이디와 지점을 정해 승인하면 그 PC에서 설치가 끝까지 진행돼요.</p>
     <p><a class="btn go" href="/tools/pc-control/PlayN-Control-Setup.exe" download>설치 파일 받기</a></p>
-    <p class="sub">파란 "Windows의 PC 보호" 창이 뜨면 추가 정보 → 실행을 누르고, 관리자 확인 창에서 예를 눌러요. 새 PC에서 바로 받는 주소: playn.kr/tools/pc-control/PlayN-Control-Setup.exe</p>
-    <p class="sub">파일 대신 명령으로 하려면 시작 버튼 우클릭 → 터미널(관리자)에 아래 한 줄을 넣어요.</p>
-    <div class="tok"><code>irm https://playn.kr/tools/pc-control/q.txt | iex</code></div>
+    <ol class="steps"><li>새 PC에서 <b>playn.kr/tools/pc-control/PlayN-Control-Setup.exe</b> 를 열어 받기</li><li>파란 "Windows의 PC 보호" 창이 뜨면 추가 정보 → 실행</li><li>관리자 확인 창에서 예</li><li>이 화면에서 승인</li></ol>
     <div class="list" id="enr" style="margin-top:10px"></div>
-  </section>
-  <section class="sec" aria-labelledby="h-reg"><h2 id="h-reg">토큰으로 직접 등록 (예전 방식)</h2>
-    <p class="sub">등록하면 토큰이 한 번만 나와요. 그 PC의 Install.ps1 에 붙여넣으면 연결 끝.</p>
+    <details class="alt"><summary>다른 설치 방법</summary>
+    <p class="sub">명령으로 설치: 시작 버튼 우클릭 → 터미널(관리자)에 아래 한 줄을 넣어요.</p>
+    <div class="tok"><code>irm https://playn.kr/tools/pc-control/q.txt | iex</code></div>
+    <p class="sub" style="margin-top:14px">토큰으로 직접 등록: 등록하면 토큰이 한 번만 나와요. 그 PC의 Install.ps1 에 붙여넣으면 연결 끝.</p>
     <form class="reg" id="reg">
       <label>PC 아이디<input name="pid" placeholder="hongdae-1" required pattern="[a-z0-9-]{3,30}"></label>
       <label>이름<input name="name" placeholder="홍대 1번 자리"></label>
@@ -111,10 +111,9 @@ dialog::backdrop{background:rgba(0,0,0,.6)}dialog h3{font-size:14px;margin:14px 
       <button class="btn go">등록하고 토큰 받기</button>
     </form>
     <div id="tokbox"></div>
+    </details>
   </section>
 </div>
-<dialog id="sh" aria-labelledby="shh" class="wide"><h2 id="shh">PC 화면</h2><p class="sub">요청했을 때만 한 장씩 찍어요. 화면을 본 기록은 PC 기록에 남아요.</p><div id="shb" class="shots"></div>
-  <div class="acts" style="margin-top:14px"><button class="btn sm" id="shx" type="button">닫기</button></div></dialog>
 <dialog id="cl" aria-labelledby="clh"><h2 id="clh">오래된 게임·자료 정리</h2><div id="clb"></div>
   <div class="acts" style="margin-top:14px"><button class="btn sm" id="cla" type="button">전부 고르기</button><button class="btn sm bad" id="cld" type="button">고른 것 삭제</button><button class="btn sm" id="clx" type="button">닫기</button></div></dialog>
 
@@ -202,15 +201,6 @@ function drawUse(){const ids=new Set(D.devices.filter(d=>d.branch===BR).map(d=>d
   const hr=m=>m>=60?(m/60).toFixed(1)+"시간":Math.round(m)+"분";const top=by(r=>r.device_id)[0][1]||1,gt=by(r=>r.game)[0][1]||1;
   const bar=(l,m,mx)=>`<div class="row"><b>${H(l)}</b><div><span class="bar" style="width:${Math.max(3,Math.round(m/mx*100))}%"></span></div><span>${hr(m)}</span></div>`;
   $("#use").innerHTML=`<p class="sub" style="margin:4px 0">PC별</p>`+by(r=>r.device_id).map(([k,m])=>bar(nm(k),m,top)).join("")+`<p class="sub" style="margin:10px 0 4px">게임별</p>`+by(r=>r.game).slice(0,8).map(([k,m])=>bar(GN[k]||k,m,gt)).join("")}
-let shotT=null;
-async function viewShots(ids){const dl=$("#sh"),t0=Date.now();clearInterval(shotT);$("#shb").innerHTML=`<p class="empty">화면을 요청했어요. PC가 받는 대로 떠요 (보통 15초, 관제실을 막 열었으면 최대 5분).</p>`;dl.showModal();
-  try{for(const id of ids){const j=await call({action:"send",cmd:"screenshot",args:{},device:id});if(!j.ok)throw new Error(j.error)}}catch(e){$("#shb").innerHTML=`<p class="empty">${H(e.message)}</p>`;return}
-  const nm=id=>(D.devices.find(d=>d.id===id)||{}).name||id;
-  const tick=async()=>{if(!dl.open){clearInterval(shotT);return}
-    try{const j=await call({action:"shot_get",devices:ids});const m={};(j.shots||[]).forEach(x=>m[x.device_id]=x);
-      $("#shb").innerHTML=ids.map(id=>{const x=m[id],fresh=x&&new Date(x.at)>=t0-5000;return `<figure><figcaption><b>${H(nm(id))}</b> · ${x?(fresh?"방금":`${ago(x.at)} 화면 (새 화면 기다리는 중)`):"기다리는 중"}</figcaption>${x?`<img alt="${H(nm(id))} 화면" src="data:image/jpeg;base64,${x.jpg}" style="${fresh?"":"opacity:.45"}">`:`<div class="empty">아직 없음</div>`}</figure>`}).join("");
-      if(ids.every(id=>m[id]&&new Date(m[id].at)>=t0-5000)||Date.now()-t0>33e4)clearInterval(shotT)}catch(e){}};
-  tick();shotT=setInterval(tick,4000)}
 async function openClean(id){const dl=$("#cl");dl.dataset.d=id;$("#clb").innerHTML=`<p class="empty">불러오는 중…</p>`;dl.showModal();
   try{const j=await call({action:"clean_get",device:id});const c=j.scan;if(!c){$("#clb").innerHTML=`<p class="empty">아직 찾은 목록이 없어요. 먼저 "오래된 게임·자료 찾기"를 눌러 주세요.</p>`;return}
     const old=Date.now()-new Date(j.at)>864e5;const g=(c.games||[]),f=(c.files||[]).filter(x=>x.folder!=="Documents");
@@ -248,9 +238,6 @@ document.addEventListener("click",async e=>{const t=e.target.closest("button,[da
   else if(t.dataset.ap){const k=t.dataset.ap,id=(document.querySelector(`[data-eid="${k}"]`).value||"").trim(),name=document.querySelector(`[data-ename="${k}"]`).value.trim(),branch=document.querySelector(`[data-ebr="${k}"]`).value;
     if(!id){toast("PC 아이디를 적어 주세요 (예: yeonnam-3)");return}
     try{const j=await call({action:"approve",enroll:+k,id,name,branch});if(!j.ok)throw new Error(j.error);toast(`${j.id} 승인했어요. 그 PC에서 설치가 이어집니다`);document.activeElement.blur();load()}catch(err){toast(err.message)}}
-  else if(t.dataset.shot){viewShots([t.dataset.shot])}
-  else if(t.dataset.shots){const ids=D.devices.filter(d=>d.branch===BR&&d.online).map(d=>d.id);if(!ids.length){toast("켜진 PC가 없어요");return}viewShots(ids)}
-  else if(t.id==="shx"){clearInterval(shotT);$("#sh").close()}
   else if(t.dataset.clean){openClean(t.dataset.clean)}
   else if(t.id==="clx"){$("#cl").close()}
   else if(t.id==="cla"){document.querySelectorAll("#clb input:not(:disabled)").forEach(c=>c.checked=true)}

@@ -116,7 +116,7 @@ func main() {
 		}
 		return
 	}
-	say("=== Play N Control 설치 " + version + " ===")
+	say("Play N Control 설치 파일 " + version)
 	dir, err := os.MkdirTemp("", "playn-kit-")
 	if err == nil {
 		defer os.RemoveAll(dir)
