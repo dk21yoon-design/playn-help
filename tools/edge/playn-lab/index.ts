@@ -23,6 +23,7 @@ const newToken = () => btoa(String.fromCharCode(...crypto.getRandomValues(new Ui
 // 의뢰자가 뭔가 남기면 사장님 휴대폰(ntfy)과 관제실에 알림. 프로젝트마다 10분에 한 번. 메모 내용은 알림에 넣지 않는다
 async function tellUs(p: any, what: string, force = false) {
   await sb.from("hq_activity").insert({ who: "의뢰자", brand: "플레이앤랩", text: `${p.name}: ${what}`, link: "https://playn.kr/lab/" });
+  if (p.last_push_at && +new Date(p.last_push_at) > Date.now()) return; // 연습용 작업은 알림을 꺼 둔다(미래 시각)
   if (!force && p.last_push_at && Date.now() - +new Date(p.last_push_at) < 600e3) return;
   const c = await cfg(); if (!c.ntfy_topic) return;
   await sb.from("lab_projects").update({ last_push_at: new Date().toISOString() }).eq("id", p.id);
@@ -49,7 +50,7 @@ Deno.serve(async (req) => {
   const a = String(b.action ?? ""), now = () => new Date().toISOString();
   let admin = false, p: any = null;
   if (b.key || b.ticket) { // ticket: 서버에서 발급한 3시간짜리 작업용 열쇠(hq_issue_ticket). Claude가 초안을 올리고 메모를 읽을 때 쓴다
-    const ok = b.key ? same(String(b.key), (await cfg()).admin_key) : /^[0-9a-f-]{36}$/i.test(String(b.ticket)) && !!(await sb.rpc("hq_use_ticket", { p_token: String(b.ticket) })).data;
+    const ok = b.key ? same(String(b.key), (await cfg()).admin_key) : /^[0-9a-f-]{36}$/i.test(String(b.ticket)) && !!(await sb.from("hq_job_tickets").select("token").eq("token", String(b.ticket)).like("purpose", "lab%").maybeSingle()).data && !!(await sb.rpc("hq_use_ticket", { p_token: String(b.ticket) })).data;
     if (!ok) return bad("관리 키가 맞지 않아요", 401);
     admin = true;
     if (b.project) p = (await sb.from("lab_projects").select("*").eq("id", Number(b.project)).maybeSingle()).data;
