@@ -5,7 +5,6 @@ param([string]$Shot, [string]$GuideDir)
 $ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'lib\Common.ps1')
 . (Join-Path $PSScriptRoot 'lib\Sound.ps1')
-. (Join-Path $PSScriptRoot 'lib\Desk.ps1')
 Add-Type -AssemblyName PresentationFramework, PresentationCore, WindowsBase
 if (-not ('PlayN.Mouse' -as [type])) {
   Add-Type -Namespace PlayN -Name Mouse -MemberDefinition @'
@@ -20,7 +19,7 @@ if (-not $GuideDir) { $GuideDir = Join-Path $PN_ROOT 'guide' }
 
 [xml]$x = @'
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Play N 도우미" Width="1040" Height="720" WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        Title="Play N 도우미" Width="1040" Height="672" WindowStyle="None" AllowsTransparency="True" Background="Transparent"
         WindowStartupLocation="CenterScreen" Topmost="True" ResizeMode="NoResize" FontFamily="Malgun Gothic" ShowInTaskbar="True">
   <Window.Resources>
     <SolidColorBrush x:Key="Ink" Color="#F3F1FF"/><SolidColorBrush x:Key="Mute" Color="#B3AFDF"/><SolidColorBrush x:Key="Lamp" Color="#FFB547"/>
@@ -139,7 +138,7 @@ function Sync-Sound {
     }
   }
   $script:busy = $true
-  try { $v = [PlayN.Av]::GetVolume(); $ui.Vol.Value = $v; $ui.VolTxt.Text = "$v%" } catch { $ui.VolTxt.Text = '' }
+  try { $v = [PlayN.Snd]::Volume(); $ui.Vol.Value = $v; $ui.VolTxt.Text = "$v%" } catch { $ui.VolTxt.Text = '' }
   $script:busy = $false
 }
 function Use-Device($dev, $mic) {
@@ -170,7 +169,7 @@ $w.Add_Activated({ Sync-Sound; Show-Mouse })   # 헤드셋을 꽂았다 뺐을 �
 $ui.View.Add_MouseLeftButtonDown({ $ui.View.Visibility = 'Collapsed' })
 $ui.Head.Add_Click({ Use-Device $script:headDev $script:headMic })
 $ui.Spk.Add_Click({ Use-Device $script:spkDev $null })
-$ui.Vol.Add_ValueChanged({ if ($script:busy) { return }; $v = [int]$ui.Vol.Value; try { [PlayN.Av]::SetVolume($v); if ($v -gt 0) { [PlayN.Av]::SetMute($false) }; $ui.VolTxt.Text = "$v%" } catch { } })
+$ui.Vol.Add_ValueChanged({ if ($script:busy) { return }; $v = [int]$ui.Vol.Value; try { [PlayN.Snd]::Volume($v); $ui.VolTxt.Text = "$v%" } catch { } })
 $ui.More.Add_Click({ $ui.Pick.Visibility = 'Visible' })
 $ui.PickClose.Add_Click({ $ui.Pick.Visibility = 'Collapsed' })
 $ui.SndSet.Add_Click({ Start-Process 'ms-settings:sound'; Say '윈도우 소리 설정을 열었어요' })
@@ -195,8 +194,8 @@ $ui.Boot.Add_Click({
 Sync-Sound; Show-Mouse
 if ($Shot) {
   $root = $w.Content; $w.Content = $null
-  $root.Measure((New-Object Windows.Size 1040, 720)); $root.Arrange((New-Object Windows.Rect 0, 0, 1040, 720)); $root.UpdateLayout()
-  $rt = New-Object Windows.Media.Imaging.RenderTargetBitmap 1040, 720, 96, 96, ([Windows.Media.PixelFormats]::Pbgra32); $rt.Render($root)
+  $root.Measure((New-Object Windows.Size 1040, 672)); $root.Arrange((New-Object Windows.Rect 0, 0, 1040, 672)); $root.UpdateLayout()
+  $rt = New-Object Windows.Media.Imaging.RenderTargetBitmap 1040, 672, 96, 96, ([Windows.Media.PixelFormats]::Pbgra32); $rt.Render($root)
   $enc = New-Object Windows.Media.Imaging.PngBitmapEncoder; $enc.Frames.Add([Windows.Media.Imaging.BitmapFrame]::Create($rt))
   $fs = [IO.File]::Create($Shot); $enc.Save($fs); $fs.Close(); return
 }

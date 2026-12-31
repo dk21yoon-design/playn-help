@@ -21,6 +21,16 @@ namespace PlayN {
     int SetDefaultEndpoint([MarshalAs(UnmanagedType.LPWStr)] string id, int role); int SetEndpointVisibility();
   }
   [ComImport, Guid("870af99c-171d-4f9e-af0d-e63df40c2bc9")] class PolicyObj { }
+  [Guid("5CDF2C82-841E-4546-9722-0CF74078229A"), InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
+  interface IEpVol {
+    int f(); int g(); int h(); int i();
+    int SetScalar(float level, Guid ctx);
+    int j();
+    int GetScalar(out float level);
+    int k(); int l(); int m(); int n();
+    int SetMute([MarshalAs(UnmanagedType.Bool)] bool mute, Guid ctx);
+    int GetMute(out bool mute);
+  }
   public static class Snd {
     [DllImport("ole32.dll")] static extern int PropVariantClear(ref PVar v);
     // flow: 0 = 소리 나오는 곳, 1 = 마이크. 돌려주는 값: "id|이름|기본이면 1"
@@ -39,6 +49,13 @@ namespace PlayN {
       }
       return r.ToArray();
     }
+    // 지금 소리 나오는 장치의 크기 (0~100). 같은 창에서 장치 목록과 함께 쓰려고 여기 따로 둔다
+    static IEpVol Ep() {
+      var en = (IDevEnum)(new DevEnumObj()); IDev d; Marshal.ThrowExceptionForHR(en.GetDefaultAudioEndpoint(0, 1, out d));
+      var iid = typeof(IEpVol).GUID; object o; Marshal.ThrowExceptionForHR(d.Activate(ref iid, 23, IntPtr.Zero, out o)); return (IEpVol)o;
+    }
+    public static int Volume() { float f; Marshal.ThrowExceptionForHR(Ep().GetScalar(out f)); return (int)Math.Round(f * 100); }
+    public static void Volume(int pct) { var e = Ep(); Marshal.ThrowExceptionForHR(e.SetScalar(Math.Max(0, Math.Min(100, pct)) / 100f, Guid.Empty)); if (pct > 0) e.SetMute(false, Guid.Empty); }
     public static void SetDefault(string id) { var p = (IPolicy)(new PolicyObj()); for (int role = 0; role < 3; role++) { int hr = p.SetDefaultEndpoint(id, role); if (hr != 0) Marshal.ThrowExceptionForHR(hr); } }
   }
 }
