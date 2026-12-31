@@ -1,0 +1,21 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>보증금 환급 요청 (시험판)</title>
+<style>
+:root{--night:#16133F;--panel:#1C1850;--line:rgba(166,162,214,.28);--ink:#F3F1FF;--mute:#B3AFDF;--lamp:#FFB547;--ok:#3DDC97}
+*{box-sizing:border-box}body{margin:0;background:var(--night);color:var(--ink);font:16px/1.6 Pretendard,"Noto Sans KR","Noto Sans CJK KR",sans-serif;padding:clamp(16px,4vw,32px)}
+main{max-width:480px;margin:auto}.t{border:1px dashed var(--lamp);border-radius:10px;padding:8px 12px;font-size:14px;color:var(--lamp)}
+h1{font-size:24px;margin:24px 0 12px}.c{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px}
+.r{display:flex;justify-content:space-between;padding:6px 0;color:var(--mute)}.b{border-top:1px solid var(--line);margin-top:8px;padding-top:12px;color:var(--ink);font-weight:700;font-size:20px}
+label{display:flex;gap:12px;align-items:flex-start;min-height:44px;margin:20px 0;cursor:pointer}input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--lamp)}
+button{width:100%;min-height:52px;border:0;border-radius:999px;background:var(--lamp);color:#1a1300;font:700 17px/1 inherit;font-family:inherit;cursor:pointer}button:disabled{background:#3a3570;color:var(--mute);cursor:not-allowed}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.h{font-size:14px;color:var(--mute)}#d{color:var(--ok);font-weight:700}
+</style></head><body><main>
+<p class="t">시험판이에요. 눌러도 환급되지 않아요.</p>
+<h1>보증금 환급 요청</h1>
+<div class="c"><div class="r"><span>결제한 보증금</span><span>200,000원</span></div><div class="r"><span>바비큐 1명</span><span>− 10,000원</span></div><div class="r b"><span>환급받을 금액</span><span>190,000원</span></div></div>
+<div id="f"><label><input type="checkbox" id="a"><span>위 금액이 맞고, 환급받을 금액만큼 보증금 결제 취소를 요청합니다.</span></label>
+<button id="b" disabled>190,000원 환급 요청</button><p class="h">결제하신 카드나 네이버페이로 돌아가요. 카드사에 따라 며칠 걸릴 수 있어요.</p></div>
+<p id="d" role="status"></p>
+</main><script>
+const a=document.getElementById("a"),b=document.getElementById("b");a.onchange=()=>b.disabled=!a.checked;
+b.onclick=()=>{document.getElementById("f").hidden=true;document.getElementById("d").textContent="환급 요청이 접수됐어요. 취소가 끝나면 문자로 알려드려요."};
+</script></body></html>
