@@ -160,6 +160,14 @@ $FIX = @{
           <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel>
             <TextBlock Text="소리 나오는 곳" Style="{StaticResource Head}" Margin="8,4,0,6"/><StackPanel x:Name="Outs"/>
             <TextBlock Text="마이크" Style="{StaticResource Head}" Margin="8,16,0,6"/><StackPanel x:Name="Ins"/>
+            <Grid Margin="6,10,6,0">
+              <Grid.ColumnDefinitions><ColumnDefinition Width="190"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+              <Button x:Name="MicTest" Style="{StaticResource Tile}" FontSize="16" Height="46" Margin="0" Content="마이크 테스트"/>
+              <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="16,0,6,0">
+                <ProgressBar x:Name="MicBar" Height="16" Minimum="0" Maximum="100" Foreground="#FFB547" Background="#241F63" BorderBrush="#473F9E"/>
+                <TextBlock x:Name="MicTxt" FontSize="14" Foreground="{StaticResource Mute}" Margin="0,6,0,0" Text="누르고 말해 보세요. 막대가 움직이면 마이크가 되는 거예요"/>
+              </StackPanel>
+            </Grid>
             <Button x:Name="SndSet" Style="{StaticResource Tile}" FontSize="15" FontWeight="Normal" Height="40" Margin="6,14,6,4" Content="윈도우 소리 설정 열기"/>
           </StackPanel></ScrollViewer>
         </DockPanel>
@@ -172,7 +180,7 @@ $FIX = @{
 </Window>
 '@
 $w = [Windows.Markup.XamlReader]::Load((New-Object System.Xml.XmlNodeReader $x))
-$ui = @{}; 'Root','Bar','Close','Head','HeadSub','Spk','SpkSub','Vol','VolTxt','More','Mou','MouTxt','MouDef','Disp','Reset','Boot','Wifi','Info','Ask','Msg','TimeBox','TimeTxt','Ext','Fsnd','Finp','Ai','Spec','Fix','FixOk','FixBoot','FixAsk','FixTitle','FixDone','FixSteps','WifiView','QrBox','QrImg','WfHow','WfName','WfPw','Pick','PickClose','Outs','Ins','SndSet','View','Pic' | ForEach-Object { $ui[$_] = $w.FindName($_) }
+$ui = @{}; 'Root','Bar','Close','Head','HeadSub','Spk','SpkSub','Vol','VolTxt','More','Mou','MouTxt','MouDef','Disp','Reset','Boot','Wifi','Info','Ask','Msg','TimeBox','TimeTxt','Ext','Fsnd','Finp','Ai','Spec','Fix','FixOk','FixBoot','FixAsk','FixTitle','FixDone','FixSteps','WifiView','QrBox','QrImg','WfHow','WfName','WfPw','MicTest','MicBar','MicTxt','Pick','PickClose','Outs','Ins','SndSet','View','Pic' | ForEach-Object { $ui[$_] = $w.FindName($_) }
 $tile = $w.FindResource('Tile')
 $script:busy = $false; $script:headDev = $null; $script:spkDev = $null; $script:headMic = $null
 function Say([string]$t) { $ui.Msg.Text = $t }
@@ -273,6 +281,24 @@ function Show-Wifi {
   $ui.QrBox.Visibility = $(if ($ok) { 'Visible' } else { 'Collapsed' }); $ui.WfHow.Text = $(if ($ok) { '휴대폰 카메라로 QR을 비추면 바로 연결돼요' } else { '휴대폰 와이파이 목록에서 아래 이름을 골라 주세요' })
   $ui.WifiView.Visibility = 'Visible'
 }
+# 마이크 테스트: 15초 동안 들어오는 소리 크기만 막대로 보여 준다
+$script:micLeft = 0; $script:micMax = 0
+$micTimer = New-Object Windows.Threading.DispatcherTimer; $micTimer.Interval = [TimeSpan]::FromMilliseconds(80)
+function Stop-Mic([string]$txt) {
+  $micTimer.Stop(); try { [PlayN.Snd]::MicClose() } catch { }
+  $ui.MicBar.Value = 0; $ui.MicTest.Content = '마이크 테스트'; $ui.MicTest.Tag = $null; if ($txt) { $ui.MicTxt.Text = $txt }
+}
+$micTimer.Add_Tick({
+  $v = 0; try { $v = [PlayN.Snd]::MicPeak() } catch { }
+  $ui.MicBar.Value = [math]::Min(100, $v * 2); if ($v -gt $script:micMax) { $script:micMax = $v }   # 말소리는 보통 절반 아래라 막대는 두 배로 보여 준다
+  $script:micLeft--
+  if ($script:micLeft -le 0) { Stop-Mic $(if ($script:micMax -ge 3) { '마이크가 잘 들어와요' } else { '소리가 안 들어왔어요. 위에서 다른 마이크를 고르거나 헤드셋 마이크 스위치를 확인해 주세요' }) }
+})
+function Start-Mic {
+  if ($micTimer.IsEnabled) { Stop-Mic '누르고 말해 보세요. 막대가 움직이면 마이크가 되는 거예요'; return }
+  try { [PlayN.Snd]::MicOpen() } catch { $ui.MicTxt.Text = '마이크를 열지 못했어요. 연결된 마이크가 있는지 확인해 주세요'; return }
+  $script:micLeft = 190; $script:micMax = 0; $ui.MicTest.Content = '그만하기'; $ui.MicTest.Tag = 'on'; $ui.MicTxt.Text = '지금 말해 보세요 (15초)'; $micTimer.Start()
+}
 function Open-Kakao([string]$say) { Start-Process $KAKAO; Say $say }
 function Ask-Boot {
   $a = [Windows.MessageBox]::Show($w, "컴퓨터를 다시 시작할까요?`n열어 둔 게임과 프로그램은 모두 닫혀요.", 'Play N 도우미', 'YesNo', 'Question')
@@ -285,14 +311,16 @@ function Restore-Display {
 
 $ui.Bar.Add_MouseLeftButtonDown({ $w.DragMove() })
 $ui.Close.Add_Click({ $w.Close() })
-$w.Add_KeyDown({ param($s, $e) if ($e.Key -eq 'Escape') { if ($ui.View.Visibility -eq 'Visible') { $ui.View.Visibility = 'Collapsed' } elseif ($ui.WifiView.Visibility -eq 'Visible') { $ui.WifiView.Visibility = 'Collapsed' } elseif ($ui.Fix.Visibility -eq 'Visible') { $ui.Fix.Visibility = 'Collapsed' } elseif ($ui.Pick.Visibility -eq 'Visible') { $ui.Pick.Visibility = 'Collapsed' } else { $w.Close() } } })
+$w.Add_KeyDown({ param($s, $e) if ($e.Key -eq 'Escape') { if ($ui.View.Visibility -eq 'Visible') { $ui.View.Visibility = 'Collapsed' } elseif ($ui.WifiView.Visibility -eq 'Visible') { $ui.WifiView.Visibility = 'Collapsed' } elseif ($ui.Fix.Visibility -eq 'Visible') { $ui.Fix.Visibility = 'Collapsed' } elseif ($ui.Pick.Visibility -eq 'Visible') { Stop-Mic ''; $ui.Pick.Visibility = 'Collapsed' } else { $w.Close() } } })
 $w.Add_Activated({ Sync-Sound; Show-Mouse; Show-Time })   # 헤드셋을 꽂았다 뺐을 때 창으로 돌아오면 다시 읽는다
 $ui.View.Add_MouseLeftButtonDown({ $ui.View.Visibility = 'Collapsed' })
 $ui.Head.Add_Click({ Use-Device $script:headDev $script:headMic })
 $ui.Spk.Add_Click({ Use-Device $script:spkDev $null })
 $ui.Vol.Add_ValueChanged({ if ($script:busy) { return }; $v = [int]$ui.Vol.Value; try { [PlayN.Snd]::Volume($v); $ui.VolTxt.Text = "$v%" } catch { } })
 $ui.More.Add_Click({ $ui.Pick.Visibility = 'Visible' })
-$ui.PickClose.Add_Click({ $ui.Pick.Visibility = 'Collapsed' })
+$ui.PickClose.Add_Click({ Stop-Mic ''; $ui.Pick.Visibility = 'Collapsed' })
+$ui.MicTest.Add_Click({ Start-Mic })
+$w.Add_Closed({ try { $micTimer.Stop(); [PlayN.Snd]::MicClose() } catch { } })
 $ui.SndSet.Add_Click({ Start-Process 'ms-settings:sound'; Say '윈도우 소리 설정을 열었어요' })
 $ui.Mou.Add_ValueChanged({ if ($script:busy) { return }; [PlayN.Mouse]::Speed([int]$ui.Mou.Value); Show-Mouse })
 $ui.MouDef.Add_Click({ [PlayN.Mouse]::Speed($MOUSE_DEFAULT); Show-Mouse; Say '마우스 빠르기를 기본으로 돌렸어요' })
@@ -329,6 +357,7 @@ $ui.Boot.Add_Click({ Ask-Boot })
 
 $script:branch = ''
 Sync-Sound; Show-Mouse; Show-Time
+if ($ShotView -eq 'pick') { $ui.Pick.Visibility = 'Visible' }
 if ($ShotView -like 'fix-*') { Show-Fix ($ShotView -replace '^fix-', '') '' } elseif ($ShotView -eq 'wifi') { Show-Wifi }
 if ($Shot) {
   $root = $w.Content; $w.Content = $null

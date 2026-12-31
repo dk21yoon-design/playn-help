@@ -31,7 +31,33 @@ namespace PlayN {
     int SetMute([MarshalAs(UnmanagedType.Bool)] bool mute, Guid ctx);
     int GetMute(out bool mute);
   }
+  // 마이크 테스트용: 마이크를 잠깐 열어 "지금 들어오는 소리 크기"만 읽는다 (소리 내용은 읽지도 저장하지도 않는다)
+  [Guid("1CB9AD4C-DBFA-4c32-B178-C2F568A703B2"), InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
+  interface IAudCli {
+    int Initialize(int share, int flags, long dur, long period, IntPtr fmt, IntPtr session);
+    int GetBufferSize(out int n); int GetStreamLatency(out long l); int GetCurrentPadding(out int n); int IsFormatSupported(int share, IntPtr fmt, out IntPtr closest);
+    int GetMixFormat(out IntPtr fmt); int GetDevicePeriod(out long d, out long m); int Start(); int Stop(); int Reset();
+  }
+  [Guid("C02216F6-8C67-4B5B-9D00-D008E73E0064"), InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
+  interface IMeter { int GetPeakValue(out float peak); }
   public static class Snd {
+    static IAudCli micCli; static IMeter micMeter;
+    public static void MicOpen() {
+      MicClose();
+      var en = (IDevEnum)(new DevEnumObj()); IDev d; Marshal.ThrowExceptionForHR(en.GetDefaultAudioEndpoint(1, 1, out d));
+      var iid = typeof(IAudCli).GUID; object o; Marshal.ThrowExceptionForHR(d.Activate(ref iid, 23, IntPtr.Zero, out o)); var c = (IAudCli)o;
+      IntPtr fmt; Marshal.ThrowExceptionForHR(c.GetMixFormat(out fmt));
+      try { Marshal.ThrowExceptionForHR(c.Initialize(0, 0, 2000000, 0, fmt, IntPtr.Zero)); } finally { Marshal.FreeCoTaskMem(fmt); }
+      Marshal.ThrowExceptionForHR(c.Start());
+      var mid = typeof(IMeter).GUID; object m; Marshal.ThrowExceptionForHR(d.Activate(ref mid, 23, IntPtr.Zero, out m));
+      micCli = c; micMeter = (IMeter)m;
+    }
+    public static int MicPeak() { if (micMeter == null) return 0; float f; if (micMeter.GetPeakValue(out f) != 0) return 0; return (int)Math.Round(Math.Min(1f, f) * 100); }
+    public static void MicClose() {
+      try { if (micCli != null) { micCli.Stop(); Marshal.ReleaseComObject(micCli); } } catch { }
+      try { if (micMeter != null) Marshal.ReleaseComObject(micMeter); } catch { }
+      micCli = null; micMeter = null;
+    }
     [DllImport("ole32.dll")] static extern int PropVariantClear(ref PVar v);
     // flow: 0 = 소리 나오는 곳, 1 = 마이크. 돌려주는 값: "id|이름|기본이면 1"
     public static string[] List(int flow) {
