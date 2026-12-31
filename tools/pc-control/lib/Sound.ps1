@@ -58,6 +58,6 @@ function Get-PNSoundLabel([string]$Name, [int]$Flow) {
 
 function Get-PNSoundDevices([int]$Flow = 0) {
   $all = @([PlayN.Snd]::List($Flow) | ForEach-Object { $p = $_ -split '\|', 3; $l = Get-PNSoundLabel $p[1] $Flow; [pscustomobject]@{ id = $p[0]; name = $p[1]; label = $l.label; kind = $l.kind; current = ($p[2] -eq '1') } })
-  return , @($all | Sort-Object kind, label)
+  $all | Sort-Object kind, label   # 받는 쪽에서 @( ) 로 감싼다 (하나뿐이어도 목록으로 다루게)
 }
 function Set-PNSoundDevice([string]$Id) { [PlayN.Snd]::SetDefault($Id) }
