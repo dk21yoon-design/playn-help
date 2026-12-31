@@ -1,0 +1,53 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>친구들이랑 만날 역 찾기 · AI 문방구</title><meta name="description" content="친구들 동네 역을 넣으면 다 같이 만나기 좋은 역을 골라 주는 화면이에요."><link rel="stylesheet" href="/assets/pretendard.css"><style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style></head><body><main><p class="brand"><i></i>AI 문방구 · 약속</p><h1>친구들 역을 넣으면<br><em>만날 역을 골라 줘요</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 친구들이 출발하는 역만 넣으면 수도권 655개 역을 전부 재 보고, 제일 오래 걸리는 친구가 가장 덜 고생하는 역을 골라 드려요.</p><a class="dl" href="calc.html">우리 만날 역 찾기</a><h2><b>영상 속 결과</b></h2><div class="res"><div><b>사당역</b><span>노원, 부평, 수원, 마곡이 만난다면</span></div><div><b>47~50분</b><span>네 명이 걸리는 시간</span></div><div><b>62분</b><span>지도 한가운데 대림역에서 만나면 노원 친구</span></div></div><h2><b>01</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>만날 역 찾기</h3><p>대괄호 안만 바꾸세요</p><div class="copy" data-c>친구들이 만나기 좋은 지하철역을 찾아 줘. 짐작하지 말고 코드로 계산해 줘.
+
+[출발하는 역] 노원, 부평, 수원, 마곡
+
+1. 서울 열린데이터광장과 공공데이터포털에서 역 사이 소요 시간, 환승 소요 시간 파일을 내려받는 주소를 알려 줘. 내가 받아서 첨부할게.
+2. 역을 점, 구간을 선으로 이은 지도를 만들고 갈아탈 때는 걷는 시간에 기다리는 3분을 더해 줘.
+3. 모든 역에서 네 명이 걸리는 시간을 재고, 제일 오래 걸리는 사람의 시간이 가장 짧은 역 5개를 골라 줘.
+4. 역마다 네 명의 시간을 표로 보여 주고, 지도 한가운데 역이랑도 비교해 줘.<button type="button">복사</button></div></div><div class="card"><h3>만날 역에서 놀 거리 짜기</h3><p></p><div class="copy" data-c>[사당역]에서 [4]명이 [토요일 오후 5시]에 만나. 
+- 한 사람당 [3만 원] 안에서, [고기 못 먹는 친구 1명]이 있어.
+- 저녁, 2차, 마지막으로 헤어지는 시간까지 순서를 짜 줘.
+- 가게는 이름만 적지 말고 내가 확인할 수 있는 주소를 붙여 줘. 확인이 안 되면 모른다고 적어 줘.
+- [수원] 가는 막차 시간은 내가 직접 볼 테니 어디서 확인하는지만 알려 줘.<button type="button">복사</button></div></div><div class="card"><h3>단톡방에 보낼 말</h3><p></p><div class="copy" data-c>약속 장소를 [사당역]으로 정하자고 단톡방에 보낼 말을 써 줘.
+- 노원 50분, 부평 50분, 수원 47분, 마곡 49분이라 비슷하다는 걸 넣어 줘.
+- 세 줄 안으로, 편한 말투로.<button type="button">복사</button></div></div><h2><b>02</b>이건 알고 보세요</h2><div class="card"><h3>지하철만 계산해요</h3><p>버스와 걸어가는 시간은 들어 있지 않아요. 나가기 전에 지도 앱으로 한 번 더 확인하세요.</p></div><div class="card"><h3>시간은 예상이에요</h3><p>역 사이 시간은 공공데이터, 일부 노선은 열차 시간표로 셈한 값이에요. 갈아탈 때마다 기다리는 시간 3분을 넣었어요.</p></div><footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br>서울 열린데이터광장·공공데이터포털(서울교통공사, 국토교통부) 자료를 썼어요. 공공누리 제1유형. 정리된 지하철 자료는 박대원 님의 공개 저장소(MIT)에서 가져왔어요.<br>2027년 1월 1일에 확인했어요.</footer></main><script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script></body></html>

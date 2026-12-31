@@ -1,0 +1,51 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>평면도로 집 안 걸어 보기 · AI 문방구</title><meta name="description" content="평면도 사진을 올리고 벽을 따라 그리면 사람 눈높이로 집 안을 걸어 볼 수 있어요."><link rel="stylesheet" href="/assets/pretendard.css"><style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style></head><body><main><p class="brand"><i></i>AI 문방구 · 평면도</p><h1>평면도 한 장으로<br><em>집 안을 걸어요</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 평면도 사진을 올리고 벽을 따라 그으면 눈높이 1.5m로 집 안을 걸어 볼 수 있어요. 클로드한테 벽 좌표를 읽혀서 붙여 넣어도 돼요.</p><a class="dl" href="calc.html">집 안 걸어 보기</a><h2><b>영상 속 결과</b></h2><div class="res"><div><b>1.5m</b><span>걸을 때 눈높이</span></div><div><b>8걸음</b><span>영상 속 집, 현관에서 소파까지</span></div><div><b>60cm</b><span>침대 옆에 남은 폭</span></div></div><h2><b>01</b>쓰는 순서</h2><ol class="steps"><li><strong>평면도 사진을 올려요</strong><br>사진은 휴대폰 밖으로 나가지 않아요. 정면에서 찍은 사진이 좋아요.</li><li><strong>길이를 아는 벽을 한 번 그어요</strong><br>평면도에 3,600이라고 적힌 벽이면 3.6을 넣어요. 그걸로 전체 크기를 맞춰요.</li><li><strong>벽, 문, 창문을 따라 그어요</strong><br>손가락으로 끌면 줄이 그어져요. 문은 벽 위에 겹쳐 그으면 뚫려요.</li><li><strong>걸어 보기를 눌러요</strong><br>낮과 저녁을 바꿔 볼 수 있어요.</li></ol><h2><b>02</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>벽 좌표 읽히기</h3><p>평면도 사진을 같이 올리세요</p><div class="copy" data-c>첨부한 평면도에서 벽, 문, 창문 위치를 읽어 줘.
+
+1. 적혀 있는 치수를 먼저 표로 옮겨 적어 줘. 안 보이는 치수는 모른다고 적어 줘.
+2. 왼쪽 위를 (0, 0)으로 두고 미터 단위로 좌표를 잡아 줘. 오른쪽이 x, 아래쪽이 y야.
+3. 아래 모양의 JSON으로만 마지막에 정리해 줘. 줄 하나는 [x1, y1, x2, y2]야.
+{&quot;walls&quot;:[[0,0,6.6,0]],&quot;doors&quot;:[[1.2,0,2.1,0]],&quot;windows&quot;:[[3,0,5,0]],&quot;start&quot;:[1.6,0.8]}
+4. 문과 창문은 벽 위에 겹치게 적어 줘. start는 현관 바로 안쪽이야.
+5. 방 넓이를 합쳐서 평면도에 적힌 면적과 비교해 줘. 5% 넘게 다르면 다시 봐 줘.<button type="button">복사</button></div></div><div class="card"><h3>이사 전에 재 볼 곳</h3><p></p><div class="copy" data-c>첨부한 평면도 집으로 이사하려고 해. 집을 보러 가서 줄자로 재 올 곳을 정리해 줘.
+- 들고 갈 가구: [침대 150×200, 책상 120×60, 냉장고 91×93]
+1. 가구마다 꼭 재야 하는 자리를 적어 줘. 현관문, 방문, 복도 폭도 넣어 줘.
+2. 평면도만 보고는 알 수 없는 것(콘센트, 기둥, 천장 높이)을 따로 적어 줘.
+3. 휴대폰으로 보면서 체크할 수 있게 한 장으로 만들어 줘.<button type="button">복사</button></div></div><h2><b>03</b>이건 알고 보세요</h2><div class="card"><h3>평면도만큼만 맞아요</h3><p>실제 집은 벽 두께나 기둥 때문에 다를 수 있어요. 계약 전에는 꼭 가서 재 보세요.</p></div><div class="card"><h3>천장 높이는 2.3m로 그려요</h3><p>화면에서 바꿀 수 있어요.</p></div><footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br><br>2027년 1월 1일에 확인했어요.</footer></main><script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script></body></html>

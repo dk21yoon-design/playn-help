@@ -1,0 +1,62 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>내 월급은 1초에 얼마일까 · AI 문방구</title><meta name="description" content="월급을 넣으면 1초마다 버는 돈이 쌓이는 화면과 붙여 넣는 문장이에요."><link rel="stylesheet" href="/assets/pretendard.css"><style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style></head><body><main><p class="brand"><i></i>AI 문방구 · 월급</p><h1>월급을 넣으면<br><em>1초마다 쌓여요</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 월급이랑 일하는 시간을 넣으면 1초에 얼마씩 버는지 바로 쌓여요. 화장실 10분, 회의 1시간이 얼마인지도 나와요.</p><a class="dl" href="calc.html">내 월급 쌓아 보기</a><h2><b>영상 속 결과</b></h2><div class="res"><div><b>4.96원</b><span>월급 300만 원의 1초</span></div><div><b>2,976원</b><span>화장실 10분</span></div><div><b>107,142원</b><span>6명이 회의 1시간</span></div></div><h2><b>01</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>1초 월급 계산하기</h3><p>대괄호 안만 바꾸세요</p><div class="copy" data-c>내 월급을 1초 단위로 쪼개 줘. 짐작하지 말고 코드로 계산해 줘.
+
+[월급] 300만 원
+[일하는 날] 한 달 21일
+[하루 근무] 8시간
+[출퇴근] 왕복 2시간
+
+1. 1시간, 1분, 1초에 얼마인지 계산해 줘.
+2. 출퇴근 시간까지 넣으면 얼마로 떨어지는지 비교해 줘.
+3. 화장실 10분, 커피 한 잔 내리는 5분, 회의 1시간이 얼마인지 표로 보여 줘.
+4. 시작을 누르면 1초마다 금액이 올라가는 화면을 HTML 파일 하나로 만들어 줘.<button type="button">복사</button></div></div><div class="card"><h3>이직할 때 비교하기</h3><p>출퇴근까지 넣어서</p><div class="copy" data-c>두 회사를 시간당 받는 돈으로 비교해 줘.
+
+A: 월급 [300만 원], 하루 [8]시간, 출퇴근 왕복 [2시간], 교통비 월 [8만 원]
+B: 월급 [280만 원], 하루 [8]시간, 출퇴근 왕복 [40분], 교통비 월 [3만 원]
+
+1. 한 달 21일로 계산하고, 교통비를 뺀 돈을 출퇴근 시간까지 합친 시간으로 나눠 줘.
+2. B의 월급이 얼마여야 A와 같아지는지도 계산해 줘.
+3. 한 달에 집에서 쉬는 시간이 몇 시간 차이 나는지 적어 줘.<button type="button">복사</button></div></div><div class="card"><h3>회의 값 줄이기</h3><p></p><div class="copy" data-c>우리 팀 회의가 돈으로 얼마인지 계산해 줘.
+- 참석 [6]명, 평균 월급 [300만 원]
+- 일주일에 [3]번, 한 번에 [60]분
+1. 한 주, 한 달, 1년 금액을 계산해 줘.
+2. 60분을 25분으로 줄이면 얼마가 남는지 보여 줘.
+3. 메일로 바꿔도 되는 안건을 고르는 질문 5개를 만들어 줘.<button type="button">복사</button></div></div><h2><b>02</b>이건 알고 보세요</h2><div class="card"><h3>월급을 일한 시간으로 나눈 값이에요</h3><p>법에서 말하는 통상시급은 한 달 209시간으로 나눠서 이 숫자와 달라요.</p></div><div class="card"><h3>2027년 최저임금은 시간당 10,700원이에요</h3><p>주휴수당을 넣어 한 달 209시간이면 2,236,300원이에요.</p></div><footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br>최저임금은 고용노동부 2026년 8월 5일 고시예요.<br>2027년 1월 1일에 확인했어요.</footer></main><script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script></body></html>
