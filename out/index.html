@@ -32,9 +32,11 @@
 .door{margin-top:14px;border-radius:16px;padding:16px 18px;line-height:1.55;font-weight:700}.door.lk{background:#2A2560;color:#E9E6FF;border:1.5px dashed var(--lamp)}.door.op{background:var(--lamp);color:var(--night)}.door .c{display:block;font:800 26px/1.3 Pretendard,sans-serif;letter-spacing:.04em;margin-top:6px}.door small{display:block;font-weight:500;opacity:.8;margin-top:6px;font-size:13px}
 .msg{margin-top:12px;border-radius:12px;padding:12px 14px;font-weight:700;line-height:1.55}.msg.ok{background:#DDF7EA;color:#14532D}.msg.er{background:#FFE1E6;color:#8A1030}
 .done{text-align:center;padding:10px 0}.done .n{font-size:34px;font-weight:900;color:#16133F}
+.rvg{background:#F3F1FF;border-radius:14px;padding:14px;margin-bottom:10px;color:#16133F;line-height:1.55}.rvg ol{margin:8px 0 12px;padding-left:20px}.rvg li{margin-top:8px}
 .pv img{width:90px;border-radius:8px;margin-top:8px}
 .ev{margin-top:18px;border-radius:16px;padding:14px;background:linear-gradient(135deg,#16133F,#3B1F6E);color:#fff}.ev b{color:#7CF5B8}.ev .t{color:#fff;margin-top:0}.ev select{width:100%;margin-top:8px;color:#16133F;background:#fff}.ev p{margin:6px 0 0;font-size:13px;line-height:1.5;opacity:.85}
 .crew{margin-top:18px;border:2px solid #FF4FA3;border-radius:16px;padding:14px}.crew label{display:flex;gap:8px;align-items:flex-start;font-weight:700;line-height:1.45;margin-top:6px}.crew small{display:block;font-weight:500;color:#5B5790}
+#extBox .ch label{color:#16133F}#extBox .ch small{font-weight:600;color:#5b4fa8}
 .fx{margin-top:14px;border-radius:16px;padding:16px;background:linear-gradient(135deg,#16133F,#3B1F6E);color:#fff}.fx h3{margin:0;font-size:18px;line-height:1.35}.fx h3 b{color:#7CF5B8}.fx p{margin:8px 0 0;font-size:14px;line-height:1.55;opacity:.92}.fx .btn{margin-top:12px;width:100%;display:flex}.fx .res{margin-top:10px;background:rgba(255,255,255,.1);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.55}.fx .qr{background:#fff;border-radius:12px;padding:12px;width:fit-content;margin:12px auto 0}.fx .bar{height:10px;background:rgba(255,255,255,.18);border-radius:99px;margin-top:10px;overflow:hidden}.fx .bar i{display:block;height:100%;background:#7CF5B8;border-radius:99px;transition:width .4s}.fx .url{font-size:12.5px;word-break:break-all;opacity:.8;margin-top:6px;text-align:center}
 </style>
 <script src="/assets/pv.js" defer></script>
@@ -45,7 +47,9 @@
   <h1 class="disp" id="h1">체크인</h1>
   <p class="sub" id="lead">불러오는 중…</p>
   <span class="meta" id="meta" hidden></span>
+  <a class="btn ghost" id="gLink" hidden style="margin-top:10px;padding:10px 16px;font-size:14px">📖 지점 이용 안내 (오시는 길·장비·퇴실 방법)</a>
   <div class="door" id="door" hidden></div>
+  <div class="fx" id="extBox" hidden></div>
   <div class="fx" id="fxBox" hidden></div>
   <div class="tabs" id="tabs" hidden><button data-m="in">① 입실 전 체크인</button><button data-m="out">② 퇴실 후 정산</button></div>
 
@@ -60,10 +64,14 @@
     <div class="msg ok" id="exemptBox" hidden></div>
     <label class="t">사진 후기 이벤트</label>
     <div class="ch"><label><input type="radio" name="rv" value="early">조기입실 1시간</label><label><input type="radio" name="rv" value="drink">음료 2병</label><label><input type="radio" name="rv" value="none" checked>참여 안 함</label></div>
-    <p class="hint">참여하시면 퇴실 후 예약하신 플랫폼에 사진 후기를 남기고, 정산 화면에서 후기 캡처를 올려주세요. <b>후기 첫 줄에 "플레이앤 후기 이벤트 참여(혜택 제공)"라고 꼭 적어주세요</b> — 혜택을 받은 후기는 법에 따라 표시해야 해요. 좋은 말만 써달라는 게 아니에요, 솔직하게 써주세요.</p>
+    <p class="hint">참여하시면 퇴실 후 예약하신 플랫폼에 사진 후기를 남기고, 정산 화면에서 <b>등록이 끝난 후기 화면</b>을 캡처해 올려주세요 (놀면서 찍은 사진만 올리면 접수되지 않아요). <b>후기 첫 줄에 "플레이앤 후기 이벤트 참여(혜택 제공)"라고 꼭 적어주세요</b> — 혜택을 받은 후기는 법에 따라 표시해야 해요. 좋은 말만 써달라는 게 아니에요, 솔직하게 써주세요. <b>네이버 예약·스마트스토어</b>로 예약하셨다면 퇴실 후 주문내역에서 <b>구매확정</b>을 먼저 눌러야 후기 버튼이 생겨요.</p>
     <label class="t">바베큐 사용</label>
     <div class="ch"><label><input type="radio" name="bq" value="1">사용해요</label><label><input type="radio" name="bq" value="0" checked>안 써요</label></div>
     <p class="hint" id="bbqCpHint" hidden></p>
+    <p class="hint" id="bbqPolicy">🍖 1인 1만원 · 비나 눈이 오면 <b>무료 취소</b>, 그 밖의 당일 취소는 장작값 <b id="bbqFee">3만원</b>이 보증금에서 차감돼요.</p>
+    <div id="bbqCx" hidden style="margin:6px 0 4px"><div class="ch"><button type="button" class="btn lamp" id="bbqCxRain" style="padding:8px 12px;font-size:14px">☔ 비나 눈이 와서 바베큐 취소 (무료)</button><button type="button" class="btn" id="bbqCxOther" style="padding:8px 12px;font-size:14px">바베큐 당일 취소 (장작값 <span id="bbqFee2">3만원</span>)</button></div></div>
+    <div class="msg ok" id="bbqCxDone" hidden></div>
+    <p class="hint" id="bbqNvHint" hidden>🍖 네이버 예약은 바베큐를 따로 결제할 수 없어요. 바베큐 신청 인원 × 1만원이 퇴실 정산 때 <b>보증금에서 차감</b>돼요.</p>
     <label class="t">예약하신 곳</label>
     <div class="ch"><label><input type="radio" name="pf" value="스페이스클라우드" checked>스페이스클라우드</label><label><input type="radio" name="pf" value="네이버">네이버</label><label><input type="radio" name="pf" value="홈페이지·기타">홈페이지·기타</label><label><input type="radio" name="pf" value="현금·계좌 직접 예약">현금·계좌 직접 예약</label></div>
     <label class="t">플레이앤은 어떻게 알게 되셨어요? <small style="font-weight:600;color:#5B5790">(필수 · 하나만 골라주세요)</small></label>
@@ -95,18 +103,27 @@
     <div id="items"></div>
     <div id="extraBox" hidden>
       <label class="t">인원 추가 요금 (<span id="exN"></span>명 × 2만원)</label>
-      <div class="ch"><label><input type="radio" name="ex" value="platform">예약할 때 이미 결제 (사장님이 예약 내역 확인)</label><label><input type="radio" name="ex" value="deposit" checked>보증금에서 차감</label></div>
+      <div class="ch" id="exChoice"><label><input type="radio" name="ex" value="platform">예약할 때 이미 결제 (사장님이 예약 내역 확인)</label><label><input type="radio" name="ex" value="deposit" checked>보증금에서 차감</label></div>
+      <p class="hint" id="exNvOut" hidden>스페이스클라우드 외 예약은 늘어난 인원 요금이 보증금에서 차감돼요. 홈페이지 예약은 신청 인원보다 늘어난 만큼만 차감돼요.</p>
     </div>
     <div id="bbqBox" hidden>
       <label class="t">바베큐 (1인 1만원)</label>
-      <div class="it"><div><b>바베큐 먹은 인원</b><small>실제 이용 인원 전체</small></div><div class="st" data-id="__bbq"><button type="button">−</button><span>0</span><button type="button">+</button></div></div>
-      <div class="ch"><label><input type="radio" name="bp" value="platform">스페이스클라우드에서 결제함</label><label><input type="radio" name="bp" value="deposit" checked>결제 안 함 (보증금 차감)</label></div>
+      <div class="it"><div><b>바베큐 신청 인원</b><small>신청한 인원 전체 (1인 1만원)</small></div><div class="st" data-id="__bbq"><button type="button">−</button><span>0</span><button type="button">+</button></div></div>
+      <div class="ch" id="bpBox"><label><input type="radio" name="bp" value="platform">스페이스클라우드에서 결제함</label><label><input type="radio" name="bp" value="deposit" checked>결제 안 함 (보증금 차감)</label></div>
+      <p class="hint" id="bbqNvOut" hidden>스페이스클라우드 외 예약은 바베큐 인원 × 1만원이 보증금에서 차감돼요.</p>
       <div class="it" id="bbqPaidRow" hidden><div><b>스클에서 결제한 인원</b><small>예약 내역의 바베큐 인원 · 호스트가 확인해요</small></div><div class="st" data-id="__bbqpaid"><button type="button">−</button><span>0</span><button type="button">+</button></div></div>
       <p class="hint" id="bbqWarn" hidden></p>
     </div>
     <div id="rvBox" hidden>
-      <label class="t" for="rvf">사진 후기 캡처 (필수)</label>
-      <input id="rvf" type="file" accept="image/*"><div class="pv" id="rvp"></div>
+      <label class="t" for="rvf">후기 작성 완료 화면 (필수)</label>
+      <div class="rvg"><b>후기를 등록한 다음 캡처해 주세요</b>
+        <ol><li>첫 줄에 이 문구를 넣어요<br><span class="acc" style="margin-top:6px"><span id="rvTag">플레이앤 후기 이벤트 참여(혜택 제공)</span><button type="button" id="rvTagCp">복사</button></span></li>
+        <li>누구와 뭘 했는지, 공간·게임·바베큐는 어땠는지 <b>2~3줄 이상</b> 적고 사진을 넣어요. 아쉬운 점도 솔직하게 써주세요.</li>
+        <li><b>등록</b>을 누른 뒤 내가 쓴 후기를 열어 <b>글이 보이게</b> 캡처해요</li></ol>
+        <a class="btn lamp" id="rvGo" target="_blank" rel="noopener" style="display:flex;width:100%">후기 쓰러 가기</a><p class="hint" id="rvHow"></p>
+        <p class="hint" style="color:#B42318;font-weight:700">놀면서 찍은 사진만 올리거나 등록 전 작성 화면을 올리면 접수되지 않아요.</p></div>
+      <input id="rvf" type="file" accept="image/*"><div class="pv" id="rvp"></div><div id="mRv" role="status" aria-live="polite"></div>
+      <p class="hint">올린 화면은 AI(구글 Gemini)가 후기 화면이 맞는지 자동으로 확인해요. 별점이나 내용이 좋은지는 보지 않아요.</p>
     </div>
     <div class="sum" id="sum"></div>
     <button class="btn pink go" id="goOut" type="button">정산 요청하기</button>
@@ -125,7 +142,7 @@
 <script>
 const API="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-settle";
 const $=id=>document.getElementById(id);
-const k=new URLSearchParams(location.search).get("k")||"";
+const k=new URLSearchParams(location.search).get("k")||"";try{if(k)localStorage.setItem("pn_in_k",k)}catch(e){}
 const post=b=>fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({...b,k})}).then(r=>r.json());
 const won=n=>Number(n||0).toLocaleString("ko-KR")+"원";
 const BANKS=["토스뱅크","카카오뱅크","국민","신한","우리","하나","농협","기업","SC제일","새마을금고","우체국","케이뱅크","수협","부산","대구","신협","씨티","광주","전북","경남","제주","산업"];
@@ -149,15 +166,21 @@ async function load(){
   if(!k){$("lead").innerHTML='체크인은 예약 확정 문자에 있는 <b>개인 링크</b>로 들어와야 열려요.<br>문자를 못 찾겠다면 아래로 바로 연락 주세요.<span style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><a class="btn lamp" href="sms:01083395818">문자로 링크 다시 받기</a><a class="btn ghost" href="/help/">AI 상담</a><a class="btn ghost" href="/">홈으로</a></span>';return}
   D=await post({action:"info"}).catch(()=>null);
   if(!D||!D.ok){$("lead").textContent=(D&&D.error)||"잠시 후 다시 시도해 주세요.";return}doorLoad();
-  const dt=new Date(D.date+"T00:00:00");$("meta").textContent=`${D.branch} · ${dt.getMonth()+1}/${dt.getDate()} ${D.pkg}`;$("meta").hidden=false;
+  const dt=new Date(D.date+"T00:00:00");$("meta").textContent=`${D.branch} · ${dt.getMonth()+1}/${dt.getDate()} ${D.pkg}`;$("meta").hidden=false;{const gs={"홍대루프탑점":"hongdae","연남루프탑점":"yeonnam","연트럴파크점":"yeontral"}[D.branch];if(gs){$("gLink").href="/guide/?b="+gs+"&k="+encodeURIComponent(k);$("gLink").hidden=false}}
   $("accTxt").textContent=D.account;$("depAmt").textContent=won(D.rules.deposit);
   if(D.exempt){$("depHint").hidden=true;$("exemptBox").hidden=false;$("exemptBox").innerHTML="👑 N CREW 레전드 멤버라 <b>보증금 없이</b> 이용하세요. 입금자명 칸엔 이름만 적어주시면 돼요. 퇴실 후 쓰신 물품 금액만 정산해요."}
   else if(D.crew&&D.crew.lv>=2){$("exemptBox").hidden=false;$("exemptBox").textContent=(D.checkin&&D.checkin.review==="drink")?"N CREW 혜택: 물 2병 무료 (음료는 후기 이벤트로 받아서 1회 방문 음료 2병 한도 적용)":"N CREW 혜택: 음료 2병 + 물 2병은 정산에서 자동으로 빠져요."}
   if(D.prefill&&!D.checkin){const f=D.prefill;if(f.headcount)$("hc").value=f.headcount;if(f.depositor)$("dp").value=f.depositor;if(f.review){const r=document.querySelector(`[name=rv][value="${f.review}"]`);if(r)r.checked=true}if(f.bbq!=null){const r=document.querySelector(`[name=bq][value="${f.bbq?1:0}"]`);if(r)r.checked=true}const pr=document.querySelector(`[name=pf][value="${f.platform}"]`);if(pr)pr.checked=true;if(f.headcount)$("hc").oninput&&setTimeout(()=>$("hc").oninput(),0)}
+  const nvH=()=>{const b=document.querySelector("[name=bq]:checked"),p=document.querySelector("[name=pf]:checked");$("bbqNvHint").hidden=!(b&&b.value==="1"&&p&&p.value==="네이버")};document.querySelectorAll("[name=bq],[name=pf]").forEach(x=>x.addEventListener("change",nvH));document.querySelectorAll("[name=pf]").forEach(x=>x.addEventListener("change",()=>$("hc").oninput&&$("hc").oninput()));setTimeout(nvH,0);
+  const BF=D.rules.bbq_cancel_fee||30000;$("bbqFee").textContent=won(BF);$("bbqFee2").textContent=won(BF);
+  const isNv=()=>{const p=document.querySelector("[name=pf]:checked");return p?p.value==="네이버":D.platform==="naver"};
+  const cxShow=()=>{const c=D.checkin;if(!c)return;if(c.bbq_cancel){const x=c.bbq_cancel;$("bbqCx").hidden=true;$("bbqCxDone").hidden=false;$("bbqCxDone").innerHTML=x.reason==="rain"?"☔ 바베큐 비·눈 취소 접수됐어요 (무료)":`바베큐 당일 취소 접수됐어요 · 장작값 ${won(x.fee)}은 퇴실 정산 때 보증금에서 차감돼요`;document.querySelectorAll("[name=bq]").forEach(r=>{r.disabled=true;if(r.value==="0")r.checked=true})}else $("bbqCx").hidden=!c.bbq};
+  const cxGo=async rs=>{const rain=rs==="rain";if(!confirm(rain?"비나 눈 때문에 바베큐를 취소할까요? 무료로 취소돼요.":`바베큐를 취소할까요? 장작값 ${won(BF)}이 보증금에서 차감돼요.`))return;const r=await post({action:"bbq_cancel",reason:rs}).catch(()=>({ok:false,error:"연결이 불안정해요. 다시 눌러주세요"}));if(!r.ok){alert(r.error);return}D.checkin.bbq=false;D.checkin.bbq_cancel=r.cancel;cxShow()};
+  $("bbqCxRain").onclick=()=>cxGo("rain");$("bbqCxOther").onclick=()=>cxGo("other");setTimeout(cxShow,0);
   if(D.platform&&!D.checkin){const v={naver:"네이버",site:"홈페이지·기타",spacecloud:"스페이스클라우드"}[D.platform];const r=document.querySelector(`[name=pf][value="${v}"]`);if(r)r.checked=true}
   $("accCp").onclick=async()=>{try{await navigator.clipboard.writeText(D.account.replace(/\s*\(.*\)/,""));$("accCp").textContent="복사됨"}catch(e){}};
   $("hc").oninput=()=>{const n=+$("hc").value,b=D.rules.base_people,ex=Math.max(0,n-b),dp=(D.rules.items.find(x=>x.id==="disposable")||{price:0}).price;
-    $("hcHint").innerHTML=n>0?`인원수대로 정산돼요: ${ex?`기본 ${b}명 + <b>추가 ${ex}명 × ${won(D.rules.extra_person)} = ${won(ex*D.rules.extra_person)}</b> (예약 때 안 냈으면 보증금에서 차감)`:`기본 ${b}명 안이라 인원 추가 요금 없음`} · 일회용품 쓰면 ${n}명 × ${won(dp)}${n>=2?`<br>🎁 ${n}명 전원 N CREW 가입하면 <b>퇴실 1시간 무료 연장</b> (체크인 후 위에서 QR로 1분)`:""}<br><span style="color:#B42318">실제 이용 인원이 더 많으면 CCTV 확인 후 1인당 ${won(D.rules.extra_person)}이 보증금에서 차감돼요.</span>`:""};
+    $("hcHint").innerHTML=n>0?`인원수대로 정산돼요: ${ex?`기본 ${b}명 + <b>추가 ${ex}명 × ${won(D.rules.extra_person)} = ${won(ex*D.rules.extra_person)}</b> (${isNv()?"네이버 예약은 따로 결제가 안 돼서 보증금에서 차감":"예약 때 안 냈으면 보증금에서 차감"})`:`기본 ${b}명 안이라 인원 추가 요금 없음`} · 일회용품 쓰면 ${n}명 × ${won(dp)}${n>=2?`<br>🎁 ${n}명 전원 N CREW 가입하면 <b>퇴실 1시간 무료 연장</b> (체크인 후 위에서 QR로 1분)`:""}<br><span style="color:#B42318">실제 이용 인원이 더 많으면 CCTV 확인 후 1인당 ${won(D.rules.extra_person)}이 보증금에서 차감돼요.</span>`:""};
   if(D.worlds){$("wBox").hidden=false;$("wTitle").textContent=D.worlds.title;$("wPay").textContent=won(D.pick?D.pick_payout:D.worlds.payout);$("wTier").textContent=D.worlds.tier||"";const f=new Date(D.worlds.final+"T00:00:00");$("wFinal").textContent=`${f.getMonth()+1}/${f.getDate()}`;
     if(D.pick){$("wp").innerHTML=`<option>${D.pick} (제출 완료)</option>`;$("wp").disabled=true;teamBox()}
     else if(!D.worlds.open){$("wp").innerHTML="<option>예측 마감됐어요</option>";$("wp").disabled=true}
@@ -166,7 +189,7 @@ async function load(){
   if(!D.member){$("crBox").hidden=false;$("crJ").onchange=()=>{$("crMl").hidden=!$("crJ").checked;if(!$("crJ").checked){$("crM").checked=false;$("crN").checked=false;$("crNl").hidden=true}};$("crM").onchange=()=>{$("crNl").hidden=!$("crM").checked;if(!$("crM").checked)$("crN").checked=false}}
   if(D.status==="paid"||D.status==="submitted"||D.status==="hold"){return renderDone()}
   if(D.checkin){const c=D.checkin;$("hc").value=c.headcount;$("dp").value=c.depositor;$("bk").value=c.bank;$("ac").placeholder=c.account+" (다시 입력하면 바뀌어요)";$("ac").required=false;document.querySelectorAll("[name=fv]").forEach(x=>x.required=false);
-    document.querySelector(`[name=rv][value=${c.review}]`).checked=true;document.querySelector(`[name=bq][value="${c.bbq?1:0}"]`).checked=true;$("hc").oninput()}
+    document.querySelector(`[name=rv][value=${c.review}]`).checked=true;document.querySelector(`[name=bq][value="${c.bbq?1:0}"]`).checked=true;{const pr=c.platform&&document.querySelector(`[name=pf][value="${c.platform}"]`);if(pr)pr.checked=true}$("hc").oninput()}
   $("tabs").hidden=false;show(D.checkin&&mode!=="in"?"out":(D.checkin?mode:"in"));
 }
 function teamBox(){if(!D.group)return;const c=D.crew||{joined:0,need:0},url=`https://playn.kr/team/?g=${D.group}`;$("wTeam").hidden=false;
@@ -181,7 +204,7 @@ $("fin").onsubmit=async e=>{e.preventDefault();
   $("goIn").disabled=false;
   if(!r.ok)return msg("mIn",r.error||"다시 시도해 주세요");
   doorLoad().then(()=>{if(!$("door").hidden)$("door").scrollIntoView({behavior:"smooth",block:"center"})});msg("mIn","체크인 완료! 위 카드에서 보증금 입금 캡처를 올리면 입실 비밀번호가 나와요 🙏<br>🎁 맨 위에서 친구들 전원 N CREW 가입하면 퇴실 1시간 무료 연장돼요<br>퇴실 후 이 링크 ② 탭에서 쓰신 물품만 체크해 주세요."+(r.joined?"<br>N CREW 가입 완료 🎉":"")+(r.picked?`<br>롤드컵 예측 <b>${r.picked}</b> 접수! 팀 링크를 단톡방에 공유해 주세요 (문자로도 보냈어요)`:""),true);
-  D=await post({action:"info"});fxRender();if(D.member)$("crBox").hidden=true;if(D.pick){$("wp").innerHTML=`<option>${D.pick} (제출 완료)</option>`;$("wp").disabled=true;teamBox()}};
+  D=await post({action:"info"});fxRender();extRender();if(D.member)$("crBox").hidden=true;if(D.pick){$("wp").innerHTML=`<option>${D.pick} (제출 완료)</option>`;$("wp").disabled=true;teamBox()}};
 function stepper(id,max=99){return `<div class="st" data-id="${id}"><button type="button">−</button><span>${Q[id]||0}</span><button type="button">+</button></div>`}
 function renderOut(){
   const no=!D.checkin;["extraBox","bbqBox","rvBox","sum","goOut"].forEach(i=>$(i).hidden=no);
@@ -197,13 +220,13 @@ function renderOut(){
   const dsync=()=>document.querySelectorAll("#dispTg button").forEach(b=>b.classList.toggle("on",(b.dataset.v==="1")===!!Q.disposable));dsync();
   document.querySelectorAll("#dispTg button").forEach(b=>b.onclick=()=>{Q.disposable=b.dataset.v==="1"?hc:0;dsync();calc()});
   const ex=D.checkin.headcount-D.rules.base_people;$("extraBox").hidden=ex<=0;$("exN").textContent=ex;
-  $("bbqBox").hidden=!D.checkin.bbq;$("rvBox").hidden=D.checkin.review==="none";$("drinkNote").hidden=D.checkin.review!=="drink";
+  $("bbqBox").hidden=!D.checkin.bbq;if(D.prepay===false||(D.prepay==null&&D.platform==="naver")){document.querySelector("[name=bp][value=deposit]").checked=true;$("bpBox").hidden=true;$("bbqNvOut").hidden=false;document.querySelector("[name=ex][value=deposit]").checked=true;$("exChoice").hidden=true;$("exNvOut").hidden=false}$("rvBox").hidden=D.checkin.review==="none";if(D.review&&/^https:/.test(D.review.url||"")){$("rvGo").href=D.review.url;$("rvGo").textContent=`${D.review.name}에 후기 쓰러 가기`;$("rvHow").textContent=D.review.how||""}else $("rvGo").hidden=true;$("drinkNote").hidden=D.checkin.review!=="drink";
   document.querySelectorAll("#fout .st").forEach(s=>{const id=s.dataset.id,[m,v,p]=s.children;
     m.onclick=()=>{Q[id]=Math.max(0,(Q[id]||0)-1);v.textContent=Q[id];calc()};p.onclick=()=>{Q[id]=Math.min(99,(Q[id]||0)+1);v.textContent=Q[id];calc()}});
   document.querySelectorAll("[name=ex],[name=bp]").forEach(r=>r.onchange=calc);calc()}
 function calc(){const R=D.rules,L=[["기본 쓰레기봉투",R.bag_base]];
   R.items.forEach(it=>{if(Q[it.id])L.push([`${it.name.replace(/\s*\(.*\)/,"")} ${Q[it.id]}${it.unit}`,Q[it.id]*it.price])});
-  const ex=D.checkin.headcount-R.base_people;if(ex>0&&document.querySelector("[name=ex]:checked").value==="deposit")L.push([`인원 추가 ${ex}명`,ex*R.extra_person]);
+  const ex=D.checkin.headcount-Math.max(R.base_people,D.prepaid_head||0);if(ex>0&&document.querySelector("[name=ex]:checked").value==="deposit")L.push([`인원 추가 ${ex}명`,ex*R.extra_person]);if(D.checkin.bbq_cancel&&D.checkin.bbq_cancel.reason!=="rain")L.push(["바베큐 당일 취소 (장작값)",D.checkin.bbq_cancel.fee]);
   const pl=document.querySelector("[name=bp]:checked").value==="platform";$("bbqPaidRow").hidden=!pl;
   if(Q.__bbqpaid>(Q.__bbq||0)){Q.__bbqpaid=Q.__bbq||0;document.querySelector('[data-id=__bbqpaid] span').textContent=Q.__bbqpaid}
   if(D.checkin.bbq&&Q.__bbq){const paid=pl?(Q.__bbqpaid||0):0,un=Q.__bbq-paid;
@@ -215,11 +238,25 @@ function calc(){const R=D.rules,L=[["기본 쓰레기봉투",R.bag_base]];
   const t=Math.max(0,L.reduce((a,l)=>a+l[1],0));
   if(D.exempt){$("sum").innerHTML=L.map(l=>`<div class="l"><span>${l[1]<0?"+":"·"} ${l[0]}</span><span>${won(Math.abs(l[1]))}</span></div>`).join("")+`<div class="big"><span>정산할 금액 (보증금 면제)</span><em>${won(t)}</em></div><p class="hint">제출 후 ${D.account}로 입금해 주세요.</p>`;return}
   $("sum").innerHTML=`<div class="l"><span>보증금</span><span>${won(R.deposit)}</span></div>`+L.map(l=>`<div class="l"><span>${l[1]<0?"+ ":"− "}${l[0]}</span><span>${l[1]<0?"+":""}${won(Math.abs(l[1]))}</span></div>`).join("")+`<div class="big"><span>환급 예정</span><em>${won(Math.max(0,R.deposit-t))}</em></div>`+(t>R.deposit?`<p class="hint" style="color:#ff8a8a">차감액이 보증금보다 ${won(t-R.deposit)} 많아요. 제출 후 ${D.account}로 추가 입금 부탁드려요.</p>`:"")}
-$("rvf").onchange=async e=>{const f=e.target.files[0];if(!f)return;img=await shrink(f);$("rvp").innerHTML=`<img src="${img}">`};
+// 2026-12-31 후기 캡처 자동 확인: rvS = ""(없음) wait(확인 중) pass retry(다시) owner(사장님 확인)
+let rvS="",rvN=0,rvSeq=0;
+$("rvTagCp").onclick=async()=>{try{await navigator.clipboard.writeText($("rvTag").textContent);$("rvTagCp").textContent="복사됨"}catch(e){}};
+$("rvf").onchange=async e=>{const f=e.target.files[0];if(!f)return;const q=++rvSeq;rvS="wait";
+  try{img=await shrink(f)}catch(x){rvS="";img="";return msg("mRv","사진을 다시 골라주세요")}
+  $("rvp").innerHTML=`<img src="${img}" alt="올린 후기 화면">`;$("mRv").innerHTML='<p class="hint">후기 화면인지 확인하고 있어요. 10초쯤 걸려요…</p>';
+  const r=await fetch("https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-review-check",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"check",k,image:img})}).then(x=>x.json()).catch(()=>null);
+  if(q!==rvSeq)return;
+  if(!r||!r.ok){rvS="owner";return msg("mRv","자동 확인이 안 돼서 호스트가 직접 볼게요. 그대로 정산 요청하시면 돼요.",true)}
+  rvS=r.v;if(r.v==="pass")return msg("mRv","후기 확인됐어요. 고맙습니다!",true);
+  if(r.v==="owner")return msg("mRv",`${r.why}. 후기 화면이 맞으면 그대로 정산 요청해 주세요. 호스트가 직접 확인할게요.`,true);
+  rvN++;msg("mRv",`${r.why}.<br>위 순서대로 후기를 등록하고 다시 캡처해 주세요.`+(rvN>1?'<br><button type="button" class="btn" id="rvAsk" style="margin-top:10px">후기 화면이 맞아요, 호스트에게 확인 요청</button>':""));
+  if($("rvAsk"))$("rvAsk").onclick=()=>{rvS="owner";msg("mRv","호스트가 직접 확인할게요. 그대로 정산 요청해 주세요. 후기 화면이 아니면 환급이 늦어져요.",true)}};
 function shrink(f){return new Promise(r=>{const i=new Image();i.onload=()=>{const s=Math.min(1,1400/Math.max(i.width,i.height)),c=document.createElement("canvas");c.width=i.width*s;c.height=i.height*s;c.getContext("2d").drawImage(i,0,0,c.width,c.height);r(c.toDataURL("image/jpeg",.82))};i.src=URL.createObjectURL(f)})}
 $("goOut").onclick=async()=>{
   if(D.checkin.review!=="none"&&!img&&!D.review_ok)return msg("mOut","후기 이벤트 참여하셨으면 사진 후기 캡처를 꼭 올려주세요 (환급 신청 필수)");
-  if(D.checkin.bbq&&!Q.__bbq&&!confirm("바베큐 인원이 0명이에요. 바베큐를 안 하셨나요?"))return;
+  if(D.checkin.review!=="none"&&img&&rvS==="wait")return msg("mOut","후기 화면을 확인하고 있어요. 잠시 뒤 다시 눌러주세요.");
+  if(D.checkin.review!=="none"&&img&&rvS==="retry")return msg("mOut","후기 등록이 끝난 화면을 다시 올려주세요. 사진만으로는 접수되지 않아요.");
+  if(D.checkin.bbq&&!Q.__bbq&&!confirm("바베큐 신청 인원이 0명이에요. 바베큐를 안 하셨으면 체크인 탭의 '바베큐 취소'로 취소해 주세요. 그대로 제출할까요?"))return;
   $("goOut").disabled=true;$("goOut").textContent="보내는 중…";
   const items={};D.rules.items.forEach(it=>items[it.id]=Q[it.id]||0);
   const r=await post({action:"checkout",items,extra_paid:(document.querySelector("[name=ex]:checked")||{}).value,bbq_paid:D.checkin.bbq?document.querySelector("[name=bp]:checked").value:"none",bbq_people:Q.__bbq||0,bbq_paid_people:Q.__bbqpaid||0,review_image:img}).catch(()=>({ok:false,error:"연결이 불안정해요. 다시 눌러주세요"}));
@@ -234,13 +271,32 @@ function renderDone(){$("ugcBox").hidden=false;$("tabs").hidden=true;$("fin").hi
   const c={...(D.calc||{})};const paid=D.status==="paid";if(!D.deposit_ok&&c.expect!=null)c.refund=c.expect;
   if(c.exempt){$("tabs").hidden=true;$("fin").hidden=true;$("fout").hidden=true;$("h1").textContent="이용 정산";$("lead").textContent=paid?"정산이 끝났어요. 이용해 주셔서 감사합니다!":"정산 요청이 접수됐어요. 아래 금액만 입금해 주시면 끝이에요.";
    $("fdone").hidden=false;$("fdone").innerHTML=`<div class="done"><div class="hint">👑 레전드 · 보증금 면제 · ${paid?"정산 완료":"입금할 금액"}</div><div class="n">${won(c.owed)}</div></div><div class="sum">${c.lines.map(l=>`<div class="l"><span>${l.amount<0?"+":"·"} ${l.name}</span><span>${won(Math.abs(l.amount))}</span></div>`).join("")}</div>`+(paid?"":`<div class="acc" style="margin-top:10px"><span>${D.account}</span></div>`);return}
-  $("lead").textContent=paid?"환급이 끝났어요. 이용해 주셔서 감사합니다!":"정산 요청이 접수됐어요. 확인 후 1~2일 안에 환급해 드리고 문자로 알려드려요.";
+  // 2026-11-02: 사용내역 체크 전(자동 정산)이거나 후기 이벤트 참여 후 캡처가 없으면 환급 절차가 시작되지 않음을 안내
+  const noOut=!paid&&!!(c.opt&&c.opt.auto),noRv=!paid&&D.checkin&&D.checkin.review!=="none"&&!D.review_ok;
+  $("lead").textContent=paid?"환급이 끝났어요. 이용해 주셔서 감사합니다!":(noOut||noRv)?"아직 보증금 환급 절차가 시작되지 않았어요. 아래 항목을 마쳐 주세요.":"정산 요청이 접수됐어요. 확인 후 1~2일 안에 환급해 드리고 문자로 알려드려요.";
   $("fdone").hidden=false;$("fdone").innerHTML=`<div class="done"><div class="hint">${paid?"환급 완료":D.deposit_ok?"환급 예정":"보증금 입금 확인 후 환급 예정"}</div><div class="n">${won(c.refund)}</div></div>`+(c.lines?`<div class="sum"><div class="l"><span>보증금</span><span>${won(c.deposit)}</span></div>${c.lines.map(l=>`<div class="l"><span>${l.amount<0?"+ ":"− "}${l.name}</span><span>${l.amount<0?"+":""}${won(Math.abs(l.amount))}</span></div>`).join("")}<div class="big"><span>환급</span><em>${won(c.refund)}</em></div></div>`:"")+
   (D.deposit_ok?`<p class="hint">✅ 보증금 입금 확인됨</p>`:`<div class="msg er">보증금 입금이 아직 확인되지 않았어요. 입금 전에는 환급할 수 없어요.<br><b>${D.account}</b> · ${won(D.rules.deposit)}<br>입금자명: 체크인 때 적은 이름</div>`)+
-  (D.checkin&&D.checkin.review&&D.checkin.review!=="none"&&!paid?(D.review_state==="rejected"?`<div class="msg er">올려주신 사진이 후기 캡처로 확인되지 않았어요${D.review_note?` (${String(D.review_note).replace(/[<>&"]/g,c=>({"<":"&lt;",">":"&gt;","&":"&amp;",'"':"&quot;"})[c])})`:""}.<br>예약하신 곳에 사진 후기를 남긴 뒤, 작성한 후기가 보이는 화면을 캡처해서 아래 버튼으로 다시 올려주세요.</div>`:D.review_state==="approved"?`<p class="hint">✅ 후기 캡처 확인됨</p>`:`<p class="hint">📸 후기 캡처를 호스트가 확인하고 있어요. 확인되면 환급이 진행돼요.</p>`):"")+
-  (paid?"":`<button class="btn go" id="reEdit" type="button" style="display:flex;margin-top:10px">${D.review_state==="rejected"?"후기 캡처 다시 올리기":"사용 내역 수정해서 다시 보내기"}</button>`)+
+  ((noOut||noRv)?`<div class="msg er">${noOut?"🧾 퇴실 사용내역 체크가 아직 안 됐어요.<br>":""}${noRv?"📸 후기 이벤트에 참여하셨는데 사진 후기 캡처가 아직 없어요.<br>":""}마치셔야 보증금 환급 절차가 진행돼요. 퇴실 후에 해도 괜찮아요.</div>`:"")+
+  (paid?"":`<button class="btn go" id="reEdit" type="button" style="display:flex;margin-top:10px">${noOut?"퇴실 사용내역 체크하기":noRv?"후기 캡처 올리기":"사용 내역 수정해서 다시 보내기"}</button>`)+
   (D.member?"":`<a class="btn lamp go" href="/?from=settle#crew" style="display:flex">N CREW 가입하고 다음 예약 20% 받기</a>`);
   if($("reEdit"))$("reEdit").onclick=()=>{$("fdone").hidden=true;$("tabs").hidden=false;show("out")}}
+
+// ── 2026-12-06 유료 연장 직접 선택: 퇴실 90분 전 마감 (그 뒤엔 청소 매니저님이 출발해서 연장 불가) ──
+async function extRender(){
+  const b=$("extBox");if(!D||!D.checkin||["submitted","hold","paid"].includes(D.status)){b.hidden=true;return}
+  const w=await post({action:"ext_info"}).catch(()=>null);if(!w||!w.ok){b.hidden=true;return}
+  const won=n=>Number(n).toLocaleString()+"원",dl=hm(w.deadline);
+  const done=(w.confirmed||[]).length?`<p>✅ 연장 확정: 퇴실 <b>${hm(w.orig_end)}</b> (청소 매니저님께도 알렸어요)</p>`:"";
+  if(!w.open&&!done&&location.hash!=="#ext"){b.hidden=true;return}
+  b.hidden=false;
+  b.innerHTML=`<h3>⏰ 퇴실 <b>${hm(w.orig_end)}</b> · 더 놀고 싶으면 연장</h3>${done}`+(w.open?`<p>${dl}까지 골라 주세요. 그 뒤에는 청소 매니저님이 출발해서 연장을 받을 수 없어요.</p><div class="ch" style="margin-top:10px">${w.options.map(o=>`<label><input type="radio" name="exh" value="${o.hours}">${o.hours}시간 · ${hm(o.new_end)}까지<br><small>${won(o.price)}</small></label>`).join("")}</div><button class="btn lamp" id="extGo" type="button" style="width:100%;margin-top:10px">연장 확정하기</button><div id="extRes"></div>`:`<p>${w.reason||"연장이 어려워요"}</p>`);
+  if(location.hash==="#ext")setTimeout(()=>b.scrollIntoView({behavior:"smooth",block:"start"}),300);
+  const g=$("extGo");if(!g)return;
+  g.onclick=async()=>{const r0=document.querySelector("[name=exh]:checked");if(!r0){$("extRes").innerHTML='<div class="res">연장할 시간을 골라 주세요</div>';return}
+    g.disabled=true;g.textContent="확인 중… (최대 1분)";
+    const r=await post({action:"ext_request",hours:Number(r0.value)}).catch(()=>({ok:false}));
+    if(!r.ok){g.disabled=false;g.textContent="연장 확정하기";$("extRes").innerHTML=`<div class="res">${r.error||"다시 시도해 주세요"}</div>`;return}
+    b.innerHTML=`<h3>🎉 연장 확정! 퇴실 <b>${hm(r.new_end)}</b></h3><p>연장 요금 ${won(r.price)} 입금 안내를 문자로 보냈어요. 청소 매니저님께도 바뀐 퇴실 시간을 알렸어요.</p>`}}
 
 // ── N CREW 전원 가입 → 퇴실 1시간 무료 연장 ──
 const hm=t=>t?t.slice(11,16):"";
@@ -266,6 +322,6 @@ async function fxRender(){
     $("fxShare").onclick=async()=>{const t="플레이앤 N CREW 가입하고 우리 퇴실 1시간 무료로 연장하자! 1분이면 돼 👉 "+url;try{if(navigator.share)await navigator.share({text:t});else{await navigator.clipboard.writeText(t);$("fxShare").textContent="복사됨"}}catch(e){}}}
   clearTimeout(fxT);if(r.status==="open"||r.status==="completing")fxT=setTimeout(fxPoll,8000)}
 async function fxPoll(){const r=await post({action:"fx_status"}).catch(()=>null);if(r&&r.ok&&r.started){const t=$("fxBox").querySelector("p b");if(r.status!=="open"||!t||t.textContent!==`${r.joined}/${r.need}명`)return fxRender()}fxT=setTimeout(fxPoll,8000)}
-load().catch(()=>{}).finally(fxRender);
+load().catch(()=>{}).finally(()=>{fxRender();extRender()});
 </script>
 </body></html>
