@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16133F">
+<title>라이어 게임: 휴대폰 하나로 바로 하기 | 플레이앤</title>
+<meta name="description" content="휴대폰 하나를 돌려 보면서 하는 라이어 게임이에요. 단어 120개가 들어 있고 3명부터 10명까지 돼요. 라이어 본인도 모르는 바보 라이어 방식도 고를 수 있어요.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://playn.kr/liar/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://playn.kr/liar/">
+<meta property="og:title" content="휴대폰 하나로 라이어 게임 해요"><meta property="og:description" content="휴대폰 하나를 돌려 보면서 하는 라이어 게임이에요. 단어 120개가 들어 있고 3명부터 10명까지 돼요. 라이어 본인도 모르는 바보 라이어 방식도 고를 수 있어요."><meta property="og:image" content="https://playn.kr/assets/og.png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pretendard.css"><link rel="stylesheet" href="/assets/base.css"><link rel="stylesheet" href="/assets/tool.css">
+<script src="/assets/pv.js" defer></script>
+<style>.pl{text-align:center;padding:26px 16px}.st{color:var(--mute);font-weight:700;font-variant-numeric:tabular-nums}.who{font-size:24px!important;margin-top:4px}.wd{background:var(--deep);border-radius:16px;margin-top:16px;padding:26px 12px;min-height:170px;display:grid;place-content:center;gap:10px}.wd span{font:400 clamp(40px,13vw,62px)/1.2 "Black Han Sans",Pretendard,sans-serif;color:var(--lamp)}.wd .q0{color:var(--mute)}.wd small{color:var(--mute);font-size:15px}.wd ol{text-align:left;font-size:19px;font-weight:700;line-height:1.7;padding-left:28px}#pb .btn{min-height:56px;font-size:17px;flex:1 1 40%}</style></head><body>
+<header class="top"><div class="wrap"><a class="logo" href="/"><img src="/assets/brand/logo/playn_logo.svg" alt="플레이앤 PlayN" width="96" height="26" style="height:1.15em;width:auto;display:block"></a><nav><a href="/for/club/">동아리·회사 대관</a><a href="/#crew" class="join">N CREW 가입</a></nav></div></header>
+<main>
+<h1 class="disp">휴대폰 하나로<br><em>라이어 게임 해요</em></h1>
+<p class="lead">한 명씩 돌려 보고 말로 찾아요. 앱을 깔거나 가입할 필요 없어요.</p>
+<section class="box" id="set">
+<div class="q"><h2>몇 명이에요?</h2><div class="seg" role="group" data-k="n"><button type="button" data-v="3" aria-pressed="false">3명</button><button type="button" data-v="4" aria-pressed="false">4명</button><button type="button" data-v="5" aria-pressed="true">5명</button><button type="button" data-v="6" aria-pressed="false">6명</button><button type="button" data-v="7" aria-pressed="false">7명</button><button type="button" data-v="8" aria-pressed="false">8명</button><button type="button" data-v="9" aria-pressed="false">9명</button><button type="button" data-v="10" aria-pressed="false">10명</button></div></div>
+<div class="q"><h2>라이어는 어떻게 할까요?</h2><div class="seg" role="group" data-k="m"><button type="button" data-v="f" aria-pressed="true">본인도 모르게</button><button type="button" data-v="l" aria-pressed="false">본인만 알게</button></div><p class="h" id="mt"></p></div>
+<div class="q"><h2>단어 종류</h2><div class="seg" role="group" data-k="c"><button type="button" data-v="" aria-pressed="true">아무거나</button><button type="button" data-v="음식" aria-pressed="false">음식</button><button type="button" data-v="장소" aria-pressed="false">장소</button><button type="button" data-v="동물" aria-pressed="false">동물</button><button type="button" data-v="물건" aria-pressed="false">물건</button><button type="button" data-v="놀거리" aria-pressed="false">놀거리</button></div></div>
+<div class="q"><h2><label for="nm">이름 (안 넣어도 돼요)</label></h2><input id="nm" placeholder="예: 민수, 지훈, 현우, 준호, 태영" style="margin-top:8px"></div>
+<button type="button" class="btn lamp" id="go">시작하기</button></section>
+<section class="box pl" id="play" hidden><p class="st" id="st"></p><h2 id="pt" tabindex="-1" class="who"></h2><div class="wd" id="wd" aria-live="polite"></div><div class="bt" id="pb"></div></section>
+<section class="box"><h2>이렇게 해요</h2><details open><summary>순서</summary><ul><li>휴대폰을 돌리면서 자기 단어만 봐요</li><li>첫 사람부터 단어를 한마디씩 설명해요</li><li>수상한 사람을 투표로 골라요</li></ul></details>
+<details><summary>본인도 모르게가 뭐예요?</summary><p>한 명만 비슷한 다른 단어를 봐요. 화면에 아무 표시가 없어서 설명을 듣다가 혼자 눈치채야 해요.</p></details>
+<details><summary>본인만 알게는요?</summary><p>라이어 화면에는 단어 대신 라이어라고 나와요. 걸려도 단어를 맞히면 라이어가 이겨요.</p></details></section>
+<p class="legal"></p>
+</main>
+<footer><div class="wrap"><div class="row"><span>플레이앤 Play N 게임파티룸</span><span><a href="https://www.instagram.com/playn_no.1/">@playn_no.1</a></span><a href="/for/club/">동아리·회사 대관</a><a href="/privacy/">개인정보처리방침</a></div></div></footer>
+<script>
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches,go=(id,h)=>{$(id).hidden=false;$(h).focus({preventScroll:true});$(id).scrollIntoView({behavior:calm?"auto":"smooth"})};
+async function copy(t,b,o){try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement("textarea");a.value=t;document.body.append(a);a.select();document.execCommand("copy");a.remove()}b.textContent="복사했어요";setTimeout(()=>b.textContent=o,1600)}
+const rnd=n=>{const a=new Uint32Array(1),m=Math.floor(4294967296/n)*n;do crypto.getRandomValues(a);while(a[0]>=m);return a[0]%n},mix=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||"null");localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+const W={"음식":[["떡볶이","라볶이"],["김밥","주먹밥"],["짜장면","짬뽕"],["삼겹살","목살"],["치킨","닭강정"],["붕어빵","호떡"],["냉면","막국수"],["돈가스","생선가스"],["라면","우동"],["피자","파전"],["아이스크림","빙수"],["햄버거","샌드위치"],["순대","곱창"],["만두","딤섬"],["식혜","수정과"]],"장소":[["편의점","마트"],["노래방","PC방"],["영화관","공연장"],["찜질방","수영장"],["학교","학원"],["지하철","버스"],["병원","약국"],["놀이공원","동물원"],["도서관","서점"],["공항","기차역"],["카페","빵집"],["캠핑장","펜션"]],"동물":[["강아지","늑대"],["고양이","호랑이"],["토끼","햄스터"],["펭귄","오리"],["고래","상어"],["말","당나귀"],["개구리","두꺼비"],["악어","도마뱀"],["독수리","부엉이"],["거북이","달팽이"]],"물건":[["이어폰","헤드셋"],["우산","양산"],["칫솔","빗"],["베개","쿠션"],["냉장고","에어컨"],["시계","달력"],["거울","창문"],["지갑","가방"],["운동화","슬리퍼"],["키보드","피아노"],["안경","선글라스"],["의자","침대"],["수건","휴지"]],"놀거리":[["볼링","당구"],["스키","스케이트"],["축구","농구"],["낚시","조개잡이"],["방탈출","보드게임"],["줄넘기","훌라후프"],["불꽃놀이","캠프파이어"],["윷놀이","화투"],["등산","산책"],["눈싸움","물총싸움"]]};
+const A={n:5,m:"f",c:""},MT={f:"한 명만 비슷한 다른 단어를 봐요. 본인도 몰라요.",l:"라이어 화면에는 라이어라고 나와요."};let G=null,used=LS("pn_liar")||[];
+const names=()=>{const a=$("nm").value.split(/[,\n]+/).map(s=>s.trim().slice(0,10)).filter(Boolean);return Array.from({length:A.n},(_,i)=>a[i]||`${i+1}번`)};
+document.querySelectorAll(".seg").forEach(s=>s.onclick=e=>{const b=e.target.closest("button");if(!b)return;s.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));A[s.dataset.k]=s.dataset.k==="n"?+b.dataset.v:b.dataset.v;$("mt").textContent=MT[A.m]});$("mt").textContent=MT.f;
+function draw(){const cs=A.c?[A.c]:Object.keys(W),all=cs.flatMap(c=>W[c].map(p=>[c,p]));let f=all.filter(x=>!used.includes(x[1][0]));if(!f.length){used=used.filter(w=>!all.some(x=>x[1][0]===w));f=all}const[c,p]=f[rnd(f.length)],s=rnd(2);used.push(p[0]);LS("pn_liar",used);return{c,w:p[s],o:p[1-s]}}
+const btn=(t,f,g)=>{const b=document.createElement("button");b.type="button";b.className="btn "+(g?"ghost":"lamp");b.textContent=t;b.onclick=f;return b};
+function view(st,t,w,bs){$("st").textContent=st;$("pt").textContent=t;$("wd").innerHTML=w;$("pb").replaceChildren(...bs);$("pt").focus({preventScroll:true});$("play").scrollIntoView({behavior:"auto"})}
+function start(){const d=draw();G={...d,N:names(),L:rnd(A.n),F:rnd(A.n),m:A.m,i:0};$("set").hidden=true;$("play").hidden=false;pass()}
+function pass(){const n=G.N[G.i];view(`${G.i+1} / ${G.N.length}`,`${n} 차례`,`<span class="q0">?</span><small>${E(n)}만 보세요</small>`,[btn("내 단어 보기",()=>{const li=G.i===G.L,x=li?(G.m==="f"?G.o:"라이어"):G.w;view(`${G.i+1} / ${G.N.length}`,`${n} 차례`,`<span>${E(x)}</span><small>${G.m==="l"&&li?`종류는 ${G.c}예요. 들키지 마세요`:"외웠으면 가리고 넘기세요"}</small>`,[btn(G.i<G.N.length-1?"가리고 다음 사람에게":"다 봤어요",()=>{G.i++;G.i<G.N.length?pass():talk()})])})])}
+function talk(){const o=G.N.map((_,i)=>G.N[(G.F+i)%G.N.length]);view(`종류: ${G.c}`,"한마디씩 설명하세요",`<ol>${o.map(x=>`<li>${E(x)}</li>`).join("")}</ol><small>두 바퀴쯤 돌고 투표하세요</small>`,[btn("투표하기",vote)])}
+function vote(){view("투표","제일 수상한 사람은?","<small>하나 둘 셋에 손가락으로 가리키고 제일 많이 나온 사람을 누르세요</small>",G.N.map((x,i)=>btn(x,()=>pickd(i),1)))}
+function pickd(i){const hit=i===G.L;if(hit&&G.m==="l"){const o=mix([G.w,...mix(W[G.c].flat().filter(x=>x!==G.w)).slice(0,3)]);view("걸렸어요",`${G.N[i]} 라이어 맞아요`,"<small>마지막 기회예요. 단어를 맞히면 라이어가 이겨요</small>",o.map(x=>btn(x,()=>end(x===G.w?0:1),1)))}else end(hit?1:0)}
+function end(win){view(win?"찾았어요":"라이어 승리",`라이어는 ${G.N[G.L]}`,`<span>${E(G.w)}</span><small>${G.m==="f"?`${E(G.N[G.L])}만 ${E(G.o)}${jo(G.o)} 봤어요`:`다 같이 본 단어는 ${E(G.w)}`}</small>`,[btn("한 판 더",start),btn("인원 바꾸기",()=>{$("play").hidden=true;$("set").hidden=false;scrollTo({top:0})},1)])}
+const jo=w=>{const c=w.charCodeAt(w.length-1)-44032;return c<0||c>11171?"를":c%28?"을":"를"};
+$("go").onclick=start;
+</script></body></html>
