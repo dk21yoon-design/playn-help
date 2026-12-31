@@ -42,7 +42,7 @@ $FIX = @{
 
 [xml]$x = @'
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Play N 도우미" Width="1100" Height="700" WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        Title="Play N 도우미" Width="1100" Height="660" WindowStyle="None" AllowsTransparency="True" Background="Transparent"
         WindowStartupLocation="CenterScreen" Topmost="True" ResizeMode="NoResize" FontFamily="Malgun Gothic" ShowInTaskbar="True">
   <Window.Resources>
     <SolidColorBrush x:Key="Ink" Color="#F3F1FF"/><SolidColorBrush x:Key="Mute" Color="#B3AFDF"/><SolidColorBrush x:Key="Lamp" Color="#FFB547"/>
@@ -332,8 +332,8 @@ Sync-Sound; Show-Mouse; Show-Time
 if ($ShotView -like 'fix-*') { Show-Fix ($ShotView -replace '^fix-', '') '' } elseif ($ShotView -eq 'wifi') { Show-Wifi }
 if ($Shot) {
   $root = $w.Content; $w.Content = $null
-  $root.Measure((New-Object Windows.Size 1100, 700)); $root.Arrange((New-Object Windows.Rect 0, 0, 1100, 700)); $root.UpdateLayout()
-  $rt = New-Object Windows.Media.Imaging.RenderTargetBitmap 1100, 700, 96, 96, ([Windows.Media.PixelFormats]::Pbgra32); $rt.Render($root)
+  $root.Measure((New-Object Windows.Size 1100, 660)); $root.Arrange((New-Object Windows.Rect 0, 0, 1100, 660)); $root.UpdateLayout()
+  $rt = New-Object Windows.Media.Imaging.RenderTargetBitmap 1100, 660, 96, 96, ([Windows.Media.PixelFormats]::Pbgra32); $rt.Render($root)
   $enc = New-Object Windows.Media.Imaging.PngBitmapEncoder; $enc.Frames.Add([Windows.Media.Imaging.BitmapFrame]::Create($rt))
   $fs = [IO.File]::Create($Shot); $enc.Save($fs); $fs.Close(); return
 }
