@@ -1,3 +1,4 @@
+// stay-clean v3 (2026-12-31): 사장님 관리페이지(/stay/admin/)용 owner_board·booking_update·guest_send·secrets_update 추가, 예약 등록에 손님 이름·번호·금액. 되돌리기: @477c831
 // stay-clean v2 (2026-12-21): 플레이앤 스테이(삼삼엠투) 청소 체크리스트 + 삼삼엠투 메일 자동 등록
 // - ingest: 지메일 앱스 스크립트(stay_ingest_key)가 삼삼엠투 계약 메일을 보내면 예약 등록 → 청소 일정 문자 + 손님 안내 문자(국내 번호) + 사장님 알림
 // v1 (2026-11-27):
@@ -51,6 +52,21 @@ function parse33(text: string) {
     amount: Number(g(/이용금액\s*:\s*([\d,]+)\s*원/).replace(/,/g, "")) || null,
   };
 }
+// 관리페이지에서 넣는 손님 정보 (보낸 칸만 바꾼다)
+function guestFields(b: any) {
+  const o: Record<string, unknown> = {};
+  if (b.guest_name !== undefined) o.guest_name = String(b.guest_name ?? "").trim().slice(0, 60) || null;
+  if (b.guest_phone !== undefined) o.guest_phone = String(b.guest_phone ?? "").replace(/\D/g, "").slice(0, 20) || null;
+  if (b.amount !== undefined) { const n = Number(String(b.amount ?? "").replace(/[^\d]/g, "")); o.amount = n > 0 && n < 1e9 ? n : null; }
+  return o;
+}
+// 퇴실일과 다음 입실일이 같은 날인 건 겹침이 아니다
+async function overlap(a: string, z: string, except = 0) {
+  const { data } = await sb.from("stay_bookings").select("id,in_date,out_date").neq("status", "cancelled").neq("id", except).lt("in_date", z).gt("out_date", a).limit(1);
+  return data?.[0] ?? null;
+}
+const guestMsgEn = (name: string, b: { in_date: string; out_date: string }, link: string) =>
+  `Hi${name ? " " + name : ""}, thank you for booking Play N Stay.\nCheck-in: ${b.in_date} from 2 PM / Check-out: ${b.out_date} by 10 AM.\nDoor code, PC password, Wi-Fi and house guide are here:\n${link}\nIf you have any questions, please message us in the 33m2 chat.`;
 const sign = async (p: string) => (await sb.storage.from("playn-private").createSignedUrl(p, 7 * 86400)).data?.signedUrl ?? null;
 const scheduleMsg = (b: { in_date: string; out_date: string }, k: string) =>
   `[플레이앤 스테이]\n${md(b.in_date)}부터 ${md(b.out_date)}까지 예약 들어왔습니다.\n${md(b.out_date)} 오전 10시 체크아웃입니다.\n확인 부탁드립니다.\n청소 체크리스트: ${LINK(k)}`;
@@ -172,7 +188,7 @@ Deno.serve(async (req) => {
     if (row.damage_memo) lines.push(`파손: ${row.damage_memo.slice(0, 100)}`);
     if (row.shortage_memo) lines.push(`비품: ${row.shortage_memo.slice(0, 100)}`);
     if (row.memo) lines.push(`메모: ${row.memo.slice(0, 100)}`);
-    if (c.admin_key) lines.push(`보기: ${LINK(c.admin_key)}`);
+    if (c.admin_key) lines.push(`보기: https://playn.kr/stay/admin/#k=${c.admin_key}`);
     await sms(c, c.owner_phone, lines.join("\n"));
     for (const it of low) await sb.from("hq_todos").upsert({ brand: "playn", text: `🛒 스테이 ${it} 채우기 (청소 체크 ${md(today)})`, dedupe_key: `stay-stock:${it}:${today}` }, { onConflict: "dedupe_key", ignoreDuplicates: true });
     if (row.damage_memo || row.shortage_memo) await sb.from("hq_todos").upsert({ brand: "playn", text: `🧹 스테이 청소 메모 확인: ${(row.damage_memo || row.shortage_memo || "").slice(0, 60)}`, dedupe_key: `stay-memo:${saved!.id}` }, { onConflict: "dedupe_key", ignoreDuplicates: true });
@@ -182,7 +198,8 @@ Deno.serve(async (req) => {
   if (action === "booking_add") {
     if (!isOwner) return J({ ok: false, error: "사장님 링크에서만 할 수 있어요" }, 401);
     if (!isYmd(b.in_date) || !isYmd(b.out_date) || b.out_date <= b.in_date) return J({ ok: false, error: "입실일과 퇴실일을 확인해 주세요" }, 400);
-    const { data: row, error } = await sb.from("stay_bookings").insert({ in_date: b.in_date, out_date: b.out_date, memo: b.memo ? String(b.memo).slice(0, 200) : null }).select("id,in_date,out_date").single();
+    if (!b.force) { const hit = await overlap(b.in_date, b.out_date); if (hit) return J({ ok: false, overlap: true, error: `${md(hit.in_date)}~${md(hit.out_date)} 예약과 날짜가 겹쳐요` }, 409); }
+    const { data: row, error } = await sb.from("stay_bookings").insert({ in_date: b.in_date, out_date: b.out_date, memo: b.memo ? String(b.memo).slice(0, 200) : null, ...guestFields(b) }).select("id,in_date,out_date").single();
     if (error) return J({ ok: false, error: "저장하지 못했어요" }, 500);
     let sent = false;
     if (b.notify !== false && c.stay_cleaner_phone && c.stay_clean_key) {
@@ -199,6 +216,64 @@ Deno.serve(async (req) => {
     let sent = false;
     if (row.notified_at && b.notify !== false && c.stay_cleaner_phone) sent = await sms(c, c.stay_cleaner_phone, `[플레이앤 스테이]\n${md(row.in_date)}부터 ${md(row.out_date)}까지 예약이 취소됐습니다.\n${md(row.out_date)} 청소는 없습니다.`);
     return J({ ok: true, sent });
+  }
+
+  // ── 사장님 관리페이지
+  if (action === "owner_board") {
+    if (!isOwner) return J({ ok: false, error: "사장님만 볼 수 있어요" }, 401);
+    const [{ data: bk, error }, { data: reps }, { data: sec }, linkKo, linkEn] = await Promise.all([
+      sb.from("stay_bookings").select("id,in_date,out_date,status,memo,amount,guest_name,guest_phone,ext_ref,notified_at,reminded_at,guest_notified_at,guest_reminded_at,created_at").order("in_date"),
+      sb.from("stay_clean_reports").select("id,booking_id,out_date,created_at,towel_count,pc_state,supplies,damage_memo,shortage_memo,memo,checks,photos").order("id", { ascending: false }).limit(12),
+      sb.from("stay_guest_secrets").select("door,pc_password,wifi,updated_at").eq("id", "stay1").maybeSingle(),
+      guestLink(), guestLink(true),
+    ]);
+    if (error) return J({ ok: false, error: "예약을 못 불러왔어요" }, 500);
+    const reports = await Promise.all((reps ?? []).map(async (r: any) => {
+      const photos: Record<string, string[]> = {};
+      for (const [kind, arr] of Object.entries(r.photos ?? {})) photos[kind] = (await Promise.all((arr as string[]).slice(0, 40).map(sign))).filter(Boolean) as string[];
+      return { ...r, photos };
+    }));
+    const bookings = (bk ?? []).map((r: any) => ({ ...r, ext_ref: r.ext_ref ? "mail" : null, kr: isKrMobile(r.guest_phone ?? ""), msg_ko: guestMsg(r.guest_name ?? "", r, linkKo), msg_en: guestMsgEn(r.guest_name ?? "", r, linkEn) }));
+    return J({ ok: true, today, bookings, reports, secret: sec ?? null, links: { guest: linkKo, guest_en: linkEn, clean: c.stay_clean_key ? LINK(c.stay_clean_key) : null }, cleaner_set: !!c.stay_cleaner_phone });
+  }
+  if (action === "booking_update") {
+    if (!isOwner) return J({ ok: false, error: "사장님만 바꿀 수 있어요" }, 401);
+    const { data: old } = await sb.from("stay_bookings").select("id,in_date,out_date,status,notified_at").eq("id", Number(b.id)).maybeSingle();
+    if (!old || old.status === "cancelled") return J({ ok: false, error: "없는 예약이에요" }, 404);
+    const in_date = b.in_date ?? old.in_date, out_date = b.out_date ?? old.out_date;
+    if (!isYmd(in_date) || !isYmd(out_date) || out_date <= in_date) return J({ ok: false, error: "입실일과 퇴실일을 확인해 주세요" }, 400);
+    const moved = in_date !== old.in_date || out_date !== old.out_date;
+    if (moved && !b.force) { const hit = await overlap(in_date, out_date, old.id); if (hit) return J({ ok: false, overlap: true, error: `${md(hit.in_date)}~${md(hit.out_date)} 예약과 날짜가 겹쳐요` }, 409); }
+    const up: Record<string, unknown> = { in_date, out_date, ...guestFields(b) };
+    if (b.memo !== undefined) up.memo = String(b.memo ?? "").trim().slice(0, 200) || null;
+    if (out_date !== old.out_date) up.reminded_at = null;          // 새 퇴실일 전날 알림이 다시 가도록
+    if (in_date !== old.in_date) up.guest_reminded_at = null;
+    const { error } = await sb.from("stay_bookings").update(up).eq("id", old.id);
+    if (error) return J({ ok: false, error: "저장하지 못했어요" }, 500);
+    let sent = false;
+    if (moved && b.notify === true && c.stay_cleaner_phone && c.stay_clean_key) {
+      sent = await sms(c, c.stay_cleaner_phone, `[플레이앤 스테이]\n예약 날짜가 바뀌었습니다.\n${md(in_date)}부터 ${md(out_date)}까지입니다.\n${md(out_date)} 오전 10시 체크아웃입니다.\n청소 체크리스트: ${LINK(c.stay_clean_key)}`);
+      if (sent) await sb.from("stay_bookings").update({ notified_at: new Date().toISOString() }).eq("id", old.id);
+    }
+    return J({ ok: true, sent });
+  }
+  if (action === "guest_send") { // 손님 안내 문자 다시 보내기 (국내 번호만, 관리페이지에서 확인 뒤)
+    if (!isOwner) return J({ ok: false, error: "사장님만 보낼 수 있어요" }, 401);
+    const { data: r } = await sb.from("stay_bookings").select("id,in_date,out_date,status,guest_name,guest_phone").eq("id", Number(b.id)).maybeSingle();
+    if (!r || r.status === "cancelled") return J({ ok: false, error: "없는 예약이에요" }, 404);
+    if (r.out_date < today) return J({ ok: false, error: "이미 끝난 예약이에요" }, 400);
+    if (!isKrMobile(r.guest_phone ?? "")) return J({ ok: false, error: "국내 휴대폰 번호가 아니에요. 문구를 복사해 삼삼엠투 채팅으로 보내 주세요" }, 400);
+    if (!await sms(c, r.guest_phone, guestMsg(r.guest_name ?? "", r, await guestLink()))) return J({ ok: false, error: "문자를 보내지 못했어요. 운영폰을 확인해 주세요" }, 502);
+    await sb.from("stay_bookings").update({ guest_notified_at: new Date().toISOString() }).eq("id", r.id);
+    return J({ ok: true });
+  }
+  if (action === "secrets_update") { // 도어락·컴퓨터 비밀번호·와이파이. 손님 링크 주소는 그대로, 내용만 바뀐다
+    if (!isOwner) return J({ ok: false, error: "사장님만 바꿀 수 있어요" }, 401);
+    const up: Record<string, string> = {};
+    for (const [from, to] of [["door", "door"], ["pc", "pc_password"], ["wifi", "wifi"]]) if (typeof b[from] === "string" && b[from].trim()) up[to] = b[from].trim().slice(0, 120);
+    if (!Object.keys(up).length) return J({ ok: false, error: "바꿀 내용을 적어 주세요" }, 400);
+    const { error } = await sb.from("stay_guest_secrets").update({ ...up, updated_at: new Date().toISOString() }).eq("id", "stay1");
+    return J({ ok: !error, error: error ? "저장하지 못했어요" : undefined });
   }
 
   if (action === "remind") {

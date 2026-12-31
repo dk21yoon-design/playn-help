@@ -1,4 +1,5 @@
 // hq-collect: 채널 숫자를 서버에서 모아 관제실(hq_metrics)에 넣는다. 크론 매일 06:17·21:17 KST(2026-12-04부터 하루 2번) + 수동 호출(관리 키 불필요, 결과는 숫자 요약만 반환)
+// v11 (2026-12-31): MAP C·STAY PICK·AI 커닝페이퍼 인스타 추가, 생활공략집 인스타는 STAY PICK으로 바뀌어 뺌. 되돌리기: @2c41745
 // v6 (2026-12-04): 토큰 없는 인스타(30min.interior·loadout.gg)는 플레이앤 페이스북 토큰의 business_discovery로 팔로워·게시물 수집
 import { createClient } from "npm:@supabase/supabase-js@2";
 const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
@@ -8,13 +9,13 @@ const J = (o: unknown, s = 200) => new Response(JSON.stringify(o), { status: s, 
 // 관제실에 숫자를 띄울 인스타 계정 목록 (토큰은 아래 1번에서 계정별로 찾음)
 const IG_ACCOUNTS: [string, string, string][] = [ // [brand, channel(HQ 플랫폼 id), username]
   ["playn", "instagram", "playn_no.1"],
-  ["saenghwal", "instagram", "saenghwal.gongryak"],
   ["hanta", "instagram", "secondfit.kr"], // 2026-12-04: 옛 @hantabgm 계정 이름이 secondfit.kr로 바뀜(같은 토큰)
   ["yeokjeon", "instagram", "yeokjeon.sillok"],
   ["jeojangmap", "instagram", "jirongejirong"], // 2026-12-06: 지롱이 인스타가 저장맵(@jeojang.map)으로 바뀜. 토큰 이름은 그대로 ig:jirongejirong
   ["munbanggu", "instagram", "ai.munbanggu"], // 2026-12-02 추가: AI 문방구 (발행 토큰 munbanggu_config.ig_token 사용)
   ["loadout", "instagram", "loadout.gg"], // 2026-12-04: hq_tokens ig:loadout.gg 등록됨
   ["interior", "instagram", "30min.interior"], // 2026-12-04: hq_tokens ig:30min.interior 등록됨
+  ["staypick", "instagram", "stay.pick.official"], ["mapc", "instagram", "mapc.kr"], ["cheatsheet", "instagram", "ai.cheatsheet.kr"], // 2026-12-31
 ];
 // 토큰이 없는 계정: 공개 프로페셔널 계정이면 business_discovery로 숫자만 읽는다
 const IG_DISCOVER: [string, string, string][] = [];

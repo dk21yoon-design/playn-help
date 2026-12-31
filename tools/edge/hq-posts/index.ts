@@ -1,3 +1,4 @@
+// hq-posts v3 (2026-12-31): STAY PICK·MAP C·AI 커닝페이퍼 인스타·유튜브와 LOADOUT 유튜브 추가, 생활공략집 인스타 제외. 목록 상한 600→1000. 되돌리기: @2c41745
 // hq-posts v2 (2026-12-06): 지롱이 인스타 → 저장맵(@jeojang.map) 그룹, 저장맵 유튜브 추가
 // hq-posts (2026-12-05): 채널별 게시물 단위 성과를 모아 hq_posts 에 넣고, 관제실 '결과물·성과' 화면에 돌려준다.
 // - {} 또는 {action:"collect"}: 수집(크론 12시간마다: 06:33·18:33 KST, 사장님 요청). 응답은 개수 요약만.
@@ -13,9 +14,11 @@ const Y = "https://www.googleapis.com/youtube/v3";
 // [brand, 그룹 이름, 인스타 아이디]
 const IG: [string, string, string][] = [
   ["playn", "플레이앤", "playn_no.1"], ["yeokjeon", "갓나온", "yeokjeon.sillok"], ["jeojangmap", "저장맵", "jirongejirong"],
-  ["saenghwal", "생활공략집", "saenghwal.gongryak"], ["munbanggu", "AI 문방구", "ai.munbanggu"], ["loadout", "LOADOUT", "loadout.gg"],
+  ["munbanggu", "AI 문방구", "ai.munbanggu"], ["loadout", "LOADOUT", "loadout.gg"],
   ["interior", "30분 인테리어", "30min.interior"], ["hanta", "세컨핏", "secondfit.kr"],
+  ["staypick", "STAY PICK", "stay.pick.official"], ["mapc", "MAP C 맵시", "mapc.kr"], ["cheatsheet", "AI 커닝페이퍼", "ai.cheatsheet.kr"],
 ];
+const YT_BY_HANDLE: [string, string, string][] = [["loadout", "LOADOUT", "loadout_gear"], ["staypick", "STAY PICK", "stay-pick-hotel"], ["cheatsheet", "AI 커닝페이퍼", "aicheatsheetkr"]];
 // 유튜브: [brand, 그룹, 채널 id 또는 채널을 찾을 영상 id]
 const YT_BY_VIDEO: [string, string, string][] = [["yeokjeon", "갓나온", "mTUeeW3yEa0"], ["lab", "진짜였지롱", "LjBGdq0JCxs"], ["saenghwal", "생활공략집", "vhY6GLweSlI"], ["jeojangmap", "저장맵", "9EodYi_s718"]];
 // 토큰 이름(옛 아이디) → 화면에 보일 지금 아이디
@@ -64,6 +67,8 @@ async function collect() {
     const mine = await getJ(`${Y}/channels?part=id&mine=true`, H); if (mine.items?.[0]?.id) chans.push(["playn", "플레이앤", mine.items[0].id]);
     if (m.yt_channel_id) chans.push(["munbanggu", "AI 문방구", m.yt_channel_id]);
     if (m.f24_yt_channel_id) chans.push(["frame24", "Frame 24", m.f24_yt_channel_id]);
+    chans.push(["mapc", "MAP C 맵시", "UCa1LyHIIbaDNEm3M5NT98CA"]);
+    await Promise.all(YT_BY_HANDLE.map(async ([b, g, h]) => { try { const r = await getJ(`${Y}/channels?part=id&forHandle=${encodeURIComponent("@" + h)}`, H); const id = r.items?.[0]?.id; if (id) chans.push([b, g, id]); else errs.push(`yt ${g}: 채널 못 찾음`); } catch (e) { errs.push(`yt ${g}: ${String((e as Error).message).slice(0, 80)}`); } }));
     const vv = await getJ(`${Y}/videos?part=snippet&id=${YT_BY_VIDEO.map((x) => x[2]).join(",")}`, H);
     for (const [b, g, vid] of YT_BY_VIDEO) { const it = (vv.items ?? []).find((x: any) => x.id === vid); if (it) chans.push([b, g, it.snippet.channelId]); else errs.push(`yt ${g}: 채널 못 찾음`); }
     const ch = await getJ(`${Y}/channels?part=contentDetails,snippet&id=${chans.map((x) => x[2]).join(",")}`, H);
@@ -103,7 +108,7 @@ async function collect() {
 async function list(days: number) {
   const since = new Date(Date.now() - days * 864e5).toISOString();
   const { data, error } = await sb.from("hq_posts").select("id,brand,grp,plat,account,kind,title,thumb,url,published_at,views,likes,comments,shares,saves,reach,views_d1,likes_d1,fetched_at")
-    .gte("published_at", since).order("published_at", { ascending: false }).limit(600);
+    .gte("published_at", since).order("published_at", { ascending: false }).limit(1000);
   const { data: st } = await sb.from("playand_config").select("value").eq("key", "hq_posts_status").maybeSingle();
   let s: any = {}; try { s = JSON.parse(st?.value ?? "{}"); } catch { /* */ }
   return { ok: !error, error: error?.message, posts: data ?? [], collected_at: s.at ?? null, errors: s.errs ?? [] };
