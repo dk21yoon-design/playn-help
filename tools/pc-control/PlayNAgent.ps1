@@ -11,7 +11,7 @@ $cfg = Get-PNConfig
 $pub = Get-PNPublicConfig
 New-Item -ItemType Directory -Path $PN_STATE -Force | Out-Null
 $KNOWN_GAMES = @('League of Legends', 'VALORANT-Win64-Shipping', 'TslGame', 'Overwatch', 'cs2', 'FC26', 'FCOnline', 'MapleStory', 'suddenattack', 'Lostark', 'eldenring', 'GTA5', 'r5apex', 'FortniteClient-Win64-Shipping', 'TFT')
-$script:Room = $null; $script:Master = $null; $script:Respawn = $false; $script:WokeAt = $null; $script:HelperKick = [datetime]::MinValue
+$script:Room = $null; $script:Master = $null; $script:Respawn = $false; $script:WokeAt = $null; $script:HelperKick = [datetime]::MinValue; $script:GuideV = ''
 
 function Send-Event([string]$kind, [string]$msg, $data = $null) {
   try { Invoke-PNApi @{ action = 'event'; kind = $kind; msg = $msg; data = $data } $cfg | Out-Null } catch { Write-PNLog "event 실패: $_" }
@@ -22,6 +22,18 @@ $mode = Get-PNBootMode
 Write-PNLog "에이전트 시작 v$PN_VER 모드=$mode"
 # 예전 업데이트로 권한이 좁아진 파일을 고친다 (화면 도우미가 스크립트를 못 읽어 바로 꺼지던 문제)
 try { & icacls $PSScriptRoot /reset /T /C /Q 2>$null | Out-Null } catch { }
+try { $gj = Join-Path $PN_STATE 'guide.json'; if (Test-Path $gj) { $script:GuideV = "$((Get-Content $gj -Raw -Encoding UTF8 | ConvertFrom-Json).v)" } } catch { }
+# 손님용 "Play N 도우미" 바로가기를 공용 바탕화면에 둔다 (손님이 지워도 에이전트가 켜질 때 다시 생긴다)
+try {
+  $gp = Join-Path $PSScriptRoot 'Guide.ps1'; $lnk = Join-Path ([Environment]::GetFolderPath('CommonDesktopDirectory')) 'Play N 도우미.lnk'
+  if ((Test-Path $gp) -and -not (Test-Path $lnk)) {
+    $sh = New-Object -ComObject WScript.Shell; $sc = $sh.CreateShortcut($lnk)
+    $sc.TargetPath = "$env:WINDIR\System32\conhost.exe"
+    $sc.Arguments = "--headless `"$env:WINDIR\System32\WindowsPowerShell\v1.0\powershell.exe`" -NoProfile -ExecutionPolicy Bypass -STA -WindowStyle Hidden -File `"$gp`""
+    $sc.IconLocation = "$env:WINDIR\System32\shell32.dll,23"; $sc.Description = '소리·마우스·화면 설정과 이용 안내'; $sc.Save()
+    Write-PNLog '바탕화면에 Play N 도우미 바로가기를 만듦'
+  }
+} catch { Write-PNLog "도우미 바로가기 만들기 실패: $_" }
 if ($mode -in 'childA', 'childB') {
   # 다음 부팅을 반대쪽 새 자식으로 → 재부팅하면 지금 바뀐 것이 모두 사라진다
   try { $r = & (Join-Path $PSScriptRoot 'reset\Reset.ps1') -Action rotate; Write-PNLog "rotate: $r" }
@@ -283,8 +295,13 @@ while ($true) {
     $st.beat_sec = 300
     try { $st.net = (@(Get-NetConnectionProfile | ForEach-Object { "$($_.NetworkCategory)" }) -join ','); $st.public_lan = (Test-PNPublicLan) } catch { }
     $st.task = @($script:Jobs | ForEach-Object { $_.cmd }) -join ','
-    $r = Invoke-PNApi @{ action = 'beat'; ver = $PN_VER; mode = $mode; status = $st; mac = $mac; lan_ip = $ip } $cfg
+    $r = Invoke-PNApi @{ action = 'beat'; ver = $PN_VER; mode = $mode; status = $st; mac = $mac; lan_ip = $ip; guide_v = $script:GuideV } $cfg
     $script:Room = $r.room; $script:Master = $r.master; $fail = 0; $fast = [bool]$r.fast
+    # 손님 도우미 창이 읽는 파일 (지점 안내, 이용 시간, PC 사양). state 폴더는 손님 계정도 읽을 수 있다
+    try {
+      if ($r.guide) { ($r.guide | ConvertTo-Json -Depth 8) | Set-Content (Join-Path $PN_STATE 'guide.json') -Encoding UTF8; $script:GuideV = "$($r.guide.v)" }
+      (@{ branch = "$($r.branch)"; room = $r.room; spec = $specs; monitors_expected = $monExpected; at = (Get-Date).ToUniversalTime().ToString('o') } | ConvertTo-Json -Depth 6) | Set-Content (Join-Path $PN_STATE 'room.json') -Encoding UTF8
+    } catch { }
     if (@($r.commands).Count) { $burstUntil = (Get-Date).AddMinutes(3) }   # 명령을 받은 뒤 3분은 자주 확인
     foreach ($c in @($r.commands)) {
       if (-not $c) { continue }

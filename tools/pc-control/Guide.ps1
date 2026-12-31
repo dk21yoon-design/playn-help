@@ -1,7 +1,9 @@
 ﻿# Play N Control - 손님 도우미 창. 바탕화면 "Play N 도우미" 아이콘을 누르면 뜬다 (로그인한 사용자 화면에서 실행)
-#   소리(헤드셋·스피커 전환, 크기), 마우스 빠르기, 화면 원래대로, 전부 처음으로, 와이파이·이용 안내 그림, 문의하기, 다시 시작
-#   -Shot <png> 를 주면 창을 띄우지 않고 그림으로만 저장한다 (확인용)
-param([string]$Shot, [string]$GuideDir)
+#   소리(헤드셋·스피커 전환, 크기), 마우스 빠르기, 안 될 때 순서 안내(소리·화면·키보드 마우스), 전부 처음으로,
+#   퇴실 시각·남은 시간, 와이파이 QR·비밀번호, 이용 안내, AI 상담·카카오톡 문의, 다시 시작
+#   넣은 기준: playn.kr/help 상담 기록 170건에서 손님이 실제로 물은 것 (연장·시간 22, 컴퓨터 8, 소리 5, 모니터 5, 헤드셋 4, 와이파이 2)
+#   -Shot <png> 를 주면 창을 띄우지 않고 그림으로만 저장한다 (확인용). -ShotView fix-sound|fix-display|fix-input|wifi 로 겹침 화면도 찍는다
+param([string]$Shot, [string]$GuideDir, [string]$StateDir, [string]$ShotView)
 $ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'lib\Common.ps1')
 . (Join-Path $PSScriptRoot 'lib\Sound.ps1')
@@ -16,10 +18,31 @@ public static void Speed(int v) { Set(0x0071, 0, (IntPtr)Math.Max(1, Math.Min(20
 }
 $MOUSE_DEFAULT = 10   # 윈도우 기본 포인터 속도 (11칸 중 6번째)
 if (-not $GuideDir) { $GuideDir = Join-Path $PN_ROOT 'guide' }
+if (-not $StateDir) { $StateDir = $PN_STATE }
+$KAKAO = 'https://pf.kakao.com/_xoxhsuxj/chat'
+$SLUG = @{ '홍대루프탑점' = 'hongdae'; '연남루프탑점' = 'yeonnam'; '연트럴파크점' = 'yeontral' }
+# 안 될 때 순서. 지점마다 다른 요령은 서버 안내(guide.json 의 tips)에 적으면 아래에 덧붙는다
+$FIX = @{
+  sound   = @{ title = '소리가 안 나요'; steps = @(
+      '위쪽 헤드셋·스피커 버튼 중 듣고 싶은 쪽을 눌러 주세요. 주황 테두리가 지금 소리 나는 곳이에요',
+      '헤드셋은 전원 스위치를 켜 주세요. 충전이 없으면 소리가 안 나요',
+      '헤드셋과 같은 표시가 붙은 USB 수신기가 본체에 꽂혀 있는지 봐 주세요. 뺐다 꽂고 10초 기다리면 다시 잡혀요',
+      '게임 안에서만 안 들리면 게임 소리 설정의 출력 장치를 기본 장치로 맞춰 주세요') }
+  display = @{ title = '화면이 이상해요'; steps = @(
+      '모니터가 까맣다면 마우스를 움직이고 모니터 전원 버튼을 눌러 주세요',
+      '한쪽 모니터만 안 나오면 모니터 뒤 동그란 전원선을 뽑고 10초 뒤 다시 꽂아 주세요',
+      '화면이 흐리거나 끊기면 게임 화면 설정에서 해상도와 주사율을 가장 높은 값으로 골라 주세요',
+      '그래도 안 되면 아래 컴퓨터 다시 시작을 눌러 주세요') }
+  input   = @{ title = '키보드·마우스가 안 돼요'; steps = @(
+      '무선 제품은 바닥이나 옆의 전원 스위치를 켜 주세요',
+      '제품과 같은 표시가 붙은 USB 수신기가 꽂혀 있는지 봐 주세요',
+      '수신기를 다른 USB 구멍에 옮겨 꽂고 10초 기다려 주세요',
+      '마우스가 너무 빠르거나 느리면 창을 닫고 마우스 빠르기에서 기본으로를 눌러 주세요') }
+}
 
 [xml]$x = @'
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Play N 도우미" Width="1040" Height="672" WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        Title="Play N 도우미" Width="1100" Height="700" WindowStyle="None" AllowsTransparency="True" Background="Transparent"
         WindowStartupLocation="CenterScreen" Topmost="True" ResizeMode="NoResize" FontFamily="Malgun Gothic" ShowInTaskbar="True">
   <Window.Resources>
     <SolidColorBrush x:Key="Ink" Color="#F3F1FF"/><SolidColorBrush x:Key="Mute" Color="#B3AFDF"/><SolidColorBrush x:Key="Lamp" Color="#FFB547"/>
@@ -50,7 +73,13 @@ if (-not $GuideDir) { $GuideDir = Join-Path $PN_ROOT 'guide' }
           <TextBlock Text=" 도우미" FontSize="30" FontWeight="Black" Foreground="{StaticResource Lamp}"/>
           <TextBlock Text="누르면 바로 바뀌어요" FontSize="17" Foreground="{StaticResource Mute}" VerticalAlignment="Bottom" Margin="16,0,0,5"/>
         </StackPanel>
-        <Button x:Name="Close" Style="{StaticResource Tile}" HorizontalAlignment="Right" FontSize="16" Margin="0" Width="96" Height="44" Content="닫기"/>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+          <Border x:Name="TimeBox" Background="#241F63" BorderBrush="#473F9E" BorderThickness="1" CornerRadius="12" Padding="14,0" Height="44" Margin="0,0,10,0" Visibility="Collapsed">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center"><TextBlock Text="&#xE823;" FontSize="18" Style="{StaticResource Ico}" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBlock x:Name="TimeTxt" FontSize="17" FontWeight="Bold" Foreground="{StaticResource Ink}" VerticalAlignment="Center"/></StackPanel>
+          </Border>
+          <Button x:Name="Ext" Style="{StaticResource Tile}" FontSize="15" Margin="0,0,10,0" Width="108" Height="44" Content="연장 문의" Visibility="Collapsed"/>
+          <Button x:Name="Close" Style="{StaticResource Tile}" FontSize="16" Margin="0" Width="96" Height="44" Content="닫기"/>
+        </StackPanel>
       </Grid>
       <StackPanel Grid.Row="1">
         <Border Style="{StaticResource Box}"><Grid>
@@ -77,17 +106,54 @@ if (-not $GuideDir) { $GuideDir = Join-Path $PN_ROOT 'guide' }
         <Border Style="{StaticResource Box}" Margin="0"><Grid>
           <Grid.ColumnDefinitions><ColumnDefinition Width="150"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
           <StackPanel VerticalAlignment="Center"><TextBlock Text="&#xE897;" FontSize="34" Style="{StaticResource Ico}" HorizontalAlignment="Left"/><TextBlock Text="도움" Style="{StaticResource Head}" Margin="0,6,0,0"/><TextBlock Text="안 될 때 눌러요" FontSize="14" Foreground="{StaticResource Mute}"/></StackPanel>
-          <UniformGrid Grid.Column="1" Columns="3" Rows="2">
-            <Button x:Name="Disp" Style="{StaticResource Tile}" Height="92"><StackPanel><TextBlock Text="&#xE7F4;" FontSize="26" Style="{StaticResource Ico}"/><TextBlock Text="화면이 이상해요" HorizontalAlignment="Center" Margin="0,6,0,0"/></StackPanel></Button>
-            <Button x:Name="Reset" Style="{StaticResource Tile}" Height="92"><StackPanel><TextBlock Text="&#xE72C;" FontSize="26" Style="{StaticResource Ico}"/><TextBlock Text="전부 처음으로" HorizontalAlignment="Center" Margin="0,6,0,0"/></StackPanel></Button>
-            <Button x:Name="Boot" Style="{StaticResource Tile}" Height="92"><StackPanel><TextBlock Text="&#xE7E8;" FontSize="26" Style="{StaticResource Ico}"/><TextBlock Text="컴퓨터 다시 시작" HorizontalAlignment="Center" Margin="0,6,0,0"/></StackPanel></Button>
-            <Button x:Name="Wifi" Style="{StaticResource Tile}" Height="92"><StackPanel><TextBlock Text="&#xE701;" FontSize="26" Style="{StaticResource Ico}"/><TextBlock Text="와이파이 QR·비밀번호" HorizontalAlignment="Center" Margin="0,6,0,0"/></StackPanel></Button>
-            <Button x:Name="Info" Style="{StaticResource Tile}" Height="92"><StackPanel><TextBlock Text="&#xE946;" FontSize="26" Style="{StaticResource Ico}"/><TextBlock Text="이용 안내 보기" HorizontalAlignment="Center" Margin="0,6,0,0"/></StackPanel></Button>
-            <Button x:Name="Ask" Style="{StaticResource Tile}" Height="92"><StackPanel><TextBlock Text="&#xE8BD;" FontSize="26" Style="{StaticResource Ico}"/><TextBlock Text="카카오톡으로 문의" HorizontalAlignment="Center" Margin="0,6,0,0"/></StackPanel></Button>
+          <UniformGrid Grid.Column="1" Columns="4" Rows="2">
+            <Button x:Name="Fsnd" Style="{StaticResource Tile}" Height="88" FontSize="16"><StackPanel><TextBlock Text="&#xE74F;" FontSize="26" Style="{StaticResource Ico}"/><TextBlock Text="소리가 안 나요" HorizontalAlignment="Center" Margin="0,6,0,0"/></StackPanel></Button>
+            <Button x:Name="Disp" Style="{StaticResource Tile}" Height="88" FontSize="16"><StackPanel><TextBlock Text="&#xE7F4;" FontSize="26" Style="{StaticResource Ico}"/><TextBlock Text="화면이 이상해요" HorizontalAlignment="Center" Margin="0,6,0,0"/></StackPanel></Button>
+            <Button x:Name="Finp" Style="{StaticResource Tile}" Height="88" FontSize="16"><StackPanel><TextBlock Text="&#xE765;" FontSize="26" Style="{StaticResource Ico}"/><TextBlock Text="키보드·마우스 문제" HorizontalAlignment="Center" Margin="0,6,0,0"/></StackPanel></Button>
+            <Button x:Name="Reset" Style="{StaticResource Tile}" Height="88" FontSize="16"><StackPanel><TextBlock Text="&#xE72C;" FontSize="26" Style="{StaticResource Ico}"/><TextBlock Text="전부 처음으로" HorizontalAlignment="Center" Margin="0,6,0,0"/></StackPanel></Button>
+            <Button x:Name="Wifi" Style="{StaticResource Tile}" Height="88" FontSize="16"><StackPanel><TextBlock Text="&#xE701;" FontSize="26" Style="{StaticResource Ico}"/><TextBlock Text="와이파이 QR·비밀번호" HorizontalAlignment="Center" Margin="0,6,0,0"/></StackPanel></Button>
+            <Button x:Name="Info" Style="{StaticResource Tile}" Height="88" FontSize="16"><StackPanel><TextBlock Text="&#xE946;" FontSize="26" Style="{StaticResource Ico}"/><TextBlock Text="이용 안내 보기" HorizontalAlignment="Center" Margin="0,6,0,0"/></StackPanel></Button>
+            <Button x:Name="Ai" Style="{StaticResource Tile}" Height="88" FontSize="16"><StackPanel><TextBlock Text="&#xE82F;" FontSize="26" Style="{StaticResource Ico}"/><TextBlock Text="AI에게 물어보기" HorizontalAlignment="Center" Margin="0,6,0,0"/></StackPanel></Button>
+            <Button x:Name="Ask" Style="{StaticResource Tile}" Height="88" FontSize="16"><StackPanel><TextBlock Text="&#xE8BD;" FontSize="26" Style="{StaticResource Ico}"/><TextBlock Text="카카오톡으로 문의" HorizontalAlignment="Center" Margin="0,6,0,0"/></StackPanel></Button>
           </UniformGrid>
         </Grid></Border>
       </StackPanel>
-      <TextBlock x:Name="Msg" Grid.Row="2" FontSize="17" Foreground="{StaticResource Lamp}" Margin="8,10,0,0" Text="필요한 것을 눌러 주세요" TextTrimming="CharacterEllipsis"/>
+      <Grid Grid.Row="2" Margin="8,10,0,0">
+        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+        <TextBlock x:Name="Msg" FontSize="17" Foreground="{StaticResource Lamp}" Text="필요한 것을 눌러 주세요" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/>
+        <TextBlock x:Name="Spec" Grid.Column="1" FontSize="14" Foreground="{StaticResource Mute}" VerticalAlignment="Center" Margin="12,0,12,0"/>
+        <Button x:Name="Boot" Grid.Column="2" Style="{StaticResource Tile}" FontSize="14" FontWeight="Normal" Margin="0" Height="36" Width="150" Content="컴퓨터 다시 시작"/>
+      </Grid>
+      <Border x:Name="Fix" Grid.RowSpan="3" Background="#FA16133F" CornerRadius="14" Visibility="Collapsed" Padding="26,14">
+        <DockPanel>
+          <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button x:Name="FixOk" Style="{StaticResource Tile}" Height="52" Width="190" Content="됐어요"/>
+            <Button x:Name="FixBoot" Style="{StaticResource Tile}" Height="52" Width="220" Content="컴퓨터 다시 시작"/>
+            <Button x:Name="FixAsk" Style="{StaticResource Tile}" Height="52" Width="260" Content="아직 안 돼요 · 문의하기"/>
+          </StackPanel>
+          <StackPanel>
+            <TextBlock x:Name="FixTitle" FontSize="28" FontWeight="Bold" Foreground="{StaticResource Lamp}"/>
+            <TextBlock x:Name="FixDone" FontSize="17" Foreground="{StaticResource Ink}" Margin="0,8,0,8" TextWrapping="Wrap"/>
+            <StackPanel x:Name="FixSteps"/>
+          </StackPanel>
+        </DockPanel>
+      </Border>
+      <Border x:Name="WifiView" Grid.RowSpan="3" Background="#FA16133F" CornerRadius="14" Visibility="Collapsed" Cursor="Hand">
+        <Grid>
+          <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Border x:Name="QrBox" Background="White" CornerRadius="16" Padding="20"><Image x:Name="QrImg" Width="320" Height="320" RenderOptions.BitmapScalingMode="NearestNeighbor"/></Border>
+            <StackPanel VerticalAlignment="Center" Margin="44,0,0,0" MaxWidth="520">
+              <TextBlock Text="와이파이" FontSize="32" FontWeight="Bold" Foreground="{StaticResource Lamp}"/>
+              <TextBlock x:Name="WfHow" Text="휴대폰 카메라로 QR을 비추면 바로 연결돼요" FontSize="17" Foreground="{StaticResource Mute}" Margin="0,6,0,0" TextWrapping="Wrap"/>
+              <TextBlock Text="이름" FontSize="15" Foreground="{StaticResource Mute}" Margin="0,26,0,2"/>
+              <TextBlock x:Name="WfName" FontSize="30" FontWeight="Bold" Foreground="{StaticResource Ink}" TextWrapping="Wrap"/>
+              <TextBlock Text="비밀번호" FontSize="15" Foreground="{StaticResource Mute}" Margin="0,18,0,2"/>
+              <TextBlock x:Name="WfPw" FontSize="34" FontWeight="Bold" Foreground="{StaticResource Ink}" FontFamily="Consolas" TextWrapping="Wrap"/>
+            </StackPanel>
+          </StackPanel>
+          <TextBlock Text="아무 곳이나 누르면 닫혀요" Foreground="#B3AFDF" FontSize="15" HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,0,0,10"/>
+        </Grid>
+      </Border>
       <Border x:Name="Pick" Grid.RowSpan="3" Background="#FA16133F" CornerRadius="14" Visibility="Collapsed" Padding="10">
         <DockPanel>
           <Button x:Name="PickClose" DockPanel.Dock="Bottom" Style="{StaticResource Tile}" Height="48" Width="200" Content="돌아가기"/>
@@ -106,7 +172,7 @@ if (-not $GuideDir) { $GuideDir = Join-Path $PN_ROOT 'guide' }
 </Window>
 '@
 $w = [Windows.Markup.XamlReader]::Load((New-Object System.Xml.XmlNodeReader $x))
-$ui = @{}; 'Root','Bar','Close','Head','HeadSub','Spk','SpkSub','Vol','VolTxt','More','Mou','MouTxt','MouDef','Disp','Reset','Boot','Wifi','Info','Ask','Msg','Pick','PickClose','Outs','Ins','SndSet','View','Pic' | ForEach-Object { $ui[$_] = $w.FindName($_) }
+$ui = @{}; 'Root','Bar','Close','Head','HeadSub','Spk','SpkSub','Vol','VolTxt','More','Mou','MouTxt','MouDef','Disp','Reset','Boot','Wifi','Info','Ask','Msg','TimeBox','TimeTxt','Ext','Fsnd','Finp','Ai','Spec','Fix','FixOk','FixBoot','FixAsk','FixTitle','FixDone','FixSteps','WifiView','QrBox','QrImg','WfHow','WfName','WfPw','Pick','PickClose','Outs','Ins','SndSet','View','Pic' | ForEach-Object { $ui[$_] = $w.FindName($_) }
 $tile = $w.FindResource('Tile')
 $script:busy = $false; $script:headDev = $null; $script:spkDev = $null; $script:headMic = $null
 function Say([string]$t) { $ui.Msg.Text = $t }
@@ -157,6 +223,61 @@ function Show-Picture([string]$name, [string]$none) {
   $bi = New-Object Windows.Media.Imaging.BitmapImage; $bi.BeginInit(); $bi.CacheOption = 'OnLoad'; $bi.UriSource = [Uri]$f; $bi.EndInit()
   $ui.Pic.Source = $bi; $ui.View.Visibility = 'Visible'
 }
+function Read-State([string]$name) { try { $f = Join-Path $StateDir $name; if (Test-Path $f) { return (Get-Content $f -Raw -Encoding UTF8 | ConvertFrom-Json) } } catch { }; $null }
+# 퇴실 시각과 남은 시간 (에이전트가 5분마다 받아 둔 예약 정보). 정보가 오래됐거나 예약이 없으면 숨긴다
+function Show-Time {
+  $show = $false; $r = Read-State 'room.json'
+  if ($r) {
+    $script:branch = "$($r.branch)"
+    try {
+      $fresh = ((Get-Date) - [datetimeoffset]::Parse("$($r.at)").LocalDateTime).TotalMinutes -lt 20
+      if ($fresh -and $r.room.busy -and $r.room.busy_until) {
+        $end = [datetimeoffset]::Parse("$($r.room.busy_until)").LocalDateTime.AddMinutes(-30)   # 서버는 퇴실 30분 뒤까지 사용 중으로 본다
+        $left = [int][math]::Floor(($end - (Get-Date)).TotalMinutes)
+        if ($left -gt 0) {
+          $t = $(if ($left -ge 60) { "$([int][math]::Floor($left / 60))시간 $($left % 60)분" } else { "$left분" })
+          $ui.TimeTxt.Text = "퇴실 $($end.ToString('HH:mm')) · $t 남음"; $ui.TimeTxt.Foreground = $(if ($left -le 20) { '#FFB547' } else { '#F3F1FF' }); $show = $true
+        }
+      }
+    } catch { }
+    try { $g = ("$($r.spec.gpu)" -replace 'NVIDIA GeForce |AMD Radeon ', ''); if ($g) { $ui.Spec.Text = "이 자리 · $g · 램 $($r.spec.ram_gb)GB" } } catch { }
+  }
+  $ui.TimeBox.Visibility = $(if ($show) { 'Visible' } else { 'Collapsed' }); $ui.Ext.Visibility = $ui.TimeBox.Visibility
+}
+function Show-Fix([string]$key, [string]$done) {
+  $f = $FIX[$key]; $ui.FixTitle.Text = $f.title; $ui.FixDone.Text = $done; $ui.FixDone.Visibility = $(if ($done) { 'Visible' } else { 'Collapsed' })
+  $steps = @($f.steps); try { $g = Read-State 'guide.json'; if ($g -and $g.tips -and $g.tips.$key) { $steps += @($g.tips.$key | ForEach-Object { "$_" }) } } catch { }
+  $ui.FixSteps.Children.Clear(); $i = 0
+  foreach ($s in $steps) {
+    $i++; $b = New-Object Windows.Controls.Border; $b.Background = '#1C1850'; $b.BorderBrush = '#352F7A'; $b.BorderThickness = '1'; $b.CornerRadius = '12'; $b.Padding = '16,9'; $b.Margin = '0,4'
+    $d = New-Object Windows.Controls.DockPanel
+    $n = New-Object Windows.Controls.TextBlock; $n.Text = "$i"; $n.Width = 34; $n.FontSize = 22; $n.FontWeight = 'Bold'; $n.Foreground = '#FFB547'; $n.VerticalAlignment = 'Center'
+    $t = New-Object Windows.Controls.TextBlock; $t.Text = $s; $t.FontSize = 18; $t.Foreground = '#F3F1FF'; $t.TextWrapping = 'Wrap'; $t.VerticalAlignment = 'Center'
+    [void]$d.Children.Add($n); [void]$d.Children.Add($t); $b.Child = $d; [void]$ui.FixSteps.Children.Add($b)
+  }
+  $ui.Fix.Visibility = 'Visible'
+}
+# 와이파이: 서버가 보낸 이름·비밀번호와 QR 칸을 그린다. 없으면 예전 방식(guide 폴더의 wifi.png)
+function Show-Wifi {
+  $g = Read-State 'guide.json'
+  if (-not ($g -and $g.wifi -and $g.wifi.ssid)) { Show-Picture 'wifi.png' '와이파이 안내가 아직 준비되지 않았어요. 카카오톡으로 문의해 주세요'; return }
+  $ui.WfName.Text = "$($g.wifi.ssid)"; $ui.WfPw.Text = $(if ($g.wifi.pw) { "$($g.wifi.pw)" } else { '없음' })
+  $rows = @($g.wifi.qr); $ok = $false
+  if ($rows.Count -ge 21) {
+    try {
+      $q = 2; $n = $rows.Count + $q * 2; $px = New-Object byte[] ($n * $n); for ($i = 0; $i -lt $px.Length; $i++) { $px[$i] = 255 }
+      for ($y = 0; $y -lt $rows.Count; $y++) { $line = "$($rows[$y])"; for ($x = 0; $x -lt $line.Length; $x++) { if ($line[$x] -eq '1') { $px[($y + $q) * $n + $x + $q] = 0 } } }
+      $ui.QrImg.Source = [Windows.Media.Imaging.BitmapSource]::Create($n, $n, 96, 96, [Windows.Media.PixelFormats]::Gray8, $null, $px, $n); $ok = $true
+    } catch { }
+  }
+  $ui.QrBox.Visibility = $(if ($ok) { 'Visible' } else { 'Collapsed' }); $ui.WfHow.Text = $(if ($ok) { '휴대폰 카메라로 QR을 비추면 바로 연결돼요' } else { '휴대폰 와이파이 목록에서 아래 이름을 골라 주세요' })
+  $ui.WifiView.Visibility = 'Visible'
+}
+function Open-Kakao([string]$say) { Start-Process $KAKAO; Say $say }
+function Ask-Boot {
+  $a = [Windows.MessageBox]::Show($w, "컴퓨터를 다시 시작할까요?`n열어 둔 게임과 프로그램은 모두 닫혀요.", 'Play N 도우미', 'YesNo', 'Question')
+  if ($a -eq 'Yes') { Write-PNLog '도우미: 다시 시작' 'user'; & shutdown /r /t 5 /c 'Play N 도우미: 5초 뒤 다시 시작합니다' }
+}
 function Restore-Display {
   . (Join-Path $PSScriptRoot 'lib\Display.ps1')
   (Restore-PlayNDisplay (Join-Path $PN_ROOT 'display-profile.json')) -replace "`n", ' / '
@@ -164,8 +285,8 @@ function Restore-Display {
 
 $ui.Bar.Add_MouseLeftButtonDown({ $w.DragMove() })
 $ui.Close.Add_Click({ $w.Close() })
-$w.Add_KeyDown({ param($s, $e) if ($e.Key -eq 'Escape') { if ($ui.View.Visibility -eq 'Visible') { $ui.View.Visibility = 'Collapsed' } elseif ($ui.Pick.Visibility -eq 'Visible') { $ui.Pick.Visibility = 'Collapsed' } else { $w.Close() } } })
-$w.Add_Activated({ Sync-Sound; Show-Mouse })   # 헤드셋을 꽂았다 뺐을 때 창으로 돌아오면 다시 읽는다
+$w.Add_KeyDown({ param($s, $e) if ($e.Key -eq 'Escape') { if ($ui.View.Visibility -eq 'Visible') { $ui.View.Visibility = 'Collapsed' } elseif ($ui.WifiView.Visibility -eq 'Visible') { $ui.WifiView.Visibility = 'Collapsed' } elseif ($ui.Fix.Visibility -eq 'Visible') { $ui.Fix.Visibility = 'Collapsed' } elseif ($ui.Pick.Visibility -eq 'Visible') { $ui.Pick.Visibility = 'Collapsed' } else { $w.Close() } } })
+$w.Add_Activated({ Sync-Sound; Show-Mouse; Show-Time })   # 헤드셋을 꽂았다 뺐을 때 창으로 돌아오면 다시 읽는다
 $ui.View.Add_MouseLeftButtonDown({ $ui.View.Visibility = 'Collapsed' })
 $ui.Head.Add_Click({ Use-Device $script:headDev $script:headMic })
 $ui.Spk.Add_Click({ Use-Device $script:spkDev $null })
@@ -175,7 +296,22 @@ $ui.PickClose.Add_Click({ $ui.Pick.Visibility = 'Collapsed' })
 $ui.SndSet.Add_Click({ Start-Process 'ms-settings:sound'; Say '윈도우 소리 설정을 열었어요' })
 $ui.Mou.Add_ValueChanged({ if ($script:busy) { return }; [PlayN.Mouse]::Speed([int]$ui.Mou.Value); Show-Mouse })
 $ui.MouDef.Add_Click({ [PlayN.Mouse]::Speed($MOUSE_DEFAULT); Show-Mouse; Say '마우스 빠르기를 기본으로 돌렸어요' })
-$ui.Disp.Add_Click({ try { $r = Restore-Display; Say "화면: $r"; Write-PNLog "도우미: 화면 복원 $r" 'user' } catch { Say "화면을 못 되돌렸어요: $($_.Exception.Message)" } })
+$ui.WifiView.Add_MouseLeftButtonDown({ $ui.WifiView.Visibility = 'Collapsed' })
+$ui.FixOk.Add_Click({ $ui.Fix.Visibility = 'Collapsed'; Say '다행이에요. 또 안 되면 다시 눌러 주세요' })
+$ui.FixAsk.Add_Click({ Open-Kakao '카카오톡 채널을 열었어요. 자리 번호와 증상을 알려 주세요' })
+$ui.FixBoot.Add_Click({ Ask-Boot })
+$ui.Fsnd.Add_Click({
+  $done = ''
+  try { $v = [PlayN.Snd]::Volume(); if ($v -lt 15) { [PlayN.Snd]::Volume(40); $done = '소리 크기가 너무 작아서 40%로 올리고 음소거를 풀었어요.' } else { [PlayN.Snd]::Volume($v); $done = "음소거는 풀어 두었어요. 지금 소리 크기는 $v% 예요." } } catch { }
+  Sync-Sound; Write-PNLog '도우미: 소리가 안 나요' 'user'; Show-Fix 'sound' $done
+})
+$ui.Disp.Add_Click({
+  $done = ''; try { $r = Restore-Display; $done = "모니터 배치를 처음 맞춰 둔 대로 돌렸어요. ($r)" } catch { }
+  Write-PNLog "도우미: 화면이 이상해요 $done" 'user'; Show-Fix 'display' $done
+})
+$ui.Finp.Add_Click({ Write-PNLog '도우미: 키보드·마우스 문제' 'user'; Show-Fix 'input' '' })
+$ui.Ext.Add_Click({ Open-Kakao '카카오톡 채널을 열었어요. 연장하고 싶은 시간을 보내 주세요' })
+$ui.Ai.Add_Click({ $u = 'https://playn.kr/help/'; if ($SLUG[$script:branch]) { $u += "?b=$($SLUG[$script:branch])" }; Start-Process $u; Say 'AI 상담 창을 열었어요. 출입·연장·이용 방법을 물어보세요' })
 $ui.Reset.Add_Click({
   $o = @()
   try { [void](Restore-Display); $o += '화면' } catch { }
@@ -183,20 +319,23 @@ $ui.Reset.Add_Click({
   try { [PlayN.Mouse]::Speed($MOUSE_DEFAULT); Show-Mouse; $o += '마우스 빠르기' } catch { }
   Say $(if ($o.Count) { "처음 상태로 돌렸어요: $($o -join ', ')" } else { '돌리지 못했어요. 카카오톡으로 문의해 주세요' }); Write-PNLog "도우미: 전부 처음으로 ($($o -join ', '))" 'user'
 })
-$ui.Wifi.Add_Click({ Show-Picture 'wifi.png' '와이파이 안내가 아직 준비되지 않았어요. 카카오톡으로 문의해 주세요' })
-$ui.Info.Add_Click({ Show-Picture 'guide.png' '이용 안내가 아직 준비되지 않았어요. 카카오톡으로 문의해 주세요' })
-$ui.Ask.Add_Click({ Start-Process 'https://pf.kakao.com/_xoxhsuxj/chat'; Say '카카오톡 채널을 열었어요' })
-$ui.Boot.Add_Click({
-  $a = [Windows.MessageBox]::Show($w, "컴퓨터를 다시 시작할까요?`n열어 둔 게임과 프로그램은 모두 닫혀요.", 'Play N 도우미', 'YesNo', 'Question')
-  if ($a -eq 'Yes') { Write-PNLog '도우미: 다시 시작' 'user'; & shutdown /r /t 5 /c 'Play N 도우미: 5초 뒤 다시 시작합니다' }
+$ui.Wifi.Add_Click({ Show-Wifi })
+$ui.Info.Add_Click({
+  if (Test-Path (Join-Path $GuideDir 'guide.png')) { Show-Picture 'guide.png' ''; return }
+  $u = 'https://playn.kr/guide/'; if ($SLUG[$script:branch]) { $u += "?b=$($SLUG[$script:branch])" }; Start-Process $u; Say '이용 안내 페이지를 열었어요'
 })
+$ui.Ask.Add_Click({ Open-Kakao '카카오톡 채널을 열었어요' })
+$ui.Boot.Add_Click({ Ask-Boot })
 
-Sync-Sound; Show-Mouse
+$script:branch = ''
+Sync-Sound; Show-Mouse; Show-Time
+if ($ShotView -like 'fix-*') { Show-Fix ($ShotView -replace '^fix-', '') '' } elseif ($ShotView -eq 'wifi') { Show-Wifi }
 if ($Shot) {
   $root = $w.Content; $w.Content = $null
-  $root.Measure((New-Object Windows.Size 1040, 672)); $root.Arrange((New-Object Windows.Rect 0, 0, 1040, 672)); $root.UpdateLayout()
-  $rt = New-Object Windows.Media.Imaging.RenderTargetBitmap 1040, 672, 96, 96, ([Windows.Media.PixelFormats]::Pbgra32); $rt.Render($root)
+  $root.Measure((New-Object Windows.Size 1100, 700)); $root.Arrange((New-Object Windows.Rect 0, 0, 1100, 700)); $root.UpdateLayout()
+  $rt = New-Object Windows.Media.Imaging.RenderTargetBitmap 1100, 700, 96, 96, ([Windows.Media.PixelFormats]::Pbgra32); $rt.Render($root)
   $enc = New-Object Windows.Media.Imaging.PngBitmapEncoder; $enc.Frames.Add([Windows.Media.Imaging.BitmapFrame]::Create($rt))
   $fs = [IO.File]::Create($Shot); $enc.Save($fs); $fs.Close(); return
 }
+$timer = New-Object Windows.Threading.DispatcherTimer; $timer.Interval = [TimeSpan]::FromSeconds(30); $timer.Add_Tick({ Show-Time }); $timer.Start()
 [void]$w.ShowDialog()

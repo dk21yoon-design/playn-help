@@ -6,6 +6,7 @@
 //   auto_maint  빈 시간에 마스터 PC 게임 업데이트 → 꺼진 PC를 깨워 동기화
 //   auto_power  퇴실 뒤 초기화 재부팅 → 절전(다음 손님 1시간 전에 스스로 깨어남), 입실 1시간 전 켜기, 입실 30분 전 점검(문제면 관제실 이슈)
 import { createClient } from "npm:@supabase/supabase-js@2";
+import qrcode from "npm:qrcode-generator@1.4.4";
 const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 const CORS = { "access-control-allow-origin": "*", "access-control-allow-headers": "content-type", "access-control-allow-methods": "POST,OPTIONS" };
 const J = (o: unknown, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { ...CORS, "content-type": "application/json; charset=utf-8" } });
@@ -36,6 +37,28 @@ const wakeAt = (room: any, now: number): string | null => {
   const at = Math.min(g, now + 6 * 60 * 60_000);
   return at - now < 10 * 60_000 ? null : new Date(at).toISOString();
 };
+// 손님 도우미 창에 보여 줄 지점 안내(와이파이·이용 방법). playand_config 의 pc_guide = { "<지점>": { v, wifi, links, sections, tips } }
+let guideCache: { at: number; v: Record<string, any> } | null = null;
+async function guides(): Promise<Record<string, any>> {
+  if (guideCache && Date.now() - guideCache.at < 60_000) return guideCache.v;
+  let v: any = {};
+  try {
+    const { data } = await sb.from("playand_config").select("value").eq("key", "pc_guide").maybeSingle();
+    v = typeof data?.value === "string" ? JSON.parse(data.value) : (data?.value ?? {});
+  } catch (_) { v = {}; }
+  // 와이파이는 PC가 그릴 수 있게 QR 칸(0·1 줄)으로 바꿔 함께 보낸다. 값이 바뀌면 판 번호도 바뀐다
+  for (const g of Object.values(v) as any[]) {
+    try {
+      if (!g?.wifi?.ssid) continue;
+      const esc = (t: string) => String(t).replace(/([\\;,:"])/g, "\\$1");
+      const q = qrcode(0, "M"); q.addData(`WIFI:T:${g.wifi.pw ? "WPA" : "nopass"};S:${esc(g.wifi.ssid)};P:${esc(g.wifi.pw ?? "")};;`); q.make();
+      const n = q.getModuleCount(); const rows: string[] = [];
+      for (let r = 0; r < n; r++) { let line = ""; for (let c = 0; c < n; c++) line += q.isDark(r, c) ? "1" : "0"; rows.push(line); }
+      g.wifi.qr = rows; g.v = `${g.v ?? 1}-${n}-${rows.join("").length}-${String(g.wifi.ssid).length}${String(g.wifi.pw ?? "").length}`;
+    } catch (_) { /* QR을 못 만들면 글자만 보낸다 */ }
+  }
+  guideCache = { at: Date.now(), v }; return v;
+}
 const isOn = (d: any, now = Date.now()) => !!d.last_seen && now - +new Date(d.last_seen) < Math.max(ONLINE_MS, Number(d.status?.beat_sec ?? 60) * 2500);
 // 관제실 PC 관리 화면이 열려 있는 동안만 PC가 자주(15초) 보고한다. 평소엔 5분
 let hqSeen = { at: 0, v: 0 };
@@ -258,7 +281,10 @@ async function agent(b: any) {
     if (give.length) await sb.from("pc_commands").update({ status: "sent", sent_at: new Date().toISOString() }).in("id", give.map((c) => c.id));
     const m = (sibs ?? []).find((x) => x.status?.role === "master");
     const master = m ? { id: m.id, lan_ip: m.lan_ip, online: isOn(m) } : null;
-    return J({ ok: true, commands: give, room, master, fast: await hqOpen(), now: new Date().toISOString() });
+    // 안내가 바뀌었을 때만 내려보낸다 (PC가 가진 판 번호와 다를 때)
+    const g = (await guides())[dev.branch];
+    const guide = g && String(g.v ?? "") !== String(b.guide_v ?? "") ? g : undefined;
+    return J({ ok: true, commands: give, room, master, branch: dev.branch, guide, fast: await hqOpen(), now: new Date().toISOString() });
   }
   if (b.action === "result") {
     await sb.from("pc_commands").update({ status: b.ok ? "done" : "failed", result: clean(String(b.out ?? "")).slice(0, 4000), done_at: new Date().toISOString() })
