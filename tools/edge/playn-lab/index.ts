@@ -1,4 +1,4 @@
-// playn-lab v1 (2026-12-31): 플레이앤랩 피드백 작업실 — 초안 올리기, 의뢰자 메모, 진행 상태, 알림
+// playn-lab v2 (2026-12-31): 플레이앤랩 피드백 작업실 — 초안 올리기, 의뢰자 메모, 진행 상태, 알림
 // 의뢰자는 프로젝트 링크 열쇠(token), 우리는 관리 키(admin_key)로 들어온다. 표와 파일은 전부 비공개.
 import { createClient } from "npm:@supabase/supabase-js@2";
 const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
@@ -48,8 +48,9 @@ Deno.serve(async (req) => {
   let b: any; try { b = await req.json(); } catch { return bad("요청 형식 오류"); }
   const a = String(b.action ?? ""), now = () => new Date().toISOString();
   let admin = false, p: any = null;
-  if (b.key) {
-    if (!same(String(b.key), (await cfg()).admin_key)) return bad("관리 키가 맞지 않아요", 401);
+  if (b.key || b.ticket) { // ticket: 서버에서 발급한 3시간짜리 작업용 열쇠(hq_issue_ticket). Claude가 초안을 올리고 메모를 읽을 때 쓴다
+    const ok = b.key ? same(String(b.key), (await cfg()).admin_key) : /^[0-9a-f-]{36}$/i.test(String(b.ticket)) && !!(await sb.rpc("hq_use_ticket", { p_token: String(b.ticket) })).data;
+    if (!ok) return bad("관리 키가 맞지 않아요", 401);
     admin = true;
     if (b.project) p = (await sb.from("lab_projects").select("*").eq("id", Number(b.project)).maybeSingle()).data;
   } else {

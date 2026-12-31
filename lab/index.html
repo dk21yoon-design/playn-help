@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>플레이앤랩 작업실</title>
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0E0C2C">
+<link rel="icon" href="/assets/brand/logo/playn_icon_1024.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--night:#16133F;--deep:#0E0C2C;--panel:#1C1850;--panel2:#241F63;--line:rgba(166,162,214,.28);--ink:#F3F1FF;--mute:#B3AFDF;--lamp:#FFB547;--pink:#E0185E;--ok:#3DDC97;--info:#8FA3FF;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;color-scheme:dark;background:var(--night);color:var(--ink);font:16px/1.55 "Pretendard Variable",Pretendard,"Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2{font-family:"Black Han Sans","Pretendard Variable",sans-serif;font-weight:400;line-height:1.2;margin:0}h1{font-size:clamp(28px,5vw,42px)}h2{font-size:22px}p{margin:0}
+button,input,textarea,select{font:inherit;color:inherit}
+button,.btn{min-height:44px;border:1px solid var(--line);border-radius:999px;background:transparent;padding:8px 16px;cursor:pointer;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:background .2s,border-color .2s}
+button:hover,.btn:hover{border-color:var(--mute)}button:disabled{opacity:.45;cursor:default}
+button[aria-pressed=true],.go{background:var(--lamp);border-color:var(--lamp);color:#1a1300;font-weight:700}
+input,textarea,select{width:100%;min-height:46px;background:var(--deep);border:1px solid var(--line);border-radius:12px;padding:10px 14px}textarea{resize:vertical}
+label{display:grid;gap:6px;font-size:14px;color:var(--mute)}label input,label textarea,label select{font-size:16px;color:var(--ink)}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:2px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.mute{color:var(--mute)}.s{font-size:14px}[hidden]{display:none!important}
+.scr{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}.scr>*{flex:none}
+/* 작업실 */
+#room{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.bar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:12px 18px;background:var(--deep);border-bottom:1px solid var(--line)}
+.bar h1{font-size:22px;margin-right:auto}.prog{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mute)}.prog i{display:block;width:110px;height:8px;border-radius:8px;background:var(--panel2);overflow:hidden}.prog i b{display:block;height:100%;background:var(--ok);transition:width .6s var(--ease)}
+#split{display:grid;grid-template-columns:minmax(0,1fr) 410px;min-height:0}
+#left{display:flex;flex-direction:column;min-height:0}#left .tools{padding:10px 18px;display:grid;gap:8px}
+#view{flex:1;overflow:auto;padding:0 18px 60px;min-height:0}
+#news{margin:0 18px 10px;padding:12px 16px;border-radius:14px;background:var(--lamp);color:#1a1300;font-weight:600}
+.shot{position:relative;margin:0 auto;border-radius:12px;overflow:clip;box-shadow:0 16px 50px rgba(0,0,0,.45);background:#fff;cursor:crosshair}.shot img,.shot video{display:block;width:100%;height:auto}.shot video{cursor:auto;max-height:70vh;background:#000}
+.shot.old{outline:4px solid var(--info);cursor:default}
+.pin{position:absolute;width:44px;height:44px;min-height:0;padding:0;border:0;background:none;translate:-50% -50%}.pin span{display:grid;place-items:center;width:32px;height:32px;border-radius:50% 50% 50% 4px;background:var(--pink);color:#fff;font-weight:800;font-size:14px;border:2px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.4)}
+.pin[data-st=doing] span,.pin[data-st=ask] span,.pin[data-st=extra] span{background:#ffb547;color:#1a1300}.pin[data-st=done] span,.pin[data-st=ok] span{background:#12875a}.pin.sel span{outline:4px solid var(--lamp)}.pin.draft span{background:#fff;color:#16133f;animation:pop .35s var(--ease)}@keyframes pop{from{transform:scale(.3)}}
+#side{border-left:1px solid var(--line);background:var(--deep);display:flex;flex-direction:column;min-height:0;overflow-y:auto}
+#write{padding:16px 18px;border-bottom:1px solid var(--line);display:grid;gap:10px;background:var(--panel)}#where{font-weight:600}#kinds button{min-height:44px;font-size:14px;padding:6px 13px}
+#list{padding:6px 18px 40px}.memo{padding:16px 0;border-bottom:1px solid var(--line)}.memo.sel{background:var(--panel);margin:0 -18px;padding:16px 18px}
+.memo header{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:14px}.n{display:grid;place-items:center;min-width:28px;height:28px;border-radius:9px;background:var(--panel2);font-weight:800;border:0;min-height:0;padding:0 7px}.st{margin-left:auto;font-weight:700}.st[data-s=new]{color:#ff9dbb}.st[data-s=doing],.st[data-s=ask],.st[data-s=extra]{color:var(--lamp)}.st[data-s=done],.st[data-s=ok]{color:var(--ok)}
+.memo .bd{white-space:pre-wrap;margin:8px 0}.memo img{max-width:180px;border-radius:10px;display:block;margin:8px 0}.rp{padding:9px 13px;border-radius:14px;margin:6px 0;background:var(--panel2);white-space:pre-wrap;font-size:15px}.rp.us{background:#3a2f12}.rp b{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.memo .act button{font-size:14px;padding:6px 12px}
+.foot{display:flex;gap:10px;align-items:center;justify-content:flex-end;padding:10px 18px;padding-bottom:max(10px,env(safe-area-inset-bottom));background:var(--deep);border-top:1px solid var(--line)}#mob{display:none}
+@media(max-width:899px){#split{grid-template-columns:minmax(0,1fr)}#mob{display:flex;margin-right:auto}#room[data-tab=view] #side,#room[data-tab=memo] #left{display:none}#side{border:0}#view{padding:0 10px 80px}.bar{padding:10px 14px}.bar h1{font-size:19px;flex:1 1 100%}
+ #room[data-tab=view].writing #side{display:block;position:fixed;inset:auto 0 0;z-index:9;max-height:76dvh;border-radius:22px 22px 0 0;box-shadow:0 -20px 60px rgba(0,0,0,.6);animation:up .35s var(--ease)}#room[data-tab=view].writing #list,#room[data-tab=view].writing #filt{display:none}@keyframes up{from{transform:translateY(60px)}}}
+@media(min-width:900px){#wx{display:none}}
+/* 목록·입장 */
+.page{max-width:980px;margin:auto;padding:34px 18px 80px;display:grid;gap:22px}.jobs{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}.job{display:grid;gap:4px;justify-items:start;text-align:left;border-radius:18px;background:var(--panel);padding:18px;border-color:transparent}.job b{font-size:18px}.job em{font-style:normal;color:var(--lamp);font-weight:700}
+.two{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}.box{background:var(--panel);border-radius:18px;padding:20px;display:grid;gap:14px}
+dialog{color:var(--ink);background:var(--deep);border:1px solid var(--line);border-radius:20px;width:min(600px,calc(100% - 24px));max-height:88dvh;padding:22px;overflow-y:auto}dialog::backdrop{background:rgba(8,6,28,.75)}dialog>*+*{margin-top:16px}
+.fl{display:grid;grid-template-columns:64px minmax(0,1fr) 44px;gap:10px;align-items:center;margin-top:8px}.fl img,.fl video{width:64px;height:48px;object-fit:cover;object-position:top;border-radius:8px}.ck{display:flex;gap:10px;align-items:flex-start;color:var(--ink);padding:6px 0;font-size:15px}.ck input{width:22px;min-height:22px;flex:none;accent-color:var(--lamp)}
+#toast{position:fixed;left:50%;bottom:86px;translate:-50% 0;background:#fff;color:#16133f;font-weight:600;padding:10px 18px;border-radius:99px;z-index:30;max-width:calc(100% - 32px);transition:opacity .3s}#toast:empty{opacity:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<div id="app"><div class="page"><p class="mute">불러오고 있어요…</p></div></div><dialog id="dlg"></dialog><p id="toast" role="status"></p>
+<script>
+const API="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/playn-lab",$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const H=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";"),LS={g(k){try{return localStorage.getItem(k)}catch(e){return null}},s(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}};
+const KIND={fix:"고쳐 주세요",add:"이런 게 있으면",wrong:"정보가 틀려요",ask:"가능한지 궁금해요",good:"이건 좋아요"};
+const HINT={fix:"예: 이 글자가 조금 더 컸으면 좋겠어요",add:"예: 여기서 바로 전화 걸리는 버튼이 있으면 좋겠어요",wrong:"예: 일요일은 쉬어요. 영업시간은 11시부터예요",ask:"예: 메뉴 사진을 제가 직접 바꿀 수 있나요?",good:"예: 이 색 마음에 들어요. 그대로 가요"};
+const ST={new:"확인 전",doing:"고치는 중",done:"고쳤어요",ask:"여쭤볼게요",extra:"추가 작업",ok:"확인 끝"};
+let TOK="",KEY="",PID=0,D=null,ver=0,scr=0,old=false,pin=null,kind="fix",selId=0,filt="all",photo=null,sig="",timer=0;
+const admin=()=>!!KEY&&!TOK;
+async function api(action,o={}){const auth=TOK?{token:TOK}:{key:KEY,project:PID||undefined};
+ try{const r=await fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action,...auth,...o})});return await r.json()}catch(e){return{ok:false,error:"연결이 끊겼어요. 잠시 뒤 다시 해 주세요",net:1}}}
+let tt;const toast=m=>{$("#toast").textContent=m;clearTimeout(tt);tt=setTimeout(()=>$("#toast").textContent="",3200)};
+const day=t=>new Date(t).toLocaleString("ko-KR",{month:"numeric",day:"numeric",hour:"numeric",minute:"2-digit"});
+const link=t=>location.origin+"/lab/#"+t;
+const copy=async(t,m)=>{try{await navigator.clipboard.writeText(t);toast(m||"복사했어요")}catch(e){dlg(`<h2>직접 복사해 주세요</h2><textarea rows="8" readonly>${H(t)}</textarea><button data-x>닫기</button>`);$("#dlg textarea").select()}};
+const dlg=h=>{const d=$("#dlg");d.innerHTML=h;if(!d.open)d.showModal();d.querySelectorAll("[data-x]").forEach(b=>b.onclick=()=>d.close())};
+
+/* ── 입장·목록 ── */
+function gate(msg){$("#app").innerHTML=`<div class="page"><h1>플레이앤랩 작업실</h1><p>${H(msg||"받으신 문자의 링크로 들어와 주세요. 초안을 보면서 바로 메모를 남길 수 있어요.")}</p><details ${msg&&!TOK?"open":""}><summary class="mute s" style="min-height:44px;cursor:pointer">플레이앤랩 관리</summary><form id="gf" class="box" style="max-width:420px"><label>관리 키<input type="password" id="gk" autocomplete="current-password"></label><button class="go">들어가기</button></form></details></div>`;
+ $("#gf").onsubmit=e=>{e.preventDefault();KEY=$("#gk").value.trim();TOK="";home()}}
+async function home(){clearInterval(timer);D=null;PID=0;const j=await api("list");if(!j.ok){if(!j.net){KEY="";}return gate(j.error)}LS.s("pn_admin",KEY);
+ $("#app").innerHTML=`<div class="page"><div class="row" style="justify-content:space-between"><h1>플레이앤랩 작업실</h1><button class="go" id="mk">새 작업</button></div>
+ <div class="jobs">${j.projects.map(p=>`<button class="job" data-id="${p.id}"><b>${H(p.name)}</b><span class="mute s">${[p.client,p.last?p.last+"차까지 올림":"초안 전"].filter(Boolean).map(H).join(" · ")}</span><em>${p.status==="approved"?p.approved_no+"차로 확정됨":p.status==="closed"?"끝난 작업":p.fresh?`새 메모 ${p.fresh}개`:p.doing?`고치는 중 ${p.doing}개`:p.total?"남은 메모 없음":"메모 기다리는 중"}</em><span class="mute s">${p.client_seen_at?"의뢰자가 본 때 "+day(p.client_seen_at):"의뢰자가 아직 안 봤어요"}</span></button>`).join("")||'<p class="mute">아직 작업이 없어요. 계약한 손님의 작업을 만들면 전용 링크가 나와요.</p>'}</div></div>`;
+ $$(".job").forEach(b=>b.onclick=()=>{location.hash="p"+b.dataset.id});
+ $("#mk").onclick=()=>{dlg(`<h2>새 작업</h2><form id="nf"><div class="two"><label>작업 이름<input id="nn" required maxlength="60" placeholder="예: 연남 김밥집 홈페이지"></label><label>의뢰자<input id="nc" maxlength="40" placeholder="예: 김 사장님"></label><label>종류<select id="nk"><option>홈페이지</option><option>상세페이지</option><option>카드뉴스</option><option>영상</option><option>자동화</option><option>스마트스토어</option><option>기타</option></select></label><label>문자 받을 번호(없어도 돼요)<input id="np" inputmode="tel" maxlength="20"></label></div><div class="row" style="margin-top:16px"><button class="go">만들기</button><button type="button" data-x>취소</button></div></form>`);
+  $("#nf").onsubmit=async e=>{e.preventDefault();const r=await api("create",{name:$("#nn").value,client:$("#nc").value,kind:$("#nk").value,phone:$("#np").value});if(!r.ok)return toast(r.error);$("#dlg").close();location.hash="p"+r.id}}}
+
+/* ── 작업실 ── */
+const V=()=>D.versions[ver],S=()=>V()?.screens[scr],last=()=>D.versions.length-1;
+const num=m=>D.memos.findIndex(x=>x.id===m.id)+1;
+async function enter(first){const j=await api("room");if(!j.ok){if(first)gate(j.error);return}
+ const s=JSON.stringify([j.project.status,j.versions.map(v=>[v.id,v.notified_at]),j.memos.map(m=>[m.id,m.status,m.body,m.replies.length])]);if(!first&&s===sig)return;sig=s;
+ const had=D?D.versions.length:0;D=j;if(first){ver=Math.max(0,last());scr=0;shell()}else if(had&&j.versions.length>had){const n=$("#news");n.hidden=false;n.innerHTML=`<div class="row"><span style="flex:1">${V2()}차 초안이 올라왔습니다.</span><button id="gonew" style="border-color:#1a1300;color:#1a1300">바로 보기</button></div>`;$("#gonew").onclick=()=>{ver=last();scr=0;old=false;n.hidden=true;draw()};document.title="새 초안 · "+D.project.name}
+ draw()}
+const V2=()=>D.versions[last()].no;
+function shell(){document.title=D.project.name+" · 플레이앤랩";
+ $("#app").innerHTML=`<div id="room" data-tab="view"><div class="bar"><h1>${H(D.project.name)}</h1><div class="prog" id="prog"></div>${admin()?'<div class="row"><button id="bk">목록</button><button id="up" class="go">초안 올리기</button><button id="tell">의뢰자에게 알리기</button><button id="sum">메모 정리 복사</button><button id="set">설정</button></div>':""}</div>
+ <div id="split"><div id="left"><div class="tools"><div class="row scr" id="vers"></div><div class="row scr" id="scrs"></div><p class="s" id="vnote"></p></div><div id="news" hidden></div><div id="view"></div></div>
+ <div id="side"><form id="write"><div class="row" style="justify-content:space-between"><span id="where"></span><button type="button" id="wx">닫기</button></div><div class="row" id="kinds"></div><textarea id="tx" rows="3" maxlength="2000" aria-label="메모 내용"></textarea><div class="row"><button class="go" id="sv">메모 남기기</button><label class="btn" style="color:var(--ink);font-size:16px">사진 붙이기<input id="ph" type="file" accept="image/*" hidden></label><span id="phn" class="s mute"></span></div></form><div class="row scr" id="filt" style="padding:12px 18px 4px"></div><div id="list"></div></div></div>
+ <div class="foot"><div id="mob"><button data-t="view" aria-pressed="true">화면</button><button data-t="memo" aria-pressed="false">메모</button></div><span id="ftx" class="s mute"></span><button id="okv" class="go" hidden></button></div></div>`;
+ if(admin()){$("#write").hidden=true;$("#bk").onclick=()=>{location.hash=""};$("#up").onclick=upload;$("#tell").onclick=tell;$("#sum").onclick=summary;$("#set").onclick=setting}
+ $("#kinds").innerHTML=Object.entries(KIND).map(([k,t])=>`<button type="button" data-k="${k}">${t}</button>`).join("");
+ const dk="lab_draft_"+D.project.id;$("#tx").value=LS.g(dk)||"";$("#tx").oninput=()=>LS.s(dk,$("#tx").value||null);
+ $("#kinds").onclick=e=>{const k=e.target.dataset.k;if(k){kind=k;comp()}};
+ $("#wx").onclick=()=>{pin=null;tab("view");comp();pins()};
+ $("#ph").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;try{photo=await shrink(f);$("#phn").innerHTML='사진 1장 <button type="button" id="phx" style="min-height:44px">빼기</button>';$("#phx").onclick=()=>{photo=null;$("#phn").textContent=""}}catch(x){toast("이 사진은 읽을 수 없어요. JPG나 PNG로 올려 주세요")}};
+ $("#write").onsubmit=async e=>{e.preventDefault();const body=$("#tx").value.trim();if(!body){toast("내용을 적어 주세요");return $("#tx").focus()}$("#sv").disabled=true;let path=null;
+  if(photo){path=await put(photo,"image/jpeg");if(!path){$("#sv").disabled=false;return toast("사진을 올리지 못했어요. 다시 눌러 주세요")}}
+  const r=await api("memo",{body,kind,photo:path,...(pin||{})});$("#sv").disabled=false;if(!r.ok)return toast(r.error);
+  $("#tx").value="";LS.s(dk,null);photo=null;$("#phn").textContent="";pin=null;$("#room").classList.remove("writing");toast("남겼어요. 확인하고 고칠게요");selId=0;filt="all";await enter()};
+ $("#mob").onclick=e=>{const t=e.target.dataset.t;if(t){pin=null;tab(t);comp();pins()}};
+ clearInterval(timer);timer=setInterval(()=>{if(!document.hidden&&!$("#dlg").open)enter()},20000)}
+const tab=t=>{$("#room").dataset.tab=t;$("#room").classList.remove("writing");$$("#mob button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.t===t))};
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&D&&!$("#dlg").open)enter()});
+function comp(){if(admin())return;$$("#kinds button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===kind));$("#tx").placeholder=HINT[kind];$("#where").textContent=pin?(pin.at_sec!=null?`영상 ${sec(pin.at_sec)} 장면에 메모`:"찍은 자리에 메모"):"메모장"}
+const sec=n=>Math.floor(n/60)+":"+String(Math.floor(n%60)).padStart(2,"0");
+function draw(){const P=D.project,vs=D.versions;if(ver>last())ver=Math.max(0,last());
+ const real=D.memos.filter(m=>m.kind!=="good"),dn=real.filter(m=>["done","ok"].includes(m.status)).length;
+ $("#prog").innerHTML=real.length?`<i><b style="width:${dn/real.length*100}%"></b></i>메모 ${real.length}개 중 ${dn}개 고쳤어요`:"";
+ $("#vers").innerHTML=vs.map((v,i)=>`<button data-v="${i}" aria-pressed="${i===ver}">${v.no}차${i===last()&&i?" (새로 올림)":""}</button>`).join("")+(V()?.link?`<a class="btn" href="${H(V().link)}" target="_blank" rel="noopener noreferrer">실제로 눌러보기</a>`:"")+(ver>0&&prev()?`<button id="cmp" aria-pressed="${old}">${old?"지난 차수 보는 중":"지난 차수와 비교"}</button>`:"");
+ $$("#vers [data-v]").forEach(b=>b.onclick=()=>{ver=+b.dataset.v;scr=0;old=false;pin=null;draw()});if($("#cmp"))$("#cmp").onclick=()=>{old=!old;const t=$("#view").scrollTop;draw();$("#view").scrollTop=t};
+ $("#scrs").innerHTML=(V()?.screens.length>1?V().screens:[]).map((s,i)=>`<button data-s="${i}" aria-pressed="${i===scr}">${H(s.name)}</button>`).join("");$$("#scrs button").forEach(b=>b.onclick=()=>{scr=+b.dataset.s;old=false;pin=null;draw();$("#view").scrollTop=0});
+ $("#vnote").textContent=V()?.note||"";$("#vnote").hidden=!V()?.note;stage();comp();list();
+ const ap=P.status==="approved";$("#ftx").textContent=P.status==="closed"?"끝난 작업이에요":ap?`${P.approved_no}차로 확정했어요`:!admin()&&vs.length?"고칠 곳을 누르고 메모를 남겨 주세요":"";
+ const o=$("#okv");o.hidden=admin()||!vs.length||P.status!=="open";o.textContent=`${vs.length?V2():""}차로 확정`;o.onclick=approve;
+ const mb=$('#mob [data-t=memo]');mb.textContent="메모"+(D.memos.length?" "+D.memos.length:"")}
+const prev=()=>D.versions[ver-1]?.screens.find(s=>s.name===S()?.name&&s.type===S()?.type);
+let shown="";function stage(){const s=old?prev():S(),v=$("#view");if(!s){shown="";v.innerHTML=`<div class="page" style="padding-top:60px"><h1>${admin()?"첫 초안을 올려 주세요":"초안을 만들고 있어요"}</h1><p class="mute">${admin()?"화면 캡처나 영상을 올리면 의뢰자가 그 위에 메모를 남길 수 있어요.":"올라오면 이 화면에 바로 나와요. 미리 바라는 점을 메모장에 적어 두셔도 돼요."}</p></div>`;return}
+ const id=[old?ver-1:ver,scr,old].join();if(id===shown&&$(".shot"))return pins();shown=id;
+ const w=s.type==="video"?(s.w>s.h?900:400):Math.min(s.w||1100,s.w&&s.w<900?430:1100);
+ v.innerHTML=`<div class="shot ${old?"old":""}" style="max-width:${w}px">${s.url?(s.type==="video"?`<video src="${H(s.url)}" controls playsinline preload="metadata"></video>`:`<img src="${H(s.url)}" alt="${H(s.name)} 초안" ${s.w&&s.h?`width="${s.w}" height="${s.h}"`:""}>`):"<p style='padding:40px;color:#222'>파일을 불러오지 못했어요. 새로고침해 주세요</p>"}</div>${s.type==="video"&&!admin()&&!old?'<div class="row" style="justify-content:center;margin-top:14px"><button class="go" id="vn">지금 장면에 메모</button></div>':""}`;
+ const sh=$(".shot");if(s.type==="video"){if($("#vn"))$("#vn").onclick=()=>{const q=$("video");q.pause();begin({version:V().id,screen:scr,at_sec:q.currentTime})}}
+ else if(!admin()&&!old&&D.project.status!=="closed")sh.onclick=e=>{if(e.target.closest(".pin"))return;const r=sh.getBoundingClientRect();begin({version:V().id,screen:scr,x:(e.clientX-r.left)/r.width,y:(e.clientY-r.top)/r.height})};pins()}
+function begin(p){pin=p;selId=0;$("#room").classList.add("writing");comp();pins();$("#tx").focus({preventScroll:true})}
+function pins(){const sh=$(".shot");if(!sh)return;sh.querySelectorAll(".pin").forEach(x=>x.remove());if(old)return;
+ for(const m of D.memos){if(m.version_id!==V().id||m.screen!==scr||m.x==null)continue;const b=document.createElement("button");b.className="pin"+(m.id===selId?" sel":"");b.type="button";b.dataset.st=m.status;b.style.left=m.x*100+"%";b.style.top=m.y*100+"%";b.setAttribute("aria-label",`${num(m)}번 메모 보기`);b.innerHTML=`<span>${num(m)}</span>`;b.onclick=()=>pick(m.id,1);sh.append(b)}
+ if(pin?.x!=null){const b=document.createElement("div");b.className="pin draft";b.style.left=pin.x*100+"%";b.style.top=pin.y*100+"%";b.innerHTML="<span>+</span>";sh.append(b)}}
+function pick(id,fromPin){selId=id;const m=D.memos.find(x=>x.id===id);if(!fromPin&&m.version_id){const i=D.versions.findIndex(v=>v.id===m.version_id);if(i>=0){ver=i;scr=m.screen||0;old=false;tab("view");draw();if(m.at_sec!=null){const q=$("video");if(q)q.currentTime=m.at_sec}else $(".pin.sel")?.scrollIntoView({block:"center"})}}else{filt="all";tab("memo");list();pins();$(".memo.sel")?.scrollIntoView({block:"center"})}}
+function list(){const cnt=f=>D.memos.filter(FL[f][1]).length;$("#filt").innerHTML=Object.keys(FL).map(f=>`<button data-f="${f}" aria-pressed="${filt===f}" class="s">${FL[f][0]} ${cnt(f)}</button>`).join("");$$("#filt button").forEach(b=>b.onclick=()=>{filt=b.dataset.f;list()});
+ const typing=$("#list textarea");if(typing&&typing.value&&document.activeElement===typing)return; // 답을 쓰는 중에는 다시 그리지 않음
+ const ms=D.memos.filter(FL[filt][1]).reverse(),A=admin(),cl=D.project.status==="closed";
+ $("#list").innerHTML=ms.map(m=>{const v=D.versions.find(x=>x.id===m.version_id),at=v?`${v.no}차${v.screens.length>1?" "+v.screens[m.screen||0]?.name:""}${m.at_sec!=null?" "+sec(m.at_sec):""}`:"메모장";
+  const btn=A?(m.kind==="good"&&m.status==="new"?[["doing","확인"]]:[["doing","고치는 중"],["done","고쳤어요"],["ask","여쭤보기"],["extra","추가 작업"]]).filter(x=>x[0]!==m.status).map(x=>`<button data-a="st:${x[0]}">${x[1]}</button>`).join(""):cl?"":m.status==="new"?'<button data-a="ed">고쳐 쓰기</button><button data-a="rm">지우기</button>':m.status==="done"?'<button data-a="ok" class="go">확인했어요</button><button data-a="no">다시 봐 주세요</button>':"";
+  return `<article class="memo ${m.id===selId?"sel":""}" data-m="${m.id}"><header><button class="n" data-a="go" aria-label="${num(m)}번 메모 자리로 가기">${num(m)}</button><b>${KIND[m.kind]}</b><span class="mute">${H(at)}</span><span class="st" data-s="${m.status}">${m.status==="done"&&m.done_no?m.done_no+"차에서 ":""}${ST[m.status]}</span></header><p class="bd">${H(m.body)}</p>${m.photo?`<a href="${H(m.photo)}" target="_blank" rel="noopener noreferrer"><img src="${H(m.photo)}" alt="붙인 사진" loading="lazy"></a>`:""}${m.status==="extra"&&!A?'<p class="s mute">약속한 범위 밖의 작업이에요. 금액과 기간을 먼저 알려 드릴게요.</p>':""}${m.replies.map(r=>`<div class="rp ${r.who}"><b>${r.who==="us"?"플레이앤랩":D.project.client||"의뢰자"} · ${day(r.created_at)}</b>${H(r.body)}</div>`).join("")}<div class="row act">${btn}${cl?"":'<button data-a="rp">답 쓰기</button>'}<span class="mute s">${day(m.created_at)}</span></div></article>`}).join("")||`<p class="mute" style="padding:26px 0">${D.memos.length?"여기에 해당하는 메모가 없어요.":A?"아직 메모가 없어요.":"생각날 때마다 적어 두세요. 답을 기다리지 않아도 저희가 보고 바로 고칠게요."}</p>`}
+const FL={all:["전부",()=>1],new:["확인 전",m=>m.status==="new"],doing:["고치는 중",m=>["doing","ask","extra"].includes(m.status)],done:["고친 것",m=>["done","ok"].includes(m.status)]};
+document.addEventListener("click",async e=>{const b=e.target.closest("#list [data-a]");if(!b)return;const id=+b.closest(".memo").dataset.m,m=D.memos.find(x=>x.id===id),a=b.dataset.a;
+ const run=async(n,o,t)=>{b.disabled=true;const r=await api(n,{memo:id,...o});b.disabled=false;if(!r.ok)return toast(r.error);if(t)toast(t);await enter()};
+ if(a==="go")return pick(id);if(a.startsWith("st:")){await run("status",{status:a.slice(3)});if(["ask","extra"].includes(a.slice(3)))ans(id);return}
+ if(a==="ok")return run("check",{ok:true},"확인했어요");if(a==="no")return run("check",{ok:false},"다시 볼게요. 어디가 아쉬운지 답으로 적어 주세요").then(()=>ans(id));
+ if(a==="rm"){if(b.dataset.sure)return run("memo_del",{},"지웠어요");b.dataset.sure=1;b.textContent="한 번 더 누르면 지워요";return}
+ if(a==="rp")return ans(id);if(a==="ed")return ans(id,m.body)});
+function ans(id,body){const c=$(`.memo[data-m="${id}"]`);if(!c)return;c.querySelector("form")?.remove();const f=document.createElement("form");f.style.cssText="display:grid;gap:8px;margin-top:10px";f.innerHTML=`<textarea rows="3" maxlength="2000" aria-label="${body!=null?"메모 고치기":"답"}">${H(body||"")}</textarea><div class="row"><button class="go">${body!=null?"저장":"보내기"}</button><button type="button">취소</button></div>`;c.append(f);const t=f.querySelector("textarea");t.focus();f.querySelector("[type=button]").onclick=()=>{f.remove();list()};
+ f.onsubmit=async e=>{e.preventDefault();if(!t.value.trim())return;const r=await api(body!=null?"memo_edit":"reply",{memo:id,body:t.value});if(!r.ok)return toast(r.error);f.remove();sig="";await enter()}}
+function approve(){const left=D.memos.filter(m=>!["done","ok"].includes(m.status)&&m.kind!=="good").length;dlg(`<h2>${V2()}차로 확정할까요?</h2><p>확정하면 이 모습으로 마무리 작업에 들어가요.${left?` 아직 남은 메모가 <b>${left}개</b> 있어요.`:""}</p><div class="row"><button class="go" id="ay">네, 확정할게요</button><button data-x>조금 더 볼게요</button></div>`);
+ $("#ay").onclick=async()=>{const r=await api("approve",{no:V2()});$("#dlg").close();toast(r.ok?"확정했어요. 마무리해서 넘겨 드릴게요":r.error);enter()}}
+
+/* ── 올리기 ── */
+async function put(blob,type){const r=await api("upload",{type});if(!r.ok){toast(r.error);return null}try{const x=await fetch(r.url,{method:"PUT",headers:{"content-type":type},body:blob});return x.ok?r.path:null}catch(e){return null}}
+async function shrink(f){const im=await createImageBitmap(f),k=Math.min(1,1600/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=im.width*k;c.height=im.height*k;c.getContext("2d").drawImage(im,0,0,c.width,c.height);return new Promise((r,j)=>c.toBlob(b=>b?r(b):j(),"image/jpeg",.86))}
+const size=f=>new Promise(r=>{const u=URL.createObjectURL(f),v=f.type.startsWith("video"),e=v?document.createElement("video"):new Image();e[v?"onloadedmetadata":"onload"]=()=>r({u,w:v?e.videoWidth:e.naturalWidth,h:v?e.videoHeight:e.naturalHeight,v});e.onerror=()=>r(null);e.src=u});
+function upload(){let fs=[];const no=(D.versions.length?V2():0)+1,open=D.memos.filter(m=>["new","doing"].includes(m.status)&&m.kind!=="good");
+ dlg(`<h2>${no}차 초안 올리기</h2><form id="uf" style="display:grid;gap:14px"><label class="btn" style="font-size:16px;color:var(--ink)">화면 캡처나 영상 고르기<input id="ufi" type="file" accept="image/png,image/jpeg,image/webp,video/mp4" multiple hidden></label><div id="ufl"></div><label>실제로 눌러볼 주소(있으면)<input id="ul" type="url" placeholder="https://"></label><label>의뢰자에게 한마디<textarea id="un" rows="2" maxlength="1000" placeholder="예: 메뉴 순서와 영업시간을 봐 주세요"></textarea></label>${open.length?`<div><b>이번에 고친 메모</b>${open.map(m=>`<label class="ck"><input type="checkbox" value="${m.id}" ${m.status==="doing"?"checked":""}><span>${num(m)}. ${H(m.body.slice(0,80))}</span></label>`).join("")}</div>`:""}<div class="row"><button class="go" id="ub">올리기</button><button type="button" data-x>취소</button></div></form>`);
+ const show=()=>{$("#ufl").innerHTML=fs.map((f,i)=>`<div class="fl">${f.v?`<video src="${f.u}" muted></video>`:`<img src="${f.u}" alt="">`}<input data-n="${i}" value="${H(f.name)}" maxlength="40" aria-label="화면 이름"><button type="button" data-d="${i}" style="padding:0" aria-label="빼기">×</button></div>`).join("");$$("#ufl [data-n]").forEach(x=>x.oninput=()=>fs[x.dataset.n].name=x.value);$$("#ufl [data-d]").forEach(x=>x.onclick=()=>{fs.splice(x.dataset.d,1);show()})};
+ $("#ufi").onchange=async e=>{for(const f of e.target.files){if(f.size>50e6){toast(f.name+"은 50MB가 넘어요");continue}const s=await size(f);if(!s){toast(f.name+"을 읽지 못했어요");continue}fs.push({f,...s,name:s.v?"영상":s.w<900?"휴대폰":"PC"})}show()};
+ $("#uf").onsubmit=async e=>{e.preventDefault();if(!fs.length)return toast("화면을 한 장 이상 골라 주세요");const b=$("#ub");b.disabled=true;const sc=[];for(const [i,f] of fs.entries()){b.textContent=`올리는 중 ${i+1}/${fs.length}`;f.path||=await put(f.f,f.f.type);if(!f.path){b.disabled=false;b.textContent="다시 올리기";return toast("파일을 올리지 못했어요. 다시 눌러 주세요")}sc.push({path:f.path,name:f.name,w:f.w,h:f.h,type:f.v?"video":"image"})}
+  const r=await api("version",{screens:sc,link:$("#ul").value,note:$("#un").value,done:$$("#uf .ck input:checked").map(x=>+x.value)});b.disabled=false;b.textContent="올리기";if(!r.ok)return toast(r.error);await enter();ver=last();scr=0;old=false;$("#news").hidden=true;draw();tell()}}
+function tell(){const v=D.versions[last()];if(!v)return toast("먼저 초안을 올려 주세요");const msg=`[플레이앤랩] ${D.project.name} ${v.no}차 초안이 올라왔습니다.\n보시고 화면 위에 바로 메모를 남겨 주세요.\n${link(D.project.token)}`;
+ dlg(`<h2>${v.no}차 초안 알리기</h2><textarea rows="5" readonly aria-label="보낼 문구">${H(msg)}</textarea><div class="row">${D.project.phone?`<button class="go" id="sms">문자로 보내기</button>`:""}<button id="cp" class="${D.project.phone?"":"go"}">문구 복사</button><button data-x>닫기</button></div><p class="s mute">${D.project.phone?`${H(D.project.phone.slice(0,3))}-····-${H(D.project.phone.slice(-4))} 번호로 가요.${v.notified_at?" 마지막으로 보낸 때 "+day(v.notified_at):""}`:"설정에 번호를 넣으면 여기서 문자를 바로 보낼 수 있어요."}</p>`);
+ $("#cp").onclick=()=>copy(msg,"복사했어요. 카톡에 붙여 주세요");if($("#sms"))$("#sms").onclick=async()=>{$("#sms").disabled=true;const r=await api("notify");toast(r.ok?"문자를 보냈어요":r.error);if(r.ok){$("#dlg").close();enter()}else $("#sms").disabled=false}}
+function summary(){const o=D.memos.filter(m=>!["done","ok"].includes(m.status));if(!o.length)return toast("남은 메모가 없어요");copy(`${D.project.name} 남은 메모 ${o.length}개\n\n`+o.map(m=>{const v=D.versions.find(x=>x.id===m.version_id);return `${num(m)}. [${KIND[m.kind]}] ${v?`${v.no}차 ${v.screens[m.screen||0]?.name||""}${m.x!=null?` (가로 ${Math.round(m.x*100)}%, 세로 ${Math.round(m.y*100)}%)`:""}${m.at_sec!=null?" "+sec(m.at_sec):""}`:"메모장"} · ${ST[m.status]}\n${m.body}${m.replies.map(r=>`\n  - ${r.who==="us"?"우리":"의뢰자"}: ${r.body}`).join("")}`}).join("\n\n"),"메모를 정리해서 복사했어요")}
+function setting(){const p=D.project;dlg(`<h2>작업 설정</h2><form id="sf"><div class="two"><label>작업 이름<input id="sn" value="${H(p.name)}" maxlength="60"></label><label>의뢰자<input id="sc" value="${H(p.client||"")}" maxlength="40"></label><label>문자 받을 번호<input id="sp" value="${H(p.phone||"")}" inputmode="tel" maxlength="20"></label><label>상태<select id="ss"><option value="">그대로</option><option value="open">다시 열기</option><option value="closed">끝난 작업으로</option></select></label></div><div class="row" style="margin-top:16px"><button class="go">저장</button><button type="button" id="cl">의뢰자 링크 복사</button><button type="button" id="rl">링크 새로 만들기</button><button type="button" data-x>닫기</button></div></form><p class="s mute">링크를 아는 사람은 초안을 볼 수 있어요. 잘못 보냈으면 링크를 새로 만드세요. 옛 링크는 바로 막힙니다.</p>`);
+ $("#cl").onclick=()=>copy(link(p.token));$("#rl").onclick=async e=>{const b=e.target;if(!b.dataset.s){b.dataset.s=1;b.textContent="한 번 더 누르면 바뀌어요";return}const r=await api("relink");toast(r.ok?"새 링크로 바꿨어요. 다시 보내 주세요":r.error);if(r.ok){p.token=r.token;sig=""}};
+ $("#sf").onsubmit=async e=>{e.preventDefault();const r=await api("edit",{name:$("#sn").value,client:$("#sc").value,phone:$("#sp").value,status:$("#ss").value});if(!r.ok)return toast(r.error);$("#dlg").close();sig="";await enter(true)}}
+
+function start(){clearInterval(timer);D=null;sig="";shown="";pin=null;old=false;const h=location.hash.slice(1);if(/^[A-Za-z0-9]{24,64}$/.test(h)){TOK=h;PID=0;return enter(true)}TOK="";KEY=KEY||LS.g("pn_admin")||"";if(!KEY)return gate();if(/^p\d+$/.test(h)){PID=+h.slice(1);return enter(true)}home()}
+addEventListener("hashchange",start);start();
+</script></body></html>
