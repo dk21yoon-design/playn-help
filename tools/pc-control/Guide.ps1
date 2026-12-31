@@ -46,7 +46,7 @@ $branch = if ($pub.branch_name) { "$($pub.branch_name)" } else { '' }
         <Border Background="#1C1850" BorderBrush="#352F7A" BorderThickness="1" CornerRadius="16" Padding="14,12">
           <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel>
             <TextBlock Text="소리 나오는 곳" FontSize="21" FontWeight="Bold" Foreground="{StaticResource Lamp}" Margin="8,4,0,2"/>
-            <TextBlock Text="누르면 바로 바뀌어요" FontSize="15" Foreground="{StaticResource Mute}" Margin="8,0,0,6"/>
+            <TextBlock Text="누르면 바로 바뀌어요. ✓ 가 지금 쓰는 장치예요" FontSize="15" Foreground="{StaticResource Mute}" Margin="8,0,0,6"/>
             <StackPanel x:Name="Outs"/>
             <TextBlock Text="마이크" FontSize="21" FontWeight="Bold" Foreground="{StaticResource Lamp}" Margin="8,16,0,6"/>
             <StackPanel x:Name="Ins"/>
@@ -83,7 +83,7 @@ function Show-Devices {
     if (-not $list.Count) { $t = New-Object Windows.Controls.TextBlock; $t.Text = '연결된 장치가 없어요'; $t.Foreground = '#B3AFDF'; $t.FontSize = 15; $t.Margin = '8,2,0,2'; [void]$pair.box.Children.Add($t); continue }
     foreach ($d in $list) {
       $b = New-Object Windows.Controls.Button; $b.Style = $tile; $b.FontSize = 16; $b.Margin = '6,4,6,4'
-      $b.Content = $(if ($d.current) { "$($d.label)  ✓ 사용 중" } else { $d.label })
+      $b.Content = $(if ($d.current) { "✓ $($d.label)" } else { $d.label }); $b.ToolTip = $d.name
       if ($d.current) { $b.Tag = 'on' }
       $b.DataContext = $d
       $b.Add_Click({ param($s, $e) $dev = $s.DataContext; try { Set-PNSoundDevice $dev.id; Say "바꿨어요: $($dev.label)"; Write-PNLog "도우미: 소리 장치 → $($dev.name)" 'user' } catch { Say "못 바꿨어요: $($_.Exception.Message)" }; Show-Devices })
