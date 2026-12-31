@@ -1,0 +1,51 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>로또 번호 넣어 보기 · AI 문방구</title><meta name="description" content="로또 번호를 넣으면 1회부터 샀을 때 얼마를 쓰고 얼마를 땄을지 계산해 주는 화면이에요."><link rel="stylesheet" href="/assets/pretendard.css"><style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style></head><body><main><p class="brand"><i></i>AI 문방구 · 로또</p><h1>내 번호를 계속 샀다면<br><em>얼마를 땄을까요</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 번호 여섯 개를 넣으면 1회부터 지금까지 한 주도 안 빼고 샀을 때 쓴 돈과 딴 돈을 계산해 드려요. 당첨 번호를 알려 주는 화면은 아니에요.</p><a class="dl" href="calc.html">내 번호 넣어 보기</a><h2><b>영상 속 결과</b></h2><div class="res"><div><b>134만 3천 원</b><span>1회부터 1,256회까지 산 돈</span></div><div><b>24만 원</b><span>814만 가지 번호의 딱 중간</span></div><div><b>3.4%</b><span>산 돈보다 더 딴 번호</span></div></div><h2><b>01</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>내 번호 계산하기</h3><p>대괄호 안만 바꾸세요</p><div class="copy" data-c>로또 6/45에서 같은 번호를 계속 샀으면 얼마를 땄을지 계산해 줘. 짐작하지 말고 코드로 계산해 줘.
+
+[내 번호] 7, 14, 21, 28, 35, 42
+[기간] 1회부터 지금까지
+
+1. 역대 당첨 번호와 등수별 1인당 당첨금은 동행복권에서 내가 받은 파일을 줄게. 파일에 없는 숫자는 쓰지 마.
+2. 회차마다 맞은 개수와 보너스를 확인해서 등수를 매겨 줘.
+3. 산 돈은 87회까지 한 게임 2,000원, 88회부터 1,000원으로 계산해 줘.
+4. 산 돈, 딴 돈, 등수별 횟수를 표로 보여 줘.<button type="button">복사</button></div></div><div class="card"><h3>로또 살 돈을 모았다면</h3><p></p><div class="copy" data-c>매주 로또를 [5,000]원어치 샀어. 이 돈을 [5]년 동안 모았으면 얼마인지 계산해 줘.
+1. 그냥 모은 돈, 연 [3]% 적금에 넣은 돈을 나눠서 보여 줘. 이자에 붙는 세금 15.4%도 빼 줘.
+2. 같은 기간에 5등과 4등이 평균으로 몇 번 되는지 확률로 계산해 줘.
+3. 다음 번호를 예상하는 말은 하지 마.<button type="button">복사</button></div></div><h2><b>02</b>이건 알고 보세요</h2><div class="card"><h3>지나간 기록이에요</h3><p>추첨은 매번 새로 해요. 예전에 많이 딴 번호가 다음에 잘 나오는 게 아니에요.</p></div><div class="card"><h3>세금 떼기 전 금액이에요</h3><p>5만 원이 넘는 당첨금은 세금을 떼요. 여기서는 그 회차에 한 사람이 받은 금액 그대로 더했어요.</p></div><div class="card"><h3>19세부터 살 수 있어요</h3><p>사는 돈이 부담되면 한국도박문제예방치유원 상담 전화 1336으로 이야기해 보세요.</p></div><footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br>당첨 번호와 당첨금은 동행복권 발표를 썼어요. 1회부터 1,256회까지예요.<br>2026년 12월 31일에 확인했어요.</footer></main><script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script></body></html>

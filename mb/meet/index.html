@@ -1,0 +1,58 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>부모님을 앞으로 몇 번 더 만날까 · AI 문방구</title><meta name="description" content="부모님 나이와 만나는 횟수를 넣으면 앞으로 만날 횟수를 세어 주는 화면과 붙여 넣는 문장이에요."><link rel="stylesheet" href="/assets/pretendard.css"><style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style></head><body><main><p class="brand"><i></i>AI 문방구 · 부모님</p><h1>부모님 나이를 넣으면<br><em>만날 횟수를 세어요</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 부모님 나이랑 1년에 몇 번 뵙는지 넣으면 앞으로 만날 횟수를 세어 드려요. 한 번 더 만나면 얼마나 늘어나는지도 나와요.</p><a class="dl" href="calc.html">우리 부모님으로 세어 보기</a><h2><b>영상 속 결과</b></h2><div class="res"><div><b>28.59년</b><span>60세 여자가 평균으로 더 사는 햇수</span></div><div><b>57번</b><span>설, 추석에만 만날 때</span></div><div><b>343번</b><span>한 달에 한 번 만날 때</span></div></div><h2><b>01</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>만날 횟수 세기</h3><p>대괄호 안만 바꾸세요</p><div class="copy" data-c>부모님을 앞으로 몇 번 더 만날 수 있는지 계산해 줘. 짐작하지 말고 코드로 계산해 줘.
+
+[어머니] 60세
+[아버지] 63세
+[지금 만나는 횟수] 1년에 2번 (설, 추석)
+[한 번 만나면 같이 있는 시간] 6시간
+
+1. 국가데이터처가 낸 2025년 생명표에서 두 분 나이의 기대여명을 찾아 표로 보여 줘. 확인한 주소도 붙여 줘.
+2. 지금 횟수로 앞으로 몇 번 만나는지, 시간으로는 며칠인지 계산해 줘.
+3. 1년에 1번부터 52번까지 전부 바꿔 보고, 두 달에 한 번, 한 달에 한 번, 2주에 한 번일 때를 따로 보여 줘.
+4. 평균으로 계산한 숫자라는 말을 같이 적어 줘.<button type="button">복사</button></div></div><div class="card"><h3>올해 만날 날 미리 잡기</h3><p>달력에 넣을 날짜까지</p><div class="copy" data-c>올해 부모님 만날 날을 한 달에 한 번씩 미리 잡아 줘.
+- 부모님 댁은 [전주], 나는 [서울]
+- 못 가는 날: [3월 마지막 주, 9월 첫째 주]
+- 부모님 생신: [5월 12일, 10월 3일]
+- 설, 추석, 어버이날은 꼭 넣어 줘.
+달마다 날짜와 요일을 표로 적고, 직접 못 가는 달은 영상 통화 날로 바꿔 줘.<button type="button">복사</button></div></div><div class="card"><h3>전화해서 할 말이 없을 때</h3><p></p><div class="copy" data-c>부모님께 전화할 때 물어볼 질문 20개를 만들어 줘.
+- 어머니는 [텃밭 가꾸기, 트로트]를 좋아하시고 아버지는 [낚시]를 좋아하셔.
+- &quot;밥 먹었어?&quot;처럼 한마디로 끝나는 질문은 빼 줘.
+- 젊었을 때 이야기를 꺼내는 질문을 5개 넣어 줘.<button type="button">복사</button></div></div><h2><b>02</b>이건 알고 보세요</h2><div class="card"><h3>평균으로 센 숫자예요</h3><p>기대여명은 같은 나이 사람들의 평균이에요. 더 오래 사시는 분도 많으니 정해진 숫자로 받아들이지 마세요.</p></div><div class="card"><h3>같이 사는 집은 하루하루로</h3><p>1년에 만나는 횟수에 365를 넣어 보세요.</p></div><footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br>기대여명은 국가데이터처 2025년 생명표(2026년 12월 발표)를 썼어요. 공공누리 제1유형.<br>2026년 12월 31일에 확인했어요.</footer></main><script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script></body></html>
