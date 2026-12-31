@@ -125,6 +125,29 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .sheet .pin{position:absolute;right:2px;top:50%;transform:translateY(-50%);width:32px;height:44px;border:0;background:none;color:var(--dim);font-size:15px;cursor:pointer}.sheet .pin.on{color:var(--lamp)}
 .sheet .hint{color:var(--mute);font-size:14px;padding:16px 4px}
 
+.vtabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-bottom:-20px}.vtabs::-webkit-scrollbar{display:none}
+.vtabs a{flex:none;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;border:1px solid var(--line2);color:var(--mute);font-weight:700;font-size:14px;text-decoration:none}
+.vtabs a:hover{background:var(--panel);color:var(--ink)}.vtabs a[aria-current]{background:var(--ink);color:var(--deep);border-color:var(--ink)}
+.pl-day{display:grid;gap:2px;background:var(--night);border:1px solid var(--line);border-radius:var(--r);padding:12px 8px}
+.pl-day h3{font-size:15px;padding:2px 10px 6px;display:flex;gap:8px}.pl-day h3 small{color:var(--dim);font-weight:500}
+.pl-r{display:grid;grid-template-columns:48px 36px minmax(0,1fr) auto;gap:12px;align-items:center;padding:8px 10px;border-radius:10px;text-decoration:none}
+a.pl-r:hover{background:var(--panel)}.pl-r time{font-weight:700;font-size:14px;font-variant-numeric:tabular-nums;color:var(--mute)}
+.pl-r img,.pl-r .ph{width:36px;height:48px;border-radius:6px;object-fit:cover;background:var(--panel2);display:block}
+.pl-r .x{min-width:0;font-size:14.5px;line-height:1.4}.pl-r .x span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pl-r .x small{color:var(--mute)}
+.pl-r .tag,.md .tag,.pl-c .tag{font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px;white-space:nowrap;background:rgba(166,162,214,.14);color:var(--mute)}
+.tag.ok2{background:rgba(61,220,151,.12)!important;color:var(--ok)!important}.tag.w2{background:rgba(255,181,71,.14)!important;color:var(--warn)!important}.tag.c2{background:rgba(255,90,95,.14)!important;color:#FF8A8D!important}
+.bc .tag,.dh .tag{background:none!important;padding:0!important;font-weight:500!important;border-radius:0!important;color:var(--mute)}
+@media (max-width:640px){.bc .plats,.bc .tag{display:none}.bc .hd .blogo{width:36px;height:36px;border-radius:10px;font-size:13px!important}.brands{gap:10px}.bc{padding:14px;gap:10px}}
+.pl-c{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.pl-c button{text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);padding:12px 14px;min-height:44px;display:grid;gap:2px}.pl-c button[aria-pressed=true]{border-color:var(--lamp)}
+.pl-c b{font-size:15px}.pl-c small{color:var(--mute)}
+.md{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.md article{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.md .h{display:flex;gap:8px;align-items:flex-start}.md .h b{font-size:16px;flex:1;min-width:0;line-height:1.4}.md p{font-size:14px;color:var(--mute)}
+.md .nx{font-size:14px;color:var(--warn)}.md .a{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}.md .a a,.md .a button{min-height:40px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;border:1px solid var(--line2);font-size:14px;font-weight:700;text-decoration:none;color:var(--ink)}
+.md .a .p{background:var(--lamp);color:#1a1300;border-color:var(--lamp)}.md .a .q{border-color:transparent;color:var(--dim);margin-left:auto}
+.mdf{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;align-items:end;margin-top:8px}.mdf label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.mdf input,.mdf select,.mdq{min-height:46px;width:100%;min-width:0;border-radius:10px;border:1px solid var(--line2);background:var(--panel);color:var(--ink);padding:0 12px;font:inherit;font-size:16px}
 main{display:flex;flex-direction:column;gap:44px;padding-block:28px 80px}
 section{display:flex;flex-direction:column;gap:16px;animation:rise .6s var(--ease) both}
 @keyframes rise{from{transform:translateY(10px)}}
@@ -689,29 +712,34 @@ const ico=(k,size=16,color)=>{k=PLAT_IC[k]||k;const i=(window.ICONS||{})[k];if(!
 const BRANDS=[
  {id:"playn",name:"플레이앤",tag:"게임파티룸 3개 지점 · 홈페이지·인스타·유튜브·페북·스레드",logo:"img/playn.webp",
   plats:[{id:"web",name:"홈페이지",icon:"web",url:"https://playn.kr/"},{id:"instagram",name:"인스타",icon:"instagram",url:"https://www.instagram.com/playn_no.1/"},{id:"youtube",name:"유튜브",icon:"youtube"},{id:"facebook",name:"페이스북",icon:"facebook"},{id:"threads",name:"스레드",icon:"threads"}]},
- {id:"naver",name:"네이버 블로그",tag:"1호 살림보감 · 3호 오늘의 방법 + 쓰레드 2계정 (2호는 30분 인테리어로 이동)",mono:"N",monoBg:"#03C75A",
-  plats:[{id:"blog-salim",name:"1호 살림보감",icon:"naver",url:"https://blog.naver.com/spaceclean119"},{id:"blog-ch3",name:"3호 오늘의 방법",icon:"naver",url:"https://blog.naver.com/todaysmethod"},
+ {id:"naver",name:"네이버 블로그",tag:"1호 공간호스트 노트 · 2호 이케아 가격표 노트 · 3호 오늘의 방법 + 쓰레드 2계정",mono:"N",monoBg:"#03C75A",
+  plats:[{id:"blog-salim",name:"1호 공간호스트 노트",icon:"naver",url:"https://blog.naver.com/spaceclean119"},{id:"blog-life",name:"2호 이케아 가격표 노트",icon:"naver",url:"https://blog.naver.com/dk22yoon"},{id:"blog-ch3",name:"3호 오늘의 방법",icon:"naver",url:"https://blog.naver.com/todaysmethod"},
          {id:"threads-salim",name:"@salim.bogam",icon:"threads",url:"https://www.threads.net/@salim.bogam"},{id:"threads-ch3",name:"@todays.method",icon:"threads",url:"https://www.threads.net/@todays.method"}]},
- {id:"interior",name:"30분 인테리어",tag:"인테리어 전체 · 블로그·클립·인스타·스레드 한 채널 · 준앤코 제휴",mono:"30",monoBg:"#8A5A2B",
-  plats:[{id:"overview",name:"한눈에",icon:"web"},{id:"blog",name:"블로그",icon:"naver",url:"https://blog.naver.com/dk22yoon"},{id:"clip",name:"클립 @30min_interior",icon:"naver",url:"https://clip.naver.com/@30min_interior"},
-         {id:"instagram",name:"인스타 @30min.interior",icon:"instagram",url:"https://www.instagram.com/30min.interior/"},{id:"threads",name:"스레드 @30min.interior",icon:"threads",url:"https://www.threads.com/@30min.interior"},
+ {id:"staypick",name:"STAY PICK",tag:"숙소 소개 릴스 · 마이리얼트립 제휴 · 인스타·유튜브",mono:"SP",monoBg:"#0B6B60",
+  plats:[{id:"instagram",name:"인스타 @stay.pick.official",icon:"instagram",url:"https://www.instagram.com/stay.pick.official/"},{id:"youtube",name:"유튜브 @stay-pick-hotel",icon:"youtube",url:"https://www.youtube.com/@stay-pick-hotel"},{id:"find",name:"숙소 고르기",icon:"web",url:"https://playn.kr/staypick/find/"},{id:"links",name:"링크 모음",icon:"web",url:"https://playn.kr/staypick/"}]},
+ {id:"mapc",name:"MAP C 맵시",tag:"뷰티·스타일 매거진 · 계산기 릴스 · 인스타·유튜브",mono:"C",monoBg:"#8A1230",
+  plats:[{id:"instagram",name:"인스타 @mapc.kr",icon:"instagram",url:"https://www.instagram.com/mapc.kr/"},{id:"youtube",name:"유튜브",icon:"youtube",url:"https://www.youtube.com/channel/UCa1LyHIIbaDNEm3M5NT98CA"},{id:"rank",name:"올영 순위",icon:"web",url:"https://playn.kr/mapc/rank/"}]},
+ {id:"cheatsheet",name:"AI 커닝페이퍼",tag:"해외 AI 인터뷰 한국어 자막 · 인스타·유튜브",mono:"커닝",monoBg:"#5B3A00",
+  plats:[{id:"instagram",name:"인스타 @ai.cheatsheet.kr",icon:"instagram",url:"https://www.instagram.com/ai.cheatsheet.kr/"},{id:"youtube",name:"유튜브 @aicheatsheetkr",icon:"youtube",url:"https://www.youtube.com/@aicheatsheetkr"}]},
+ {id:"interior",name:"30분 인테리어",tag:"가구 배치·이케아 · 인스타·네이버 클립·스레드",mono:"30",monoBg:"#8A5A2B",
+  plats:[{id:"instagram",name:"인스타 @30min.interior",icon:"instagram",url:"https://www.instagram.com/30min.interior/"},{id:"clip",name:"클립 @30min_interior",icon:"naver",url:"https://clip.naver.com/@30min_interior"},{id:"threads",name:"스레드 @30min.interior",icon:"threads",url:"https://www.threads.com/@30min.interior"},
          {id:"junandco",name:"준앤코 제휴",icon:"web",url:"https://smartstore.naver.com/wooseungbm"}]},
- {id:"saenghwal",name:"생활공략집",tag:"워드프레스 · 유튜브 쇼츠 · 인스타 · 페북",logo:"img/saenghwal.webp",
-  plats:[{id:"wordpress",name:"워드프레스",icon:"wordpress",url:"https://gongryakzip.com/"},{id:"youtube",name:"유튜브",icon:"youtube"},{id:"shorts",name:"쇼츠 대기열",icon:"shorts"},{id:"pick",name:"제품 페이지",icon:"web",url:"https://playn.kr/pick/"},{id:"instagram",name:"인스타",icon:"instagram",url:"https://www.instagram.com/saenghwal.gongryak/"},{id:"facebook",name:"페이스북",icon:"facebook"}]},
- {id:"hanta",name:"세컨핏",tag:"게임 플레이리스트 · 유튜브 · 인스타",mono:"한타",monoBg:"#6B2BD9",
-  plats:[{id:"youtube",name:"유튜브",icon:"youtube"},{id:"instagram",name:"인스타 @hantabgm",icon:"instagram",url:"https://www.instagram.com/hantabgm/"},{id:"facebook",name:"페이스북",icon:"facebook"}]},
+ {id:"saenghwal",name:"생활공략집",tag:"알리 생활템 쇼츠 · 유튜브 · 게임 코드 사이트 · 페북",logo:"img/saenghwal.webp",
+  plats:[{id:"wordpress",name:"공략집 사이트",icon:"wordpress",url:"https://gongryakzip.com/"},{id:"youtube",name:"유튜브",icon:"youtube"},{id:"shorts",name:"쇼츠 대기열",icon:"shorts"},{id:"pick",name:"제품 페이지",icon:"web",url:"https://playn.kr/pick/"},{id:"facebook",name:"페이스북",icon:"facebook"}]},
+ {id:"hanta",name:"세컨핏",tag:"중고 명품 착용컷 (옛 한타BGM) · 요청할 때만 제작",mono:"SF",monoBg:"#6B2BD9",
+  plats:[{id:"instagram",name:"인스타 @secondfit.kr",icon:"instagram",url:"https://www.instagram.com/secondfit.kr/"},{id:"site",name:"세컨핏 사이트",icon:"web",url:"https://playn.kr/secondfit/"},{id:"facebook",name:"페이스북",icon:"facebook"}]},
  {id:"yeokjeon",name:"갓나온",tag:"신제품·기업 소식 쇼츠 (옛 역전실록) · 유튜브 · 인스타 · 틱톡",logo:"img/yeokjeon.webp",
   plats:[{id:"youtube",name:"유튜브",icon:"youtube"},{id:"instagram",name:"인스타",icon:"instagram"},{id:"tiktok",name:"틱톡",icon:"tiktok"},{id:"clip",name:"네이버 클립",icon:"naver"}]},
  {id:"munbanggu",name:"AI 문방구",tag:"스킬·레퍼런스 카드뉴스 · 인스타 · 댓글 자동 DM",mono:"AI",monoBg:"#E0185E",
   plats:[{id:"instagram",name:"인스타 @ai.munbanggu",icon:"instagram",url:"https://www.instagram.com/ai.munbanggu/"},{id:"youtube",name:"유튜브 @aimunbanggu",icon:"youtube",url:"https://www.youtube.com/@aimunbanggu"},{id:"dm",name:"댓글 자동 DM",icon:"instagram"},{id:"page",name:"프롬프트 페이지",icon:"web",url:"https://playn.kr/mb/impeccable/"}]},
- {id:"loadout",name:"LOADOUT",tag:"게이밍 기어 카드뉴스·릴스 · 인스타 @loadout.gg",mono:"LO",monoBg:"#0F766E",
-  plats:[{id:"instagram",name:"인스타 @loadout.gg",icon:"instagram",url:"https://www.instagram.com/loadout.gg/"}]},
+ {id:"loadout",name:"LOADOUT",tag:"게이밍 기어 릴스 · 인스타·유튜브 · 알리 제휴",mono:"LO",monoBg:"#0F766E",
+  plats:[{id:"instagram",name:"인스타 @loadout.gg",icon:"instagram",url:"https://www.instagram.com/loadout.gg/"},{id:"youtube",name:"유튜브 @loadout_gear",icon:"youtube",url:"https://www.youtube.com/@loadout_gear"}]},
  {id:"frame24",name:"Frame 24",tag:"AI 플레이리스트 · 유튜브",mono:"F24",monoBg:"#3B3A46",
   plats:[{id:"youtube",name:"유튜브 @frame24scenes",icon:"youtube",url:"https://www.youtube.com/@frame24scenes"}]},
- {id:"lab",name:"진짜였지롱",tag:"진짜였지롱 유튜브 · 범인은 · 힉스필드 광고 실험 (지롱이 인스타·틱톡은 저장맵으로 바뀜)",mono:"LAB",monoBg:"#1F5FD1",
-  plats:[{id:"jirong-yt",name:"진짜였지롱 유튜브",icon:"youtube"},{id:"beomin",name:"범인은",icon:"web"},{id:"higgs",name:"힉스필드 실험",icon:"web"}]},
+ {id:"lab",name:"진짜였지롱",tag:"동물·과학 쇼츠 · 유튜브",mono:"지롱",monoBg:"#1F5FD1",
+  plats:[{id:"jirong-yt",name:"유튜브 @jinjja_rong",icon:"youtube",url:"https://www.youtube.com/@jinjja_rong"}]},
  {id:"jeojangmap",name:"저장맵",tag:"서울 이색 맛집 · 무한리필 시리즈 · 인스타·유튜브·틱톡·네이버 클립",mono:"저장",monoBg:"#C2410C",
-  plats:[{id:"instagram",name:"인스타 @jeojang.map",icon:"instagram",url:"https://www.instagram.com/jeojang.map/"},{id:"youtube",name:"유튜브 @jeojangmap",icon:"youtube",url:"https://www.youtube.com/@jeojangmap"},{id:"tiktok",name:"틱톡",icon:"tiktok"},{id:"clip",name:"네이버 클립",icon:"naver"},{id:"ad",name:"광고 문의 페이지",icon:"web",url:"https://playn.kr/jeojangmap/"}]},
+  plats:[{id:"instagram",name:"인스타 @jeojang.map",icon:"instagram",url:"https://www.instagram.com/jeojang.map/"},{id:"youtube",name:"유튜브 @jeojangmap",icon:"youtube",url:"https://www.youtube.com/@jeojangmap"},{id:"tiktok",name:"틱톡",icon:"tiktok"},{id:"clip",name:"네이버 클립",icon:"naver"},{id:"calc",name:"무한리필 계산기",icon:"web",url:"https://playn.kr/jeojangmap/calc/"},{id:"ad",name:"광고 문의 페이지",icon:"web",url:"https://playn.kr/jeojangmap/"}]},
 ];
 const SYS={id:"system",name:"자동화·시스템"};
 const METRIC_LABEL={visitors_total:"누적 방문",posts:"글 수",published_today:"오늘 예약 발행",posts_today:"오늘 발행",views_recent15:"최근 15개 글 조회 합",top_post:"최고 조회 글",
@@ -720,6 +748,7 @@ const METRIC_LABEL={visitors_total:"누적 방문",posts:"글 수",published_tod
 /* 연결 센터: 채널마다 숫자가 어디서 오는지, 안 오면 무엇을 하면 되는지 */
 const WSL=c=>`wsl -e bash -c "cd /mnt/c/Users/dk21y/Documents/작업실/_sync/naver-auto/youtube && python3 ${c}"`;
 const IGHOW="Meta 개발자 앱(플레이앤 앱) → Instagram → API 설정(인스타그램 로그인) → '계정 추가'로 이 계정 로그인 → '토큰 생성' → 복사해서 아래 칸에 붙여넣기";
+const SV2="서버 · 매일 06시·21시";
 const CONN=[
  {b:"playn",ch:"web",n:"플레이앤 홈페이지",src:"방문 기록 (실시간)",ok:()=>true},
  {b:"playn",ch:"instagram",n:"플레이앤 인스타",src:"서버 · 매일 06시·21시"},{b:"playn",ch:"youtube",n:"플레이앤 유튜브",src:"서버 · 매일 06시·21시"},
@@ -727,18 +756,18 @@ const CONN=[
  {b:"naver",ch:"blog-salim",n:"네이버 블로그 3채널",src:"PC 로그"},{b:"naver",ch:"threads-life",n:"쓰레드 3계정",src:"PC 로그"},
  {b:"saenghwal",ch:"wordpress",n:"생활공략집 워드프레스",src:"사이트 실시간",ok:()=>DATA?.wp?.ok},
  {b:"saenghwal",ch:"youtube",n:"생활공략집 유튜브",src:"PC (유튜브 API)"},{b:"saenghwal",ch:"facebook",n:"생활공략집 페이스북",src:"서버 · 매일 06시·21시"},
- {b:"saenghwal",ch:"instagram",n:"생활공략집 인스타",src:"인스타 토큰",ig:"saenghwal.gongryak",how:IGHOW},
- {b:"hanta",ch:"youtube",n:"한타BGM 유튜브 (세컨핏)",src:"PC (유튜브 API)",how:"PC가 켜져 있으면 다음 쓰레드 실행(1~2시간 안) 때 자동으로 채워져요"},
  {b:"hanta",ch:"facebook",n:"한타BGM 페이스북",src:"서버 · 매일 06시·21시"},
- {b:"hanta",ch:"instagram",n:"한타BGM 인스타",src:"인스타 토큰",ig:"hantabgm",how:IGHOW},
+ {b:"hanta",ch:"instagram",n:"세컨핏 인스타",src:"인스타 연결",how:"다시 쓸 때 Claude에게 '세컨핏 인스타 연결해줘'라고 하면 돼요"},
  {b:"yeokjeon",ch:"youtube",n:"갓나온 유튜브",src:"PC (유튜브 API)",how:"PC가 켜져 있으면 다음 쓰레드 실행 때 자동으로 채워져요"},
  {b:"yeokjeon",ch:"instagram",n:"갓나온 인스타",src:"서버 · 매일 06시·21시"},
  {b:"yeokjeon",ch:"tiktok",n:"갓나온 틱톡",src:"PC (준비 영상 수)",note:"틱톡은 조회수를 무료로 읽는 공식 방법이 없어 업로드 준비 현황만 보여줘요"},
- {b:"yeokjeon",ch:"clip",n:"갓나온 네이버 클립",src:"심사 대기",note:"크리에이터 승인 후 연결"},
- {b:"jeojangmap",ch:"instagram",n:"저장맵 인스타 @jeojang.map",src:"인스타 토큰 (옛 지롱이 계정 토큰)",ig:"jeojang.map",how:IGHOW},
- {b:"lab",ch:"jirong-yt",n:"진짜였지롱 유튜브",src:"PC (유튜브 API)",how:"PC 명령 프롬프트에 붙여넣고 브라우저에서 이 채널 선택 → 허용 (읽기 전용)",cmd:WSL("yt_auth_jr.py")},
- {b:"lab",ch:"beomin",n:"범인은",src:"정보 필요",note:"어느 플랫폼·계정인지 Claude에게 알려주세요"},
- {b:"lab",ch:"higgs",n:"힉스필드 광고 실험",src:"정보 필요",note:"채널(유튜브·인스타·틱톡) 계정 이름을 Claude에게 알려주세요"}];
+ {b:"yeokjeon",ch:"clip",n:"갓나온 네이버 클립",src:"PC 로그"},
+ {b:"jeojangmap",ch:"instagram",n:"저장맵 인스타",src:SV2},{b:"jeojangmap",ch:"youtube",n:"저장맵 유튜브",src:SV2},{b:"jeojangmap",ch:"tiktok",n:"저장맵 틱톡",src:"발행 뒤 확인할 때"},{b:"jeojangmap",ch:"clip",n:"저장맵 네이버 클립",src:"발행 뒤 확인할 때"},
+ {b:"staypick",ch:"instagram",n:"STAY PICK 인스타",src:SV2},{b:"staypick",ch:"youtube",n:"STAY PICK 유튜브",src:SV2},{b:"mapc",ch:"instagram",n:"MAP C 인스타",src:SV2},{b:"mapc",ch:"youtube",n:"MAP C 유튜브",src:SV2},
+ {b:"cheatsheet",ch:"instagram",n:"AI 커닝페이퍼 인스타",src:SV2},{b:"cheatsheet",ch:"youtube",n:"AI 커닝페이퍼 유튜브",src:SV2},{b:"loadout",ch:"instagram",n:"LOADOUT 인스타",src:SV2},{b:"loadout",ch:"youtube",n:"LOADOUT 유튜브",src:SV2},
+ {b:"munbanggu",ch:"instagram",n:"AI 문방구 인스타",src:SV2},{b:"munbanggu",ch:"youtube",n:"AI 문방구 유튜브",src:SV2},{b:"frame24",ch:"youtube",n:"Frame 24 유튜브",src:SV2},
+ {b:"interior",ch:"instagram",n:"30분 인테리어 인스타",src:SV2,how:"인스타 앱에서 이 계정으로 로그인해 본인 확인을 끝낸 뒤, Claude에게 '30분 인테리어 다시 연결해줘'라고 하면 돼요"},
+ {b:"lab",ch:"jirong-yt",n:"진짜였지롱 유튜브",src:"PC (유튜브 API)",how:"PC 명령 프롬프트에 붙여넣고 브라우저에서 이 채널 선택 → 허용 (읽기 전용)",cmd:WSL("yt_auth_jr.py")}];
 function connState(c){if(c.ok)return c.ok()?"on":"off";const ms=metrics(c.b,c.ch);if(!ms.length)return"off";const t=Math.max(...ms.map(m=>+new Date(m.at)));return Date.now()-t<48*3600e3?"on":"stale"}
 function connSection(){const s=el("section");s.id="connect";const rows=CONN.map(c=>({...c,st:connState(c)}));const on=rows.filter(r=>r.st==="on").length;
   s.innerHTML=`<div class="sh"><span class="eye">CONNECT</span><h2>연결 센터</h2><span class="meta">${on}/${rows.length} 연결 · 매일 06시·21시 서버 수집 + PC 실행 때 수집</span></div>`;
@@ -763,7 +792,6 @@ const mv=(b,ch,k)=>{const m=metrics(b,ch).find(x=>x.metric===k);return m||null};
 const issuesOf=b=>(DATA?.board?.issues||[]).filter(i=>i.status==="open"&&(b==="all"||i.brand===b));
 function brandState(b){const o=issuesOf(b);if(o.some(i=>i.severity==="crit"))return["crit","확인 필요"];if(o.some(i=>i.severity==="warn"))return["warn","주의"];
   if(b==="munbanggu"&&MB){if(MB.errors?.length||MB.dm?.failed)return["warn","주의"];return["ok","정상"]}
-  if(b==="interior")return["warn","셋팅 중"];
   const hasData=b==="playn"||metrics(b).length||(b==="yeokjeon"&&DATA?.board?.yeokjeon?.queue);return hasData?["ok","정상"]:["idle","연결 대기"]}
 
 function logoHTML(B,cls="blogo"){return B.logo?`<img class="${cls}" src="${B.logo}" alt="">`:`<span class="${cls} mono" style="background:${B.monoBg};font-size:${B.mono.length>2?14:B.mono.length>1?16:24}px">${H(B.mono)}</span>`}
@@ -771,29 +799,36 @@ function logoHTML(B,cls="blogo"){return B.logo?`<img class="${cls}" src="${B.log
 /* ── 렌더 ── */
 function renderCats(){const c=$("#cats");c.innerHTML="";
   const all=issuesOf("all");
-  const TI={shop:"M4 9l1.5-5h13L20 9M4 9v11h16V9M4 9h16M9 20v-6h6v6",ad:"M3 11v2a1 1 0 001 1h2l5 4V6L6 10H4a1 1 0 00-1 1zM15 9a3 3 0 010 6M18 6a7 7 0 010 12",perf:"M4 19V5M4 19h16M8 15l3-4 3 2 5-6",data:"M3 12h4l3-8 4 16 3-8h4",wk:"M4 20V12M9 20V6M14 20v-9M19 20V9M2 20h20",aboard:"M4 5h16v14H4zM4 10h16M10 5v14",stats:"M3 17l5-5 4 3 7-8M21 7v5h-5",crew:"M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5",event:"M7 4h10v5a5 5 0 01-10 0zM12 14v4M8 20h8",content:"M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",ai:"M12 3l2.2 5.3L20 9l-4.5 3.8L17 19l-5-3-5 3 1.5-6.2L4 9l5.8-.7z",rev:"M4 20V10M10 20V4M16 20v-7M22 20H2",cpay:"M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h3",cal:"M7 3v3M17 3v3M4 8h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1zM8 12h3v3H8z",clean:"M4 20h16M7 20l2-9h6l2 9M10 11V4h4v7",settle:"M4 7h16v10H4zM4 11h16M8 15h3",req:"M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",cmgr:"M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5",admin:"M4 6h16M4 12h16M4 18h16",auto:"M12 8a4 4 0 100 8 4 4 0 000-8zm8.9 5.3l1.6 1.2-2 3.5-1.9-.7a8 8 0 01-2.2 1.3L16 20.5h-4l-.4-1.9a8 8 0 01-2.2-1.3l-1.9.7-2-3.5 1.6-1.2a8 8 0 010-2.6L5.5 9.5l2-3.5 1.9.7a8 8 0 012.2-1.3L12 3.5h4l.4 1.9a8 8 0 012.2 1.3l1.9-.7 2 3.5-1.6 1.2a8 8 0 010 2.6z",maker:"M8 5v14l11-7z",music:"M9 18V6l11-2v12M9 18a3 3 0 11-3-3 3 3 0 013 3zm11-2a3 3 0 11-3-3 3 3 0 013 3z",skills:"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z",works:"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",chan:"M3 20h18M6 16V9M11 16V5M16 16v-4M21 16V8",refs:"M12 3a9 9 0 100 18 9 9 0 000-18zm0 4a5 5 0 100 10 5 5 0 000-10zm0 3a2 2 0 100 4 2 2 0 000-4z",pcs:"M3 5h18v11H3zM8 20h8M12 16v4"};
+  const TI={plan:"M12 7v5l3 2M12 3a9 9 0 100 18 9 9 0 000-18z",made:"M4 7l8-4 8 4-8 4zM4 7v10l8 4 8-4V7M12 11v10",stay:"M3 11l9-7 9 7v9H3zM9 20v-6h6v6",shop:"M4 9l1.5-5h13L20 9M4 9v11h16V9M4 9h16M9 20v-6h6v6",ad:"M3 11v2a1 1 0 001 1h2l5 4V6L6 10H4a1 1 0 00-1 1zM15 9a3 3 0 010 6M18 6a7 7 0 010 12",perf:"M4 19V5M4 19h16M8 15l3-4 3 2 5-6",data:"M3 12h4l3-8 4 16 3-8h4",wk:"M4 20V12M9 20V6M14 20v-9M19 20V9M2 20h20",aboard:"M4 5h16v14H4zM4 10h16M10 5v14",stats:"M3 17l5-5 4 3 7-8M21 7v5h-5",crew:"M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5",event:"M7 4h10v5a5 5 0 01-10 0zM12 14v4M8 20h8",content:"M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",ai:"M12 3l2.2 5.3L20 9l-4.5 3.8L17 19l-5-3-5 3 1.5-6.2L4 9l5.8-.7z",rev:"M4 20V10M10 20V4M16 20v-7M22 20H2",cpay:"M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h3",cal:"M7 3v3M17 3v3M4 8h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1zM8 12h3v3H8z",clean:"M4 20h16M7 20l2-9h6l2 9M10 11V4h4v7",settle:"M4 7h16v10H4zM4 11h16M8 15h3",req:"M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",cmgr:"M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5",admin:"M4 6h16M4 12h16M4 18h16",auto:"M12 8a4 4 0 100 8 4 4 0 000-8zm8.9 5.3l1.6 1.2-2 3.5-1.9-.7a8 8 0 01-2.2 1.3L16 20.5h-4l-.4-1.9a8 8 0 01-2.2-1.3l-1.9.7-2-3.5 1.6-1.2a8 8 0 010-2.6L5.5 9.5l2-3.5 1.9.7a8 8 0 012.2-1.3L12 3.5h4l.4 1.9a8 8 0 012.2 1.3l1.9-.7 2 3.5-1.6 1.2a8 8 0 010 2.6z",maker:"M8 5v14l11-7z",music:"M9 18V6l11-2v12M9 18a3 3 0 11-3-3 3 3 0 013 3zm11-2a3 3 0 11-3-3 3 3 0 013 3z",skills:"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z",works:"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",chan:"M3 20h18M6 16V9M11 16V5M16 16v-4M21 16V8",refs:"M12 3a9 9 0 100 18 9 9 0 000-18zm0 4a5 5 0 100 10 5 5 0 000-10zm0 3a2 2 0 100 4 2 2 0 000-4z",pcs:"M3 5h18v11H3zM8 20h8M12 16v4"};
   const tool=(id,name,bg)=>({id,name,svg:TI[id],monoBg:bg});
-  const groups=[["오늘",[{id:"all",name:"전체",logo:"img/playn.webp"},tool("perf","성과판","#E0185E"),tool("cal","예약·정산 캘린더","#4A1830"),tool("req","예약 신청","#241F63"),tool("aboard","예약 현황 표","#241F63"),tool("clean","청소 캘린더","#123A2C"),tool("cmgr","청소 매니저","#173247")]],
-   ["돈",[tool("rev","월 매출","#4A1830"),tool("shop","데스크픽 매출·손익","#123A2C"),tool("wk","주간 매출","#4A1830"),tool("settle","보증금 정산","#3A2A00"),tool("cpay","청소비 정산","#3A2A00"),tool("ai","AI 구독","#2B2770"),tool("data","데이터 사이트","#123A2C")]],
-   ["콘텐츠",[tool("works","결과물·성과","#E0185E"),tool("chan","채널 현황","#1F5FD1"),tool("ad","광고 문의","#5A1A00"),tool("maker","릴스 생성기","#3A1F00"),tool("music","릴스 음악","#3A0F2A"),tool("refs","레퍼런스 랩","#123A2C")]],
+  const groups=[["오늘",[{id:"all",name:"홈",logo:"img/playn.webp"},tool("plan","발행 예약표","#E0185E"),tool("made","만든 것 모음","#3A2A00"),tool("perf","성과판","#1F5FD1")]],
+   ["매장",[tool("cal","예약","#4A1830"),tool("clean","청소","#123A2C"),tool("settle","보증금 정산","#3A2A00"),tool("stay","플레이앤 스테이","#173247"),tool("pcs","매장 PC 관리","#123A2C"),tool("stats","손님·이벤트","#2B2770")]],
+   ["돈",[tool("rev","파티룸 매출","#4A1830"),tool("shop","데스크픽 매출·손익","#123A2C"),tool("data","데이터 사이트","#123A2C"),tool("ai","AI 구독","#2B2770")]],
+   ["콘텐츠",[tool("works","게시물·채널","#E0185E"),tool("ad","광고 문의","#5A1A00"),tool("maker","릴스 도구","#3A1F00"),tool("refs","레퍼런스 랩","#123A2C")]],
    ["채널",BRANDS],
-   ["관리",[tool("pcs","매장 PC 관리","#123A2C"),tool("auto","자동화","#241F63"),tool("skills","스킬 레이더","#3A2A00"),tool("stats","방문 분석","#2B2770"),tool("crew","멤버·군인","#2B2770"),tool("event","이벤트·리그","#2B2770"),tool("content","후기·재고","#2B2770")]]];
+   ["관리",[tool("auto","자동화·스킬","#241F63")]]];
   NAV={groups,all};drawNav()}
 /* ── 메뉴 (2026-12-06 개편): PC 왼쪽 사이드바(고정 칸·접기) · 모바일 하단 바 5칸 + 전체 메뉴 시트 · Ctrl+K 검색 ── */
-let NAV=null;const PIN_DEF=["req","cal","clean","rev","ad"];
-const pins=()=>{try{const p=JSON.parse(localStorage.getItem("hq_pins")||"null");return Array.isArray(p)?p:PIN_DEF}catch(e){return PIN_DEF}};
+/* 비슷한 화면은 메뉴 한 칸으로 묶고 화면 위 탭으로 나눔 (2026-12-31). 옛 주소(#req·#wk·#cpay …)는 그대로 열림 */
+const TABS={cal:[["cal","캘린더"],["req","예약 신청"],["aboard","현황 표"]],clean:[["clean","캘린더"],["cmgr","청소 매니저"],["cpay","청소비 정산"]],rev:[["rev","월 매출"],["wk","주간 매출"]],
+ works:[["works","게시물 성과"],["chan","채널 현황"]],maker:[["maker","릴스 생성기"],["music","음악 보관함"]],stats:[["stats","방문 분석"],["crew","멤버·군인"],["event","이벤트·리그"],["content","후기·재고"]],auto:[["auto","자동화"],["skills","스킬 레이더"]]};
+const LEAD={};Object.entries(TABS).forEach(([k,t])=>t.forEach(([id])=>LEAD[id]=k));const lead=id=>LEAD[id]||id;
+function tabStrip(){const t=TABS[lead(VIEW)];if(!t)return null;const n=el("nav","vtabs");n.setAttribute("aria-label","화면 나누기");n.innerHTML=t.map(([id,l])=>`<a href="#${id}"${VIEW===id?' aria-current="page"':""}>${l}</a>`).join("");return n}
+let NAV=null;const PIN_DEF=["plan","cal","clean","stay","rev"];
+const pins=()=>{try{const p=JSON.parse(localStorage.getItem("hq_pins")||"null");return Array.isArray(p)?[...new Set(p.map(lead))]:PIN_DEF}catch(e){return PIN_DEF}};
 const setPins=p=>{try{localStorage.setItem("hq_pins",JSON.stringify(p))}catch(e){}drawNav();if($("#sheet").open)drawSheet($("#sheetQ")?.value||"")};
 function navItems(){return NAV?NAV.groups.flatMap(([gl,its])=>its.map(B=>({...B,gl}))):[]}
-function navBadge(B){const o=B.id==="all"?NAV.all:B.id==="auto"?issuesOf("system"):issuesOf(B.id);
+function navBadge(B){if(B.id==="plan"){const n=PLAN&&!PLAN.err?PLAN.filter(x=>x.status==="error").length:0;return n?{n,c:""}:null}
+  const o=B.id==="all"?NAV.all:B.id==="auto"?issuesOf("system"):issuesOf(B.id);
   if(B.id==="ad"&&ADQ&&ADQ.fresh)return{n:ADQ.fresh,c:""};const cr=o.filter(i=>i.severity==="crit").length,w=o.filter(i=>i.severity==="warn").length;return cr?{n:cr,c:""}:w?{n:w,c:"w"}:null}
 function navIco(B){return B.logo?`<img src="${B.logo}" alt="">`:B.svg?`<span class="mono" style="background:${B.monoBg}"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="${B.svg}" fill="none" stroke="#F3F1FF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></span>`:`<span class="mono" style="background:${B.monoBg};font-size:${(B.mono||"").length>2?10:11}px;letter-spacing:-.04em">${H(B.mono)}</span>`}
-function navLink(B,star){const bd=navBadge(B),on=VIEW===B.id,pin=pins().includes(B.id);
+function navLink(B,star){const bd=navBadge(B),on=lead(VIEW)===B.id,pin=pins().includes(B.id);
   return `<div class="ni${on?" on":""}"><a class="cat${on?" on":""}" href="#${B.id}"${on?' aria-current="page"':""} title="${H(B.name)}">${navIco(B)}<span class="lb">${H(B.name)}</span>${bd?`<span class="n ${bd.c}">${bd.n}</span>`:""}</a>${star&&B.id!=="all"?`<button type="button" class="pin${pin?" on":""}" data-pin="${B.id}" aria-label="${H(B.name)} ${pin?"고정 빼기":"고정하기"}" aria-pressed="${pin}">${pin?"★":"☆"}</button>`:""}</div>`}
 function drawNav(){if(!NAV)return;const side=$("#cats"),st=side.scrollTop,its=navItems(),P=pins();
-  const pinned=P.map(id=>its.find(x=>x.id===id)).filter(Boolean);const curG=(its.find(x=>x.id===VIEW)||{}).gl;
+  const pinned=P.map(id=>its.find(x=>x.id===id)).filter(Boolean);const LV=lead(VIEW),curG=(its.find(x=>x.id===LV)||{}).gl;
   let h=`<button type="button" class="nsearch" id="navFind"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M11 4a7 7 0 100 14 7 7 0 000-14zM21 21l-5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lb">메뉴 찾기</span><kbd class="lb">Ctrl K</kbd></button>`;
   h+=`<div class="ng"><div class="gl">고정</div>${navLink(its.find(x=>x.id==="all"),false)}${pinned.map(B=>navLink(B,true)).join("")}${pinned.length?"":`<p class="hint lb">☆를 눌러 자주 쓰는 메뉴를 여기 고정해요</p>`}</div>`;
-  NAV.groups.forEach(([gl,items])=>{const rest=items.filter(B=>B.id!=="all");const sum=rest.reduce((t,B)=>t+((navBadge(B)||{}).n||0),0);
+  NAV.groups.forEach(([gl,items])=>{const rest=items.filter(B=>B.id!=="all"&&!P.includes(B.id));if(!rest.length)return;const sum=rest.reduce((t,B)=>t+((navBadge(B)||{}).n||0),0);
     const open=gl!=="채널"||curG==="채널"||document.body.classList.contains("navmini")||localStorage.getItem("hq_nav_ch")==="1";
     h+=`<details class="ng" data-g="${gl}"${open?" open":""}><summary class="gl">${gl}${sum?`<span class="gs">${sum}</span>`:""}</summary>${rest.map(B=>navLink(B,true)).join("")}</details>`});
   h+=`<button type="button" class="ncol" id="navCol" aria-label="메뉴 접기·펴기"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lb">메뉴 접기</span></button>`;
@@ -802,19 +837,19 @@ function drawNav(){if(!NAV)return;const side=$("#cats"),st=side.scrollTop,its=na
   side.querySelector('details[data-g="채널"]')?.addEventListener("toggle",e=>{try{localStorage.setItem("hq_nav_ch",e.target.open?"1":"0")}catch(x){}});
   $("#navFind").onclick=()=>openSheet(true);$("#navCol").onclick=()=>{document.body.classList.toggle("navmini");drawNav();try{localStorage.setItem("hq_navmini",document.body.classList.contains("navmini")?"1":"0")}catch(e){}};
   // 모바일 하단 바
-  const TB=[["홈","all",["all"],"M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"],["예약","req",its.filter(x=>x.gl==="오늘"&&x.id!=="all").map(x=>x.id),"M7 3v3M17 3v3M4 8h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z"],["돈","rev",its.filter(x=>x.gl==="돈").map(x=>x.id),"M4 20V10M10 20V4M16 20v-7M22 20H2"],["콘텐츠","works",its.filter(x=>x.gl==="콘텐츠"||x.gl==="채널").map(x=>x.id),"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"]];
+  const TB=[["홈","all",["all","plan","made","perf"],"M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"],["매장","cal",its.filter(x=>x.gl==="매장").map(x=>x.id),"M7 3v3M17 3v3M4 8h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z"],["돈","rev",its.filter(x=>x.gl==="돈").map(x=>x.id),"M4 20V10M10 20V4M16 20v-7M22 20H2"],["콘텐츠","works",its.filter(x=>x.gl==="콘텐츠"||x.gl==="채널").map(x=>x.id),"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"]];
   const mSum=its.filter(x=>x.gl==="관리").reduce((t,B)=>t+((navBadge(B)||{}).n||0),0);
-  $("#tabbar").innerHTML=TB.map(([l,id,ids,p])=>{const on=ids.includes(VIEW),n=its.filter(x=>ids.includes(x.id)&&x.id!=="all").reduce((t,B)=>t+((navBadge(B)||{}).n||0),0)+(id==="all"?((navBadge(its[0])||{}).n||0):0);
+  $("#tabbar").innerHTML=TB.map(([l,id,ids,p])=>{const on=ids.includes(LV),n=id==="all"?((navBadge(its[0])||{}).n||0):its.filter(x=>ids.includes(x.id)).reduce((t,B)=>t+((navBadge(B)||{}).n||0),0);
     return `<a href="#${on&&id!=="all"?VIEW:id}" class="tb${on?" on":""}"${on?' aria-current="page"':""}><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="${p}" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span>${l}</span>${n?`<i class="n">${n}</i>`:""}</a>`}).join("")+
     `<button type="button" class="tb" id="tbMenu" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>메뉴</span>${mSum?`<i class="n">${mSum}</i>`:""}</button>`;
   $("#tbMenu").onclick=()=>openSheet(false)}
 function openSheet(focus){const d=$("#sheet");drawSheet("");if(!d.open)d.showModal();if(focus||matchMedia("(min-width:1100px)").matches)setTimeout(()=>$("#sheetQ")?.focus(),30);else document.activeElement?.blur()}
 function drawSheet(q){const d=$("#sheet"),its=navItems(),P=pins(),qq=q.trim().toLowerCase();
-  const hit=B=>!qq||(B.name+" "+B.gl+" "+(B.tag||"")).toLowerCase().includes(qq);
-  const card=B=>{const bd=navBadge(B),pin=P.includes(B.id);return `<div class="sc${VIEW===B.id?" on":""}"><a href="#${B.id}">${navIco(B)}<span>${H(B.name)}</span>${bd?`<i class="n ${bd.c}">${bd.n}</i>`:""}</a>${B.id!=="all"?`<button type="button" class="pin${pin?" on":""}" data-pin="${B.id}" aria-label="${H(B.name)} ${pin?"고정 빼기":"고정하기"}" aria-pressed="${pin}">${pin?"★":"☆"}</button>`:""}</div>`};
+  const hit=B=>!qq||(B.name+" "+(B.tag||"")).toLowerCase().includes(qq);
+  const card=B=>{const bd=navBadge(B),pin=P.includes(B.id);return `<div class="sc${(qq?VIEW:lead(VIEW))===B.id?" on":""}"><a href="#${B.id}">${navIco(B)}<span>${H(B.name)}</span>${bd?`<i class="n ${bd.c}">${bd.n}</i>`:""}</a>${B.id!=="all"&&!B.sub?`<button type="button" class="pin${pin?" on":""}" data-pin="${B.id}" aria-label="${H(B.name)} ${pin?"고정 빼기":"고정하기"}" aria-pressed="${pin}">${pin?"★":"☆"}</button>`:""}</div>`};
   let body="";
   if(!qq){const pp=P.map(id=>its.find(x=>x.id===id)).filter(Boolean);body+=`<h3>고정</h3><div class="sg">${card(its[0])}${pp.map(card).join("")}</div>`}
-  NAV.groups.forEach(([gl,items])=>{const L=items.filter(B=>B.id!=="all"&&hit(B));if(L.length)body+=`<h3>${gl}</h3><div class="sg">${L.map(card).join("")}</div>`});
+  NAV.groups.forEach(([gl,items])=>{const L=items.flatMap(B=>[B,...(qq&&TABS[B.id]?TABS[B.id].filter(x=>x[0]!==B.id).map(([id,l])=>({...B,id,name:l,sub:true})):[])]).filter(B=>B.id!=="all"&&hit(B));if(L.length)body+=`<h3>${gl}</h3><div class="sg">${L.map(card).join("")}</div>`});
   if(qq&&!body)body=`<p class="hint">"${H(q)}"에 맞는 메뉴가 없어요</p>`;
   const keep=$("#sheetQ")===document.activeElement;
   d.innerHTML=`<div class="sh-top"><input id="sheetQ" type="search" placeholder="메뉴 이름으로 찾기" aria-label="메뉴 찾기" value="${H(q)}" autocomplete="off"><button type="button" class="x" aria-label="닫기">✕</button></div><div class="sh-body">${body}</div>`;
@@ -834,7 +869,7 @@ const N=v=>v==null?"–":`<span class="num" data-n="${v}">${fmt(v)}</span>`;
 
 function statusBanner(scope){const o=issuesOf(scope),c=o.filter(i=>i.severity==="crit").length,w=o.filter(i=>i.severity==="warn").length;
   const cls=c?"crit":w?"warn":"";const big=c?`확인 필요 ${c}건${w?` · 주의 ${w}건`:""}`:w?`주의 ${w}건, 나머지는 정상`:"모든 자동화 정상 운영 중";
-  const top=o[0];const sub=top?`가장 급한 것: ${H(top.title)}`:"새 문제가 생기면 여기 바로 떠요.";
+  const top=o[0];const sub=top?`가장 급한 것: ${H(isT(top.title))}`:"새 문제가 생기면 여기 바로 떠요.";
   return `<div class="status ${cls}"><div class="ico">${c?"!":w?"!":"✓"}</div><div class="txt"><div class="big">${big}</div><div class="sub">${sub}</div></div>${o.length?`<a class="go" href="#issues">이슈 보기</a>`:""}</div>`}
 
 function kpiStrip(){const b=DATA.board,p=b.playn;const todayPosts=(p.today_posts||[]).filter(x=>x.status==="published").length;
@@ -846,7 +881,7 @@ function kpiStrip(){const b=DATA.board,p=b.playn;const todayPosts=(p.today_posts
   return `<div class="kpis">
    <div class="kpi"><span class="l">지금 홈페이지</span><span class="v">${N(p.live5)}</span><span class="s">최근 5분 접속</span></div>
    <div class="kpi"><span class="l">오늘 방문자 (playn.kr)</span><span class="v">${N(p.today)}</span><span class="s">어제 ${fmt(y)}명</span></div>
-   <div class="kpi"><span class="l">오늘 발행</span><span class="v">${N(pubAll)}</span><span class="s">인스타 ${todayPosts} · 블로그 ${fmt(blogPub)} · 쓰레드 ${thToday} · 쇼츠 ${fmt(ytUp)}</span></div>
+   ${(()=>{if(!PLAN||PLAN.err)return `<div class="kpi"><span class="l">오늘 발행</span><span class="v">${N(pubAll)}</span><span class="s">블로그 ${fmt(blogPub)} · 쓰레드 ${thToday}</span></div>`;const d=PLAN.filter(x=>kDay(x.at)===kToday()),ok=d.filter(x=>x.status==="published").length,left=d.filter(x=>x.status==="ready").length;return `<div class="kpi"><span class="l">오늘 인스타 발행</span><span class="v">${N(ok)}</span><span class="s">남은 예약 ${left}편 · 블로그 ${fmt(blogPub)}편</span></div>`})()}
    <div class="kpi"><span class="l">열린 이슈</span><span class="v ${open?"down":"up"}" data-k="open">${N(open)}</span><span class="s">해결 기록 ${(b.issues||[]).filter(i=>i.status==="resolved").length}건 (14일)</span></div>
    <div class="kpi"><span class="l">사장님 할 일</span><span class="v" data-k="todos">${N(todos)}</span><span class="s">로그인·결정만</span></div></div>`}
 
@@ -860,19 +895,19 @@ function brandCard(B){const [s,lab]=brandState(B.id);const k=brandKpis(B.id);
 
 function brandKpis(id){const b=DATA.board,p=b.playn;
   if(id==="playn")return[{l:"오늘 방문",v:N(p.today)},{l:"N CREW",v:N(p.members)},{l:"예약 14일",v:N(p.res_upcoming)}];
-  if(id==="naver"){const tot=["salim","ch3"].reduce((s,c)=>s+(mv("naver","blog-"+c,"visitors_total")?.value||0),0);
+  if(id==="naver"){const tot=["salim","life","ch3"].reduce((s,c)=>s+(mv("naver","blog-"+c,"visitors_total")?.value||0),0);
     const th=["salim","ch3"].reduce((s,c)=>s+(mv("naver","threads-"+c,"views_recent15")?.value||0),0);
     return[{l:"블로그 누적 방문",v:N(tot||null)},{l:"오늘 예약 발행",v:N(mv("naver","blog","published_today")?.value)},{l:"쓰레드 최근 조회",v:N(th||null)}]}
   if(id==="saenghwal"){const f=b.funnel||{};return[{l:"유튜브 구독",v:N(mv("saenghwal","youtube","subscribers")?.value)},{l:"제품 페이지 방문 7일",v:N(f.pick_view7??null)},{l:"제품 클릭 7일",v:N(f.pick_out7??null)}]}
   if(id==="yeokjeon"){const q=b.yeokjeon?.queue||{};return[{l:"인스타 게시",v:N(q.published||0)},{l:"인스타 대기",v:N(q.ready||0)},{l:"유튜브 업로드",v:N(mv("yeokjeon","youtube","uploads_total")?.value)}]}
   if(id==="munbanggu"){const m=MB;if(!m)return[{l:"팔로워",v:"불러오는 중"},{l:"게시",v:"–"},{l:"자동 DM",v:"–"}];return[{l:"인스타 팔로워",v:N(m.acct?.followers??null)},{l:"게시 · 대기",v:`${fmt(m.queue.published)}<small> · ${fmt(m.queue.ready+m.queue.draft)}</small>`},{l:"자동 DM 보냄",v:N(m.dm.sent)}]}
   const W=(b,ch,k)=>{const x=mv(b,ch,k);return x?N(x.value):"연결 대기"};
-  if(id==="interior")return[{l:"블로그 누적 방문",v:W("naver","blog-life","visitors_total")},{l:"열린 채널",v:"4<small> / 4</small>"},{l:"준앤코 경로",v:"친구 셋팅 대기"}];
+  if(["interior","staypick","mapc","cheatsheet"].includes(id))return[{l:"인스타 팔로워",v:W(id,"instagram","followers")},id==="interior"?{l:"인스타 게시물",v:W(id,"instagram","media")}:{l:"유튜브 구독",v:W(id,"youtube","subscribers")},{l:"예약된 게시물",v:PLAN&&!PLAN.err?N(PLAN.filter(x=>x.brand===id&&x.status==="ready").length):"–"}];
   if(id==="frame24")return[{l:"유튜브 구독",v:W("frame24","youtube","subscribers")},{l:"최근 10개 조회",v:W("frame24","youtube","views_recent10")},{l:"영상 수",v:W("frame24","youtube","videos")}];
-  if(id==="hanta")return[{l:"유튜브 구독",v:W("hanta","youtube","subscribers")},{l:"최근 10개 조회",v:W("hanta","youtube","views_recent10")},{l:"인스타 팔로워",v:W("hanta","instagram","followers")}];
+  if(id==="hanta")return[{l:"인스타 팔로워",v:W("hanta","instagram","followers")},{l:"인스타 게시물",v:W("hanta","instagram","media")},{l:"페이스북",v:W("hanta","facebook","followers")}];
   if(id==="loadout")return[{l:"인스타 팔로워",v:W("loadout","instagram","followers")},{l:"인스타 게시물",v:W("loadout","instagram","media")},{l:"광고 문의",v:N(ADQ?ADQ.items.filter(x=>(x.detail||{}).channel==="LOADOUT").length:null)}];
   if(id==="jeojangmap")return[{l:"인스타 팔로워",v:W("jeojangmap","instagram","followers")},{l:"인스타 게시물",v:W("jeojangmap","instagram","media")},{l:"광고 문의",v:N(ADQ?ADQ.items.filter(x=>(x.detail||{}).channel==="저장맵").length:null)}];
-  if(id==="lab")return[{l:"진짜였지롱 유튜브",v:W("lab","jirong-yt","subscribers")},{l:"최근 10개 조회",v:W("lab","jirong-yt","views_recent10")},{l:"범인은·힉스필드",v:"정보 필요"}];
+  if(id==="lab")return[{l:"진짜였지롱 유튜브",v:W("lab","jirong-yt","subscribers")},{l:"최근 10개 조회",v:W("lab","jirong-yt","views_recent10")},{l:"영상 수",v:W("lab","jirong-yt","videos")}];
   return[{l:"숫자",v:"연결 대기"},{l:"",v:""},{l:"",v:""}]}
 
 function metCard(l,v,sub,f){return `<div class="met"><span class="l">${H(l)}</span><span class="v">${v}</span>${sub?`<span class="t">${sub}</span>`:""}${f?`<span class="f">${f}</span>`:""}</div>`}
@@ -913,8 +948,10 @@ function platformBody(B,P){const b=DATA.board,p=b.playn;let h="";
       +emptyBox("댓글에 키워드(기본 <b>문방구</b>)가 있으면 작성자에게 다운로드 링크를 DM으로 한 번 보내요. 인스타 정책상 댓글 하나에 한 번, 댓글 단 지 7일 안에만 보낼 수 있어요.")}
     else h+=emptyBox("댓글로 신청한 사람이 받는 프롬프트 모음 페이지예요. 편마다 새 페이지가 생기면 여기에 쌓여요.");
     if(m?.errors?.length)h+=`<div class="met wide" style="border-color:rgba(255,181,71,.4)"><span class="l">최근 2일 작업 오류</span>${m.errors.map(e=>`<span class="t">• ${H(e.detail)} · ${ago(e.created_at)}</span>`).join("")}</div>`;
-  } else if(B.id==="interior"){h+=interiorBody(P.id);
+  } else if(B.id==="interior"&&P.id==="junandco"){h+=interiorBody(P.id);
   } else {const ch=P.id;h+=genericMetrics(B.id,ch);
+    if(ch==="instagram")h+=planCards(B.id);
+    if(!h&&P.icon==="web")h=emptyBox(`${H(P.name)}는 아래 버튼으로 바로 열 수 있어요.`);
     if(!h)h=emptyBox(`<b>${H(P.name)}</b> 숫자는 아직 연결 전이에요. 연결되면 자동으로 채워집니다. 방법은 <a href="#auto" style="color:var(--lamp)">자동화 → 연결 센터</a>에 있어요.`)}
   const issues=issuesOf(B.id).filter(i=>!i.channel||P.name.includes(i.channel)||i.channel.includes(P.name.split(" ")[0]));
   if(issues.length)h+=`<div class="met wide" style="border-color:rgba(255,90,95,.4)"><span class="l">이 채널 이슈</span>${issues.map(i=>`<span class="t">• ${H(i.title)}</span>`).join("")}</div>`;
@@ -922,29 +959,16 @@ function platformBody(B,P){const b=DATA.board,p=b.playn;let h="";
   return h}
 
 
-/* 30분 인테리어: 같은 채널 정보를 한 페이지에 */
-const INT={updated:"2026-12-04",
- bio:"30분이면 달라지는 우리 집 인테리어 · 가구 배치·조명·벽·수납·욕실까지 · 직접 해 보고 비용·치수까지 정리해요",
- ch:[{k:"blog",n:"네이버 블로그",h:"blog.naver.com/dk22yoon",st:"ok",s:"이름·주제(인테리어·DIY)·카테고리 4개 · 예전 글 94개 그대로",todo:"소개글 새 문구로 바꾸기 + 카테고리 2개(가구·배치, 원룸·거실 꾸미기) 추가 — dk22yoon 로그인 때 한 번에"},
-  {k:"clip",n:"네이버 클립",h:"@30min_interior",st:"ok",s:"프로필·별명·소개 완료 · 브랜드커넥트 연동",todo:"소개글 새 문구로 바꾸기 (dk22yoon 로그인 때)"},
-  {k:"instagram",n:"인스타",h:"@30min.interior",st:"ok",s:"크리에이터 계정(집수리/인테리어) · 새 소개글 적용",todo:"프로필 링크는 앱에서만: blog.naver.com/dk22yoon"},
-  {k:"threads",n:"스레드",h:"@30min.interior",st:"ok",s:"가입 완료 · 공개 · 새 소개글 적용",todo:""}],
+/* 30분 인테리어 · 준앤코 제휴 (채널 숫자는 다른 채널과 같은 칸을 씀, 2026-12-31) */
+const INT={
  track:[{n:"쇼핑커넥트 (스마트스토어)",st:"wait",s:"블로그·클립 연동 끝 · 준앤코 상품 0건 → 친구가 상품 등록하면 링크 발급"},
   {n:"NT 링크 (스마트스토어)",st:"ok",s:"지금 사용 가능 · nt_medium=playn_partner 고정 · 결과는 친구 통계에서만 보임 (월 1회 캡처)"},
   {n:"카페24 UTM (자사몰)",st:"wait",s:"친구가 utm_source=playn&utm_medium=partner 링크 만들어 주기"},
   {n:"쿠팡 파트너스",st:"ok",s:"내 계정 로그인 확인 · 링크 바로 생성 가능"}],
  top:[["11131363136","KF302 폭포수 싱크대수전"],["5420043145","SB01 샤워기 슬라이드바"],["6651139682","TF01 벽붙이 싱크대수전"],["4680324274","리비앙-S 싱크대수전"],["4728910268","SRS01 해바라기 샤워기"]],
  note:"옵시디언 60 콘텐츠 운영/신규채널/준앤코 경로검증 시스템 v1 (2026-12-03).md"};
-function interiorBody(pid){const pill=st=>`<span class="pill ${st==="ok"?"ok":"warn"}" style="margin-left:auto"><i></i>${st==="ok"?"완료":"대기"}</span>`;
-  const chCard=c=>`<div class="met wide"><span class="l" style="display:flex;align-items:center;gap:8px">${H(c.n)} · ${H(c.h)}${pill(c.st)}</span><span class="t">${H(c.s)}</span>${c.todo?`<span class="f">할 일 · ${H(c.todo)}</span>`:""}</div>`;
+function interiorBody(pid){
   const nt=(no,src)=>`https://smartstore.naver.com/wooseungbm/products/${no}?nt_source=${src}&nt_medium=playn_partner&nt_detail=bio`;
-  if(pid==="overview"){let h=`<div class="met wide"><span class="l">채널 방향</span><span class="t">수전에 몰두하지 않고 <b>인테리어 전체</b>를 다뤄요. 준앤코는 여러 주제 중 하나로 섞어요.</span><span class="f">공통 소개글 · ${H(INT.bio)}</span></div>`;
-    h+=INT.ch.map(chCard).join("");
-    h+=`<div class="met wide"><span class="l">준앤코 판매 경로 증명</span>${INT.track.map(t=>`<span class="t">${t.st==="ok"?"✓":"⏳"} <b>${H(t.n)}</b> · ${H(t.s)}</span>`).join("")}</div>`;
-    h+=metCard("블로그 누적 방문",mv("naver","blog-life","visitors_total")?N(mv("naver","blog-life","visitors_total").value):"연결 대기","2호 블로그 PC 로그");
-    h+=emptyBox(`쇼츠는 링크 클릭이 안 돼서 노출용으로만 써요. 정리 노트: ${H(INT.note)} · ${INT.updated} 갱신`);return h}
-  if(pid==="blog"){const c=INT.ch[0];return chCard(c)+(genericMetrics("naver","blog-life")||emptyBox("블로그 숫자는 PC 로그로 들어와요."))}
-  const c=INT.ch.find(x=>x.k===pid);if(c)return chCard(c)+emptyBox("숫자 연결은 첫 게시물이 올라간 뒤에 붙일게요.");
   if(pid==="junandco"){let h=`<div class="met wide"><span class="l">판매 경로 4가지</span>${INT.track.map(t=>`<span class="t">${t.st==="ok"?"✓":"⏳"} <b>${H(t.n)}</b> · ${H(t.s)}</span>`).join("")}</div>`;
     h+=`<div class="met wide"><span class="l">NT 링크 규칙</span><span class="t"><code>…/products/상품번호?nt_source=채널&amp;nt_medium=playn_partner&amp;nt_detail=편번호</code></span><span class="f">채널 코드 insta · threads · naverblog · kakao</span></div>`;
     h+=`<div class="met wide"><span class="l">판매순 상위 상품 · 인스타 프로필용 링크</span>${INT.top.map(([no,n])=>`<span class="t">${H(n)} · <a href="${H(nt(no,"insta"))}" target="_blank" rel="noopener">링크</a></span>`).join("")}</div>`;
@@ -972,9 +996,10 @@ function spark(arr){if(!arr.length)return"";const W=600,Hh=120,pad=22,max=Math.m
 function hbars(rows){if(!rows.length)return'<span style="color:var(--dim)">데이터 없음</span>';const max=Math.max(...rows.map(r=>r.v),1);
   return rows.map(r=>`<div class="hb"><span>${H(r.l)}</span><div class="track"><i data-w="${(r.v/max*100).toFixed(1)}"${r.lo?' class="lo"':""}></i></div><span class="num" style="text-align:right">${H(r.t??fmt(r.v))}</span></div>`).join("")}
 
+const isT=t=>String(t).replace("실패 기록: xpost_failed","페이스북 동시 발행이 실패하고 있어요. 페이지를 다시 연결해야 해요");
 function issueRow(i){const done=i.status==="resolved";const r=el("div","iss "+(done?"done":i.severity));
   const br=[...BRANDS,SYS].find(b=>b.id===i.brand)?.name||i.brand;
-  r.innerHTML=`<i class="bar"></i><div class="b"><h3 class="h4">${H(i.title)}</h3>
+  r.innerHTML=`<i class="bar"></i><div class="b"><h3 class="h4">${H(isT(i.title))}</h3>
    <div class="m"><span>${H(br)}${i.channel?" · "+H(i.channel):""}</span><span>${done?"해결 "+kst(i.resolved_at):"발생 "+kst(i.opened_at)}</span><span>${H({cron:"서버 감지",queue:"발행 큐",detect:"자동 감지",log:"발행 로그",pc:"PC 로그",claude:"Claude 점검",push:"보고"}[i.source]||i.source||"")}</span></div>
    ${i.detail?`<div class="d">${H(i.detail)}</div>`:""}${done?`<div class="fix">✓ ${H(i.fix_note||"해결")} · 지금 정상</div>`:fixLine(i)}</div>
    ${done?"":`<div class="acts">${i.fix_state&&!["done","human"].includes(i.fix_state)?"":`<button class="go" type="button">${i.fix_state?"다시 시도":"바로 해결"}</button>`}<button class="act" type="button">해결로 표시</button></div>`}`;
@@ -998,7 +1023,8 @@ function issuesSection(scope){const s=el("section");s.id="issues";
   const all=(DATA.board.issues||[]).filter(i=>scope==="all"||i.brand===scope||(scope==="auto"&&i.brand==="system"));
   const open=all.filter(i=>i.status==="open"),res=all.filter(i=>i.status==="resolved");
   s.innerHTML=`<div class="sh"><span class="eye">ISSUES</span><h2>오류·이슈</h2><span class="meta">열림 ${open.length} · 14일 해결 ${res.length}</span></div>`;
-  const list=el("div","issues");if(!open.length)list.innerHTML=emptyBox("열린 이슈가 없어요. 문제가 생기면 10분 안에 여기 뜹니다.");open.forEach(i=>list.appendChild(issueRow(i)));s.appendChild(list);
+  const list=el("div","issues");if(!open.length)list.innerHTML=emptyBox("열린 이슈가 없어요. 문제가 생기면 10분 안에 여기 뜹니다.");const inf=VIEW==="all"?open.filter(i=>i.severity==="info"):[];open.filter(i=>!inf.includes(i)).forEach(i=>list.appendChild(issueRow(i)));s.appendChild(list);
+  if(inf.length){const d=el("details","res");d.innerHTML=`<summary>급하지 않은 알림 ${inf.length}건</summary>`;const l=el("div","issues");inf.forEach(i=>l.appendChild(issueRow(i)));d.appendChild(l);s.appendChild(d)}
   if(res.length){const d=el("details","res");d.innerHTML=`<summary>해결된 기록 ${res.length}건 (무엇을 고쳤는지)</summary>`;const l=el("div","issues");res.forEach(i=>l.appendChild(issueRow(i)));d.appendChild(l);s.appendChild(d)}
   return s}
 
@@ -1185,7 +1211,8 @@ document.addEventListener("focusout",()=>setTimeout(flush,150));
 /* ── 운영: 예약·정산 캘린더 / 청소 캘린더 / 정산·신청·청소 매니저·관리 화면 붙이기 (2026-11-08) ── */
 const FN="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/";
 const OPS_LIVE=["cal","clean","cpay"];let REV=null,REVY=null,REVM=null,REVBUSY=false;
-const OPS_FRAMES={settle:{t:"보증금 정산",eye:"SETTLE",src:"/admin.html?embed=1&tab=settle",d:"체크인·퇴실 체크가 끝난 예약의 보증금 환급. 금액 조정·송금 완료 처리"},
+const OPS_FRAMES={stay:{t:"플레이앤 스테이",eye:"PLAY N STAY",src:"/stay/admin/?embed=1",d:"예약·빈 날·매출·청소 보고·손님 안내"},
+ settle:{t:"보증금 정산",eye:"SETTLE",src:"/admin.html?embed=1&tab=settle",d:"체크인·퇴실 체크가 끝난 예약의 보증금 환급. 금액 조정·송금 완료 처리"},
  req:{t:"예약 신청",eye:"REQUEST",src:"/admin.html?embed=1&tab=req",d:"홈페이지 예약 신청 확정·입금 확인·연장 요청"},
  cmgr:{t:"청소 매니저",eye:"CLEANING",src:"/clean/?embed=1",d:"청소 매니저 화면 그대로. 메모·완료 보고·매니저 문자 등록"},
  aboard:{t:"예약 현황 표",eye:"BOARD",src:"/admin.html?embed=1&tab=board",d:"지점별 예약 표·체크인 링크·안내 문자 상태"},
@@ -1569,6 +1596,54 @@ function perfSection(){const s=el("section");s.id="perf";const t=kToday(),y=+t.s
       <span class="tx"><small>${ico(p.plat,13)} ${H(p.grp)} · ${kst(p.published_at)}</small><span>${H(p.title||"(제목 없음)")}</span></span><b>${fmt(p.views)}<small>조회</small></b></a></li>`).join("")}</ol>`;s.appendChild(g)}
   s.appendChild(el("div","wx-note",`돈은 매출 장부(스페이스클라우드·네이버 예약 등)와 데이터 사이트 기록, 채널 숫자는 하루 2번(06시·21시) 모은 값, 게시물은 12시간마다(06:33·18:33) 모은 값이에요. 네이버 블로그·쓰레드는 방문·조회만 있고 게시물 단위는 아직 없어요. 유튜브·클립 광고 수익은 아직 연결 안 돼 있어요.`));
   return s}
+/* 발행 예약표·만든 것 모음 (2026-12-31): 서버 hq-hub. 모든 채널의 발행 큐를 한 표로, 만든 페이지·도구를 한 목록으로(hq_outputs) */
+let PLAN=null,PLAN_AT=0,PLF="",PLN=3,MADE=null,MADE_AT=0,MDF={q:"",g:""};
+const kDay=t=>new Date(+new Date(t)+9*36e5).toISOString().slice(0,10);
+const hub=o=>fetch(FN+"hq-hub",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({...o,key:KEY})}).then(r=>r.json()).catch(()=>({ok:false,error:"인터넷 연결을 확인하고 다시 눌러 주세요"}));
+async function loadPlan(force){if(!force&&PLAN_AT&&Date.now()-PLAN_AT<110e3)return;PLAN_AT=Date.now();const j=await hub({action:"plan"});if(j.ok)PLAN=j.rows;else if(!PLAN||PLAN.err)PLAN={err:j.error||"못 불러왔어요"};if(["all","plan"].includes(VIEW)||BRANDS.some(b=>b.id===VIEW))render();else renderCats()}
+async function loadMade(force){if(!force&&MADE_AT&&Date.now()-MADE_AT<290e3)return;MADE_AT=Date.now();const j=await hub({action:"outputs"});if(j.ok)MADE=j.rows;else if(!MADE||MADE.err)MADE={err:j.error||"못 불러왔어요"};if(["all","made"].includes(VIEW))render(force)}
+const bName=id=>(BRANDS.find(b=>b.id===id)||{}).name||id;
+const PLS={ready:["예약","w2"],published:["발행됨","ok2"],publishing:["올리는 중","w2"],error:["실패","c2"]};
+function planRow(x){const [l,c]=PLS[x.status]||[x.status,""],a=x.permalink?`a href="${H(x.permalink)}" target="_blank" rel="noopener"`:"div";
+  return `<${a} class="pl-r"><time>${hm(x.at)}</time>${x.cover?`<img src="${H(x.cover)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`:`<i class="ph"></i>`}<div class="x"><span>${H(x.title||"(제목 없음)")}</span><small>${H(bName(x.brand))}${x.plat==="threads"?" 스레드":""}</small></div><span class="tag ${c}">${l}</span></${x.permalink?"a":"div"}>`}
+function planWait(s,D,load,label){s.appendChild(el("div","loadmsg",D&&D.err?`<b>${H(D.err)}</b><button class="btn-ghost" type="button" style="min-height:44px" onclick="${load}(true)">다시 불러오기</button>`:`<b>${label} 불러오는 중</b>`));return s}
+function planCards(b){if(!PLAN||PLAN.err)return"";const L=PLAN.filter(x=>x.brand===b&&x.status==="ready"),e=PLAN.filter(x=>x.brand===b&&x.status==="error").length;if(!L.length&&!e)return"";
+  return metCard("예약된 게시물",N(L.length),L.length?`마지막 ${kst(L[L.length-1].at)}`:"",e?`실패 ${e}편`:"")+(L.length?`<div class="met wide"><span class="l">다음 발행</span>${L.slice(0,5).map(x=>`<span class="t">${kst(x.at)} · ${H(x.title)}</span>`).join("")}</div>`:"")}
+function homePlan(){const s=el("section");s.id="hplan";if(!PLAN||PLAN.err){s.innerHTML=`<div class="sh"><span class="eye">PUBLISH</span><h2>다음 발행</h2></div>`;return planWait(s,PLAN,"loadPlan","예약표")}
+  const now=Date.now(),L=PLAN.filter(x=>x.status==="ready"),up=L.filter(x=>+new Date(x.at)>now-18e5).slice(0,6);
+  s.innerHTML=`<div class="sh"><span class="eye">PUBLISH</span><h2>다음 발행</h2><span class="meta">전체 예약 ${L.length}편</span></div><div class="pl-day">${up.length?up.map(planRow).join(""):`<p class="empty">잡힌 예약이 없어요</p>`}</div>`;
+  s.appendChild(el("a","more-link","예약표 전부 보기 →")).href="#plan";return s}
+function planSection(){const s=el("section");s.id="plan";s.innerHTML=`<div class="sh"><span class="eye">PUBLISH</span><h2>발행 예약표</h2><span class="meta">인스타·스레드 모든 채널. 유튜브 예약은 유튜브 안에만 있어 여기 안 나와요</span></div>`;
+  if(!PLAN||PLAN.err)return planWait(s,PLAN,"loadPlan","예약표");const t=kToday(),R=PLAN.filter(x=>x.status==="ready");
+  const by={};PLAN.forEach(x=>{const g=by[x.brand]||(by[x.brand]={b:x.brand,n:0,e:0,last:null});if(x.status==="ready"){g.n++;g.last=x.at}if(x.status==="error")g.e++});
+  const G=Object.values(by).sort((a,b)=>(b.e-a.e)||((a.last||"0")<(b.last||"0")?-1:1)),c=el("div","pl-c");c.setAttribute("role","group");c.setAttribute("aria-label","채널 고르기");
+  const left=g=>{if(!g.last)return["예약 없음","c2"];const d=Math.round((Date.parse(kDay(g.last))-Date.parse(t))/864e5);return[d<=0?"오늘까지":d+"일 뒤까지",d<=1?"c2":d<=3?"w2":"ok2"]};
+  c.innerHTML=`<button type="button" data-b="" aria-pressed="${!PLF}"><b>전체</b><small>예약 ${R.length}편</small></button>`+G.map(g=>{const [l,k]=left(g);return `<button type="button" data-b="${g.b}" aria-pressed="${PLF===g.b}"><b>${H(bName(g.b))}</b><small>예약 ${g.n}편${g.e?` · <span style="color:#FF8A8D">실패 ${g.e}편</span>`:""}</small><span class="tag ${k}" style="justify-self:start">${l}</span></button>`}).join("");
+  c.querySelectorAll("[data-b]").forEach(b=>b.onclick=()=>{PLF=b.dataset.b;render(true)});s.appendChild(c);
+  const L=PLAN.filter(x=>!PLF||x.brand===PLF),er=L.filter(x=>x.status==="error");
+  if(er.length){const d=el("div","pl-day");d.innerHTML=`<h3>실패한 게시물 <small>7일 안 ${er.length}편 · 원인은 홈의 오류·이슈에 있어요</small></h3>${er.map(x=>planRow(x).replace(/<time>[^<]*/,`<time>${+kDay(x.at).slice(5,7)}/${+kDay(x.at).slice(8)}`)).join("")}`;s.appendChild(d)}
+  const days={};L.filter(x=>x.status!=="error"&&kDay(x.at)>=t).forEach(x=>(days[kDay(x.at)]=days[kDay(x.at)]||[]).push(x));
+  const K=Object.keys(days).sort();K.slice(0,PLN).forEach(d=>{const e=el("div","pl-day"),A=days[d],ok=A.filter(x=>x.status==="published"),re=A.filter(x=>x.status!=="published");
+    e.innerHTML=`<h3>${dayLabel(d)} <small>${re.length?`예약 ${re.length}편`:""}${ok.length?`${re.length?" · ":""}올라감 ${ok.length}편`:""}</small></h3>${re.map(planRow).join("")}${ok.length?`<details class="res" style="padding:4px 10px"><summary>올라간 게시물 ${ok.length}편</summary>${ok.map(planRow).join("")}</details>`:""}`;s.appendChild(e)});
+  if(K.length>PLN){const b=el("button","btn-ghost",`남은 ${K.length-PLN}일 더 보기`);b.type="button";b.style.cssText="min-height:44px;align-self:flex-start;padding:0 18px";b.onclick=()=>{PLN=99;render(true)};s.appendChild(b)}
+  if(!Object.keys(days).length)s.appendChild(el("div","empty","앞으로 잡힌 예약이 없어요"));return s}
+const MDS={open:["공개","ok2"],link:["링크로만",""],wait:["기다리는 중","w2"],test:["시험 중","w2"]};
+function madeCard(x,edit){const a=el("article"),[l,c]=MDS[x.state]||["",""],inn=x.url&&x.url[0]==="#";
+  a.innerHTML=`<div class="h"><b>${H(x.title)}</b><span class="tag ${c}">${l}</span></div>${x.descr?`<p>${H(x.descr)}</p>`:""}${x.next_step?`<div class="nx">다음: ${H(x.next_step)}</div>`:""}<div class="a">${x.url?`<a class="p" href="${H(x.url)}"${inn?"":' target="_blank" rel="noopener"'}>열기</a>`:""}${x.url&&!inn?`<button type="button" data-c>링크 복사</button>`:""}${edit&&x.next_step?`<button type="button" data-fin>할 일 끝냄</button>`:""}${edit?`<button type="button" class="q" data-h>숨기기</button>`:""}</div>`;
+  const q=k=>a.querySelector(`[data-${k}]`);if(q("c"))q("c").onclick=()=>navigator.clipboard.writeText(x.url).then(()=>toast("링크를 복사했어요")).catch(()=>toast(x.url));
+  const act=(o,m)=>async e=>{const b=e.currentTarget;b.disabled=true;const j=await hub(o);if(j.ok){toast(m);loadMade(true)}else{b.disabled=false;toast(j.error||"저장하지 못했어요")}};
+  if(q("fin"))q("fin").onclick=act({action:"output_save",id:x.id,next_step:""},"할 일을 끝냈어요");if(q("h"))q("h").onclick=act({action:"output_hide",id:x.id},"목록에서 숨겼어요");return a}
+function homeMade(){const s=el("section");s.id="hmade";s.innerHTML=`<div class="sh"><span class="eye">MADE</span><h2>최근 만든 것</h2></div>`;if(!MADE||MADE.err)return planWait(s,MADE,"loadMade","목록");
+  const L=[...MADE.filter(x=>x.next_step),...MADE.filter(x=>!x.next_step)].slice(0,6),g=el("div","md");L.forEach(x=>g.appendChild(madeCard(x,false)));s.appendChild(g);s.appendChild(el("a","more-link",`만든 것 ${MADE.length}개 전부 보기 →`)).href="#made";return s}
+function madeSection(){const s=el("section");s.id="made";s.innerHTML=`<div class="sh"><span class="eye">MADE</span><h2>만든 것 모음</h2><span class="meta">페이지·도구·서비스를 한곳에서 열기</span></div>`;if(!MADE||MADE.err)return planWait(s,MADE,"loadMade","목록");
+  const gs=[...new Set(MADE.map(x=>x.grp))],bar=el("div","ad-tabs");bar.setAttribute("role","group");bar.setAttribute("aria-label","묶음 고르기");
+  [["","전체"],["!","할 일 남은 것"],...gs.map(g=>[g,g])].forEach(([v,l])=>{const b=el("button","",H(l));b.type="button";b.setAttribute("aria-pressed",MDF.g===v);b.onclick=()=>{MDF.g=v;render(true)};bar.appendChild(b)});
+  const q=el("input","mdq");q.type="search";q.placeholder="이름으로 찾기";q.setAttribute("aria-label","만든 것 찾기");q.value=MDF.q;s.append(q,bar);const box=el("div");box.style.cssText="display:grid;gap:22px";s.appendChild(box);
+  const draw=()=>{box.innerHTML="";const k=MDF.q.trim().toLowerCase(),L=MADE.filter(x=>(!MDF.g||(MDF.g==="!"?x.next_step:x.grp===MDF.g))&&(!k||(x.title+" "+(x.descr||"")).toLowerCase().includes(k)));
+    [...new Set(L.map(x=>x.grp))].forEach(g=>{const M=L.filter(x=>x.grp===g),w=el("div");w.innerHTML=`<h3 style="font-size:17px;margin-bottom:10px">${H(g)} <small style="color:var(--dim);font-weight:500">${M.length}</small></h3>`;const d=el("div","md");M.forEach(x=>d.appendChild(madeCard(x,true)));w.appendChild(d);box.appendChild(w)});if(!L.length)box.innerHTML=`<div class="empty">찾는 이름이 없어요</div>`};
+  q.oninput=()=>{MDF.q=q.value;draw()};draw();
+  const d=el("details","res");d.innerHTML=`<summary>직접 추가하기</summary><form class="mdf"><label>이름<input name="title" required maxlength="80"></label><label>주소<input name="url" type="url" placeholder="https://" maxlength="400"></label><label>묶음<select name="grp">${gs.map(g=>`<option>${H(g)}</option>`).join("")}</select></label><label>설명<input name="descr" maxlength="200"></label><label>다음에 할 일<input name="next_step" maxlength="200"></label><button class="go" type="submit" style="min-height:46px;border-radius:999px;background:var(--lamp);color:#1a1300;font-weight:800">추가</button></form>`;
+  d.querySelector("form").onsubmit=async e=>{e.preventDefault();const f=e.target,b=f.querySelector("button");b.disabled=true;const j=await hub({action:"output_save",title:f.title.value,url:f.url.value,grp:f.grp.value,descr:f.descr.value,next_step:f.next_step.value,state:"link"});b.disabled=false;if(j.ok){f.reset();document.activeElement?.blur();toast("추가했어요");loadMade(true)}else toast(j.error||"저장하지 못했어요")};s.appendChild(d);return s}
 /* AI 구독 현황 (2026-12-02): playand_config.ai_subs — 갱신일 가까운 순, D-day */
 let AIS=null,AIBUSY=false;
 async function loadAi(){if(AIBUSY)return;AIBUSY=true;const j=await fetch(FN+"playn-admin",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({action:"ai_subs",key:KEY})}).then(r=>r.json()).catch(()=>({ok:false}));AIBUSY=false;AIS=j.ok?j:{items:[],error:j.error||"불러오지 못했어요"};if(VIEW==="ai"||VIEW==="perf")render()}
@@ -1789,7 +1864,7 @@ function revSection(){const s=el("section");s.id="rev";const t=kToday();if(!REVY
 function frameSection(v){const f=OPS_FRAMES[v],s=el("section");s.id=v;
   s.innerHTML=`<div class="sh"><span class="eye">${f.eye}</span><h2>${H(f.t)}</h2><span class="meta">${H(f.d)} · <a href="${H(f.src.replace("embed=1","stay=1"))}" target="_blank" rel="noopener">새 창으로 열기 ↗</a></span></div>`;
   const w=el("div","ops-frame");const i=document.createElement("iframe");i.dataset.v=v;i.title=f.t;i.src=f.src;i.loading="eager";w.appendChild(i);s.appendChild(w);return s}
-window.addEventListener("message",e=>{if(e.origin!==location.origin||!e.data||!e.data.pnFrameH)return;document.querySelectorAll(".ops-frame iframe").forEach(f=>{if(f.contentWindow===e.source)f.style.height=Math.max(500,e.data.pnFrameH+20)+"px"})});
+window.addEventListener("message",e=>{if(e.origin!==location.origin||!e.data)return;if(e.data.pnToast){toast(String(e.data.pnToast));return}if(!e.data.pnFrameH)return;document.querySelectorAll(".ops-frame iframe").forEach(f=>{if(f.contentWindow===e.source)f.style.height=Math.max(500,e.data.pnFrameH+20)+"px"})});
 /* ── 레퍼런스 랩 (데이터센터): 매일 밤 수집 담당이 채우고, 숫자도 다시 재서 쌓음 ── */
 const REFS_API="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/hq-refs";
 let REFS=null, REFS_AT=0, RF={cat:"전체",fmt:"전체",sort:"new"};
@@ -1923,12 +1998,12 @@ function adInqSection(){const s=el("section");s.id="adinq";
 function render(force){if(!DATA)return;
   if(OPS_FRAMES[VIEW]&&$("#main").querySelector(`iframe[data-v="${VIEW}"]`)){renderCats();return} // 붙인 관리 화면은 새로고침 때 다시 불러오지 않음
   if(!force&&!canRender()){DEFER=true;return}DEFER=false;const sn=snapUI();renderCats();const m=$("#main");m.innerHTML="";
-  const B=BRANDS.find(b=>b.id===VIEW);
+  const B=BRANDS.find(b=>b.id===VIEW),ts=tabStrip();if(ts)m.appendChild(ts);
   if(VIEW==="all"){
-    const s1=el("section");s1.innerHTML=statusBanner("all")+kpiStrip();m.appendChild(s1);m.appendChild(todoSection());
-    const s2=el("section");s2.innerHTML=`<div class="sh"><span class="eye">CHANNELS</span><h2>카테고리</h2><span class="meta">카드를 누르면 채널별로 나눠 보여줘요</span></div>`;
+    const s1=el("section");s1.innerHTML=statusBanner("all")+kpiStrip();m.appendChild(s1);if(issuesOf("all").some(i=>i.severity!=="info"))m.appendChild(issuesSection("all"));m.appendChild(todoSection());m.appendChild(homePlan());m.appendChild(homeMade());
+    const s2=el("section");s2.innerHTML=`<div class="sh"><span class="eye">CHANNELS</span><h2>채널</h2><span class="meta">카드를 누르면 자세히 보여줘요</span></div>`;
     const g=el("div","brands");BRANDS.forEach(b=>g.appendChild(brandCard(b)));s2.appendChild(g);m.appendChild(s2);
-    m.appendChild(issuesSection("all"));m.appendChild(publishSection());m.appendChild(connSection());m.appendChild(autoSection());m.appendChild(activitySection("all"));m.appendChild(skillsSection());
+    m.appendChild(activitySection("all"));
   } else if(B){
     const s1=el("section");s1.innerHTML=statusBanner(B.id);if(B.id==="playn")m.appendChild(todoSection());s1.appendChild(detailView(B));m.appendChild(s1);
     m.appendChild(issuesSection(B.id));if(B.id==="playn")m.appendChild(publishSection());m.appendChild(activitySection(B.id));
@@ -1948,6 +2023,8 @@ function render(force){if(!DATA)return;
   else if(VIEW==="chan"){m.appendChild(chanSection())}
   else if(VIEW==="works"){m.appendChild(worksSection())}
   else if(VIEW==="perf"){m.appendChild(perfSection())}
+  else if(VIEW==="plan"){m.appendChild(planSection())}
+  else if(VIEW==="made"){m.appendChild(madeSection())}
   else if(VIEW==="wk"){m.appendChild(wkSection())}
   else if(OPS_FRAMES[VIEW]){m.appendChild(frameSection(VIEW))}
   countUp(m);requestAnimationFrame(()=>m.querySelectorAll(".track i[data-w]").forEach(i=>i.style.width=i.dataset.w+"%"));
@@ -1967,9 +2044,9 @@ async function load(){clearTimeout(RETRY);const j=await post({action:"board"});
     FAILS++;const wait=Math.min(30,3*2**(FAILS-1));$("#liveDot").classList.add("off");$("#liveTxt").textContent=`갱신 실패 · ${wait}초 뒤 다시`;
     if(!DATA){showApp();$("#main").innerHTML=`<div class="loadmsg"><b>관제실 숫자를 아직 못 불러왔어요</b>${H(j.error||"서버 응답이 늦어요")}. ${wait}초 뒤에 자동으로 다시 시도해요.<br><button class="btn-ghost" type="button" onclick="load()">지금 다시 시도</button></div>`}
     RETRY=setTimeout(load,wait*1000);return}
-  FAILS=0;st.set("pn_admin",KEY);showApp();DATA=j;try{localStorage.setItem("pn_hq_cache",JSON.stringify(j))}catch(e){try{localStorage.removeItem("pn_hq_cache")}catch(x){}}lastOk=Date.now();$("#liveDot").classList.remove("off");render();tick();loadMB();loadAdq();if(OPS_LIVE.includes(VIEW))loadOps()}
+  FAILS=0;st.set("pn_admin",KEY);showApp();DATA=j;try{localStorage.setItem("pn_hq_cache",JSON.stringify(j))}catch(e){try{localStorage.removeItem("pn_hq_cache")}catch(x){}}lastOk=Date.now();$("#liveDot").classList.remove("off");render();tick();loadMB();loadAdq();loadPlan();loadMade();if(OPS_LIVE.includes(VIEW))loadOps()}
 function tick(){if(!lastOk)return;const s=Math.round((Date.now()-lastOk)/1000);$("#liveTxt").textContent=s<5?"실시간 · 방금 갱신":`실시간 · ${s}초 전 갱신`}
-function route(){const h=location.hash.replace("#","");VIEW=["all","auto","skills","music","maker","refs","ad","rev","shop","wk","ai","data","chan","works","perf",...OPS_LIVE,...Object.keys(OPS_FRAMES),...BRANDS.map(b=>b.id)].includes(h)?h:(h==="issues"||h==="publish"||h==="activity"?VIEW:"all");
+function route(){const h=location.hash.replace("#","");VIEW=["all","auto","skills","music","maker","refs","ad","rev","shop","wk","ai","data","chan","works","perf","plan","made",...OPS_LIVE,...Object.keys(OPS_FRAMES),...BRANDS.map(b=>b.id)].includes(h)?h:(h==="issues"||h==="publish"||h==="activity"?VIEW:"all");
   if(["issues","publish","activity"].includes(h))return;if(OPS_LIVE.includes(VIEW))loadOps();render(true);window.scrollTo({top:0,behavior:"smooth"})}
 window.addEventListener("hashchange",route);
 $("#gateForm").addEventListener("submit",e=>{e.preventDefault();KEY=$("#keyIn").value.trim();load()});

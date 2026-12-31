@@ -37,3 +37,5 @@
 - 공개 발행·삭제·신청처럼 되돌릴 수 없는 일은 사장님 승인 뒤에 한다
 - 발행은 API 먼저(서버 work_standard 16번): 인스타·스레드는 `sns_publish_queue`(함수 sns-publish), 유튜브는 서버·PC 업로드 스크립트. 핸들러스는 API 없는 곳(네이버 클립·블로그, 틱톡, 토큰 없는 계정)만
 - 소재·사실 모으기는 파이어크롤 먼저(work_standard 18번): 대본 전에 공식 제품·보도자료 페이지에서 사진·가격·사양을 모으고 숫자는 출처 2곳, 편 폴더에 sources.md. 파이어크롤이 막히면 핸들러스
+- 새 페이지·도구·서비스를 만들면 서버 표 `hq_outputs`에 slug로 한 줄 넣는다(관제실 "만든 것 모음"에 바로 뜸). 다음에 할 일이 남으면 `next_step`, 끝나면 null. 새 SNS 채널은 `hq-collect`·`hq-collect-yt`·`hq-posts` 목록, `hq_channel_overview`, `hq/index.html`의 BRANDS·CONN에 함께 넣는다 (2026-12-31)
+- 스테이 예약·청소는 `/stay/admin/`(관제실 #stay), 서버 함수 `stay-clean`. 청소 화면·문자에는 사람 이름과 호칭을 쓰지 않는다
