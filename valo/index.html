@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16133F">
+<title>발로란트 내전 팀 짜기: 티어와 역할로 5:5 나누기 | 플레이앤</title>
+<meta name="description" content="10명 티어와 역할을 넣으면 나누는 방법 126가지를 전부 비교해 제일 공평한 팀을 짜 드려요. 두 팀에 타격대, 척후대, 전략가, 감시자가 다 있게 맞춰요.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://playn.kr/valo/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://playn.kr/valo/">
+<meta property="og:title" content="발로 티어만 넣으면 내전 팀을 짜 드려요"><meta property="og:description" content="10명 티어와 역할을 넣으면 제일 공평한 팀을 짜 드려요."><meta property="og:image" content="https://playn.kr/assets/og.png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pretendard.css"><link rel="stylesheet" href="/assets/base.css"><link rel="stylesheet" href="/assets/tool.css"><style>.rl{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.rl .hd{font-weight:800;text-align:center;padding:8px;border-radius:10px}.rl .c{background:var(--deep);border-radius:10px;padding:9px 10px;margin-top:8px;min-width:0}.rl .c b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rl .c small{display:block;color:var(--mute);font-size:13px}.rl .c i{font-style:normal;font-size:13px;font-weight:800;color:#3DDC97}.rl .c.no{border:1px dashed #FF9DA5}.rl .c.no b{color:#FF9DA5}</style>
+<script src="/assets/pv.js" defer></script>
+</head><body>
+<header class="top"><div class="wrap"><a class="logo" href="/"><img src="/assets/brand/logo/playn_logo.svg" alt="플레이앤 PlayN" width="96" height="26" style="height:1.15em;width:auto;display:block"></a><nav><a href="/for/club/">동아리·회사 내전</a><a href="/#crew" class="join">N CREW 가입</a></nav></div></header>
+<main>
+<h1 class="disp">발로 티어만 넣으면<br><em>내전 팀을 짜 드려요</em></h1>
+<p class="lead">10명을 5:5로 나누는 126가지를 전부 비교하고 두 팀에 네 역할이 다 있는지 봐요. 넣은 내용은 이 휴대폰에만 남아요.</p>
+<section class="box"><h2><label for="tx">단톡방 내용 붙여 넣기</label></h2><p class="h">한 줄에 한 명씩, 이름 · 티어 · 주 역할 · 부 역할 순서예요. ‘골드2’, ‘초월1’, ‘연막’처럼 적어도 읽어요.</p>
+<textarea id="tx" spellcheck="false" placeholder="민수 초월자1 타격대 척후대&#10;지훈 골드3 타격대&#10;현우 플래2 전략가 감시자"></textarea>
+<div class="bt"><button type="button" class="btn ghost" id="ex">영상 속 10명 넣기</button><button type="button" class="btn lamp" id="rd">읽어서 채우기</button></div></section>
+<section class="box"><h2>10명 확인하기</h2><p class="h" id="cnt"></p><div id="ps"></div>
+<details><summary>같은 팀·다른 팀으로 묶기 (선택)</summary><p>꼭 떨어뜨릴 두 명</p><div class="pair"><select id="ap0" aria-label="떨어뜨릴 첫 번째 사람"></select><select id="ap1" aria-label="떨어뜨릴 두 번째 사람"></select></div><p style="margin-top:10px">꼭 같은 팀에 둘 두 명</p><div class="pair"><select id="to0" aria-label="같은 팀 첫 번째 사람"></select><select id="to1" aria-label="같은 팀 두 번째 사람"></select></div></details>
+<button type="button" class="btn lamp" id="go">팀 짜기</button><p id="err" role="alert"></p></section>
+<section class="box" id="out" hidden aria-live="polite"><h2 id="ot" tabindex="-1">제일 공평한 팀이에요</h2><div class="num" id="nu"></div><div class="alt" id="al" role="group" aria-label="다른 조합"></div><div class="tm" id="tm"></div><p class="h" id="nt"></p>
+<div class="bt"><button type="button" class="btn lamp" id="cp">단톡방에 붙일 글 복사</button><button type="button" class="btn ghost" id="ln">이 명단 링크 복사</button><a class="btn ghost" href="/penalty/">진 팀 벌칙 뽑기</a></div></section>
+<section class="box"><h2>어떻게 비교하나요</h2><details open><summary>무엇부터 맞추나요?</summary><ul><li>두 팀에 타격대, 척후대, 전략가, 감시자가 다 있게</li><li>두 팀 티어 합 맞추기</li><li>제일 잘하는 사람끼리 차이 줄이기</li></ul></details>
+<details><summary>칸이 뭐예요?</summary><p>골드 1에서 골드 2가 한 칸이에요. 아이언 1부터 레디언트까지 25단계이고 언랭은 골드 1로 쳐요.</p></details>
+<details><summary>이건 알고 쓰세요</summary><p>티어는 경쟁전 기준이라 오래 쉰 사람이나 그날 컨디션은 몰라요. 실력이 티어와 다른 친구는 한두 칸 올리거나 내려서 넣으세요. 승률을 맞히는 도구는 아니에요.</p></details></section>
+<p class="legal">플레이앤이 만든 팬 도구이고 Riot Games가 보증하거나 후원하지 않아요. VALORANT는 Riot Games, Inc.의 상표예요.</p>
+</main>
+<footer><div class="wrap"><div class="row"><span>플레이앤 Play N 게임파티룸</span><span><a href="https://www.instagram.com/playn_no.1/">@playn_no.1</a></span><a href="/for/club/">동아리·회사 내전 대관</a><a href="/privacy/">개인정보처리방침</a></div></div></footer>
+<script src="valo.js"></script>
+<script>
+const N=window.Valo,$=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const EX=`민수 초월자1 타격대 척후대\n지훈 골드3 타격대\n현우 플래2 전략가 감시자\n준호 실버2 타격대 척후대\n태영 골드1 감시자\n성민 다이아3 척후대 타격대\n도윤 골드2 타격대\n재현 플래3 감시자 척후대\n우진 실버3 전략가\n시우 다이아1 척후대 감시자`;
+const blank=()=>({name:"",tier:"",div:1,main:"상관없음",sub:"상관없음"});
+let P=Array.from({length:10},blank),mode="rift",R=null,pick=0;
+const T=["",...N.TIERS,"언랭"],LN=[...N.ROLES,"상관없음"],nodiv=t=>["레디언트","언랭"].includes(t);
+const op=(a,v,f)=>a.map(x=>`<option value="${x}"${x==v?" selected":""}>${f?f(x):x}</option>`).join("");
+const nm=(p,i)=>p.name||`${i+1}번`;
+function draw(){$("ps").innerHTML=P.map((p,i)=>`<div class="p" data-i="${i}"><div class="n"><b>${i+1}</b><input data-k="name" value="${E(p.name)}" maxlength="16" placeholder="이름" aria-label="${i+1}번 이름"></div><label>티어<select data-k="tier">${op(T,p.tier,x=>x||"고르기")}</select></label><label>단계<select data-k="div"${nodiv(p.tier)?" disabled":""}>${op([1,2,3],p.div)}</select></label>${mode==="aram"?"":`<div class="ln"><label>주 역할<select data-k="main">${op(LN,p.main)}</select></label><label>부 역할<select data-k="sub">${op(LN,p.sub)}</select></label></div>`}</div>`).join("");pairs();save()}
+function pairs(){for(const id of["ap0","ap1","to0","to1"]){const v=$(id).value;$(id).innerHTML=`<option value="">선택 안 함</option>`+P.map((p,i)=>`<option value="${i}"${String(i)===v?" selected":""}>${E(nm(p,i))}</option>`).join("")}
+  const n=P.filter(p=>p.tier).length;$("cnt").textContent=n===10?"10명 다 들어왔어요. 틀린 곳만 고치고 팀 짜기를 누르세요.":`티어가 들어온 사람 ${n}명 / 10명`}
+function save(){try{localStorage.setItem("pn_valo",JSON.stringify({P,mode}))}catch(e){}}
+$("ps").addEventListener("change",e=>{const i=+e.target.closest(".p").dataset.i,k=e.target.dataset.k;P[i][k]=k==="div"?+e.target.value:e.target.value.trim();if(k==="tier"){const d=e.target.closest(".p").querySelector("[data-k=div]");d.disabled=nodiv(P[i].tier);e.target.closest(".p").classList.remove("bad")}pairs();save()});
+function setMode(m){mode=m;document.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===m));$("out").hidden=true;draw()}
+document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
+function fill(t){const r=N.parse(t);P=Array.from({length:10},(_,i)=>r[i]?{...blank(),...r[i]}:blank());["ap0","ap1","to0","to1"].forEach(i=>$(i).value="");$("out").hidden=true;draw();$("cnt").scrollIntoView({block:"center"})}
+$("rd").onclick=()=>{const t=$("tx").value.trim();if(!t){$("tx").focus();return}fill(t)};$("ex").onclick=()=>{$("tx").value=EX;fill(EX)};
+$("go").onclick=()=>{$("err").textContent="";const bad=P.map((p,i)=>p.tier?-1:i).filter(i=>i>=0);
+  if(bad.length){document.querySelectorAll(".p").forEach((el,i)=>el.classList.toggle("bad",bad.includes(i)));$("err").textContent=`티어가 빠진 사람이 있어요: ${bad.map(i=>nm(P[i],i)).join(", ")}`;return}
+  const g=(a,b)=>{const x=$(a).value,y=$(b).value;return x!==""&&y!==""?[+x,+y]:null},ap=g("ap0","ap1"),to=g("to0","to1");
+  if((ap&&ap[0]===ap[1])||(to&&to[0]===to[1])){$("err").textContent="묶기에는 서로 다른 두 명을 골라 주세요.";return}
+  $("go").textContent="비교하는 중…";$("go").disabled=true;
+  setTimeout(()=>{R=N.solve(P,{apart:ap,together:to});pick=0;$("go").textContent="팀 짜기";$("go").disabled=false;
+    if(!R.best.length){$("err").textContent="묶은 조건을 다 지키는 팀이 없어요. 묶기를 하나 풀어 주세요.";$("out").hidden=true;return}
+    show();$("out").hidden=false;$("ot").focus({preventScroll:true});$("out").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})},30)};
+const S=i=>N.score(P[i].tier,P[i].div);
+function side(T,r){const u=new Set(r);return [0,1,2,3].map(k=>{const i=r[k];return i<0?`<div class="c no"><i style="color:#FF9DA5">${N.ROLES[k]}</i><b>없음</b><small>역할을 바꿔야 해요</small></div>`:`<div class="c"><i>${N.ROLES[k]}</i><b>${E(nm(P[i],i))}</b><small>${N.label(P[i])}</small></div>`}).join("")+T.filter(i=>!u.has(i)).map(i=>`<div class="c"><i style="color:var(--mute)">하고 싶은 거</i><b>${E(nm(P[i],i))}</b><small>${N.label(P[i])}</small></div>`).join("")}
+function show(){const x=R.best[pick];$("ot").textContent=pick?`${pick+1}번째로 공평한 팀이에요`:"제일 공평한 팀이에요";
+  $("nu").innerHTML=`<div><b>${R.seen}가지</b><span>비교한 방법</span></div><div><b>${x.sum}칸</b><span>팀 합 차이</span></div><div><b>${x.top}칸</b><span>1등끼리 차이</span></div>`;
+  $("al").innerHTML=R.best.map((_,i)=>`<button type="button" data-p="${i}" aria-pressed="${i===pick}">${i+1}번 조합</button>`).join("");$("al").querySelectorAll("button").forEach(b=>b.onclick=()=>{pick=+b.dataset.p;show()});
+  $("tm").className="rl";$("tm").innerHTML=`<div><div class="hd a">공격팀</div>${side(x.A,x.a)}</div><div><div class="hd b">수비팀</div>${side(x.B,x.b)}</div>`;
+  $("nt").textContent=R.full?`두 팀 다 네 역할이 있는 방법은 ${R.full}가지였어요.`:"네 역할을 두 팀에 다 채울 수 없는 명단이에요. 부 역할을 늘려 주세요."}
+async function copy(t,b,o){try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement("textarea");a.value=t;document.body.append(a);a.select();document.execCommand("copy");a.remove()}b.textContent="복사했어요";setTimeout(()=>b.textContent=o,1600)}
+const text=()=>{const x=R.best[pick],f=(T,r)=>T.map(i=>{const k=r.indexOf(i);return`${k<0?"자유":N.ROLES[k]} ${nm(P[i],i)} (${N.label(P[i])})`}).join("\n");return`🔫 발로 내전 팀\n\n🔴 공격팀\n${f(x.A,x.a)}\n\n🔵 수비팀\n${f(x.B,x.b)}\n\n티어 합 차이 ${x.sum}칸`};
+$("cp").onclick=()=>copy(text(),$("cp"),"단톡방에 붙일 글 복사");
+const enc=()=>P.map(p=>[p.name,p.tier,p.div,p.main,p.sub].map(encodeURIComponent).join("~")).join("!");
+$("ln").onclick=()=>copy(`https://playn.kr/valo/#${mode==="aram"?"a":"r"}!${enc()}`,$("ln"),"이 명단 링크 복사");
+(function(){try{const h=location.hash.slice(1);if(h){const a=h.split("!"),q=a.slice(1).map(x=>x.split("~").map(decodeURIComponent)).slice(0,10);if(q.length===10){P=q.map(v=>({name:(v[0]||"").slice(0,16),tier:T.includes(v[1])?v[1]:"",div:[1,2,3].includes(+v[2])?+v[2]:1,main:LN.includes(v[3])?v[3]:"상관없음",sub:LN.includes(v[4])?v[4]:"상관없음"}));return setMode(a[0]==="a"?"aram":"rift")}}
+  const s=JSON.parse(localStorage.getItem("pn_valo")||"null");if(s&&Array.isArray(s.P)&&s.P.length===10){P=s.P.map(p=>({...blank(),...p}));return setMode(s.mode==="aram"?"aram":"rift")}}catch(e){}draw()})();
+</script></body></html>
