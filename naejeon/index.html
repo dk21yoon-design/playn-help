@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16133F">
+<title>롤 내전 팀 짜기: 티어 넣으면 5:5 자동 배정 | 플레이앤</title>
+<meta name="description" content="10명 티어와 라인을 넣으면 1,814,400가지를 전부 비교해 제일 공평한 5:5 내전 팀을 짜 드려요. 라인별 티어 차이까지 보여 주고 결과는 단톡방에 바로 붙여 넣을 수 있어요.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://playn.kr/naejeon/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://playn.kr/naejeon/">
+<meta property="og:title" content="롤 내전 팀 짜기: 티어만 넣으면 5:5"><meta property="og:description" content="10명 티어와 라인을 넣으면 제일 공평한 팀을 짜 드려요."><meta property="og:image" content="https://playn.kr/assets/og.png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pretendard.css"><link rel="stylesheet" href="/assets/base.css">
+<script src="/assets/pv.js" defer></script>
+<style>
+main{max-width:720px;margin:0 auto;padding:28px 16px 0}
+h1{font-size:clamp(30px,8vw,44px)}h1 em{font-style:normal;color:var(--lamp)}
+.lead{color:var(--mute);margin-top:10px}
+.box{background:var(--panel);border-radius:18px;padding:16px;margin-top:20px}
+.box h2{font-size:18px;line-height:1.4}
+textarea,input,select{font:600 16px Pretendard,sans-serif;background:var(--deep);color:var(--ink);border:1px solid var(--line);border-radius:10px;min-height:46px;padding:10px;width:100%;min-width:0}
+textarea{min-height:190px;line-height:1.7;resize:vertical;margin-top:10px}
+::placeholder{color:#8f8bc4}
+.h{color:var(--mute);font-size:14px;margin-top:6px}
+.bt{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.bt .btn{min-height:48px;flex:1 1 auto}
+.p{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:8px;grid-template-columns:1.2fr 1.3fr .7fr}
+.p .n{grid-column:1/-1;display:flex;gap:8px;align-items:center}.p .n b{width:24px;flex:none;color:var(--lamp);text-align:center}
+.p .ln{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.p label,.pair label{font-size:13px;color:var(--mute)}
+@media(min-width:640px){.p{grid-template-columns:1.6fr 1.2fr .7fr 1fr 1fr;align-items:end}.p .n{grid-column:auto}.p .ln{display:contents}}
+.p.bad select[data-k=tier]{border-color:#FF5A5F}
+.sw{display:flex;gap:8px;margin-top:12px}.sw button{flex:1;min-height:46px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);font:700 15px Pretendard,sans-serif;cursor:pointer}.sw button[aria-pressed=true]{background:var(--lamp);color:var(--night);border-color:var(--lamp)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+#go{width:100%;margin-top:18px;min-height:56px;font-size:18px}
+#err{color:#FF9DA5;font-weight:700;margin-top:10px}
+.num{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px;text-align:center}.num div{background:var(--deep);border-radius:12px;padding:10px 4px}.num b{display:block;font-size:clamp(18px,5.4vw,26px);color:var(--lamp);line-height:1.3}.num span{font-size:13px;color:var(--mute)}
+.tm{display:grid;grid-template-columns:1fr 62px 1fr;gap:6px;margin-top:14px;align-items:stretch}
+.tm .hd{font-weight:800;text-align:center;padding:8px;border-radius:10px}.a{background:#2456B8}.b{background:#B3243C}
+.tm .c{background:var(--deep);border-radius:10px;padding:9px 10px;min-width:0}.tm .c b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tm .c small{color:var(--mute);font-size:13px}.tm .c.r{text-align:right}
+.tm .m{display:grid;place-content:center;text-align:center;font-size:13px;font-weight:800;line-height:1.35}.tm .m i{font-style:normal;color:#3DDC97}.tm .m.w i{color:var(--lamp)}.tm .m.x i{color:#FF9DA5}
+.off{color:var(--lamp)!important}
+.alt{display:flex;gap:8px;margin-top:14px}.alt button{flex:1;min-height:44px;border-radius:10px;border:1px solid var(--line);background:none;color:var(--ink);font:700 14px Pretendard,sans-serif;cursor:pointer}.alt button[aria-pressed=true]{border-color:var(--lamp);color:var(--lamp)}
+.box{scroll-margin-top:72px}details{margin-top:12px}summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}details p,details li{color:var(--mute);font-size:15px}details ul{padding-left:18px}
+.legal{font-size:12.5px;color:var(--dim);margin-top:12px}
+</style></head><body>
+<header class="top"><div class="wrap"><a class="logo" href="/"><img src="/assets/brand/logo/playn_logo.svg" alt="플레이앤 PlayN" width="96" height="26" style="height:1.15em;width:auto;display:block"></a><nav><a href="/for/club/">동아리·회사 내전</a><a href="/#crew" class="join">N CREW 가입</a></nav></div></header>
+<main>
+<h1 class="disp">티어만 넣으면<br><em>내전 팀을 짜 드려요</em></h1>
+<p class="lead">10명을 5:5로 나누고 라인까지 앉히는 방법 1,814,400가지를 전부 비교해요. 넣은 내용은 이 휴대폰에만 남아요.</p>
+<div class="sw" role="group" aria-label="방식"><button type="button" data-mode="rift" aria-pressed="true">소환사의 협곡</button><button type="button" data-mode="aram" aria-pressed="false">칼바람 (라인 없음)</button></div>
+<section class="box"><h2><label for="tx">단톡방 내용 붙여 넣기</label></h2><p class="h">한 줄에 한 명씩, 이름 · 티어 · 주 라인 · 부 라인 순서예요. ‘골드2’, ‘플래 4’, ‘에메1’처럼 적어도 읽어요.</p>
+<textarea id="tx" spellcheck="false" placeholder="민수 다이아3 미드 탑&#10;지훈 플래1 정글 미드&#10;현우 골드4 탑 정글"></textarea>
+<div class="bt"><button type="button" class="btn ghost" id="ex">영상 속 10명 넣기</button><button type="button" class="btn lamp" id="rd">읽어서 채우기</button></div></section>
+<section class="box"><h2>10명 확인하기</h2><p class="h" id="cnt"></p><div id="ps"></div>
+<details><summary>같은 팀·다른 팀으로 묶기 (선택)</summary><p>꼭 떨어뜨릴 두 명</p><div class="pair"><select id="ap0" aria-label="떨어뜨릴 첫 번째 사람"></select><select id="ap1" aria-label="떨어뜨릴 두 번째 사람"></select></div><p style="margin-top:10px">꼭 같은 팀에 둘 두 명</p><div class="pair"><select id="to0" aria-label="같은 팀 첫 번째 사람"></select><select id="to1" aria-label="같은 팀 두 번째 사람"></select></div></details>
+<button type="button" class="btn lamp" id="go">팀 짜기</button><p id="err" role="alert"></p></section>
+<section class="box" id="out" hidden aria-live="polite"><h2 id="ot" tabindex="-1">제일 공평한 팀이에요</h2><div class="num" id="nu"></div><div class="alt" id="al" role="group" aria-label="다른 조합"></div><div class="tm" id="tm"></div><p class="h" id="nt"></p>
+<div class="bt"><button type="button" class="btn lamp" id="cp">단톡방에 붙일 글 복사</button><button type="button" class="btn ghost" id="ln">이 명단 링크 복사</button></div></section>
+<section class="box"><h2>어떻게 비교하나요</h2><details open><summary>칸이 뭐예요?</summary><p>골드 3에서 골드 2가 한 칸이에요. 아이언 4부터 다이아 1까지 28칸이고 마스터, 그랜드마스터, 챌린저는 그 위에 3칸씩 띄웠어요. 언랭은 골드 4로 쳐요.</p></details>
+<details><summary>무엇부터 맞추나요?</summary><ul><li>주 라인이나 부 라인에 앉히기</li><li>두 팀 티어 합 맞추기</li><li>제일 크게 벌어진 라인 줄이기</li><li>라인마다 나는 차이 줄이기</li></ul></details>
+<details><summary>이건 알고 쓰세요</summary><p>티어는 솔로 랭크 기준이라 오래 쉰 사람이나 그날 컨디션은 몰라요. 실력이 티어와 다른 친구는 한두 칸 올리거나 내려서 넣으세요. 승률을 맞히는 도구는 아니에요.</p></details></section>
+<p class="legal">플레이앤이 만든 팬 도구이고 Riot Games가 보증하거나 후원하지 않아요. League of Legends는 Riot Games, Inc.의 상표예요.</p>
+</main>
+<footer><div class="wrap"><div class="row"><span>플레이앤 Play N 게임파티룸</span><span><a href="https://www.instagram.com/playn_no.1/">@playn_no.1</a></span><a href="/for/club/">동아리·회사 내전 대관</a><a href="/privacy/">개인정보처리방침</a></div></div></footer>
+<script src="team.js"></script>
+<script>
+const N=window.Naejeon,$=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const EX=`민수 다이아3 미드 탑\n지훈 플래1 정글 미드\n현우 골드4 탑 정글\n준호 실버2 원딜 서폿\n태영 골드1 서폿 원딜\n성민 에메2 미드 정글\n도윤 골드2 탑 원딜\n재현 플래4 정글 탑\n우진 실버1 서폿 미드\n시우 에메4 원딜 서폿`;
+const blank=()=>({name:"",tier:"",div:4,main:"상관없음",sub:"상관없음"});
+let P=Array.from({length:10},blank),mode="rift",R=null,pick=0;
+const T=["",...N.TIERS,"언랭"],LN=[...N.LANES,"상관없음"],nodiv=t=>["마스터","그랜드마스터","챌린저","언랭"].includes(t);
+const op=(a,v,f)=>a.map(x=>`<option value="${x}"${x==v?" selected":""}>${f?f(x):x}</option>`).join("");
+const nm=(p,i)=>p.name||`${i+1}번`;
+function draw(){$("ps").innerHTML=P.map((p,i)=>`<div class="p" data-i="${i}"><div class="n"><b>${i+1}</b><input data-k="name" value="${E(p.name)}" maxlength="16" placeholder="이름" aria-label="${i+1}번 이름"></div><label>티어<select data-k="tier">${op(T,p.tier,x=>x||"고르기")}</select></label><label>단계<select data-k="div"${nodiv(p.tier)?" disabled":""}>${op([1,2,3,4],p.div)}</select></label>${mode==="aram"?"":`<div class="ln"><label>주 라인<select data-k="main">${op(LN,p.main)}</select></label><label>부 라인<select data-k="sub">${op(LN,p.sub)}</select></label></div>`}</div>`).join("");pairs();save()}
+function pairs(){for(const id of["ap0","ap1","to0","to1"]){const v=$(id).value;$(id).innerHTML=`<option value="">선택 안 함</option>`+P.map((p,i)=>`<option value="${i}"${String(i)===v?" selected":""}>${E(nm(p,i))}</option>`).join("")}
+  const n=P.filter(p=>p.tier).length;$("cnt").textContent=n===10?"10명 다 들어왔어요. 틀린 곳만 고치고 팀 짜기를 누르세요.":`티어가 들어온 사람 ${n}명 / 10명`}
+function save(){try{localStorage.setItem("pn_naejeon",JSON.stringify({P,mode}))}catch(e){}}
+$("ps").addEventListener("change",e=>{const i=+e.target.closest(".p").dataset.i,k=e.target.dataset.k;P[i][k]=k==="div"?+e.target.value:e.target.value.trim();if(k==="tier"){const d=e.target.closest(".p").querySelector("[data-k=div]");d.disabled=nodiv(P[i].tier);e.target.closest(".p").classList.remove("bad")}pairs();save()});
+function setMode(m){mode=m;document.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===m));$("out").hidden=true;draw()}
+document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
+function fill(t){const r=N.parse(t);P=Array.from({length:10},(_,i)=>r[i]?{...blank(),...r[i]}:blank());["ap0","ap1","to0","to1"].forEach(i=>$(i).value="");$("out").hidden=true;draw();$("cnt").scrollIntoView({block:"center"})}
+$("rd").onclick=()=>{const t=$("tx").value.trim();if(!t){$("tx").focus();return}fill(t)};$("ex").onclick=()=>{$("tx").value=EX;fill(EX)};
+$("go").onclick=()=>{$("err").textContent="";const bad=P.map((p,i)=>p.tier?-1:i).filter(i=>i>=0);
+  if(bad.length){document.querySelectorAll(".p").forEach((el,i)=>el.classList.toggle("bad",bad.includes(i)));$("err").textContent=`티어가 빠진 사람이 있어요: ${bad.map(i=>nm(P[i],i)).join(", ")}`;return}
+  const g=(a,b)=>{const x=$(a).value,y=$(b).value;return x!==""&&y!==""?[+x,+y]:null},ap=g("ap0","ap1"),to=g("to0","to1");
+  if((ap&&ap[0]===ap[1])||(to&&to[0]===to[1])){$("err").textContent="묶기에는 서로 다른 두 명을 골라 주세요.";return}
+  $("go").textContent="비교하는 중…";$("go").disabled=true;
+  setTimeout(()=>{R=N.solve(P,{aram:mode==="aram",apart:ap,together:to});pick=0;$("go").textContent="팀 짜기";$("go").disabled=false;
+    if(!R.best.length){$("err").textContent="묶은 조건을 다 지키는 팀이 없어요. 묶기를 하나 풀어 주세요.";$("out").hidden=true;return}
+    show();$("out").hidden=false;$("ot").focus({preventScroll:true});$("out").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})},30)};
+const S=i=>N.score(P[i].tier,P[i].div);
+function show(){const x=R.best[pick],ar=mode==="aram";
+  $("ot").textContent=pick?`${pick+1}번째로 공평한 팀이에요`:"제일 공평한 팀이에요";
+  $("nu").innerHTML=`<div><b>${R.seen.toLocaleString()}</b><span>비교한 방법</span></div><div><b>${x.sum}칸</b><span>팀 합 차이</span></div>`+(ar?`<div><b>${R.best.length}</b><span>보여 줄 조합</span></div>`:`<div><b>${x.big}칸</b><span>제일 벌어진 라인</span></div>`);
+  $("al").innerHTML=R.best.map((_,i)=>`<button type="button" data-p="${i}" aria-pressed="${i===pick}">${i+1}번 조합</button>`).join("");
+  $("al").querySelectorAll("button").forEach(b=>b.onclick=()=>{pick=+b.dataset.p;show()});
+  const cell=(i,l,r)=>{const p=P[i],o=!ar&&p.main!=="상관없음"&&p.main!==N.LANES[l],no=o&&p.sub!=="상관없음"&&p.sub!==N.LANES[l];return`<div class="c${r?" r":""}"><b>${E(nm(p,i))}</b><small${o?' class="off"':""}>${N.label(p)}${no?" · 안 하는 라인":o?" · 부 라인":""}</small></div>`};
+  $("tm").innerHTML=`<div class="hd a">블루팀</div><div></div><div class="hd b">레드팀</div>`+[0,1,2,3,4].map(l=>{const d=Math.abs(S(x.A[l])-S(x.B[l]));return cell(x.A[l],l)+(ar?`<div class="m">:</div>`:`<div class="m${d>8?" x":d>4?" w":""}">${N.LANES[l]}<i>${d?d+"칸":"같음"}</i></div>`)+cell(x.B[l],l,1)}).join("");
+  $("nt").textContent=ar?"칼바람은 두 팀 티어 합만 맞춰요.":R.fit?`10명 다 할 줄 아는 라인에 앉는 방법은 ${R.fit.toLocaleString()}가지였어요.`:"겹치는 라인이 많아서 안 하는 라인에 앉은 사람이 있어요. 부 라인을 바꾸거나 ‘상관없음’으로 두면 더 나아져요."}
+async function copy(t,b,o){try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement("textarea");a.value=t;document.body.append(a);a.select();document.execCommand("copy");a.remove()}b.textContent="복사했어요";setTimeout(()=>b.textContent=o,1600)}
+const text=()=>{const x=R.best[pick],f=(t)=>t.map((i,l)=>`${mode==="aram"?"":N.LANES[l]+" "}${nm(P[i],i)} (${N.label(P[i])})`).join("\n");return`⚔️ 내전 팀\n\n🔵 블루팀\n${f(x.A)}\n\n🔴 레드팀\n${f(x.B)}\n\n티어 합 차이 ${x.sum}칸${mode==="aram"?"":`, 제일 벌어진 라인 ${x.big}칸`}\n팀 짜기: https://playn.kr/naejeon/`};
+$("cp").onclick=()=>copy(text(),$("cp"),"단톡방에 붙일 글 복사");
+const enc=()=>P.map(p=>[p.name,p.tier,p.div,p.main,p.sub].map(encodeURIComponent).join("~")).join("!");
+$("ln").onclick=()=>copy(`https://playn.kr/naejeon/#${mode==="aram"?"a":"r"}!${enc()}`,$("ln"),"이 명단 링크 복사");
+(function(){try{const h=location.hash.slice(1);if(h){const a=h.split("!"),q=a.slice(1).map(x=>x.split("~").map(decodeURIComponent)).slice(0,10);if(q.length===10){P=q.map(v=>({name:(v[0]||"").slice(0,16),tier:T.includes(v[1])?v[1]:"",div:[1,2,3,4].includes(+v[2])?+v[2]:4,main:LN.includes(v[3])?v[3]:"상관없음",sub:LN.includes(v[4])?v[4]:"상관없음"}));return setMode(a[0]==="a"?"aram":"rift")}}
+  const s=JSON.parse(localStorage.getItem("pn_naejeon")||"null");if(s&&Array.isArray(s.P)&&s.P.length===10){P=s.P.map(p=>({...blank(),...p}));return setMode(s.mode==="aram"?"aram":"rift")}}catch(e){}draw()})();
+</script></body></html>
