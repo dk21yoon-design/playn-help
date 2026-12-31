@@ -54,11 +54,11 @@ $branch = if ($pub.branch_name) { "$($pub.branch_name)" } else { '' }
           </StackPanel></ScrollViewer>
         </Border>
         <UniformGrid Grid.Column="2" Columns="2" Rows="3">
-          <Button x:Name="Disp" Style="{StaticResource Tile}"><StackPanel><TextBlock Text="화면 원래대로" FontSize="22"/><TextBlock Text="모니터 배치·해상도·주사율 되돌리기" FontSize="14" FontWeight="Normal" Foreground="#B3AFDF" TextWrapping="Wrap" Margin="0,6,0,0"/></StackPanel></Button>
-          <Button x:Name="Reset" Style="{StaticResource Tile}"><StackPanel><TextBlock Text="설정 초기화" FontSize="22"/><TextBlock Text="화면과 마우스·키보드 설정을 처음 상태로" FontSize="14" FontWeight="Normal" Foreground="#B3AFDF" TextWrapping="Wrap" Margin="0,6,0,0"/></StackPanel></Button>
+          <Button x:Name="Disp" Style="{StaticResource Tile}"><StackPanel><TextBlock Text="화면 원래대로" FontSize="22"/><TextBlock Text="배치·해상도·주사율 되돌리기" FontSize="14" FontWeight="Normal" Foreground="#B3AFDF" TextWrapping="Wrap" Margin="0,6,0,0"/></StackPanel></Button>
+          <Button x:Name="Reset" Style="{StaticResource Tile}"><StackPanel><TextBlock Text="설정 초기화" FontSize="22"/><TextBlock Text="화면·마우스·키보드를 처음으로" FontSize="14" FontWeight="Normal" Foreground="#B3AFDF" TextWrapping="Wrap" Margin="0,6,0,0"/></StackPanel></Button>
           <Button x:Name="Wifi" Style="{StaticResource Tile}"><StackPanel><TextBlock Text="와이파이" FontSize="22"/><TextBlock Text="휴대폰으로 찍는 QR 보기" FontSize="14" FontWeight="Normal" Foreground="#B3AFDF" TextWrapping="Wrap" Margin="0,6,0,0"/></StackPanel></Button>
           <Button x:Name="Info" Style="{StaticResource Tile}"><StackPanel><TextBlock Text="이용 안내" FontSize="22"/><TextBlock Text="빔프로젝터·노래방·콘솔 사용법" FontSize="14" FontWeight="Normal" Foreground="#B3AFDF" TextWrapping="Wrap" Margin="0,6,0,0"/></StackPanel></Button>
-          <Button x:Name="Ask" Style="{StaticResource Tile}"><StackPanel><TextBlock Text="문의하기" FontSize="22"/><TextBlock Text="카카오톡 채널로 연결, 24시간 답해 드려요" FontSize="14" FontWeight="Normal" Foreground="#B3AFDF" TextWrapping="Wrap" Margin="0,6,0,0"/></StackPanel></Button>
+          <Button x:Name="Ask" Style="{StaticResource Tile}"><StackPanel><TextBlock Text="문의하기" FontSize="22"/><TextBlock Text="카카오톡 채널 · 24시간 답해요" FontSize="14" FontWeight="Normal" Foreground="#B3AFDF" TextWrapping="Wrap" Margin="0,6,0,0"/></StackPanel></Button>
           <Button x:Name="Boot" Style="{StaticResource Tile}"><StackPanel><TextBlock Text="컴퓨터 다시 시작" FontSize="22"/><TextBlock Text="다 안 될 때. 한 번 더 물어봐요" FontSize="14" FontWeight="Normal" Foreground="#B3AFDF" TextWrapping="Wrap" Margin="0,6,0,0"/></StackPanel></Button>
         </UniformGrid>
       </Grid>
@@ -79,14 +79,14 @@ function Say([string]$t) { $ui.Msg.Text = $t }
 function Show-Devices {
   foreach ($pair in @(@{ flow = 0; box = $ui.Outs }, @{ flow = 1; box = $ui.Ins })) {
     $pair.box.Children.Clear()
-    $list = @(); try { $list = Get-PNSoundDevices $pair.flow } catch { }
+    $list = @(); try { $list = @(Get-PNSoundDevices $pair.flow) } catch { }
     if (-not $list.Count) { $t = New-Object Windows.Controls.TextBlock; $t.Text = '연결된 장치가 없어요'; $t.Foreground = '#B3AFDF'; $t.FontSize = 15; $t.Margin = '8,2,0,2'; [void]$pair.box.Children.Add($t); continue }
     foreach ($d in $list) {
       $b = New-Object Windows.Controls.Button; $b.Style = $tile; $b.FontSize = 16; $b.Margin = '6,4,6,4'
-      $b.Content = $(if ($d.current) { "$($d.name)  · 사용 중" } else { $d.name })
+      $b.Content = $(if ($d.current) { "$($d.label)  ✓ 사용 중" } else { $d.label })
       if ($d.current) { $b.Tag = 'on' }
       $b.DataContext = $d
-      $b.Add_Click({ param($s, $e) $dev = $s.DataContext; try { Set-PNSoundDevice $dev.id; Say "$($dev.name) 으로 바꿨어요"; Write-PNLog "도우미: 소리 장치 → $($dev.name)" 'user' } catch { Say "못 바꿨어요: $($_.Exception.Message)" }; Show-Devices })
+      $b.Add_Click({ param($s, $e) $dev = $s.DataContext; try { Set-PNSoundDevice $dev.id; Say "바꿨어요: $($dev.label)"; Write-PNLog "도우미: 소리 장치 → $($dev.name)" 'user' } catch { Say "못 바꿨어요: $($_.Exception.Message)" }; Show-Devices })
       [void]$pair.box.Children.Add($b)
     }
   }

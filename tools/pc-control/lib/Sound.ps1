@@ -45,7 +45,19 @@ namespace PlayN {
 '@
 }
 
+# 손님이 알아보기 쉬운 이름으로 바꾼다. kind: 1 헤드셋, 2 스피커, 3 모니터 소리, 4 그 밖
+function Get-PNSoundLabel([string]$Name, [int]$Flow) {
+  $inner = $Name; if ($Name -match '\((.+)\)\s*$') { $inner = $Matches[1] }
+  $front = ($Name -replace '\s*\(.*$', '').Trim()
+  if ($Name -match 'NVIDIA High Definition|AMD High Definition|Intel.*Display Audio|HDMI|DisplayPort') { return @{ kind = 3; label = "모니터 소리 · $front" } }
+  if ($Name -match 'Headset|헤드셋|Headphone|헤드폰|이어폰|Barracuda|Arctis|HyperX|Cloud|Kraken|BlackShark|Hands-Free|Buds|AirPods|G\d{3}\b|PRO X|Virtuoso|VOID') { return @{ kind = 1; label = "$(if ($Flow -eq 1) { '헤드셋 마이크' } else { '헤드셋' }) · $inner" } }
+  if ($Flow -eq 1) { return @{ kind = 2; label = "마이크 · $inner" } }
+  if ($Name -match 'Realtek|스피커|Speaker') { return @{ kind = 2; label = "스피커 · $inner" } }
+  return @{ kind = 4; label = $Name }
+}
+
 function Get-PNSoundDevices([int]$Flow = 0) {
-  @([PlayN.Snd]::List($Flow) | ForEach-Object { $p = $_ -split '\|', 3; [pscustomobject]@{ id = $p[0]; name = $p[1]; current = ($p[2] -eq '1') } })
+  $all = @([PlayN.Snd]::List($Flow) | ForEach-Object { $p = $_ -split '\|', 3; $l = Get-PNSoundLabel $p[1] $Flow; [pscustomobject]@{ id = $p[0]; name = $p[1]; label = $l.label; kind = $l.kind; current = ($p[2] -eq '1') } })
+  return , @($all | Sort-Object kind, label)
 }
 function Set-PNSoundDevice([string]$Id) { [PlayN.Snd]::SetDefault($Id) }
