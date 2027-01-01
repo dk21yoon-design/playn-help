@@ -1,0 +1,20 @@
+(()=>{const $=i=>document.getElementById(i),M=Moim,calm=matchMedia("(prefers-reduced-motion:reduce)").matches,cl=(v,a,b)=>Math.min(1,Math.max(0,(v-a)/(b-a))),ez=t=>t*t*(3-2*t),prog=e=>{const r=e.getBoundingClientRect(),h=r.height-innerHeight;return h>1?cl(-r.top/h,0,1):1};
+/* 1. 창문 */
+const win=$("win"),F=Fog($("fog"),{img:"/moim/img/room.webp",write:"언제 한번/보자",lines:["토요일 7시","사당역"],progress:()=>{const p=prog(win);win.classList.toggle("on",p>.78||calm);$("hint").classList.toggle("off",p>.04);return p}});$("fog").addEventListener("pointerdown",()=>$("hint").classList.add("off"));
+/* 2. 한 상: 흩어진 소품이 상 위 제자리에 앉는다. [흩어진 x,y,기울기, 상 위 x,y,기울기, 크기] x·y는 흩어질 땐 화면, 앉을 땐 상 지름 기준 */
+const tb=$("tb"),fs=[...tb.querySelectorAll("figure")],tt=tb.querySelector(".tt"),t0=tb.querySelector(".t0"),t1=tb.querySelector(".t1");
+const P=[[-.35,-.22,-16,-.03,.36,4,.17],[.02,-.27,70,.375,.06,14,.055],[.35,-.18,14,-.33,.05,-12,.27],[-.37,.25,0,.02,-.35,0,.16],[.34,.27,18,.25,-.27,24,.24],[.0,.33,-14,.28,.3,-18,.12]],Q=[[-.25,-.3,-16],[.17,-.31,64],[.27,-.16,14],[-.28,-.14,0],[.25,.24,16],[-.24,.3,-14]];
+function seat(){const s=tb.firstElementChild,W=s.clientWidth,H=s.clientHeight,r=tb.getBoundingClientRect();if(r.bottom<-50||r.top>innerHeight+50)return;const p=calm?1:prog(tb),m=W<820,R=tt.offsetWidth,z=ez(cl(p,.66,.84)),up=ez(cl(p,.06,.36)),k=1+(m?-.16:-.06)*z,ox=m?0:z*W*.21,oy=m?-z*H*.16:0;
+tt.style.transform=`translate(${ox}px,${oy+(1-up)*H*1.05}px) rotate(${(1-up)*-70}deg) scale(${k})`;t0.style.opacity=1-cl(p,.12,.3);t0.style.transform=`scale(${1-.16*cl(p,0,.3)})`;
+fs.forEach((f,i)=>{const q=P[i],o=m?Q[i]:q,e=ez(cl(p,.2+i*.045,.44+i*.045)),hop=Math.sin(Math.PI*e),x=o[0]*W*(1-e)+(q[3]*R*k+ox)*e,y=o[1]*H*(1-e)+(q[4]*R*k+oy)*e-hop*H*.07,w=q[6]*R,fl=calm?0:Math.sin(performance.now()/1300+i*1.9)*9*(1-e);f.style.width=w+"px";f.style.transform=`translate(-50%,-50%) translate(${x}px,${y+fl}px) rotate(${o[2]*(1-e)+q[5]*e+hop*(i%2?40:-40)}deg) scale(${(m?1.15:1.25)*(1-e)+k*e+hop*.16})`;const c=f.lastElementChild;c.style.opacity=1-cl(e,.02,.3);c.style.rotate=-(o[2]*(1-e)+q[5]*e)+"deg"});
+t1.style.opacity=z;t1.style.transform=`translateY(${(1-z)*40}px)`}
+let on=0;new IntersectionObserver(s=>{on=s[0].isIntersecting}).observe(tb);(function l(){if(on)seat();requestAnimationFrame(l)})();seat();
+/* 3. 노선도 */
+const C=["#E4572E","#1557FF","#8A3FFC","#007A45"],D0=["노원","부평","수원","마곡"];$("ins").innerHTML=D0.map((n,i)=>`<label><i style="background:${C[i]}"></i><input value="${n}" maxlength="24" aria-label="친구 ${i+1} 출발역" autocomplete="off"><b></b></label>`).join("");const ip=[...$("ins").querySelectorAll("input")];
+let shown=0;new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();shown=1;map()}},{threshold:.45}).observe($("mcv"));
+function map(){const I=ip.map(x=>Metro.find(x.value)),b=I.findIndex(j=>j<0);if(b>=0){const l=Metro.like(ip[b].value);$("me").textContent=`'${ip[b].value}' 역을 못 찾았어요.${l.length?" 혹시 "+l.join(", ")+"?":""}`;return}$("me").textContent="";const B=Metro.solve(I)[0];$("mx").textContent=Math.max(...B.t)+"분";document.querySelector(".mt h2").firstChild.textContent=Metro.S[I[B.t.indexOf(Math.max(...B.t))]][0]+" 사는 친구도";ip.forEach((x,i)=>x.nextElementSibling.textContent=B.t[i]+"분");(shown?Metro.play:Metro.draw)($("mcv"),I,I.map(j=>Metro.S[j][0]),B.j,C);$("mcv").setAttribute("aria-label",`만날 역은 ${Metro.name(B.j)}`)}
+ip.forEach(x=>x.onchange=map);(document.fonts?document.fonts.load('800 40px "Pretendard Variable"',"역"):Promise.resolve()).then(map,map);
+/* 4. 방 */
+const L=M.rooms();if(L.length){$("mine").hidden=false;$("ml").innerHTML=L.map(r=>`<a href="/moim/room/?r=${M.esc(r.code)}" data-track="moim:reopen">${M.esc(r.name)}<span>다음 약속 잡기</span></a>`).join("")}
+$("f").onsubmit=async e=>{e.preventDefault();const b=$("mk");b.disabled=true;b.textContent="만드는 중";$("er").textContent="";const n=$("nm").value.trim(),r=await M.post({action:"create",name:n,test:/[?&]test=1/.test(location.search)});if(!r.ok){b.disabled=false;b.textContent="방 만들기";$("er").textContent=r.error;return}M.keep(r.code,n,{owner:r.owner});location.href="/moim/room/?r="+r.code};
+})();
