@@ -1,4 +1,4 @@
-/* 아무거나 공통: 서버 호출, 내 휴대폰에 남기는 방 목록, 복사 */
+/* 플레이앤 픽 공통: 서버 호출, 내 휴대폰에 남기는 방 목록, 복사 */
 window.Moim=(()=>{const API="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/moim";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const post=b=>fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)}).then(r=>r.json()).catch(()=>({ok:false,net:true,error:"연결이 끊겼어요. 다시 눌러 주세요"}));

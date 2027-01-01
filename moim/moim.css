@@ -1,4 +1,4 @@
-/* 아무거나 (playn.kr/moim) — base.css + tool.css 위에 얹는다 */
+/* 플레이앤 픽 (playn.kr/moim) — base.css + tool.css 위에 얹는다 */
 main{padding-bottom:24px}
 .in{display:block;margin-top:14px;font-size:14px;color:var(--mute);font-weight:600}.in input,.in select{margin-top:6px}
 .btn:disabled{opacity:.5;cursor:default;transform:none}.w100{width:100%;min-height:54px;margin-top:16px;font-size:17px}
@@ -67,8 +67,10 @@ main>#app>.legal{padding-top:18px}footer{border-top:0;margin-top:40px;color:#6B4
 .fw{font-size:18px;font-weight:700;line-height:1.5;margin-top:10px;overflow-wrap:anywhere}.fw a{text-underline-offset:3px}.vo .no{color:#B3261E;font-weight:700;padding:6px 0 0}
 @media(max-width:640px){.rh.gu{flex-direction:row;align-items:center;padding-bottom:22px}.rh.gu .ta{width:132px;align-self:auto}.rh.gu h1{font-size:clamp(30px,8.6vw,44px)}.rh.gu .se span{font-size:11px;padding:1px 5px}}
 
-/* 2027-01-01 브랜드 "아무거나" */
+/* 2027-01-01 브랜드 "플레이앤 픽" */
 :root{--d:"Jua","Pretendard Variable",Pretendard,sans-serif}
 .logo,.disp,.big,.rh h1,.box h2,.sm{font-family:var(--d)!important;font-weight:400!important;letter-spacing:-.02em!important;-webkit-text-stroke:.022em currentColor}.logo{font-size:28px;color:#B0130D}
 .btn,.wb,.lv,.seg button,.seg.s button,.top nav a.join{border-radius:99px!important}.btn.lamp{background:#B0130D}.btn.lamp:hover{background:#3B0A0A}.who button,.vt button,.rk button,.vo li>button,.days button{border-radius:16px!important}.two div,.mv li,.tm .c{border-radius:14px}.nr .ad,.ls .ad{border-radius:99px}
 .pull{position:relative;overflow:hidden;background:#FFDB54;touch-action:pan-y;height:min(72svh,720px)}.pull-s{position:absolute;left:0;container-type:inline-size;will-change:transform}.pull-s video,.pull-s img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.pull-s p{position:absolute;left:35.1%;top:63%;transform:translate(-50%,-50%) rotate(.7deg);width:20.5%;text-align:center;font-family:var(--d);line-height:1.16;letter-spacing:-.02em;color:#3B0A0A;mix-blend-mode:multiply;white-space:nowrap;opacity:0;margin:0}.say .pull-s p{opacity:.93;transition:opacity .45s}.pu{position:absolute;left:50%;bottom:18px;translate:-50% 0;min-width:160px;min-height:56px;font-size:18px}.say .pu{background:#fff;color:#3B0A0A;min-height:44px;font-size:15px;min-width:0;left:auto;right:16px;translate:none}
+
+.calw{margin:18px 0 26px}#cal{--cm:620px}
