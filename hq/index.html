@@ -1228,7 +1228,7 @@ const kToday=()=>new Date(Date.now()+9*36e5).toISOString().slice(0,10);
 const ymd=(y,m,d)=>new Date(Date.UTC(y,m,d)).toISOString().slice(0,10);
 async function loadOps(force){if(OPSBUSY||(!force&&OPS.at&&Date.now()-OPS.at<90e3))return;OPSBUSY=true;
   const pj=(fn,b)=>fetch(FN+fn,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)}).then(r=>r.json()).catch(()=>({ok:false,error:"연결이 끊겼어요"}));
-  const [b,c]=await Promise.all([pj("playn-admin",{action:"board",back:62,fwd:60,key:KEY}),pj("playn-clean",{action:"board",days:31,k:KEY})]);
+  const [b,c]=await Promise.all([pj("playn-admin",{action:"board",back:62,fwd:60,key:KEY}),pj("playn-clean",{action:"board",days:31,back:31,k:KEY})]);
   OPSBUSY=false;OPS={board:b.ok?b.items:OPS.board,clean:c.ok?c:OPS.clean,at:Date.now(),err:!b.ok?(b.error||"예약을 못 불러왔어요"):!c.ok?(c.error||"청소 일정을 못 불러왔어요"):""};
   if(OPS_LIVE.includes(VIEW))render(true)}
 
@@ -1288,7 +1288,7 @@ function calSection(){const s=el("section");s.id="cal";
   side.appendChild(el("p","ops-note","색 막대 = 지점 · 오른쪽 글자 = 정산 상태 (체크인 전 → 이용 중 → 환급 대기 → 정산 끝)"));
   wrap.appendChild(side);s.appendChild(wrap);return s}
 function cleanSection(){const s=el("section");s.id="clean";
-  s.innerHTML=`<div class="sh"><span class="eye">CLEANING</span><h2>청소 캘린더</h2><span class="meta">${OPS.at?ago(OPS.at)+" 갱신":""} · 오늘부터 31일 · 매니저 화면과 같은 일정</span></div>`;
+  s.innerHTML=`<div class="sh"><span class="eye">CLEANING</span><h2>청소 캘린더</h2><span class="meta">${OPS.at?ago(OPS.at)+" 갱신":""} · 지난 31일 ~ 앞으로 31일 · 오늘부터는 매니저 화면과 같은 일정</span></div>`;
   s.appendChild(calHead("clean"));if(!OPS.clean)return opsWait(s,"청소 일정");
   const C=OPS.clean,its=[...(C.items||[]),...(C.manual||[]).map(x=>({...x,manual:true}))].filter(i=>!CAL.br||i.branch===CAL.br);const t=kToday();
   const wk=its.filter(i=>i.date>=t&&i.date<=ymd(+t.slice(0,4),+t.slice(5,7)-1,+t.slice(8)+6));
@@ -1300,7 +1300,7 @@ function cleanSection(){const s=el("section");s.id="clean";
   const wrap=el("div","ops-wrap");
   wrap.appendChild(calGrid(d=>its.filter(i=>i.date===d).sort((a,b)=>String(a.out||"").localeCompare(String(b.out||""))).map(i=>{const [c2,tg]=tagOf(i);return{c:BRC[i.branch]||"#888",cls:c2+(i.report?" done":""),txt:`${BRS2[i.branch]||""} ${i.manual?"메모":hmOf(i.out)+" 퇴실"}`,tag:tg}})));
   const side=el("div","ops-side");const list=its.filter(i=>i.date===CAL.sel).sort((a,b)=>String(a.out||"").localeCompare(String(b.out||"")));
-  side.innerHTML=`<h3>${dayLabel(CAL.sel)}</h3>`+(list.length?"":`<p class="empty">${CAL.sel<t?"지난 날짜예요":CAL.sel>ymd(+t.slice(0,4),+t.slice(5,7)-1,+t.slice(8)+31)?"31일 뒤 일정은 아직 계산하지 않아요":"이날 청소가 없어요"}</p>`);
+  side.innerHTML=`<h3>${dayLabel(CAL.sel)}</h3>`+(list.length?"":`<p class="empty">${CAL.sel<ymd(+t.slice(0,4),+t.slice(5,7)-1,+t.slice(8)-31)?"31일보다 오래된 청소는 청소비 정산에서 볼 수 있어요":CAL.sel>ymd(+t.slice(0,4),+t.slice(5,7)-1,+t.slice(8)+31)?"31일 뒤 일정은 아직 계산하지 않아요":"이날 청소가 없어요"}</p>`);
   list.forEach(i=>{const [c2,tg]=tagOf(i);const d=el("div","rv2");d.style.setProperty("--c",BRC[i.branch]||"#888");const rp=i.report;
     const photos=rp?.photos?Object.values(rp.photos).flat().slice(0,6):[];
     d.innerHTML=`<div class="t"><b>${H(BRS2[i.branch]||i.branch)} · ${H(i.manual?"직접 넣은 일정":i.out_txt||"")}</b>${tg?`<span class="tag ${c2}">${H(tg==="완료"?"청소 완료":tg)}</span>`:""}</div>
