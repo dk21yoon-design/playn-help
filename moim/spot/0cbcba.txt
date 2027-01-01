@@ -1,0 +1,1392 @@
+고대면|고덕면|대덕동|대호지면|면천면|송산면|송악읍|수석동|수청동|순성면|시곡동|신평면|용연동|우두동|운산면|원당동|음암면|읍내동|정미면|채운동|합덕읍|행정동
+중부숯불갈비	0	db6	7vi	0
+송가네곱창	2	dfg	7w7	0
+고대점페리카나.영구스피자	4	d9q	7im	0
+멕시카나고대점	4	dbp	7xf	0
+고대아구찜	6	d9q	7im	0
+밀물회	6	db9	88v	0
+양평해장국고대점	8	daf	7ul	0
+고대서리태콩국수	9	dbb	7w1	0
+쉼터국수	9	dat	7y8	0
+고대기사식당	10	dee	7v1	0
+고대해	10	dad	7n3	0
+당진시니어클럽	10	c6l	6re	0
+들마루	10	ct0	86f	0
+미니식당	10	dad	7n3	0
+민속촌	10	dam	7tr	0
+수복회관	10	dbu	7t4	0
+숯가마식당	10	dm8	7n1	0
+승이네포차	10	dc9	7cb	0
+원샷	10	dkw	79v	0
+장가네	10	dax	7w7	0
+진관삼거리식당	10	cmc	84r	0
+천지식당	10	dfg	7w7	0
+홍보석	11	dc9	7cb	0
+미리네식당	13	daf	7ul	0
+소풍김밥	13	dbb	7w1	0
+넝쿨가든	10	274	h8i	1
+도랑골손맛	10	j9	gt6	1
+예덕식당	10	20s	h14	1
+금손한식뷔페	17	153	h3h	1
+웰빙한식뷔페	17	38f	fik	1
+견우	0	aen	ahg	2
+고씨네꺼먹돼지	0	ad9	a98	2
+고조선서서갈비	0	acf	a5w	2
+돈나무삼겹살	0	acs	a5t	2
+메밀촌오리 전문점	0	ade	abt	2
+면천갈비	0	ac0	aah	2
+미래성황제해신탕	0	aar	a9f	2
+산수갑산숯불갈비	0	adu	agm	2
+숯불구이정가 전문점	0	a5j	bk9	2
+아리수1686	0	acw	apo	2
+예감쪽갈비	0	adw	akp	2
+오성황제갈비살	0	ac0	ai8	2
+우래	0	a6m	bb5	2
+은계.엘리스	0	9vr	a1q	2
+인생숯불구이 당진점	0	ae9	akm	2
+장수한우곱창	0	ad7	acx	2
+태현네	0	acy	aab	2
+통나무집	0	9it	a2j	2
+한양화로	0	aee	a93	2
+한판	0	ad3	aj8	2
+롯대정육식당	1	a8t	aes	2
+숯불소식당	1	acy	ad2	2
+장금이네정육식당 당진점	1	993	asx	2
+해나루정육식당	1	a7w	aes	2
+대구아지야막창	2	aea	ac2	2
+대창잔치방	2	adg	aag	2
+삽교할머니곱창	2	ad7	acx	2
+소들곱창	2	ac0	ai8	2
+소리곱창	2	ade	abt	2
+우리집곱창	2	a6u	a9h	2
+질마재양대창	2	aby	ahc	2
+태영생막창	2	aei	aa5	2
+나능이능이버섯백숙	3	9so	abc	2
+정든닭발	3	aes	ajc	2
+춘천닭갈비	3	adv	afv	2
+국민통닭	4	ae1	aac	2
+본스치킨	4	abt	a9h	2
+자담치킨당진 대덕점	4	ad3	aj8	2
+처갓집양념치킨수청지구점	4	a12	b2a	2
+호강족발	5	adb	aeg	2
+꽃게랑아구랑	6	a7s	ban	2
+동아리동태찜탕	6	acs	a9b	2
+명가낙지마당	6	aei	ad0	2
+시아호횟집	6	acj	aad	2
+짠하고회뜰날	6	abe	ag1	2
+태준이네횟집	6	a8c	a80	2
+어울림	7	adu	ah4	2
+남가네설악추어탕.한모둠순대국	8	adt	a6q	2
+송화삼계탕	8	a6o	b4w	2
+양마니명동찌개마을 당진점	8	ade	abt	2
+엉터리해장국 대덕점	8	ac8	akp	2
+일품추어탕	8	acg	ajb	2
+냉면장탕부장	9	a6u	abr	2
+담쟝동치미냉면	9	acs	aif	2
+마시타라멘 당진점	9	a88	bao	2
+박명숙면사랑	9	a8x	a7g	2
+본가건하은칼국수	9	ac0	ai8	2
+항아리칼국수	9	a9d	adh	2
+1974술통	10	aea	ac2	2
+검정고무신	10	acl	aaz	2
+고향쌈밥	10	a8q	bbs	2
+대덕별장	10	a5j	bk9	2
+대포집	10	abc	a8b	2
+동가	10	9vr	a1q	2
+먹쌈참숯구이	10	ae1	aac	2
+무수동식당	10	aew	abf	2
+박정은흑염소	10	adt	a6q	2
+백제가든	10	a6t	acp	2
+복남이네꽁당보리밥	10	a5g	ba3	2
+봄담아 당진점	10	a7i	b84	2
+부산갈매기	10	ac6	abr	2
+산아구	10	ac4	an8	2
+삼대째손두부	10	ac4	an8	2
+시장꼬꼬	10	ad4	a5m	2
+양반네빈대떡	10	aba	ae8	2
+엄가네본가시골집	10	aba	ae8	2
+엉터리무한대패 당진점	10	ab6	aao	2
+엘케이프렌즈 당진지점	10	a5g	ba3	2
+예쁜데밥집	10	a8h	b8b	2
+오봉집 당진점	10	a79	bbs	2
+오찡어 당진점	10	ab5	a9l	2
+왕건24시식당	10	ag5	af1	2
+인생푸줏간	10	acx	amz	2
+재주네맛집야식	10	adb	aeg	2
+점심엔순동우	10	a6q	aew	2
+조르조	10	9ya	b8s	2
+중석씨의바다	10	ad6	a7d	2
+중흥식당	10	a12	b2a	2
+진미영광이네밥상	10	aer	aij	2
+촌가네흑염소 전문점	10	adb	aeg	2
+칩	10	aei	aa5	2
+한울음식점	10	ach	a8t	2
+한잔붓다	10	ade	abt	2
+한잔할래유	10	acl	aaz	2
+해물과갈비찜	10	aei	aa5	2
+해물천하	10	acy	aab	2
+화차소	10	a6u	ab9	2
+배가짬뽕	11	a8i	a9x	2
+시장짬뽕	11	ad4	a5m	2
+열짬뽕	11	aat	a8c	2
+이비가짬뽕	11	a7j	bet	2
+짬뽕지존	11	a7p	b5v	2
+쁘미분식	13	a9w	bff	2
+카페디디	13	9rc	a00	2
+하나케이크	13	ad1	alm	2
+솜이드림	14	afg	ajb	2
+예그리나	14	af5	aki	2
+피자는치즈빨 당진점	14	a12	b2a	2
+피자스톰	14	a59	b0o	2
+도어즈	15	a81	a84	2
+미분당 당진점	16	a7i	b84	2
+황금한식부페 당진점	17	a7e	aa4	2
+산골옻닭	3	dn4	qs	3
+대호지면풍물회	6	b74	ja	3
+꽃피는산골	10	buy	31s	3
+날마다좋은날	10	b98	gp	3
+만나식당	10	bep	6f	3
+부영식당	10	bep	8n	3
+오시오식당	10	bf8	72	3
+충주식당	10	bfs	el	3
+화선집	10	bep	8n	3
+갈비명가	0	4uu	cm3	4
+신토불이	0	63g	atc	4
+암소고개가든	0	28a	c4t	4
+치팅데이	4	51g	cr5	4
+딸부자집매운탕	6	4lb	dzw	4
+뚝배기양평해장국	8	4v7	d32	4
+면천추어탕면천점	8	4z6	cxu	4
+김가면옥	9	4yo	czu	4
+면천서문콩국수	9	50h	ctg	4
+면천콩국수	9	50n	cuf	4
+에이스식당	9	50n	cuf	4
+원산칼국수	9	40d	drp	4
+청정가리비칼국수	9	50i	cql	4
+김작가네	10	4zx	cw1	4
+남문가든	10	4v7	d32	4
+뜨락	10	4w7	cti	4
+면천가든	10	486	dck	4
+면천왕족발보쌈	10	4qt	cu6	4
+면천읍성	10	51g	cr5	4
+면천집	10	4x9	d53	4
+보글쭈꾸미&칼국수	10	55d	dm4	4
+신우식당	10	41m	fqy	4
+아미산가든	10	7ll	bpx	4
+아미카페	10	7f1	c2a	4
+은지네식당	10	4x9	d53	4
+읍성촌	10	508	cyk	4
+의정부부대찌개	10	50i	cql	4
+저잣거리	10	50r	cwb	4
+정원식당	10	3wq	eyy	4
+짠지	10	4zu	cv9	4
+푸른숲	10	7ew	c0t	4
+함밥식당	10	4w0	cnu	4
+희정가든	10	4um	cru	4
+만리장성	11	4u6	cqi	4
+써니분식	13	517	cq7	4
+덕부엌	15	516	cod	4
+면천창고	15	4zv	d15	4
+웅스테이크	15	4y8	czh	4
+송백	0	ddh	cvb	5
+우담소고기국밥	0	d48	ccf	5
+대삽교곱창	2	d48	ccf	5
+계혁명옛날통닭	4	d48	ccf	5
+맥시칸치킨	4	dkq	cq6	5
+페리카나치킨	4	dz0	dv9	5
+대구뽈찜	6	d48	ccf	5
+당진반포면옥	9	dgt	cr0	5
+대포네멸치국수	9	du8	dka	5
+대포네멸치칼국수	9	du8	dka	5
+락휴	10	dpf	d4d	5
+상록식당	10	dy0	dwb	5
+손맛찜식당	10	d9q	c9i	5
+송산정	10	e8b	e3z	5
+아지매	10	e18	duz	5
+장수촌	10	czs	b36	5
+경성화로	0	b8z	ezn	6
+고조선	0	e7z	j0q	6
+구공탄연탄구이	0	bt6	eog	6
+굴따리	0	ba0	f2u	6
+기지시연탄구이	0	bi4	fn0	6
+막창&뒷고기	0	brv	eur	6
+송악돈나무삼겹살	0	byx	evj	6
+신마포네	0	bpf	eyw	6
+약산푸드	0	buf	fil	6
+왕손생고기	0	bs7	elb	6
+인생고기집	0	bcc	fon	6
+청마루숯불갈비	0	bmw	er4	6
+호돌이네	0	bjh	eln	6
+9292정육식당	1	bqy	ffx	6
+청춘육회연어	1	brs	eu1	6
+삽교곱창	2	e3e	iu9	6
+닭발이야기	3	boi	eok	6
+벼슬옻닭	3	cve	fva	6
+춘천역닭갈비막국수	3	bt0	etk	6
+60계치킨기지시점	4	bk0	f7y	6
+교촌치킨당진기지시점	4	bjj	f9k	6
+국제닭강정	4	bq0	f1q	6
+굽네치킨	4	brp	f15	6
+기지시점	4	bio	exz	6
+기지시통통치킨	4	bwe	euk	6
+네네치킨송악점	4	bsb	f5o	6
+노상치킨당진기지시점	4	bsm	fjj	6
+당진기지시점가마치통닭	4	bjd	ev6	6
+바삭돌이앤업텐브로	4	b8u	f11	6
+비에이치씨치킨(당진송악점)	4	biz	f9i	6
+썬더치킨기지시점	4	bi0	em0	6
+처갓집양념치킨기지시점	4	bqf	ez1	6
+추억의옛날통닭	4	bq2	exc	6
+치킨포차	4	b49	g3e	6
+페리카나치킨기지시점	4	bnr	epd	6
+푸라닭당진송악점	4	bky	ev3	6
+삼남매능이보쌈	5	bj6	ew8	6
+족발야시장당진기지시점	5	bhz	emj	6
+족발자리	5	bq6	exx	6
+경일장어	6	btl	em5	6
+남다른코다리찜	6	du5	iwb	6
+당진대구뽈찜	6	b8u	f11	6
+물텀벙아구찜기지시점	6	brv	eur	6
+봉학산골추어매운탕	6	9v6	hks	6
+송악민물매운탕	6	b79	f3d	6
+미루	7	bt0	etk	6
+수신양호	7	b7i	fxo	6
+최고당돈가스당진기지시점	7	bjd	ev6	6
+하루엔소쿠기지시점	7	bj6	ew8	6
+노걸대감자탕기지시점	8	bvs	evs	6
+당진국밥	8	b5y	fwr	6
+땅스부대찌개	8	bky	ev3	6
+뚝배기양평해장국	8	bi4	fn0	6
+뚱이네추어탕	8	e8t	ixe	6
+부뚜막김치찜	8	bio	exz	6
+삼형제감자탕	8	bts	fca	6
+양평순대국	8	e97	ivy	6
+열정국밥	8	br3	exj	6
+일품양평해장국당진기지시점	8	boi	eok	6
+진이감자탕	8	bpt	eo7	6
+토부리병천순대	8	btv	evb	6
+국수나무	9	brs	eu1	6
+냉면쟁이고기꾼	9	bb7	epb	6
+면천콩국수	9	b7l	fzi	6
+반촌칼국수	9	bi4	fn0	6
+예당비빔국수송악점	9	byx	evj	6
+정대냉면	9	bk3	fkc	6
+24시마트	10	bmo	eju	6
+86집	10	bjz	egy	6
+가보자맛집	10	bne	el6	6
+감나무집	10	bx0	ezg	6
+강화밴댕이	10	bom	etq	6
+구여사밥상	10	dqr	gvh	6
+그날의밥상	10	brv	eur	6
+금오갈매기	10	b5l	f26	6
+기찬갈비김치찌개	10	b8z	ezn	6
+나미포차	10	bqb	ezp	6
+날마다밥줘	10	dyb	hon	6
+다래밥상	10	bq3	enb	6
+단지골이야기	10	clu	frm	6
+당진푸르지오푸드	10	bk0	f7y	6
+두레박	10	b8e	fuy	6
+만선	10	bpz	eue	6
+맛나식당	10	brp	f15	6
+못잊어뼈찜	10	e6a	ivc	6
+미가네시골밥상	10	bb7	epb	6
+미가정	10	buj	elk	6
+미미팡	10	bk3	epa	6
+민들레	10	b1q	gcw	6
+민정이네	10	e6j	iv1	6
+반전이이루어진다	10	b7i	fxo	6
+반촌목장	10	bk8	f90	6
+본죽기지시리점	10	bqa	ey9	6
+봉순네	10	9bg	f5s	6
+삼거리식당	10	bmo	eju	6
+상미식당	10	e9w	iq1	6
+샐러리아당진기지시점	10	bi5	f40	6
+서해랜드푸드	10	8uy	hcq	6
+선희네아구랑동태	10	e9t	ir8	6
+소담밥상	10	bq2	exc	6
+소담정	10	c7u	enm	6
+슬기네집밥	10	cdf	f34	6
+신선부대찌개	10	bs6	equ	6
+실버프리	10	9je	gor	6
+아빠쉐프의밥&국	10	bs6	equ	6
+염소뜨락	10	bd5	ftg	6
+염소뜰에 당진지점	10	buf	fil	6
+옌날두루치기	10	bk0	f7y	6
+유니포차	10	brp	f15	6
+작은식당	10	bul	fhz	6
+장기찬막국수명태찜	10	c3a	evc	6
+장승고을	10	b60	g7t	6
+정원식당앤위너카페	10	c8a	f32	6
+종갓집보신정	10	bry	emz	6
+줄다리기식당	10	bnv	efp	6
+진미식당	10	cxa	gcy	6
+진오리	10	c2o	eui	6
+쭈니포차	10	brv	eur	6
+찌개인생	10	bif	f9a	6
+포차학	10	bt0	etk	6
+푸짐한한끼	10	bul	fhz	6
+한솥도시락당진기지시점	10	bqq	f00	6
+해물나라	10	bw9	emy	6
+행운식당	10	e9w	iq1	6
+가가반점	11	bs3	elr	6
+명성	11	bte	fi7	6
+미남반점	11	c8a	f32	6
+백리향	11	bts	fca	6
+북경반점	11	b7i	fxo	6
+중미	11	bjd	ev6	6
+짱깨	11	bs3	elr	6
+차이나중화요리	11	bj0	en7	6
+천지양꼬치	11	bt0	etk	6
+현각	11	bwt	exx	6
+홍차이	11	c8a	f32	6
+마부마라탕	12	bio	exz	6
+탕화쿵푸마라탕송악점	12	bj6	ew8	6
+고봉민김밥인당진기지시점	13	bjd	ev6	6
+김밥천국	13	brp	f15	6
+만두제왕송악점	13	brc	ewb	6
+멍멍멍애견카페	13	bj6	ew8	6
+바삭바삭	13	bqh	euw	6
+빙동댕기지시점	13	bic	en3	6
+삼형제김밥	13	e9p	j0i	6
+소풍김밥	13	bnc	ep9	6
+스낵코너	13	boi	eok	6
+슬지네분식	13	bqw	erk	6
+신전떡볶이당진기지시점	13	bjd	ev6	6
+에스지푸드	13	bhc	gtw	6
+우리할매떡볶이당진기지시점	13	bj6	ew8	6
+재이미	13	bq2	ewp	6
+진품왕만두	13	dqw	gx6	6
+푸드존갓츠킹송악하나로마트점	13	bqh	fd2	6
+햇살머믄꼬마김밥	13	bpz	eue	6
+훈스키친	13	bts	fca	6
+롯데리아당진기지시점	14	bq3	ezp	6
+맘스터치당진기지시점	14	bqh	euw	6
+반올림피자샵당진기지시점	14	bq0	f1q	6
+유로코피자당진기지시점	14	bjd	ev6	6
+프랭크버거당진기지시점	14	bj6	ew8	6
+피엠푸드	14	bqa	ey9	6
+피자나라치킨공주기지시점	14	bj6	ew8	6
+피자스쿨당진기지시점	14	brp	f15	6
+황철수피자기지시점	14	brt	evb	6
+날으는돈까스	15	bd5	ftg	6
+미태리당진기지시점	15	bky	ev3	6
+서양진지	15	bte	fi7	6
+앙비떼	15	d4l	iex	6
+다래뷔페	17	8f7	i8v	6
+사거리한식뷔페	17	b7o	fw0	6
+옹기종기한식뷔페	17	ccg	elc	6
+유가네가마솥해장국	8	26g	5d	7
+서산중앙식당	10	28h	4y	7
+병아리김밥서산중앙 병원점	13	2an	ae	7
+갈맥상통	0	bi7	b9a	8
+고기랑수청	0	ab5	b74	8
+고덕숯불갈비	0	b02	ba2	8
+고덕숯불갈비	0	al7	b33	8
+고덕숯불갈비냉면	0	al7	b33	8
+구이구이쪽갈비	0	bi7	b9a	8
+국가대표당진 수청점	0	bhs	b6e	8
+냉삼이야기	0	bi7	b9a	8
+당진냉면갈비	0	abl	b4i	8
+당진넙딱집	0	bjg	b76	8
+맛찬들왕소금구이	0	api	b0i	8
+솔가숯불갈비	0	amt	bdw	8
+오리불고기	0	bab	bby	8
+우마카 당진점	0	aa1	b02	8
+일일양당진	0	bjg	b8w	8
+하리마우숯불닭갈비	0	asd	bc1	8
+한마음정육식당당진 수청점	0	ahn	bwc	8
+한양고깃집당진 시청점	0	agh	brt	8
+할매솥뚜껑삼겹살 당진점	0	bi7	b9a	8
+고덕갈비	1	al7	b33	8
+육회바른연어	1	alu	b1y	8
+남다른대구막창당진 시청점	2	ai0	biy	8
+봉자막창충남 당진점	2	bf1	bob	8
+인생막창	2	bba	baf	8
+쪼계찜닭	3	ah0	bai	8
+노랑통닭당진 시청점	4	ah0	bai	8
+누구나홀딱반한닭당진 수청점	4	bf1	bob	8
+또봉이통닭 수청점	4	ajk	c06	8
+비비큐당진수청지구점	4	ah2	bjm	8
+비에이치씨당진 터미널점	4	bgw	b9t	8
+비에이치씨당진수청지구점	4	ai0	bpv	8
+신터옛날통닭	4	bgw	b9t	8
+조선치킨포차	4	arw	bv4	8
+귀한족발당진 터미널점	5	bdx	bla	8
+마왕족발	5	bi7	b9a	8
+완미족발당진 수청점	5	ah2	bjm	8
+항아리보쌈	5	bgt	b8v	8
+달빛에구운고등어당진 시청점	6	ah0	bai	8
+신원동쭈꾸미	6	ahv	bku	8
+원당풍천장어	6	bp4	bjb	8
+인생회로횟집	6	afm	bkw	8
+임방게장	6	9vh	c7g	8
+한성막횟집 당진점	6	bi7	b9a	8
+활력장어	6	afh	bah	8
+미스타큐	7	bjg	b8w	8
+백소정당진 시청점	7	ack	bbl	8
+수참치	7	bjf	b7x	8
+야키토리잔잔당진 수청점	7	bew	boo	8
+오늘의회전초밥	7	afh	bah	8
+이자카야우규당진 수청점	7	bba	baf	8
+인생연어	7	bha	bbf	8
+텐쇼우	7	ac5	b7v	8
+황금참치	7	bi7	b9a	8
+국밥참맛있는집당진 수청점	8	afh	bah	8
+문길수동태탕.찜	8	bjg	b9n	8
+홍익전통육개장 당진점	8	aor	b23	8
+당진면옥	9	ag8	bh5	8
+박승광해물칼국수	9	ac8	b8m	8
+삼동소바 당진점	9	auu	blz	8
+카오루	9	ajw	bym	8
+1.2.3룸포차	10	bjg	b8w	8
+가마솥국밥보쌈	10	bih	b7y	8
+낭만식당	10	bgt	b8v	8
+노마진푸줏간당진 수청점	10	ai0	bpv	8
+다이어메이커	10	bi7	b9a	8
+당진깡통집	10	ag8	bh5	8
+당진식당	10	bih	b6h	8
+돈당진 터미널점	10	bih	b6h	8
+동네포차주민수청호반점	10	ai1	brh	8
+마루	10	afm	bkw	8
+무드인	10	bih	b6h	8
+무쇠포차 당진점	10	bhl	btp	8
+뭉텅 당진점	10	ahz	bjl	8
+밥풀릭스당진 시청점	10	anm	b0h	8
+별하DrawingCafe	10	bew	bbb	8
+본죽&비빔밥 터미널점	10	bjg	bbd	8
+비와이코퍼레이션	10	afh	bah	8
+사위식당 당진점	10	aji	be5	8
+산책갈까	10	bcm	bbx	8
+샤브마니아당진 시청점	10	asd	bc1	8
+서아푸드	10	anm	b0h	8
+설향	10	bi7	b9a	8
+소꼽놀이	10	bi7	b9a	8
+손의손 당진점	10	acm	bc5	8
+송정	10	9pk	cl6	8
+수청돈스탑	10	bi7	b9a	8
+수청회관	10	9ol	clv	8
+술통	10	bih	b6h	8
+스위트비긴	10	aa3	b14	8
+아주르코발트	10	bi7	b9a	8
+양은이네당진 시청점	10	ai0	biy	8
+에버그린	10	bha	bbf	8
+영석이네	10	bi7	b9a	8
+옛날우렁이식당 2호점	10	bih	b7y	8
+오목판	10	bi7	b9a	8
+우가든참숯소갈비 당진점	10	abo	b9a	8
+일월육일 당진점	10	bew	bbb	8
+일품대패당진 수청점	10	b0l	bc0	8
+일품집	10	bgm	byt	8
+저잣거리	10	ag8	bh5	8
+조은푸드	10	bi7	b9a	8
+직화삼겹직구삼 당진점	10	bih	b78	8
+차부	10	bih	b78	8
+초록온담김사장	10	bdn	bbu	8
+충남당진지역자활센터	10	amr	b8i	8
+카츠마니아	10	anz	b34	8
+카페테리아 시청점	10	amw	b86	8
+코샐	10	afh	bah	8
+클레오	10	bgw	b9t	8
+투뿔목장한돈농원	10	agl	bo8	8
+파이널나인 당진점	10	bjg	bbd	8
+파티온담	10	afh	bah	8
+폴앤스카이	10	ab5	b74	8
+피노플레이트	10	aez	b90	8
+한솔식당	10	amx	b0x	8
+한솥도시락당진 터미널점	10	bjg	b8w	8
+한잔해유	10	ajw	bym	8
+합덕대들보 수청점	10	ag2	bpi	8
+해나루밥상	10	a5x	c0k	8
+화담	10	bby	bag	8
+도원각	11	alf	b2e	8
+도화	11	ah3	bo6	8
+성연양꼬치 당진점	11	bgt	b8v	8
+찐짬뽕	11	9vh	c7g	8
+태화루	11	ao8	b21	8
+투헬양꼬치	11	bi7	b9a	8
+푸바우양꼬치	11	ai0	bpv	8
+해원	11	adq	bvu	8
+라홍방마라탕 수청점	12	ai0	bpv	8
+탕화쿵푸마라탕	12	bi7	b9a	8
+김밥천국	13	bjg	b7x	8
+김스밥스	13	bjg	b9n	8
+김호두	13	bha	bbf	8
+냠냠꼬마김밥당진 수청점	13	api	bzb	8
+레전드야구존	13	bjg	bbd	8
+마루	13	api	b2q	8
+분식포차	13	ajw	bym	8
+불닭발땡초동대문엽기떡볶이당진 수청점	13	ai1	brh	8
+소나기밥	13	blt	b73	8
+쏭스핫도그당진 터미널점	13	blt	b73	8
+우리손만두찐빵	13	blr	b71	8
+이안에김밥	13	amd	b33	8
+청춘꼬마김밥당진 수청점	13	ai0	bpv	8
+카페레브	13	ab5	b74	8
+카페오후	13	a5x	c0k	8
+테드네	13	ah0	bai	8
+뉴욕버거 당진점	14	apn	b1s	8
+더타이드카페	14	bgs	bsd	8
+맘스터치당진 수청점	14	ahz	bt1	8
+맘스터치당진 터미널점	14	bhs	b6e	8
+뱃살도둑샐러드 당진점	14	al7	b33	8
+버거리 당진점	14	bi7	b9a	8
+아이엠도넛	14	apn	b1s	8
+피자마루당진 수청점	14	api	bzb	8
+피자먹다 당진점	14	bha	bbf	8
+4월8일	15	anz	b34	8
+꼬메메	15	a8v	b04	8
+인키친	15	afh	bah	8
+혜화당경양식당진 직영점	15	aoe	b35	8
+엘마노	16	a90	b2v	8
+샤브올데이충남 당진점	17	b1d	bbr	8
+이랜드이츠애슐리퀸즈 당진점	17	aed	bbm	8
+찐한식뷔페	17	ac8	b8m	8
+원조돼지이야기	0	7fc	fwc	9
+아미성한우식당	1	851	e30	9
+자연소리당진한우	1	8ag	dt0	9
+순성곱창	2	7ex	fyx	9
+굿모닝	4	6vo	g5r	9
+멕시카나	4	71n	giv	9
+업소명없음	4	76l	g7m	9
+추억의옛날통닭	4	76l	g7m	9
+소망왕족발	5	6yl	gck	9
+속초코다리	6	74p	gkk	9
+가본순대국	8	7ex	fyx	9
+자매통추어탕	8	6z4	g4n	9
+조마루뼈다귀	8	75n	gcm	9
+국수한그릇	9	71n	giv	9
+대들보불고기냉면	9	9ey	dkv	9
+누나네식당	10	74n	gfh	9
+부연정	10	899	dwf	9
+사계절식당	10	701	ghq	9
+솔밭가든	10	7nw	gpr	9
+아미여울	10	82i	ed1	9
+영영식당	10	6sb	eg4	9
+옥수련	10	80z	ffk	9
+옹기종기보리밥	10	851	e30	9
+쫑이네식당	10	6hy	h4w	9
+청원	10	7cu	g21	9
+초원한식	10	6yi	gpx	9
+한성식당	10	74n	gfh	9
+해나루식당	10	7d9	glj	9
+황금식당	10	7oj	fra	9
+신만리장성	11	7cz	fzi	9
+김밥세상	13	6zj	gg6	9
+피자당	14	71s	gjx	9
+담가화로구이 당진점	0	bjk	e8e	a
+백년회관서서갈비 당진점	0	bkw	edl	a
+첨향양갈비마라탕	0	bmq	ec7	a
+한우애애	0	bpg	dwk	a
+나능이버섯백숙기지시점	3	bl2	ed2	a
+스모프치킨	4	bhl	dyu	a
+가장맛있는족발기지시점	5	bmn	ebh	a
+다원씨푸드	6	bn4	e6a	a
+착한코다리	6	bjv	e6n	a
+미카도스시 당진점	7	bl6	eaq	a
+스시다이와 당진점	7	bne	e48	a
+치히로 당진점	7	bm2	dzk	a
+24시전주명가콩나물국밥	8	bne	e48	a
+구구단감자탕	8	bmh	e9r	a
+맛집남원추어탕	8	blu	eem	a
+무봉리토종순대국	8	bkr	cvy	a
+빅쭌부대찌개시곡점	8	bpb	e77	a
+옛날경성순대국 당진점	8	bjn	e7d	a
+이화수전통육개장당진시곡점	8	bne	e48	a
+장수옥설렁탕	8	biu	e7z	a
+정담명가남원추어탕	8	bne	e48	a
+임진강어탕국수	9	bj3	e2c	a
+고향보신정	10	bo8	eaq	a
+무학갈비탕 당진점	10	bmt	ecv	a
+산고을	10	ble	eez	a
+여기가대패세상	10	bk9	e76	a
+정드림흑염소당진시곡점	10	bni	e4e	a
+제주조림명가	10	bl5	ebo	a
+죽이야기	10	bpp	e7c	a
+청하식당	10	bl1	ecb	a
+큰나루터	10	bpx	e41	a
+황토자라가든	10	bol	cw5	a
+동춘옥	11	bji	e7w	a
+금화왕돈까스 당진점	15	bm2	dzk	a
+금한식뷔페	17	bpg	dwk	a
+명륜진사갈비기지시점	17	bni	e4e	a
+두리식당	10	aet	ifq	b
+만화식당	10	aun	hvq	b
+역내식당	10	8ml	8mq	c
+장가네	10	92m	8ji	c
+우두리참숯갈비	0	bid	a8a	d
+푸줏간	0	bmg	a43	d
+BBQ올리브카페	4	bjq	a5w	d
+연안추어탕	8	bil	a6y	d
+찌개공방 당진점	8	bnd	a3n	d
+그린식당	10	byq	ael	d
+놀이터	10	bi2	a7l	d
+땡초불닭발	10	bil	a6y	d
+뚱이네돌구이	10	bkw	a5l	d
+욜로	10	bik	a6y	d
+타로트	10	bkk	a83	d
+당진중화반점	11	bmh	a43	d
+마약훠궈	12	bjc	a84	d
+우리할매떡볶이 당진점	13	bjr	a6e	d
+카페루돌프	13	cbf	ac0	d
+카페어리로	13	c9e	9j0	d
+청년피자 당진점	14	bi2	a7l	d
+소풍	0	4dk	6ha	e
+예미고기나라	0	4ln	6af	e
+한우개량사업소식당	1	1a1	4t2	e
+멕시칸치킨	4	4ks	6jt	e
+내고향순대국	8	4jm	6kh	e
+시골순대	8	4ks	6i6	e
+연희추어탕	8	4fn	61s	e
+명문해물칼국수	9	4uq	6xx	e
+운산손칼국수	9	4hy	6h5	e
+24시식당	10	4kz	6am	e
+가야산자락	10	48g	6up	e
+간이휴게점	10	43y	8ck	e
+강댕이집	10	1nd	7wl	e
+고향가든	10	10i	7uo	e
+꽃피는산골	10	lg	7zj	e
+대가가든	10	19b	7t3	e
+들녘	10	lk	4s7	e
+맛이나	10	4kb	684	e
+물레방아	10	4vw	7lt	e
+백작가든	10	1bt	4g7	e
+산수가든	10	1w8	7yb	e
+산천초목	10	14e	7t8	e
+서산농원가든	10	ms	9uw	e
+서산식당	10	4kf	6jl	e
+서울가든	10	1ej	7v6	e
+서정가든	10	4m6	53z	e
+성심가든	10	4u0	6s2	e
+소풍포차	10	9s	4sc	e
+수림식당	10	1nt	7w3	e
+쉴만한물가	10	z8	7uz	e
+신토불이	10	4mk	6gl	e
+용장식당	10	3yz	63t	e
+용천골	10	1ic	7xq	e
+용현집	10	1oz	805	e
+운산왕식당	10	4jv	6jd	e
+운산포차	10	4ju	6gq	e
+운산하우스달래협동조합	10	5by	634	e
+원경식당	10	1x4	7vi	e
+유기방가옥식당	10	5m1	5mt	e
+일랑일랑	10	1dw	7uo	e
+제이케이	10	ys	8uj	e
+진미네식당	10	4j8	6hd	e
+청솔가든	10	go	822	e
+충현네	10	4kf	6jl	e
+푸른산장가든	10	f8	80f	e
+한서모둠	10	3ah	51a	e
+함지박	10	4fa	6fz	e
+향토마당	10	y2	7sr	e
+황제식당	10	4jv	6jd	e
+황태마을	10	4jr	6jx	e
+효정가든	10	4iu	6ac	e
+보림각	11	4fa	6fz	e
+서가네중화반점	11	70	5a6	e
+버드내	13	4kk	6hb	e
+털보손만두	13	44t	63m	e
+파티타임	14	4m6	53z	e
+오로라경양식	15	4kb	684	e
+파니아띠	15	1zl	7vt	e
+백년손님서서갈비당진 직영점	0	bxh	b32	f
+서래원	0	c5e	b74	f
+청년고기장수 당진점	0	bhn	au0	f
+하루가	0	cnl	bml	f
+해화가든	0	d1i	brl	f
+한우특별시	1	c5e	b74	f
+가마치통닭당진원당점	4	bvq	ayu	f
+골치덩어리	4	bhz	as6	f
+네네치킨당진 2호점	4	buk	ay8	f
+전설의치킨당진원당점	4	bjn	ave	f
+처갓집양념치킨당진1점	4	bko	b03	f
+치킨신드롬	4	btg	b11	f
+코리엔탈깻잎두마리치킨 당진점	4	bs7	awj	f
+페리카나당진3점	4	bwt	b02	f
+원당코다리	6	c1a	b3n	f
+원조풍천장어	6	byy	b9b	f
+장수꽃게장 전문점	6	bas	ays	f
+천상대게	6	bri	avo	f
+화덕으로간고등어당진원당점	6	btr	axj	f
+황금코다리 당진점	6	bz8	b6j	f
+즐거운돈까스 당진점	7	bv3	b9e	f
+홍익돈까스 당진점	7	btr	axj	f
+두거리우신탕 당진점	8	byy	b9b	f
+본래순대 당진점	8	bsb	ayb	f
+양평해장국	8	byu	bao	f
+제주세호해장국	8	byy	b9b	f
+이가칡냉면	9	bho	aux	f
+경원궁 당진점	10	csq	bhk	f
+고기세상	10	bs7	awj	f
+늘해랑	10	c25	b2t	f
+동해수산참치	10	bjo	as2	f
+마미보리밥	10	c0i	b7a	f
+명인김치찌개	10	c9c	b6c	f
+보리고개보리쌈밥&동태탕	10	c0t	b7x	f
+예당	10	bvb	b9c	f
+오월이십육일	10	bvw	b27	f
+원당동태마을	10	bym	b6q	f
+원당해장	10	bow	ao3	f
+장수골	10	bup	c03	f
+장춘닭개장	10	bxg	bja	f
+장춘닭개장	10	bx9	bhs	f
+카페날마다봄날	10	bvq	b26	f
+해저도시	10	ckz	b1v	f
+마라찌료	12	bj1	ave	f
+엠마라탕	12	bjo	av1	f
+5초김밥	13	bj8	aw3	f
+방과후	13	bif	aw3	f
+봉구스밥버거원당점	13	bj8	aw3	f
+슬로우스푼	13	c0n	bzu	f
+한잎꼬마김밥 당진점	13	bhn	au0	f
+롯데리아당진점 롯데마트	14	bvb	b9c	f
+봉수아피자	14	bb3	ayy	f
+피자스쿨당진원당점	14	bek	axy	f
+황철수피자	14	bwt	b02	f
+교준네식당	0	2s7	jh	g
+대성식당	0	3o9	1an	g
+곱창일번지	2	2tb	ip	g
+88바베큐	4	2x6	i3	g
+가마치통닭서산 음암점	4	3od	1ez	g
+돈치킨 음암점	4	2kn	1py	g
+비비큐서산 음암점	4	2wm	h4	g
+이서방치킨피자	4	2rh	ky	g
+화덕으로간고등어	6	2k4	td	g
+24시양평해장국 음암점	8	2k4	td	g
+곤지암할매소머리국밥 음암점	8	30i	1rb	g
+서산제주세호해장국 음암점	8	2k4	td	g
+일품양평해장국서산 음암점	8	2xe	hk	g
+음암오색수제비	9	2qg	ci	g
+가야골토종순대한우국밥	10	0	0	g
+노랑꼬꼬	10	3mi	128	g
+더마인카페	10	2ev	21	g
+문양기사식당	10	5tz	12o	g
+미라네	10	3ms	1nl	g
+밥먹고가유	10	61x	k2	g
+버그내집	10	2w6	jn	g
+삼시세끼	10	2kn	1py	g
+쌍둥이네쌩쌩구이	10	2wm	h4	g
+음암순대국밥	10	3nz	1nf	g
+음암식당	10	2p8	lh	g
+음암오복식당	10	3mi	128	g
+이가네	10	2w6	jn	g
+잠성대식당	10	300	1pt	g
+장수촌	10	2fb	ay	g
+정담	10	2om	sk	g
+청아정	10	2jp	gb	g
+한서김밥&토스트식당	10	2l9	ys	g
+베이징	11	3o9	1by	g
+영신반점	11	3pu	1bt	g
+예빈	11	2do	7g	g
+동네분식&포차	13	2vq	ij	g
+만두쏙	13	2wl	i5	g
+서울분식	13	3od	1ez	g
+음암고기뷔페	17	2wx	dx	g
+정든부페	17	2v2	1y9	g
+가보자돼지나라	0	b6x	ahv	h
+고기;원칙충남 당진점	0	bki	a2m	h
+고기듬뿍국물두루치기 당진점	0	b92	a26	h
+고맛참	0	bf8	acd	h
+관삼시대	0	ah1	am1	h
+김가네왕삼겹.COM	0	as0	9tq	h
+돼야지	0	arl	ape	h
+미진축산당진 CGV점	0	bki	a2m	h
+백양숯불갈비 당진점	0	amg	aos	h
+시장가든	0	ao8	a4c	h
+안동장터소고기국밥당진 읍내점	0	axv	9z6	h
+영화갈비	0	b9w	agq	h
+옛날솥뚜껑	0	bbe	aa5	h
+옥순할매푸줏간	0	b9t	afd	h
+왕돌판구이한판당진 CGV점	0	bgj	a47	h
+정돈가	0	bgn	a1b	h
+제주돈저팔계	0	bjh	a3d	h
+제줏간 당진점	0	blr	a34	h
+처녀꿀돼지	0	aro	ars	h
+최씨네고기집	0	agb	anq	h
+한마음정육식당당진 읍내점	0	beq	a6x	h
+한우갈비	0	aok	9su	h
+한우돌곱창	0	bhi	9ze	h
+한우애진심	0	b25	a5y	h
+해족왕	0	bfh	a1w	h
+행복바베큐	0	b9v	9vx	h
+화덕쪽갈비	0	an5	arv	h
+금메달육회	1	biv	a28	h
+꾸석지돌판한우	1	bk8	a49	h
+믿음정육식당	1	aps	ahe	h
+육회본가	1	aqt	aml	h
+육회장인 당진점	1	an6	a6s	h
+일육회	1	arv	9vu	h
+정육식당다올	1	ai8	akj	h
+하늘담정육식당	1	an1	9wu	h
+한돈정육식당	1	al3	ajb	h
+902곱창	2	bji	a1z	h
+당찬곱창	2	an3	9tw	h
+맛있는곱창	2	b4h	aor	h
+이화곱창	2	bcg	9w6	h
+장모님곱창	2	apl	aj8	h
+한판막창구이	2	avm	9pv	h
+공룡닭발	3	az3	a8v	h
+닭발이야기	3	ay1	aja	h
+두마리찜닭두찜충남 당진점	3	anw	aj8	h
+소양강닭갈비	3	anw	aj8	h
+수내닭꼬치	3	azq	a04	h
+웅이네오돌뼈닭발도	3	akh	aib	h
+윤이불닭발	3	az7	aj6	h
+인생닭발	3	ax1	9yh	h
+춘천닭갈비 2호점	3	b6x	akh	h
+춘천진닭갈비	3	b61	a5l	h
+핫오리 당진점	3	auc	9wu	h
+행복한찜닭	3	aqg	a5i	h
+교촌치킨 읍내점	4	ayz	aki	h
+교촌치킨채운점	4	bl3	a3l	h
+구도로통닭당진우두점	4	bl0	a1w	h
+굽네치킨 당진점	4	am8	atv	h
+네네치킨	4	aw3	9w9	h
+닭장수후라이드당진 푸르지오점	4	bbv	9v3	h
+더치킨비어	4	as6	akk	h
+돈치킨 당진점	4	amp	aqx	h
+맥시카나 읍내점	4	an5	arv	h
+맥시칸치킨호프	4	b06	a29	h
+비비큐당진 문예의전당점	4	auh	ami	h
+비에이치씨치킨 당진점	4	b4c	a5b	h
+순살만공격	4	aoy	a8w	h
+쌀파 당진점	4	aqv	arr	h
+에이치엘푸드	4	ayp	9zx	h
+용천통닭	4	av7	9r9	h
+지코바양념치킨당진 1호점	4	ba9	acn	h
+징기스칸치킨 읍내점	4	b7k	ahx	h
+처갓집양념치킨당진 CGV점	4	bk3	a3s	h
+추억의옛날통닭	4	bbe	aa5	h
+치킨플러스당진 읍내점	4	ap2	aqn	h
+칼포니치킨	4	bgk	a2a	h
+큰집닭강정	4	b4k	a6o	h
+티바두마리치킨	4	avz	9q5	h
+페리카나	4	az8	aim	h
+페리카나치킨	4	atz	9wu	h
+푸라닭충남 당진점	4	apu	ai4	h
+호랭이치킨	4	akh	a2p	h
+홈치킨 당진점	4	bav	9ro	h
+후라이드의품격	4	avz	9q5	h
+후라이드참잘하는집	4	bgl	9sh	h
+가장맛있는족발당진 CGV점	5	bjp	9z3	h
+귀한족발당진 CGV점	5	bky	a35	h
+기대만족	5	b8j	a8x	h
+서당족발	5	akq	agg	h
+서당족발	5	at9	art	h
+원할머니보쌈족발충남당진 배달점	5	b1l	9yp	h
+일만족발	5	asj	aj9	h
+족발꾼당진 읍내점	5	bhz	a2m	h
+족발신선생충남 당진점	5	apl	aj8	h
+진화족발	5	ao0	aa3	h
+고창풍천장어	6	b8v	9wo	h
+굴세상	6	avh	9ub	h
+꽃게나라	6	ars	9th	h
+다온아구찜	6	ak7	alr	h
+다찌	6	biq	a0q	h
+대박식당	6	ana	9z2	h
+돌고래회	6	bgu	a0o	h
+명품수산	6	aqy	9ra	h
+몬스터아구해물찜	6	av1	aiz	h
+미스터오징어&홍베이팡	6	bhs	a1w	h
+박혜자낙지마당	6	bb2	aan	h
+불끈낙지&보쌈	6	bhg	a2z	h
+삼삼꽃게장	6	an5	arv	h
+생선구이집	6	b9w	agq	h
+순복집	6	b90	ael	h
+신안홍탁	6	apd	9w5	h
+쏘주랑회랑	6	amf	aja	h
+유명간장게장	6	b23	a1l	h
+정담아구찜	6	bj5	9xy	h
+제철수산횟집	6	alu	a25	h
+착한낙지당진 본점	6	b96	afd	h
+착한아구찜	6	b8x	a9q	h
+털보장어	6	afn	apg	h
+통영장어무바	6	b0u	a1l	h
+한양호횟집	6	afe	apy	h
+해성종합수산	6	aoe	a1s	h
+해송	6	av1	aiz	h
+희준이네횟집	6	apu	ai4	h
+감동까스	7	asj	9yw	h
+고엔	7	bjh	a3d	h
+동경에서먹었던규동	7	b8d	ab8	h
+동경참치	7	b96	am1	h
+무모한초밥 읍내점	7	b6u	adt	h
+미루	7	auh	aqa	h
+본참치	7	b4c	akh	h
+스시바라 당진점	7	bax	ag7	h
+연어로드	7	avc	9za	h
+원수산	7	ayp	9zx	h
+원참치	7	ba9	acn	h
+으뜸참치	7	bf8	a19	h
+이찌방	7	asn	9r1	h
+정스시	7	apq	asw	h
+최고당돈가스당진 읍내점	7	bcq	aav	h
+춘 당진점	7	bkc	a29	h
+카츠롭	7	aps	ap4	h
+코이츠지	7	bik	9zw	h
+하루초밥	7	aov	a5b	h
+혜화동돈까스극장당진 시청점	7	aqv	arr	h
+호호푸드	7	ay1	aja	h
+회슐랭	7	auh	aqa	h
+24시전주명가콩나물국밥당진 중앙점	8	b8d	ab8	h
+가마솥설렁탕	8	asb	9t2	h
+구구단감자탕	8	ahm	ams	h
+노걸대감자탕 당진점	8	bes	a9e	h
+누룽지덮은삼계탕	8	ak2	abm	h
+더본감자탕	8	b1z	akf	h
+더참맛수육국밥	8	bb2	aan	h
+땅스부대찌개 당진점	8	b50	aay	h
+맛또아순대국	8	b7s	alb	h
+명동감자탕	8	bek	9zy	h
+명동찌개마을	8	bl0	a1w	h
+박가부대찌개	8	aqr	aj7	h
+본가왕뼈감자탕 당진점	8	bal	9r7	h
+부산선지국밥	8	akh	a2p	h
+삼포뚝배기	8	alg	a0m	h
+신벌떼해장국	8	au0	aro	h
+열정국밥 당진점	8	biw	9z7	h
+유현삼계탕 당진점	8	bex	a0q	h
+이교야채순대	8	b9w	agq	h
+일품양평해장국	8	bji	a1z	h
+일품양평해장국	8	ajg	an9	h
+전주콩뿌리콩나물국밥	8	blb	a2n	h
+전통백암순대	8	auf	a0l	h
+정가득국밥	8	aq6	a01	h
+지민이네동태탕	8	avh	9ub	h
+진심국밥	8	ay1	aja	h
+추오정남원추어탕	8	al2	aia	h
+큰맘할매순대국 당진점	8	ayb	9z0	h
+해랑샤브샤브	8	asr	9zt	h
+현대옥당진 시청점	8	alb	aon	h
+갈쌈냉면	9	aph	a17	h
+건강한두부마을율촌칡냉면	9	b6x	a55	h
+고기박사냉면당진	9	b42	aot	h
+고래면옥	9	b19	9wz	h
+고전칼국수	9	b05	9yg	h
+국수잔칫날	9	bc7	a05	h
+국수쟁이	9	asp	9x3	h
+길몽	9	aph	a17	h
+등촌샤브칼국수	9	bes	a9e	h
+방방칼국수	9	aj8	ag2	h
+불독냉면	9	b8d	ab8	h
+소정칼국수	9	apf	9wy	h
+시장칼국수	9	aw0	a01	h
+시장칼국수	9	arz	a2x	h
+역전우동0410당진 읍내점	9	b85	ab2	h
+예당비빔국수	9	ash	arr	h
+오씨칼국수	9	avy	akg	h
+우리집칼국수	9	an0	a2e	h
+제주보말칼국수	9	axf	9yr	h
+혼다라멘당진 중앙점	9	b8d	ab8	h
+홍두깨손칼국수	9	auq	9p0	h
+007야식	10	ant	a4u	h
+292짬떡엄마도시락	10	ay1	aja	h
+77식당	10	aly	9yf	h
+CGV당진_문화비	10	bko	a0q	h
+가야금계탕	10	ahw	a99	h
+강촌식당	10	au4	9um	h
+경희네식당	10	apd	9wr	h
+고향촌	10	aow	9sl	h
+공주네식당	10	azy	a2h	h
+구뜰	10	ahj	a2p	h
+국사랑	10	bdr	9m7	h
+금성회관당진 CGV점	10	bfh	a1w	h
+김희원밀사랑	10	axx	a01	h
+꼬꼬네꼬꼬발 본점	10	b35	a4y	h
+꾸이꾸이	10	bhz	a5a	h
+남도맛집	10	aw9	9ou	h
+남매식당	10	ahc	a3t	h
+내고향보리밥집	10	asn	9wo	h
+노서방네부대찌개	10	akd	aj9	h
+누가볶음	10	b8p	aeu	h
+다운네	10	ant	a4u	h
+닭장수후라이드 문예의전당점	10	apn	aj9	h
+담소	10	bac	a9j	h
+당산가든	10	b25	a5y	h
+당진바당오름	10	ajx	ab8	h
+당진시니어클럽	10	axf	9zb	h
+당진시니어클럽	10	ayi	a5j	h
+당진카페	10	arc	9x4	h
+대박집	10	akw	a2f	h
+대성식당	10	ank	9vy	h
+더진국충남당진지역자활센터	10	akf	adg	h
+도깨비식당	10	asp	9x3	h
+도깨비식당	10	b0u	alr	h
+돈버소	10	b0z	amg	h
+동양카페	10	asp	9x3	h
+돼통령	10	ak8	agz	h
+돼패다	10	bhe	a67	h
+딸기카페	10	asp	9x3	h
+뚝심	10	ana	ar3	h
+란이네	10	ana	9z2	h
+란주우육면	10	asj	9yw	h
+리치메이커	10	av1	aiz	h
+린	10	asn	9wo	h
+맘사랑	10	asr	air	h
+맛사랑	10	ana	9yz	h
+맛썸	10	anu	arx	h
+맛있는닭도리	10	bi6	a5m	h
+먹보네야식	10	b06	a29	h
+명동카페	10	asw	a1q	h
+명인김치찌개	10	baq	aj6	h
+모자네한끼	10	akq	apb	h
+모토	10	ag1	aof	h
+목포항	10	bax	ag7	h
+무결반점	10	b35	a4y	h
+무수골	10	alu	aoq	h
+미스타교자당진 CGV점	10	bkc	a29	h
+미인까페	10	ap5	9w1	h
+민들레카페	10	are	9v8	h
+바빌론	10	atk	9x5	h
+밤나무집	10	aft	aov	h
+베니스	10	aqc	9rx	h
+보석카페	10	ar9	9y9	h
+복자네	10	b37	alc	h
+본도시락충남 당진점	10	b1l	9yp	h
+본죽 당진점	10	bcg	a9k	h
+봉수육	10	bex	a0q	h
+봉황당	10	aro	ars	h
+사거리	10	alt	a4o	h
+사계절	10	ap0	9vn	h
+삼시세끼	10	aj5	aaf	h
+상록식당	10	av1	9qd	h
+샵앤푸드	10	avh	9xg	h
+세종식당	10	arv	9vu	h
+소문난집	10	ai6	a7y	h
+쇼카페	10	avc	9sw	h
+수아푸드	10	are	ajb	h
+순자네닭개장닭발삼계탕	10	bhz	a2m	h
+심야야식	10	arj	9sr	h
+씨앤비멀티플렉스 당진지점	10	bko	a0q	h
+안골냉삼겹	10	az7	aj6	h
+애마	10	asx	9qv	h
+언니짱	10	alx	a2g	h
+엘티에이치	10	b92	a26	h
+연태우육면	10	asq	9vg	h
+옛날그집	10	aqd	9yl	h
+옛날우렁이식당 3호점	10	all	ani	h
+옥이네식당	10	aq0	a20	h
+옹기촌	10	akz	agw	h
+우돈만찬	10	bj4	9zk	h
+우두대패	10	bjs	a2o	h
+우두리부대찌개	10	b9s	9qe	h
+우미네곱창막창	10	bjz	a30	h
+유심조	10	b1u	a68	h
+육식사관학교당진 읍내점	10	akq	apb	h
+은혜푸드	10	ay1	aja	h
+이교식당	10	art	9r3	h
+이복주원조가오리 당진점	10	all	ani	h
+이부자	10	bcq	aav	h
+이선생한우소곱창	10	bgo	a2p	h
+이슬식당	10	ank	9vy	h
+이슬이포차	10	aqe	9sh	h
+이조보신정	10	aq1	9wi	h
+일품꽃게장	10	alg	a0m	h
+임셰프	10	aqg	a5i	h
+작쏘	10	ay6	a2i	h
+작은식당	10	ag1	aof	h
+장대감참숯구이 당진점	10	bh7	a0v	h
+장미카페	10	ar9	9xm	h
+장터수산	10	ana	9yz	h
+장터순대국밥	10	apz	9z8	h
+잭팟	10	ajc	akh	h
+전주식당	10	b3h	aki	h
+정가네	10	bjd	a1o	h
+제이씨푸드	10	b27	ajc	h
+제이엠푸드	10	aow	a8x	h
+조은밥상	10	anc	abv	h
+조은사람	10	bbp	9uo	h
+족족이	10	b9t	afd	h
+좋은날에	10	arl	alc	h
+죽이야기 당진점	10	b6b	a9c	h
+죽이야기 문예의전당점	10	apt	arq	h
+집복	10	are	9v8	h
+짱구야식	10	ark	9rc	h
+찌개밥상	10	av1	ars	h
+차돈	10	are	ajb	h
+찬들	10	b5f	anz	h
+체크	10	blb	a2n	h
+초록온담김사장 읍내점	10	baa	9wq	h
+초원갈비탕	10	ak6	amx	h
+친정집	10	apt	arq	h
+친친아지트	10	apf	a5v	h
+카페온	10	b97	apc	h
+카페유	10	b36	a2y	h
+케이와이푸드	10	bhu	9zx	h
+코코카페	10	aut	9ua	h
+태양식당	10	at7	9sh	h
+토속맛집	10	agb	anq	h
+트로트연구소	10	b1u	a68	h
+파파푸드	10	afy	apk	h
+푸른식당	10	asf	9th	h
+한끼수제도시락	10	ant	a4u	h
+한마당잔치방	10	aor	9yf	h
+한마음포차	10	au5	9r6	h
+한식담	10	akg	aco	h
+한식에진심	10	ak9	ac3	h
+할미당식당	10	aph	a17	h
+해물점당진 CGV점	10	biv	a28	h
+향아식당	10	alu	aoq	h
+향채반	10	bgl	9sh	h
+향토	10	anu	9ui	h
+호남식당	10	aph	a17	h
+호호솥밥 당진점	10	akp	apx	h
+홍가네	10	asp	9re	h
+화룡타운	10	bcg	9vh	h
+화채업자 당진점	10	b3s	ajc	h
+황금흑염소보양탕	10	bi8	9yw	h
+힘찬한끼	10	ase	a1l	h
+1kg탕수육	11	afy	apk	h
+맛선생양꼬치	11	asf	9th	h
+명품양꼬치	11	bjh	9yl	h
+보배반점	11	air	akk	h
+부훙식당	11	b4j	a2y	h
+북경	11	b5m	a9i	h
+빙빙반점	11	asr	9zt	h
+성원식당	11	b0c	a28	h
+소위야버양꼬치포차	11	al9	a2l	h
+수안심탕수육 당진점	11	aj4	a1z	h
+신원양꼬치	11	asn	9u4	h
+양자강	11	alb	aqi	h
+연희양꼬치	11	bfx	a2u	h
+유경이네마라양꼬치	11	avc	9xf	h
+장강	11	aue	ar8	h
+장날짬뽕	11	alw	a10	h
+장수루양꼬치 당진점	11	bgz	a6c	h
+중국성	11	ass	9uk	h
+중국집	11	all	ani	h
+중식당진진	11	ayr	als	h
+진달래양꼬치	11	asm	a0n	h
+차이나궁	11	b8v	9wo	h
+천일각	11	aie	a1y	h
+첸	11	bas	aif	h
+홍매꼬치	11	atp	9zn	h
+홍콩반점	11	b9o	aev	h
+흑오리	11	auu	9t9	h
+119마라탕 당진점	12	b7o	aes	h
+라쿵푸마라탕 당진점	12	azc	a3s	h
+라쿵푸마라탕샹버버오리목 당진점	12	axf	9zb	h
+마라홀릭	12	b3r	abj	h
+소림마라 당진점	12	azl	a1a	h
+월드푸드요하마라21	12	asw	9ro	h
+찐하오마라탕	12	bb1	9s3	h
+춘리마라탕 당진점	12	b4l	a8b	h
+탕화쿵푸	12	ayw	a0n	h
+하이마라탕	12	baq	aj6	h
+가나안분식	13	aqv	9xh	h
+고봉민김밥인당진 문예의전당점	13	aqu	ao3	h
+귀락당	13	aor	9yf	h
+금복주류당진 CGV점	13	bhs	a1w	h
+김밥나라	13	ax1	a1t	h
+김밥천국	13	avs	9vh	h
+김밥천국	13	b39	a3m	h
+김밥천국당진중앙 2호점	13	avc	9za	h
+김스밥스구터점	13	b1g	a0q	h
+남산스넥	13	ax7	a0u	h
+달인김밥집	13	b6r	ae1	h
+당진분식쎈타	13	atp	9y9	h
+동그라미	13	auf	alc	h
+두끼떡볶이당진 읍내점	13	ayw	a0n	h
+라이스데이	13	axx	a01	h
+마가렛분식	13	b65	ab4	h
+먹을래싸갈래	13	b0h	a2l	h
+병아리김밥당진 읍내점	13	b7e	aki	h
+보송보송	13	avt	asn	h
+봉이손만두	13	are	ajb	h
+분식#	13	al9	adb	h
+삼첩분식과달리는녀석들	13	akq	apb	h
+삼형제꼬마김밥	13	asw	9ro	h
+서연이네분식	13	aor	9yf	h
+시장반찬	13	apq	9yj	h
+신전떡볶이	13	b8d	ab8	h
+야미야미	13	b5i	alb	h
+엽기떡볶이당진점 동대문	13	bi9	a2w	h
+오마뎅	13	arc	9x4	h
+왕꼬마김밥	13	ayg	a0b	h
+용우동 당진점	13	b1u	a0z	h
+운산분식	13	ak8	a19	h
+워터프리아스넥	13	b2c	9zy	h
+장호덕손만두	13	azz	a4q	h
+정글비 당진점	13	b0s	a45	h
+청년다방당진 CGV점	13	bj7	a4y	h
+춤추는왕만두	13	b03	9z9	h
+키다리꼬마김밥	13	b0z	9yn	h
+햇살머믄꼬마김밥	13	b60	a9j	h
+호수	13	b84	9w4	h
+노브랜드버거당진 읍내점	14	b3r	abj	h
+도미노피자 당진점	14	b3h	aki	h
+롯데리아 당진점	14	b0e	a0g	h
+롯데리아당진	14	b0e	a0g	h
+맘스터치당진 읍내점	14	b1g	a2i	h
+무지개키친	14	aqy	9ra	h
+버거킹당진 읍내점	14	azm	9yy	h
+샌두 당진점	14	axc	9zn	h
+샐러디당진 문예의전당점	14	aqt	alj	h
+선명희피자 당진점	14	aqw	aqu	h
+소미네차이나버거	14	b3q	a3g	h
+언노운피자	14	ay1	aja	h
+오구쌀피자	14	akl	aks	h
+왓더버거 당진점	14	apu	ai4	h
+케이에프씨KFC당진 코리아	14	ayw	a0n	h
+탐나는피자/1인피자탐나미니박스 당진점	14	b01	ald	h
+토핑몬스터피자 당진점	14	ann	ag2	h
+티엠티피자충남 당진점	14	b3y	a8r	h
+파파존스 당진점	14	apq	aqx	h
+피자나라치킨공주 읍내점	14	bcz	9wf	h
+피자스쿨	14	b5f	a83	h
+피자알볼로 당진점	14	asj	aj9	h
+피자플래넷 당진점	14	axx	a01	h
+80돈까스	15	ay1	aja	h
+롤링파스타충남 당진점	15	b9t	ad2	h
+마리스포	15	auh	aqa	h
+범스키친	15	b92	a26	h
+브라운돈까스당진 문예의전당점	15	asr	art	h
+서가앤쿡	15	bd3	aan	h
+은화수식당당진읍 내동점	15	b7o	aes	h
+이스탄불케밥	15	azq	a03	h
+초코민트	15	b96	9o2	h
+한국맥도날드충남 당진점	15	b52	9ph	h
+디디타이	16	ass	a3h	h
+무스리마	16	aqg	a5i	h
+베트남쌀국수	16	bgu	9zm	h
+앰바다이닝	16	alb	aon	h
+와룽인도네시아사이다시티	16	au4	9um	h
+포아이니당진 문예의전당점	16	apt	arq	h
+포화	16	ark	aml	h
+홍이네	16	asv	9ty	h
+당진무한리필점	17	ak9	apd	h
+명륜진사갈비 당진점	17	b8d	ab8	h
+오복식당	0	9tb	5hc	i
+BBQ치킨	4	a8x	559	i
+마슬랜	4	7p7	7ja	i
+차칸치킨족발	4	7ng	7jz	i
+곤지암소머리국밥수운휴게소점	8	6lf	6az	i
+수미감자탕	8	ac0	599	i
+큰맘할매순대국당진신성대점	8	7ur	7fb	i
+사계절면옥	9	aky	5uf	i
+가온에프앤에스신성대학교점	10	7up	77j	i
+갈비백반	10	aky	5uf	i
+광장식당구.보양각	10	aea	7oh	i
+더블유	10	9jn	6el	i
+미가	10	aiq	61x	i
+미아모레	10	7v2	7a8	i
+민들레식당	10	9sv	61e	i
+뱃터나루	10	axc	5an	i
+법인솔메	10	77v	69i	i
+보보스Bobo's	10	7sk	7f5	i
+본푸드서비스본우리집밥신성대학교 학생식당점	10	7up	77j	i
+사거리식당	10	a6n	4ho	i
+상록회관	10	a8d	5b7	i
+수이락	10	a94	4os	i
+씨앤코컴퍼니신성대학생회관점블루포트	10	7up	77j	i
+양지촌가든	10	a7b	57c	i
+용궁가든	10	96b	7nl	i
+은봉산장	10	60u	45h	i
+자연산미꾸라지	10	6hm	2zy	i
+집밥한식당	10	acv	59g	i
+천호식당	10	a97	56v	i
+청춘	10	9mu	4fp	i
+풍년식당	10	a85	4ua	i
+한솥도시락	10	7uw	7ck	i
+황토방보신정	10	6sv	3c0	i
+란주복짬뽕	11	aax	7f4	i
+선조명품맛짜장	11	aui	5c5	i
+신풍식당	11	a4c	5a7	i
+수운당푸드	13	6lf	6az	i
+신성대떡볶이	13	7v2	7a8	i
+용우동	13	7tk	7ey	i
+이모네분식	13	7ut	7dh	i
+송탄햄버거신성대점	14	7sk	7f5	i
+신성대점피자마루	14	7pf	7m9	i
+당진갈매기	0	ak3	9n1	j
+신선식품	0	a38	a3g	j
+옥돌고개집	0	aav	953	j
+지환한우전문정육식당	0	ad4	a25	j
+태봉칡냉면한우 전문점	0	acx	a1b	j
+화덕갈비	0	akr	9ox	j
+천년골한우촌	1	aid	9xp	j
+백암막창	2	a72	9ec	j
+삽교곱창	2	azb	9ki	j
+삽다리곱창	2	aqq	9l9	j
+오가네곱창	2	am1	9nk	j
+채운곱창마을	2	am1	9nk	j
+빨간닭발	3	aoo	9mi	j
+노상치킨채운점	4	bc3	9ho	j
+비비큐치킨 당진점	4	arq	9nv	j
+옥돌누룽지훈제구이	4	aqp	9my	j
+온리후라이드&닭강정	4	azj	9a1	j
+전설의옛날통닭	4	azn	9kq	j
+통닭상회	4	b2t	996	j
+한잔해	4	ak3	9n1	j
+호식이두마리치킨당진 2호점	4	ayk	9l8	j
+장충동왕족발보쌈	5	am7	9oh	j
+153화덕생선구이 전문점	6	aah	a4z	j
+강령구이전문	6	am1	9nk	j
+깜상&삼식이네횟집	6	alb	9q6	j
+당진제일꽃게장	6	asx	9n4	j
+역내장어	6	aq0	9jw	j
+원조풍천장어 2호점	6	a7m	a0n	j
+태평수산	6	as0	9ns	j
+오산조은참치충남 당진점	7	ax6	9lv	j
+가마솥국밥	8	acu	a4j	j
+강월분소머리국밥	8	b45	9ke	j
+남원골추어탕	8	aag	a43	j
+뼈국밥집	8	az6	9km	j
+순열네얼큰이국밥	8	am7	9oh	j
+설악칡냉면	9	ad4	a2y	j
+고향역포차	10	alc	9o1	j
+고향의맛	10	ac7	9zs	j
+굽찌한우곱창	10	aoa	9ds	j
+길손식당	10	ah9	9y3	j
+김씨네부대찌개	10	akf	9ns	j
+끼니야수제도시락	10	an2	9ni	j
+동우맛집	10	bhb	991	j
+마도리	10	aet	9ch	j
+모두랑	10	ap1	9mg	j
+밥;주	10	am1	9nk	j
+베스토랑	10	ac4	a4v	j
+뼈대가	10	acr	a3x	j
+설악웨딩타운	10	a7m	a0n	j
+식당 코리아	10	a85	91m	j
+아낙네의밀가 당진점	10	adj	99b	j
+아미식당	10	aag	a43	j
+아지트	10	acr	a0y	j
+우마왕	10	apj	9fi	j
+정순이네순대국 곱창전골	10	akw	9md	j
+정식당	10	aop	9ma	j
+채운동	10	ant	9lo	j
+채운식당	10	alm	9ot	j
+한가어죽당진채운점	10	acg	a42	j
+현차이나	10	aod	9mv	j
+황가네왕새우판매점	10	ahr	9xr	j
+황해돼지국밥전골	10	af4	a3a	j
+뽕가네짬뽕	11	awi	9mf	j
+사천성	11	ap6	9ke	j
+김밥집	13	ahz	9ya	j
+맛짱	13	avp	9ms	j
+송스테이카페	13	aaq	9zy	j
+신화떡볶이당진채운점	13	aoo	9mm	j
+에덴아쿠아카페	13	b8q	99q	j
+해피분식	13	bas	9ff	j
+송스테이브런치	14	aaq	9zy	j
+추억속초딩입맛	15	azr	9g8	j
+석천가든	0	2zs	iv8	k
+공단쉼터	4	4fy	j3q	k
+미당면옥	9	46l	iho	k
+길손가든	10	3gz	j8m	k
+대성식당	10	4fy	j3q	k
+밥사랑	10	2z4	izg	k
+산단밥집	10	4f5	iy9	k
+산단식당	10	4f5	iy9	k
+한수풀2	10	3y7	goi	k
+천지해미향	11	5sj	hyv	k
+홍보성	11	4f2	j0n	k
+다온푸드	13	4hf	j02	k
+메밀꽃한식뷔페	17	4f7	ixa	k
+장군한식뷔페	17	4ex	j2k	k
+들녘칼국수	9	9im	8ew	l
+복돈가부대찌개	10	9nj	8mz	l
+알콩달콩&우적	10	9i4	8fr	l
+우리식당	10	9jg	8fu	l
+풍화가인	10	acu	8j9	l
+트로피칼베이	13	9he	8i3	l
+해나루한식뷔페	17	9i4	8fr	l

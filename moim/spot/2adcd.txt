@@ -1,0 +1,2022 @@
+갈산동|개복동|개정동|개정면|검산동|경암동|경장동|계화면|공덕면|교동|구암동|금강동|금광동|금구면|금동|금산면|금암동|나운동|남중동|내흥동|대명동|대야면|덕천면|동산동|동진면|동흥남동|둔율동|마동|만경읍|만석동|명산동|모현동1가|모현동2가|목천동|문화동|미룡동|미원동|미장동|백구면|백산면|백학동|변산면|부량면|부송동|부안읍|비응도동|사정동|산북동|삼기면|삼학동|상서면|서수면|서암동|서흥남동|선양동|성덕면|성산면|소룡동|송풍동|송학동|수송동|신관동|신동|신영동|신용동|신창동|신태인읍|신풍동|신흥동|어양동|연정동|영동|영등동|영원면|영화동|오산면|오식도동|옥구읍|옥산동|옥산면|옥서면|옹동면|요촌동|용지면|월명동|이평면|인화동1가|인화동2가|임상동|임피면|장미동|장재동|정우면|조촌동|주현동|죽산면|죽성동|중동|중앙동1가|중앙동2가|중앙동3가|중앙로1가|중앙로2가|중앙로3가|지곡동|창인동1가|창인동2가|청하면|태인면|평화동|하동|행안면|현영동|황등면|회현면|흥사동
+약속다방	29	nla	y4b	0
+엘림로스터리	29	nhe	y3a	0
+카페이룸익산원광지역자활센터	29	nhd	y75	0
+에드거음악여행	29	r4h	fpe	1
+전북군산지역자활센터카페보네 군산점	29	r35	fpm	1
+카페보네 군산점	29	r35	fpm	1
+카페더비	29	py0	jbl	2
+카페은목서	29	pvj	j4b	2
+군산커피마을	29	ovn	jz5	3
+그아침에	29	onb	m3j	3
+메가엠지씨커피군산구암 삼거리점	29	r29	je0	3
+미라벨	29	q74	k81	3
+박금자갤러리	29	r2w	jev	3
+오래뜰	29	oqa	mhw	3
+온다	29	qyo	k4u	3
+정성	29	qc1	kd6	3
+푸르던	29	pls	jv7	3
+나가수노래연습장	23	czn	u9l	4
+비노래연습장	23	cy0	uf1	4
+세븐스타코인노래연습장김제검산점	23	d09	ubm	4
+케이팝노래연습장	23	d01	udd	4
+태노래연습장	23	dgw	tta	4
+스토플레이 김제점	24	cxt	uek	4
+크라우드PC 김제점	24	d2a	ueg	4
+검산당구클럽	26	d3j	udu	4
+대박당구장	26	cy0	uf1	4
+삼육당구장	26	dgw	tta	4
+진Jin당구클럽	26	d5y	u1p	4
+프로당구장	26	czn	u9l	4
+뽑기일번가	27	cxy	ubm	4
+큐브랜드	27	cz9	uds	4
+나루카페	29	di3	ufv	4
+더리터검산점	29	cye	ugg	4
+더바리스타카페	29	d8i	v30	4
+더벤티김제검산점	29	cz5	u80	4
+디저트39김제검산점	29	d2r	u8v	4
+디저트랩	29	cy9	u9g	4
+라온더커피	29	d4l	u9w	4
+메가엠지씨커피김제검산행복 센터점	29	d0w	udr	4
+설빙	29	cvb	uad	4
+셀리스트로스터리	29	d3m	uip	4
+스타벅스 전북김제DT	29	db2	uk3	4
+오롬	29	dr6	uoy	4
+카페라라	29	d6r	ue5	4
+카페베네	29	cvc	uc1	4
+카페아아	29	d2o	ulf	4
+커피로드뷰김제검산점	29	d2j	ufa	4
+컴포즈커피김제검산점	29	d01	uav	4
+킴스	29	dkk	twg	4
+푸드	29	dxx	u3u	4
+플레이카페리프	29	d5p	udv	4
+할리스커피 김제점	29	cye	ubh	4
+헤이베어	29	czl	uc2	4
+만남노래연습장	23	qe1	gw2	5
+아하노래연습장	23	qda	gwl	5
+코러스노래연습장	23	qqm	h6v	5
+무지개당구장	26	qrf	h5i	5
+간이역	29	qti	hd3	5
+경암역브런치카페	29	qsy	hga	5
+늘그곳	29	qoj	gql	5
+대중양품	29	qs5	grj	5
+더리터철길 마을점	29	qns	h6x	5
+더착한커피 군산점	29	qj2	h6z	5
+도키메로스터리	29	qs8	h77	5
+리테이블	29	qdd	gz9	5
+메가MGC커피군산 터미널점	29	qh8	gip	5
+메가엠지씨커피군산누가 병원점	29	qdz	h5r	5
+배낭여행	29	qlc	gii	5
+스타벅스 군산이마트	29	qyp	h95	5
+썸띵블루	29	qsy	hf6	5
+약방집손녀딸	29	qup	gyj	5
+에이비씨커피철길 마을점	29	qtj	gwr	5
+우리가락판소리	29	qdz	gri	5
+이디야커피군산몰점	29	qyp	h95	5
+임선생제빵소	29	qw9	h3e	5
+철길마을	29	qtr	hgh	5
+철길스래1944	29	qpk	gyh	5
+카페보니	29	qfh	h0l	5
+카페앤홈아트갤러리	29	qth	guw	5
+커피틱톡	29	r32	hek	5
+테리우스	29	qmn	h6w	5
+하버브릿지철길 마을점	29	qsy	hf6	5
+화갤러리	29	qlk	gk8	5
+뉴로체노래연습장	23	pzc	gv9	6
+스마트PC방	24	q3h	h5v	6
+터미널PC	24	qbp	gkt	6
+한게임당구장	26	pyf	h7l	6
+브라운카펫	29	q4o	gu0	6
+빽다방군산경장철길숲점	29	pzc	gv9	6
+아라레	29	q09	gw9	6
+짓다	29	pwb	h0g	6
+카페1985	29	q3e	gsk	6
+까페로아	29	9wo	ef2	7
+미쁘미쁘cf	29	a0o	e3y	7
+은다방	29	bme	9s5	7
+옴서감서공덕북카페	29	jy8	v1j	8
+휴먼당구장	26	co2	sd6	9
+리즈데이	29	ccq	s6w	9
+성산마을관리사회적협동조합	29	cu6	sda	9
+성산재	29	ctc	scd	9
+커피밥나무	29	cig	sdo	9
+하루커피	29	cte	sld	9
+광장	29	qzv	hwj	a
+구암동;편한카페	29	qmu	ill	a
+더리터군산 구암점	29	r24	jbn	a
+더리터군산더샵프리미엘점	29	qzt	i0t	a
+르클래식	29	quo	iph	a
+마실	29	qkm	io9	a
+모그로드	29	r04	jaj	a
+월드탑커피협동조합	29	r88	i4e	a
+커피베이군산 구암점	29	r82	i67	a
+탑갤러리카페	29	r21	ja3	a
+프루브	29	r3z	ip3	a
+스누지	29	n5a	106k	b
+카페보소	29	nea	zri	b
+다온	29	qww	f7m	c
+으밀아밀	29	qvv	f8k	c
+로이네커피	29	dzu	11mf	d
+오늘여기	29	dsm	10yy	d
+8월의정원	29	rcc	f7j	e
+군산월명당	29	r8i	f5s	e
+여력	29	rgz	f5s	e
+인생예보사주카페	29	rbu	f7n	e
+차와도자기	29	rif	f20	e
+첼로네시아	29	rb7	f5j	e
+포이제	29	rfs	f8q	e
+수정노래연습장	23	63y	116s	f
+원평노래연습장	23	6ar	11b7	f
+JPC방임대	24	65u	117z	f
+사랑방당구클럽	26	6ar	11b7	f
+금산면주민자치위원회문화복지센터동네방네카페	29	6di	11j8	f
+더벤티금산점	29	6cr	11bg	f
+시골카페	29	63a	116a	f
+카페플로리안	29	63h	116g	f
+리투스카페	29	r8c	ggr	g
+오브메르	29	rbi	g9o	g
+커피면회소	29	qw0	gad	g
+가족노래연습장	23	pat	em9	h
+고고노래연습장	23	ptc	ej8	h
+대박노래연습장	23	q12	eii	h
+방방노래연습장	23	pug	ecw	h
+별별킹코인노래연습장	23	oz4	etn	h
+샾노래연습장	23	psx	ei3	h
+쉬리노래연습장	23	pcp	en9	h
+스타노래연습장	23	pm6	etx	h
+싸이노래연습장	23	pri	ekp	h
+에스노래연습장	23	pst	ek1	h
+영노래연습장	23	ptp	eiw	h
+왕방울노래연습장	23	pei	edt	h
+제이제이노래연습장	23	prw	ejr	h
+채플린노래연습장	23	pky	e29	h
+코인스타노래연습장	23	pri	ekp	h
+코인팡노래연습장	23	ppl	enc	h
+퀸노래연습장	23	ptp	f07	h
+트로트노래연습장	23	pt3	ejm	h
+필노래연습장	23	p5f	dw8	h
+하모니노래연습장	23	pfk	eal	h
+레벨업PC방군산나운점	24	ptc	ej8	h
+스테이PC	24	ppl	enc	h
+아이센스리그군산나운동점	24	pjw	es1	h
+원클릭PC방	24	phs	dzw	h
+인코PC방	24	pb1	ear	h
+제우스PC방	24	pcf	eov	h
+퀸PC방	24	p2j	exq	h
+크라우드PC방나운점	24	pp8	eon	h
+행운PC	24	pg6	dsq	h
+아시아볼링센타	25	pax	f07	h
+1층당구장	26	pmx	es2	h
+광당구장	26	pi2	ehx	h
+당구매니아	26	pm6	etx	h
+도깨비당구클럽	26	ptp	eiw	h
+동백당구클럽	26	pp8	eon	h
+시민당구장	26	pm3	e73	h
+씨티원스포츠타운	26	pi0	ezt	h
+어마어마당구클럽	26	pb9	ee1	h
+제우스당구카페	26	pcf	eov	h
+챔프당구클럽	26	phw	evf	h
+패밀리당구장	26	psf	eku	h
+포커스포켓클럽	26	pri	emf	h
+하이런당구장	26	ptc	ej8	h
+하인스개발	26	pmx	es2	h
+허리케인당구장	26	pe3	enr	h
+현대콜당구클럽	26	ptb	eqf	h
+게임메카2씨티원	27	pi0	ezt	h
+게임메카씨티원	27	pi0	ezt	h
+슈팅오락실	27	prq	ek8	h
+썬게임랜드	27	psp	eii	h
+G빌딩아리스타커피 군산점	29	pgh	ewu	h
+감성커피군산나운점	29	pe3	enr	h
+공차군산나운점	29	pis	esi	h
+기억나눔커피	29	pit	exw	h
+노아스로스팅은파	29	opv	duc	h
+노아카페	29	pmv	ej3	h
+뉴리터	29	pl8	et4	h
+늘해랑	29	q79	e1v	h
+다다르다군산나운센터	29	pi6	fdm	h
+달보드레	29	pg8	e9a	h
+더리터군산나운점	29	pok	eq0	h
+더벤티군산나운 롯데점	29	pe3	enr	h
+더벤티나운점	29	p16	eo5	h
+더컵	29	ptx	efx	h
+드앤	29	peh	ebg	h
+디저트39군산나운점	29	pmx	es2	h
+리온커피	29	pz2	ey4	h
+메가엠지씨커피군산나운 동백점	29	ppl	enc	h
+메가엠지씨커피군산나운 롯데점	29	pci	en7	h
+메가엠지씨커피군산나운점	29	pwf	f21	h
+무초프루토	29	pme	ea0	h
+미제리	29	p42	e3r	h
+법원호떡	29	pt7	f1d	h
+블레스유	29	phw	evf	h
+빈타이군산은파점	29	ovj	ehw	h
+빽다방군산나운점	29	plq	eto	h
+산타로사	29	ov6	eie	h
+서라에프엔비	29	pto	ege	h
+서일한방	29	oyt	dq1	h
+설빙	29	pjd	ezh	h
+쉴만한물가	29	pxu	exi	h
+스타벅스 군산나운DT	29	pe2	ea4	h
+씨앤케이푸드	29	ph6	ex8	h
+아우어인어스	29	pjg	fak	h
+언니네과자집	29	oym	ev5	h
+에이비씨커피나운점	29	pbw	epe	h
+에이비씨커피차 병원점	29	puv	egb	h
+에클레시아	29	pzo	ezd	h
+연찻집	29	ppw	e8l	h
+영커피군산나운점	29	pt5	edl	h
+오늘의디저트	29	plz	ejr	h
+오말	29	pg6	e3b	h
+우리까페	29	pok	eq0	h
+웅스커피	29	plw	f4i	h
+원빈니치커피하우스	29	plv	f8k	h
+율린	29	p85	e0n	h
+이디야나운 로데오점	29	pqh	emb	h
+이디야커피군산시민문화회관점	29	pm3	e73	h
+인투더그레이	29	pjg	fak	h
+장자도호떡마을나운점 1호점	29	pbc	es3	h
+재미	29	pl7	ffw	h
+제이비식품제이비카페 군산지점	29	pwi	eem	h
+주민네가게	29	pht	e7v	h
+카페라봉	29	phw	evf	h
+카페로컬	29	pc5	f1l	h
+카페리즈(Cafeliz)주	29	ouk	exz	h
+카페봄봄	29	q1z	ebg	h
+카페요즈음	29	peb	f0j	h
+카페카사비앙카	29	py0	eaw	h
+카페프레이	29	piv	el0	h
+칸Cafe	29	pvi	eza	h
+커피나무	29	pax	f07	h
+커피니군산나운점	29	pca	ear	h
+커피사랑	29	pz0	e7o	h
+컴포즈커피군산나운영창점	29	p04	er2	h
+컴포즈커피군산나운점	29	pjk	err	h
+컴포즈커피군산문화원점	29	pk2	e7j	h
+컴포즈커피군산수송오투점	29	pi4	ffu	h
+키넨	29	p0d	dsj	h
+텐퍼센트커피군산나운 롯데점	29	pi8	esr	h
+투썸플레이스군산나운점	29	pi6	fbs	h
+투썸플레이스군산은파점	29	pf9	dy7	h
+투썸플레이스군산지곡 호수공원점	29	owj	ey3	h
+파스쿠찌군산나운점	29	pea	eer	h
+플러스82 군산점	29	ptl	es0	h
+할리스은파유원지DI점	29	oo0	etb	h
+왕벌노래연습장	23	og3	yh4	i
+쿨노래연습장	23	ogl	yhy	i
+한양노래연습장	23	opj	yez	i
+문화당구장	26	opj	yez	i
+올인당구장	26	os8	ya2	i
+고무인카페남중점	29	omf	yfx	i
+고흐카페	29	o5k	y7q	i
+나목23길	29	nqk	yh2	i
+농부나라수산쉼터	29	ogz	ydf	i
+다다익산	29	o76	ygk	i
+달빛	29	nqz	yhh	i
+더니팅	29	off	yd2	i
+더벤티익산 시청점	29	o7f	yh4	i
+렌토	29	odv	ya4	i
+마라나타	29	o67	yfr	i
+만나	29	npq	yfx	i
+목밀	29	oof	yff	i
+몽땅	29	osl	ygb	i
+미토네	29	ovo	yn1	i
+백선다방	29	nv9	y6g	i
+버티커피	29	nvd	ybh	i
+빨간머리앤	29	npu	ygf	i
+빽다방익산 시청점	29	ocn	yib	i
+아미소	29	oer	y19	i
+아이갓에브리씽카페익산 시청점	29	oas	yj3	i
+아카페	29	owj	yqy	i
+어스플러그	29	ogo	y4r	i
+에스Class	29	nq8	yc5	i
+예밭	29	o9h	ybm	i
+오독오독	29	o46	y0e	i
+옥다방	29	on7	yn6	i
+위드유	29	oi1	y9n	i
+유엔아이베트남커피	29	nxi	xvn	i
+이디야커피익산 시청점	29	o78	yi9	i
+정류장카페	29	om8	y3n	i
+좋아서카페	29	nxi	xvn	i
+카페21	29	ohs	yej	i
+카페글피	29	obf	yn0	i
+카페오늘	29	ogl	yeh	i
+카페이룸	29	oeb	yhu	i
+커피그루	29	o3f	yio	i
+커피깡.패밀리	29	o1e	yp7	i
+커피산책	29	oko	yd4	i
+커피에진심인남자	29	ox9	yug	i
+투썸플레이스익산소라점	29	oo0	yjm	i
+풀멍목하	29	o1z	xxc	i
+플러스82 익산점	29	orq	ybe	i
+헤이유버터	29	oxq	ysp	i
+홍차이야기	29	o4i	xz7	i
+휘연당	29	oce	y58	i
+크라우드PC군산내흥점	24	rx5	ilq	j
+메가엠지씨커피군산신역세권점	29	s44	isd	j
+빽다방군산내흥점	29	s47	itr	j
+언포그	29	s3y	izg	j
+요플러스	29	s48	iwu	j
+우지커피군산내흥점	29	s3y	izg	j
+월드탑커피협동조합	29	rxa	il3	j
+카페153	29	rb6	i6a	j
+투썸플레이스군산역점	29	s49	iw1	j
+하이오커피군산내흥점	29	rwd	il5	j
+골프PC방	24	qgx	gdh	k
+역마차	29	qqo	g5y	k
+카페사밀	29	qre	gfn	k
+카페아르	29	qm3	g7s	k
+커피베이군산 터미널점	29	qre	gfn	k
+커피앤	29	qtf	g6b	k
+네박자노래연습장	23	o1g	n9n	l
+대야당구장	26	o47	n7c	l
+또봄	29	nz7	n90	l
+뮴	29	ohs	o24	l
+브라운카펫 대야점	29	o41	n6k	l
+빽다방군산 대야점	29	o20	n7z	l
+육교다방	29	o0a	ncr	l
+카페이어차	29	nyh	nqb	l
+커피마켓인앤아웃 대야점	29	o2a	n4j	l
+콩자커피	29	o41	n6k	l
+동학농민혁명기념재단	29	0	oo3	m
+21세기노래연습장	23	n5m	ywc	n
+SBS노래연습장	23	mvv	zi3	n
+강남스타일노래연습장	23	n82	z1s	n
+골드노래연습장	23	n5w	ywz	n
+궁노래방	23	n89	z2n	n
+남부노래연습장	23	mrc	ym5	n
+노리터노래연습장	23	n74	z0c	n
+땡칠이노래연습장	23	n7u	z1b	n
+별빛노래연습장	23	n8i	z2v	n
+보석노래방	23	ms9	ynp	n
+빵빵노래연습장	23	n67	yxm	n
+샾노래연습장	23	n7b	z0r	n
+소리쳐노래연습장	23	n6v	yz5	n
+수노래연습장	23	mqf	ypi	n
+와우노래연습장	23	mn3	yll	n
+필노래연습장	23	n8o	z39	n
+핫코인노래연습장동산점	23	n9p	z5p	n
+쉼터PC	24	n8o	z39	n
+크라우드PC동산점	24	mns	yw4	n
+하늘pc방	24	msk	yrp	n
+국제당구장	26	mns	yw4	n
+만점당구클럽	26	mmg	yjq	n
+메카당구클럽	26	n5e	yvv	n
+버호벤당구장	26	n58	yve	n
+빌당구장 코리아	26	n5w	ywz	n
+엠비씨당구클럽	26	n6v	yz5	n
+오페라당구장	26	mn3	yll	n
+찬스당구장	26	n3q	z4d	n
+해동당구장	26	n9v	z63	n
+공차이마트 익산점	29	mwp	yix	n
+더리터동산점	29	n1m	z78	n
+더리터평동로점	29	mrc	ym5	n
+더벤티 익산동산점	29	mvw	zhf	n
+도도한커피	29	n4b	yu2	n
+리더스컴퍼니	29	mub	zjn	n
+메가엠지씨커피 익산동산점	29	mr8	ynd	n
+메가엠지씨커피익산고래등 오거리점	29	n9i	z4w	n
+빽다방익산동산 제일점	29	mts	ykg	n
+새로이	29	n1e	yof	n
+스타벅스 익산동산DT	29	ms6	ykd	n
+오렌지카운티	29	mom	yf5	n
+온즈	29	mwt	yvu	n
+이디야커피	29	n8v	z3n	n
+이디야커피동 익산점	29	mpo	yre	n
+제일다방	29	mx4	yp7	n
+커피콩	29	n3s	ys1	n
+쿡커피컴퍼니	29	mtm	zai	n
+투썸플레이스익산유천생태습지공원점	29	mub	zjn	n
+하이브루스81	29	mwq	z64	n
+벗님넷	29	a5x	gs5	o
+알땅카페	29	8lt	jk5	o
+알랜드가든임대	29	8lt	jk5	o
+알랜드힐	29	8lt	jk5	o
+카페고마제	29	7yq	j3i	o
+더리터군산흥남점	29	q7y	g4i	p
+소풍가는날	29	q81	g63	p
+오니라	29	q6p	fyh	p
+우리공간카페	29	q7z	fyh	p
+토지마루	29	qdj	ggh	p
+둔율담	29	qtw	fsp	q
+가요노래연습장	23	na8	z7w	r
+돔노래연습장	23	na6	z3b	r
+둥지노래연습장	23	n8m	yzs	r
+물방울노래연습장	23	n68	yu9	r
+빙빙노래연습장	23	o3w	z41	r
+예쁨노래연습장	23	ne6	zbs	r
+오뚜기노래방	23	n8a	yyx	r
+유성노래연습실	23	n7c	yws	r
+추억노래연습장	23	n9h	z1m	r
+칸타타노래연습장	23	n75	ywc	r
+타임노래연습장	23	n6r	yut	r
+텐프로노래연습징	23	nch	z8l	r
+한남노래연습장	23	n5g	ysk	r
+한일노래연습장	23	n98	z11	r
+해피노래연습장	23	n7k	yx9	r
+PC런	24	n75	ywc	r
+달밤PC방	24	n8z	z0n	r
+메가맥스PC클럽	24	n7s	yxs	r
+준피시방	24	n8h	yue	r
+피씨데미안	24	n8z	z0n	r
+골드당구장	26	o2z	zbd	r
+브이아이피당구클럽	26	n73	ywd	r
+스마트당구장	26	n8a	yyx	r
+앗싸당구클럽	26	na0	z2x	r
+천운당구장	26	o3k	z4t	r
+형제당구장	26	nc4	z3t	r
+탑보드카페	28	n6d	yuo	r
+기와당 익산점	29	ng6	zbj	r
+너를만난오늘	29	na2	yrj	r
+데이롱이리신광점	29	nlq	yvw	r
+디저트39동산. 마동점	29	nc3	z5b	r
+로드메이플	29	nai	yzr	r
+마동25	29	nc2	yt5	r
+메가엠지씨커피익산마동풍경채점	29	ndd	zep	r
+백년의사랑	29	ngf	yo5	r
+백송다방	29	nfo	yn4	r
+부엉이식당&전통찻집	29	ncf	z6p	r
+브런치포유	29	njx	yp7	r
+브리즈커피	29	nyi	z4m	r
+빽다방익산마동풍경채점	29	ndd	zep	r
+설빙익산 마동점	29	n8t	z07	r
+엘미니	29	nke	zfj	r
+영이크레페	29	n6i	ytb	r
+오디너리커피마켓	29	na0	zek	r
+요아정익산 마동점	29	nac	z71	r
+일칠공팔	29	o5p	z1y	r
+청년카페	29	nnk	yfr	r
+카페1인칭	29	ne7	ynl	r
+카페우히	29	ndc	yru	r
+커피트리	29	n9l	zch	r
+투썸플레이스익산마동자이그랜드점	29	nq0	z2j	r
+소리새노래연습장	23	gub	nmw	s
+길당구장	26	gui	nlh	s
+김제지평선홀스랜드	26	g80	osx	s
+만경정거장	29	gsc	nmo	s
+미즈노씨네트리하우스카페	29	gx9	qas	s
+서화	29	gxg	noe	s
+아롬디_21	29	gxn	nn0	s
+카페60CM	29	gxa	nx1	s
+호두마루애견카페	29	g9g	r3l	s
+바브	29	pea	wtl	t
+러브PC방	24	r0i	fcv	u
+그로서리메리그린	29	r14	ff6	u
+카페우포타임	29	qy6	fh8	u
+허니하우스	29	qx0	fec	u
+강남노래연습장	23	ogb	x2y	v
+꾹코인노래연습장	23	oe7	x4n	v
+도쿄노래연습장	23	ok7	x47	v
+똥광노래연습장	23	ogm	x1z	v
+명품노래연습장	23	oj1	x4g	v
+별노래연습장	23	ohz	x0x	v
+시카고노래연습장	23	ojh	x2n	v
+시티노래연습장	23	ojh	x2n	v
+싸이노래연습장	23	ogb	x2y	v
+아싸노래연습장	23	nvw	xcx	v
+우주노래방	23	ohz	x0x	v
+케이팝노래연습장	23	ok1	x4v	v
+케이팝스타코인노래연습장	23	oj0	x1b	v
+코인노래연습장	23	nzr	xed	v
+킹코인노래연습장	23	ohb	x3z	v
+킹콩노래연습장	23	ois	x5c	v
+팔광노래연습장	23	ogm	x1z	v
+팡팡노래연습장	23	o85	xlf	v
+필통노래연습장	23	nwi	xd7	v
+더샾PC방	24	o41	xen	v
+맥스피드PC익 산본점	24	ohb	x3z	v
+맥스피드PC익산 2호점	24	okj	x33	v
+붐투	24	oj0	x1b	v
+샹떼PC방익산 모현점	24	o51	xga	v
+세계	24	oj0	x1b	v
+크라우드PC방	24	oca	wqz	v
+크라우드PC익산 모현점	24	o80	xha	v
+피씨싸롱 모현점	24	o66	xho	v
+월드락볼링장	25	ohp	x6n	v
+로얄당구클럽	26	ojh	x2n	v
+모현당구클럽	26	ofa	wzv	v
+미스터큐당구장	26	okj	x33	v
+수정당구장	26	o0u	xdv	v
+왕자당구장	26	oc7	xc6	v
+제이비캐롬클럽	26	o98	xm8	v
+팡팡당구장	26	okg	x79	v
+프라임Prime당구장	26	o5e	xhe	v
+해피당구클럽	26	o0x	xeu	v
+게임스타트	27	oe7	x4n	v
+뽑아볼까	27	o6d	xfg	v
+사이버오락실	27	oj1	x4g	v
+슈뽑마켓	27	o5r	xi9	v
+왕오락실 모현점	27	ogm	x1z	v
+1월14일카페	29	oe7	x4n	v
+LH유통	29	ofc	x5u	v
+거리에서다	29	oc8	xnr	v
+공차 모현점	29	ofc	x5u	v
+구움미가	29	o6r	xkc	v
+글로어익산 모현점	29	o3f	xdt	v
+꽃담	29	o0d	wug	v
+늘담	29	o4f	woe	v
+달리는커피익산 모현점	29	o9z	wrc	v
+더리터 모현점	29	o5s	xfa	v
+더리터익산배산점	29	o3r	wud	v
+더벤티익산 모현점	29	ofc	x5u	v
+디아	29	nzv	wu1	v
+디저트39	29	oj3	x9i	v
+루루베이크	29	od5	xi2	v
+마루팥빙수단팥죽 모현점	29	o2i	xfd	v
+마크브라운	29	o5z	wuy	v
+메가엠지씨커피익산 모현점	29	o0x	xeu	v
+메가엠지씨커피익산배산점	29	ojo	x1k	v
+메종210	29	oi2	xg0	v
+베이리프커피 모현점	29	o4e	woe	v
+블레스롤익산 모현점	29	ohz	x0x	v
+블루샥익산 모현점	29	ois	x5c	v
+빈스리치전국총판	29	o87	ww9	v
+빌리	29	o8h	woy	v
+빽다방	29	olj	x2b	v
+빽다방익산모현현대점	29	o37	xfm	v
+빽다방익산배산로점	29	ofe	x86	v
+설빙익산 모현점	29	ofy	x4f	v
+세인트실버	29	ocr	wqt	v
+셀렉토커피	29	nya	wzu	v
+스타벅스 익산모현	29	oaf	xc8	v
+스탠다드에프앤비시트러스 모현점	29	oo5	xiz	v
+신스토리	29	ojo	x1k	v
+아이스크림&커피	29	nv5	xcm	v
+엔제리너스익산 모현점	29	ojx	x7w	v
+엔제리너스커피	29	ojx	x7w	v
+엘블룸	29	obi	x6v	v
+우리두리	29	o96	x9s	v
+우주노래연습장	29	ohz	x0x	v
+월드스타	29	ohp	x6n	v
+윈썸커피	29	ob0	wtn	v
+이디야커피	29	ofa	wzv	v
+이리온	29	ofa	wzv	v
+임대	29	oa0	xb3	v
+자이언카페	29	o46	xbe	v
+제니카페	29	ohp	x6n	v
+쥬씨익산 모현점	29	o1w	xf6	v
+지티커피 모현점	29	ohp	x6n	v
+카페로제	29	os0	xnl	v
+카페봄봄익산 모현점	29	og3	x05	v
+카페온	29	ojy	xd5	v
+카페일리터 모현점	29	o5j	xd9	v
+카페코레아노	29	nt0	xfa	v
+카페프리	29	nwh	wzk	v
+커피마켓	29	ogm	x1z	v
+커피의온도	29	o9c	wpc	v
+커피플라워	29	o6g	wvg	v
+컴포즈커피익산 모현점	29	o7l	xh7	v
+컴포즈커피익산모현도서관점	29	obm	wqn	v
+텐퍼센트모현배산점	29	ohx	x0y	v
+텐퍼센트커피익산모현도서관점	29	o7z	woo	v
+텐퍼센트커피익산모현현대점	29	o95	xgc	v
+토담다방	29	ogv	xfs	v
+투썸플레이스익산 모현점	29	oa7	wwj	v
+트리플에이커피익산 모현점	29	o5w	x4k	v
+파스쿠찌 모현점	29	okj	x33	v
+하삼동커피	29	oj1	x4g	v
+할리스커피 모현점	29	oel	x2b	v
+익산시철인3종스포츠클럽	25	owf	xje	w
+가온플라워카페	29	owj	x23	w
+내너쉬하	29	ov9	xww	w
+아비토하우스	29	p7n	wv5	w
+어바웃커피	29	ox1	x0y	w
+오버차지	29	ori	x6k	w
+우리커피	29	ouy	x2n	w
+정	29	oy2	xmc	w
+청춘카페 1호점	29	oy0	xl1	w
+카페in-情전북익산시니어클럽	29	onl	x8n	w
+컴포즈커피익산배산점	29	okh	wlf	w
+컵앤커피	29	p2d	x58	w
+호두나무	29	p23	x2p	w
+드림	29	m10	vin	x
+이지커피마켓	29	n8i	vq5	x
+독도노래연습장	23	py3	fcy	y
+볼러스레인 군산점	25	pyj	f1n	y
+가브리엘대대클럽	26	pya	fe9	y
+문화당구장	26	qi8	ezz	y
+스타당구클럽	26	q7v	f0q	y
+위너당구클럽	26	py3	fcy	y
+프로당구재료	26	q7n	f52	y
+감성스토리카페	29	qb1	f6g	y
+더머거	29	q2z	f3z	y
+동백상회	29	qfg	f1b	y
+마중	29	q8r	f41	y
+사랑방커피솝	29	qj2	ezd	y
+쉼표	29	qhr	f37	y
+심콩	29	q7r	epy	y
+에이비씨커피 문화점	29	py3	fcy	y
+카페문화동	29	qjt	f21	y
+킹스키친	29	q7u	esv	y
+뮤즈노래연습장	23	o2r	djv	z
+뮤직cd노래연습장	23	o8y	dla	z
+엑스코인노래연습장	23	o8a	dmk	z
+쿨노래연습장	23	o8a	dlj	z
+팀노래연습장	23	o7d	dmh	z
+하나노래연습장	23	p1v	cvc	z
+sevenboxpc방세븐박스	24	o1o	dn0	z
+긱스타pc클럽	24	o19	dkw	z
+즐겨찾기PC	24	ozz	ct7	z
+크라우드PC군산대점	24	o2v	diz	z
+대명당구장	26	p1e	cse	z
+디케이당구클럽	26	nx7	dzv	z
+땡큐당구클럽	26	o7y	djg	z
+비전당구클럽	26	o9k	di5	z
+아지트당구클럽	26	o3m	dit	z
+타스코당구클럽	26	oa5	di6	z
+하나당구클럽	26	p1v	cvc	z
+해피데이당구클럽	26	o72	dih	z
+게임스타	27	o6x	dke	z
+고고존청소년게임랜드	27	o1c	dlz	z
+뽑기뽀끼	27	o68	dlp	z
+나무	29	o0c	dj9	z
+더리터군산대점	29	nud	dre	z
+레드햇49-5	29	ohy	e22	z
+메가엠지씨커피군산대점	29	o19	dkw	z
+메일빈	29	opv	cul	z
+몬주익213	29	nzj	e7d	z
+벨로마노	29	oda	e1v	z
+브런치카페여유를더하다	29	nz2	e7e	z
+브리덤브런치	29	ois	d0y	z
+빽다방군산대점	29	o2u	dks	z
+스윗라테	29	o7y	djg	z
+스타벅스 군산대	29	o2r	djv	z
+옹기종기땅콩빵	29	o46	e05	z
+유유카페	29	o46	e05	z
+유일방재산업	29	ois	d0y	z
+카페in	29	one	d9z	z
+카페게이트군산대점	29	o4b	dir	z
+카페루앤비	29	p1r	cxn	z
+카페수에르	29	ntz	e6a	z
+카페하임	29	nxx	e3e	z
+커피벨트	29	oda	e1v	z
+컴포즈커피군산미룡점	29	nzq	dwa	z
+케틀온	29	o0q	dua	z
+코지컴케이크	29	o8m	djr	z
+크레마	29	o03	e5o	z
+투썸플레이스군산미룡점	29	o62	dii	z
+하버브릿지커피숍	29	o3o	dkq	z
+하얀코끼리	29	nyh	e7q	z
+혼꼬락	29	o7d	djp	z
+클럽당구의성지	26	qj0	fux	10
+탑당구장	26	qq4	fzy	10
+까페미원동	29	ql9	fw0	10
+다정다감	29	qp4	fyo	10
+명다방	29	qoz	fy4	10
+선이네다방	29	qoq	fyr	10
+예쁘오/F5	29	qom	g0h	10
+정다방	29	qpt	fwn	10
+조용한흥분색까페미원동	29	ql9	fw0	10
+카페우디	29	qmw	ftg	10
+카폐건	29	qlc	fuf	10
+향다방	29	qp5	frx	10
+명품노래연습장	23	pjt	gzw	11
+로웰PC	24	pia	gfx	11
+스타피씨	24	pve	gpd	11
+큐당구클럽	26	pci	guq	11
+샌즈라운지보드카페	28	pkp	h6w	11
+더리터 미장점	29	pit	h4v	11
+더리터군산파인빌점	29	pui	gpc	11
+더벤티군산 미장점	29	pav	h75	11
+동네커피군산 미장점	29	pkp	h6w	11
+리리프	29	pq6	gqy	11
+메가엠지씨커피군산미장초교점	29	pih	gpt	11
+메가엠지씨커피군산세무서점	29	pj0	h5y	11
+문스톤12 MoonStone12	29	pg2	gyd	11
+미장상회	29	pju	h2n	11
+스타벅스 군산경포천	29	puj	gjt	11
+엠티티카페 군산점	29	pcs	hdv	11
+이디야군산 미장점	29	pjc	go9	11
+카페남다른 데일리	29	pcv	hes	11
+카페미장	29	pg8	gtn	11
+커피902	29	pdg	hds	11
+컴포즈커피군산 미장점	29	pie	gnj	11
+콩카페군산 미장점	29	pm1	h03	11
+프레드	29	pn6	go6	11
+할리스커피군산 미장점	29	pve	gpd	11
+호응	29	pp6	gp9	11
+더리터백구점	29	jtm	zhd	12
+더휴카페전북농촌융복합산업경영체협동조합	29	ipm	10mx	12
+베르데	29	jw4	zct	12
+카페109	29	jtn	zf4	12
+카페담길	29	ipz	11g9	12
+꼬순내카페	29	gti	ste	13
+르플로	29	gw8	v62	13
+모리커피김제백산점	29	gqm	sxx	13
+빠뽕	29	g1b	tqv	13
+아프리카커피백산점	29	fph	usk	13
+커피방앗간	29	5ik	lfp	13
+하얀숲으로	29	f0c	tge	13
+법인휘게팜	29	d6y	vty	14
+대양푸드파스쿠찌변산해수욕장점	29	3a2	1e8	15
+바이썬카페	29	2mf	f9	15
+변산애	29	2b7	1by	15
+어쩌다D저트	29	2dx	8p	15
+이로다방	29	21j	1dr	15
+챌린지테마파크	29	4o5	36s	15
+카페마사	29	2by	0	15
+카페쿠숑	29	3gd	1jm	15
+카페테리아	29	4v6	3ro	15
+파인커피	29	1zs	cn	15
+피크커피	29	2xc	1ql	15
+힘자리힐링허브	29	38z	1d9	15
+다연전통차&꽃차	29	9bv	qfy	16
+라이프소스벽골제점	29	9bv	qfy	16
+삼거리커피	29	7rd	pqh	16
+아로하츄러스	29	9bv	qfy	16
+강남노래연습장	23	pc4	110o	17
+궁노래연습장	23	p2q	110x	17
+날라리노래연습장	23	pbm	10z6	17
+날라리타운노래연습장	23	pbm	10z6	17
+도쿄노래연습장	23	pad	10y6	17
+똥광노래연습장	23	pci	110l	17
+럭셔리노래연습장	23	pa9	10xk	17
+백제노래연습장	23	p9c	10zk	17
+별노래연습장	23	pab	110v	17
+부송노래연습장	23	ozb	110e	17
+뿅가노래연습장	23	pc4	10z1	17
+샤인노래연습장	23	p3y	10s7	17
+야놀자노래연습장	23	pbp	110r	17
+에이스노래연습장	23	ox3	10ry	17
+에코코인노래연습장	23	p3s	110p	17
+예쁨노래연습장	23	ozb	1130	17
+오페라노래연습장	23	p0h	110d	17
+왕과비노래연습장	23	p3e	110r	17
+우주노래연습장	23	pbh	10y4	17
+제일노래연습장	23	p9z	10v3	17
+짱가노래연습장	23	p1p	1113	17
+천지노래연습장	23	ozj	111j	17
+콤비노래연습장	23	p4l	11rp	17
+크리스탈노래연습장	23	pa3	10wb	17
+투데이노래연습장	23	pbm	10z6	17
+투투노래연습장	23	p0u	10yb	17
+티노래연습장	23	pa6	10wx	17
+행복노래연습장	23	p02	10st	17
+메타PC	24	ozb	110e	17
+쉐프PC 익산부송점	24	pe8	10w8	17
+아이센스리그PC방 익산부송점	24	ozf	10zk	17
+욜로PC방익 산본점	24	ozh	110v	17
+제로100PC	24	p3y	11nv	17
+크라우드PC방부송점	24	pb7	10w4	17
+팀PC방	24	ozb	1130	17
+OK당구장	26	p6x	11lt	17
+구슬당구장	26	ovn	10t6	17
+부송당구장	26	p1p	1113	17
+씨제이아이당구장	26	p6c	10vs	17
+에스비에스당구클럽	26	paj	10zb	17
+월드당구장	26	pc4	10z1	17
+제일당구클럽	26	ozf	10zk	17
+힐링당구클럽	26	pba	10xe	17
+럭키팡팡	27	p05	10xw	17
+별빛팡팡	27	p0n	10zv	17
+30초커피부송점	29	pag	119h	17
+공감카페	29	ozs	11n2	17
+공차부송점	29	p62	10xl	17
+기기커피 익산부송점	29	pb7	10ws	17
+다가온	29	pen	1105	17
+더리터부송점	29	p0u	1131	17
+더벤티 익산부송점	29	p05	114j	17
+더벤티익산 어양점	29	pd9	10mv	17
+더벤티익산부송라온점	29	poe	10s8	17
+디저트39부송점	29	pe8	10w8	17
+라라브	29	p9c	11bn	17
+메가엠지씨커피 익산부송점	29	paj	10zb	17
+메가엠지씨커피익산부송우남점	29	p4v	11nf	17
+메가엠지씨커피익산부송우체국점	29	ozf	10zk	17
+밀리브라운	29	p0s	11b9	17
+바닐라크림	29	p8l	118x	17
+브루:온	29	q4l	104p	17
+빽다방익산부송오투점	29	p7f	11ln	17
+빽다방익산부송주공점	29	pd9	10mv	17
+사파이어	29	p8o	10zo	17
+설빙 익산부송점	29	p62	10xl	17
+쉬즈베이글	29	pd4	10lh	17
+스윗앤샷 익산부송점	29	p5w	11at	17
+스타벅스 익산부송	29	ot5	112i	17
+율	29	p1a	11iu	17
+읍천리382 익산점	29	pew	10u3	17
+이리오샌	29	pbo	1177	17
+제이제이인터내셔날	29	ose	114x	17
+쪼맨한맘달sanyachocafe	29	p1c	1116	17
+참살이협동조합커피여행	29	pcf	10x5	17
+채온	29	p8o	10zo	17
+치미	29	ose	11ge	17
+카페218	29	oq6	118l	17
+카페글램	29	pb6	113p	17
+카페윤	29	p5q	11m0	17
+카페파스쿠찌 익산부송점	29	pbp	110r	17
+카페플로우	29	pbn	117l	17
+커프레소	29	p8g	10ql	17
+커피공감	29	p01	10wg	17
+커피마켓인앤아웃부송점	29	p8l	11kk	17
+커피타임	29	ozm	115r	17
+커피플라워	29	p6f	11fl	17
+컴포즈커피	29	p0n	10zv	17
+컴포즈커피익산부송라온점	29	po5	10ov	17
+클로이데이	29	p49	1104	17
+텐퍼센트커피 익산부송점	29	p9c	10zk	17
+티파니에서아침을	29	ozu	10ve	17
+폴라리스	29	pew	10u3	17
+하늘천따지	29	ps1	10v1	17
+하삼동커피부송점	29	p13	11cd	17
+할리스커피부송점	29	pa9	10xk	17
+사이공노래연습장	23	71l	hde	18
+울랄라노래연습장	23	794	hg5	18
+허밍코인노래연습장	23	72t	ho2	18
+낭주골당구장	26	7d4	hkg	18
+매니아당구장	26	72o	hlm	18
+묘기당구장	26	768	h37	18
+상상당구장음식점	26	6x9	h9f	18
+스카이당구클럽	26	74j	hhj	18
+아담당구클럽	26	6wg	hq2	18
+한게임당구클럽	26	708	he4	18
+뽀바뽀바	27	77g	hik	18
+뽑기랜드	27	72s	hng	18
+뽑기일번가	27	71z	hoj	18
+그로브	29	6l0	hqv	18
+꽈배기진 부안점	29	70b	hc2	18
+나우커피전북 부안점	29	6zk	hp0	18
+나폴리아노	29	7a7	h4o	18
+다인	29	77w	h48	18
+달달쭈봉	29	6jx	hsj	18
+더리터 부안점	29	72n	hk2	18
+더치앤빈 부안점	29	6x7	hdh	18
+데미안	29	7ha	hgf	18
+데이스프링	29	7i9	h4t	18
+드봉	29	6so	h2f	18
+라떼야커피	29	712	hai	18
+마실전통찻집	29	714	h80	18
+매화풍류마을협동조합	29	7eb	hcj	18
+메가엠지씨커피전북 부안점	29	722	hhh	18
+메가엠지씨커피전북부안미소가애점	29	6ra	hje	18
+벌크커피부안읍점	29	6wz	gzi	18
+법인수동의보감다도방	29	79p	him	18
+봉덕리크래프트스튜디오	29	6d3	gzj	18
+부루니카페	29	79r	hfo	18
+붓카페	29	7gv	h7l	18
+브릭스	29	7f2	hcl	18
+빛나는별	29	7fv	hfr	18
+빽다방전북 부안점	29	75j	h9b	18
+산호다방	29	78f	hew	18
+선은재카페	29	85r	hk3	18
+소나타	29	6x3	h5b	18
+순수유	29	6uc	hbz	18
+스텐다드	29	79p	hti	18
+아리	29	6v8	h93	18
+아트까페	29	73r	hd4	18
+약속다방	29	79r	hfo	18
+에덴한방차	29	7ev	hc6	18
+오롯	29	79o	gqt	18
+이디야부안석정로점	29	6pr	hji	18
+이디야커피전북 부안점	29	71e	hhn	18
+이레커피꽃을피우다	29	6zd	hc5	18
+전통찻집연	29	6zd	heq	18
+청자다방 부안점	29	719	hji	18
+초이네	29	7eh	h5l	18
+촐라체	29	7ld	h6y	18
+카페멜로우	29	756	hnd	18
+카페별찌	29	6qf	h94	18
+카페보너	29	6pl	h25	18
+카페오지	29	7gf	hc6	18
+커피베이 부안점	29	7a9	him	18
+컴포즈커피부안 터미널점	29	76e	hh9	18
+클래스카페융	29	74g	h9m	18
+키아로	29	7fh	h7v	18
+텐퍼센트커피	29	6x3	h8g	18
+투썸플레이스전북 부안점	29	74j	hhj	18
+프리모커피숍	29	6xg	hok	18
+피카	29	6on	ht8	18
+핑거송커피	29	7gk	guy	18
+하영곳간	29	6pw	hfo	18
+할리스커피 부안점	29	6s0	hja	18
+현대네김치	29	77t	h4y	18
+홍익테이블	29	76i	h25	18
+삐용노래연습장	23	ng4	1d5	19
+더벤티군산비응점	29	nht	1cp	19
+쎄븐스카이	29	nez	198	19
+카페또	29	njl	1nf	19
+카페비응도	29	nm9	1hf	19
+커피아일랜드	29	nh2	1c8	19
+커피하우스	29	nkl	1rv	19
+골든글로리	29	prh	i9w	1a
+더리터커피사정점	29	pqw	ifo	1a
+유유	29	pnf	igm	1a
+차담소	29	pdi	i2f	1a
+하버브릿지	29	piv	ihy	1a
+나도노래연습장	23	ppq	cu8	1b
+선녀노래연습장	23	pqq	dfb	1b
+오성노래연습장	23	pvl	cz6	1b
+칸노래연습장	23	ptf	dfw	1b
+한음노래연습장	23	psq	d5a	1b
+따따PC방	24	psz	cy8	1b
+슈가PC	24	pmh	cr9	1b
+인터넷카페	24	pls	cz7	1b
+J당구클럽	26	pls	cz7	1b
+아트당구클럽	26	pt2	cwd	1b
+웰빙당구장	26	po2	cz8	1b
+산북아지트게임존	27	psm	czo	1b
+제이코노코노	27	pq8	d0m	1b
+15.6커피숍	29	prg	d91	1b
+더리터군산공항로점	29	pnv	byk	1b
+더리터군산산북점	29	p1r	cjx	1b
+더벤티군산산북점	29	ptf	dfw	1b
+디저트빙	29	p1r	cjx	1b
+베르나	29	ov0	cgo	1b
+아프리카커피가게산북점	29	pc6	d1q	1b
+에이비씨커피산북 1호점	29	oye	bg7	1b
+이디야산북서해랑점	29	pbi	czx	1b
+이디야커피	29	pvi	dej	1b
+잼있는날	29	pjx	d0y	1b
+카페본	29	qfc	cn0	1b
+카페안셀프스튜디오하루	29	ptf	dfw	1b
+텐퍼센트커피군산산북점	29	pu3	cqe	1b
+대길부동산	29	s51	1045	1c
+메이드인헤븐	29	s3d	1059	1c
+강남노래연습장	23	qi3	fdv	1d
+백곰가족노래연습장	23	qkx	fh3	1d
+처녀노래연습장	23	qgk	fti	1d
+칠공자노래연습장	23	qfk	fbr	1d
+라라PC방	24	qdt	fmj	1d
+여의주당구장	26	qj0	ffu	1d
+더리터삼학점	29	qfy	fcu	1d
+삼학레코드	29	qj4	fof	1d
+손수당	29	qci	fiz	1d
+초로	29	qc6	fhb	1d
+카페편지를쓰다	29	qos	fow	1d
+부안아리울승마장	26	39s	cfm	1e
+까페미뇽	29	24k	b63	1e
+우덕기록문화관	29	3s5	cu5	1e
+장미다방	29	6aa	brw	1e
+조청	29	69g	bq5	1e
+카페망고로움	29	69g	bq5	1e
+구구씨엘커피숍	29	qwt	rpk	1f
+커피마룡	29	s4y	rgs	1f
+휴개소	29	rg1	rux	1f
+더리터커피김제 병원점	29	d8u	sot	1g
+더휴	29	d4b	sim	1g
+라이프소스	29	d7v	slk	1g
+법인두레마을김제전통 시장점	29	cy3	sp8	1g
+빽다방김제 시청점	29	d8x	spx	1g
+대우노래연습장	23	qaw	ffo	1h
+쌍화당	29	q77	fgn	1h
+엘씨엘	29	q5j	fs3	1h
+플레이스PLACE802	29	q7y	fgq	1h
+탁류길서리	29	qsd	fh8	1i
+해뜨는집	29	qry	fje	1i
+천구레포츠타운	26	ff0	nmz	1j
+성이랑덕이랑	29	ee6	ms1	1j
+미르식품	29	qql	onl	1k
+식물카페초록	29	qa9	nw2	1k
+가빈노래연습장	23	px7	d3o	1l
+마마노래연습장	23	q3f	d3y	1l
+별밤노래연습장	23	pye	czw	1l
+어울림2노래연습장	23	q31	d2i	1l
+어울림노래연습장	23	q31	d2i	1l
+윤정이노래연습장	23	q3j	d2u	1l
+하늘채노래연습장	23	q3j	d2u	1l
+허니문노래연습장	23	pz9	d9o	1l
+허스키노래연습장	23	q2g	d5c	1l
+로얄PC방	24	pyy	d1e	1l
+여우PC	24	px6	cr5	1l
+제우스PC방소룡점	24	pwz	dez	1l
+지니PC방	24	pwe	cyb	1l
+프라임pc방	24	qjw	d4i	1l
+골든벨	26	q52	cru	1l
+만남당구클럽	26	qdo	cym	1l
+미르당구장	26	px1	d6s	1l
+우정당구장	26	q3j	d2u	1l
+킹당구클럽	26	pz9	d9o	1l
+퍼팩트캐롬클럽	26	q4g	d27	1l
+하이런당구클럽	26	pwh	daz	1l
+해태당구클럽	26	qjw	d4i	1l
+황제당구클럽	26	px5	czw	1l
+불나방게임랜드	27	q3f	d3y	1l
+뽑아방	27	px5	d16	1l
+그리고	29	qu0	dks	1l
+까미노	29	qdd	dbm	1l
+달콤한하루	29	pyy	d1e	1l
+더리터군산소룡점	29	q2c	d81	1l
+더벤티소룡점	29	qdo	cym	1l
+뚱리터	29	qyd	d9o	1l
+라이크라이크라이크	29	qel	d98	1l
+모어	29	qdd	dbm	1l
+바이올렛	29	qck	czs	1l
+빽다방군산소룡점	29	qen	czn	1l
+소원의항구	29	q0k	d1z	1l
+소하정	29	q3x	d1w	1l
+아바하우스	29	q7t	csz	1l
+알럽커피	29	qsz	dli	1l
+에이비씨커피소룡점	29	qfo	d30	1l
+에이스다방	29	q3q	cun	1l
+온리세이프티;커피	29	qel	d98	1l
+임대	29	q4v	d2y	1l
+정성	29	q3v	d62	1l
+카툰명가만화카페	29	q57	d9m	1l
+카페511	29	qzp	dlm	1l
+포트카페	29	qka	967	1l
+현카페	29	qgd	dco	1l
+김현희커피연구소	29	qrq	ek0	1m
+커피볶는집	29	qrn	egj	1m
+서부노래연습장	23	nrj	x9h	1n
+수정노래방	23	nuc	x00	1n
+PC방	24	nv5	wy5	1n
+킹콩pc방	24	ntt	x1g	1n
+송학당구클럽	26	ns8	x7k	1n
+더리터익산송학점	29	nvl	wwt	1n
+메종드브아	29	no4	xdl	1n
+미당	29	nzf	wh3	1n
+빽다방익산역 서부점	29	nor	xd0	1n
+이디야커피송학점	29	ne1	wxi	1n
+주호공간	29	ny4	wt8	1n
+카페DAON	29	nrs	wa6	1n
+커피플라워	29	o17	wjs	1n
+럭셔리수노래연습장	23	pnd	fx9	1o
+롯데노래영상	23	pnx	fx9	1o
+수송노래연습장	23	pi6	fzh	1o
+수송노래연습장2	23	pi6	fzh	1o
+수송노래연습장3	23	pi6	fzh	1o
+엔젤스코인노래연습장군산 수송점	23	pmb	fvi	1o
+엠지코인노래연습장	23	pmv	fwq	1o
+오투노래연습장	23	pay	frs	1o
+오투노래연습장2	23	pay	frs	1o
+우리들노래연습장	23	q1e	fsg	1o
+짱노래연습장	23	q02	fw7	1o
+첼로노래연습장	23	pi7	g01	1o
+퀸코인노래연습장	23	pp5	fsl	1o
+킹코인노래연습장	23	pp2	fwk	1o
+탑코인노래방	23	pma	fx9	1o
+티지노래연습장	23	pmb	fwq	1o
+힐링노래연습장	23	pfq	fvb	1o
+레벨업PC방 군산점	24	pgk	fsp	1o
+로이피시방	24	pp2	fx5	1o
+스테이PCCAFE 수송점	24	paz	fr5	1o
+제우스PCcafe	24	pmb	fwq	1o
+퀸PC방	24	pp5	fsl	1o
+티티PC	24	pp2	fwk	1o
+해피로PC	24	pyh	g5l	1o
+허브PC죤	24	pai	fr3	1o
+군산볼링장	25	pws	fqy	1o
+풍산	25	p3k	g5n	1o
+명품당구클럽	26	pan	fx2	1o
+수송당구클럽	26	pp5	fsl	1o
+에스제이빌리어즈클럽	26	p5j	fr4	1o
+엠제이포켓당구클럽	26	pq9	fwf	1o
+위드당구클럽	26	pdu	fr5	1o
+체이스당구클럽	26	pc4	fsx	1o
+포스당구클럽	26	pgv	fff	1o
+봉봉스테이션군산 수송점	27	pma	fx9	1o
+슈팅오락실	27	pnx	fx9	1o
+어흥어흥군산 수송점	27	po8	fvf	1o
+인형나라	27	pp2	fvl	1o
+쿵게임랜드군산 수송점	27	pnd	fwp	1o
+토이즈팝인형뽑기	27	pp2	fvl	1o
+셜록홈즈방탈출군산 수송점	28	pnd	fx9	1o
+큐브보드게임카페군산 수송점	28	pp2	fx5	1o
+공차군산 수송점	29	pp2	fvl	1o
+군산바나컴퍼니	29	pi9	g4n	1o
+군산커피가게	29	p8o	fx2	1o
+그린앤티	29	prc	frn	1o
+꽃순정	29	p8u	g3x	1o
+꽃잎	29	p6j	fek	1o
+노마드	29	pfj	frn	1o
+다옴	29	pci	fyh	1o
+더리터군산 수송점	29	psv	fwx	1o
+더벤티군산 수송점	29	pgu	g44	1o
+더벤티수송 제일점	29	psd	fq6	1o
+더블현	29	pqb	fx4	1o
+디노엘	29	pj1	g40	1o
+디바제에스프레소바	29	pec	fx5	1o
+디저트39군산 수송점	29	pgr	g07	1o
+로이카페	29	pp2	fx5	1o
+루크11:9	29	pe3	g0p	1o
+리얼타임	29	p9z	g4s	1o
+마스터플랜군산 수송점	29	p5f	fcv	1o
+마실	29	pd1	fyf	1o
+만족커피	29	p5h	fpa	1o
+맘스미니카페	29	pdu	fr5	1o
+메가엠지씨커피군산 수송점	29	pys	g3v	1o
+메가엠지씨커피군산수송 롯데점	29	pmb	fvi	1o
+메가엠지씨커피군산수송오투점	29	pgv	fff	1o
+바빈스커피군산 수송점	29	pwk	fz1	1o
+백년분식	29	pty	fp0	1o
+버터문	29	pc6	ffy	1o
+베리몽땅	29	p8n	fmr	1o
+봉명동내커피	29	pfo	fst	1o
+브레드샵	29	pe4	g4q	1o
+블랙워터	29	p7w	fyg	1o
+블루본즈	29	pan	fx2	1o
+빽다방군산 수송점	29	pmv	fx7	1o
+샬롬카페	29	p07	g31	1o
+서천프린스	29	pzf	g9i	1o
+설빙군산 수송점	29	ps3	fvb	1o
+송송	29	p7d	fop	1o
+순수그릭	29	psb	frr	1o
+스타벅스 군산수송	29	pi4	fye	1o
+스타벅스 군산수송DT	29	p35	fra	1o
+스티그마617	29	pb3	fsy	1o
+스푼케이크	29	pae	fzm	1o
+시스터즈카페	29	pew	g3m	1o
+아꼬미붕어카페군산 수송점	29	pg0	fyg	1o
+아도이베이커리	29	pcf	g0a	1o
+아메리칸트레일러 수송점	29	pp2	fvl	1o
+아프리카커피초콜릿	29	pgt	fdk	1o
+아프리카커피초콜릿 수송점	29	py7	fj4	1o
+와플반트	29	pzy	fv4	1o
+요거냥	29	p9y	fz7	1o
+우지커피군산 수송점	29	p3k	g5n	1o
+원스타임오프 군산점	29	pr3	fif	1o
+원유로스페셜티점 군산지곡	29	oxx	ft3	1o
+위치커피수송 2호점	29	psi	fp7	1o
+이디야 수송점	29	pgk	fr3	1o
+이디야커피군산 신시가지점	29	pqb	fx4	1o
+이야기꽃	29	q0u	fjx	1o
+저스트커피로스터즈	29	psy	fq3	1o
+전북군산지역자활센터생선선생	29	pz0	fj2	1o
+제스트커피로스터즈	29	pnd	g4q	1o
+조이룸카페	29	pmu	fvi	1o
+주동협력에덴커피숖	29	q0k	gf7	1o
+카페542	29	pq9	fql	1o
+카페게이트군산 수송점	29	pjt	fsy	1o
+카페긱	29	pdm	g2w	1o
+카페디데이	29	p6e	fr3	1o
+카페모카	29	pd2	ffv	1o
+카페몽슈슈 군산점	29	pf2	fvd	1o
+카페브루노	29	pd2	g1d	1o
+카페비CafeB	29	pdl	g1e	1o
+카페삐삐	29	pwk	fz1	1o
+카페소네트	29	pr0	fqj	1o
+카페위브	29	pj7	fp2	1o
+카페인	29	p6z	g08	1o
+카페인중독 수송점	29	pi6	fzh	1o
+카페일리터 군산점	29	pk9	g4p	1o
+카페일리터 수송점	29	py8	ftb	1o
+카페티투스	29	pc5	g2i	1o
+카페포멜로	29	q1t	fvc	1o
+커피베이군산 수송점	29	pye	fh9	1o
+커피브라운	29	p94	fdo	1o
+커피콩초코콩	29	pg1	ffy	1o
+컴포즈커피군산수송 중앙점	29	pp5	fsl	1o
+케크케크베이커리	29	pfm	g1c	1o
+탐엔탐스커피	29	puw	ft0	1o
+테라커피군산 수송점	29	pp2	fvl	1o
+텐퍼센트커피군산수송오투점	29	pcv	fr2	1o
+텐퍼센트커피수송비발디점	29	p99	g40	1o
+투썸플레이스군산수송	29	pa3	fsy	1o
+페일	29	pfo	fst	1o
+포엠커피	29	pg1	fzk	1o
+퐁치커피익스프레스군산 수송점	29	pvp	fpk	1o
+프랭크커핀바 군산점	29	pa1	fx3	1o
+하늘바다	29	owq	ggu	1o
+하비섬	29	pc9	gcg	1o
+하삼동커피군산 수송점	29	pgu	g33	1o
+할리스커피군산 수송점	29	pp2	fwk	1o
+호타가마솥수제전통차	29	p7r	fpv	1o
+커피마켓군산대점	29	nck	dip	1p
+X코인노래연습장	23	p79	ykd	1q
+X코인동전노래연습장	23	p79	ykd	1q
+고고싱어동전노래연습장	23	p8r	yko	1q
+배트맨노래연습장	23	pa2	yjt	1q
+빅코인노래연습장	23	p9w	yiw	1q
+신세계노래연습장	23	p99	yhz	1q
+톱스타노래연습장	23	ovq	yoy	1q
+헐크노래연습장	23	pbq	yix	1q
+더엑스PC방원광대점	24	pd8	yfc	1q
+샹떼PC방익산원광대점	24	p72	yhp	1q
+세븐박스	24	p79	ykd	1q
+스마일PC	24	p72	yhp	1q
+피시데미안	24	p7j	yji	1q
+피씨싸롱	24	pef	yf5	1q
+11번가포켓클럽	26	p79	ykd	1q
+고양이	26	p7u	yig	1q
+서너그룹	26	pc8	yjd	1q
+업소명없음	26	pdc	yhy	1q
+에이스당구클럽	26	pg6	yds	1q
+일레븐스트리트	26	p7j	yji	1q
+큐당구장	26	pa8	yj2	1q
+큐빌리어즈	26	pd8	yfc	1q
+더뽑기 대학로점	27	p6n	ypo	1q
+럭키팡팡	27	p8v	yjn	1q
+뽀뽑뽀	27	p8v	yjn	1q
+고무인카페	29	pdj	ye3	1q
+고유	29	p9n	ygo	1q
+공차원광대 병원점	29	plm	yx4	1q
+김민성커피	29	p25	yhq	1q
+꼬뜨도르	29	pw3	z56	1q
+꼬치앤주스	29	pdo	ygv	1q
+다락방	29	p9c	yeh	1q
+다온유통	29	oy2	yc3	1q
+더리터원광대점	29	pi6	ydh	1q
+더벤티익산원광대점	29	pbj	yjf	1q
+디저트39	29	phe	yfs	1q
+띵똥와플	29	pdf	yg4	1q
+로컬커피	29	pcp	yh7	1q
+루체른펍	29	p7l	yi8	1q
+리틀버드	29	p6z	z37	1q
+리틀빗	29	p7q	yxi	1q
+릴렉스인더블랙브릭	29	p5o	y8y	1q
+마루에다	29	phr	yai	1q
+메가엠지씨커피원광대점	29	pdp	yg5	1q
+미강	29	p79	ykd	1q
+봉명동내커피	29	p11	yfq	1q
+블루포트원광대사범관점	29	q2x	ypi	1q
+비밀정원	29	pe7	yk2	1q
+빈앤빈	29	per	yih	1q
+빽다방원광대점	29	pgr	yhl	1q
+사랑채썸	29	p78	ymb	1q
+상상락원익산원광대점	29	p8b	yjh	1q
+서우나무	29	p2w	z03	1q
+설빙원광대점	29	pdc	yhy	1q
+셀렉토커피원광대점	29	p9x	yek	1q
+수제전통차	29	p5z	ymj	1q
+스로우1002	29	phv	y8i	1q
+스윗스토리	29	p93	ydz	1q
+스타벅스 익산원광대	29	ph3	ygu	1q
+스푼케이크 익산점	29	p7c	yp7	1q
+신동커피	29	ph0	yds	1q
+싸구려	29	pd1	ygp	1q
+아이라이크	29	piy	z01	1q
+알엠cafe	29	pdw	yy7	1q
+알엠카페	29	plm	yx4	1q
+유메이크미	29	p2s	ygo	1q
+정정방방	29	p7i	ylx	1q
+쥬씨차얌익산원광대점	29	ph0	yhd	1q
+지금여기	29	p7l	yc3	1q
+차마시는뜰	29	pb1	yk6	1q
+카페늘봄	29	paz	z73	1q
+카페이리당	29	peu	yub	1q
+카페인중독익산원광대점	29	pax	ynw	1q
+카페케냐	29	p2l	ytk	1q
+커피395	29	pff	yw5	1q
+커피콩	29	peh	ygi	1q
+커피핑크	29	pgn	yih	1q
+커피홀릭	29	pp9	y3t	1q
+컴포즈커피익산원광대점	29	pg8	yin	1q
+큐알카페	29	p4h	yn7	1q
+토리양과	29	p2d	yww	1q
+투썸원광대학병원	29	plm	yx4	1q
+투썸플레이스원광대점	29	p97	yig	1q
+판다샵	29	pc8	yjd	1q
+프롬그린	29	pe4	yh2	1q
+프리즘	29	oym	yye	1q
+플레르	29	p7c	yp7	1q
+하삼동커피원광대점	29	p8q	yk7	1q
+한나P21.1	29	p58	yil	1q
+황토다원	29	pst	z3m	1q
+군산시니어클럽웰빙카페	29	r55	g1x	1r
+방자전	29	r2w	g7o	1r
+봉's커피	29	r23	g3g	1r
+봉`s커피	29	r23	g3g	1r
+인커피	29	r7i	g4f	1r
+카페2F	29	r2w	g7o	1r
+카페SalTyThirTy	29	r37	g24	1r
+토스트엔커피하우스	29	qyq	g74	1r
+콩코인노래방	23	q5b	yo2	1s
+늑대와여우PC라운지	24	q6x	yck	1s
+심플PC방	24	q46	yn2	1s
+인터넷스쿨PC방	24	q5b	yo2	1s
+로하ROHA	29	q4c	xfj	1s
+베블	29	q98	ydr	1s
+생활커피원광대점	29	q5b	yo2	1s
+에덴의정원	29	qfr	xl6	1s
+카페901	29	q40	ynt	1s
+하우	29	pyx	xi9	1s
+케이트	26	r6v	fkr	1t
+8月의크리스마스	29	rba	fa8	1t
+과일아쥬스해	29	rah	fbp	1t
+국일다방	29	r8a	fgn	1t
+군산과자조합1939	29	r9y	fcy	1t
+신민회	29	r7c	fee	1t
+카페동행	29	r71	fiq	1t
+커피공방	29	r8z	f8i	1t
+커피앤플라워	29	r71	fiq	1t
+커피콩콩	29	r73	fih	1t
+해적들과커피	29	r95	fd2	1t
+회현커피part2	29	r8i	fdy	1t
+신궁뮤직홀	23	4ak	t1e	1u
+신바람노래홀	23	49s	t39	1u
+신세계노래연습장	23	42e	t47	1u
+에스티아이당구클럽	26	49y	t3n	1u
+헐리우드당구장	26	4bg	tee	1u
+고담	29	47w	sy0	1u
+메가엠지씨커피정읍신태인점	29	4a9	t5m	1u
+벌크커피신태인점	29	48e	t1y	1u
+보리다방	29	4cz	t5c	1u
+브루밍	29	4dj	t7j	1u
+카페오즈	29	47m	sxa	1u
+커피스토리지	29	48w	t09	1u
+황금찻집	29	410	t2q	1u
+올스타노래연습장	23	cyb	tzc	1v
+전국노래연습장	23	cz3	twl	1v
+드래곤PC	24	qo5	f26	1v
+아이센스리그PC방김제 본점	24	d2x	u0b	1v
+엔큐브PC 김제점	24	d42	tty	1v
+C&L당구클럽	26	d0q	txl	1v
+호빈당구장	26	d2g	u2b	1v
+그레인뱅크	29	ccy	u9x	1v
+꽈배기진김제 신풍점	29	czn	u0a	1v
+더리터김제 신풍점	29	d0p	u3k	1v
+더쌀랩곳간	29	d06	tt5	1v
+도작과자점	29	cqi	ttj	1v
+라운지125	29	d0q	txl	1v
+리틀터틀	29	qpz	esw	1v
+만랩커피 김제점	29	d42	tty	1v
+모어	29	ckw	tp4	1v
+목련다방	29	cn7	thw	1v
+솔리드	29	cw0	txz	1v
+시암커피	29	cbk	tmv	1v
+아뜰리에일상	29	crr	tzz	1v
+에유	29	ct5	tub	1v
+카페404	29	c60	tlg	1v
+카페빅스	29	d10	twa	1v
+클로버	29	cq9	tup	1v
+태랑1918	29	cfj	uds	1v
+협동조합더클래식	29	cr7	u1t	1v
+후르츠모스트 군산점	29	qpn	f3h	1v
+기기커피 신흥점	29	o6r	10ts	1w
+더리터 신흥점	29	nid	1044	1w
+빌라드네이쳐	29	o26	11d2	1w
+소설여행	29	r6j	f01	1w
+숨은그림책방	29	r95	f0u	1w
+앵두나무	29	r7b	ez3	1w
+카페라이즈	29	oa9	1179	1w
+테루아커피	29	o6r	10sg	1w
+포트캔커피익산 1호점	29	nkc	103j	1w
+강남노래연습장	23	p12	1082	1x
+고래고래노래연습장	23	p12	109t	1x
+그린노래방	23	ojs	10a6	1x
+금강노래연습장	23	p29	10fq	1x
+길노래방	23	oml	10az	1x
+비틀즈노래연습장	23	p1v	10ad	1x
+에스비에스노래방	23	p1u	10bl	1x
+와바노래연습장	23	om5	1066	1x
+큐노래연습장	23	p3o	10fj	1x
+해피타임노래연습장	23	p1p	1082	1x
+개꿀PC방	24	ojr	109l	1x
+크라우드피시방 어양점	24	okn	10bf	1x
+볼원볼링센터	25	p4d	10h0	1x
+부송AMF볼링센타	25	onf	119o	1x
+부송AMF볼링장	25	oi7	10l0	1x
+루키당구클럽	26	pa6	10cx	1x
+브레통당구클럽	26	p4z	10dp	1x
+쌍용당구장	26	om7	10bg	1x
+월드당구장	26	ow5	108b	1x
+쵸크박스당구장	26	p8o	10d7	1x
+틴틴당구장	26	owp	108a	1x
+히트당구장	26	p11	108r	1x
+1퍼센트익산 어양점	29	ojt	10al	1x
+가온	29	omm	10u8	1x
+검이불루	29	q1d	108g	1x
+그레이스하우스	29	p4p	10o8	1x
+나우커피 어양점	29	okv	10ln	1x
+눈들재	29	okd	10zy	1x
+단미	29	pjb	10i0	1x
+달달	29	p68	10gf	1x
+더블유하우스	29	omd	10wj	1x
+델리호응	29	on7	108f	1x
+동네커피	29	p1t	107i	1x
+만남카페	29	om5	1066	1x
+말리 영등점	29	p1u	10az	1x
+메가엠지씨커피익산 어양점	29	p8o	10d7	1x
+메가엠지씨커피익산중앙체육공원점	29	ohm	10ii	1x
+모닝카페	29	oea	10p3	1x
+모퉁이	29	p8r	10eq	1x
+밀앤담	29	olj	10rq	1x
+볼오브크림	29	oun	10le	1x
+브루커피	29	oo8	10yp	1x
+빈센트블루	29	oxe	108a	1x
+빽다방익산초교점	29	oop	10b9	1x
+빽다방익산하나로 사거리점	29	p48	10dt	1x
+소다팥	29	ook	10x1	1x
+소담카페	29	onf	119o	1x
+어양커피	29	ohp	10io	1x
+언의날	29	p4z	10dp	1x
+오가다제일탑내과점	29	p48	10dt	1x
+오렌지와이닝	29	p10	10ff	1x
+이디야커피	29	p3o	10fj	1x
+익산로또	29	oo8	10yp	1x
+인트로커피로스터즈	29	ou5	10s9	1x
+커피202	29	pu6	109i	1x
+커피그리다봄	29	ovi	1059	1x
+커피로드뷰익산 어양점	29	ojn	1078	1x
+커피린	29	okv	10ln	1x
+커피와함께라면 2호점	29	oka	10bl	1x
+커피하임 어양점	29	osj	105k	1x
+코코초콜릿익산	29	ovz	10kl	1x
+텐퍼센트커피익산예술의전당점	29	ojr	10wf	1x
+페르마타	29	pcr	10ce	1x
+포피오	29	p4d	10k4	1x
+볼링장	25	ck5	rbp	1y
+알파볼링경기장	25	ck5	rbp	1y
+전북군산지역자활센터커피모아	29	r62	ftd	1z
+OK노래연습장	23	p50	zod	20
+그랜드노래연습장	23	p6x	104l	20
+깡노래연습장	23	p3y	106i	20
+꿀코인노래연습장	23	p4l	zyt	20
+나가수노래연습장	23	p40	1058	20
+노래연습장	23	p9a	10al	20
+니노노래방	23	p3v	1017	20
+도레미노래연습장	23	p3v	104p	20
+디바노래방	23	or2	zjs	20
+비노래연습장	23	p55	zwz	20
+비비노래연습장	23	p55	zwz	20
+사파이어노래연습장	23	ogh	zsd	20
+소리꾼노래연습장	23	otn	zj5	20
+소리새노래연습장	23	o6y	z8f	20
+쇼노래연습장	23	p42	107b	20
+스타코인노래연습장	23	p4b	zx7	20
+스타코인노래연습장	23	p1a	ztk	20
+아임노래연습장	23	p3y	107x	20
+아트코인노래연습장	23	p3t	100c	20
+엔젤스코인노래연습장익산 영등점	23	ov2	zmf	20
+엠60노래연습장	23	p3v	103z	20
+오거리노래연습장	23	o56	z6w	20
+와노래연습장	23	p6r	1012	20
+제우스노래연습장	23	p3y	105r	20
+찐코인노래연습장	23	p42	zyu	20
+쿨노래연습장	23	p3y	106i	20
+킹노래연습장	23	p8t	10an	20
+한마음노래연습장	23	osf	zgu	20
+핫코인노래연습장	23	p3v	zwj	20
+홀릭코인노래연습장	23	p4t	zuh	20
+갤럭시PC방	24	o5b	z8j	20
+갤럭시PC방임대	24	o5b	z8j	20
+레벨업PC방호남지사	24	p54	zyr	20
+스테이PCCAFE	24	p55	zwz	20
+씽씽pc랜드	24	p3v	104p	20
+아이센스리그PC방익산 영등점	24	p57	zxz	20
+크라우드PC방 영등점	24	p4a	zvw	20
+클라우드pc방	24	o72	z71	20
+허브피씨	24	p54	zvw	20
+헌터PC익산 영등점	24	ovc	zlf	20
+삼이	25	p5s	zi3	20
+구슬당구클럽	26	paw	zp2	20
+동신당구장	26	onv	zxg	20
+디에스당구클럽	26	oje	zr3	20
+런던당구장	26	olf	zqj	20
+레전드스크린야구 익산점	26	p3w	103x	20
+로또당구장	26	p4x	zlq	20
+블랙홀당구장	26	p0l	zpc	20
+신일당구장	26	okj	zxu	20
+어울림당구장	26	ohq	zct	20
+열린당구장	26	o6m	z6v	20
+제이엠빌리어드	26	p4v	zm9	20
+포켓클럽뮤즈	26	p3v	102s	20
+봉봉게임즈익산 영등점	27	p3u	101o	20
+왕오락실	27	p4l	zyt	20
+조이맥스	27	p15	zr3	20
+돌텡이보드카페	28	omr	zzq	20
+에이스보드카페	28	p5x	107v	20
+히어로보드게임카페 익산점	28	p42	zyu	20
+가비	29	oac	z5g	20
+가비맨션	29	ouo	zl7	20
+공차익산 영등점	29	p4l	zyt	20
+그녀의아침	29	php	zpg	20
+그릭요거	29	oeo	zb8	20
+꼴랑지	29	pjv	108q	20
+널;그리다	29	p4x	zlq	20
+노크커피	29	p5i	107w	20
+누바	29	oqe	zot	20
+단	29	oo0	zxy	20
+담장길	29	oi9	zqa	20
+당고	29	p3t	zxw	20
+더드립	29	pfa	znf	20
+더리터영등 제일점	29	ovo	zjv	20
+더리터익산 영등점	29	p67	10b9	20
+더맛있는커피 과일&1리터	29	oxa	zgm	20
+더벤티 영등점	29	p4b	zxt	20
+더벤티영등 제일점	29	ovx	zmp	20
+드림브런치카페	29	og9	zrd	20
+디저트39익산 영등점	29	p3i	zp3	20
+떡빙소	29	ot6	zfr	20
+라운드커피	29	okx	zlt	20
+레몬트리	29	oow	zj2	20
+레파로	29	phz	zod	20
+로뎀나무	29	omg	zqg	20
+리카페	29	p73	10a1	20
+리토	29	p0k	znc	20
+마리	29	pbd	zjj	20
+말라키	29	p74	zl4	20
+매매바	29	p53	107w	20
+머지커피	29	p6x	zn0	20
+메가엠지씨커피익산 영등점	29	p54	zyr	20
+메가엠지씨커피익산영등 제일점	29	ow6	zl6	20
+메가후르츠 영등점	29	pbw	zlg	20
+메이	29	omq	zjl	20
+무이케이크	29	oqb	zhx	20
+벌크커피 영등점	29	o86	z9e	20
+벌크커피롯데마트 익산점	29	p3r	zs5	20
+별별간식별	29	oja	zyy	20
+볼륨283익산 영등점	29	onj	zc8	20
+봄날35	29	ort	zc7	20
+봉봉	29	on0	104p	20
+붐카페	29	p7z	1050	20
+비올	29	oq9	103z	20
+빈타이 영등점	29	p0f	zjw	20
+빽다방익산시민공원점	29	p6m	zyv	20
+빽다방익산영등 제일점	29	ovy	ziv	20
+설빙	29	p1l	1004	20
+소중한하루	29	olg	zr1	20
+스타벅스 익산어양	29	pj1	1092	20
+스타벅스 익산영등	29	p15	zr3	20
+스타벅스 익산영등DT	29	p4p	zda	20
+슬기로운과일	29	oqb	zhx	20
+시에나브런치	29	pa6	10ae	20
+시옷	29	oja	zzy	20
+아울브레드카페	29	oqz	1044	20
+아이비	29	pen	zlh	20
+앤서니하우스	29	p6i	107v	20
+에이바우트커피익산 영등점	29	p9a	10al	20
+엔제리너스커피익산 영등점	29	p3t	zvv	20
+여보게친구차나한잔먹음세	29	p62	zwp	20
+연구름로스터리	29	olw	zj2	20
+예담	29	oq0	100v	20
+오달달	29	ocg	z7q	20
+요거프레소익산 영등점	29	p0u	1003	20
+윈썸	29	p4a	zvw	20
+유리정원카페	29	pr3	zg2	20
+이디야익산 제일점	29	ov2	zmf	20
+이디야커피	29	p1j	zyd	20
+이레카페	29	opb	zxv	20
+인갤러리	29	pem	zmm	20
+인홈	29	opf	104d	20
+전통찻집별화	29	pii	zob	20
+제이어스	29	o8x	zbk	20
+조이룸카페	29	p55	zwi	20
+줌갤러리카페정이든케이크	29	ote	102i	20
+쪼곰	29	oq9	104e	20
+차와	29	ost	103d	20
+첼로카페	29	ouq	zix	20
+카페갤러리	29	oju	zdo	20
+카페거기	29	ooe	1050	20
+카페달링 익산점	29	oqb	zhx	20
+카페드유	29	p50	zod	20
+카페메리트	29	ouk	zjk	20
+카페모드	29	o51	z7z	20
+카페봄	29	op6	zp0	20
+카페에그	29	pb6	108i	20
+카페오후	29	pf8	zli	20
+카페웨이브	29	p5s	zi3	20
+카페인47	29	om4	101s	20
+카페일리터익산 영등점	29	oeo	zkt	20
+카페컴온	29	oxi	zh1	20
+카페푸그	29	php	zpg	20
+커피로드뷰익산 영등점	29	p77	10b5	20
+커피밸런스	29	p6g	zua	20
+커피볶는마을	29	pdk	zoy	20
+커피이야기	29	onj	zjc	20
+커피타임	29	okx	zlt	20
+커피플라워	29	ovm	zhz	20
+커피하루	29	pcy	znj	20
+컴포즈커피영등 신일점	29	ojv	zs2	20
+컴포즈커피익산 영등점	29	p7a	zxk	20
+코드카페	29	okx	zlt	20
+콜린	29	ord	zgv	20
+쿼드커피 영등점	29	p7a	1026	20
+키다리아저씨	29	o3t	z7n	20
+텐퍼센트커피익산선화로점	29	o41	zfi	20
+텐퍼센트커피익산영등 제일점	29	p7b	zxm	20
+토리카페	29	pk4	1037	20
+투썸플레이스익산 영등점	29	p4t	zc0	20
+티아라	29	p5t	zkq	20
+파스쿠찌약촌 오거리점	29	o9g	zuk	20
+포레바움	29	omw	101q	20
+하루	29	oqn	100t	20
+하마커피	29	osc	zjk	20
+할리스커피익산 영등점	29	p57	zxz	20
+카페01	29	1lt	l4m	21
+까메르	29	rdi	fnp	22
+뉴블랙	29	rdi	ffj	22
+디저트39	29	rgc	fgp	22
+룩투	29	rdi	ffj	22
+벤치타임	29	rfy	fkl	22
+보화각	29	rd4	fhh	22
+삿갓다방	29	rgm	fev	22
+언더독스	29	rdi	ffj	22
+영화동이야기	29	rg5	fj0	22
+오브	29	rj1	fei	22
+줌터	29	re1	fp6	22
+카페;초아	29	rcb	fhu	22
+카페사가와	29	rd0	fif	22
+커피니군산영화점	29	rhd	fii	22
+틈	29	rft	fie	22
+그리너리헤븐	29	oox	vqz	23
+더필터	29	oqc	w2t	23
+블레싱카페	29	omx	w7j	23
+사브로소커피	29	pqs	v0r	23
+셀렉토커피익산 오산점	29	oci	wfc	23
+아레라	29	nwl	w6u	23
+위드그린카페	29	nhu	vbq	23
+다모아노래연습장	23	o31	3vb	24
+앙코르노래연습장	23	phc	4bv	24
+홍콩노래연습장	23	pdo	4cw	24
+요정PC	24	pnh	48u	24
+파로스SEAMEN'SCLUB	24	q06	394	24
+에이스당구장	26	pdo	4cw	24
+큐당구장	26	ph9	49d	24
+까르페노래연습장	29	phg	4cm	24
+단지카페	29	p9m	3uo	24
+더리터오식도점	29	pjl	4ck	24
+러시커피군산오식도점	29	pdo	4cw	24
+로뎀커피&도넛	29	pjp	4ek	24
+메가엠지씨커피군산산업단지점	29	pg8	4ey	24
+쓰리엑스라지커피	29	pmc	4cb	24
+에이비씨커피	29	p7j	32x	24
+오식도968	29	o9d	4fw	24
+요거프레소오식도점	29	pg6	49j	24
+원카페	29	o4m	4b3	24
+입술	29	pbw	460	24
+카페온어시즌	29	o28	3nq	24
+카페인앤아웃	29	pfm	465	24
+커피나무	29	pga	4h8	24
+컴포즈커피군산오식도점	29	pfa	4cw	24
+투썸플레이스군산새만금점	29	o5u	5kv	24
+할리스커피새만금 산단점	29	o5u	5kv	24
+훈유통	29	pl7	43h	24
+공감선유	29	l8c	e5d	25
+옥구농협행복카페	29	m87	d9v	25
+하버브릿지커피숍	29	mbu	dj1	25
+하양	29	m8y	djf	25
+갤러리카페봄	29	chn	sz8	26
+카페916	29	chi	t89	26
+지곡당구클럽	26	okh	fsy	27
+동네오락실	27	oko	fs6	27
+다아페	29	nuu	if1	27
+더리터점 군산지곡	29	oku	ft7	27
+러시커피 군산점	29	o8u	fvr	27
+메가엠지씨커피월명로점 군산지곡	29	olg	ft8	27
+빽다방점 군산지곡	29	oio	ft1	27
+샘골바람	29	njy	ihk	27
+수다방	29	naf	i25	27
+에이비씨커피옥산하나로마트점	29	npq	ihn	27
+카페;옥산리	29	ntp	ie4	27
+카페라온	29	nu3	ife	27
+한낱	29	oio	ft1	27
+드림	29	mh5	aae	28
+씨엔지유통군산 공항점	29	mlb	847	28
+주커피로스터스	29	mgw	ad7	28
+컴포즈커피군산미공군점	29	m4g	9eq	28
+호수가찻집	29	mpx	agx	28
+이리옷카페	29	34a	10qk	29
+샵멀티&노래연습장	23	dey	t6z	2a
+오렌지노래연습장	23	d2t	tlu	2a
+팡팡노래광장	23	cpv	sys	2a
+핫코인노래연습장	23	d2s	tmy	2a
+PC카페넥스	24	d3w	too	2a
+갤러리PC방	24	d5e	too	2a
+아지트PC	24	co7	ssz	2a
+와우pc방	24	ddl	tag	2a
+77당구클럽	26	d5e	too	2a
+동헌당구장	26	cuf	sug	2a
+로얄당구장	26	crq	tae	2a
+에이비씨당구클럽	26	d6i	t29	2a
+전우당구장	26	dat	tm2	2a
+천일당구장	26	d8g	ths	2a
+팡팡당구장	26	cpv	sys	2a
+씨스타게임랜드	27	cp1	sy6	2a
+에덴컴퓨터게임장	27	d3e	tkt	2a
+공차김제 터미널점	29	d2t	tj1	2a
+그날처럼	29	d92	tgi	2a
+김제지평선시니어클럽지평선족욕카페	29	cuf	t3m	2a
+나다움카페	29	coq	tfx	2a
+다올카페	29	d3x	suw	2a
+다향방	29	cty	svl	2a
+달콤샌드	29	ddk	td4	2a
+담소향	29	dck	tl3	2a
+더숲협동조합	29	d9c	t8l	2a
+더치 전문점	29	dbh	td6	2a
+동헌	29	cv4	srr	2a
+레어하우스	29	d1g	tc4	2a
+리에또	29	cp1	syu	2a
+메가엠지씨커피김제 터미널점	29	d2k	tlg	2a
+빽다방김제 터미널점	29	d0r	tip	2a
+서정	29	ddw	t8f	2a
+아프리카커피가게 김제점	29	d2o	tmi	2a
+안단테	29	czb	sy2	2a
+에이드	29	ddy	t34	2a
+엔제리너스김제 중앙점	29	cs4	t3g	2a
+오하우스	29	deu	tho	2a
+이디아김제 터미널점	29	d3e	tkt	2a
+이디야커피김제 중앙점	29	ct0	t2o	2a
+전북김제지역자활센터노란커피	29	cqu	te2	2a
+쵸이스	29	cyn	tf9	2a
+카페33-3	29	d1j	t2e	2a
+카페남달리	29	cqt	t8p	2a
+카페사이	29	d23	tgw	2a
+카페유월	29	da9	ssp	2a
+카페쿠잉	29	csm	tdy	2a
+커피앤머핀	29	dah	tfg	2a
+커피홀릭	29	cp1	syu	2a
+쿠키다스	29	dc8	tim	2a
+크로플로 김제점	29	ddk	td4	2a
+토굽스커피	29	cyg	tcu	2a
+투썸플레이스김제 터미널점	29	d3w	too	2a
+해태다방	29	crt	ss1	2a
+검문커피	29	e9k	11le	2b
+더그레이	29	hip	11mi	2b
+로얄파크	29	e2u	10o7	2b
+빽다방김제모다 아울렛점	29	e29	118q	2b
+카페디엘	29	gzm	yd0	2b
+파스쿠찌전주김제모다 아울렛점	29	e5n	1197	2b
+고우당	29	r4m	f96	2c
+꾸움	29	r6f	f44	2c
+당신이나보다행복하길바래	29	r3g	fa2	2c
+더리터군산월명점	29	r7j	fdh	2c
+듀커피	29	r0r	fa7	2c
+디비에스	29	r6d	f94	2c
+마이페이보릿	29	r8a	f6e	2c
+모던청와	29	r79	f5b	2c
+샐리가든	29	r32	f7q	2c
+솔라그라티아	29	r7t	f97	2c
+시간무늬	29	r44	fcv	2c
+엔엔엔씨	29	r2h	f70	2c
+엘투와이투카페	29	r2h	f0j	2c
+월플라워&스위트	29	r07	f9w	2c
+위클리	29	r0u	f9m	2c
+잠언16:3	29	r7n	f7f	2c
+조선카페	29	r7u	f6m	2c
+조선카페별관	29	r8g	f7m	2c
+조이군산테디베어점	29	r56	fcs	2c
+카페601	29	r5r	f34	2c
+카페아른	29	r17	fbz	2c
+커피플래닛두두	29	r21	f9t	2c
+컨츄리맨커피	29	r75	f70	2c
+킷사키즈나	29	r8h	f7w	2c
+햄리스	29	r4b	fd5	2c
+벌크커피앤동방식당	29	2d9	pak	2d
+바다PC	24	mvr	y2f	2e
+슈퍼pc	24	myt	xmg	2e
+평화당구클럽	26	n0z	xx3	2e
+얌얌카페	29	n08	xqe	2e
+철희커피	29	mw4	y0w	2e
+보성노래연습장	23	mut	y7y	2f
+월드볼링장	25	moi	y29	2f
+사십이점일구오	29	mqq	yd8	2f
+카페데이지	29	mz7	yhd	2f
+힙옥	29	r5h	106a	2g
+쟁반노래연습장	23	pdv	ri1	2h
+초콜렛pc.zone	24	pdv	ri1	2h
+알당구클럽	26	pel	rhf	2h
+업소명없음	26	pel	rhf	2h
+코아컴퓨터게임장	27	pdy	rit	2h
+그란데커피	29	r29	qcy	2h
+루나리스	29	ou6	r8t	2h
+루디꼬	29	peb	rhp	2h
+블루포트호원대산학협력관점	29	psd	r9m	2h
+이지커피마켓	29	r1s	qbs	2h
+제이알티	29	p96	rlk	2h
+차뜨락	29	qam	pl8	2h
+카페CM	29	psd	r9m	2h
+호원대레몬트리	29	psd	r9m	2h
+백곰노래연습장	23	r9v	fxk	2i
+부킹노래연습장	23	r95	fwu	2i
+대지당구장	26	r8d	fsv	2i
+군산문화협동조합로컬아이	29	rlx	fg4	2i
+군산홍차이야기	29	ra0	fps	2i
+더블유바리스타	29	r9x	foe	2i
+미즈커피	29	ri4	fld	2i
+세븐티	29	rbq	fxi	2i
+솔보	29	rcj	fpn	2i
+엔젤	29	rgx	fkr	2i
+카페스테이	29	r98	fpg	2i
+카페푸드스스테이션스	29	ril	fm8	2i
+푸드스테이션	29	ril	fm8	2i
+하이홉	29	rae	fpp	2i
+해망로196	29	re5	fv2	2i
+당구카페	26	qpb	g4m	2j
+무인카페포레스트	29	qpb	g4m	2j
+워너비숑	29	qo5	g4n	2j
+샘샘	29	pt	s99	2k
+청수찻집	29	rg	s8q	2k
+나우노래연습장	23	qlc	ifv	2l
+대판노래연습장	23	qa4	hdq	2l
+서진노래연습장	23	qay	hz8	2l
+세븐스타코인노래연습장디오션점	23	qf8	hrb	2l
+세종노래연습장	23	qgh	hre	2l
+더블PC	24	pyk	hkk	2l
+스타덤PC	24	qf8	hrb	2l
+스테이PC조촌점	24	qgw	hsq	2l
+아레즈피씨카페	24	qdd	hlx	2l
+크라우드PC방 롯데몰점	24	qfh	hsr	2l
+세종킴스볼링장	25	qh6	hrf	2l
+드림당구장	26	qf8	hrb	2l
+빅박스당구클럽	26	pvt	hkn	2l
+오페라당구장	26	qcr	h5o	2l
+슈팅오락실	27	qfj	hxa	2l
+코코오락실	27	qgh	hun	2l
+파밍샵	27	qgw	hsq	2l
+팝플레이인형뽑기샵	27	qf8	hrb	2l
+보드게임카페띵	28	qgh	hun	2l
+공차 군산조촌점	29	qgh	hre	2l
+군산장애인종합복지관운영꿈앤카페	29	prl	hgz	2l
+그릭베리군산조촌디오션점	29	qha	hun	2l
+긱카페	29	qgg	hwg	2l
+낭만가비	29	q2k	hs5	2l
+다옴	29	q9c	h77	2l
+달콤커피한스브레드	29	qli	hn2	2l
+대신땅콩빵군산디오션점	29	qhe	hx3	2l
+더리터군산 법원점	29	pso	hq9	2l
+더리터군산디오션점	29	qha	hun	2l
+더벤티 푸르지오점	29	qof	hnm	2l
+더카페	29	qcu	h7v	2l
+디와이에프앤비	29	qei	hxr	2l
+르호	29	q0x	hlp	2l
+리오보	29	pli	hqe	2l
+메가엠지씨커피 군산조촌점	29	qfc	hun	2l
+메가엠지씨커피군산디오션G플레이스점	29	qgw	i36	2l
+메이드인태리	29	px4	hgt	2l
+모나미	29	qhp	hgk	2l
+벌크커피조촌점	29	qgw	i36	2l
+베러앤베러	29	px2	hdb	2l
+베이트리	29	qm6	hih	2l
+빅뱅 군산점	29	qgh	hre	2l
+빈타이군산점 롯데몰	29	qfy	hne	2l
+빵쌤군산 시청점	29	prw	hku	2l
+빽다방군산 시청점	29	psh	hdy	2l
+빽다방군산조촌디오션점	29	qgh	hun	2l
+빽다방군산조촌아너스빌점	29	q5k	hk8	2l
+세종상회	29	qh6	hrf	2l
+소미담군산 시청점	29	psu	he1	2l
+소풍	29	q8y	h5o	2l
+숲이야기	29	prd	hds	2l
+스타벅스 군산디오션시티DT	29	qor	hkc	2l
+스타벅스 군산조촌DT	29	ppl	hb1	2l
+아프리카커피가게	29	pxz	ht9	2l
+아프리카커피초콜릿군산 시청점	29	poh	hgh	2l
+어뉴비긴	29	plo	ho6	2l
+에이비씨ABC커피 시청점	29	ps2	he1	2l
+에이비씨커피조촌점	29	qgh	hre	2l
+엔드라인커피랩	29	qa9	hn3	2l
+엔제리너스군산점 롯데몰	29	qfy	hne	2l
+엔제리너스조촌점	29	q93	hik	2l
+엠씨엘	29	prz	ho5	2l
+옴브라에스프레소바	29	pry	hqf	2l
+우어uhr	29	po5	hf8	2l
+워커피	29	pxn	hdy	2l
+웨이브	29	pr2	hqc	2l
+웰스트림크레용포레	29	qhe	hxs	2l
+이디야 군산조촌점	29	qgg	hh3	2l
+인셔틀	29	q3f	hw1	2l
+젬젬디저트샵	29	q7t	hek	2l
+카페856	29	q0y	hhx	2l
+카페드롭탑키움 병원점	29	qgh	i16	2l
+카페봄꿈	29	pvd	hn5	2l
+카페속초	29	ptb	hdd	2l
+카페씨엘로	29	q97	hw1	2l
+카페코튼	29	prq	hlq	2l
+카페푸른초장	29	pdz	hpp	2l
+커피나인군산	29	qen	hun	2l
+커피베이조촌점	29	qka	he6	2l
+커피아오르	29	pty	heu	2l
+커피앤샌디	29	psu	he1	2l
+컴포즈커피군산조촌더샵점	29	qlu	i7j	2l
+컴포즈커피군산조촌디오션점	29	qgw	hsq	2l
+크로와플마침내카페 군산조촌점	29	qen	hun	2l
+텐퍼센트군산디오션점	29	qjj	iam	2l
+투썸플레이스군산 시청점	29	pom	hds	2l
+투썸플레이스군산디오션시티	29	qf8	hrb	2l
+포엠커피	29	q2h	hdw	2l
+포트캔커피	29	qgh	i0h	2l
+하이오커피군산디오션시티점	29	qhf	hwc	2l
+하프커피익스프레스 군산조촌점	29	qgw	i36	2l
+으뜸노래연습장	23	n2u	yc5	2m
+단지	29	n9p	ye2	2m
+데이글릿	29	n29	y8g	2m
+모나코	29	ngr	ya3	2m
+카페아이즈	29	niv	yae	2m
+죽산아리랑카페	29	aok	nfl	2n
+숲	29	r5f	fz9	2o
+화선	29	r7d	fyl	2o
+오산상회	29	qvb	gpe	2p
+카페디레마	29	qxa	gd4	2p
+더리터익산역점	29	nns	xsn	2q
+아트카페	29	njw	xss	2q
+이도커피	29	nnf	xv7	2q
+이디야 역전점	29	nnk	xq5	2q
+이디야커피익산 역전점	29	nnk	xq5	2q
+정아다방	29	nk5	xow	2q
+카페당본	29	njs	xr4	2q
+탐탐&옹이	29	njs	xr4	2q
+함해국자연을닮은카페	29	nka	xs0	2q
+후후커피	29	no1	xqi	2q
+하가다캘리카페	29	nf0	xp4	2r
+힐링당구장	26	nj7	xwv	2s
+다소니전통찻집	29	nlz	y1f	2s
+지인플라워카페	29	nds	xws	2s
+투썸플레이스익산 중앙점	29	njq	xx0	2s
+하늘정원	29	nkp	xz7	2s
+국일당구클럽	26	ran	fgc	2t
+꽃잎까페	29	r3v	fsj	2t
+리오	29	r7u	fk8	2t
+리틀럭키	29	rdj	fam	2t
+메가엠지씨커피군산구시청 광장점	29	rb9	ff6	2t
+메가엠지씨커피군산중앙영동점	29	r3z	fsf	2t
+모퉁이카페	29	rde	fcn	2t
+미다원	29	rdd	fd6	2t
+오라에스프레소	29	rd3	fbm	2t
+이화	29	ra4	fgk	2t
+지금여기	29	r9x	fju	2t
+치로치로월명	29	ra7	fed	2t
+하루한잔	29	ra0	fez	2t
+미니다방	29	qw4	fzj	2u
+설고당	29	r36	fv4	2u
+율무	29	r1l	fw0	2u
+군산역	29	qrn	g2r	2v
+수암다방	29	qru	g36	2v
+학다방	29	qq9	g17	2v
+다다2노래연습장	23	ozg	fhh	2w
+다다노래연습장	23	ozg	fhh	2w
+앵콜노래연습장	23	ozv	fey	2w
+잘잘2노래연습장	23	p37	fgy	2w
+잘잘노래연습장	23	p37	fgy	2w
+필통노래연습장	23	oyp	fi1	2w
+해와달노래연습장	23	oz8	eyl	2w
+제우스PC카페지곡점	24	oka	fr3	2w
+어울림당구클럽	26	oye	fff	2w
+휴브리스당구클럽	26	oyp	fi1	2w
+뽑고뽑고	27	p0m	fh3	2w
+픽미업지곡점	27	oxr	fk3	2w
+갤러리해밀	29	p64	f4w	2w
+다향	29	p3x	fbo	2w
+더리터군산은파점	29	p27	ezb	2w
+도담도담	29	p71	f2c	2w
+라라굽	29	oq1	fdx	2w
+래빗	29	p3q	fk7	2w
+말통커피	29	ozw	fjc	2w
+메가엠지씨커피점 군산지곡	29	p20	f14	2w
+모짜르트	29	p8j	f67	2w
+바우향	29	owf	f54	2w
+블루샥점 군산지곡	29	okg	fdz	2w
+수요일	29	owt	f4k	2w
+수플레	29	p0r	f8h	2w
+오가다커피숍	29	oyr	fh1	2w
+원에이치	29	ozl	fnr	2w
+인사동찻집	29	oxo	f2s	2w
+정담	29	ox3	f20	2w
+지곡동	29	ovw	fcu	2w
+찬카페	29	ook	fh6	2w
+청춘다방	29	o4l	f7l	2w
+카페	29	okc	fmy	2w
+카페GY지요	29	ovs	fmc	2w
+카페다 군산점	29	p0o	f2w	2w
+카페베네은파호수점	29	nyk	f22	2w
+카페투게더	29	olv	fg7	2w
+커피니군산의료원점	29	osb	fjs	2w
+커피몬스터	29	p2k	fff	2w
+커피베이군산여상점	29	oyv	fbc	2w
+커피베이지곡예가점	29	omq	fqb	2w
+컴포즈커피군산은파동산점	29	oj0	ezg	2w
+컴포즈커피점 군산지곡	29	p2e	f2a	2w
+텐퍼센트커피군산초점	29	opy	fd9	2w
+하버브릿지	29	os5	fq0	2w
+하이브런치	29	ou8	fmz	2w
+서편제노래연습장	23	nr7	y3x	2x
+대박pc방	24	nrm	y2d	2x
+중앙게임랜드	24	no7	xyy	2x
+금싸라기	29	npi	y11	2x
+금종제과	29	nr6	y07	2x
+까페해든	29	np5	xyd	2x
+백억커피익산역점	29	nrv	xqh	2x
+브라운커피점	29	nwf	xvz	2x
+어나더탑	29	nwo	xz4	2x
+원카페	29	nre	xrr	2x
+이리오지	29	nqe	xw7	2x
+천다향	29	nr7	y2l	2x
+카페투샷	29	nqw	xts	2x
+커피사랑	29	nu4	xu8	2x
+88게임랜드	27	nj9	xmt	2y
+기찻길	29	niv	xmw	2y
+커피니익산역점	29	nry	xpm	2y
+청하당구장	26	l2u	pfa	2z
+엘에스카페	29	lbn	q72	2z
+오후엔소풍	29	j2z	q00	2z
+청운사카페삼소원	29	k0m	pzm	2z
+카페청하	29	kto	phd	2z
+스포츠당구장	26	1dx	xd0	30
+도깨비터카페	29	1dy	xfd	30
+베르데카페	29	1o7	xkq	30
+쉼터한잔	29	1ci	x8d	30
+오아시스	29	2ev	yr1	30
+태인사랑채	29	1da	xa0	30
+한성볼링센타	25	myh	xft	31
+더벤티익산평화하늘채점	29	n8g	xnu	31
+물다방	29	n1j	xmw	31
+성지다방	29	n1s	xgc	31
+이디야커피익산 터미널점	29	n01	xgr	31
+커피와함께라면	29	n2a	xgs	31
+크라프트	29	qxh	g46	31
+시원카페	29	dr4	txg	32
+카페일리터김제하공점	29	e6c	tc2	32
+커피랑호두랑	29	ee5	tk2	32
+이디야부안관광호텔점	29	7d6	fok	33
+블랜드미	29	q3i	wpx	34
+이리	29	q9g	wp2	34
+파인트리	29	phm	x5v	34
+영창당구장	26	s38	xik	35
+테리어	29	ryb	xq1	35
+논	29	lnd	iqd	36
+모예의정원	29	my6	jpz	36
+살랑바람과커피;오라	29	lfe	iuy	36
+업소명없음	29	mt9	jr2	36
+카페마실	29	lix	izs	36
+친구네	29	fsf	uhc	37
+홍세카페	29	f29	tj3	37

@@ -1,0 +1,2437 @@
+간동면|교동|국토정중앙면|근화동|낙원동|동면|방산면|봉의동|북면|북산면|사내면|사농동|사북면|상서면|서면|소양로1가|소양로2가|소양로3가|소양로4가|신동|신북읍|약사동|양구읍|옥천동|요선동|우두동|운교동|조양동|죽림동|중앙로1가|중앙로2가|중앙로3가|하남면|화천읍|효자동|후평동
+갈비탕고을	0	dvj	o9i	0
+낭천고을	0	dtt	o8w	0
+오성숯불갈비	0	dxw	o8i	0
+장수식당닭갈비	3	buf	ohx	0
+또래오래치킨목우촌피자간동점	4	dwb	o9u	0
+산장횟집	6	h1u	l66	0
+산촌코다리	6	bk6	nq9	0
+서울횟집	6	h1u	l66	0
+서울횟집	6	h1z	l1k	0
+어부횟집	6	h1u	l66	0
+파로호횟집	6	h1u	l66	0
+가마솥곰탕	8	byk	ods	0
+남미정삼계탕	8	bvf	ogq	0
+일품양평해장국	8	dv6	m5b	0
+가마솥밥상	10	dxc	oaf	0
+간동식당	10	bu2	o8g	0
+개코네	10	ed4	old	0
+겨우살이	10	ddb	p2y	0
+꽃돼지국밥	10	dur	o90	0
+남가식당	10	dwb	o8o	0
+대원식당	10	bv8	ohv	0
+돌집쌈밥	10	buf	ohx	0
+박가네송탄부대찌개	10	dxx	o77	0
+배후령기사식당	10	bqy	o18	0
+서울식당	10	dvv	o8g	0
+시골집	10	du3	o94	0
+신서울식당	10	emn	lhf	0
+오매가매	10	dwb	o9u	0
+월남가든	10	dwl	nxp	0
+유촌식당	10	dv0	m3k	0
+자매식당	10	bvf	ogq	0
+종점식당	10	dx0	o7i	0
+지우푸드	10	beh	o3x	0
+호수식당	10	h1l	l3i	0
+화천어죽탕	10	gvw	jtr	0
+동우반점	11	dx5	oax	0
+바글바글반점	11	bxh	o5t	0
+미정이네	13	dw8	o9i	0
+고기듬뿍대왕비빔밥앤냉면 춘천점	0	lz	hz6	1
+꼴두바우	0	l2	i26	1
+꿀돼지	0	mp	i96	1
+동신냉삼집	0	nt	i58	1
+돼학로	0	l3	hyi	1
+미가락	0	lk	i7e	1
+우영갈비	0	83	hxo	1
+화양객잔	0	lq	hys	1
+오필승닭발 한림대점	3	mu	i70	1
+네네치킨교동 후평점	4	hx	i9s	1
+파닭에파무쳐춘천 1호점	4	g3	i9n	1
+구마족발 한림대점	5	ly	i8o	1
+메가푸드	7	ml	i8b	1
+블루핀	7	fe	htr	1
+야키토리무명	7	io	ibc	1
+오야	7	k1	hyn	1
+한림광장	7	kw	i83	1
+홍대무라	7	l7	i8r	1
+가마솥해장국	8	ne	i9v	1
+대암감자탕 한림대점	8	nt	i58	1
+할머니순대국	8	ms	ian	1
+담칼국수	9	my	i9u	1
+도쿄라멘춘천 한림대점	9	nv	i5s	1
+송가네냉면주는알밥집	9	nd	i8p	1
+육면	9	hq	hqd	1
+딜리버리 춘천점	10	ml	i8b	1
+라이키	10	iy	hw1	1
+맛도리	10	j6	hwa	1
+명백집 춘천점	10	ly	i8o	1
+미성카츠	10	lz	hz6	1
+별채식당	10	nx	i73	1
+식스영나인	10	io	ibc	1
+엄마손식당	10	nt	i58	1
+옛촌	10	gm	htx	1
+우영야식	10	mx	i45	1
+진스바베큐족발	10	n3	i0z	1
+진주밥상	10	n3	i90	1
+토마토도시락춘천 한림대점	10	nv	i5s	1
+푸릉	10	kj	i8x	1
+풀잎	10	nx	i73	1
+한2문신술사	10	ld	iaa	1
+한림양장	10	ly	i8o	1
+한솥도시락한림대앞점	10	n3	i58	1
+룡의부활	11	h8	i7i	1
+한림성	11	i2	i28	1
+향리원마라탕	11	ly	i7q	1
+화산마라탕	12	n4	i6w	1
+고향스넥	13	sb	hv5	1
+교동꼬마김밥	13	if	hwg	1
+배고파	13	hu	hvw	1
+본가김밥	13	j6	hwa	1
+봉구스밥버거 한림대점	13	n6	i5q	1
+분식집에하숙하는붕어빵	13	hw	hur	1
+빙동댕 춘천점	13	mz	i1i	1
+소소떡볶이 한림대점	13	my	i9u	1
+아이스플라워한림점	13	mx	i45	1
+오케이분식	13	n5	i5f	1
+피카소에스프레소	13	mu	i70	1
+맘스터치 한림대점	14	mk	i79	1
+명품임실피자후평. 교동점	14	k1	ias	1
+반올림피자샵춘천 1호점	14	k4	hyw	1
+빌즈버거	14	7e	hxx	1
+소확행피자춘천 광장점	14	8x	i0q	1
+퀴즈노스춘천 한림대점	14	nu	i69	1
+피자스쿨춘천 한림대점	14	nu	i69	1
+피자알볼로춘천 중앙점	14	mf	i0s	1
+딜리버리프렌즈	15	i7	hw6	1
+상린	15	he	hyr	1
+대월오골계숯불구이	0	f48	11pe	2
+대월장어구이	6	f48	11pe	2
+마장동	0	s	gjp	3
+아사도	0	14a	gmb	3
+장미공원화로숯불구이	0	td	gg1	3
+신세계닭갈비	3	72	g5n	3
+춘천원조1호닭갈비막국수	3	tr	gky	3
+호남식당원조1호닭갈비막국수	3	tn	gl6	3
+호수별닭갈비	3	pu	g3e	3
+순대박사	8	h1	g9n	3
+옛날순대국	8	1ci	gzc	3
+청진동감자탕	8	18	gkd	3
+남촌막국수	9	1d1	gzf	3
+메바우명가춘천막국수	9	1bw	h11	3
+밀두레	9	1d1	gzf	3
+군산식당	10	1u	gf5	3
+근화순대국밥	10	2c	gbu	3
+길손기사식당	10	1a4	gv6	3
+대성식당	10	c	ghu	3
+밥한그릇정두그릇	10	72	g5n	3
+보리울	10	5c	g5c	3
+삼형제염소탕	10	16z	h13	3
+소양강	10	1q	gcy	3
+소양강한식	10	1q	gcy	3
+엄마의부엌	10	c	ghu	3
+원조흑염소탕집	10	7b	g7j	3
+육대장근화점	10	7q	gd7	3
+은아기사식당	10	1bs	gw7	3
+제이엔와이	10	so	gdj	3
+춘천옹심이	10	1ce	gz1	3
+춘천자전거	10	1cs	gx9	3
+해신탕능이마을	10	ip	gaj	3
+이비가짬뽕 춘천점	11	1cs	gx9	3
+신혜분식	13	n	gj9	3
+낙원동숯불닭갈비	0	ar	h4j	4
+조약돌숯불닭갈비	0	eb	h80	4
+춘천사랑닭갈비	3	ew	h8o	4
+원조마늘통닭집	4	fv	h8z	4
+야키니쿠찬	7	c9	h6a	4
+고모네장터	10	cz	h6z	4
+낙원뼈다귀전골	10	cz	h6z	4
+낙원의밤	10	f3	h8x	4
+대영옥돼지곰탕	10	bk	h4v	4
+성심식당	10	dw	h62	4
+아우라지	10	de	h51	4
+치엔롱	11	ec	h6q	4
+도쿄밥상	13	ec	h6q	4
+미미스넥	13	5v	gyt	4
+중앙분식	13	5l	gya	4
+헬로그린 데일리	14	ch	h5y	4
+유쾌한연어씨	15	ec	h6q	4
+DAO베트남쌀국수	16	cx	h6a	4
+계백수제갈비강원 직영점	0	f0	k7k	5
+고기마을	0	1tj	kfm	5
+금촌집	0	4m	kep	5
+도원갈비	0	1hf	juc	5
+돼생이	0	1fy	je8	5
+마장동고기집	0	3ae	mue	5
+샵샤브	0	hb	kd4	5
+서오리	0	vh	jho	5
+석사왕막걸리 만천점	0	qc	ji6	5
+세월교푸줏간	0	40c	mbc	5
+숯구촌	0	bu	k20	5
+장학삼겹살	0	1if	jdl	5
+정석화로구이	0	1fj	jeg	5
+퇴골오리숯불구이 만천점	0	es	k8b	5
+팔뚝갈비	0	1ll	iza	5
+헤븐리파크2	0	q2	l7n	5
+황제돼지갈비 만천점	0	k3	jx8	5
+신북농협한우프라자	1	3cv	j14	5
+전통한우백년	1	et	k42	5
+정예육정육식당	1	di	kc3	5
+평창한우	1	2k0	j9h	5
+한우마을	1	pk	jiz	5
+딱조아92막창	2	1ai	jd2	5
+9우미닭갈비 만천점	3	dn	jyj	5
+광수닭갈비	3	1hk	jdz	5
+나능이능이버섯백숙 만천점	3	gk	k4x	5
+대웅닭갈비막국수	3	381	lki	5
+맛있는닭갈비	3	1i3	jjd	5
+별장한방토종닭	3	206	luc	5
+오필승닭발장학점	3	1i6	jd7	5
+우성닭갈비 본점	3	y6	k33	5
+재궁골토종닭	3	1t8	k0r	5
+준호네오리&닭숯불구이	3	1sd	kgj	5
+촌닭집	3	2z2	j8k	5
+춘천명종닭갈비	3	qh	k7o	5
+툇골오리	3	1eu	juf	5
+가마치통닭 만천점	4	bs	k1z	5
+가마치통닭장학점	4	1ns	j4p	5
+교촌치킨장학점	4	1fm	jdj	5
+메밀치킨	4	p4	jrk	5
+비비큐춘천장학지구점	4	1hq	jci	5
+수옛날통닭장학점	4	1ea	jd1	5
+썬더치킨 만천점	4	cl	k0w	5
+용천옛날통닭	4	p4	jrk	5
+지코바후평 1호점	4	1d3	jex	5
+골목횟집장학리점	6	1dt	jef	5
+바다애	6	38g	lqr	5
+복순이아구찜	6	1fk	jbl	5
+소양강송어횟집	6	3v2	li1	5
+왕십리조개창고춘천만 천리점	6	1a	l8t	5
+윤수산	6	3i7	lhw	5
+정가붕어찜	6	3fj	luw	5
+참살이불쭈꾸미	6	9a	kma	5
+청명복집	6	gf	kr1	5
+청해생선 전문점	6	l0	joc	5
+춘천장어직판장	6	eo	kfq	5
+춘천회센타	6	1j0	je8	5
+충무복집	6	33e	ivv	5
+화덕생선구이청아랑	6	df	k6k	5
+황가네생선나라	6	1c	l6t	5
+예원일식	7	qu	k0g	5
+동교리순대국춘천 직영점	8	df	k6k	5
+만나순대국	8	tq	jfe	5
+만천수육국밥	8	bu	kbk	5
+명품순대국	8	35n	j4f	5
+불굴의차여사감자탕장학점	8	1iq	jeu	5
+사또설렁탕	8	2gu	j9i	5
+양평토속해장국	8	2vh	lhy	5
+얼사랑홍삼청국장	8	1wa	m22	5
+원조춘천왕감자탕	8	fo	k6b	5
+장학순대	8	1hk	jdz	5
+전주콩나물국밥장학점	8	1d2	jey	5
+조부자매운순대가 만천점	8	cm	jzz	5
+추가네국밥忠	8	1di	jgd	5
+황소한우곰탕	8	1q	l60	5
+흥주선비국밥	8	1i1	jdt	5
+강릉장칼국수&국밥	9	dq	jzb	5
+국수나무	9	1dt	jef	5
+대추나무막국수	9	1si	lzu	5
+보영이네해물칼국수 직영점	9	bu	k20	5
+보영이네해물칼국수만 천리점	9	kn	jpc	5
+봉덕칼국수	9	40c	mbc	5
+봉평고향막국수 춘천점	9	2qu	iwn	5
+삼교리동치미막국수 춘천점	9	2ug	j93	5
+삿포로우동집	9	1im	jed	5
+생곡막국수 춘천점	9	8q	kha	5
+성산손칼국수	9	1cs	jbg	5
+소양호어탕국수	9	mr	k77	5
+쌤칼국수	9	2xd	lgb	5
+연산골막국수	9	1qc	m5f	5
+옥골막국수	9	39y	lz8	5
+일품칼국수	9	bu	kbk	5
+장학막국수	9	3d2	jei	5
+종점바지락칼국수	9	1i0	iwh	5
+팔도막국수	9	9f	jtw	5
+홍두깨칼국수	9	f3	k6f	5
+구봉농원	10	vo	ky9	5
+그늘집	10	2ob	j77	5
+그라운댕	10	386	mks	5
+꿀단지	10	1i1	jdt	5
+냠냠도시락	10	1wa	j9k	5
+다온밥상	10	r6	jzd	5
+담청	10	r2	ko3	5
+대청마루	10	8p	knq	5
+도담삼겹	10	1de	jd9	5
+도도리감자국	10	1ff	jb8	5
+동해곰치	10	a2	kct	5
+만천식당	10	cl	k0w	5
+메밀촌	10	u	l5p	5
+무암산애	10	3zq	mbq	5
+미담미채	10	1e1	l3z	5
+보리와마루	10	1he	jdi	5
+보릿고개 춘천점	10	1i	kii	5
+본도시락춘천장학점	10	1f1	jh5	5
+봄내뜰한정식	10	1v2	j4f	5
+봄내예찬	10	116	jlg	5
+산골콩손두부	10	cl	k0w	5
+산수야	10	k3	jx8	5
+산촌	10	3bk	mto	5
+소반애	10	1p0	jy4	5
+솔길따라앤종가유황오리	10	kq	kts	5
+솜다리	10	32r	ivx	5
+수원성	10	1e3	jnt	5
+아우와	10	24x	jai	5
+애식주	10	tk	k08	5
+양구재래식손두부	10	2ni	lgg	5
+양지뜨락	10	z4	kbj	5
+예손푸드	10	r4	jhy	5
+예스동태랑	10	39l	j5n	5
+옛날옛집	10	i1	k2s	5
+온담	10	j6	jxi	5
+장가네더덕밥	10	2ca	j45	5
+장독마을	10	1x0	lza	5
+장학리굽자네	10	1iq	jdf	5
+장학리굽자네밥집	10	1de	jd9	5
+정담채	10	lk	k5o	5
+정무네두부	10	23k	lq2	5
+주목	10	ea	jyd	5
+춘천순두부물회해장제주일품 본점	10	9o	kdr	5
+텐시 코리아	10	3l	kha	5
+푸른밥상	10	2sk	lh8	5
+푸른숲흑염소 전문점	10	2lz	lgc	5
+풀무원푸드앤컬처네이버캠퍼스원	10	16z	kzi	5
+하주골	10	nd	jk2	5
+한림밥상	10	14j	kku	5
+한솥도시락한림성심대점	10	1kn	jgx	5
+한식당	10	kx	jom	5
+해가빛	10	2ew	jab	5
+해말조개칼국수	10	1r3	k5e	5
+향원외갓집손두부	10	sj	jdz	5
+흙고을	10	3af	lpa	5
+고구려반점	11	10u	jpz	5
+대수타	11	g1	k2g	5
+려	11	12j	l51	5
+상하이	11	1im	jcy	5
+소문	11	k4	jpo	5
+신중화촌후평장학점	11	1l3	iz7	5
+연 2호점	11	2cx	lfx	5
+온정	11	3dm	lgw	5
+장은짬뽕	11	1gf	jg0	5
+지중해	11	2vr	li9	5
+차이웍	11	cl	k0w	5
+천하제일뼈짬뽕	11	2qu	iwn	5
+춘천돌짜장 전문점	11	ji	jvh	5
+하림원	11	q3	jqz	5
+화룡	11	bn	ka2	5
+식신마라	12	1iq	jeu	5
+갱스터떡볶이 춘천점	13	1g0	jdb	5
+경복궁개성손만두요리 전문점	13	cb	kga	5
+광판팔뚝김밥 만천점	13	sk	jxn	5
+김밥친구들	13	lk	jm5	5
+롤스푸드	13	qv	jqd	5
+만천만두국	13	rq	jg7	5
+빙세권	13	1jx	jet	5
+소풍길분식	13	3cv	j14	5
+자미당장학점	13	1jx	jet	5
+지영푸드	13	1ch	jm5	5
+클럽티파니	13	tp	jxm	5
+롯데리아춘천장학점	14	1ch	jm5	5
+만천508카페	14	to	k08	5
+맘스터치장학 만천점	14	1iq	jhn	5
+부동산임대오구쌀피자	14	1gt	jfs	5
+피자스쿨춘천장학점	14	1jc	jd0	5
+그락스	15	m3	k5g	5
+그랜마스 춘천점	15	3us	kmh	5
+금화왕돈까스춘천 만천점	15	tp	jxm	5
+델모니코스	15	1c1	l5d	5
+모토모토스토어	15	pj	l9m	5
+산토리니	15	19j	l37	5
+어라운드키친	15	j6	jzi	5
+어반다이닝랩탑플레이스다이닝	15	1ep	l54	5
+어반스트릿	15	1fb	jao	5
+작은숲	15	1v2	j4e	5
+파밀리아에프앤비	15	19j	l37	5
+소담촌 춘천점	16	ar	k2r	5
+만천리한식뷔페	17	lk	jm5	5
+만천한식뷔페	17	r4	jhy	5
+방산숯불갈비	0	ppq	yi2	6
+중앙갈비	0	qvx	ywi	6
+와이지푸드주	4	qye	109z	6
+오미리식당	9	o7a	whu	6
+강가에식당	10	r19	1191	6
+강낭골집	10	nxz	v33	6
+금강산가는길	10	r1q	1182	6
+델리킹	10	pqv	ybg	6
+백토미가	10	prb	yem	6
+부자집	10	pqq	yc6	6
+부흥식당	10	prj	y9p	6
+억만식당	10	qva	ywk	6
+전진식당	10	qu5	ywt	6
+정가네	10	oj4	x39	6
+찬희네식당	10	qx8	ywf	6
+홍천식당	10	pr8	yhj	6
+조선손짜장	11	pps	yh7	6
+블루몽크	15	sf	hd5	7
+가온	0	10w	3pr	8
+가평잣갈비	0	b3	1wi	8
+고기원칙	0	to	3ka	8
+화악리닭갈비	3	y5	3p0	8
+1키로탕수육	4	vz	3l6	8
+네네치킨피자	4	wh	3jl	8
+또봉이통닭 목동점	4	wc	3mt	8
+또봉이통닭가평 목동점	4	1mx	4el	8
+비비큐가평 목동점	4	vt	3m0	8
+착한치킨	4	ts	3ii	8
+한림송어횟집	6	16u	3qs	8
+다슬기해장국 전문점	8	4j	1zh	8
+백암순대국	8	12o	3ny	8
+우가해장국	8	wu	3n6	8
+일품양평해장국제령점	8	1nn	1y7	8
+목동막국수	9	wu	3n6	8
+뽕잎해물칼국수	9	1ei	434	8
+1964길	10	w4	3mj	8
+가평제이J	10	4vo	2ve	8
+강가애캠프닉가든	10	lk	3dh	8
+골짜구니엄낭구	10	1ny	2s6	8
+대추나무식당	10	5zm	29w	8
+대추나무유원지	10	69h	1vl	8
+대추나무집	10	xn	3kw	8
+더진국가평 목동점	10	wc	3mt	8
+만수무강	10	32	1ts	8
+모닥불	10	4i2	408	8
+박은자맛사랑 가평점	10	1li	79	8
+범바위식당	10	15c	3fc	8
+별빛마루펜션계곡유원지	10	1nw	1s3	8
+손씨네캠프식당	10	1jk	496	8
+시골밥상	10	uh	3k0	8
+아일랜드코쿤	10	1q5	0	8
+왕소나무집	10	6v9	1s5	8
+이곡둑길153	10	hl	3j0	8
+이곡식당	10	4o	1ye	8
+이모네집	10	1li	79	8
+이조	10	t3	3k9	8
+찌개와배달	10	xz	3j2	8
+청류가든	10	35f	4rb	8
+터미널식당	10	wh	3jl	8
+하늘숲	10	29x	4jl	8
+하모니	10	1lc	eb	8
+반점 명지	11	20r	178	8
+짜짜루북면	11	1xp	4fn	8
+목동김밥	13	uh	3k0	8
+가평한식부페	17	xe	3jo	8
+갤러리팜한식당	10	5yw	ost	9
+고려산장	10	7z2	o2n	9
+명신시골밥상	10	cim	tv7	9
+부영식당	10	8bw	oai	9
+부용가든	10	81z	o7t	9
+오봉식당	10	7zf	o1u	9
+유성가든	10	bmv	tfs	9
+청평골우리집	10	8bw	oai	9
+청평산장	10	83u	o9w	9
+춘하추동	10	8bw	oai	9
+호수식당	10	84r	o9b	9
+가온식당	0	f9q	16t	a
+갈비속으로	0	f5d	1g4	a
+거북회관	0	f3t	1oa	a
+누렁소	0	f3c	1ey	a
+만복이네삼겹살	0	f7i	1f6	a
+문돼지	0	f7b	1h8	a
+산마을가든	0	f9y	1bt	a
+산우리재래돼지 화천점	0	eu0	1yj	a
+소담	0	eup	1f8	a
+솥뚜껑위로올라간돼지	0	f7l	1ii	a
+신마포갈매기화천사창리점	0	f4j	1bx	a
+오차드51	0	fb9	qk	a
+육해공	0	ewx	1js	a
+착한고기	0	f85	1ht	a
+청수숯불갈비	0	e8s	hd	a
+포덕각	0	c87	yg	a
+황제갈비	0	f5h	1bu	a
+우리나라정육식당	1	evb	1gu	a
+착한정육식당	1	eys	1hq	a
+꼬꼬닭발	3	f4m	1e6	a
+안동구시장찜닭	3	f7p	1cf	a
+웰빙닭갈비	3	f78	1am	a
+BBQ화천사내점	4	f2q	1fh	a
+교촌치킨사창점	4	f3u	1dg	a
+또래오래이기자점	4	eoc	30z	a
+또래오래이기자점	4	f5m	1e2	a
+비에이치씨치킨화천사내점	4	f42	1ea	a
+쭈노치킨	4	f5j	1eq	a
+치킨매니아앤포차	4	f7d	1e7	a
+치킨플러스화천사내점	4	f39	1jt	a
+페리카나사창분점	4	f7m	1cj	a
+푸라닭화천사내점	4	f2n	1fq	a
+강원도원주집	6	f7l	1el	a
+강원양어장횟집	6	c94	10q	a
+바우네나주곰탕사내점	8	f9q	16t	a
+병천황토방순대	8	f5x	1gw	a
+섬진강추어탕전문	8	f43	1k0	a
+엄마손감자탕	8	f7h	1bg	a
+영란국밥	8	f4u	1gz	a
+일품양평해장국사내점	8	fb5	1c4	a
+저팔계감자탕	8	fcb	1br	a
+국수나무사창리점	9	f4s	1d0	a
+석산막국수	9	f1t	1o5	a
+유명식당	9	f39	1jt	a
+가마솥순두부보리밥	10	f20	1pb	a
+갈릴리가든	10	e4o	2ed	a
+감자와메밀	10	evu	1lz	a
+김가네굴보쌈매운갈비찜	10	f9q	16t	a
+나들목기사식당	10	f6s	1it	a
+놀러와	10	ex3	1rk	a
+다람쥐가든	10	czu	15o	a
+더마니빵.아이스크림	10	f41	1ds	a
+돈막골	10	ep2	1cy	a
+둥지식당	10	f70	1eh	a
+미주네식당	10	eya	1s8	a
+바비요	10	eh4	16q	a
+배달이요	10	f6n	1dh	a
+별미촌	10	f3u	1dg	a
+사나래	10	f7q	ys	a
+산촌식당	10	ev3	1h4	a
+삼대막국수소머리국밥	10	f3r	1hv	a
+삼호가든	10	ex1	1nm	a
+상수리나무식당	10	etf	1dz	a
+섬뜰마루	10	evv	1lg	a
+속초왕해물 전문점	10	f7d	1gn	a
+술래잡기	10	eze	1r6	a
+술찌	10	f7p	1fs	a
+신애네	10	f7p	1cf	a
+써니사이드	10	cn3	s8	a
+이공	10	f5a	1ew	a
+이층집	10	f3y	1cp	a
+인생건어물화천사내점	10	f41	1ds	a
+찌개앤카츠화천사내점	10	evq	1ky	a
+청솔가든	10	f3u	1dg	a
+청포골	10	exa	1j9	a
+태화반점	10	f7a	1g7	a
+피기바래	10	f7a	1g7	a
+황금동	10	ex3	1rk	a
+도원	11	f1t	1o5	a
+무궁화반점 화천점	11	f18	1hx	a
+이토록공들인짬뽕&냉면	11	f3y	1cp	a
+짜웅	11	f6s	191	a
+철가방	11	f3u	1ff	a
+화원	11	eoj	1cx	a
+굿모닝스넥	13	f4t	1f6	a
+떡볶이참잘하는집떡참화천사내점	13	eys	1hq	a
+만나요김밥	13	f2q	1fh	a
+봉구스밥버거사창점	13	f60	1ey	a
+야미야미	13	f18	1hu	a
+연희네꼬마김밥	13	f7l	1el	a
+요디	13	f5d	1e2	a
+을찌로국물떡볶이화천사내점	13	f6z	1co	a
+장터분식	13	f7b	1h8	a
+롯데리아화천사내점	14	f4b	1e6	a
+미스터피자사내점	14	f77	1i2	a
+바로피자앤돈가스	14	ew0	1nj	a
+피자스쿨화천사창리점	14	f7b	1du	a
+피자에땅	14	f5d	1e2	a
+제이쿠치나	15	fep	pz	a
+한끼	15	f5a	1d1	a
+대판	0	2oe	gx6	b
+마포돼지갈비	0	2fz	h10	b
+부일정	0	3ty	gry	b
+소양가든	0	2f4	hac	b
+우물정	0	3kh	gur	b
+제육한상	0	2j8	gzj	b
+황대박숯불구이	0	2lz	hno	b
+꼬꼬닭발	3	2fu	hgy	b
+동명막국수닭갈비	3	3p2	gub	b
+봄내닭갈비막국수	3	2w8	hno	b
+불새닭발	3	2vy	h0s	b
+이대가촌집막국수.닭갈비	3	3xs	gsg	b
+멕시칸치킨신사우점	4	3z3	guv	b
+자담치킨춘천 강북점	4	2mu	hiy	b
+톡톡치킨피자	4	2tq	h46	b
+페리카나치킨사우점	4	2a0	h7p	b
+오문어	6	2kr	hkm	b
+옥산포메기매운탕	6	3tu	gtx	b
+옥산포코다리춘천	6	3sl	gu2	b
+위도횟집	6	3xg	gvu	b
+한라풍천장어	6	2ng	gxj	b
+회장메	6	3rw	h0q	b
+모리스시	7	319	gx3	b
+유미카츠춘천우두점	7	2n7	hmp	b
+남원본가맛추어탕	8	2d1	h1m	b
+옛날맛추어탕	8	2lv	gxp	b
+국수사랑	9	2tq	h46	b
+궁중해물칼국수	9	3uk	gr8	b
+신사우동지역사회보장협의체	9	2dz	hc8	b
+신사우동현대아파트경로당	9	2z3	gz4	b
+아침해칼국수	9	3qb	gsb	b
+유천냉면사농점	9	2fe	hej	b
+유천냉면우두점	9	2fe	hej	b
+김포식당	10	2jq	hda	b
+봄봄백반	10	2mz	gxw	b
+산천마을	10	2df	h1j	b
+소양강농원콩이랑두부랑	10	2kk	hns	b
+오봉집춘천우두점	10	2n7	hmp	b
+옥산포기사식당	10	3u1	guq	b
+용추골미궁순대	10	3nl	guk	b
+임사부국밥&냉면	10	2vy	h0s	b
+장터왕족발보쌈	10	2lg	hcu	b
+제이엠티푸드	10	31n	gyf	b
+진초방	10	2f7	h0r	b
+태평소우두점	10	2oa	ho4	b
+옥산반점	11	3xo	gsy	b
+국희네	13	2w0	hfs	b
+김밥마녀	13	2ev	hcw	b
+김영달푸드	13	2g1	hen	b
+모녀분식	13	2j8	gzj	b
+애막골갈비김밥	13	2fu	hgy	b
+호동김밥	13	2g1	hen	b
+올댓스테이크 강북점	15	2mz	gxw	b
+또래오래춘천사북점	4	chk	am0	c
+고탄막국수	9	8qe	fme	c
+동강막국수	9	dgq	865	c
+용화산막국수	9	8qm	g3x	c
+지암막국수	9	803	9at	c
+갓골가든민박	10	81f	al0	c
+광산골식당	10	avz	9v4	c
+단풍나무집	10	8ow	g06	c
+대정식당	10	c6z	aln	c
+물암골농원펜션식당	10	7z5	7xk	c
+소나무상회	10	9wr	bvk	c
+시민촌	10	7xh	a9d	c
+신포리산채나물	10	b6u	abf	c
+실비집	10	c61	alw	c
+아름다운세상	10	81x	aon	c
+우레골황가네	10	d8b	7sn	c
+운봉산장	10	7v3	61o	c
+일팔일구오	10	8vb	icy	c
+지암가든	10	7zd	9a0	c
+지암물레방아	10	7u1	7nc	c
+지암산장	10	7zm	5t8	c
+초설식당	10	923	hro	c
+춘천호	10	831	eoy	c
+풍전가든	10	7vy	9l6	c
+동내반점	11	8cr	8iw	c
+진미중식당	11	cj6	anq	c
+이상원미술관	15	778	5st	c
+꼬꼬와한식당	0	pyj	ckg	d
+돼지엄마	0	pl6	cak	d
+목가촌	0	ppe	cc6	d
+백봉농장	0	ptg	7a1	d
+일번지숯불갈비	0	og4	7dk	d
+포락정	0	pts	ceg	d
+풍년들	0	n9a	2ar	d
+BHC화천봉오점	4	ogr	7cr	d
+네네치킨	4	n8k	2by	d
+베리원치킨&임실피자산양점	4	pu1	cdc	d
+비에이치씨화천산양점	4	pmn	c9y	d
+자담치킨화천산양점	4	pn1	cac	d
+치킨매니아봉오점	4	ofn	7cd	d
+곤지암할매소머리국밥	8	pny	cal	d
+너른감자탕	8	pr2	cbe	d
+병천황토방순대상서점	8	psk	cbb	d
+시골돈돌이순대국	8	n6r	2cx	d
+일품양평해장국산양점	8	pnd	cak	d
+진순대국	8	odm	7fx	d
+큰맘할매순대국	8	pji	ca7	d
+경해이모네	10	prt	cc4	d
+대박함바	10	nrf	chj	d
+대성산가든	10	odw	7hb	d
+돈찌개마을	10	n8x	2bp	d
+봉오식당	10	ofn	7cd	d
+부흥식당	10	plx	c9y	d
+불티나한식	10	poj	cas	d
+서울식당	10	lj0	cmf	d
+송아식당	10	pl9	cjk	d
+유목정	10	ke7	c6s	d
+토고미식당	10	kdj	cip	d
+행복한상	10	k35	dc8	d
+경복원	11	poe	cbs	d
+돈자루	11	n6r	2cx	d
+만리향	11	pko	cab	d
+신짜짜루	11	plq	cav	d
+신풍루	11	iwu	dto	d
+아리산	11	mzd	232	d
+아비가짬뽕&왕돈까스	11	n5m	2cu	d
+CAFE&FOOD김밥천국	13	puv	cek	d
+서울왕만두	13	pma	cb3	d
+옥이네김밥	13	ps5	ccj	d
+청년분식화천산양점	13	pr2	cbe	d
+맘스터치화천산양점	14	psb	cb6	d
+유로코피자화천산양점	14	pn1	cac	d
+피자에땅산양점	14	po2	cbo	d
+피치랑상서점	14	jvm	bjk	d
+그린벨리바베큐	0	sh	9no	e
+별장	0	71z	cd9	e
+오누이가든	0	7ep	a5l	e
+장산골	0	3bd	g3z	e
+퇴골가든	0	4q8	co0	e
+툇골바위집	0	4d9	am0	e
+박사마을닭갈비.막국수	3	2j7	fg6	e
+박사마을닭갈비막국수	3	2j7	fg6	e
+신매닭갈비막국수	3	4fd	fcc	e
+애니닭갈비	3	1hc	edb	e
+전주오리집	3	4xn	dn2	e
+춘천서면닭갈비	3	1mv	egb	e
+탯골자연화로오리	3	4xf	e3o	e
+툇골퇴골집오리숯불구이	3	4ai	any	e
+또래오래	4	4p5	ffl	e
+처갓집양념치킨박사로점&한상가득박사로점	4	1tm	eq1	e
+동춘횟집	6	73t	chx	e
+박사촌	6	72p	ce6	e
+밤골횟집	6	6t8	c11	e
+서울횟집	6	75a	cim	e
+일미횟집	6	74t	cj7	e
+춘천횟집	6	74h	cjl	e
+평남횟집	6	75a	cim	e
+풀장횟집	6	73m	cgu	e
+회양횟집	6	75y	cj5	e
+서면순대국	8	1nr	eml	e
+이가네일품순대국 춘천점	8	22u	ex6	e
+박사로냉면	9	1b3	edw	e
+업소명없음	9	8d0	atj	e
+우물막국수	9	v4	dym	e
+태봉골막국수	9	zh	e0f	e
+광주리	10	1s5	ep2	e
+냇가가든	10	80y	at7	e
+능이고을	10	74p	chd	e
+더티하우스	10	3xx	g23	e
+리버스토리	10	38e	g5n	e
+리버스토리가든	10	38e	g5n	e
+매운탕골횟집	10	73c	cgf	e
+목장원	10	3wy	fv4	e
+물레방아집	10	6sf	c1p	e
+산까치가든	10	7r2	aok	e
+새들의천국	10	4t1	b33	e
+샘물가든	10	5s8	esn	e
+서면손두부집	10	1jt	cr2	e
+시골집	10	3m2	ejq	e
+양지말	10	2np	cdj	e
+오월휴양림식당	10	6li	agl	e
+원두막식당	10	166	ebi	e
+장군봉	10	26c	f9b	e
+처음처럼벼리네	10	6s3	c2b	e
+팔각정	10	7rb	cuw	e
+항아리	10	3ck	g1o	e
+홍골솔밭집	10	25v	cbl	e
+서면반점	11	22u	ex6	e
+치엔롱	11	3qz	cwm	e
+두바퀴쉼터	13	1rh	erh	e
+오월정원	14	6s9	90g	e
+짱구네숯불닭발	0	14c	h4x	f
+대구참숯막창	2	1ds	h5g	f
+다릿목닭갈비	3	1dt	h44	f
+소양강닭갈비막국수	3	1dq	h5y	f
+춘천스카이워크닭갈비막국수	3	1dq	h4o	f
+기영이숯불두마리치킨춘천소양점	4	15u	h5s	f
+멕시칸치킨	4	1ad	h5x	f
+처갓집양념치킨춘천소양점	4	14v	h56	f
+장터족발포차	5	1b5	h8v	f
+조부자매운순대가	8	1ch	hdi	f
+최가네해장국	8	1do	h6c	f
+최가네해장국 본점	8	1do	h6c	f
+대박식당	9	1c7	h8k	f
+원식이네손칼국수	9	1fj	hcd	f
+길목식당	10	1cd	h9a	f
+만원푸드	10	1bh	h85	f
+모닝이츠	10	1e0	he8	f
+배터식당	10	1cg	h38	f
+소양강퓨전하우스	10	1al	h7q	f
+소양손두부	10	1dg	h7c	f
+은교네밥상	10	1al	h7q	f
+자옥이네	10	14i	h50	f
+정성엄마밥상	10	1bm	h94	f
+호반식당	10	1cm	h2p	f
+생그레	13	1e1	hg3	f
+호반스넥	13	1b5	h8v	f
+샌드소양	14	1al	h9w	f
+다락	0	qh	h0y	g
+왕릉숯불갈비	0	15c	h25	g
+이모네불막창소양점	2	r7	h2z	g
+레드닥스	4	pw	h68	g
+천하치킨	4	r7	h2z	g
+백년족발요선점	5	po	h6i	g
+자매순대국	8	r7	h2z	g
+실비막국수	9	o4	h6k	g
+나만구이다	10	14h	h3i	g
+명륜춘천소양로점	10	q0	h0x	g
+서부맛집능이해천탕	10	r7	h2z	g
+서부보리밥	10	q4	h53	g
+어제그집	10	119	h49	g
+요리가	10	r7	h2z	g
+윤식당	10	vk	h4c	g
+이모네식당	10	12q	h2t	g
+최고의밥상	10	r7	h2z	g
+현대반점	11	12n	h89	g
+꺼벙이	13	p3	h09	g
+맛깔손만두앤김밥	13	133	h0u	g
+미니분식	13	r7	h2z	g
+아빠가떡뽑는집	13	132	h6n	g
+봉운장	0	ns	h5q	h
+교촌치킨춘천 시청점	4	hy	h49	h
+비에이치씨춘천소양점	4	iw	h5c	h
+광치해장국	8	lx	gz3	h
+등촌샤브칼국수	9	gp	h6f	h
+쌍용막국수;곰탕	10	gl	h5v	h
+하정식당	10	oo	h5b	h
+대원장	11	ib	h3b	h
+샌토락낙원동점	14	g6	h60	h
+진아하우스	14	kl	gy9	h
+피자헛 춘천점	14	jb	h3u	h
+소양페리카나	4	3r	gti	i
+만애칼국수	9	3q	gth	i
+소소한밥상	10	2x	gpw	i
+동혜원	11	5q	gw6	i
+챤스	13	60	gw0	i
+박스소고기얼크니국밥	0	4i0	gxh	j
+올미닭갈비	3	3lv	i64	j
+진짜로닭갈비국수사랑	3	4ru	gei	j
+꼬꼬나라	4	4ik	gxc	j
+비에이치씨국군춘천 병원점	4	4xm	hqx	j
+뱃터매운탕	6	4ru	gei	j
+대운소머리곰탕	8	3m8	hyt	j
+옛날가마솥소머리곰탕	8	4ks	h1i	j
+우촌해장국	8	4ik	gxc	j
+명동칼국수	9	4es	gxo	j
+본가회냉면	9	4oy	gjw	j
+신사우동26통운영위원회	9	4gp	gxt	j
+송탄부대찌개	10	4i0	gxh	j
+올미옻닭집	10	3un	i64	j
+동현각	11	4ik	gxc	j
+곰바위	0	3vb	iww	k
+농가	0	481	l9p	k
+사랑말길100	0	4h8	il5	k
+샘토	0	48y	m20	k
+소양댐숯불닭갈비	0	49j	ltf	k
+소양댐우미숯불닭갈비	0	4a0	lyf	k
+왕촌	0	4gv	mb7	k
+장호	0	475	lrs	k
+참나무숯불닭갈비	0	4a7	m1m	k
+참나무숯불닭갈비막국수	0	4a9	m20	k
+청수	0	57v	g2p	k
+태림갈비	0	4ml	in6	k
+춘천농민한우신북점	1	3t8	j47	k
+샘토명물닭갈비 본점	3	4cj	m5s	k
+소양댐닭갈비	3	4dy	mag	k
+일번가닭갈비막국수	3	4ia	mgi	k
+일송막국수，닭갈비	3	47d	lmi	k
+장호막국수.닭갈비	3	47n	lqf	k
+촌닭집신북점	3	76e	d6b	k
+큰지붕닭갈비	3	46e	lid	k
+통나무집닭갈비	3	4hg	mdw	k
+통나무집철판닭갈비	3	49l	lmd	k
+항아리닭갈비막국수	3	49k	k3e	k
+화계닭갈비	3	4b2	m3c	k
+맥시칸양념치킨	4	41i	isv	k
+물레방아	4	3w3	ite	k
+도지골등나무집	6	4gz	mcf	k
+산천수산송어횟집	6	5gl	jiv	k
+소양강농원황금장어	6	3w7	jb6	k
+유림쭈꾸미	6	3xx	ir7	k
+춘천장어마을	6	4rw	in4	k
+춘천장어빌리지	6	4rw	in4	k
+102국밥	8	547	g5h	k
+가보자순대국	8	3vm	j0x	k
+놀부뚝배기	8	3y1	isx	k
+다리골추어탕	8	48v	kva	k
+무봉리토종순대국춘천신북점	8	42z	j6r	k
+복대복소한마리곰탕	8	3ws	jc6	k
+산골청국장	8	5lh	j5v	k
+장터뚝배기	8	40b	iu0	k
+전주장작불곰탕춘천 1호점	8	50f	g8u	k
+춘천가마솥양지설렁탕	8	6ud	dl4	k
+남경막국수가족3	9	487	lyk	k
+남촌막국수분점	9	56t	j5h	k
+두메막국수	9	4jg	ln3	k
+명가막국수	9	4gx	mak	k
+샘밭막국수	9	47e	lga	k
+시골막국수	9	3u2	ixz	k
+식당 명지	9	40b	j70	k
+오수물막국수	9	4v2	l5a	k
+유포리막국수	9	5hi	l8a	k
+춘천막국수협의회	9	5oy	j10	k
+거두촌두부	10	3w2	itt	k
+고래밥상	10	45e	j6q	k
+고향산천	10	5l4	j5u	k
+다정푸드	10	5cj	koc	k
+도화계	10	47z	ltb	k
+리꼬	10	4fx	m00	k
+마적산손두부	10	4kz	lxj	k
+산골흑염소	10	43z	iu2	k
+산천리짜장&치킨	10	585	j4n	k
+삼천포돼지국밥	10	43r	j5k	k
+소양강맛집곤드레나물밥	10	43d	jnh	k
+소양댐산채바우	10	4x8	n29	k
+소양라이스랩	10	4gp	mbs	k
+시골보리밥	10	3x2	inj	k
+시골장터마트	10	6eg	kf9	k
+아침못오리	10	5vi	kis	k
+양반청국장막국수	10	4op	lnk	k
+옛날통닭비어파크	10	4fj	m8u	k
+오두막집	10	6oc	dom	k
+율문리후평동 2호점	10	3vg	ijn	k
+은혜식당	10	43l	j77	k
+이차로	10	4gz	m7f	k
+청향오리	10	75g	d6c	k
+초가뭉텅찌개	10	3uu	j0o	k
+칠삼삼	10	4dp	m7d	k
+토담	10	46t	lkt	k
+토속촌	10	65c	ip6	k
+통나무집숯불닭갈비	10	494	lk2	k
+풀내음	10	4is	m2r	k
+해피다이너	10	3w4	ilw	k
+만리장성	11	3vo	iow	k
+봉림반점	11	49j	kuk	k
+수타향	11	3x4	j70	k
+중화촌	11	4hs	m3r	k
+팔팔반점	11	5iv	j5v	k
+하림각	11	449	j6p	k
+꽈베르마망	13	47q	le8	k
+옛날김밥	13	42n	j6r	k
+이모네포차	13	4gh	m24	k
+플러스마이너스아이스크림	13	48l	lo0	k
+맛띠아피자	14	4gv	mb7	k
+신북피자	14	4fj	m8u	k
+용산559	14	6jj	ga0	k
+춘유록	15	463	lll	k
+하라르	15	3x9	ilz	k
+하버	15	5fj	fp5	k
+육림고개올챙이국수	9	6l	hg0	l
+돌멩이식탁	10	q	hcd	l
+약사천가든	10	23	hcr	l
+에스패밀리	14	4c	hfj	l
+한옥	15	0	hc1	l
+감람원	0	gkg	1247	m
+구이구이생삼겹촌	0	htu	11k7	m
+금돼지	0	hvi	11fa	m
+김해뒷고기	0	h9k	11hd	m
+꽃보다소 양구점	0	htf	11kv	m
+마장동뒷고기	0	hzf	11hu	m
+마장동생고기	0	hzf	11hu	m
+박가돈	0	hry	11j5	m
+밥이랑고기랑	0	hyz	117o	m
+불타는연탄구이	0	hpt	11l4	m
+석장골오골계집	0	hzt	118l	m
+송죽잎	0	h1u	11oc	m
+솥뚜껑삼겹살	0	hxn	11ew	m
+수원갈비	0	hw1	118t	m
+안심목장	0	heq	11fr	m
+양구고깃집	0	hr3	11k7	m
+양산박화로구이	0	hvs	11cr	m
+연탄갈비	0	hpr	11gu	m
+오래드림고원	0	hyg	118i	m
+우라질	0	hx9	11h0	m
+육공판 양구점	0	i03	11i4	m
+육장서서갈비	0	hww	11d9	m
+잇돈	0	hzf	11hu	m
+장수오골계	0	hx0	119q	m
+정돈집	0	hsr	1175	m
+제주도생고기	0	i1k	11gi	m
+제주진흑돼지	0	heq	11h3	m
+청춘숯불갈비	0	hwa	118c	m
+최가네	0	hx3	11aq	m
+한국식양고기미양 전문점	0	hva	11ju	m
+호정	0	glj	124q	m
+이차돌강원도 양구점	1	hxk	11ar	m
+한우마을	1	hmg	117r	m
+한우정	1	hwq	11ku	m
+미소곱창군것질	2	hk6	11k9	m
+왕십리곱창구이	2	hxm	11h0	m
+착한막창 양구점	2	hwj	11jz	m
+곱떡치떡&찜꽁찜닭 양구점	3	h46	11n7	m
+꼬꼬닭발	3	h8o	11hj	m
+불티나닭갈비	3	hw6	11hi	m
+종합닭갈비	3	hq7	11m6	m
+중앙닭갈비	3	hw1	118f	m
+한반도닭갈비	3	hxk	11ar	m
+호세야오리바베큐	3	hp3	11gp	m
+화동찜닭	3	h72	11qx	m
+60계치킨 양구점	4	hy6	11hj	m
+가마치통닭	4	hvs	11cr	m
+강원자담치킨 양구점	4	hwi	11iz	m
+교촌치킨 양구점	4	hrq	11ik	m
+국제닭강정	4	hzx	11k8	m
+굽네치킨	4	hw0	11kb	m
+네네치킨	4	hwb	11hy	m
+노랑통닭 양구점	4	hys	11gj	m
+누구나홀딱반한닭 양구점	4	hf9	11h7	m
+디디치킨	4	hzo	11gk	m
+또래오래	4	htz	11in	m
+북청닭강정	4	ho6	11dp	m
+비비큐.우큐야	4	hvz	11ir	m
+비에이치씨치킨 양구점	4	hsl	11cy	m
+새통닭	4	hnu	11jo	m
+옛날통닭	4	hvt	11jg	m
+이춘봉치킨 양구점	4	huv	11gs	m
+처갓집양념치킨 양구점	4	hrg	11g3	m
+치킨캐슬	4	hdl	110l	m
+페리카나 양구점	4	i0b	11f2	m
+푸라닭강원 양구점	4	hyn	11fp	m
+한우생닭치킨	4	hma	11ec	m
+구마족발	5	h1s	11pc	m
+기대만족 양구점	5	hjr	11cv	m
+놀부왕족발	5	hvl	11e6	m
+돈통마늘보쌈	5	hpc	11l6	m
+마왕족발강원 양구점	5	hwy	11jr	m
+족발야시장	5	i0i	11jc	m
+홍천족발	5	hup	116s	m
+개미들의백년쭈구미	6	hwj	11ke	m
+경포대횟집	6	hwg	11ai	m
+김용복횟집	6	hwn	11gz	m
+명가코다리	6	gjn	125f	m
+바다애	6	hqj	11kv	m
+밤나무식당	6	d7p	10n3	m
+양구수산횟집	6	hwh	117j	m
+양록민물매운탕	6	hi7	118x	m
+정중앙풍천장어	6	gle	124c	m
+파로호민물장어	6	i55	119l	m
+아이쇼야	7	hrg	11ik	m
+온전한식당	7	htd	11ka	m
+용이초밥	7	ht0	11cx	m
+청참치	7	hx8	1190	m
+초밥24시 양구점	7	hvr	11ip	m
+너와국밥 전문점	8	hvs	11fi	m
+대풍옛날순대	8	hun	11ir	m
+도촌삼계탕	8	hc9	11j0	m
+땅스부대찌개 양구점	8	h46	11n7	m
+백암토종순대국	8	huv	11f3	m
+수영감자탕	8	htm	11e8	m
+아구양푼이찌게	8	hxp	117o	m
+양구가마솥설렁탕	8	hte	11cf	m
+양평해장국	8	hpu	11md	m
+왕뼈감자탕	8	hq4	11f8	m
+이가네소뼈해장국	8	htv	11jq	m
+일품양평해장국	8	hxh	11jy	m
+장터국밥	8	hnf	11kw	m
+조부자매운순대가 양구점	8	hzd	11iw	m
+콩나물국밥	8	hjr	11cv	m
+투가리감자탕	8	hsh	11gl	m
+파로호육개장	8	hws	11fn	m
+한양부대전골전문	8	huv	11gs	m
+국수나무양구청춘점	9	hd4	11m5	m
+대천해물면낙지칼국수	9	hzw	11ah	m
+동수리막국수	9	isd	10i5	m
+뱃터막국수	9	d71	10bn	m
+뽕잎막국수	9	kqz	10w3	m
+샤브향	9	hqr	11sm	m
+성원식당	9	gjy	1261	m
+양구장칼국수	9	gxr	11xj	m
+옛맛칼국수	9	hn1	11kh	m
+카레섬소바다	9	hxj	11a7	m
+파주닭국수 양구점	9	gkg	125n	m
+해마루칼국수짬뽕	9	hv7	1177	m
+1988포차	10	htb	11hm	m
+가마소	10	i4s	vvf	m
+곱네한우곱창	10	hqd	11gi	m
+구이소	10	hwh	1198	m
+궁전왕족발보쌈	10	h3x	11ng	m
+그날처럼	10	hxi	11jh	m
+길모퉁	10	hsg	11ha	m
+나영이할머니	10	hnc	11jp	m
+낮&밤	10	hyd	11hp	m
+놀러와	10	hri	11f8	m
+단지식당	10	jho	124i	m
+달그릇공방	10	h8n	11w7	m
+달리는마차	10	hyr	11kh	m
+대가	10	htl	11fc	m
+대청마루	10	hq6	11kw	m
+더윤한식도시락	10	hqd	11jn	m
+도담	10	hwi	117x	m
+도희네짬뽕&아구찜	10	hma	11ba	m
+돈&돈	10	hvs	11cr	m
+돈바구니	10	hqe	11e0	m
+동문식당	10	hn3	11m8	m
+동백연화	10	hvi	11fa	m
+뚱이밥상	10	hyc	11im	m
+마실	10	hvs	11i1	m
+맘앤맘도시락	10	hoe	11if	m
+맛나	10	hkt	11sd	m
+맛의본가토속촌귀빈	10	ir9	10jb	m
+모두의레시피	10	he3	11hd	m
+무한밥상	10	hyf	117m	m
+민들레식당	10	htk	11dp	m
+바다진미	10	h6p	11r7	m
+별채	10	i7d	11a9	m
+보문영양탕;흑염소	10	hys	11as	m
+본죽 양구점	10	hvz	11ir	m
+부산산꼼장어	10	hvs	11cr	m
+부일식당	10	hva	11ju	m
+비봉식당	10	i40	11bn	m
+사랑채맛집	10	hoe	11if	m
+산채로	10	hze	11k3	m
+삼시세끼	10	hzf	11km	m
+삼양식당	10	hsf	11j3	m
+새월할매집	10	hx6	118m	m
+서울식당	10	hyh	11jy	m
+세종식당	10	hsi	11k0	m
+손두부집	10	hoe	11if	m
+송월	10	hti	11h0	m
+송청메밀촌	10	gk5	1250	m
+수인리부뚜막집	10	c06	wx4	m
+승공대법인	10	j83	11zv	m
+승승장구	10	hux	11eb	m
+시골집	10	hyv	11kq	m
+시래정	10	gkl	124o	m
+시장식당	10	hoe	11if	m
+시장집	10	hoe	11if	m
+쌍둥이네가보자	10	hjr	11cv	m
+아띠	10	hvj	11i1	m
+양구가든	10	ii3	10r8	m
+양구군산림조합	10	hob	10w2	m
+양구막걸리	10	hoe	11if	m
+양구밥상	10	hob	10w2	m
+양구쌈짓돈	10	hwb	11gz	m
+양구아름이네전찜	10	hok	11jw	m
+양구야식	10	ht5	11fe	m
+양구재래식손두부	10	een	110j	m
+양구흑염소탕	10	hwf	119s	m
+영등포식당	10	hsq	11hd	m
+예단죽	10	hhd	11fs	m
+오이소한우국밥잔치국수	10	hn3	11hs	m
+옥미식당	10	hwf	119s	m
+옥이네포차	10	hoe	11if	m
+옥천식당	10	hoe	11if	m
+외가집	10	i27	11b2	m
+우리집식당	10	hyr	11kh	m
+우양담	10	hxc	11d6	m
+월명식당	10	iqf	ugw	m
+웰빙식당	10	hok	11jw	m
+이가돈가	10	hxk	11hj	m
+이도객잔	10	hti	11g5	m
+자매식당	10	hs1	11fd	m
+장금이식당	10	hoe	11if	m
+장모밥상	10	hyv	11jx	m
+전주식당	10	i4s	11a2	m
+정주골해물순두부	10	h5v	11ry	m
+진미영양탕흑염소	10	i08	11fp	m
+쭈꼬쭈꼬	10	hyd	11ao	m
+처음처럼	10	hxl	1182	m
+청도리식당	10	hoe	11if	m
+청와대농장	10	czp	104u	m
+초우식당	10	hpk	11he	m
+토마토도시락 양구점	10	hvo	11dl	m
+풀향기	10	hyd	11ao	m
+풍년집	10	hun	11cg	m
+풍만식당	10	hqj	11jx	m
+함춘	10	j5c	1280	m
+해든카페	10	hpq	11ii	m
+해물천국	10	h3x	11ng	m
+해피데이	10	hzf	11eo	m
+행복식당	10	hxm	11i2	m
+행복하게한잔	10	hk9	11fr	m
+행복한밥상	10	hz0	115b	m
+행운식당	10	hrp	11f7	m
+호마네밥상	10	hzs	11fv	m
+호수식당	10	hoe	11if	m
+홍천식당	10	hoe	11if	m
+환니식당	10	htj	11hn	m
+회마을	10	hyx	11bk	m
+회쎈타	10	hq4	11f8	m
+1976신짬뽕	11	hxi	11jh	m
+김근범뚝배기짬뽕	11	hw7	11fh	m
+다성각	11	hr2	11jm	m
+대원부양꼬치마라시대마라탕	11	hdv	11g2	m
+동보성	11	hyr	11kh	m
+백년교동짬뽕	11	hjr	11cv	m
+북경	11	hrr	116h	m
+양자강	11	hul	11k1	m
+차이나웍	11	hx9	1184	m
+취산	11	hwi	11iz	m
+필짬뽕	11	gj1	124v	m
+홍짜장강원 양구점	11	hp9	11fv	m
+마라시대마라탕	12	hqk	11lp	m
+33떡볶이&꼬마김밥 양구점	13	i01	11h5	m
+고봉민김밥인양구상리점	13	hw7	11j9	m
+돈키호테	13	i0z	11en	m
+또래스넥	13	hn3	11ky	m
+롤리폴리매점분식	13	hea	11m7	m
+맘모아스넥	13	hp8	11kd	m
+명동분식	13	hxf	11i2	m
+모범떡볶이	13	hr8	11il	m
+배꼽명품김밥	13	hsm	11g9	m
+배꼽카페	13	hti	11ge	m
+봉구스밥버거 양구점	13	hul	11jr	m
+불가마찜질방식당	13	jv4	11f8	m
+불닭발땡초동대문엽기떡볶이강원 양구점	13	hvg	11gz	m
+신전떡볶이	13	hk9	11fr	m
+양구분식	13	hx0	11io	m
+정가네부산어묵	13	hdj	11gc	m
+집나온떡볶이	13	inf	11g0	m
+청춘꼬마김밥&떡볶이 양구점	13	hvt	11jg	m
+청춘분식	13	h46	11n7	m
+풍년스넥	13	hxj	11j4	m
+도미노피자 양구점	14	hux	11dw	m
+롯데리아	14	hvb	11iy	m
+맘스터치	14	hvk	11ew	m
+샐러드팜	14	h5x	11ra	m
+아인53	14	k24	11dn	m
+유나인.피자큐	14	hvz	11ir	m
+탐나는피자 양구점	14	hw7	11j9	m
+투빅버거	14	hzb	11gv	m
+프랭크버거 양구점	14	hsx	11hv	m
+피자나라치킨공주	14	hv8	115w	m
+피자스쿨 양구점	14	hyx	11h0	m
+피자스토어	14	hoe	11if	m
+피자알볼로 양구점	14	hw1	116q	m
+피자에땅	14	hxc	11kn	m
+피치버스 양구점	14	hw6	11k6	m
+미스터고릴라	15	hsi	11k0	m
+샬롬돈가스	15	ht6	11hm	m
+아인53만나	15	k32	11cm	m
+요녀석파스타 양구점	15	hu5	116i	m
+전망대레스토랑	15	htu	11mz	m
+치엘로파스타	15	hac	11g1	m
+담스포	16	ht8	11ip	m
+태국이야	16	hqg	11gt	m
+진샘코다리 춘천점	6	ks	hhh	n
+파도횟집	6	lp	hil	n
+낭만국수집	9	m2	hgy	n
+다미	10	lt	hqb	n
+대한에프에쓰에쓰춘천시청	10	hm	hho	n
+마방	10	km	hgt	n
+민물나라	10	p7	hk6	n
+바미토리	10	hm	hho	n
+보글보글하우스	10	mq	hhl	n
+블루포트한림대본관점	10	sy	hvu	n
+서영이네맛집	10	jz	his	n
+씨앤코컴퍼니한림대사회경영관점	10	sy	hvu	n
+은소반	10	nb	hlt	n
+풀무원푸드앤컬처춘천시청	10	hm	hho	n
+쌀러뷰	13	jz	hnr	n
+한어울	13	lc	hkh	n
+협동조합빅샌	14	tm	huu	n
+아워테이스트	16	n1	hq0	n
+금순이네	0	kl	hcz	o
+맥고을	0	k7	hbe	o
+멍텅구리	0	o4	hcv	o
+일산식당	0	ks	hbx	o
+일흥불고기	0	j6	hay	o
+춘천숯불동글갈비	0	k8	hak	o
+터널생고기	0	kf	hd8	o
+한양숯불화로구이소담송하	0	r0	hfn	o
+곱창 동대문	2	hi	hbl	o
+륭림닭발	3	ka	ha5	o
+오필승닭발요선터널점	3	iv	hau	o
+굽네치킨춘천소양점	4	n9	hdq	o
+더보리치킨	4	if	ha0	o
+산토스한신점	4	o5	h8a	o
+수옛날통닭	4	m9	hdn	o
+어라운드치킨요선점	4	jw	hb9	o
+요선통닭	4	k9	h9v	o
+육림닭강정	4	jy	h8k	o
+인생닭강정 명동점	4	i3	h9x	o
+휴더테이블	7	ib	hap	o
+새미골추어탕	8	gu	hbz	o
+신의주찹쌀순대	8	gu	ha6	o
+아바이순대별관	8	lf	hd5	o
+유가네감자탕	8	jc	hb4	o
+의정부부대찌게	8	j6	ha5	o
+장수순대국	8	k0	hbt	o
+충남삼계탕	8	oq	hct	o
+필감자탕	8	ma	hcn	o
+명가낙지한마리수제비춘천2호 중앙로점	9	hv	hbo	o
+쉬리영양해물칼국수 춘천점	9	od	hbv	o
+요선동국수옹심이	9	i3	h9x	o
+강릉집	10	mg	hcu	o
+글로벌라운지	10	l6	hdp	o
+만미정	10	l0	hcz	o
+맛있는김치이야기하늘마루	10	gz	hbg	o
+봄봄막걸리카페	10	k6	hbx	o
+부산돼지국밥	10	lj	hd7	o
+뽀미네힙포차	10	l8	hd2	o
+소양강흑염소	10	rz	heb	o
+속초식당	10	lq	hbs	o
+속초항한마리동태찌개	10	i8	hbu	o
+송탄부대찌개	10	jm	hcf	o
+수라상	10	kf	h96	o
+어촌	10	l6	hbx	o
+우리집	10	oz	hd6	o
+일보식당	10	mt	h6f	o
+진미식당	10	i3	h9x	o
+한끼덮밥	10	gg	ha7	o
+헬로우푸드	10	lf	hd5	o
+려블랙	11	i7	hb4	o
+꼬마김밥	13	io	h9y	o
+만두이섬춘천 중앙점	13	hv	hag	o
+바탕골분식	13	ik	hal	o
+열두달평양손만두	13	i6	haj	o
+눈송이	14	ik	hal	o
+에그2000 춘천점	14	o5	h8a	o
+오구쌀피자 명동점	14	mh	hc2	o
+오구피자 명동점	14	mh	hc2	o
+요거샌드	14	kc	hdj	o
+춘천붕어빵	14	hb	hab	o
+1995아이씨푸드	15	lj	hbn	o
+루	15	ke	hao	o
+바우하우스	15	rj	he0	o
+보름달타코야끼	15	ls	hcl	o
+카페줌	15	iv	ha1	o
+미분당 춘천점	16	ji	hd0	o
+크루아라다	16	h2	haa	o
+달콤한삼겹살우두점	0	2jb	hpi	p
+돈연가연탄	0	2fv	ibk	p
+돈장군	0	1v5	hh8	p
+돼지마루	0	1v2	hhz	p
+돼지야생고기 전문점	0	1tx	hf6	p
+뚝방집	0	1zi	haz	p
+미가득	0	1y5	hbo	p
+복땡이솥뚜껑삼겹살	0	1tg	hf0	p
+생돈도야	0	1yg	hfp	p
+숯불닭갈비나라	0	1tu	hfw	p
+식신	0	1wa	hf3	p
+심야화로	0	1xr	hdd	p
+와돈왕뚜껑생삼겹	0	1ti	hhu	p
+원조닭똥집	0	1v4	het	p
+일선갈비	0	1uj	hfa	p
+장터생고기	0	1z8	hcf	p
+화롯불	0	2i3	i9f	p
+육회본가우두점	1	1um	hgx	p
+이차돌신사우점	1	1v8	hrk	p
+정육식당우두길	1	2ii	hxr	p
+곱창수월래	2	2je	i36	p
+선산곱창	2	1ti	hhd	p
+앗싸곱창우두점	2	1uh	hfm	p
+대영닭갈비	3	1tx	hi0	p
+땡촌닭발우두점	3	1vz	hf0	p
+미리내닭갈비	3	2zb	i6o	p
+보양오리숯불구이	3	1xo	hh4	p
+사우진미닭갈비	3	1u3	hh6	p
+솔개미닭갈비	3	1x4	h9y	p
+솔내음닭갈비	3	1ul	hhb	p
+찬샘가라매기닭갈비	3	1tb	he9	p
+참미닭갈비	3	1u1	hhk	p
+60계강원춘천우두점	4	1vt	hi6	p
+BBQ춘천 강북점	4	1ti	hhu	p
+고바우통닭춘천우두점	4	22s	hoz	p
+교촌치킨신사우점	4	1yb	hdi	p
+굽네치킨신사우점	4	256	i2h	p
+네네치킨 강북점	4	1za	hy5	p
+노랑통닭우두점	4	2ri	i3f	p
+누구나홀딱반한닭춘천우두점	4	2lo	hpf	p
+돈치킨우두점	4	1us	he5	p
+또래오래춘천 강북점	4	1ok	hxj	p
+비비큐우두점	4	2ma	hrz	p
+비에이치씨춘천우두점	4	2lz	i31	p
+수옛날통닭우두점	4	204	hdy	p
+오늘통닭춘천우두점	4	2jb	hpi	p
+오마이치킨우두점	4	1y0	hga	p
+호치킨춘천우두점	4	1v0	hie	p
+훌랄라참숯바베큐우두점	4	1ve	hif	p
+귀한족발	5	1ve	hif	p
+마왕족발춘천우두점	5	1xj	hgb	p
+족발야시장우두점	5	2lc	hpi	p
+한방장수왕족발	5	1td	hfs	p
+거제해녀집	6	1y3	hc3	p
+골목횟집	6	2qg	i74	p
+낙지	6	1t2	hh7	p
+낙지집우두점	6	2ij	i0f	p
+성대수산	6	25o	hbp	p
+세종수산	6	1xb	hhw	p
+일호식당	6	1zd	hsx	p
+자갈치마당	6	1wd	hcs	p
+홍어랑	6	22n	hb2	p
+회장	6	1u6	hgs	p
+동명카츠춘천우두점	7	1w0	hpn	p
+사쿠사쿠낭만포차	7	1w3	hip	p
+소소오뎅	7	2ih	hwb	p
+젠가	7	1vw	hc6	p
+호주에서온스시춘천우두점	7	2kv	hta	p
+가마솥소머리곰탕	8	3e2	i8n	p
+땅스부대찌개우두점	8	22s	hdz	p
+백암토종순대	8	2ry	i5s	p
+우두감자탕	8	2jb	hpi	p
+우두소머리국밥	8	35v	i9j	p
+청평해장국	8	1v6	hcp	p
+춘천왕감자탕	8	1tg	hff	p
+화가마순대국	8	1vq	him	p
+강연우동태찌개 춘천점	9	2je	i36	p
+국수나무춘천우두점	9	1yb	hdi	p
+바우옹심이메밀칼국수	9	1vt	hbf	p
+신사우동분회	9	1yb	hb4	p
+신사우동자원봉사단	9	1yf	hc7	p
+신사우동제3경로당	9	27g	hdt	p
+춘계면옥	9	1vm	hex	p
+춘천소바	9	2gf	ik7	p
+허밍면옥	9	1tb	hg5	p
+7080위드유	10	1v6	hcp	p
+가우숲	10	1rz	i69	p
+가평솥뚜껑닭볶음탕 춘천점	10	346	hka	p
+강가	10	1xf	h9b	p
+고반식당춘천우두점	10	2g9	hqh	p
+국내산흑염소 전문점	10	2q7	iht	p
+대월흑염소탕	10	1yv	hd0	p
+대청마루 춘천점	10	1t6	hho	p
+돈	10	1xr	hc0	p
+돈까스와뼈다귀	10	3bp	i9g	p
+두레	10	2je	i36	p
+두찜춘천우두점	10	22s	hoz	p
+또순네	10	1vz	hf0	p
+만석식당	10	1xe	hwh	p
+뭐게궁금하게	10	2zl	i93	p
+미반	10	24m	hqj	p
+복건성	10	22v	hk5	p
+본죽엔비빔밥춘천우두택지점	10	2sx	i6l	p
+북춘천스크린그늘집	10	2fy	i80	p
+산여울	10	1y7	hct	p
+삼대삼	10	2ry	i5s	p
+샤브마니아춘천우두점	10	2fy	i80	p
+소담한줄	10	1x4	hi6	p
+수정초	10	1ty	hfk	p
+신서방부대찌개	10	1x5	hhb	p
+안다미로	10	2wp	idf	p
+영월집	10	1uj	hfa	p
+옛날집	10	37g	i95	p
+요산요수	10	1uw	hfs	p
+우두동가보자토종순대국밥	10	2hi	i5i	p
+우두동밥집	10	2fb	i8a	p
+우두마차	10	1wp	him	p
+우두밥	10	1x0	hap	p
+우두상리길37	10	2q7	iht	p
+인생건어물	10	2jb	hpi	p
+임부택감자탕해장국	10	1xi	hfz	p
+장군이네밥집	10	1wz	hcj	p
+진주식당	10	395	hjj	p
+집밥의여왕	10	1uc	hfz	p
+천진동만두전골	10	1ui	hhp	p
+초래동제육전집	10	1wl	hf5	p
+폴키	10	2kg	i4s	p
+하늘강	10	1xb	hhw	p
+항아리집	10	1z2	hyj	p
+행복한왕족발보쌈	10	1t5	hgv	p
+향촌식당	10	1wp	him	p
+미래성	11	1v6	he9	p
+백리향	11	1xu	hal	p
+중화요리궁	11	1xj	hwo	p
+피앤제이컴퍼니	11	2j3	i60	p
+향리원마라탕춘천우두점	11	2ma	hrz	p
+화룡양꼬치	11	1xf	hda	p
+황궁쟁반짜장우두점	11	2hm	i9f	p
+33떡볶이&꼬마김밥춘천우두점	13	1yh	hf5	p
+광판팔뚝김밥우두점	13	22b	hik	p
+김밥나라우두점	13	1ww	hd4	p
+김밥천국우두점	13	1w0	hpn	p
+도그도그	13	2sx	i6l	p
+돈스간스	13	1ts	hg9	p
+봄빛부엌	13	2no	i6h	p
+삼성분식	13	1sp	hjm	p
+삼첩분식우두점	13	1s1	i0g	p
+영아미가	13	2m9	i5k	p
+영은네두미르김밥나라	13	22w	hav	p
+찬이네	13	24k	heh	p
+청춘꼬마김밥신사우점	13	2ma	hrz	p
+청춘꼬마김밥앤떡볶이우두점	13	1z6	hd3	p
+59쌀피자	14	1w0	hpn	p
+갱스터펍앤피자	14	1ug	hi5	p
+그라시아브런치카페	14	2je	i36	p
+롯데리아우두점	14	1w0	hpn	p
+맘스터치우두점	14	1vf	hcr	p
+샐러디춘천우두점	14	2kv	hta	p
+프랭크버거우두택지점	14	2ma	hrz	p
+프랭크치즈버거춘천우두점	14	20j	hgj	p
+피자나라치킨공주춘천우두점	14	2je	i36	p
+피자스쿨춘천 강북점	14	1x9	het	p
+피자스쿨춘천우두점	14	2kv	hta	p
+아일랜드	15	2hz	ii0	p
+아재돈까스우두점	15	1z3	htb	p
+알마	15	2hq	hu9	p
+카페우드리	15	2rv	i7g	p
+페리하우스	15	1wq	hab	p
+명륜진사갈비춘천우두점	17	2f2	hp7	p
+꽃피는산골1	0	4s	hmj	q
+대복소갈비살	0	51	hsw	q
+돼지집	0	4g	hru	q
+미가	0	1q	hrl	q
+옹해야숯불닭발	0	34	hsk	q
+이박사수원왕갈비	0	53	hw0	q
+정모가자숯불갈비	0	3d	hra	q
+낙원한우	1	af	hso	q
+큰집한우	1	7x	hvv	q
+동부곱창	2	6l	hv3	q
+참맛깔곱창	2	8k	hie	q
+정할매국물닭발	3	5q	hvs	q
+풍미닭갈비	3	4w	hls	q
+옛날통닭운교점	4	4g	hre	q
+원주일미통닭	4	6g	hw2	q
+사대부족발	5	4g	hsc	q
+오복족발타임	5	6h	htn	q
+금자네해장국	8	4x	htj	q
+부자네토종순대국	8	7d	hw5	q
+어머니순대국	8	6h	htn	q
+토담청국장	8	i	hq5	q
+팔호가보자토종순대국	8	20	hr2	q
+송주불냉면운교점	9	4v	hvm	q
+와우당냉면	9	4w	hls	q
+지아네멸치국수	9	65	hve	q
+갑순이네	10	6h	htn	q
+경가네	10	20	hr2	q
+경상돈	10	2u	ho7	q
+계미	10	61	hwe	q
+고향엄마네손맛	10	6w	hws	q
+공감	10	34	hsk	q
+광장먹거리	10	54	hwe	q
+광장집	10	af	hso	q
+김삿갓한식 전문점	10	72	hkp	q
+까치둥지	10	6h	htn	q
+꿀벌식당	10	6h	htn	q
+너울숲	10	6h	htn	q
+대박	10	51	hsw	q
+델리와구	10	7b	hv3	q
+동부흑염소탕	10	7k	hwv	q
+둥지식당	10	7l	hsy	q
+멍석식당	10	6w	hws	q
+메이샤1990	10	6e	hhf	q
+명가	10	65	hve	q
+모두의부엌춘천	10	6h	htn	q
+바비랑이푸드	10	43	hn0	q
+보금자리포차	10	6v	hvs	q
+본도시락 춘천점	10	34	hku	q
+뽁당볶음밥 춘천점	10	61	hwe	q
+삼남매	10	1x	hrb	q
+서기	10	1g	hqj	q
+손님입맛대로	10	6h	htn	q
+실비식당	10	6h	htn	q
+언덕집	10	96	hj6	q
+올리브식당	10	7q	hj4	q
+운교집	10	6v	hjz	q
+원	10	7l	hsy	q
+전주식당	10	6h	htn	q
+중원식당	10	6h	htn	q
+착한팥쥐네	10	9i	htj	q
+친구네	10	6h	htn	q
+한잔할까	10	6h	htn	q
+함지	10	6h	htn	q
+흔적	10	7d	hgf	q
+개골짬뽕	11	an	hsl	q
+육림객잔	11	82	hgw	q
+천미향	11	6b	hs2	q
+김밥나라	13	6i	hk9	q
+김밥천국	13	50	hx5	q
+대관령만두	13	76	hui	q
+든든돈가스앤드분식	13	44	hni	q
+박's푸드	13	38	hp0	q
+소곱창대가&악마의곱도리탕&대창을품은떡볶이	13	61	hwe	q
+소풍꼬마김밥	13	4g	hsf	q
+찬이네통큰왕만두	13	38	hp0	q
+팔봉스넥	13	79	hxd	q
+담;따	14	6h	htn	q
+뚱땡이버거	14	3j	hsj	q
+영석돈까스	15	3r	hjk	q
+전통의정부부대찌개앤팬스테이크	15	3e	hrm	q
+명동숯불닭갈비	0	c8	hbo	r
+춘천본가숯불닭갈비	0	b3	has	r
+황쓰도깨비집숯불닭갈비	0	bl	hbf	r
+구미닭갈비	3	bn	hbp	r
+명동명물닭갈비	3	ci	hc4	r
+명동본가닭갈비	3	bl	ha8	r
+명동산골닭갈비	3	c5	hcc	r
+명동１번지닭갈비	3	c5	hcc	r
+빨강머리이모닭갈비	3	c8	hbo	r
+새명동구우미닭갈비	3	bn	hge	r
+우미닭갈비 본점	3	cn	hcp	r
+원조춘천우미닭갈비 본점	3	c0	hgu	r
+유미닭갈비	3	bp	hax	r
+이송금할머니의춘천중앙닭갈비	3	b7	hb5	r
+장수닭갈비	3	bn	hbp	r
+춘천본가닭갈비	3	b3	has	r
+혜정닭갈비	3	ba	hbh	r
+느릿닭강정	4	ag	hc6	r
+비비큐춘천조양점	4	bt	hhg	r
+페리카나치킨 명동점	4	9x	hfy	r
+시골낙지	6	cg	hgf	r
+희정장어구이전문가	6	fq	hji	r
+닝교초식당	7	a5	hbo	r
+미미카츠	7	hc	hp5	r
+수작카츠엔드한스델리	7	ak	hac	r
+스시노칸도춘천명동	7	ag	hc6	r
+으뜸스시춘천 명동점	7	by	hdo	r
+카쿠레가 춘천점	7	e6	heb	r
+큐슈울트라아멘춘천 명동점	7	ak	hac	r
+김영자원조나주곰탕 춘천점	8	dc	hpa	r
+바우네나주곰탕춘천 명동점	8	d6	hgb	r
+본설렁탕춘천 명동점	8	ao	hh9	r
+조부자매운순대가 명동점	8	ci	hhq	r
+육쌈냉면춘천 명동점	9	ch	hbe	r
+이조바지락칼국수	9	b8	hhz	r
+함흥냉면옥	9	el	hh6	r
+골목전집	10	dg	hlf	r
+대청봉	10	ba	hab	r
+명동뭉텅찌개	10	dm	het	r
+밥고리	10	gq	hoo	r
+본죽 명동점	10	eg	hdc	r
+사랑푸드	10	gb	hko	r
+소문난의정부부대찌개춘천 시청점	10	d9	hf0	r
+소양강다슬기 전문점	10	bw	hiv	r
+원님밥상	10	cn	hgq	r
+유에이치컴퍼니	10	a5	hbo	r
+유일관	10	ei	hfy	r
+장안집	10	ec	hp0	r
+종로식당	10	ao	hh9	r
+진국	10	ci	hhq	r
+찰랑찰랑	10	br	hh0	r
+한식김선생	10	dj	hmf	r
+대화관 명동점	11	au	hal	r
+도원뚝배기짬뽕	11	bl	hho	r
+소풍김밥	13	bh	hij	r
+신전떡볶이춘천 명동점	13	dv	hej	r
+이순례손만두	13	bk	hjo	r
+추억의꼬마김밥	13	c6	hff	r
+대덕유통주	14	d5	hcb	r
+샐러리아춘천 시청점	14	ek	hdy	r
+츄러스아저씨	14	ag	hc6	r
+파익스피크소다	14	ei	hfy	r
+미스터봉	15	de	hcn	r
+어라운드마켓	15	bs	hi5	r
+카츠도	15	bd	hgn	r
+육림고개서민주막	0	6f	ham	s
+한옥갈비	0	5r	h7v	s
+죽림닭강정	4	6q	hdv	s
+싸움의고수춘천 명동점	5	7k	hbv	s
+샵샵	7	7k	hbv	s
+소묵	7	3w	h2n	s
+스시요	7	ak	h96	s
+스시요혼	7	7k	hbv	s
+유하	7	7k	hbv	s
+국시집	9	7f	h59	s
+낭만국시	9	8n	h6u	s
+낭만국시별관 2호점	9	8j	h6l	s
+옛날막국수	9	6n	hby	s
+강산식당	10	6w	h75	s
+금선식당	10	6w	h75	s
+길성식당	10	7n	h6x	s
+도란도란	10	6k	hcf	s
+동네방네협동조합	10	84	h5t	s
+모녀식당	10	6w	h75	s
+모친식당	10	7y	h84	s
+몬스터오리	10	6w	h75	s
+부녀식당	10	7g	h5o	s
+엄니밥상	10	6w	h75	s
+엄마장터	10	8b	h76	s
+옥희네메밀부침	10	7y	h7a	s
+죽님동	10	7j	h5g	s
+칠오육	10	6w	h75	s
+할머니집	10	80	h7s	s
+핵밥춘천 명동점	10	7k	hbv	s
+니뽕내뽕춘천 명동점	11	7k	hbv	s
+만리향	11	8a	h6n	s
+마라천향미마라탕	12	7k	hbv	s
+샹츠마라	12	7k	hbv	s
+또또아스넥	13	59	h2c	s
+마미킴	13	8h	h7u	s
+방그리김밥	13	70	h5f	s
+배떡춘천 명동점	13	7k	hbv	s
+옛맛스넥	13	4o	h1x	s
+월드면	13	7k	hbv	s
+카페요아정춘천 명동점	13	7k	hbv	s
+팬더하우스	13	59	h2c	s
+감동피자춘천 명동점	14	70	hea	s
+코아아이스크림	14	8w	h8q	s
+바른양식당	15	7k	hbv	s
+수아마노	15	7t	hgc	s
+수제돈가스	15	6g	h3r	s
+아가사식당	15	7t	hgc	s
+어쩌다농부	15	6v	hey	s
+유안책임회사더티파머스	15	6v	hey	s
+유한책임회사더티파머스	15	6v	hey	s
+마하싯다커리	16	7k	hbv	s
+위안바오	16	a3	h8g	s
+내고향한식부페	17	6w	h75	s
+나라앤미네	6	h3	he1	t
+뚝배기마을	8	jc	hdk	t
+윤가네바지락칼국수	9	jc	hdk	t
+까몬 춘천점	10	hf	hex	t
+돈카돈까	10	jc	hdk	t
+정민이네집	10	fs	heb	t
+쥐눈이콩나물밥춘천시니어클럽 1호점	10	jc	hdk	t
+봉구스밥버거 명동점	13	j0	hdo	t
+진순자김밥 춘천점	13	hf	hex	t
+맘스터치명동 직영점	14	jc	hdk	t
+저스트피자	14	fs	hck	t
+러빗	15	h3	he1	t
+낭만춘천숯불닭갈비	0	fa	h9j	u
+원조숯불닭불고기집	0	aa	h5c	u
+춘천명가닭사랑돼지사랑	0	e9	h93	u
+춘천산더덕숯불닭갈비	0	c0	h6q	u
+춘천숯불닭갈비	0	a7	h4t	u
+춘천낙원닭갈비	3	br	h6g	u
+스시니쿠	7	9r	h6y	u
+타코비 춘천점	7	as	h7j	u
+녹각중앙삼계탕	8	bi	h66	u
+순대집	8	72	h30	u
+국수나무춘천 명동점	9	c5	h97	u
+낙원잔치국수	9	e2	h8z	u
+낭만국시별관	9	8z	h6b	u
+신비면옥춘천 명동점	9	d2	h8m	u
+낙원별	10	d7	h88	u
+무국적술집평안	10	e4	h9a	u
+언니포차	10	d8	h8t	u
+잔잔디식당	10	du	h9f	u
+친친	11	cx	hau	u
+탕화쿵푸	12	az	h8o	u
+김밥의달인	13	aa	h5c	u
+나드리꼬마김밥	13	a6	h6s	u
+더홀릭보드게임춘천 명동점	13	be	h99	u
+두끼떡볶이춘천 명동점	13	be	h99	u
+삐삐스낵	13	e3	hcb	u
+옹기종기땅콩빵 춘천점	13	a6	h6s	u
+유부킹	13	as	h7j	u
+에이셉피자 춘천점	14	9x	h77	u
+크렘	14	b3	h8c	u
+롤링파스타춘천 명동점	15	dw	hc4	u
+밥짓는마을	15	c5	h97	u
+히말라야인도요리	16	fp	h9r	u
+토종한우곱창	0	32	h1n	v
+와송칼국수	9	66	h2h	v
+중앙식당	10	6k	h2z	v
+춘석이네	10	y	guj	v
+풍경1961	10	s	gth	v
+풍년	10	31	h2a	v
+우리동네달콤호두춘천지역자활센터	13	33	gul	v
+함지	15	5v	h0w	v
+베트남쌀국수	16	5d	h1p	v
+늘찬숯불닭갈비	0	h52	fl0	w
+마당닭	0	hrx	cg2	w
+용화산가든	0	f4l	g2h	w
+인생막창	2	h79	fxw	w
+송화수산횟집	6	fcc	fxz	w
+화천장어랜드	6	h52	fl0	w
+샘골추어탕	8	evx	ehu	w
+용암추어탕	8	g4q	fi5	w
+계곡막국수	9	cz2	fz5	w
+감자바우가든	10	do1	ac8	w
+강산식당	10	fib	eed	w
+거목가든	10	foh	fyk	w
+덕촌토속마을	10	dkq	fof	w
+돌모루밥상	10	ffj	g2d	w
+만석식당	10	gub	e41	w
+부뚜막	10	g3h	fpp	w
+산천초목	10	fbj	g0k	w
+숲속카페	10	efw	f1z	w
+장가네	10	el8	gm2	w
+주막거리식당	10	e3s	co9	w
+행운반점	10	erh	bx0	w
+어차밥뷔페식당	17	e3t	cuf	w
+新어여가세	0	hn9	fhx	x
+고을노적주막거리	0	hyb	fnn	x
+구이가 화천점	0	hsg	fnh	x
+김일병숯불등갈비	0	hs3	fj7	x
+낙원숯불갈매기	0	hmm	fl7	x
+논길	0	hlf	fln	x
+닭을품은돼지	0	ho4	fmn	x
+락희네돼지부속	0	ho4	fnr	x
+미가	0	hm5	flf	x
+부뚜막삼겹살	0	hoc	fjf	x
+뽕돈숯불농장	0	hli	fnq	x
+삼대장	0	hng	fhd	x
+소금구이덤	0	hmu	fle	x
+소한마리	0	hnz	flf	x
+송화식당	0	hnz	flf	x
+신마포갈매기Ⅱ 화천점	0	hrf	fgb	x
+우정갈비	0	hn3	fkg	x
+웰빙오골계세상	0	hem	h5n	x
+육공판 화천점	0	hsp	fno	x
+육화구이	0	hq0	fkp	x
+짬장정육상회	0	hmi	fnj	x
+토박이돈보이네	0	hnz	flf	x
+하리고깃간	0	hmx	fmq	x
+함흥관	0	hp3	fu5	x
+호세야	0	hsd	fhd	x
+산천정육식당	1	iiq	g5i	x
+한우야숯불화천	1	hnz	flf	x
+백억곱창 2호점	2	hpc	fk9	x
+앗싸곱창	2	hq8	fiv	x
+강변닭갈비	3	h13	h8z	x
+강산애닭갈비	3	hoz	fdr	x
+닭발집	3	hzj	fmi	x
+산천어춘천닭갈비	3	irm	fe9	x
+순이네닭갈비	3	hsw	fkp	x
+향토닭갈비	3	hmo	fmn	x
+화천산골닭갈비	3	hsr	fmo	x
+60계치킨강원 화천점	4	hkc	fkq	x
+masil	4	hru	fk7	x
+교촌치킨 화천점	4	hp0	fm2	x
+굽네치킨 화천점	4	hmh	fss	x
+네네치킨	4	hr4	fkr	x
+다감옛날통닭 화천점	4	hsf	fjh	x
+디디치킨뽕뜨락피자 화천점	4	hpp	fnd	x
+문진옥숯불바베큐치킨	4	hp8	fjz	x
+비비큐	4	hmw	fnt	x
+비에이치씨치킨&피자 화천점	4	hp3	fk9	x
+수유리혼밥왕&이춘봉치킨	4	ho7	fjl	x
+시장통닭	4	ho4	fmn	x
+자담치킨 화천점	4	hoz	foh	x
+족부심계부심	4	hls	fks	x
+처갓집양념치킨 화천점	4	hs9	fma	x
+튀긴치킨싫어서구운치킨만파는집 화천점	4	hqe	fhi	x
+페리카나 화천점	4	hni	fmr	x
+푸라닭강원 화천점	4	hpm	fka	x
+화락바베큐치킨강원 화천점	4	hqe	fhi	x
+문평족발	5	ho1	fn9	x
+서울왕족발	5	hp5	fk3	x
+건강코다리	6	hoc	fmj	x
+그집쭈꾸미	6	ic9	fzu	x
+대호네매운탕찜전문	6	gwh	jgh	x
+동촌바다양푼이동태탕찜	6	hsd	fhd	x
+명가	6	htt	fk2	x
+바다수퍼해물천하조개구이찜 화천점	6	hks	flw	x
+북한강횟집	6	hp2	fl4	x
+빨간낙지	6	hp0	fm2	x
+속초식당	6	hqr	fsc	x
+싸다아구찜&탕 화천점	6	hsz	fm0	x
+용희네상회	6	j4u	o4q	x
+큰집코다리	6	ic9	fzu	x
+항아리장어	6	hnz	flf	x
+항아리장어	6	hl1	fp3	x
+화천수산	6	hvh	fvd	x
+화천코다리	6	htk	fo9	x
+회랑조개랑	6	i0r	fvc	x
+눈꽃가츠	7	hmj	flr	x
+호주에서온스시 화천점	7	hnz	flf	x
+혼밥방위대	7	hnz	flf	x
+나교순대국	8	hps	fj9	x
+놀부부대찌개강원 화천점	8	hs3	fj7	x
+돈곰탕	8	hqj	fm8	x
+백암산감자탕	8	hnz	flf	x
+일품양평해장국강원 화천점	8	hrk	fo7	x
+장터국밥	8	hmf	fpf	x
+진지방순댓국;돈까스	8	hnz	flf	x
+천일해장국	8	hrv	flw	x
+통나무해장국	8	g7h	ivx	x
+국수나무	9	hor	fn7	x
+백가네칡냉면	9	gsv	hlr	x
+본미라멘	9	hrt	fpq	x
+삼교리동치미막국수 화천점	9	hre	fms	x
+신천일막국수	9	hlq	frb	x
+윤가네칼국수	9	hn2	fpu	x
+이가네칡냉면&왕돈까스	9	hkv	fo4	x
+중국성	9	hor	fk1	x
+평양막국수	9	g78	iug	x
+화천막국수	9	gvv	hht	x
+강미식당	10	how	fjs	x
+강변식당	10	hkb	flg	x
+강원나물밥채원	10	hty	fm5	x
+골목식당	10	hs7	fn5	x
+구석탱이	10	hng	fhd	x
+구이구이	10	i4m	frs	x
+길조	10	hma	fm2	x
+김밥분식	10	hqe	fhi	x
+낭천가든	10	hm5	foc	x
+다미재	10	i6i	ft7	x
+달구지	10	hr6	flh	x
+대붕가든	10	h5o	jl6	x
+대붕가든;민박	10	h5o	jl6	x
+동촌가든	10	gi4	icq	x
+딴산식당	10	hnz	flf	x
+딸부자식당	10	hnz	flf	x
+또와포차	10	hzj	fmi	x
+또와포차	10	ho1	fn9	x
+락희네	10	ho4	fnr	x
+마음나래사회적협동조합	10	hvm	fqj	x
+막걸리창고	10	hnz	flf	x
+맛정	10	if2	g2v	x
+명가참살이	10	htt	fk2	x
+명문가든	10	hvv	fww	x
+명성식당	10	hoh	fi1	x
+명자네뚝배기메기매운탕	10	hs9	fmt	x
+백년족발.보쌈 화천점	10	hle	ft0	x
+백반집	10	hoh	fi1	x
+별빛황토가든	10	k1j	ikz	x
+보래골양어장가든	10	kqs	etc	x
+본도시락 화천점	10	hl3	fsm	x
+분도흑염소탕	10	hxs	fop	x
+산내들	10	hw6	fvz	x
+산채골	10	hsh	flp	x
+샘터맛집	10	hoo	ftl	x
+서화산가든	10	hsm	fgw	x
+솔골가든	10	hlu	fqq	x
+솥	10	id6	g2y	x
+시골밥상	10	icj	g2g	x
+시골쌈밥	10	gd0	i9c	x
+식탐	10	hq1	fjy	x
+어가육가	10	hr8	fqf	x
+엄마맛집	10	ic5	g1w	x
+연화식당	10	hoh	fi1	x
+연화탁주	10	hoh	fi1	x
+옹기종기	10	hmw	fnt	x
+용바위식당	10	hls	fks	x
+용신손두부밥상	10	ila	f4v	x
+유정식당	10	hoi	fju	x
+육사오	10	hs5	fka	x
+의정부행복부대찌개	10	hrb	fok	x
+인생건어물화천읍점	10	hrt	fpq	x
+일번지포차	10	hmq	fj7	x
+장수숯불가든	10	hn3	fjh	x
+정아네밥집	10	hmp	fke	x
+지성식당	10	hnz	flf	x
+진미한식	10	hsi	fmd	x
+집밥	10	hs9	fma	x
+착한식당	10	ho1	fn9	x
+초원흑염소	10	hmt	fkn	x
+춘하추동	10	hlc	fk7	x
+친절한금자밥상	10	hsm	fje	x
+콩사랑	10	gkd	ifg	x
+탁주시음장	10	hyb	fnn	x
+통큰밥상	10	hn0	fou	x
+한국여성농업인화천군연합회	10	ic9	fku	x
+한쌈	10	hrl	fky	x
+해산가든	10	m6d	iqw	x
+혜지네	10	ho4	fmn	x
+홍두깨왕족발보쌈	10	hso	flb	x
+화천산꼼장어	10	hnz	flf	x
+황해식당	10	hno	fni	x
+꿔바로우주는마라탕	11	ht9	fm7	x
+비룡	11	hqe	fhi	x
+손짜장	11	ht9	fm7	x
+양꼬치집	11	ht9	fm7	x
+오케이중화요리	11	hng	foc	x
+중식대가	11	hp7	foe	x
+진짬뽕	11	hl3	fsm	x
+태봉루	11	hrx	fn3	x
+태화루	11	hx7	fob	x
+하남각	11	hnc	fom	x
+화천교동짬뽕	11	hs7	fn5	x
+화천양꼬치	11	hrl	fky	x
+황궁쟁반짜장	11	hpu	fjt	x
+마라천국 화천점	12	hqe	fhi	x
+김밥이랑만두랑	13	hp4	fg4	x
+김밥천국	13	hs3	fj7	x
+놀이터분식카페	13	hrt	fpq	x
+뉴둘리분식	13	hr7	fsh	x
+대성분식	13	i4c	fsp	x
+따봉	13	hmo	fp3	x
+명동만두	13	ho4	fmn	x
+문릿	13	hu4	fk5	x
+보리네	13	hoe	fid	x
+불스떡볶이 화천점	13	hon	fjm	x
+샵토랑	13	hn8	flr	x
+소담하다	13	hod	fuc	x
+승현이네분식	13	hmp	fpm	x
+청춘꼬마김밥 화천점	13	hnh	fpk	x
+할머니손만두	13	hnz	flf	x
+화천손만두	13	hnz	flf	x
+고피자 화천점	14	hql	fjs	x
+롯데리아 화천점	14	hoz	fms	x
+맘스터치 화천점	14	hqk	fj2	x
+에그벅 화천점	14	how	fjs	x
+프랭크버거강원 화천점	14	hpi	fnx	x
+피자스쿨 화천점	14	hn9	fpz	x
+피자에땅	14	hqh	fjb	x
+마미핸즈	15	i0r	fvc	x
+혁이키친	15	ht9	fm7	x
+돈푸대부속구이	0	d6	ibz	y
+딜리셔스푸드	0	1	icb	y
+뚝심이네보쌈족발	0	3o	huq	y
+만보네	0	2g	ij7	y
+소림생고기	0	bx	ibn	y
+팔호냉삼집	0	2q	i19	y
+황제돼지갈비 효자점	0	1j	ht7	y
+미고토국물닭발	3	1s	i06	y
+굽네치킨춘천 효자점	4	n	i63	y
+닭다리순살하나만제대로하는집	4	3j	i1s	y
+바삭한닭다리순살후라이드	4	3j	i1s	y
+비비큐춘천 효자점	4	3i	ioc	y
+비에이치씨 한림대점	4	d4	icy	y
+식어도바삭한동서재닭강정	4	3j	i1s	y
+정량초과치킨-닭다리살만더주는가게	4	3j	i1s	y
+처갓집양념치킨강대점	4	c	i6o	y
+퍽퍽살이싫어내가만든치킨집	4	3j	i1s	y
+페리카나팔호 광장점	4	2w	hyh	y
+후라이드참잘하는집	4	7h	i69	y
+5감족발	5	9d	ic5	y
+대포항횟집	6	eg	iax	y
+우주종합어시장	6	6u	i1v	y
+굽찌	7	7w	id7	y
+돈카춘 춘천점	7	3s	i13	y
+국밥담다	8	bo	ibu	y
+사창리순대국	8	c	iet	y
+엉터리해장국 춘천점	8	6b	i15	y
+채가네순대국	8	2s	ij1	y
+두하막국수	9	h	i9w	y
+손칼국수	9	e9	ia2	y
+원메밀막국수	9	5k	hyg	y
+해안막국수	9	u	igm	y
+화동손칼국수	9	6n	i0w	y
+감미옥	10	8e	i3w	y
+강원도초등학교체육전문강사연합회	10	3h	hx0	y
+곱도리신	10	c	i6o	y
+국가대표푸드마켓	10	3z	i25	y
+김여사네등갈비찜	10	ar	i7n	y
+꽃이다	10	6j	ibl	y
+도깨비밥상	10	2p	ick	y
+도라무통 춘천점	10	2j	im0	y
+동그라미식당	10	c8	ie9	y
+로칼 춘천점	10	w	i3i	y
+마을집	10	8i	ics	y
+병천시골순대국밥	10	p	iiv	y
+본죽강대점	10	b	iju	y
+봉푸드	10	2z	igk	y
+부산돼지국밥	10	24	ija	y
+브라더한정식도시락춘천 효자점	10	2z	igk	y
+빌텍강원대 병원점	10	25	inr	y
+사거리에프앤비	10	3j	hwp	y
+생각나는밥집	10	8o	icm	y
+엄마집밥	10	2i	i4q	y
+에이에스피	10	29	hwl	y
+오솔길	10	23	ik1	y
+우정죽강대 병원점	10	1t	ik6	y
+정담은	10	2r	imy	y
+정직화벌집삼겹춘천강원대점	10	2v	i2z	y
+주영이네	10	29	hwl	y
+준이네도시락	10	7s	i3h	y
+카페프리비아	10	29	hwl	y
+콩새알	10	8r	i4g	y
+하야	10	3j	hwp	y
+화로불	10	37	io2	y
+화로산장강원대점	10	2i	iju	y
+대박탕수육	11	bb	iad	y
+복성원	11	5i	hxw	y
+장수장	11	2	iid	y
+중화루	11	1h	hy3	y
+호담	11	40	i0u	y
+마라깨비마라탕&마라샹궈 춘천점	12	w	i5i	y
+친신마라탕 춘천점	12	1	icb	y
+그래그래피자떡볶이 춘천점	13	8y	ici	y
+늘푸른분식	13	94	ih3	y
+두스쿱	13	du	iaa	y
+두툼오뎅김밥	13	9d	ic5	y
+벨몽드김밥 본점	13	62	hyg	y
+벨몽드참참참스넥	13	62	hyg	y
+석관동떡볶이 춘천점	13	1m	i63	y
+심가당	13	6q	i4c	y
+아녹도	13	8	i6z	y
+온기담다	13	bo	ibu	y
+왕짱구	13	5i	hxw	y
+팔호스넥	13	5i	hxw	y
+가시광선	14	y	if6	y
+도미노피자춘천 후평점	14	br	icr	y
+에스에이치	14	6t	i4v	y
+토핑몬스터피자	14	84	i8e	y
+프레드피자 춘천점	14	2b	i20	y
+피자에땅 교동점	14	aj	iak	y
+피자피크 춘천점	14	bh	iew	y
+뀨	15	6h	i3o	y
+태국시푸켓동	16	e5	ib2	y
+명륜진사갈비춘천 효자점	17	3d	htf	y
+가고파닭발	0	xy	ilt	z
+감자바위	0	4d	jau	z
+고니	0	5u	jb6	z
+구울래머글래	0	51	jc0	z
+기와집	0	z4	ikf	z
+니쿠야 후평점	0	b9	j4u	z
+달콤한삼겹살 후평점	0	dq	j30	z
+달콤한삼겹살 후평점	0	4z	j8r	z
+돈보따리	0	s8	iol	z
+돌담갈매기살	0	4s	j9i	z
+돼지두마리	0	5c	jfk	z
+돼지부속구이 전문점	0	i6	itv	z
+돼지한마리 후평점	0	ey	j3y	z
+따봉한우곱창 한전점	0	ka	izp	z
+만천고깃간	0	w6	j7p	z
+보안냉동삼겹살	0	bl	j5f	z
+복돼지숯불갈비	0	ho	j04	z
+부안옥	0	dc	j4q	z
+삼겹천하	0	2w	jm6	z
+삽자루든돼지	0	on	icy	z
+서윤식당	0	ed	ij1	z
+석돌판돼지구이	0	8a	j26	z
+소담송하한양숯불구이	0	1b5	j05	z
+아줌마숯불갈비	0	jc	itr	z
+언니네뒷고기	0	fx	j1b	z
+예맥촌	0	4s	jf3	z
+오봉집춘천 후평점	0	am	j6m	z
+오서방숯불갈비	0	wh	ind	z
+옥돌촌	0	re	iwd	z
+왁자지껄뒷고기집	0	4d	j7f	z
+왕소갈비	0	xl	j49	z
+용권네한우곱창	0	102	ijb	z
+우리갈매기살	0	k6	ie9	z
+워낭	0	1f	jo4	z
+육감	0	e0	j3m	z
+육림보쌈숯불구이 후평점	0	qc	ikw	z
+일품대패 춘천점	0	1o	jn5	z
+장대박	0	14g	jac	z
+정재우고깃집	0	gz	j3h	z
+착한곱한우곱창춘천 1호점	0	7o	j0q	z
+착한식당	0	qu	j12	z
+초안마루	0	54	ja4	z
+춘천맛집심야화로	0	db	j3c	z
+춘천양념화로구이	0	oa	iy8	z
+큰집장대박 본점	0	10o	j7y	z
+평화불고기	0	ba	j5p	z
+풍년삼겹살	0	pg	iye	z
+피제이푸드테크	0	1o	jn5	z
+한양고깃집춘천 후평점	0	f8	j1x	z
+한우참맛갈비	0	14t	jdp	z
+해우숯불갈비	0	ab	j6b	z
+형제숯불닭갈비	0	3s	jaw	z
+홍가네	0	cq	io3	z
+화포식당 춘천점	0	hl	its	z
+황토숯불닭갈비	0	4e	jbh	z
+후평동	0	163	j1o	z
+훈연고기	0	fr	ily	z
+만천리한우마을밥집	1	zt	io6	z
+백년갈비 춘천점	1	wk	ik2	z
+육회본가 후평점	1	4f	ja1	z
+곱분이곱창&마탱이닭발은하수거리 후평점	2	bp	j25	z
+곱창 동대문	2	dz	isn	z
+대구막창	2	ym	ikz	z
+대박이네막창춘천 1호점	2	ba	j5p	z
+명가막창춘천 후평점	2	c	j9d	z
+오거리곱창	2	xf	j2j	z
+이모네불막창	2	bl	j5f	z
+일단지시장곱창	2	g7	ir5	z
+처제네막창	2	9i	jja	z
+큰이모소막창	2	em	ijg	z
+태양곱창춘천 후평점	2	5l	j8p	z
+포대인대구막창	2	4s	j9i	z
+2린닭갈비	3	2s	ir4	z
+9우미닭갈비	3	pn	ijp	z
+경강오리구이 후평점	3	cx	iqe	z
+김서방닭발	3	4z	jb5	z
+닭발어때	3	4d	jau	z
+대왕닭갈비	3	nr	ihx	z
+땡촌닭발	3	rf	in2	z
+신세대닭갈비	3	nw	iib	z
+오필승닭발 우미린점	3	4s	j9i	z
+우미닭갈비인공폭포점	3	3v	jbj	z
+일점오닭갈비	3	3q	jab	z
+춘천닭갈비 전문점	3	3v	jbj	z
+춘천별미닭갈비	3	o8	iiu	z
+호반닭갈비	3	o	jnb	z
+60계강원춘천 후평점	4	4i	itw	z
+CHOO.K치킨	4	fo	io8	z
+가마치통닭 한림대점	4	pc	ick	z
+가마치후평트루엘점	4	5w	iq0	z
+교촌치킨후평 1호점	4	1l	j9e	z
+교촌치킨후평 사거리점	4	hz	iqv	z
+굽네치킨동광 오거리점	4	wy	jak	z
+기영이숯불두마리치킨춘천 후평점	4	5n	ipp	z
+꼬두람이	4	10e	iga	z
+날개펴닭	4	eo	isb	z
+노랑강정 후평점	4	8y	j6g	z
+노랑통닭 후평점	4	g9	j4w	z
+누구나홀딱반한닭춘천 후평점	4	fl	j3a	z
+또래오래장학 후평점	4	xu	ja9	z
+또봉이통닭 후평점	4	rp	ink	z
+레드닥스 후평점	4	10o	ja1	z
+림스치킨 만천점	4	13g	jdh	z
+멕시카나 후평점	4	is	ja9	z
+멕시칸치킨	4	dr	is8	z
+멕시칸치킨 만천점	4	10t	jas	z
+명품치킨	4	nd	iw0	z
+반반한닭 춘천점	4	8b	j6s	z
+봄치킨	4	qf	iz0	z
+부어치킨 후평점	4	3w	isa	z
+비비큐 후평점	4	48	jlh	z
+비에이치씨춘천 후평점	4	46	iu3	z
+비에이치씨춘천동광 오거리점	4	tb	j0m	z
+수옛날통닭 한림대점	4	o6	igl	z
+영구네통닭	4	193	j2g	z
+오부장치킨	4	dq	j30	z
+오븐마루춘천 후평점	4	3z	j98	z
+원조마늘통닭집	4	2g	jmm	z
+이서방양념치킨한림분점	4	qz	im6	z
+자담치킨 후평점	4	dk	ije	z
+짱닭두마리치킨	4	49	ita	z
+처갓집양념치킨 부안점	4	9x	j6y	z
+치킨마에스트로 본점	4	hz	itm	z
+치킨포차	4	5t	jpi	z
+푸라닭춘천 후평점	4	h2	j0h	z
+해두리치킨 후평점	4	di	j3x	z
+호식이두마리치킨	4	e9	iys	z
+황제치킨	4	nd	ip6	z
+후평광장냠냠숯불두마리치킨	4	h2	j0h	z
+후평옛날통닭	4	75	ja0	z
+가장맛있는족발 후평점	5	3z	j98	z
+마왕족발 후평점	5	84	j1s	z
+보쌈꽃핀메밀	5	3r	jgc	z
+신흥왕족발	5	4y	jl6	z
+원할머니보쌈족발춘천 후평점	5	49	ita	z
+족발야시장 후평점	5	h2	j0h	z
+최가네왕족발	5	ev	imb	z
+황금보쌈	5	t6	ir4	z
+후평왕족발	5	h2	iox	z
+흥부왕족발	5	wc	j50	z
+골목횟집	6	p0	iy3	z
+그래도좋아회	6	bx	ig3	z
+대구아구찜	6	ei	ims	z
+막썰어회센터	6	r2	iuf	z
+맛있는생선요리집	6	8y	j6g	z
+미가	6	uw	j2t	z
+사거리횟집 후평점	6	5n	ipp	z
+수다쟁이낙지	6	el	ip9	z
+실로암민물고기	6	xd	imd	z
+언니야아구찜	6	65	j63	z
+올더쭈꾸미	6	wr	j6m	z
+우리동네횟집	6	wx	j71	z
+인생아구찜 춘천점	6	5n	ipp	z
+진부령동태찜	6	jy	izy	z
+초가해물찜	6	lj	iz1	z
+큰길낙지볶음	6	zt	io6	z
+통통회	6	fx	j1b	z
+풍천장어숯불구이	6	o0	iu4	z
+하와이조개 춘천점	6	4g	j9r	z
+해돋이	6	o8	ivm	z
+해미	6	g5	j3o	z
+해밀	6	jm	isd	z
+해산해물찜	6	108	iiz	z
+회향	6	5u	jb6	z
+후평인장어	6	b9	j4u	z
+그래도스시	7	nr	ie6	z
+닝교초식당 후평점	7	e1	j25	z
+돈기부여 후평점	7	t6	ir4	z
+마구로참치	7	e1	j25	z
+미다미	7	wx	j71	z
+미래수산	7	er	j5k	z
+사이타마	7	fp	j3n	z
+스시니쿠 후평점	7	8c	j5x	z
+여기머야	7	9o	j38	z
+이자와춘천 후평점	7	82	j4k	z
+이자카야하나	7	e0	j3m	z
+초밥어때	7	6f	j4w	z
+최고당돈가스	7	e1	j25	z
+춘천이자카야	7	59	je9	z
+취해	7	54	ja4	z
+하루가와스시	7	qh	irg	z
+해마	7	xx	j4i	z
+강촌해장국 후평점	8	18y	j38	z
+골목해장국	8	gf	j3l	z
+꿀꿀이수육국밥	8	ef	irs	z
+다우리순대국	8	hd	j1g	z
+대왕감자탕	8	qf	iz0	z
+땅스부대찌개 후평점	8	8b	j6s	z
+뚱자국밥	8	fr	irj	z
+만천다슬기해장국	8	xf	jdf	z
+말탕개미도리탕	8	ok	iji	z
+명신사또해장국	8	sl	ipd	z
+바다양푼이동태탕	8	31	j7a	z
+백세추어탕	8	pr	j0i	z
+별미순대국	8	102	j15	z
+병천순대	8	nu	iek	z
+보안감자탕앤호세야	8	e0	j3m	z
+본마실누룽지삼계탕 춘천점	8	13n	j5e	z
+본삼계탕	8	o0	izh	z
+봉의소뼈해장국	8	n6	ius	z
+삼촌국밥	8	z9	j4p	z
+세경옛날순대국	8	ub	ini	z
+솥뚜껑감자탕	8	ml	j0a	z
+순대국만세 후평점	8	18r	ja8	z
+음메수구레해장국	8	4d	jau	z
+전주한방콩나물해장국 후평점	8	4i	j8s	z
+조부자매운순대가 후평점	8	ch	j4p	z
+조부자매운순대가장학점	8	15q	j7v	z
+착한왕감자탕	8	d1	ion	z
+춘천왕감자탕	8	4u	jfh	z
+한남순대	8	g8	in2	z
+현대뚝배기	8	v7	io3	z
+계절국수	9	fd	is0	z
+고향산천	9	pn	iqi	z
+골목손팥칼국수	9	mm	j4n	z
+공단솥칼국수	9	15p	j03	z
+국수나무춘천 후평점	9	ff	j2r	z
+기세국수	9	19j	ico	z
+남부푸드	9	qk	iyf	z
+반마리닭국수 후평점	9	p7	ivj	z
+보안삼거리집	9	hj	iz8	z
+보영이네해물칼국수 본점	9	19p	izs	z
+봉의산막국수	9	139	ifu	z
+부안막국수	9	ie	j0k	z
+삭주면가	9	vl	j5l	z
+삼포막국수	9	1a4	j97	z
+송주불냉면 후평점	9	3s	jaw	z
+숙이네해물칼국수	9	n6	ius	z
+아오리라멘춘천강대 병원점	9	n	ir9	z
+올블루	9	46	jei	z
+천호	9	nc	ie9	z
+풍물옹심이 후평점	9	p6	j01	z
+행복한우동가게춘천 후평점	9	as	j5x	z
+황골막국수	9	ba	j05	z
+후평칼국수	9	yr	j4l	z
+59년왕십리	10	ub	ini	z
+88제육 춘천점	10	mp	idx	z
+고바우	10	x0	j27	z
+고향식당	10	lc	ie4	z
+금박힐링센터	10	gh	iq2	z
+길모퉁이포차	10	jc	itr	z
+까멜리아	10	75	ja0	z
+꼬꼬포차	10	fl	iru	z
+꿀미네	10	57	jak	z
+꿈꾸는포차	10	5e	jf6	z
+꿈드림	10	4n	jed	z
+낭만시대	10	4f	ja1	z
+다정식품	10	xw	j62	z
+닭담	10	fx	iqf	z
+대장	10	kq	j4u	z
+도쿄밥상 본점	10	pb	iiu	z
+두찜춘천 후평점	10	pb	ijx	z
+따봉한우곱창 후평점	10	2u	joh	z
+만천리가보자토종순대국밥	10	104	jbz	z
+먹자골	10	gn	im0	z
+명가손만두김밥	10	5w	j8g	z
+모두의밥상	10	zd	ik3	z
+모란집	10	62	j42	z
+문란한솥뚜껑	10	sd	ioy	z
+미가초당두부	10	1b0	j8u	z
+미나네	10	d7	ip0	z
+미수라도시락	10	16	jnm	z
+밥줘요	10	sh	j3d	z
+밥한끼	10	mp	idx	z
+백령밥집	10	3o	iru	z
+백반하우스	10	r5	imi	z
+백채김치찌개춘천 후평점	10	g9	j4w	z
+별빛한잔	10	e8	in0	z
+보리뜰	10	lq	ie0	z
+본죽춘천 후평점	10	c	j9d	z
+사랑푸드	10	zt	io6	z
+산골소당２호점	10	ra	idd	z
+산마루	10	or	ijw	z
+산모롱이	10	14i	j2g	z
+삼오식당	10	s9	ipx	z
+삼주외식산업춘천바이오산업진흥원점	10	1bq	ii6	z
+상록회관 후평점	10	p0	iy3	z
+서윤정식	10	19j	ico	z
+서진푸드	10	xf	j2j	z
+서현옛날밥상	10	yf	j1b	z
+선미식당	10	sm	iq8	z
+소문난의정부부대찌개	10	59	je9	z
+소문난의정부부대찌개춘천 시청점	10	59	je9	z
+소울	10	3a	jnm	z
+술동이	10	36	jhp	z
+시골밥상	10	hf	j09	z
+시골밥집	10	eo	isb	z
+신아리랑	10	kf	is9	z
+심야화로 후평점	10	db	j3c	z
+씨에스타	10	e9	iys	z
+아침밥상	10	p4	iko	z
+야화혼술바 춘천점	10	4s	jac	z
+엄마밥앤찬	10	xd	imd	z
+엄마밥주세요	10	ym	ikb	z
+옛날시골밥상	10	41	jm5	z
+오가네	10	xp	j95	z
+오곡형제	10	nl	ige	z
+와와수산	10	m0	iye	z
+우이락춘천 후평점	10	2m	j80	z
+우정가	10	nq	icx	z
+위시	10	rq	iso	z
+위찜춘천 후평점	10	gn	j0t	z
+유천식당	10	zq	jd0	z
+육대장	10	tp	jdw	z
+은이네	10	7g	j0b	z
+은쿡	10	zt	io6	z
+은하수길포차	10	1b	j7y	z
+이가네맛집	10	3y	jmu	z
+이모네한식	10	p2	iji	z
+일번지포차	10	ye	jcs	z
+자갈치브라더스춘천 후평점	10	7g	ja3	z
+작은집	10	wc	j50	z
+장수뚝배기장수감자탕	10	c3	j48	z
+제갈덮밥	10	oe	ij5	z
+좋은친구들	10	6t	j0r	z
+좋은친구들	10	pw	ik6	z
+주전부리	10	rc	ibd	z
+준희얼큰이족탕	10	4z	j8r	z
+진미가솥밥	10	v7	j3k	z
+찰싹춘천 후평점	10	gb	j14	z
+참좋은자리	10	ov	ij3	z
+채선당 후평점	10	kn	ixw	z
+청기와	10	zj	ijv	z
+초원가	10	fx	j1b	z
+촌놈	10	ln	iuu	z
+춘천상회	10	5r	iwr	z
+코끼리식당	10	7s	j4u	z
+콘파티	10	ex	irf	z
+콩쥐네순두부	10	jx	ire	z
+큰댁돌솥밥	10	wo	jas	z
+토우빈대떡	10	ln	iuu	z
+티하우스블름	10	11e	igi	z
+팔도	10	gk	j42	z
+하마집	10	nq	iud	z
+한	10	m9	idz	z
+한가네놀랄만두국수	10	eo	isb	z
+한림식당	10	lc	ie4	z
+한식카야한야	10	f8	j1x	z
+한전앞집	10	nz	j03	z
+함지박	10	tv	j6w	z
+해븐가정식	10	rp	ink	z
+호야네	10	4e	jbh	z
+홍어랑돼지랑	10	eu	ine	z
+홍콩치킨아빠가만드는집밥	10	sp	irn	z
+화동코다리와칼국수	10	4f	jmm	z
+화평장	10	e0	j3m	z
+황가네감자옹심이	10	cp	if3	z
+후평야시장	10	fe	ist	z
+후평주막	10	4m	jlb	z
+후평포차	10	oc	izr	z
+힐링퓨전요리	10	hz	itm	z
+강짬뽕	11	ia	iyp	z
+대양부양꼬치	11	br	j14	z
+동보성	11	rv	j2t	z
+동춘관	11	er	imo	z
+룽타우객잔 후평점	11	rr	izf	z
+메이팅	11	nx	ixv	z
+뽕뽕황짬봉이야	11	uw	inn	z
+신짬뽕	11	gn	im0	z
+신해물뚝배기짬뽕	11	162	j83	z
+양꼬치집	11	gf	j3l	z
+웍선생	11	18i	j7o	z
+이사부	11	j6	j0t	z
+장은짬뽕 후평점	11	hl	its	z
+진시황제	11	e1	j25	z
+짜장１번지	11	12w	j6q	z
+태양부양꼬치 후평점	11	ci	j31	z
+프라미스	11	x0	j7b	z
+해물화짬뽕	11	gf	ine	z
+홍해아	11	u	jht	z
+후평각	11	g9	ipf	z
+상하이마라꼬치춘천 후평점	12	f8	j1x	z
+1단지김밥	13	f1	is2	z
+31아이스크림 후평점	13	7r	j6f	z
+33떡볶이 후평점	13	fp	j3n	z
+김&밥김앤밥	13	4t	jfv	z
+김밥나라 만천점	13	z2	j3c	z
+김밥박사	13	4c	jg0	z
+꽃님이분식	13	49	ita	z
+나들김밥	13	105	j9q	z
+냠냠냠	13	76	j0k	z
+달떡볶이 후평점	13	eh	j3d	z
+떡볶이사냥춘천 1호점	13	dr	ihl	z
+떡볶이참잘하는집떡참춘천 후평점	13	dr	ihl	z
+만두박스	13	5w	iq0	z
+만두이섬춘천 후평점	13	fp	j3n	z
+먹보만두김밥분식	13	42	jdr	z
+북촌손만두춘천 한림대점	13	nu	ifd	z
+불닭발땡초동대문엽기떡볶이춘천 후평점	13	it	isw	z
+사계절만두앤반찬	13	hh	jdd	z
+샐러디춘천 후평점	13	ci	j31	z
+순이네분식	13	fx	iqf	z
+스텔라떡볶이강원춘천강대 후평점	13	5n	ipp	z
+신전떡볶이 후평점	13	ey	j3y	z
+애플꼬마김밥 춘천점	13	7r	j6f	z
+얌샘김밥춘천하이테크 타워점	13	zt	io6	z
+엄마네	13	n	ir9	z
+장호덕손만두	13	io	iyj	z
+짱손만두	13	v7	io3	z
+채채김밥	13	it	isw	z
+청춘꼬마김밥앤떡볶이 후평점	13	f8	j1x	z
+춘천김밥나라	13	gh	iq2	z
+호손만두	13	gh	iq2	z
+홍대김밥	13	o6	igl	z
+후평김밥나라	13	80	j64	z
+덮밥&돈가스	14	sd	ioy	z
+라쿤피자	14	op	iho	z
+맘스터치 후평점	14	e1	j25	z
+사랑담아	14	k0	ifw	z
+오구본가 후평점	14	eh	j3d	z
+왓더버거춘천 후평점	14	ey	j3y	z
+지정환임실치즈피자，효자점 후평점	14	o	j9e	z
+청년피자춘천 후평점	14	f7	in4	z
+파파존스 춘천점	14	hj	iz8	z
+프랭크버거춘천 후평점	14	et	j37	z
+피자꾼 춘천점	14	1m	j81	z
+피자나라치킨공주 후평점	14	9q	ihb	z
+피자스쿨춘천 후평점	14	7s	j4u	z
+엘타코호초	15	ym	jdb	z
+일단지시장돈까스	15	f5	ir7	z
+춘천돈까스	15	hl	its	z
+타코로 후평점	15	4f	ja1	z
+파스타카노밥싸다구	15	3j	ird	z
+필라프에빠지다춘천 한림대점	15	nu	ifd	z
+한국맥도날드춘천후평DT점	15	gb	j07	z
+리틀하노이춘천 후평점	16	e0	j3m	z
+방콕66	16	oc	izr	z
+장미식사뷔페	17	sd	ioy	z

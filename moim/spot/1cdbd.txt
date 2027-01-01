@@ -1,0 +1,217 @@
+간동면|교동|근화동|동면|방산면|북면|사내면|사농동|사북면|소양로1가|소양로2가|소양로4가|신북읍|양구읍|요선동|우두동|운교동|조양동|죽림동|중앙로1가|중앙로2가|중앙로3가|하남면|화천읍|효자동|후평동
+말골쉼터식당	18	foq	koz	0
+대박소주방	18	hs	h03	1
+비바라비다	18	kf	he9	1
+일과사랑	18	m6	h5s	1
+치맥한잔	18	d5	h6z	1
+한림골그집	18	m4	hdy	1
+포차천국	21	le	he4	1
+매화	18	8	fn6	2
+투다리장학점	18	1fb	iht	3
+투다리춘천 만천점	18	ep	j9e	3
+레이크루이스	19	3yv	l63	3
+펍앤바449st	22	1g8	ije	3
+비너스	18	qx4	y1r	4
+쉼터가든 명지	18	4b	172	5
+59년왕십리	18	f6n	kj	6
+79스트리트	18	f37	0	6
+나로호	18	f3g	k7	6
+두류산쉼터	18	i89	1be	6
+먹쇠	18	f1f	i1	6
+오랍드리	18	f6o	o5	6
+우리맛집	18	f2u	ls	6
+카네기	18	f4s	go	6
+B-TURN비턴	19	f66	ju	6
+골목길까페	19	f56	id	6
+호프나라	19	f6v	i0	6
+간이역	18	2vu	g64	7
+가족쉼터	18	7uc	95e	8
+숲속의쉼터	18	7s0	96t	8
+소양강노래타운	18	1bm	gdp	9
+어촌블루스	18	13o	gb1	a
+레이아웃	18	2j	fuo	b
+세월교밥집	18	4fh	lfh	c
+가시나	18	htv	10nz	d
+고궁	18	hve	10m2	d
+너랑나랑소주방	18	hq9	10mq	d
+노래성	18	hqf	10q7	d
+미녀와야수	18	hqw	10of	d
+바코드	18	hx5	10mc	d
+비봉24	18	hob	10hr	d
+사명산쉼터	18	cgg	vqf	d
+서주당주점	18	hf7	10mg	d
+썬7080	18	hvo	10px	d
+엣지	18	hv6	10p6	d
+여시	18	huh	10p3	d
+오BAR	18	htu	10oh	d
+오꼬만	18	htv	10nz	d
+오늘닭발	18	hoa	10nr	d
+올래	18	hut	10j8	d
+와우노래타운	18	hvu	10kt	d
+카페드노가리	18	hre	10kk	d
+테마가요방	18	hwd	10ku	d
+투다리	18	hvd	10lr	d
+한마음쉼터	18	d8l	zko	d
+가르텐	19	hvk	10ix	d
+블랙홀	19	hth	10ko	d
+비어생크	19	hh9	10l4	d
+비턴	19	hur	10kf	d
+인쌩맥주강원 양구점	19	hvu	10kt	d
+골목포차	21	hu4	10mq	d
+웅이포차	21	htu	10lj	d
+청춘포차	21	hrd	10og	d
+033다이닝	18	kh	ge3	e
+까투리요선점	18	h4	gfy	e
+다님길	18	im	gg3	e
+다이너스	18	h7	gfn	e
+달구벌2080	18	gq	gfi	e
+돌고래7080라이브	18	h0	gg9	e
+돗대골뱅이	18	ml	ghl	e
+뜨락	18	ic	ggn	e
+라이브홀릭	18	kw	gib	e
+룸비너스가요주점	18	h0	gg9	e
+샴프7080	18	hr	gfs	e
+쉼어묵그리고한잔술	18	ix	gg8	e
+에코	18	im	ghc	e
+조선땡초우동 춘천점	18	fv	ghd	e
+추억의호프	18	kg	gg1	e
+콘서트7080	18	jk	gf2	e
+퓨전요리주점도도	18	j5	gfl	e
+벤처하우스	19	ih	gfd	e
+톰커피바	19	ib	gf2	e
+79대포춘천우두점	18	2ja	h8i	f
+간이역시그니처역점	18	2id	h24	f
+지고지술	18	1uv	gks	f
+투다리 강변점	18	1xn	gms	f
+가르텐보리정원신사우점	19	1va	gmm	f
+지척	19	1v8	gm4	f
+한스비어	19	2ru	hb4	f
+호프앤유	19	1vb	glc	f
+고우 춘천점	18	e	gvh	g
+뉴-술파는노래빵	18	4z	h1c	g
+뉴욕musictown	18	2q	gtj	g
+뉴코뮤직타운 춘천점	18	4z	h1c	g
+달려라맛집	18	6j	h19	g
+동부지짐이다정	18	6d	gyz	g
+로얄소주방	18	81	h0v	g
+모델	18	3t	grq	g
+문쓰뮤직타운	18	4l	h04	g
+별밤뮤직타운	18	4c	gwq	g
+비틀즈	18	6s	h24	g
+신만리장성	18	4b	gre	g
+연	18	6j	h19	g
+오필승닭발팔호 광장점	18	4c	gwq	g
+청년롤까스 춘천점	18	6a	gmr	g
+체르니	18	7n	h0d	g
+춘광식당	18	6d	gyz	g
+캐슬	18	2o	gxv	g
+투다리 동부점	18	5t	h1q	g
+해바라기	18	6d	gyz	g
+운교동호프	19	4x	gy8	g
+호프타임	19	6j	h19	g
+동부실내포장마차	21	6d	gyz	g
+실내포장마차취매	21	6d	gyz	g
+루트나인	18	a8	ggk	h
+스토리	18	eg	gja	h
+오늘도곰탕	18	i2	gu6	h
+오늘도한잔	18	cf	gqg	h
+잭슨빌	18	ce	ghg	h
+충북집	18	8h	gcj	i
+이모네실내포장마차	21	7n	gb1	i
+로다운컵	18	gz	gjd	j
+크래프트한스춘천 시청점	18	hb	gk9	j
+춘광	18	6q	g8r	k
+투다리	18	f6	gev	k
+여주집	18	59	g71	l
+카사브랑카	18	6b	g84	l
+투다리 죽림점	18	5r	g68	l
+해와달라이브갤러리	18	eyt	drm	m
+그냥	18	hsn	elc	n
+뉴욕야시장	18	hod	end	n
+오늘;여기	18	hpq	eps	n
+팡팡노래타운	18	hrh	eqa	n
+화산	18	hr2	eqt	n
+화천마리나	18	hew	e3w	n
+가르텐호프앤레스트 화천점	19	hoj	eoy	n
+노가리앤비어	19	hqs	eqj	n
+짱구호프	19	hra	eqz	n
+호프클럽	19	hnj	ep2	n
+미오포차	21	hra	eqz	n
+한잔해포장마차	21	hnp	erb	n
+나들목주당	18	cd	hgv	o
+너와집	18	g	heb	o
+쉘터462	18	1o	hca	o
+아이엠어바텐더	18	2w	gzk	o
+이쁜이소주방	18	0	h1w	o
+준코뮤직타운 춘천점	18	3f	h21	o
+킹콩뮤직타운	18	5o	h4s	o
+투다리효자 3호점	18	j	hdx	o
+달빛포차	21	af	hfw	o
+각광	18	a7	ibn	p
+간이역후평대박역점	18	45	hym	p
+갤러리	18	5c	iqr	p
+글렌테일	18	b6	ib1	p
+글로리	18	i2	hz7	p
+글로리아	18	n6	hj7	p
+꼬지사께 후평점	18	bz	i9k	p
+끼리끼리	18	qr	hr5	p
+나는가수다	18	dm	i8c	p
+낭만소주방	18	ip	hy8	p
+다뉴분식&세경대포집	18	rb	hse	p
+땡구땡구	18	10k	ho4	p
+라스트춘선 춘천점	18	4b	ifd	p
+마이웨이	18	dg	hoq	p
+맛깔나는집	18	zv	ifj	p
+메주와장독	18	nq	hl1	p
+무한도전	18	w2	id1	p
+보고싶다친구야!	18	4n	ik5	p
+보보스	18	jp	i01	p
+아띠	18	wf	ib1	p
+알또	18	50	iho	p
+에스엠호프	18	15v	ij3	p
+열린음악회	18	t6	hvx	p
+옛날전집	18	m	idf	p
+오꼬만 후평점	18	dm	i8c	p
+오마이갓	18	iq	i3o	p
+윌비	18	nn	hji	p
+은하수야식	18	6b	ia8	p
+음악은나의인생	18	x9	hrp	p
+인생건어물 후평점	18	dw	i8y	p
+일잔	18	53	iib	p
+자유공간	18	s4	htx	p
+전이야기	18	10k	i9g	p
+좋은날	18	zp	icj	p
+주당백서	18	5a	iki	p
+청춘열정	18	4o	ifo	p
+청춘호프	18	l1	i3h	p
+타박네	18	od	hmo	p
+토리아에즈춘천 후평점	18	72	ick	p
+투다리 그린점	18	fn	hra	p
+투다리 포스코점	18	gy	hzx	p
+투다리 후평점	18	7n	ibr	p
+프로방스	18	4o	ieu	p
+하모니	18	7	isu	p
+한림주막	18	ku	hh1	p
+항아리	18	u	ieo	p
+해피송	18	t2	hwg	p
+후평동술집	18	fj	htz	p
+흥부네집	18	10k	ho4	p
+힐가맥	18	3e	hy1	p
+갓생맥주춘천 후평점	19	gy	i5t	p
+둥지호프	19	dv	hpr	p
+모이자호프	19	dc	hm7	p
+물레방아라이브7080	19	sh	hup	p
+서리맥주	19	4o	ifo	p
+춘맥	19	8d	i7v	p
+친구집	19	pp	hq7	p
+킴스닭꼬치	20	12k	hls	p
+딱실내포장마차	21	fr	i7o	p
+연우포차	21	nm	hi9	p
+우리동네포차	21	4a	igt	p
+이모네포차	21	48	ilc	p
+이층포차	21	fl	i8z	p
+청춘실내포차	21	t7	i5y	p
+포차이태원	21	50	iho	p
+한림포차	21	ku	hh1	p
+황금포차	21	yn	i9x	p
+힐링포차호프	21	cn	hn6	p

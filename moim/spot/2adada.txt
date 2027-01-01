@@ -1,0 +1,220 @@
+경현동|공산면|과원동|교동|금계동|금성동|남내동|남외동|다시면|대호동|동강면|동수동|몽탄면|문평면|반남면|부덕동|삼도동|삼영동|서내동|성북동|세지면|송월동|신북면|안창동|엄다면|영산동|왕곡면|용산동|이창동|일로읍|중앙동|평산동|학교면|함평읍
+라포네	29	cl5	fdu	0
+시아당	29	ces	fni	0
+아지트	29	bpn	g7v	0
+카페글램	29	cev	fmu	0
+카페럽	29	brf	g2d	0
+보보스노래연습장	23	551	81s	1
+영산강카페테리아	29	7yv	7np	1
+커피타조	29	523	8bh	1
+소나무카페	29	c95	gio	2
+스타벅스 나주금성관	29	c5s	gim	2
+정온담	29	ca7	gfk	2
+해이나주	29	caa	gg2	2
+3917마중	29	c6f	g2j	3
+서문마당	29	byh	g78	3
+갤러리108	29	bz1	ggz	4
+카페98	29	c1v	gea	4
+카페라떼르	29	bwg	ggc	4
+공리주의	29	c02	gkq	5
+뚜껑열려내가차린PC방	24	bzz	gp9	6
+봄날	29	bta	gq3	7
+엔커피	29	bsw	gv6	7
+카페북	29	btx	gsz	7
+크레모나	29	btx	gsn	7
+타드림24시무인카페가맹 본점	29	buo	gwr	7
+타드림커피&자판기무인카페가맹 본점	29	buo	gwr	7
+리스노래연습장	23	aus	aa9	8
+맨션노래방	23	aut	ae3	8
+다시당구클럽	26	az5	ahy	8
+191카페	29	axe	ah4	8
+다시옴	29	awo	agj	8
+담만장N2	29	aw0	da2	8
+시니어카페나주손	29	94k	cch	8
+아림	29	alr	d0u	8
+카페오르	29	awo	agj	8
+보아스노래연습장	23	cun	gla	9
+앵콜노래연습장	23	cs8	glf	9
+엠지노래연습장	23	cvc	gm5	9
+킹콩노래연습장	23	cqj	gne	9
+갬성PC	24	cxe	gic	9
+로뎀나무PC카페	24	cvv	gk3	9
+엘리시아PC방	24	cxp	gik	9
+명진당구장	26	cun	gla	9
+조은당구장	26	cxe	gic	9
+학사당구장	26	df1	gv0	9
+놀멍쉬멍	29	cwb	gh7	9
+더벤티나주동신대점	29	czm	gke	9
+더카페	29	cuk	gm7	9
+드롭탑나주점	29	cw7	gmb	9
+뜨락	29	cr1	gm7	9
+리치빌	29	djv	glj	9
+메가MGC커피나주대호점	29	cvp	gkn	9
+베이커리카페썸	29	czc	gks	9
+봉명동내커피나주대호점	29	csl	gm5	9
+블루포트동신대학교점중앙도서관	29	df0	gml	9
+안녕;커피집	29	cyf	gkw	9
+청자다방나주점	29	cwu	gjr	9
+카빙24	29	czx	gmd	9
+카페744	29	cy4	gde	9
+카페그란데대 호동점	29	cw1	giy	9
+카페나을	29	dcq	gu3	9
+카페도어	29	cpi	gmb	9
+커피아작	29	ctx	gkr	9
+컴포즈커피대호일등점	29	cx5	gi3	9
+타드림24시무인카페	29	dis	gzl	9
+파티노래방	23	4vo	4n9	a
+수미다방	29	4r3	4r3	a
+커피드소	29	4qq	4tz	a
+에츠	29	8ee	e3o	b
+커피에반하다	29	8ee	e3o	b
+커피에반하다나주점	29	8ee	e3o	b
+꿈여울당구장	26	46n	0	c
+나인포인트	29	6xg	194	c
+나인포인트52	29	6xg	194	c
+사창역열차카페	29	76o	1i3	c
+카페블루어니언	29	4dq	2f	c
+문화다방	29	e0g	7qb	d
+자미로	29	22v	bio	e
+월하당	29	85o	he6	f
+하이도	29	8oh	hcd	f
+들풀카페	29	cp9	gx2	g
+절굿대story	29	cdu	h2l	g
+카페더뷰	29	cgd	hpo	g
+그곳	29	a0m	fz8	h
+내마음의정원	29	9ru	fde	h
+수다방	29	9x3	fti	h
+이십삼점오	29	9wj	fty	h
+카페블루포트나주영 산포점	29	9v1	fvn	h
+카페정감	29	9yn	fsu	h
+화니다방	29	a11	fzz	h
+다올	29	c6d	gc4	i
+버들	29	c4g	g9l	i
+오늘여기	29	c4a	gat	i
+하심헌	29	c7p	gd9	i
+향교길20	29	c51	g9u	i
+에이비씨볼링월드	25	cg5	gvv	j
+비엠당구장	26	cfy	god	j
+플러스당구장	26	ca8	go2	j
+나주읍성마을관리사회적협동조합참새방앗간	29	c96	glm	j
+로뎀실버카페	29	cbo	gkx	j
+엔제리너스부동산	29	c8z	gpv	j
+장미갤러리카페	29	c9y	gte	j
+카페310	29	c85	gq3	j
+카페빌	29	c5v	gly	j
+카페주노	29	cf8	gwh	j
+커피1991	29	chr	glr	j
+키친154	29	c8x	gtz	j
+타드림24시무인카페 성북점	29	cgk	gmy	j
+행복한카페	29	caz	gs0	j
+메리골드	29	6yq	h09	k
+카페동창로150	29	3js	ixv	k
+카페인	29	391	ix1	k
+카페하루	29	3b4	ipb	k
+에이비씨노래연습장	23	blv	gie	l
+호랭이cd	24	bjv	gb6	l
+아방궁클럽	26	bmy	gi4	l
+한게임당구클럽	26	bms	gh9	l
+누메논	29	b26	g65	l
+달곰	29	b1s	ggc	l
+달빛가원	29	bmy	gi4	l
+롤앤바이트	29	aqj	h2d	l
+메가엠지씨커피나주역 자이점	29	att	h3x	l
+베리타블	29	axo	g6q	l
+별	29	ba4	geg	l
+엠스프레소	29	atw	gpf	l
+윤뜰	29	bca	gaw	l
+이디엘	29	b3w	ful	l
+카페마실	29	ber	gfd	l
+카페보들	29	bd1	get	l
+카페봄봄나주역점	29	ave	gid	l
+카페블랙빈	29	avk	gkg	l
+카페블랙빈	29	avq	gla	l
+카페일루이스	29	asl	gip	l
+카페일미	29	bli	gfz	l
+카페프라하	29	ang	g7o	l
+커피예가	29	amy	g7h	l
+커피웨이브	29	aqz	g67	l
+컴포즈커피나주송월 부영점	29	bg5	ge7	l
+컴포즈커피나주역 자이점	29	aow	h1f	l
+크리스탈카페	29	aqj	h2d	l
+하라커피나주송월점	29	bmb	gf9	l
+하이오커피나주역 자이점	29	aoj	gwg	l
+행복한커피나무	29	arr	g5t	l
+더벤티영암신북점	29	vf	eg0	m
+신부크	29	vr	egt	m
+아카시	29	4f5	d1x	m
+커피콩	29	107	en9	m
+별봉커피	29	9tj	ejl	n
+제창마을부녀회	29	9y3	ea8	n
+법인엄다권역운영	29	abp	18l	o
+더벤티나주영 산포점	29	9ld	g32	p
+마노183	29	9ew	fzn	p
+브리즈	29	9nq	g5e	p
+희망방앗간	29	9k6	g35	p
+마루정원	29	76a	dfg	q
+박포사거리	29	6b9	b15	q
+카페391	29	72w	cym	q
+카페오르혁신 산단점	29	7fj	ef0	q
+편지	29	5vg	an7	q
+파르꼬	29	9a4	gw9	r
+다인노래홀	23	9d5	gcf	s
+명성노래연습장	23	9c8	fya	s
+스타노래연습장	23	954	fuc	s
+천사노래방	23	96i	g2f	s
+팡팡노래연습장	23	94v	fqp	s
+영산당구장	26	95i	fyf	s
+용당구장	26	94l	fut	s
+티앤티	26	99t	g70	s
+구름케이크	29	9ck	g0h	s
+까페울타리	29	98a	g5v	s
+더테라스	29	97m	gds	s
+마땅	29	8zl	ftl	s
+마루2020	29	99f	gdt	s
+메가엠지씨커피나주영 산포점	29	99r	g7c	s
+복고다방영 산포점	29	971	fs2	s
+빽다방나주영 산포점	29	995	g8r	s
+청자다방나주영 산포점	29	9bs	g2d	s
+카페173-47	29	96o	ge0	s
+카페파밀리에	29	92o	fpl	s
+커피수	29	92j	fvk	s
+커피집	29	91s	fzp	s
+컴포즈커피나주일등점	29	969	fro	s
+피자인카페	29	96l	g3q	s
+사교길12.6커피박환전소카페	29	0	16h	t
+엔젤스코인노래연습장	23	c2v	grq	u
+크라우드PC나주 중앙점	24	c60	gtc	u
+걸당구장	26	c23	gql	u
+158카페	29	c2j	gnf	u
+공차나주 중앙점	29	c4t	gqy	u
+느리게	29	c38	gmm	u
+달리는커피나주 터미널점	29	c60	gtc	u
+더아루나	29	c0n	gkv	u
+메가엠지씨커피나주곰탕 거리점	29	c18	gkg	u
+벌크커피나주 터미널점	29	c6y	gwy	u
+빽다방나주 중앙점	29	c52	grc	u
+엔톨블라썸	29	c8n	gw5	u
+예가체프	29	c31	gkj	u
+커피예담	29	c84	gua	u
+커피하우스K&N	29	c1r	gju	u
+컴포즈커피나주곰탕 거리점	29	c0x	gk1	u
+꽃무지노래연습장	23	8be	j0l	v
+골드당구클럽，둥굴레노래연습장	23	baa	2fc	w
+럭키다방	29	bcj	2ct	w
+세화다방	29	atg	2ns	w
+시간의정원	29	dg7	2if	w
+엘리체겟어라운지	29	a05	4b2	w
+치킨스토리&커피스토리	29	bb7	2eh	w
+함평천지몽베르	29	bdk	3dk	w
+함평볼링장	25	e7p	1i1	x
+나날	29	ean	1b9	x
+도도푸드	29	e3t	16r	x
+로뎀나무	29	ebc	1d0	x
+마음의온도	29	dvh	1zu	x
+메가엠지씨커피함평군 법원점	29	eb9	1ll	x
+이디야커피함평점	29	ebp	1la	x
+초록카페	29	drz	43	x
+카페마실	29	ebs	1hr	x
+카페풍경	29	dx8	1cg	x
+키친205	29	eb7	1oy	x
+킵	29	ecx	1fg	x

@@ -1,0 +1,792 @@
+고군면|남교동|대성동|대안동|대양동|대의동1가|무안동|문내면|보광동1가|보광동3가|복만동|산이면|산정동|삼향읍|삼호읍|상동|상락동2가|서산동|석현동|신의면|암태면|압해읍|양동|연산동|옥암동|용당동|용해동|일로읍|죽교동|죽동|중동1가|중앙동2가|축복동1가|축복동2가|축복동3가|하의면|항동|해안동3가|해안동4가|행복동1가|호남동|화원면|황산면
+끼리끼리통닭호프	18	3	l9n	0
+원소주방	18	0	lgg	0
+남도먹거리방	18	mi8	qqf	1
+영주점	18	mgo	qko	1
+유정먹거리방	18	mi1	qpn	1
+이벤트라이브	18	mge	qks	1
+일로순대목포 본점	18	mia	qq3	1
+작은곰집	18	mhy	qqa	1
+친구야반갑다	18	mgr	qp7	1
+투모아남교점	18	mfo	qmh	1
+하이로지	18	mj1	qfn	1
+천년호프	18	n38	qju	2
+흥부전	18	n1o	qqt	2
+투모아 대성점	19	n38	qju	2
+막이오름목포역점	18	mcc	qsh	3
+살롱드그린	18	mbv	qtg	3
+유후스튜디오	18	mbv	qtg	3
+밀러타임시내점	19	mdn	qu0	3
+뉴큰손	18	pur	u4q	4
+해피데이치킨호프	19	prb	u9j	4
+금은시계	18	m05	qt4	5
+무안동커피앤호프	18	m54	qw3	6
+자화상	18	m49	qsk	6
+품앗이	18	m65	qs0	6
+밀물Bar	19	m3d	quq	6
+오뎅빠마루	19	m7l	qr5	6
+누네띠네	18	7ao	l96	7
+스마일소주방	18	6xl	lc7	7
+파도소주방	18	7at	l9p	7
+봄호프	19	788	lgf	7
+일번지치킨호프	19	7au	lah	7
+서포식당	18	lzl	r66	8
+어게인라이브	18	lzq	r4d	8
+뉴하늘호프	18	m21	r1h	9
+딱오라이	18	m26	qyt	9
+수카페	18	m2q	qzf	9
+써브호프	18	m2i	qz6	9
+제비	18	m2q	qzf	9
+도리	18	m49	qx9	a
+스캔들라이브	18	m49	qx9	a
+악어와악어새	18	m00	qvi	a
+신덕치킨호프	18	b0m	vnr	b
+3;8선	18	nc8	q57	c
+고향음식점	18	myi	r52	c
+구자호프	18	mk2	rpk	c
+굴다리쉼터 북항점	18	nmy	qfl	c
+궁소주호프	18	m9r	roa	c
+까투리일신점	18	ncy	qtp	c
+까투리청호점	18	mil	rjd	c
+노닥거리	18	nd1	qa5	c
+놀러와	18	mj7	rol	c
+누이네	18	mg8	s97	c
+뉴라이브 코리아	18	n6a	ri1	c
+뉴조은느낌	18	nhl	pqd	c
+늘	18	nsz	qe7	c
+다니네	18	npp	q9t	c
+다드루와	18	mgs	ro6	c
+달콤소주호프	18	nkw	q34	c
+닭아저씨통닭	18	noh	q70	c
+등대호프	18	n73	poc	c
+디지털프라자 북항점	18	nic	pym	c
+딸기코씨	18	n6e	qhy	c
+란호프	18	npu	qav	c
+리치리치	18	n3k	ree	c
+망고	18	nsc	qb2	c
+맥	18	nf8	pt8	c
+맥주랑	18	mh0	rid	c
+맥주번팅	18	nid	q9i	c
+맷돌	18	n8l	qeg	c
+모드니에	18	n4n	rdq	c
+목포가자바다로	18	lih	r3w	c
+몽실네	18	n58	rkm	c
+민들레투	18	nr6	qbp	c
+별밤지기	18	ngp	q9h	c
+부대포	18	ns9	qa8	c
+불루술통	18	nt9	q91	c
+비바리	18	n6d	rjr	c
+사랑초	18	n24	qez	c
+삼학호프	18	mfk	rxa	c
+소주컵	18	n5m	rkc	c
+수정호프	18	nav	pjy	c
+쉼터식당	18	mdx	scw	c
+스머프	18	m9r	roa	c
+신아지트	18	n4v	qja	c
+아이리스	18	ngy	q88	c
+아지트 산정점	18	nnl	q70	c
+안주가목포 북항점	18	nj7	q1g	c
+알콜충전소	18	mk6	s5v	c
+압구정다구이	18	nkw	q34	c
+애플비어	18	nf7	q7j	c
+엠비어	18	nlm	q46	c
+영구없다	18	nqg	qbm	c
+옛날시골통닭 연산점	18	npf	q76	c
+오늘은여기로	18	m9r	roa	c
+오늘은여기서	18	ng3	q6g	c
+오늘의식탁	18	mma	rxc	c
+우정소주방	18	m8r	rs2	c
+유리스넥	18	n7k	reu	c
+유성관	18	n64	riq	c
+육십칠	18	nfd	q5x	c
+은파	18	nji	q05	c
+이슬비	18	n9k	pjz	c
+일등시민	18	lih	r3w	c
+일품치킨호프	18	nd1	pn6	c
+입맛대로소주방	18	nl5	q95	c
+점빵	18	noa	q4f	c
+좋은날	18	nge	q4w	c
+좋은생각	18	m9l	riv	c
+주가	18	nda	qve	c
+찐이야소주호프	18	m92	rnp	c
+창고식당	18	nat	pyc	c
+커피야	18	me8	s5l	c
+킹호프	18	nmv	q5y	c
+태도식당	18	mk5	r8o	c
+토크	18	ntw	qga	c
+투다리 대성점	18	n6r	qhi	c
+투모아 북항점	18	ngf	q7e	c
+투모아자유점	18	mik	s5w	c
+투싼삼학점	18	m8u	s7d	c
+투싼원산점	18	n84	qeu	c
+투엔티	18	mh0	rn9	c
+팔레스호프	18	nnc	pse	c
+하늘호프	18	npp	q9t	c
+하림호프	18	n26	rbf	c
+학창시절	18	no7	q6m	c
+한국소주&맥주	18	n66	rhs	c
+한남동그집목포 북항점	18	nkw	q34	c
+한성호프	18	np5	q9x	c
+해바라기치킨호프	18	nft	poe	c
+현라이브	18	n6t	rho	c
+홍	18	npg	qac	c
+화로닭발 연산점	18	nmv	q5y	c
+훼미리호프	18	n26	rbf	c
+휘휘	18	m93	rkb	c
+골목길생맥주	19	n6h	poo	c
+군함맥주목포 북항점	19	nji	q05	c
+끌림	19	npf	q76	c
+낭만고양이	19	nfe	q7e	c
+노가리앤비어	19	nld	q2r	c
+노을비어	19	nn2	q4c	c
+니가아는집	19	nfd	q5x	c
+달자네호프	19	n7a	qft	c
+머물고싶은호프집	19	n4p	rfa	c
+메이비바	19	nsc	qb2	c
+못난이	19	mh2	rkh	c
+문호프	19	mil	rjd	c
+봉구치킨호프	19	n60	pox	c
+부엉이	19	n9k	pjz	c
+새야호프	19	n7p	pnu	c
+세븐스타	19	n9i	qef	c
+수호프	19	npb	q9a	c
+스타호프	19	nup	q8g	c
+아싸호프	19	nh9	q5a	c
+앵커링	19	nsk	qbd	c
+언니까투리	19	n6u	qfv	c
+언니야	19	ncp	qb7	c
+엘로엘로	19	nr6	qbp	c
+역전할머니맥주 북항점	19	nic	pym	c
+역전할머니맥주 산정점	19	mie	roe	c
+연술	19	nkw	q34	c
+오딘 산정점	19	nqi	q5z	c
+오크통	19	nq5	qai	c
+우리동네호프집	19	ndw	q5n	c
+유달맥주	19	nbc	qab	c
+작당마을맥주	19	mh2	rkh	c
+전주전일맥주	19	nah	q83	c
+착한생맥주	19	nds	qc4	c
+청춘비어	19	nfz	q6s	c
+캐슬호프	19	ndo	qa2	c
+코마	19	nob	q7w	c
+크라운호프목포 북항점	19	nlm	q46	c
+투모아중앙 시장점	19	nq5	qai	c
+팝콘호프	19	ngm	q5v	c
+해피존	19	nn2	q4c	c
+희야비어	19	n7r	qfe	c
+동네꼬치구이	20	np5	q7h	c
+88포장마차 북항점	21	nkv	q14	c
+계단위포차	21	npd	q86	c
+계절한잔포차	21	ndy	pmh	c
+고하도포차목포항구포차 7호점	21	lih	r3w	c
+국가대표한일포차	21	ncd	q93	c
+그집앞포장마차	21	n7p	pnu	c
+금자이모네포차	21	mgs	ro6	c
+김양비어&포차	21	no2	q7i	c
+달동네복고포차	21	nkw	q34	c
+대영호포차	21	ns9	qa8	c
+동네생맥주포차	21	nfe	q9t	c
+동네포차수산	21	ndg	pmb	c
+두리두리포차	21	nkw	q34	c
+둥지포차	21	m87	rq4	c
+뒷개먹거리포차	21	nn3	q6k	c
+막둥이네포차야식	21	mip	rit	c
+목포항구언니항구포차1 3호점	21	lih	r3w	c
+민아네포차	21	nn2	q4c	c
+분이회포차	21	nh2	q5i	c
+뻘바탕포차	21	nsc	qbs	c
+신정수산;신정포차	21	mj9	r9i	c
+양철지붕포차 중앙점	21	nl1	q1p	c
+오거리감성포차항구포차 6호점	21	lih	r3w	c
+중식포차	21	noh	q84	c
+파도회포차	21	nry	qdp	c
+포차마차	21	mgz	rt1	c
+항구1897항구포차1 5호점	21	lih	r3w	c
+엘로펍	22	n62	qig	c
+지구별HOFKITCHEN&PUB호프키친앤펍	22	npa	qie	c
+79대포 남악점	18	ntt	xka	d
+곱창의명수 남악점	18	nxd	ws7	d
+구스비어	18	nyv	xek	d
+굴다리쉼터시즌2	18	ojh	w1m	d
+글램	18	nvf	wqt	d
+다온	18	pmk	y11	d
+달빛경성술집 무안남악점	18	ny6	ws6	d
+대동집 남악점	18	nwi	wqu	d
+또만세	18	nxd	ws7	d
+문가네양조장	18	nxl	wzl	d
+민물장어연안수산	18	ntq	xu2	d
+별밤라이브	18	nse	ws8	d
+사랑더하기근화베아채점	18	nyv	xek	d
+셀프주류소	18	np9	xkc	d
+소담전	18	ntd	xmm	d
+쇼.라이브	18	nwi	wqu	d
+수	18	nxe	wp7	d
+술창꼬	18	nk7	wmu	d
+쉼터	18	r45	vbs	d
+오늘의오므라이스 남악점	18	nsi	wtn	d
+오스카	18	nuq	wtm	d
+올로	18	nt1	wqv	d
+이슈	18	nsi	wtn	d
+티타임커피무안점	18	npr	wmq	d
+포레스트오늘숲목포 남악점	18	o0u	x0v	d
+폴랜드	18	oal	x9o	d
+하시루	18	o19	wxn	d
+한울룸소주방	18	ny6	ws6	d
+호맥남악 신도시점	18	nxe	wp7	d
+화로닭발 남악점	18	nwk	wu4	d
+금별맥주 무안남악점	19	nuz	wqs	d
+김복남맥주	19	ny6	ws6	d
+김복남맥주 무안남악점	19	ntd	xmm	d
+남악비어	19	o01	whw	d
+놀러와	19	nq2	x74	d
+맥주거품	19	nsi	xmu	d
+술통호프	19	nyv	xek	d
+엘리팝 남악점	19	nrj	xky	d
+역전할머니맥주 남악점	19	nxc	wqv	d
+역전할머니맥주남악 시장점	19	nsi	xmu	d
+인쌩맥주 무안남악점	19	nsg	xlh	d
+일	19	nuu	ws7	d
+주연부동산	19	nrf	x0t	d
+청춘싸롱	19	nwj	ws6	d
+치어스	19	o2y	x5l	d
+퇴근길삼거리맥주남악 시장점	19	nsi	xmu	d
+평화맥주	19	nxw	x0w	d
+포텐	19	nxd	ws7	d
+하노이맥주밤거리목포 남악점	19	nwi	wqu	d
+해피호프	19	nxn	wbg	d
+88포장마차 남악점	21	nrh	wty	d
+다도해포차	21	nz1	wzn	d
+한신포차 무안남악점	21	nz1	wzn	d
+거기	18	iz6	ps7	e
+굴다리쉼터 삼호점	18	j41	wq5	e
+꾸꾸야	18	j0q	q5s	e
+다이아몬드클럽	18	jhr	w5x	e
+대불얼음막걸리	18	jmc	w9p	e
+대불클럽	18	jhh	wa5	e
+라벤다	18	ir4	xqp	e
+루나	18	j8x	w5p	e
+루트69	18	jgu	wah	e
+마금산식당	18	jac	wd4	e
+맥주생각	18	j15	q5c	e
+모모캄보디아안주	18	jg8	w6u	e
+뮬라이브클럽	18	ji8	wcg	e
+사눅창	18	jhr	w5x	e
+사이공비어	18	jiu	w3t	e
+삼호야식	18	jgu	wah	e
+삼호호프	18	j0y	pru	e
+상상	18	jkm	w9w	e
+상상플러스	18	is0	yau	e
+선창	18	j08	pqd	e
+수박호프	18	jc1	wbc	e
+양가네계절음식	18	j04	qak	e
+에스	18	jhb	wbs	e
+에이원	18	j1n	q3v	e
+오늘어때	18	iz6	ps7	e
+조은치킨호프	18	jfa	wn3	e
+참숯항아리돼지	18	it2	xqz	e
+크메르재밌다재밌다	18	jj1	w66	e
+타임	18	jay	wen	e
+1도씨맥주 삼호점	19	iti	xtl	e
+골든러플	19	jhb	wbs	e
+김복남비어	19	jf2	weg	e
+낭만호프	19	iuk	qff	e
+로타리맥주	19	is1	x8s	e
+마시자생맥주	19	j0y	pru	e
+바다호프	19	j1e	q4s	e
+별난맥주	19	jfp	we3	e
+순화소주방	19	jhh	wa5	e
+술꾼	19	jhh	wa5	e
+여우	19	jgu	wah	e
+역전할머니맥주 삼호점	19	jfe	we8	e
+역전할머니맥주영암현대중공업점	19	iz6	ps7	e
+읍내맥주	19	iud	xv7	e
+청담호프	19	jcg	wet	e
+하늘치킨호프	19	jip	w59	e
+창이자카야	20	jip	w59	e
+그때그자리포차	21	je6	w6f	e
+금호포차	21	jk9	w6t	e
+주유소포차	21	jco	we1	e
+2019시월라이브	18	mvb	uhz	f
+갑순이라이브7080	18	mvt	uaw	f
+고궁	18	noo	tun	f
+고래사냥라이브	18	n15	u72	f
+고선희	18	o7u	th0	f
+골때리는호프	18	n3a	ube	f
+공자왈맹자왈	18	n5m	u6t	f
+굴다리쉼터	18	mo4	u3f	f
+굴다리쉼터평화 광장점	18	mob	ucf	f
+굿타임	18	n50	u3f	f
+궁	18	n3q	u9b	f
+까투리 상동점	18	o0m	t44	f
+깡철부대찌개보쌈앤불쭈꾸미	18	mvh	ujc	f
+꿈동산호프	18	mua	tw8	f
+끌연	18	ne4	tgv	f
+나래호프	18	ny9	t8a	f
+나루터식당	18	nl7	tq3	f
+누룩꽃피는날	18	mv0	ufp	f
+다락방	18	msl	uei	f
+다저스	18	n4x	u0x	f
+달빛7080라이브	18	mvp	ucr	f
+달빛호프	18	nze	t4v	f
+대동집목포하당점	18	o07	trc	f
+더마시까	18	n3t	u49	f
+더섬	18	mx4	unp	f
+동아까페	18	nde	tye	f
+동행7080라이브	18	ms2	udu	f
+디바뮤직타운	18	muh	ug0	f
+디엠	18	mv2	uh2	f
+디오	18	mvv	uok	f
+딥하우스	18	mqx	ufw	f
+라이브블랙앤화이트	18	n4g	u74	f
+라이브사랑	18	n85	u50	f
+란제리	18	n7h	u8q	f
+레드문	18	ms2	udu	f
+레이디	18	n2z	ubl	f
+루나	18	n4g	tza	f
+마이데이	18	mx8	uq2	f
+마임까페	18	mn9	uap	f
+막끌리네	18	ni1	tub	f
+막끌리네요	18	n08	ubu	f
+먹태9900	18	mzh	u7j	f
+명동라이브	18	nby	u5d	f
+명소주방	18	nkw	tmk	f
+모나코	18	msz	un0	f
+몬드리안셀프세계맥주	18	mr6	unu	f
+무니라이브	18	mv4	ubc	f
+무빙테이블	18	nrs	tnh	f
+미사리라이브	18	n5w	tvy	f
+바다스넥	18	nzr	t71	f
+바바	18	mzv	u7x	f
+방송국노래홀	18	n3g	u8d	f
+베트남가요주점	18	mxw	ugv	f
+별호프	18	npu	tpk	f
+복돼지	18	n5b	tu4	f
+볼륨플러스	18	mua	uhm	f
+비나리	18	mu7	uqd	f
+비엠더블유	18	mvh	ujc	f
+비치노래타운	18	msc	ufy	f
+비치에비뉴	18	mr2	uox	f
+비파라이브	18	nlm	tun	f
+비파아지트	18	nkt	tqy	f
+빅뱅	18	n60	ty1	f
+빵빵라이브	18	mrp	uft	f
+사랑각 목포점	18	mv8	ufk	f
+사랑더하기 타워점	18	nql	to1	f
+산	18	n6h	u7g	f
+생생라이브	18	n21	tpu	f
+세븐나잇	18	muf	urb	f
+수라이브	18	n45	u74	f
+수상한맥주앤치킨 상동점	18	nn0	trn	f
+술이좋아	18	n0g	u7k	f
+써니7080라이브	18	n00	udk	f
+써니써니	18	nfl	tq9	f
+썬호프	18	n00	udk	f
+아싸MT노래연습장	18	mt8	ul6	f
+아이스크림룸빠	18	n53	u1n	f
+안두영라이브7080	18	mrs	uda	f
+안주가목포평화 광장점	18	ms3	ufh	f
+애	18	n00	udk	f
+양파라이브	18	nwd	tc5	f
+여시가요주점	18	mvx	uho	f
+영숙이네	18	ni7	tsw	f
+오늘반찬	18	mvn	tj5	f
+오늘은고기맛나게	18	nfl	tk5	f
+오니	18	mrv	uf0	f
+오아시스	18	n3z	tyc	f
+오키나와돌고래	18	o9r	tg4	f
+옥이네맥주	18	nte	tjy	f
+용용선생목포평화 광장점	18	mwi	ug1	f
+유	18	mve	umq	f
+이모네만원의행복	18	np2	ts4	f
+이팔청춘	18	mvy	ugk	f
+쟁반노래홀	18	mwl	udu	f
+제니스뮤직타운	18	mvp	ucr	f
+주고파	18	n3v	u79	f
+중년라이브	18	n7p	u1x	f
+천하	18	muq	ufv	f
+체니	18	n75	u0j	f
+친구네집	18	nyj	tae	f
+칭구야라이브	18	mzg	u86	f
+카페인평광	18	mqr	ucs	f
+큐룸소주방	18	mw5	uk7	f
+클럽707	18	nw8	tck	f
+킹콩쥬스엔청춘핫도그;옛날통닭평화 광장점	18	mn3	ugf	f
+탕링2	18	muv	uas	f
+터미널라이브	18	nts	tcs	f
+텍사스	18	mve	umq	f
+토요일토요일을즐겨라	18	mrj	ueb	f
+투모아비파점	18	nil	ttv	f
+투모아하당 1호점	18	n2y	trq	f
+투사랑하당점	18	nc4	tj7	f
+투싼 상동점	18	nxt	t4i	f
+파란레스토호프	18	nvv	tb6	f
+파켓바	18	mtk	up1	f
+평광라이브클럽	18	mwg	uh2	f
+프렌즈라이브	18	mrb	udv	f
+하당라이브클럽	18	n2m	udp	f
+해시태그뮤직타운	18	muq	ufv	f
+행복한불차	18	npm	tp5	f
+현대호프	18	n50	u3f	f
+형님	18	n5g	u1c	f
+형아7080라이브	18	n7e	uan	f
+호박라이브클럽	18	mxb	umt	f
+화로닭발하당점	18	n67	u10	f
+화로불닭	18	mut	ueo	f
+황금라이브	18	n3q	u9b	f
+효선이네	18	mwg	uh2	f
+강변역	19	o7u	th0	f
+공간타임	19	n39	tql	f
+군함맥주평화 광장점	19	mvf	ufc	f
+금메달하당점	19	mvm	tq7	f
+금별맥주목포평화 광장점	19	mup	uhc	f
+금아	19	n3c	tks	f
+꼴통	19	nhf	tos	f
+노가리앤비어 상동점	19	noz	tql	f
+뉴힐바	19	mvf	ufc	f
+단짝	19	nd1	u5v	f
+달빛	19	n3c	tks	f
+담아	19	n29	tsi	f
+더제이	19	n4v	ubl	f
+레드썬	19	mv8	ufk	f
+마이웨이	19	nny	tq3	f
+만남의광장	19	n4n	ucn	f
+맥주공방	19	ntq	tqw	f
+맥주로38	19	mpg	u9u	f
+비어플라워	19	o9d	tiq	f
+빅뱅소주방	19	n60	ty1	f
+사라맥주	19	n1e	u5y	f
+생활맥주평화 광장점	19	mrn	uq4	f
+세븐	19	n6p	txp	f
+술간	19	mvt	u49	f
+술결목포혼술바	19	mto	um4	f
+술마시는집	19	nsm	trk	f
+쉼터다방	19	ny9	t8a	f
+시애틀	19	mw6	up2	f
+쎈타	19	ndq	tk3	f
+양우호프	19	mqr	ucs	f
+어울림	19	mqq	uo6	f
+역전할머니맥주 상동점	19	myo	tpx	f
+역전할머니맥주평화 광장점	19	mup	uhc	f
+와호프	19	n2m	udp	f
+욜로호프	19	my4	tmi	f
+월간맥주목포석현점	19	o9r	tg4	f
+월빠	19	n7e	u67	f
+인생건어물맥주	19	nxu	t96	f
+인생건어물맥주상동하당점	19	njl	tu3	f
+자매네소주앤호프	19	nzc	t88	f
+천사호프	19	n0g	u7k	f
+추억호프	19	n9u	tsk	f
+춘자야	19	n3g	u8d	f
+퀸바	19	n5o	u83	f
+테리	19	ni7	tsw	f
+투모아 상동점	19	noi	tpo	f
+평광201	19	mno	uge	f
+혜선이네호프	19	nyw	t9o	f
+황진이	19	n5o	u83	f
+노군꼬치목포하당점	20	msc	ufy	f
+동아리꼬치구이영흥점	20	ng1	tfk	f
+동아리꼬치구이현대점	20	n06	u6t	f
+88포장마차	21	mtu	uff	f
+가거도그집포차	21	nbj	u73	f
+만세포차	21	n00	udk	f
+목포포장마차	21	nxq	tcs	f
+무지개포차	21	mjn	u90	f
+보름달포차	21	nj9	tnp	f
+뺑덕포차	21	mv2	uh2	f
+아마존포차	21	no6	ttt	f
+오늘은여기포차	21	mzm	u77	f
+오뎅회포차	21	n49	u91	f
+축복회포차	21	nkt	tqy	f
+태극기포차	21	o0f	tav	f
+포차천국목포석현점	21	o83	tg6	f
+한신포차목포하당점	21	mu2	uga	f
+뉴욕펍	22	mvp	uf5	f
+신공주호프	18	m5n	qwy	g
+옛날갯마을	18	m76	qzb	g
+장미포차	21	m7z	qxa	g
+잔비어스	18	lo2	qii	h
+투다리유달점	18	lot	qhk	h
+한일포차	21	lhq	pxj	h
+막이오름목포하당점	18	o28	tps	i
+김복남맥주석현점	19	oa9	tuj	i
+담소	19	ofu	tu6	i
+더비어플라워	19	ob9	tuc	i
+역전할머니맥주하당점	19	o3p	tml	i
+정오뎅집	19	p3f	tds	i
+투모아석현 2호점	19	odc	tj7	i
+대박산포차	21	p39	tga	i
+일번지포차	21	oef	tis	i
+청사포차	21	o58	tpn	i
+춘자포차	21	oq0	tls	i
+로뎀나무	18	6ei	49f	j
+민우짜장짬뽕	18	p2d	5z2	k
+친구가요주점	18	p2q	5z7	k
+하하	18	n9g	6cj	k
+만남광장	18	ry9	lik	l
+투모아부영 대박점	18	ml6	qs4	m
+뉴토마토	18	nz2	qm7	n
+아우리호프타운	18	od7	ri4	n
+오늘한잔	18	ohy	rbe	n
+텐세이	18	ohu	r7w	n
+투모아주공점	18	nyc	qms	n
+투싼연산주공점	18	nww	qlw	n
+황선정	18	oj1	r60	n
+골드비어	19	oj1	r60	n
+비어썸	19	nxp	qxh	n
+소소한맥주	19	obl	rdn	n
+역전할머니맥주 연산점	19	ocs	rgi	n
+월간맥주연산 백련점	19	ohu	r7w	n
+이자카야야화	20	oc0	raq	n
+노을바다포차	21	o25	pqp	n
+7080골드라이브	18	n40	uf3	o
+79대포목포 옥암점	18	ncz	ufe	o
+79대포부주점	18	nrb	vl0	o
+갑부노래홀	18	ngk	uhq	o
+공존	18	nln	uav	o
+궁노래홀	18	n59	uop	o
+기쁨해비어	18	ncm	ua1	o
+뉴써니	18	nfu	ui7	o
+다모아호프	18	nbc	ubx	o
+달구치킨	18	ndg	ula	o
+동아리 아이파크점	18	nhv	u6a	o
+레아라이브	18	nfy	uiw	o
+매너노래홀	18	ndq	ubp	o
+맥주한잔	18	nqw	u04	o
+모테라또호프	18	nd9	uaj	o
+목포라이브	18	n51	ued	o
+비어스타	18	n3o	ufq	o
+사랑더하기천사점	18	ne9	ude	o
+삿뽀로오뎅	18	n6d	uhb	o
+선아트팩토리	18	n8k	ucr	o
+쇼부	18	nd9	uba	o
+수상한맥주앤치킨 부영점	18	nae	ucn	o
+수지맛다	18	nuq	vs3	o
+시스루	18	nly	uxy	o
+시티라이브홀	18	nx1	vqq	o
+아델호프	18	o0g	tt4	o
+아리호프	18	nf2	ufd	o
+아산목포먹거리	18	nek	ue7	o
+연Bar	18	ndi	ugf	o
+오늘은비어	18	n8y	udr	o
+옥담	18	nv5	vw1	o
+올래	18	ncz	ufe	o
+우리소주방	18	n3h	ul4	o
+유달먹거리타운	18	ng9	ugn	o
+이곳에오면	18	n8s	uin	o
+이오공감	18	nbc	ubx	o
+작은공간호프	18	njr	u8m	o
+잠만	18	n8c	ucx	o
+진심호프	18	ney	ueo	o
+짱구네호프	18	nfo	ub5	o
+취중진담	18	n8y	udr	o
+칸	18	n3h	ul4	o
+투다리 그린점	18	nnl	u27	o
+투모아 옥암점	18	nnx	uw1	o
+투모아 옥암점	18	nsd	v29	o
+투모아 제일점	18	nfg	uf8	o
+투사랑 부영점	18	ndr	uir	o
+투싼 옥암점	18	npw	v1u	o
+티파니라이브	18	n2s	ugu	o
+퍼스트원탁라이브	18	ndf	uas	o
+풍경라이브	18	nev	ugj	o
+플레잉몽크	18	nev	ugj	o
+핑크노래하는술집	18	n2j	uh3	o
+하바나	18	o0g	tt4	o
+하이보라	18	nwx	vxn	o
+홀릭	18	n8s	ucl	o
+홍콩라이브	18	n31	ugn	o
+화라이브	18	nb9	ue5	o
+369퓨전호프	19	nho	w0o	o
+골드바	19	ndp	ubb	o
+놀이터맥주	19	nv5	vw1	o
+뉴스타호프	19	na6	ubu	o
+달뜨는밤	19	n40	uf3	o
+달밤호프	19	n50	uof	o
+더스타호프	19	ndt	uh2	o
+도로시	19	n75	uri	o
+두여자호프	19	ndm	uca	o
+레드옥스	19	nl3	uwa	o
+마야호프	19	ndm	uds	o
+마이웨이바이	19	ngk	ui8	o
+맛동산	19	ncx	ugw	o
+목포의달	19	ndi	ugf	o
+부흥맥주	19	n8a	ur6	o
+비어브러	19	no2	v1f	o
+소통맥통	19	nem	uas	o
+술술충전소	19	ng4	uh8	o
+술집	19	n6v	udz	o
+술톡톡	19	ncz	ufe	o
+스페이드에이	19	mu5	uu9	o
+언니쓰바	19	nci	ugy	o
+에스카페	19	nca	ufp	o
+엔호프	19	nbz	uf2	o
+엘피울림	19	nca	ubn	o
+역전할머니맥주 옥암점	19	nri	vll	o
+오드리	19	nd9	uaj	o
+욜로비어	19	nej	ud6	o
+우리호프	19	n77	ud8	o
+우주네맥주	19	nus	vpv	o
+이태리양조장	19	nu0	vhr	o
+일빠	19	n2j	uiw	o
+잔비어	19	nlg	uwz	o
+전일맥주	19	ndz	ueo	o
+제일맥주	19	ney	ue8	o
+찐찐호프	19	ngk	uhq	o
+청춘맥주	19	n8k	ucr	o
+카페쉬리	19	nap	uah	o
+크라운호프목포 옥암점	19	nf7	uhk	o
+테라스	19	nx4	tvw	o
+퍼센트바	19	n8c	ucx	o
+하트타임	19	n3g	uge	o
+황금호프	19	n2j	uiw	o
+힐링맥주	19	nrc	wa0	o
+88포장마차 옥암점	21	nuf	vrf	o
+계절회포차	21	nx1	vqq	o
+나이스포차	21	nus	vpv	o
+미달씨포차	21	n6m	ue8	o
+바다포차	21	nev	ugj	o
+반딧불포차	21	ndm	uig	o
+온나포차	21	ncl	ubf	o
+포차이모카세	21	nch	uep	o
+펍스 남악점	22	nty	vqc	o
+7080노래홀	18	n9k	rms	p
+가고파	18	n9r	rkl	p
+갈색추억	18	ndm	rmn	p
+건배	18	n56	s0t	p
+궁전맥주	18	n6w	rk8	p
+다이아나라이브	18	new	s1a	p
+단밤	18	ngk	s48	p
+동아리연동점	18	na3	rk8	p
+리스치킨.호프.소주	18	ngl	r8y	p
+마야레스토호프	18	ndc	s0o	p
+마이홀인	18	n5b	s0r	p
+막내호프	18	n8v	rla	p
+맛남의광장	18	nda	rkx	p
+목마르즈	18	na4	rld	p
+바베큐명가코리안	18	ngw	rie	p
+병태와영자	18	ney	saf	p
+비바리라이브	18	n93	rm5	p
+사계절먹거리	18	nb6	rgh	p
+산이스넥	18	niy	r6h	p
+세상사는이야기	18	n8l	rqe	p
+송라이브	18	n9o	rn1	p
+수리야호프	18	ncl	rw9	p
+술마당	18	nfk	rxy	p
+신까까라이브	18	n84	rk5	p
+엔돌핀	18	ndd	rmw	p
+엠비시라이브	18	n8n	rkx	p
+영원한친구	18	nge	rkr	p
+옛날다방호프	18	nb8	rnb	p
+유정음식점	18	ncp	rfw	p
+은수정	18	n63	rl7	p
+인연	18	n6k	rkk	p
+일우정	18	n5i	rl4	p
+장녹수	18	n78	rkw	p
+차순이라이브	18	n8v	rla	p
+차차라이브	18	ngu	s68	p
+춘자네	18	nhd	ryc	p
+토담일반음식점	18	nhn	rye	p
+투다리 시청점	18	nth	rcd	p
+투모아 시청점	18	nuk	rfu	p
+파티파티라이브	18	ngr	s5j	p
+프리	18	nf3	rku	p
+행운라이브	18	ndw	ry5	p
+화로닭발 용해점	18	ngf	s2t	p
+황궁호프	18	nbk	rn0	p
+깍쟁이	19	n9y	ro8	p
+꽃말호프	19	n9s	rop	p
+동부대박호프	19	n9k	rms	p
+맥주공간	19	n9s	rop	p
+수지호프	19	ndg	rla	p
+아리랑호프	19	nei	ryt	p
+에스에스	19	n8e	rkl	p
+역전할머니맥주	19	nhe	s7h	p
+윤씨호프	19	n93	rm5	p
+윤정호프	19	nd3	rln	p
+자신과의약속	19	n7u	rjg	p
+지지미	19	n5u	rne	p
+풍경화호프	19	net	rg3	p
+화미인	19	nbu	rwv	p
+11번지포장마차	21	ngy	s6n	p
+낭만포차	21	nb8	rnb	p
+동행포차	21	nho	s1b	p
+미리포차	21	ndt	rg0	p
+압해도포차	21	n8z	rq3	p
+연재포차	21	nen	s05	p
+초가포차	21	npm	rwz	p
+친구야실내포차	21	nbk	rn0	p
+팔팔포장마차	21	nh5	s40	p
+해바라기포차	21	nao	rjx	p
+현아포차	21	n5l	row	p
+공주호프	18	o9r	rsd	q
+김여사네	18	o91	rwa	q
+까투리 대화점	18	n0n	soa	q
+당근	18	neh	ss1	q
+새마을상회	18	oa8	rwd	q
+순자누나	18	oa7	rws	q
+스타폭스 포미점	18	oaw	rvg	q
+위드대박삼학로점	18	n31	sn5	q
+인스호프	18	n4k	sjo	q
+커피와호프	18	nv2	rqe	q
+투다리 포미점	18	oa8	rv4	q
+투모아동아점	18	mu6	snu	q
+포미맥주	18	oa7	rws	q
+화로닭발	18	oax	rxc	q
+갱자비어	19	oa8	rvj	q
+고래치킨호프	19	o99	rtx	q
+골드타임	19	ojn	ri0	q
+나래호프	19	nc7	sqy	q
+더피움	19	o61	s0z	q
+술밤	19	oa8	rwd	q
+시간비어물음표	19	n43	smw	q
+호프스토리 용해점	19	o9q	rtz	q
+황진이호프	19	nuw	rz7	q
+구이찌개포차	21	oax	rt2	q
+달빛포차	21	n4k	sjo	q
+동네포차앤호프	21	n43	smw	q
+신가네포차	21	o9r	rsd	q
+임자계절포차	21	o9h	ry2	q
+주막골포차	21	oa6	rvv	q
+땡겨	18	qti	z85	r
+맥도날치킨	18	qti	z85	r
+무등산양념통닭	18	qt5	zba	r
+노가리앤비어무안오룡점	19	n9o	ydh	r
+역전할머니맥주오룡점	19	n9n	yeb	r
+우연호프	19	mpk	yab	r
+쟌비어	19	qq4	z4n	r
+노군꼬치오룡점	20	n9o	ydh	r
+달밤	18	m4q	pec	s
+대반스카이디라메르	18	m1p	pi0	s
+아싸	18	n4d	pmg	s
+아주작은공간큰기쁨	18	mvy	qd7	s
+투모아노을공원점	18	ngf	pfn	s
+풍년먹거리	18	mvt	qdp	s
+김복남맥주 북항점	19	nas	pf5	s
+뒷개미술관	19	ms2	q5h	s
+신비포차	21	lwq	pl7	s
+이모네포차	21	mya	qaa	s
+공감	18	m95	qpw	t
+카페 명지	18	m94	qp0	t
+만선호프	19	mar	qs2	t
+친구들쏘맥 본점	19	m89	qrx	t
+우리뜰	18	ltm	qp0	u
+뉴욕훼미리치킨	19	lx4	qoq	v
+별이네스넥	18	m1l	r5n	w
+스타라이브	18	m2a	r2z	x
+항구호프	18	m3e	r47	x
+매일호프	19	m2u	r3a	x
+숙녀	18	m3g	r36	y
+곰의집	18	84f	0	z
+야나기	18	84f	0	z
+카페하버	18	lsu	qx6	10
+윤포차	21	llq	qki	11
+봄여름가을겨울사계절식당	18	lmx	qj9	12
+상하이호프	19	lmx	qj9	12
+송자일식	18	ly9	r3l	13
+비지니스라이트클럽	18	m8e	r7b	14
+빛날레일반음식점	18	mkn	qub	14
+다모아	19	mra	qxg	14
+별밤포차	21	cvn	mhq	15
+바다소주방	18	5oe	ubo	16
+노다지호프소주방	19	5qv	uuq	16
+장군호프치킨	19	5qp	uu9	16

@@ -1,0 +1,369 @@
+가평읍|공근면|근화동|남면|남산면|동내면|동면|북방면|삼천동|서면|석사동|설악면|약사동|영귀미면|온의동|용문면|청운면|퇴계동|홍천읍|화촌면|효자동|후평동
+간이역가평자라섬점	18	oyn	ud	0
+남이섬오라	18	mys	1ka	0
+목로주점	18	ohp	ps	0
+무지개노래장	18	oxd	mv	0
+세느강7080	18	of5	ph	0
+술이랑전이랑	18	ov0	np	0
+술장구	18	ol1	qd	0
+알레그레	18	ibx	rt	0
+알콜분해소야식	18	oqs	im	0
+오필승닭발	18	ouz	q8	0
+은하수엘토와테너	18	ovy	ni	0
+지금보고싶다 가평점	18	ol0	s5	0
+투다리	18	p95	co	0
+투웰브먼스	18	ohp	ps	0
+해든카페	18	pdf	dn	0
+가화로맥주	19	ouh	pj	0
+생활맥주 가평점	19	oou	rq	0
+역전할머니맥주 가평점	19	ot9	p3	0
+쿨하우스	19	orl	pn	0
+그니까포차	21	ohp	ps	0
+병피리포차	21	ous	pd	0
+두리스낵	18	23x	zax	1
+수련식당	18	25b	zb4	1
+간이역근화점	18	s53	gln	2
+덤앤더머	18	s64	gf2	2
+땡촌닭발근화 온의점	18	s53	gln	2
+망우당	18	sav	gfu	2
+베이스캠프	18	sag	ftz	2
+삼태기	18	sbs	gd5	2
+센트럴	18	sa6	gfk	2
+시간속의자유	18	sb7	g8e	2
+엔젤보트장	18	s9n	fuw	2
+투다리근화점	18	s86	ghm	2
+한울타리	18	sbs	gd5	2
+썸타는가요주점	18	8f7	kau	3
+아지트	18	8d7	kd2	3
+유목정쉼터	18	7d5	k3f	3
+콘서트	18	6do	p6x	3
+쿨한식뷔페	18	8e3	k8x	3
+스머프	19	6do	p6x	3
+터미널포차	21	8em	kc0	3
+도토리쉼터	18	m4g	80z	4
+마인드치킨	18	ltz	ax7	4
+쉼바위식당	18	eos	cpv	4
+에피르	18	n9l	a56	4
+간이역	18	qor	j87	5
+다락	18	qn1	j7t	5
+백화	18	qkz	j7r	5
+씨씨알비어	18	qlj	j7x	5
+와이파이전	18	qpu	jak	5
+인생건어물 춘천점	18	qnv	j6a	5
+일차앤이차	18	qok	j7s	5
+쪼바	18	ql3	j47	5
+춘천맛집종로1973	18	qp5	jag	5
+치맥	18	qw2	jms	5
+투다리거두 부영점	18	qok	j7s	5
+투다리학곡점	18	pa7	jqo	5
+한잔해	18	qll	j6h	5
+거두108	19	qvw	jd2	5
+더비어	19	qne	j6k	5
+동내맥주	19	qmr	j7z	5
+모두모여라	19	qra	jpj	5
+옥탑방오봉자싸롱 거두리점	19	qnc	j54	5
+이차루	19	pb2	jod	5
+트레비어춘천 거두리점	19	qsu	jjm	5
+필젠	19	qy7	j7h	5
+거두포차	21	qmr	j7z	5
+치킨포차	21	qzi	j7m	5
+가락재정상쉼터	18	q52	s48	6
+산골쉼터	18	qgg	rkr	6
+카페피콜라	18	s9t	k2g	6
+도새울쉼터	18	em0	qta	7
+홍천쉼터	18	h0f	pmw	7
+인생건어물맥주공지천점	19	s5z	fng	8
+삼악산등선폭포에있는등선집	18	oj5	bx6	9
+오늘막끌리네	18	egw	f77	9
+이모네	18	c5g	eo3	9
+팔봉쉼터	18	eyz	eon	9
+휠링맛집	18	c9m	eqv	9
+호프여행	19	cys	7v8	9
+굴업리포차	21	8es	cwj	9
+215	18	rr3	j60	a
+강빠	18	rli	j6f	a
+경성주막1929 춘천점	18	ro4	j2q	a
+까투리	18	rpm	j9w	a
+동양관	18	qr2	iq2	a
+들림	18	r3z	i83	a
+레드립	18	qgj	iw2	a
+막이오름춘천스무숲점	18	qcg	iz0	a
+먹새통	18	qco	ix4	a
+모퉁이식당	18	rmq	j4p	a
+미스터빈	18	rph	j3i	a
+바텐더	18	rkd	izk	a
+베이스먼트	18	rqf	j4j	a
+삼태기	18	ro2	j4h	a
+순이네	18	rmq	j4p	a
+식당브아	18	ro2	j06	a
+써나비어2013	18	rnn	j5o	a
+써니7080	18	r48	i92	a
+쏠라시	18	qqw	ip8	a
+아무거나	18	r6v	idj	a
+아지트	18	qbi	j0y	a
+안주가춘천애막골점	18	rpy	j4v	a
+어깨동무	18	qr2	iq2	a
+예술관	18	roz	j5j	a
+오페라	18	r8k	j69	a
+을찌로정애막골점	18	rpo	j6a	a
+인생건어물	18	rnn	j3c	a
+인생건어물춘천스무숲점	18	qbf	izn	a
+잭밀러	18	qc8	iwf	a
+제이	18	qe7	iyb	a
+주안상	18	qen	ixa	a
+주유	18	rpy	j6m	a
+짝패	18	ro3	j67	a
+청담	18	qat	j18	a
+청사초롱	18	rq1	jbv	a
+춘식	18	roy	j3n	a
+치맥싸롱	18	rr4	jcb	a
+치치	18	rpe	j46	a
+캐슬바	18	qcy	ixx	a
+코이코히	18	rkv	j1m	a
+킹	18	qdm	iyj	a
+투다리뜨란채점	18	qe1	iw4	a
+투다리석사점	18	rav	i9o	a
+품애	18	rpx	j40	a
+풍류	18	r5j	ibz	a
+피플스클럽	18	rlk	j1p	a
+홍어와탁주	18	r7h	i4p	a
+화사랑	18	rn6	j54	a
+힐링퓨전요리	18	r1r	icj	a
+금별맥주춘천애막골점	19	rpq	j5l	a
+더술	19	qun	ilk	a
+로얄치킨호프 본점	19	rqf	j5b	a
+비어하우스	19	r1r	icj	a
+설맥석사점	19	qug	ii4	a
+스토리	19	r89	if2	a
+역전할머니맥주춘천애막골점	19	rot	j4m	a
+옥탑방오봉자싸롱	19	rrb	j5f	a
+은하수7080	19	r47	ibb	a
+쪼끼쪼끼	19	rqg	j75	a
+케이엠지엠 춘천점	19	rqg	j75	a
+퍼플	19	qcm	j1z	a
+김양비어&포차춘천석사점	21	rbg	i7v	a
+조박사춘천옥돌포차	21	r53	i7r	a
+청춘포차	21	rc9	i5h	a
+포차전집	21	r6v	ifv	a
+물소리쉼터	18	6vi	0	b
+하우스모차르트	18	7w3	1lm	b
+춘천로81	18	s48	gy2	c
+소구니쉼터	18	ek1	woq	d
+수타계곡돌집쉼터	18	eop	yr8	d
+라이브야성7080	18	rnx	gic	e
+믹스테이블리저브	18	rlx	gjn	e
+북산집	18	rq3	gh0	e
+예가	18	re2	glb	e
+왕언니	18	rty	gc5	e
+육림집	18	rty	gc5	e
+투다리 행운점	18	ror	ggp	e
+별이빛나는밤에	19	rvq	g5w	e
+크래프트한스 온의점	19	rr6	ghs	e
+강남포차	21	rc8	gkj	e
+진선미포차	21	rw4	g5q	e
+리얼펍살얼음맥주춘천 온의점	22	rtk	g4s	e
+마롱엔티크	18	0	9rv	f
+차차차쉼터	18	5lg	iui	g
+7080엔조이	18	rgd	gvc	h
+간이역주공점	18	r6f	htw	h
+간이역퇴계골목역점	18	r3s	gzp	h
+감	18	r3l	hra	h
+구주춘천 퇴계점	18	rro	gyb	h
+기분좋은날	18	r43	hrq	h
+끌림	18	r9b	hv1	h
+닭발친구	18	r6w	hua	h
+더비어하우스	18	rfq	hhz	h
+더홈	18	rev	hlh	h
+데이빗	18	rh5	h9e	h
+동필가음식냄새나는거리	18	rl6	gur	h
+디자이너클럽	18	r7o	huz	h
+라벨로페	18	qor	h5o	h
+리멤버	18	rs2	gxf	h
+뮤즈엔터테인먼트	18	ra2	h14	h
+믹스	18	rkg	gwb	h
+민가	18	rno	h6z	h
+밥이랑술이랑	18	r6m	h0p	h
+번짐	18	r8z	hvd	h
+보디가드	18	ra2	h14	h
+부다페스트	18	rph	gzv	h
+불타는통닭	18	r9o	h22	h
+사이반주	18	rl6	gur	h
+삼삼오오	18	qdq	i31	h
+소풍	18	r6r	hxv	h
+스지명당	18	rjw	guo	h
+스테이	18	r8o	hv5	h
+써니힐	18	r6x	h4p	h
+쎄븐	18	qex	hz1	h
+에딧플레이버	18	rji	gwc	h
+여우내꺼7080라이브	18	roi	h1a	h
+오늘도곱창	18	r92	hpn	h
+오얏나무주막	18	qez	i58	h
+요리하는김작가	18	rah	hsa	h
+원	18	re7	had	h
+육주	18	rl6	gur	h
+이모네장터	18	r60	gz4	h
+이차전	18	rah	huu	h
+장터마당	18	r6c	hy7	h
+정원	18	rp0	h0b	h
+젠틀맨	18	r85	h41	h
+청송막걸리	18	roi	h1a	h
+코노미야	18	r77	h8a	h
+콘서트7080	18	r58	gy5	h
+퇴계주점	18	r5l	gzu	h
+투다리 굿모닝점	18	r7u	h7n	h
+투다리 행복점	18	rmr	gzo	h
+투다리퇴계타운점	18	qex	hz1	h
+팜트리	18	rea	hig	h
+평창손왕정	18	rmk	h6v	h
+풍류장	18	rnp	h38	h
+하데스	18	rqs	h1j	h
+하이바춘천 퇴계점	18	roi	h1a	h
+가든비어	19	rgh	haa	h
+꼬꼬비어	19	rfj	hby	h
+달빛주막	19	r4f	gye	h
+동네맥주집	19	r6y	gyb	h
+레겐보겐	19	r8k	h3c	h
+리얼카맥	19	qfc	hm6	h
+블랙펄	19	r6b	gx7	h
+웅치킨호프	19	ric	h4p	h
+이태원	19	r56	hyy	h
+인생건어물맥주남 춘천점	19	rky	h0n	h
+인생건어물맥주춘천 퇴계점	19	qsw	hy2	h
+인생건어물맥주춘천 한숲시티점	19	qpw	h6w	h
+짬부돈	19	rq6	gtk	h
+펀비어킹춘천 한숲시티점	19	qvh	hdb	h
+남춘천포차	21	ri8	h5b	h
+대박조은날포차	21	r9b	gyz	h
+불금포차	21	r5l	gz1	h
+한잔해포차	21	r5a	gzl	h
+메가펍	22	rro	gyb	h
+킴스펍	22	qmh	hnh	h
+59주정뱅이	18	e3b	t43	i
+7080놀자	18	e45	tbn	i
+8.15식당	18	e2m	t70	i
+국수&소주방	18	e15	t1h	i
+기똥찬매운등갈비찜	18	e8o	t5t	i
+낭만거래처	18	e6n	tk4	i
+다다익주	18	det	spf	i
+다래호프	18	dg9	spi	i
+다사랑	18	dft	sqr	i
+다함께차차차	18	eku	uju	i
+닭바위쉼터나오리매점	18	elv	v3t	i
+대박라이브	18	drf	t0f	i
+럭셔리	18	e5t	tj7	i
+모퉁2	18	ec6	uf5	i
+박윤항7080콘서트라이브	18	e06	sz1	i
+박화준라이브	18	e3m	ta1	i
+벌떼소동식당	18	deg	slz	i
+불티나맥주광장	18	deu	ss9	i
+뷰링크	18	eid	up5	i
+소정가요주점	18	e3f	tkg	i
+술독	18	e2d	tfd	i
+스타7080	18	e36	tcm	i
+쎄시봉	18	e8p	uc7	i
+아도니스	18	efi	u09	i
+예스터데이	18	dz2	sql	i
+옛마당	18	eq9	tai	i
+오늘부대찌개	18	ec4	uf5	i
+오늘사족	18	ddp	so2	i
+오늘은알밥	18	e3v	t8j	i
+이차루	18	e6y	ua0	i
+징검다리식당	18	esc	ta5	i
+청아소주방	18	e4i	tgi	i
+코너	18	ead	ud9	i
+투다리닭바위점	18	eko	ur4	i
+투다리세영점	18	dq2	t9u	i
+투다리연봉점	18	dcz	smg	i
+파스타;오늘	18	em6	uyk	i
+해질무렵	18	e6d	tne	i
+말자싸롱홍천연봉점 청담동	19	dm0	t8f	i
+맨날수리야	19	e3e	teo	i
+백스비어 홍천점	19	ejj	uqa	i
+비어첸 홍천점	19	e9w	ubw	i
+설맥 홍천점	19	e3i	t6w	i
+역전할머니맥주 홍천점	19	e3b	t43	i
+옥탑방오봉자싸롱	19	eli	ulf	i
+와바 홍천점	19	e1v	t79	i
+지금;보고싶다	19	e44	t57	i
+케이엠지엠 홍천점	19	dfa	sqz	i
+케이팝호프	19	dw7	t27	i
+크라운호프강원 홍천점	19	eko	ur4	i
+탄광맥주 홍천점	19	e9v	up8	i
+평양맥주	19	e57	t4t	i
+호프&파전	19	eb8	ubx	i
+홍천마을수제맥주회	19	cfh	qjp	i
+꼬치의품격홍천갈마로점	20	ehl	upn	i
+료기꼬치	20	e3j	t1y	i
+갈마포차	21	eg1	u2h	i
+금강포차	21	e45	tfe	i
+동네포차	21	ecg	ugs	i
+별빛노래포차	21	e4y	thm	i
+소리포차	21	emt	u3n	i
+청춘포차	21	e8h	u9o	i
+포차천국 홍천점	21	e9d	ubn	i
+홍이포차	21	e4i	tgi	i
+투다리성산점	18	k7d	zj7	j
+홍천사과논골애플팜	18	hjz	z2z	j
+79대포춘천강원대점	18	s74	iic	k
+간이역강대 정문점	18	rhs	hvp	k
+간이역효자역점	18	s1i	hj9	k
+강대맥주창고	18	s82	ihq	k
+꽃술래	18	s0n	gxf	k
+남부전집	18	s07	h2j	k
+네버네버	18	s8n	igs	k
+뉴야마도라	18	s7x	igs	k
+다저스	18	s9k	ibl	k
+달동네	18	s7x	igs	k
+들꽃	18	rk6	hok	k
+로맨스호프	18	s75	hnx	k
+마시자노래하자	18	san	iao	k
+마음이머무는곳	18	s07	h2j	k
+물안개식당	18	ryi	h1i	k
+뮤직클래스	18	s07	h2j	k
+미빠2	18	s78	igp	k
+바코드디브이	18	s8n	idk	k
+범맥주강원대점	18	s9i	iev	k
+사또호프치킨	18	s33	hto	k
+쉐도우	18	s7x	igs	k
+슈퍼스타	18	s7z	iev	k
+쏘마	18	rze	h64	k
+야마도라	18	s7c	ihx	k
+에이치비푸드	18	s8a	ih7	k
+열린무대	18	sai	i9p	k
+오늘김밥	18	rlu	hqw	k
+오늘도동태탕	18	sam	ic2	k
+오늘키친	18	rjl	hux	k
+오아시스	18	rlu	hqw	k
+올리	18	s7v	ii4	k
+와와뮤직타운	18	sal	hqy	k
+원	18	s9a	if6	k
+월담강원대점	18	s7l	ihd	k
+유키바	18	s88	ig4	k
+잇빠이대박이네	18	s07	h2j	k
+좌우당간	18	rv4	hej	k
+주동아리	18	s8e	ifr	k
+청사초롱	18	s07	h2j	k
+치치	18	s7q	ih2	k
+코끼리백령골	18	sa5	i9x	k
+토대력 춘천점	18	s5t	hp8	k
+토대력남부투다리남부 시장점	18	s0l	h07	k
+투다리강대점	18	sab	ikr	k
+투다리공대점	18	rwr	hy6	k
+파전이랑막걸리랑	18	s53	hnx	k
+허니	18	s07	h2j	k
+데이앤나이트식당	19	s96	icm	k
+스퀴즈브루어리	19	ry5	h5a	k
+썬호프	19	rni	hl5	k
+인쌩맥주강원대점	19	s8n	igs	k
+지젤	19	s8r	ig3	k
+풀문	19	sbh	hrk	k
+쌩포차	21	saw	ia0	k
+팔팔포장마차	21	s93	ifl	k
+레스토랑라운지	22	s7f	ihn	k
+또와닭발	18	sbv	jjh	l
+색소폰하우스	18	s9b	j2q	l
+오렌지클럽	18	s84	j58	l
+인생역전	18	sa0	jke	l
+토방	18	s9b	j3n	l
+투다리후평3동점	18	sa1	j4u	l
+타임	19	scb	j3k	l

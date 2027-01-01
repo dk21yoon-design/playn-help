@@ -1,0 +1,1055 @@
+거제면|남부면|능포동|동부면|두모동|둔덕면|문동동|삼거동|상동동|아양동|아주동|양정동|일운면|장승포동|한산면
+가나도식당	0	h2x	6ij	0
+각산숯불갈비	0	h1z	682	0
+계룡산숯불갈비 본점	0	gvm	6rw	0
+꿀꿀이농장	0	gxe	6hm	0
+옳소	0	gyf	6hs	0
+윤식당	0	gx4	6if	0
+비비큐거제면점	4	h0z	6ok	0
+인생닭강정거제면점	4	h1a	6tv	0
+장모님치킨 거제점	4	h05	6sw	0
+간닥장어구이	6	guf	4rz	0
+거제도굴구이	6	h2y	69f	0
+거제왕새우·굴구이	6	gwr	6wu	0
+거제해송원조굴구이	6	gk0	4h7	0
+복개천실내포장식당	6	h36	6hy	0
+시장막썰어회식당	6	h4p	6jo	0
+시장횟집식당	6	h3x	6md	0
+신가네회생선구이	6	gx5	6lz	0
+옥바우굴구이	6	fxa	42b	0
+원조거제굴구이	6	gjh	4fy	0
+탑포어촌계식당	6	gzy	6vx	0
+거제명가국밥	8	gxe	6hm	0
+곤지암소머리국밥거제면점	8	h1f	6k5	0
+도현가마솥국밥	8	h0z	6bj	0
+맛집콩나물국밥	8	h38	6g5	0
+본가국밥	8	gys	6gp	0
+칠원추어탕	8	gw6	6l6	0
+강경숙장터칼국수	9	h2a	6kc	0
+김가네밀면	9	gvp	6sk	0
+산달해물칼국수	9	ezk	2fq	0
+신수여김밥&멸치국수	9	h3k	6nc	0
+거제기사식당	10	gvs	6ue	0
+거제돼지국밥	10	h5d	6l0	0
+거제샤브농장	10	gwr	6wu	0
+거제시농업기술센터힐링카페	10	hui	7s1	0
+거제시청	10	hv7	7kt	0
+거제아지랑오션뷰스파펜션	10	e64	xo	0
+거제최고맛족	10	gzo	6t2	0
+거제황토파라스파찜질방매점	10	gh0	6s8	0
+골목식당	10	gzm	6lw	0
+금성라사	10	h2j	6ix	0
+김선장네	10	h37	6iu	0
+논두렁밭두렁	10	gus	6rt	0
+더외간	10	i0z	5ac	0
+맛	10	gz8	6i0	0
+맛나정식당	10	h08	6ux	0
+맛집식당	10	h0b	6s5	0
+먹자방	10	guu	6n6	0
+물레방아카페	10	h1w	6n0	0
+박가네돌판찜	10	h4u	6g2	0
+백작	10	gsy	4t4	0
+섬김밥잔치국수 전문점	10	gxe	6hm	0
+소나무하우스	10	h1x	6kv	0
+소문난집	10	h3j	6hh	0
+순홍식당	10	h2f	647	0
+엄마의부엌	10	gwo	6ni	0
+영심이네	10	guk	6pg	0
+오색집	10	h33	6ij	0
+옥수식당	10	h11	6qc	0
+이선장해물포차	10	dwv	2tj	0
+장수돼지국밥 거제점	10	h13	6md	0
+정정식	10	gvp	6sk	0
+토담	10	h19	6ls	0
+부귀	11	h4u	6g2	0
+뽕마루 거제점	11	h4y	6iq	0
+샹샹	11	gw1	6k2	0
+영회루	11	h13	6md	0
+이화	11	h7j	66y	0
+함지박	11	h34	6hd	0
+홍연중화요리	11	h2h	6m8	0
+김밥마을	13	h2q	6ij	0
+맛있는분식	13	gy4	6fe	0
+멍마르뜨	13	hjq	526	0
+숲소리식당	13	h3p	6i1	0
+진아분식	13	h18	6kw	0
+맘스터치거제 서정점	14	h14	6b3	0
+수나로이	14	gsy	7rm	0
+경양식농소리	15	guh	6jj	0
+리묘키친	15	gxs	6n4	0
+카페진	15	h0m	6th	0
+등대지기식육식당	0	88t	9bz	1
+홍포촌닭	0	63z	7aw	1
+만사형통	4	835	7za	1
+남부횟집	6	6ng	67s	1
+다대횟집	6	806	9l7	1
+다포횟집민박	6	7rh	975	1
+대해횟집	6	8fi	d4n	1
+도레미가든회식당	6	7ia	7ik	1
+도레미가든횟집.편의점	6	7ia	7ik	1
+도장포들뫼바다횟집식당	6	8po	c5p	1
+명승횟집	6	8lr	c8i	1
+바다향기	6	6o3	675	1
+부전회식당	6	802	7yz	1
+새바다어부횟집	6	8pb	c6q	1
+선경	6	8pd	c7b	1
+소라횟집	6	7zq	9lk	1
+아침바다횟집	6	6m7	68u	1
+은하수횟집	6	73j	6e2	1
+일성횟집	6	7ru	96h	1
+제주횟집	6	8e7	d50	1
+천년송횟집	6	8co	d4w	1
+청정횟집	6	8cy	d5v	1
+해금강횟집	6	8d6	d74	1
+현대횟집식당	6	8ec	d5i	1
+거제국밥	8	88n	9r5	1
+신선대한우곰탕	8	8lc	c20	1
+홍두깨해물칼국수	9	834	7xq	1
+거제썬트리팜	10	8fw	aca	1
+근포38.끝	10	736	6hg	1
+낚시인의밥집	10	8ei	d4f	1
+땅굴푸드	10	77t	6l8	1
+무지개펜션	10	64k	7a8	1
+미스타최밥집	10	6n4	6bp	1
+바다식당	10	7wj	7yn	1
+바람휴게소	10	8pl	c85	1
+보물섬	10	7tm	940	1
+부경밥상집	10	7vq	7yc	1
+삼이삼푸드	10	7bl	7pa	1
+송송이	10	8pm	c85	1
+아기자기관광식당	10	8ej	d43	1
+알	10	65s	7ar	1
+예이제게장백반바람의언덕점	10	8n9	c90	1
+우정레스토랑	10	82n	7zl	1
+윤식당	10	73z	6ji	1
+장사도게장백반	10	6mn	6b7	1
+정식당	10	82n	7zl	1
+줄줄이꼬꼬	10	835	7za	1
+중앙식당	10	81p	9py	1
+팽나무식당	10	ac2	741	1
+피크닉바람	10	8oy	ccv	1
+함계옥	10	8nf	bcz	1
+함목밥집	10	8on	bfi	1
+해미가	10	7v6	7xn	1
+엄선장짬뽕	11	71h	6hx	1
+함목중화요리	11	8nf	bcz	1
+거제도라면	13	8ra	c9m	1
+거제도핫도그 본점	13	8ra	c9m	1
+꾼의분식	13	8fy	d3i	1
+바다향	13	8pd	c7b	1
+윈드힐핫도그	13	8my	car	1
+매오로시	14	75i	6m6	1
+수미르	15	678	781	1
+대박삼겹살굴구이	0	iv1	hj8	2
+신통대패	0	izs	hgy	2
+왕갈비고맛집 전문점	0	ire	hhf	2
+굽네치킨	4	ivc	hho	2
+띠아모호프	4	iz2	hip	2
+원조옛날통닭옥수점	4	iz2	hip	2
+처갓집양념치킨옥수점	4	ixg	hjc	2
+뚝배기집	8	izh	hfs	2
+청운국밥	8	iyq	hgk	2
+다도해	10	iyq	hgk	2
+맛자랑왕족발보쌈	10	iun	hj3	2
+청춘야식	10	iwk	hiv	2
+호텔메종드거제카페팔레르모	10	ix5	hhx	2
+고봉민김밥人장승포점	13	izo	him	2
+청년분식 거제점	13	ivc	hho	2
+훈이네	13	iv3	hfr	2
+맘스터치장승포점	14	ix4	hhy	2
+반올림피자샵거제장승포점	14	iyq	hgk	2
+프랭크버거거제장승포점	14	ix5	hhx	2
+구이933;스테이933	0	b6t	afk	3
+동부식육식당	0	f1e	7wl	3
+미락정	0	e2d	9mf	3
+포식정	0	fau	86h	3
+그램그램 동부점	1	f0v	7ty	3
+비비큐거제흑진주몽돌점	4	bak	ajj	3
+비에이치씨거제 동부점	4	f0v	7xq	3
+비에이치씨치킨&큰맘할매순대국	4	b40	ae7	3
+장모님치킨 학동점	4	b5k	ah9	3
+고구려횟집	6	b5b	ah2	3
+바다가는길	6	e44	9jr	3
+바다맛선장집	6	b4e	acx	3
+송월학횟집	6	bdo	amw	3
+수산자연산횟집	6	bhs	bg6	3
+우리회식당	6	f0k	7xu	3
+율포식당	6	bih	6s0	3
+정든식당	6	b6a	ahj	3
+정든횟집 2호점	6	b6u	ahu	3
+퀸크루즈	6	ber	ank	3
+크로바무인텔.횟집&밥집	6	bbb	ai2	3
+티파니횟집	6	b9t	aib	3
+학동어부횟집	6	b51	ah3	3
+학동유람선회맛집;1박2일커플펜션	6	b7i	aid	3
+학동해물본부	6	az2	ab8	3
+학동해송횟집	6	b2o	afh	3
+해변식당	6	b30	afj	3
+해성비치민박;해성비치회맛집	6	b2a	afb	3
+해원회식당	6	b5x	ahj	3
+횟집&밥집	6	bbb	ai2	3
+토모노야레스토랑	7	bje	afu	3
+가마솥국밥	8	eyr	7xx	3
+바다양푼이동태탕.찜. 동부점	8	flo	7mr	3
+모티	9	ee5	6c0	3
+몽돌칼국수	9	cms	9k7	3
+배말칼국수김밥거제 학동점	9	ayx	acm	3
+별난	9	b6n	ah9	3
+아라가야냉면	9	bi2	asb	3
+윤국수	9	f25	7wn	3
+해신가닭칼국수	9	b6t	afk	3
+가배식당	10	c1f	52o	3
+길손	10	dxj	9o4	3
+나는돼지국밥	10	flo	7mr	3
+노자산묵밥집	10	d6g	9ap	3
+대박난맛집	10	b1z	aau	3
+더32	10	biq	5d8	3
+도야탕후루카페	10	b73	ai6	3
+리플러스머그 거제점	10	b4y	ado	3
+만골관광농원	10	e9z	axl	3
+머그정	10	b5v	ae7	3
+명화정	10	ewb	80t	3
+몽그레식당	10	b3c	aej	3
+몽돌밥상	10	bbe	ajj	3
+몽돌소면	10	bbe	ajj	3
+불꽃하우스	10	f11	7ww	3
+산수정농장펜션가든	10	dk2	99k	3
+삼남매	10	b3l	ad6	3
+야생화편지	10	dd4	7it	3
+영심이네	10	f2p	7vw	3
+원조충무김밥&촌국수	10	b45	acj	3
+카페드몽돌	10	bak	ajj	3
+카페연담	10	e44	9jr	3
+큰집	10	flo	7mr	3
+트라이얼 코리아	10	b5i	ael	3
+평지농장식당	10	dgt	97p	3
+학동1박2일맛있는집	10	b2z	af1	3
+해금강외도식당	10	bb1	aid	3
+흑진주한상	10	bgr	bk4	3
+동부반점	11	f02	7xe	3
+제일반점	11	f0c	7x7	3
+골목분식	13	b3c	afg	3
+충무김밥	13	b2z	aaf	3
+케이블리	14	cht	9pi	3
+째즈하우스	15	be2	am3	3
+퍼스트플로어4	15	bhj	aqo	3
+돼지삼형제	0	ioq	gtw	4
+기영이숯불두마리치킨거제장승포점	4	iq9	gps	4
+미쳐버린파닭&대관령코다리찜	4	ioq	gtw	4
+비비큐거제장승포점	4	inx	gt6	4
+호식이두마리치킨장승포점	4	ioe	gt9	4
+딸셋아들하나회포차	6	ipj	gr9	4
+경자네가마솥국밥	8	inw	gsf	4
+역전양평해장국장승포점	8	isd	gp5	4
+김천돼지국밥	10	ipo	gpn	4
+두찜거제장승포점	10	isk	gnt	4
+북문식당	10	isk	gnt	4
+삼국통일	10	isr	gp1	4
+새미와소나무식당	10	iuu	glb	4
+성미식당	10	io4	gu4	4
+죽이야기거제대우 병원점	10	irc	gsj	4
+거제수제만두찐빵	13	iod	gqy	4
+김밥나라떡볶기공주	13	inn	gtv	4
+분식은사랑입니데이~~	13	inn	gtv	4
+서문일번지	13	inn	gtv	4
+청년피자장승포점	14	inx	gt6	4
+뉴리틀네팔인디아	16	ipt	gqm	4
+니나스커리	16	ioo	gqz	4
+두르가	16	ioo	gqz	4
+88횟집	6	g3t	2f	5
+도시새우	6	fue	s	5
+둔덕왕새우	6	fwm	0	5
+둔덕동태탕	8	gbu	bb	5
+사발국수	9	g7m	ak	5
+둔덕만석식당	10	g6s	97	5
+둔덕반점	10	gc1	bj	5
+미담식당	10	gbw	ca	5
+방하카페	10	hev	10u	5
+복이네밥상	10	g01	iy	5
+아지트	10	gb1	ag	5
+은실이네둔덕포차	10	g62	ad	5
+헤믈릿	10	g6z	71	5
+동네반점	11	g59	6f	5
+버거맥	14	g6x	6v	5
+법인파인에이플러스	15	hl1	ml	5
+그늘나무아래	0	hri	bsv	6
+락희	0	hgi	b9f	6
+삼순이	0	huh	as9	6
+아래땀숯불고기	0	hso	as7	6
+60계상문점	4	hvj	an2	6
+굽네치킨거제상문점	4	hzu	aph	6
+꾸브라꼬숯불치킨	4	i6y	al7	6
+멕시카나문동점	4	ho5	auo	6
+쌀통닭상문점	4	hwd	ar1	6
+오븐마루상문동점	4	hsm	ar8	6
+처갓집양념치킨문동점	4	hvi	ary	6
+원할머니보쌈.족발&박가부대거제문동점	5	i0g	b7r	6
+문동막썰어횟집	6	hfu	b9j	6
+황제장어나라거제 본점	6	hjz	blu	6
+이나집초밥	7	hv6	ase	6
+소문난곰탕	8	hpg	b3i	6
+고메밀면	9	ht1	ast	6
+언양닭칼국수거제문동점	9	hx0	bi6	6
+웰컴누들	9	hvi	ary	6
+정담	9	hme	bzl	6
+더콩	10	hzz	b4o	6
+문동우리산장	10	hmi	by6	6
+상문식당	10	i0c	b2n	6
+소보키	10	i1c	b3g	6
+요람	10	hy9	bgf	6
+우성가든	10	hgi	bbd	6
+카페삼락원	10	hrf	aqz	6
+해피데이	10	hh9	b9e	6
+중국집	11	hzu	aph	6
+김밥이딱이야	13	hvj	an2	6
+틈새분식	13	hvj	an2	6
+호반의쉼터	13	hjz	blu	6
+문동인간미	15	hze	bav	6
+삼거동추어탕	8	gbd	bb5	7
+복골복골촌	10	h09	bav	7
+갈비만 거제점	0	hz6	9o1	8
+고기깡패 본점	0	imm	a0p	8
+고냉삼	0	ih8	a6h	8
+곳간504상동 본점	0	ifa	a4s	8
+김가네얼큰이구이	0	igw	a87	8
+김금자숯불갈비거제 상동점	0	iil	a51	8
+더소풍	0	ibp	a1d	8
+더피그	0	ifk	a8e	8
+모닥불	0	ics	a2p	8
+상동목장	0	i3l	9xw	8
+소백산베스트포크거제 직영점	0	ihd	a6g	8
+승승삼겹살고현점	0	iiv	a6j	8
+압구정화로구이거제 상동점	0	ige	a5x	8
+제주옥탑거제 상동점	0	iil	a51	8
+착한고기 거제점	0	ixk	9k4	8
+춘하추동밀면생고기	0	iy1	9fu	8
+한우우미정	1	iib	a1g	8
+남다른대구막창거제 상동점	2	ig1	a4m	8
+대구반야월막창 상동점	2	i3l	9xw	8
+불막열삼거제 상동점	2	i7i	aib	8
+제일막창	2	ii4	a3u	8
+오방촌한방오리	3	iyn	9ph	8
+진교동찜닭 거제점	3	iyw	9p7	8
+춘천왕닭갈비	3	i8c	agn	8
+가마치통닭거제 상동점	4	ihn	a7r	8
+가장맛있는치킨상동고현점	4	iib	a1g	8
+거제런	4	i5w	aac	8
+교촌치킨상문점	4	i3v	9t3	8
+기영이숯불두마리치킨거제상문점	4	i5d	a7k	8
+노랑통닭거제 상동점	4	hxk	9xe	8
+누구나홀딱반한닭거제 상동점	4	ifn	a50	8
+병아리김밥거제 상동점	4	hvd	9xq	8
+부산통닭	4	i2b	9t3	8
+비비큐거제 상동점	4	hv5	9z1	8
+비에이치씨거제상문점	4	hzm	9lr	8
+비촌숯불바베큐 상동점	4	i9p	9yx	8
+알통떡강정상문점	4	ijf	9iv	8
+지코바숯불치킨 상동점	4	igw	a87	8
+치킨더홈 거제고현점	4	izk	9g7	8
+프랑킨바베큐치킨	4	i5u	aag	8
+호식이두마리치킨상문점	4	i4e	afq	8
+더맛있는족발보쌈거제 상동점	5	iib	a1g	8
+방구족발거제 상동점	5	i3l	9xw	8
+위풍당당귀한족발	5	i7h	afp	8
+화덕족발	5	ibw	a5l	8
+백년명태	6	izd	9i1	8
+양정횟집	6	i8c	agn	8
+현대회센터	6	irs	9zu	8
+황금코다리 거제점	6	izq	9qe	8
+거제회관	7	ihd	aa0	8
+경양카츠	7	ii4	a3u	8
+이자카야휘	7	ihu	a8o	8
+이찌	7	i2b	9t3	8
+정직유부거제 상동점	7	ifn	a50	8
+홍익돈까스 거제점	7	iib	a1g	8
+24시전주명가콩나물국밥 거제점	8	ik0	a79	8
+뚝배기거제 상동점	8	ii4	a3u	8
+진지한국밥거제 상동점	8	ihn	a7r	8
+국수나무거제하나로마트점	9	ixr	9wv	8
+더알찬칼국수	9	it9	9xa	8
+정동진칼국수 거제점	9	i4e	afq	8
+개코얼큰이 상동점	10	i7j	af4	8
+거제손두부	10	ifs	a3f	8
+기사식당	10	ix1	9sb	8
+끝까지간다 상동점	10	igw	a87	8
+대동돼지국밥	10	ikl	9x5	8
+등나무집	10	iu9	9tx	8
+리본레시피거제 상동점	10	ivv	9vc	8
+맛깔	10	iiv	a6j	8
+목간구이 상동점	10	il8	a0m	8
+미가찜밥상	10	hxi	9nk	8
+본죽앤비빔밥	10	iil	a51	8
+부산한방돼지국밥 상동점	10	i1y	9sv	8
+부영보쌈족발	10	ixw	9hs	8
+사심	10	ik0	a79	8
+상동대패	10	if5	a2x	8
+상동오리가	10	ifk	a8e	8
+상생컴퍼니배달클라쓰상동 직영점	10	imm	a0p	8
+색소폰라이브박영모프로	10	i6t	afd	8
+소이소이	10	ilp	9wi	8
+시락한상	10	i7i	aib	8
+신다연	10	iil	a51	8
+쌈촌상문점	10	hxi	9nk	8
+오봉집거제 상동점	10	ige	a5x	8
+용산마루	10	ibf	a60	8
+우리포차	10	i4e	afq	8
+우야꼬불닭발	10	i3h	9w5	8
+육갤러리	10	ig3	a7q	8
+육즈비	10	ii8	a4e	8
+윤금	10	iyc	9rb	8
+일공공샤브거제 상동점	10	igl	a37	8
+작은식당	10	hwt	9m0	8
+장모님식당	10	ic4	a3h	8
+제주도부가네얼큰이 거제점	10	i8c	agn	8
+착한밥집	10	ixc	9h2	8
+카페다소다	10	ijx	9u3	8
+카페인중독거제 상동점	10	ii4	a3u	8
+큰누이찜	10	iyc	9pp	8
+타코난숯불닭구이	10	i3h	9w5	8
+퍼스트프랜드	10	i6t	afd	8
+하노이퍼	10	izk	9g7	8
+함지박식당	10	iyu	9l7	8
+행운밥상	10	ixc	9h2	8
+명품중화요리	11	i7i	aib	8
+성만	11	i3c	a4s	8
+양미각	11	i45	9v6	8
+천지양꼬치	11	ii4	a3u	8
+쑈진즈마라탕 상동점	12	ihd	a6g	8
+탕화쿵푸마라탕상문동점	12	iks	a6p	8
+감탄떡볶이상동 프라자점	13	hvd	9xq	8
+고봉민김밥인 상동점	13	ih8	a6h	8
+눈물나게거친남자미스터빅	13	icz	9yd	8
+룰루랄라분식	13	ijx	9u3	8
+먹튀	13	hvd	9xq	8
+바름만두	13	hq1	a17	8
+본가충무김밥	13	iyd	9se	8
+섬김밥	13	hxi	9nk	8
+조아김밥	13	ini	a3z	8
+통영충무김밥 상동점	13	i7j	af4	8
+59쌀피자 상동점	14	hv5	9z1	8
+롯데리아상문점	14	ixr	9wv	8
+맘스터치 상동점	14	hxi	9nk	8
+사실빙거제 상동점	14	ivv	9vc	8
+이거닥강정	14	hwt	9m0	8
+피자나라치킨공주거제 상동점	14	in5	a4a	8
+피자마루상문동점	14	ijx	9u3	8
+피제이피자	14	ijf	9iv	8
+러브런치	15	hzh	9m2	8
+해송가외식통계문화부설연구소	15	iy1	9fu	8
+샤브올데이경남 거제점	17	ij2	a0m	8
+룸비니레스토랑앤바	11	i3v	g23	9
+고깃리88번지거제아주점	0	iea	e8o	a
+고심	0	id0	dzm	a
+고짚 거제점	0	iay	e67	a
+그리다제주	0	idu	edo	a
+금화드림아주맛있는돈	0	id7	e9f	a
+김형제고기의철학거제아주점	0	if7	ecj	a
+깜상고기랑찌개랑	0	ier	ei5	a
+내갈비내놔라	0	idi	elh	a
+돼지꿈왕대패 2호점	0	ifo	ecu	a
+돼지만	0	ifh	eby	a
+렌	0	idl	dza	a
+만나고쪽갈비아주점	0	iet	ecb	a
+맛있는고기에솜씨를더하다	0	ie3	e12	a
+메가혼밥&삼겹살의품격아주 옥포점	0	icl	eja	a
+모토이시아주점	0	ifs	egf	a
+목구멍 본점	0	id7	e87	a
+숯불구이 해운대	0	idq	e9v	a
+아주맛있는뒷고기	0	if9	eeu	a
+옥수동그집	0	ie6	ee0	a
+옥수동안집	0	iay	e5t	a
+옥이네김치찌개와직화삼겹	0	ifu	dus	a
+옹기종기	0	icf	epr	a
+용쓰네갈비거제아주점	0	ied	ebe	a
+유자집	0	igj	een	a
+육즈비	0	idg	e65	a
+이가네명인갈비살거제아주점	0	icp	e26	a
+청춘우식당	0	icz	e1g	a
+통고집거제 1호점	0	idf	ef2	a
+팔각도거제아주점	0	icp	e26	a
+하누화로	0	ihb	ed5	a
+하원	0	icl	e2s	a
+꾸석지돌판한우거제아주점	1	icj	e3c	a
+안골한우	1	ib0	e6l	a
+봉자막창거제아주점	2	iey	e8u	a
+제주호랭이곱창	2	id7	e87	a
+조조막창 본점	2	icl	e5m	a
+태영생막창아주점	2	ibn	edh	a
+개코얼큰이불닭발 본점	3	idq	eay	a
+광양닭숯불구이	3	idv	e7p	a
+여포찜닭	3	idf	emb	a
+유가네닭갈비거제아주점	3	idy	e1k	a
+60계아주점	4	ie3	dxw	a
+가마치아주점	4	idf	eim	a
+교촌치킨아주점	4	i7w	e4d	a
+굽네치킨거제아주점	4	igx	dm8	a
+기영이숯불두마리치킨거제아주점	4	iax	e96	a
+나치킨본점 코리아	4	ih2	dt1	a
+노랑통닭	4	ig8	ed8	a
+누구나홀딱반한닭아주점	4	ic1	e5u	a
+둘둘치킨거제아주점	4	ib1	e4f	a
+듬뿍담뿍치킨	4	i5x	e1f	a
+디케이동키치킨거제아주점	4	imc	dao	a
+맛데이	4	i6w	e7d	a
+멕시카나치킨아주점	4	i7s	e35	a
+비비큐&피자거제아주점	4	iap	e84	a
+비에이치씨거제아주점	4	ifd	dr7	a
+비촌바베큐아주서문점	4	izr	egm	a
+비촌치킨아주 남문점	4	i8s	ef9	a
+새우치킨덤	4	iar	eg4	a
+스모프양념통닭아주점	4	ie6	e3i	a
+쌀통닭아주점	4	ifp	dq2	a
+옛날통닭아주점	4	ias	e4e	a
+오꾸닭아주점	4	iby	e4w	a
+오븐마루아주점	4	ij9	dld	a
+원조옛날통닭	4	ia1	edy	a
+지코바숯불치킨아주점	4	ixo	e9a	a
+짱닭치킨아주점	4	i5x	e1f	a
+처갓집양념치킨아주점	4	if4	efr	a
+파닭에파무쳐아주점	4	imc	dao	a
+푸라닭거제아주점	4	ia6	ed1	a
+놀부보쌈장승포아주점	5	if5	eij	a
+미쓰족발거제아주점	5	ivl	eb2	a
+서민족발아주점	5	i6w	e4m	a
+완미족발거제아주점	5	idp	ecm	a
+족발야시장아주점	5	ic1	e5u	a
+거제해금강회센터	6	id0	e7n	a
+나쁜남자	6	id4	enl	a
+니가조개니;이레뷰티	6	ia6	ed1	a
+도담도담장어탕	6	ieg	eks	a
+디딤돌회	6	ihx	ebk	a
+마린보이	6	idn	e3s	a
+오징어총각	6	ifx	eg3	a
+왕새우랑산오징어 1호점	6	ib0	ect	a
+장어랑낙지	6	id4	enl	a
+착한명태거제아주점	6	iwh	ec1	a
+합명품민물장어	6	igj	eb1	a
+해랑해물	6	icb	ei1	a
+해신247	6	idn	e2n	a
+담락참치일잔거제아주점	7	i96	ecr	a
+룡소	7	ixx	ean	a
+몽돌카츠	7	if2	egh	a
+스시거제	7	i8d	eag	a
+스시와아주점	7	ieu	dz6	a
+이엔야키토리	7	iwh	ec1	a
+이자카야유메	7	igj	eb1	a
+장깻잎막회	7	iar	eg4	a
+호시노타카라	7	id7	ec9	a
+고집센그집갈비탕거제아주점	8	ibc	ed3	a
+국밥생각아주점	8	izr	egm	a
+대가삼계탕아주점	8	ifo	egv	a
+맛나감자탕거제아주점	8	icd	e7h	a
+바다양푼이동태탕아주점	8	izr	egm	a
+본항정국밥&수육	8	ifs	dm5	a
+삼미추어탕	8	i7x	e4z	a
+순대리아	8	i7y	e43	a
+아주설렁탕	8	idu	eeq	a
+전통맛집할매순대국거제아주점	8	ifk	ee8	a
+조마루감자탕아주점	8	icx	ebt	a
+청청현국밥	8	if0	eel	a
+청춘육개장	8	ifa	ead	a
+콩나물국밥콩심 전문점	8	icl	e5m	a
+고메밀면아주점	9	iey	e8u	a
+냉면카세거제아주점	9	idk	eh4	a
+둥지국수	9	ig5	dog	a
+등촌샤브칼국수 거제점	9	idl	dza	a
+본항정밀면	9	ifs	dm5	a
+부산가야밀면	9	i9m	eg3	a
+언양닭칼국수거제아주점	9	icj	ecb	a
+정성면옥	9	i9y	efg	a
+7곡제면소거제아주점	10	ied	e04	a
+가마솥돼지국밥	10	ids	emr	a
+강다찌	10	ig0	ed3	a
+거제도더꽃 본점	10	ib9	eey	a
+거제명가	10	icr	e0k	a
+거제몽돌반다찌	10	idm	egg	a
+거제삼국지	10	idf	emb	a
+건강도시락	10	icf	epr	a
+경이로운소면아주점	10	ifg	dt3	a
+고래오뎅 본점	10	ifo	ecu	a
+고선생1호 거제점	10	i9y	efg	a
+그때그맛집	10	ieg	eks	a
+그때그집	10	ial	edm	a
+김군얼큰이	10	ias	eta	a
+김달구통닭엔김달구피자	10	idl	dza	a
+까치식당	10	id4	enl	a
+꼬리多:다	10	igj	eb1	a
+꿀꺽	10	icm	eln	a
+끝돈거제아주점	10	idl	e6l	a
+냉삼상회	10	idy	efl	a
+냠쓰리	10	i9h	ef0	a
+네팔스토리	10	ids	emr	a
+다담	10	iex	e9u	a
+다복다복	10	idw	ego	a
+다옴	10	icl	e2s	a
+단막거제아주점	10	ie3	e12	a
+당당뭉티기	10	i99	e4a	a
+대영식당	10	ifi	dli	a
+대패생각	10	in6	ea2	a
+뎅주	10	ie8	ef1	a
+돈꽃아주점	10	iwh	ec1	a
+돈돈돈아주동점	10	igh	ecp	a
+동백오겹살	10	ifo	egv	a
+동석밥상	10	ida	ea3	a
+동전집아주점	10	ieq	e8d	a
+두리안	10	ih5	dle	a
+두찜아주점	10	icv	eka	a
+뚱막창숯불구이	10	ic2	e35	a
+마라토너	10	icp	e26	a
+모모	10	igj	eb1	a
+목간구이&꽉오리센타	10	ibc	e8g	a
+미가찜밥상	10	i9r	e3w	a
+미스터보쌈&스텐딩스테이크거제아주점	10	icf	epr	a
+미식팩토리	10	i5x	e1f	a
+미주락	10	ieq	e8d	a
+바간딸	10	icw	emg	a
+바다식당	10	id8	eo1	a
+바우네홍삼족발보쌈	10	icx	efs	a
+바우석쇠	10	iaf	e4r	a
+보라빛청춘	10	id5	el2	a
+부산어묵포차	10	iay	e5t	a
+부산한방돼지국밥	10	ieq	e9h	a
+분식이야식을만나다	10	ica	ebz	a
+비빈	10	if6	dwd	a
+비빔밥입니다아주 옥포점	10	icl	eja	a
+빅피쳐	10	ibc	e8g	a
+빛고을장수촌	10	ib5	ero	a
+뼈대있는가문아주점	10	iaf	e4r	a
+사천돼지국밥	10	ifx	eg3	a
+생각보다맛있는집	10	iy5	eft	a
+생마차아주점	10	ibc	e8g	a
+석원조냉삼	10	ico	ejo	a
+섬전복	10	ics	ej4	a
+순이포차	10	ig1	du3	a
+술도리	10	ibk	eci	a
+술재이	10	iap	e84	a
+아주냉삼	10	idz	ehh	a
+아주돼지국밥	10	iaj	ee9	a
+아주만족	10	iei	e1c	a
+아주맛있는집	10	ifb	dk0	a
+아주맛집	10	iea	efu	a
+아주손순대국밥	10	idz	ejo	a
+안골냉삼	10	i8v	e9u	a
+에이치티그룹	10	ieq	e8d	a
+엘라토 거제점	10	iei	e1c	a
+오다가다	10	iec	eln	a
+오봉집거제아주점	10	icl	e2s	a
+오션토랑	10	iy8	egb	a
+옥수동패밀리	10	icy	e9n	a
+온키친	10	ida	eg0	a
+와르르맨숀거제아주점	10	ic2	e35	a
+육즙창고거제아주점	10	idt	e24	a
+이게다찌다	10	icl	e2s	a
+이집오뎅	10	idf	emb	a
+이태리야시장	10	ihn	ec3	a
+일공공샤브거제아주점	10	ic1	e5u	a
+자존심식당	10	iea	e8o	a
+종남이네	10	if7	ee0	a
+진주상찬 본점	10	igt	dsy	a
+친절한혜자씨거제아주점	10	ib8	e7o	a
+칠복식당	10	icw	emg	a
+타볼라루체	10	i99	e3r	a
+타코난참숯불치킨아주점	10	ifh	dw2	a
+토리에프앤비	10	icv	eka	a
+파평옥거제아주점	10	ibr	e91	a
+한끼	10	iaf	e5v	a
+한솥도시락대우조선 남문점	10	id4	enl	a
+한푸짐	10	ida	ea3	a
+해송식당	10	id4	enl	a
+해정	10	idq	eay	a
+호맥거제아주점	10	iew	edq	a
+효자동솥뚜껑거제아주점	10	ied	ebe	a
+희희낙락아주점	10	ig8	ed8	a
+힙조갱	10	i6w	e7d	a
+고구려	11	i9x	e8c	a
+씽크차이나	11	i9l	e4y	a
+아주양꼬치집	11	iao	eci	a
+아주짬뽕	11	iec	ejm	a
+오복양꼬치	11	iej	eg2	a
+용화루	11	ifb	ehq	a
+웍	11	ig8	dtg	a
+인어공주마라탕.샤브샤브	11	ico	ejo	a
+천지양꼬치	11	i9p	e6g	a
+타이짬뽕아주점	11	icj	ee8	a
+홍콩반점0410거제아주점	11	idj	dzw	a
+화자오	11	if2	egh	a
+쑈진즈마라탕아주점	12	ied	ebe	a
+김가네거제아주점	13	ihi	e0b	a
+김밥나라 남문점	13	iel	el8	a
+김밥나라떡볶이공주	13	i67	e2c	a
+김밥사임당 전문점	13	ijv	du8	a
+김밥카페제이위드	13	ict	ege	a
+꿀맛떡볶이	13	ijq	du0	a
+불닭발땡초엽기떡볶이아주점 동대문	13	iaa	ee2	a
+삼당김밥	13	ihx	ebk	a
+신전떡볶이거제아주점	13	ieb	ehr	a
+완's컴퍼니&모락로제떡볶이	13	i7t	emn	a
+은이네분식	13	if5	dww	a
+커낵	13	ivx	eda	a
+할매가만든칼국수랑김밥이랑	13	ieg	eks	a
+가득피자아주점	14	ied	ebe	a
+롯데리아거제아주점	14	icd	e7h	a
+맘스터치	14	i9g	ed8	a
+버거섬	14	ifl	dx4	a
+버거섬아주점	14	ifl	dx4	a
+옐로우피자아주점	14	iax	e96	a
+청년피자거제아주점	14	i99	e4a	a
+피엠푸드아주점	14	if6	dty	a
+김쉐프의돈카츠	15	i7x	e3q	a
+돈까스아주점	15	iby	e4w	a
+라모비다	15	ihn	djk	a
+작은부엌	15	ijq	du0	a
+골든미얀마	16	id8	eo1	a
+미분당거제아주점	16	icv	ecr	a
+분타거제아주점	16	idh	ecu	a
+아러이	16	id1	eoh	a
+히포히포거제아주	16	ic8	e74	a
+명륜진사갈비거제아주점	17	idt	e24	a
+백년한식뷔페	17	i80	e8g	a
+하원	0	iso	b2p	b
+덤브치킨거제 양정점	4	idd	b8q	b
+오븐에꾸운닭상문점	4	idc	b8c	b
+찐이야숯불두마리치킨	4	iso	b2p	b
+밀락원	10	idd	b8q	b
+돈까스앤도시락거제상문점	15	idc	b8c	b
+거닐다	0	gkn	f54	c
+계룡산숯불갈비 지세포점	0	ffs	feb	c
+꽃숯갈비	0	fz4	eys	c
+대명숯불갈비	0	gj7	f57	c
+도야호텔가든	0	ef8	ffs	c
+링컨텍사스바베큐	0	fqu	f7m	c
+망치구이마당	0	edr	cnm	c
+불멍	0	ghb	er2	c
+산돌	0	hdn	gke	c
+수원왕갈비	0	fwu	f4x	c
+지세포고기맛집참숯갈비	0	fz4	eys	c
+탁!오네	0	fjn	fah	c
+화성숯불갈비	0	fmb	f9b	c
+대구반야월막창 지세포점	2	fh6	fig	c
+교촌치킨 지세포점	4	fau	fg3	c
+굽네치킨 지세포점	4	fbf	fed	c
+네네치킨	4	ffy	f9g	c
+비비큐소노캄 거제점	4	gl4	fba	c
+비에이치씨거제망치점	4	ebx	cqu	c
+비에이치씨거제일운점	4	fpc	f4k	c
+조선통닭	4	fi0	f7a	c
+지코바치킨 지세포점	4	fg4	fjr	c
+처갓집양념치킨구조라점	4	dmi	eo3	c
+치킨플러스 지세포점	4	fdw	fci	c
+홈런치킨거제일운점	4	dkn	eok	c
+지세포최강족발	5	fgq	fcx	c
+강성횟집	6	fn4	g8c	c
+거제랑조개랑	6	fye	ezk	c
+거제보재기집	6	fkt	g0f	c
+고가네생선구이.부산모텔	6	dmj	eok	c
+고가네생선구이，부산모텔	6	dmj	eok	c
+곰바우생선구이맛집	6	e6o	ci6	c
+구이마을	6	fg1	fgb	c
+구이조아라	6	dkd	eol	c
+구조라횟집	6	djq	eoq	c
+농소리조개구이	6	eak	cr2	c
+농소리조개구이망치점	6	eak	cr2	c
+대명횟집	6	ggw	f53	c
+돌고래	6	fhy	fgd	c
+동신막썰이횟집	6	gkx	f6k	c
+마음은바다회	6	e8j	fi8	c
+막썰어횟집	6	fra	f7c	c
+망치낚시횟집	6	e53	cie	c
+명물	6	dly	eoh	c
+문어랑	6	gxi	gpc	c
+숨	6	fpp	f86	c
+신선횟집 2호점	6	fh6	fig	c
+신선횟집지세포 본점	6	fhx	fjd	c
+싱싱게장거제대명점	6	gkn	f54	c
+쌍둥이회장어	6	fhx	fjd	c
+어가횟집	6	e5x	ffo	c
+어방가	6	fs7	f6t	c
+어부와해녀.수산	6	fzq	gfc	c
+어부횟집	6	gkn	f54	c
+어판장회센타	6	dhk	esm	c
+옥림해녀해물횟집	6	h22	gib	c
+왕새우랑산오징어 지세포점	6	fdl	frx	c
+외도횟집	6	do2	ep2	c
+우리들회식당	6	fhm	fd4	c
+우리횟집	6	dkx	eok	c
+웅아물회.전복돌솥밥	6	fkd	fzz	c
+일운막썰이	6	g8v	ezv	c
+조개캉스거제	6	fgc	fxn	c
+지세포굴구이.통갈치	6	ffy	f9g	c
+지세포아구찜	6	fau	fg3	c
+지세포장어	6	fra	f7c	c
+지세포횟집	6	fjl	fej	c
+진짜횟집	6	fgc	fxn	c
+초정명가	6	fss	f6o	c
+한꼬막두꼬막벌교정찬 전문점	6	flq	f9x	c
+한꼬막두꼬막본관	6	fkx	f8x	c
+해금강횟집	6	dl7	eog	c
+해녀횟집	6	dnh	eoq	c
+해림호횟집.해산물	6	fhx	fjd	c
+해송	6	flb	fc4	c
+형제장어	6	fg1	fgb	c
+쑝쑝돈까스 지세포점	7	fkc	fba	c
+7번가해물탕	8	div	epm	c
+가마솥감자탕	8	fkj	fa6	c
+가마솥국밥	8	fvs	f1b	c
+일운국밥	8	fjo	f6v	c
+전주콩나물국밥	8	fk2	f6p	c
+조은국밥	8	ec1	fpu	c
+통뼈감자탕 지세포점	8	fkp	fbj	c
+기용 거제점	9	fz4	eys	c
+면장군	9	fdw	fci	c
+신비면옥	9	dwv	eza	c
+아라가야	9	fs7	f6t	c
+합자칼국수거제 본점	9	fju	feb	c
+행복칼국수	9	fjm	fc4	c
+123스낵;욜로인게스트하우스	10	fd2	foy	c
+거제도전복마을	10	ghk	f4y	c
+거제도찜전문	10	fkc	fba	c
+거제멸치쌈밥	10	fx5	f44	c
+거제밸리가든	10	ghh	e4o	c
+고풍쌈밥	10	fgq	fcx	c
+광동호식당	10	d7t	g9v	c
+그레이스케이	10	fx9	epc	c
+금성문	10	fh1	fdc	c
+금조원왕갈비탕	10	fzq	gfc	c
+꼬김빱윤이네거제와현점	10	e87	frk	c
+남파랑21	10	e4f	fga	c
+달달한밤	10	fi7	ffr	c
+대게마을거제일품물회 본점	10	fkv	fck	c
+대복막썰이	10	fjc	f9v	c
+더베이	10	e02	ecu	c
+도화포차	10	fqu	f7m	c
+동백가든	10	fkf	f9g	c
+럭키카페	10	g6v	ewu	c
+맷돌순두부.쌈밥	10	h1t	gke	c
+명물식당	10	dly	eoh	c
+문화관회맛집	10	fqu	f7m	c
+미자네보리밥	10	fga	fc7	c
+바다향육지맛	10	fgq	fcx	c
+백년가돌담집	10	fto	f5v	c
+부성식당	10	fg8	fb0	c
+빨간지붕프라하	10	ec2	fqw	c
+사라포차	10	fj8	fch	c
+생생게장백반	10	fra	f7c	c
+선우식당	10	fi2	fgh	c
+성내곰탕&짬뽕 지세포점	10	g6c	esm	c
+소풍	10	fqu	f7m	c
+수기의키친	10	e9v	fnb	c
+수선화밥집	10	dbk	gal	c
+순봉가	10	hde	gfi	c
+순희네부엌	10	fiz	ffa	c
+숟가락&젓가락	10	dk5	eoo	c
+슈만과클라라	10	fzq	gfc	c
+슈만과클라라	10	fob	gas	c
+시골밥상	10	fh4	ffh	c
+싱싱한풍경	10	g6c	esm	c
+예가	10	e99	fhk	c
+예이제해물듬뿍칼국수.수제비.게장	10	dru	es0	c
+오다가다	10	fg8	fb0	c
+옥림밥상	10	h02	gou	c
+와현막썰이	10	e9w	fnc	c
+왕서방	10	fkd	fbb	c
+우리집	10	fg4	fjr	c
+우정식당	10	fnu	f7c	c
+원산진국	10	dpp	epi	c
+유경식당	10	dct	ga5	c
+유미가	10	fik	ffy	c
+자연굴국밥&생선조림	10	fds	fe0	c
+장사부 거제점	10	ead	cta	c
+전복도	10	gj7	f57	c
+정성순대거제 지세포점	10	fds	fe0	c
+지엠에스클럽하우스	10	dnm	emb	c
+카페도은	10	fgc	fxn	c
+카페와현	10	e7y	fqc	c
+태평양	10	fnv	f94	c
+하나포차	10	fhm	ff6	c
+하얀바우	10	diw	er8	c
+하이스부동산관리	10	ext	fur	c
+해뜨는집	10	flr	g23	c
+해림호회포차	10	fik	ffy	c
+해풍가득씨푸드	10	fgl	fdu	c
+흑백돈가	10	g6c	esm	c
+만리향	11	fgp	ffd	c
+언덕위의집	11	fv2	epm	c
+윤쉐프차이니스레스토랑	11	ed1	fg9	c
+일운반점	11	ffn	fab	c
+천용	11	fhv	fhb	c
+화연중화요리	11	g9d	f00	c
+꽃이피었네꽃이었을까	13	eev	da9	c
+루미너스;조라(Jora)아바기	13	dng	enm	c
+바릇	13	e8q	col	c
+부산어묵소노캄점 거제점	13	gl4	fba	c
+숲속에아침.숲속카페	13	f3t	eoo	c
+스푼	13	fgf	ffr	c
+쌤김밥	13	fho	fdg	c
+옥림휴게소	13	h1x	frd	c
+올거제떡볶이	13	fnv	f94	c
+원조백도거제김밥	13	fh1	fdo	c
+지세포충무김밥	13	fau	fg3	c
+진이네분식	13	fi6	fcw	c
+진이네식당	13	doe	eou	c
+서민우	14	fem	fh6	c
+세포버거	14	fkb	fcq	c
+오카버거	14	h1t	gke	c
+유유·샌드	14	fim	fbo	c
+피자로	14	fi2	f77	c
+피자마루거제일운점	14	fds	fe0	c
+관광호텔상상속의집	15	gvd	fub	c
+루셀로	15	ei4	d0u	c
+마르아줄	15	diz	epc	c
+오닐.구조라다이빙	15	e45	dty	c
+젊은이의양지거제일운점	15	h1n	glf	c
+카페바바라발리	15	e66	cjn	c
+호텔상상_일레븐그릴	15	gvd	fub	c
+계룡산숯불갈비장승포점	0	ieb	h4q	d
+구구박가네숯불갈비	0	ijw	hhm	d
+맛있는갈비	0	ifx	h5s	d
+압구정화로구이장승포점	0	ie3	h29	d
+왔따쪽갈비장승포점	0	i6q	gus	d
+흑요석오리고기 전문점	0	hku	gjp	d
+호박식당	1	ifz	h4i	d
+남다른대구막창거제장승포점	2	ie6	h16	d
+명가곱창	2	ig4	heg	d
+광양닭숯불구이	3	iek	h5d	d
+도담찜닭장승포점	3	ih6	h9b	d
+춘천명품닭갈비	3	if8	hfg	d
+하원황칠오리	3	ifw	hao	d
+119얼큰이	4	ig3	h55	d
+교촌치킨장승포점	4	ig9	h87	d
+네네치킨장승포점	4	ifu	h3e	d
+또래오래장승포점	4	i01	gtf	d
+비에이치씨장승포점	4	ig8	ha5	d
+지코바양념숯불치킨	4	ifl	hd5	d
+금복족발	5	igz	h81	d
+돈돈이네족발	5	hpr	gq3	d
+거제도싱싱게장	6	if7	h1h	d
+낭만조개&해물	6	hzw	h2h	d
+대게플러스	6	ie6	h5e	d
+동남장어탕	6	igv	h46	d
+막썰이수회식당	6	i8m	gw2	d
+명가장어구이	6	i3s	hgu	d
+바로자바횟집	6	ih8	h5p	d
+부일횟집	6	i34	hdv	d
+삼밭회식당	6	i29	gvj	d
+삼삼해물장승포점	6	i83	hf5	d
+삼삼활어건어	6	i83	hf5	d
+성영식당	6	ifl	hd5	d
+안원선생선구이	6	ihe	h9x	d
+원희정횟집	6	i3p	hd6	d
+장어나라	6	ig9	h87	d
+지심도횟집&수산	6	ifd	h86	d
+청포막썰이횟집	6	ih2	h5g	d
+청해막썰이횟집	6	ifl	hd5	d
+폴리스낙지	6	igq	hcg	d
+하얀등대	6	hzh	h2z	d
+하얀등대횟집	6	hzh	h2z	d
+향어맛집홍이네	6	ii6	haa	d
+오참치	7	ijw	hhm	d
+장승포박쉐프's회전초밥	7	igz	h5r	d
+장승포삼삼초밥	7	i83	hf5	d
+페이블	7	igt	h4i	d
+하노초밥	7	igy	h7i	d
+거제굴국밥	8	i80	gvk	d
+거제도신대구탕	8	ig4	h6r	d
+남강추어탕	8	ifl	hd5	d
+도담감자탕	8	ih1	han	d
+돌솥삼계탕	8	ipd	hg9	d
+동해해물탕	8	i8e	gvv	d
+박영희곰탕;묵밥	8	ig8	h9h	d
+보령청국장	8	i2x	gv5	d
+봉계소머리곰탕	8	igx	h56	d
+사랑담은묵은지찜찌개	8	ihw	h9j	d
+이가곰탕도가니탕	8	igf	h2u	d
+정추어탕	8	ig5	h69	d
+항만식당해물뚝배기	8	iaa	hg0	d
+거장물총칼국수	9	ikq	h5y	d
+섭장손수제비	9	ima	hgq	d
+장승포국수	9	ifj	h9r	d
+중국요리몽&허가밀면	9	ii4	hcy	d
+최가네밀면	9	ih2	h69	d
+틈새칼국수	9	ig0	h4s	d
+할매함흥냉면	9	ifx	hf4	d
+항아리해물칼국수	9	ig4	h7o	d
+거제시문화예술재단	10	ie1	gvy	d
+거제오아시스	10	imb	h6l	d
+거제의시간	10	i27	hfr	d
+거제짬뽕순두부	10	ieg	h37	d
+금강식당	10	ig8	ha5	d
+냉삼창고	10	ig8	h9h	d
+대나무	10	ie8	h01	d
+대성식당	10	ifm	h6v	d
+도원	10	idp	h39	d
+돈덩어리	10	ifu	h3e	d
+동주식당	10	ifl	hd5	d
+둥지카페	10	igu	h3y	d
+마시께머시께	10	idp	h39	d
+묵고갈래싸가갈래	10	ige	h2o	d
+민정카페	10	ihd	h90	d
+밀향루	10	ij8	hdv	d
+박정현게장백반	10	ie8	h01	d
+배말칼국수김밥 본점	10	ie8	h01	d
+부산갈매기식당	10	ifl	hd5	d
+부산돼지국밥	10	ie0	h0m	d
+산봉쌈밥거제 3호점	10	iie	hd9	d
+새장승포식당	10	ifm	h6v	d
+씨아이디지점	10	im2	h68	d
+야호패밀리	10	hpr	gq3	d
+영남식당	10	ifl	hd5	d
+예쁜식당	10	hxv	gv9	d
+예이제게장백반 본점	10	i3j	guk	d
+예이제게장백반2호	10	i3j	guk	d
+오복식당	10	igz	h6q	d
+옥가네밀면짬뽕	10	ih2	h69	d
+우정식당	10	ig8	h9h	d
+울타리	10	htp	gs5	d
+웰리브거제대학점	10	h27	h1p	d
+이화	10	ifz	h44	d
+장수돼지국밥	10	ifl	hd5	d
+장승거리방	10	idp	h39	d
+장승예이제	10	i3j	guk	d
+장승포항소주클럽	10	ig4	h7o	d
+정정당	10	ihp	h25	d
+진경이네쌈밥	10	iem	h0b	d
+청도상회	10	ih0	h91	d
+청아촌	10	ifl	hd5	d
+카사블랑카	10	ig8	h9h	d
+코엔스아르떼	10	ie1	gvy	d
+큰사랑순대국밥	10	ig3	h1b	d
+풍덩	10	hrr	gor	d
+하누가물애	10	ie3	h29	d
+한끼	10	if5	h34	d
+한끼맛집	10	i46	guk	d
+한잔하개	10	ig8	h9h	d
+해물천국	10	ig3	h55	d
+해양식당	10	igx	hcc	d
+행운카페	10	ig8	h9h	d
+현이네집밥	10	ifd	h1z	d
+혜원식당	10	i8t	gw5	d
+황금고디탕	10	igo	h0p	d
+손이가짬뽕	11	htp	gs5	d
+진짜루	11	imq	hd0	d
+챠우칸	11	igq	h1d	d
+천화원	11	ie0	hf9	d
+마라달인거제장승포점	12	i2x	gv5	d
+동심문방구날마당	13	imj	hck	d
+라면어때	13	ila	gvq	d
+순이네분식	13	in3	gtm	d
+오구김밥	13	i37	gv0	d
+오리지날충무김밥	13	i2j	gvf	d
+피자로장승포 2호점	14	ilb	h73	d
+두록	15	i97	hg3	d
+둥지레스토랑	15	i1g	gv2	d
+장승포쌀국수앤스테이크	15	hzc	gyd	d
+파라솔베이커리	15	ih0	h10	d
+장승포한식뷔페	17	iem	hew	d
+한산반점맥시칸치킨	4	anl	af	e
+가고파식당	10	ao6	5g	e
+매물도밥집	10	1fi	5gd	e
+보리수식당	10	ao2	6g	e
+새한산식당	10	app	a7	e
+섬마을	10	anu	7r	e
+쿠크다스펜션，식당	10	1	3gr	e
+토박이음식점	10	0	3e0	e
+한산도바다식당	10	anc	a5	e
+까멜리아	13	6l7	45t	e
+누비하우스1	14	6lr	44i	e

@@ -1,0 +1,2527 @@
+가덕면|가은읍|군북면|금천동|남일면|낭성면|내북면|내수읍|농암면|대성동|마로면|명암동|문광면|문의면|미원면|방서동|보은읍|북이면|사성동|산성동|산외면|삼승면|속리산면|수한면|신촌동|신하동|안내면|연풍면|영운동|오동|용담동|용암동|용정동|운동동|월오동|율량동|장안면|주성동|주촌동|증평읍|지북동|청산면|청성면|청안면|청천면|칠성면|탄부면|탑동|화남면|화동면|화북면|화서면|회남면|회인면
+논두렁밭두렁	0	dxw	420	0
+닭마을	0	eve	591	0
+대성식당	0	dpf	3r5	0
+대청불고기	0	dqy	3n0	0
+법인청주바비큐	0	f78	5e1	0
+신대박부속구이	0	fgs	5my	0
+에덴정	0	gwg	53m	0
+주은가든	0	bdi	17z	0
+청남대화련가든	0	c4j	cw	0
+한계리식당	0	hwu	4vk	0
+한계산양골가든	0	h6c	59h	0
+여자만궁중칼국수	9	c8s	df	0
+강촌곤드레	10	fk2	5t9	0
+당당부대찌개&볶음	10	fub	6af	0
+두부마을	10	g4a	6a0	0
+삼항식당	10	byj	1mp	0
+새터밥집	10	dwz	4bl	0
+아구랑돈이랑	10	dpy	3oh	0
+우남가든	10	gbf	5wg	0
+자연흑염소전문집	10	cuy	1fs	0
+청남대화련가든1	10	c4j	cw	0
+흥부네부뚜막	10	fm1	5y3	0
+가덕반점	11	fp6	64o	0
+광동성	11	g2x	7dz	0
+대일반점	11	dre	3m8	0
+가덕영숙만두	13	fsa	64i	0
+늘찬굴림만두	13	fjk	5sj	0
+오만국시&김밥	13	dn7	3k7	0
+육백만두	13	dpp	3md	0
+춤추는북카페	13	f7d	5e3	0
+대야산가든	10	msl	zhx	1
+대야산장	10	my4	zl8	1
+돌마당식당	10	mwp	zkp	1
+둔덕산가든	10	mwe	10dg	1
+선유동식당	10	mus	10df	1
+수리봉가든	10	l66	11s2	1
+학천정가든	10	mvt	10du	1
+방아실돼지집	0	113	2zz	2
+촌돼지명가	0	10p	31a	2
+금강횟집	6	16d	3ll	2
+나그네회집	6	13w	3nn	2
+둥구나무횟집	6	152	3s2	2
+강변회집	10	z9	3o1	2
+꽃피는산골	10	in	2wy	2
+대나무	10	6d	791	2
+돌솥식당	10	in	2wy	2
+모봉푸드	10	zr	3nw	2
+방아실림	10	yu	3pr	2
+신선식당	10	11s	3m6	2
+100년의맛	0	j82	8m	3
+가보세!화로구이생고기 전문점	0	j7i	b1	3
+구이나라	0	j4g	9w	3
+금천고기사랑	0	j72	8e	3
+금천화로구이	0	jbb	b6	3
+놀부촌생고기	0	j3q	jo	3
+대운갈비	0	jq1	cv	3
+돈벼락	0	j99	p1	3
+돼지가좋은날 본점	0	jla	h0	3
+돼지도있소 금천점	0	jq1	ep	3
+막창굽는할매곱창&닭발	0	j23	i8	3
+막창친구곱창	0	jqw	ci	3
+미정생고기	0	jau	am	3
+삼미파전닭갈비 금천점	0	j98	oc	3
+소간지	0	jqa	c2	3
+시골생고기	0	jnv	9t	3
+식껍금천	0	jbb	b6	3
+양지생고기	0	jag	g1	3
+오막탄	0	j8y	c5	3
+장가네생갈비	0	j0i	jc	3
+종점생고기	0	j6t	ap	3
+촌돼지주먹고기	0	j87	by	3
+한마음정육점식당	0	j5r	tw	3
+화당털보네식당	0	j95	6l	3
+황제생고기	0	jau	am	3
+한우요	1	j95	66	3
+곱이곱다금천 광장점	2	jq1	ep	3
+곱창의전설상당점	2	j23	i8	3
+구백냥곱창상당점	2	j23	i8	3
+도래곱창상당점	2	j23	i8	3
+생막창드라마 용암점	2	j3y	i1	3
+외길곱창상당점	2	j23	i8	3
+웃음꽃곱창;친구들	2	j6t	ap	3
+이태원막창청주점	2	jeg	q	3
+별미참숯닭갈비	3	jq1	cv	3
+별촌참숯닭갈비	3	jqw	ci	3
+불티나닭발	3	j1j	kk	3
+석호네닭발 금천점	3	jpq	do	3
+가마치통닭 금천점	4	jld	fk	3
+굽네치킨 금천점	4	jbm	cb	3
+금천점	4	jhq	db	3
+꾸브라꼬숯불두마리치킨 금천점	4	j61	e7	3
+꾸브라꼬숯불치킨 금천점	4	j61	e7	3
+네네치킨용암2점	4	ja1	vu	3
+또래오래 금천점	4	j1m	lr	3
+멕시카나 금천점	4	jas	a7	3
+바니치킨	4	j4t	a4	3
+방방파닭 금천점	4	j7n	45	3
+볶음상점	4	j4n	dj	3
+비비큐 청주금천점	4	jqa	c2	3
+비에이치씨청주용정점	4	j3k	ui	3
+순살만공격	4	j18	k2	3
+순수통닭	4	j0i	jc	3
+와줘서고마워	4	j3o	gf	3
+우리집닭강정	4	j7y	cb	3
+자담치킨 청주금천점	4	jpg	az	3
+지코바치킨 금천점	4	jhq	9z	3
+청주양념치킨	4	jdq	7v	3
+캠프치킨금천 광장점	4	jo1	ei	3
+타워치킨	4	j3w	un	3
+한앤둘치킨 청주금천점	4	j99	p1	3
+후라이드참잘하는집금천 용암점	4	j36	m2	3
+불맛난매운족발	5	j6i	7o	3
+싸움의고수	5	j98	9m	3
+항아리보쌈	5	jk0	k3	3
+광어2마리19000원대박수산	6	jbr	tj	3
+금천대포항회센터	6	jj9	2p	3
+꾸어본조개바다	6	jk6	48	3
+슥슥쭈꾸미	6	jns	92	3
+아구랑아구찜	6	jm9	7t	3
+횟집오빠	6	jkw	5c	3
+광장	7	jqc	dy	3
+슈퍼막회	7	jpq	do	3
+우마미	7	joc	dr	3
+카츠백금천 용암점	7	j40	u7	3
+24시전주명가콩나물국밥	8	jo6	93	3
+금천소머리곰탕	8	jb6	ru	3
+꼬돌이동태탕	8	jc0	r8	3
+방가삼대얼큰한뼈해장국	8	jni	8w	3
+부자집추어탕	8	jad	sr	3
+서대문김치찜&김치찌개 금천점	8	iyg	8r	3
+수곱도리탕청주상당점	8	j2x	gc	3
+순대부인	8	jic	2k	3
+순대촌	8	jnv	9t	3
+시루향기 금천점	8	j5i	vl	3
+아부찌부대찌개	8	jms	de	3
+영동순대	8	jkz	5p	3
+왕대구지리대구탕	8	jau	9i	3
+원조임가네해장국	8	jaq	5o	3
+장원순대	8	j3w	un	3
+춘향고을남원추어탕	8	jg9	3i	3
+큰손소머리국밥	8	jhg	5k	3
+만나칼국수위드포차	9	jav	d5	3
+만두품은칼국수	9	j20	n5	3
+봉평메밀	9	jjx	3r	3
+수정이네멸치국수	9	j2a	k8	3
+이향복손칼국수	9	j6g	cj	3
+정다운손칼국수	9	jdg	6f	3
+청주우동	9	jq1	cv	3
+충북청원지역자활센터국수이야기	9	jqa	c2	3
+항아리손칼국수	9	j1c	iw	3
+25시김밥&만두	10	j7i	cp	3
+강남식당	10	jqw	ci	3
+고향산천	10	jg6	7g	3
+금주가	10	j91	2z	3
+금천닭갈비.파전청주 본점	10	jqm	bb	3
+금천닭발&두루치기 동대문	10	jr7	bo	3
+금천보리밥&비빔밥	10	j5j	el	3
+기분전환	10	j1c	iw	3
+길벗식당	10	jhk	bg	3
+김언니찬장	10	j1m	lr	3
+김흥식	10	jkw	5c	3
+꽁보리식당	10	j9m	od	3
+나누리장터	10	j9t	45	3
+다온화	10	j7n	45	3
+대연대패삼겹살	10	jp8	bl	3
+도란도란	10	jhq	5r	3
+도란도란치킨&닭발	10	j98	9m	3
+동산식당	10	jbn	7u	3
+동태랑콩이랑	10	jll	64	3
+든든온	10	j63	tk	3
+마장동대가	10	ja2	7e	3
+맛있게먹는반칼로리식당금천 용암점	10	j0i	jc	3
+명품찌개백반	10	j73	d4	3
+명호공주얼큰이칼국수&쭈꾸미( 금천점	10	jaj	x	3
+바지락캐는날	10	jc8	cj	3
+봄날	10	j1c	iw	3
+산장삼겹 금천점	10	jq1	ep	3
+소문난정아네	10	j3u	ha	3
+속초명태코다리찜	10	jr7	bo	3
+솔모루	10	jhv	4l	3
+송탄우정집부대찌개	10	jqm	bb	3
+수제찻집천향	10	jbw	p3	3
+와이에이치키친랩 금천점	10	j3k	io	3
+와이에이치키친랩 용암점	10	j3k	io	3
+용호식당	10	j6j	dn	3
+우리동네치맥포차	10	j3l	u3	3
+울대와짜글이	10	j9s	p7	3
+웰	10	jac	as	3
+위찜	10	jqc	dy	3
+유담	10	jg9	3i	3
+음메골	10	j32	i7	3
+이게볶음밥청주 2호점	10	j62	6g	3
+인생집 금천점	10	jqc	dy	3
+작은백로	10	jal	ae	3
+장미도시락	10	jie	au	3
+전한잔	10	jqw	ci	3
+정미포차	10	jqa	c2	3
+제육의법칙청주상당점	10	j05	ni	3
+즐거운나의집돌솥밥	10	j74	yp	3
+짜글이미식회 금천점	10	j3y	i1	3
+청주본가 금천점	10	jlr	e4	3
+크리스피크림청주금천	10	jom	d2	3
+킹유통	10	j0g	lw	3
+파티시온	10	jq1	ep	3
+한양전집	10	jj4	60	3
+해피데이	10	j2p	kr	3
+헛개부대찌개	10	jbj	op	3
+홍쓰	10	jjz	p3	3
+힐링손두부	10	jmr	8l	3
+금룡각	11	jcm	qt	3
+램월드양꼬치	11	j39	k7	3
+베이징	11	jgs	c	3
+소림타운청주상당점	11	joc	dr	3
+왕마라탕훠궈	11	jpp	ad	3
+용용짬뽕청주본점 전문점	11	jpi	f6	3
+중국집대성	11	j97	9x	3
+홍보석	11	jh8	cw	3
+화운루	11	jh8	cw	3
+춘리마라탕 금천점	12	jp8	bl	3
+탕화쿵푸마라탕	12	jpi	f6	3
+갓김밥 금천점	13	jnr	fb	3
+그리미	13	jct	ip	3
+김밥세상	13	jnr	fb	3
+또또만두	13	j7n	ce	3
+맛밥이김밥	13	iyo	7q	3
+모담우리동네건강카페	13	j8w	mi	3
+바르다장선생	13	j7n	45	3
+부부두리떡볶이 청주금천점	13	jqc	dy	3
+빈스꼬마김밥	13	jd3	hp	3
+소운나김밥 금천점	13	jp8	bl	3
+신떡스토랑	13	j5j	el	3
+우리엄마손만두	13	j92	93	3
+응급실국물떡볶이 청주금천점	13	jgr	cy	3
+전설의왕만두	13	jld	fk	3
+짱이네	13	jm2	en	3
+키오하	13	j20	kf	3
+하레하레떡볶이	13	jms	de	3
+한마루떡볶이	13	jbx	ce	3
+할매김밥	13	jm5	7j	3
+함지박	13	j2b	mi	3
+해맑은꼬마김밥	13	j8w	bc	3
+햇살머믄꼬마김밥	13	j8s	o9	3
+행복김밥	13	jg6	tf	3
+황금떡볶이	13	jdy	d2	3
+히얼	13	j5i	vl	3
+롯데리아 청주금천점	14	jnr	fb	3
+롯데리아청주금천	14	jnr	fb	3
+빵빵버거	14	j39	k7	3
+피자마루 금천점	14	jpd	ij	3
+피자명	14	j6j	am	3
+피자헛금천 광장점	14	jr8	ag	3
+한국맥도날드청주금천DT점	15	jhk	mj	3
+광장한식뷔페	17	jla	h0	3
+명륜진사갈비	17	jg4	no	3
+백삼식가정식뷔페	17	j1m	lr	3
+돼지부속구이	0	fyl	u7	4
+명성생고기축산물	0	epw	q6	4
+아리랑갈비촌	0	ggv	ss	4
+자연밥상느티나무식당	0	gcy	9w	4
+지경골생고기	0	eed	2ii	4
+향토흑돼지삼겹살	0	gfx	oh	4
+화당털보식당	0	do6	c	4
+효촌숯불생고기	0	gen	so	4
+남일면마을교육회	1	eg8	10s	4
+법인울소가덕한우식당	1	eh9	29h	4
+청남대한우	1	g9r	lt	4
+한우일번지	1	efn	v3	4
+돈돈막창	2	gg5	sa	4
+겸손왕치킨	4	ep2	rp	4
+맥시칸	4	gfs	nr	4
+몽이치킨효촌점	4	gfm	t4	4
+비에이치씨청주상당 구청점	4	gke	kz	4
+삼거리치킨카페	4	ep2	rp	4
+와니통닭남일점	4	eoj	q5	4
+보끄미	6	fyq	sv	4
+새암골송어	6	fzb	sc	4
+조은푸드화덕에핀고등어명가	6	g93	8l	4
+피반령송어나라	6	f7g	x9	4
+황금코다리	6	g9j	j3	4
+힘찬낙지	6	fgf	y5	4
+개성상황버섯삼계탕청주효촌점	8	g6k	ft	4
+고향순대	8	eq6	q0	4
+남일순대	8	gg3	v4	4
+우리집다음에맛있는집양평해장국효촌점	8	gf0	lc	4
+우족양곰탕	8	g9v	pd	4
+유씨네본가누룽지삼계탕	8	ext	uw	4
+충남순대	8	gju	ku	4
+공주칼국수	9	ell	17g	4
+늘푸른샤브샤브칼국수	9	ggw	mm	4
+대동면옥	9	dp0	25	4
+류창희국수	9	gi9	rc	4
+밀면 해운대	9	g76	lh	4
+벌집식당	9	gd0	qg	4
+봉학막국수	9	eap	sy	4
+우림칼국수효촌점	9	g5u	q4	4
+청주막국수	9	gjd	1e5	4
+개림봉식당	10	ep1	q4	4
+고화푸드시스템	10	fxe	tg	4
+남도식당	10	gkn	o3	4
+대왕산양삼오리	10	eoc	rp	4
+대청어죽	10	ex9	s5	4
+두산식당	10	eig	359	4
+별빛정원	10	ely	1ef	4
+보약밥상	10	ewx	4b6	4
+부자상황삼계탕앤벌교꼬막	10	gid	mg	4
+성무회관	10	frr	25h	4
+시골집	10	gk3	r4	4
+시골홍기와집	10	f9g	4h9	4
+염소가	10	ehs	ww	4
+오장동흥남집청주	10	etx	u8	4
+옹골찬밥상	10	ghq	z8	4
+우렁쌈밥	10	g9v	pd	4
+은행리식당	10	f7r	4gc	4
+주막거리	10	eqo	qb	4
+지리산흑돼지정육식당	10	f7r	4gc	4
+큰집밥상생삼겹	10	ggu	tf	4
+한상가득보리밥	10	ev2	rd	4
+황청리식당	10	gzl	44v	4
+효자촌묵집	10	giu	kx	4
+효촌상회	10	gf8	sm	4
+후니네	10	gfa	sk	4
+등고개손짜장반점	11	f13	4d8	4
+복경	11	ge3	rj	4
+진성각	11	etz	rc	4
+청아반점	11	gbg	mu	4
+효촌짬뽕	11	gd3	mp	4
+보까	13	fb2	4j5	4
+행복많두	13	ewg	ru	4
+효촌리김밥&효촌리커피	13	gf0	lc	4
+효촌만두	13	gg5	sa	4
+돈버거하우스	14	f8g	ya	4
+피자마루남일점	14	gle	m2	4
+38.5도그	15	e3z	eh	4
+남일돈까스	15	gkk	n3	4
+돈까스다움	15	fg8	x8	4
+미스사이공효촌점	16	g9a	7w	4
+가보자뷔폐맛집	17	efb	ul	4
+도르리한식뷔페	17	ggv	ss	4
+마님한식뷔페	17	gjr	i3	4
+뜰애향	0	ga7	71m	5
+삼덕정숯불갈비	0	hcz	90m	5
+상수리나무아래	0	jvq	6q9	5
+셀프돼지	0	icb	849	5
+숲속의둥지	0	nc8	5ug	5
+이목흑돼지생불고기	0	j33	7xt	5
+오리박사	3	jxb	6iw	5
+만고강산	6	gba	86m	5
+불향가득쭈꾸미볶음 전문점	6	j93	axa	5
+쭈꾸미애	6	k6t	63z	5
+내장탕이백 전문점	8	ki3	5iq	5
+신토불이올갱이해장국	8	izl	af2	5
+영동순대	8	l88	3wn	5
+오이예냠냠하우스숯가마곰탕	8	icb	849	5
+정일품양평해장국	8	j34	8h0	5
+진소머리국밥	8	l97	3v5	5
+강천막국수	9	ki3	5iq	5
+낭성골가든	9	jwb	6wi	5
+아리랑칼국수·빨간김치	9	kob	4uy	5
+오복원조칼국수	9	l95	3wn	5
+우림칼국수 산성점	9	lbj	3ol	5
+고향만두칼국수	10	ibk	a2s	5
+그린한식당	10	j66	az9	5
+꽃피는언덕	10	j2d	acs	5
+동화촌	10	j34	8h0	5
+랑성유황오리	10	i6n	a07	5
+배정원	10	j1a	a07	5
+산수유피는마을	10	j2s	a8c	5
+선녀와나무꾼	10	hki	9bp	5
+설악산묵집	10	ki6	5y6	5
+성수계곡가든	10	jdb	589	5
+시골집흑염소	10	kio	5xx	5
+엄마네	10	j0p	7zt	5
+오성과한음	10	icb	849	5
+오소담	10	jq0	7g2	5
+조은날	10	inz	970	5
+중앙슈퍼	10	j34	7yh	5
+중앙식당	10	j34	7yh	5
+초가삼간	10	lrc	5da	5
+최부자식당	10	ljm	4ln	5
+토마스캠프&레드캐빈	10	j6p	b23	5
+할머니보리밥	10	jqq	7cw	5
+현암묵집	10	ksk	4so	5
+호정한정식	10	j5w	9ql	5
+대왕산중화요리	11	j0r	aay	5
+북카페봄눈	13	i4v	7td	5
+아이룹카페	13	gnt	89q	5
+조은한식부페	17	glu	8gj	5
+강성식당	0	ayi	bm3	6
+돈향식당.은혜축산물직판장	0	fnk	cih	6
+우리정육점식당	0	fnb	ci0	6
+토우촌	0	g3x	ddz	6
+꼬꼬치킨	4	fnz	cjg	6
+순자네국밥	8	fn9	ckk	6
+창리소국밥	8	fng	ck8	6
+별미해물칼국수식당	9	fna	chp	6
+다정집	10	foj	cmh	6
+미락	10	bm8	bk7	6
+미락식당	10	fmw	cj2	6
+법인온제향가	10	dbn	bd2	6
+별미한식식당	10	fn9	chw	6
+산골식당	10	cxo	dnt	6
+산골식당 2호점	10	fmh	cgl	6
+상궁가든식당	10	c9r	c1c	6
+서울식당	10	fll	cip	6
+창리반점	10	flz	cif	6
+푸디스트한화 보은점	10	eqg	ago	6
+창리휴계소	13	fmt	cis	6
+고기박사	0	qy0	2xo	7
+궁전식당	0	r3g	2q5	7
+깡통	0	qo2	2s3	7
+남이네숯불구이	0	ps1	1z7	7
+더덕솥뚜껑삼겹살내수점	0	r2k	2m4	7
+맑은물정육가든	0	q3a	8a9	7
+묵방골정원	0	olh	1g3	7
+삼청포크	0	pz2	31c	7
+수성불고기.축산물	0	qo6	2bu	7
+우심정숯불구이 전문점	0	r2i	2n1	7
+이동근선산뒷고기	0	r16	2m5	7
+제일맛있는삼겹살	0	qma	32p	7
+진흥불고기	0	qr9	2qy	7
+청솔가든	0	q3x	88e	7
+초정바베큐캠프	0	q6g	85y	7
+한솔가든	0	q3x	88e	7
+행복한오리세상	0	qtq	74x	7
+내수한우마을	1	r2b	39u	7
+단양정육식당	1	nr2	2mv	7
+대통령한우	1	nwb	if	7
+백년갈비	1	qt4	344	7
+삼봉정육식당	1	r6x	2vk	7
+곱분이곱창내수점	2	qio	2vz	7
+내수막창	2	qo6	2bu	7
+행궁곱창	2	qs9	7yy	7
+길성이백숙 초정점	3	qpa	6hj	7
+내수닭갈비	3	r1f	2so	7
+석호네닭발내수점	3	qrz	2on	7
+오리마당	3	pzz	89r	7
+주성닭갈비	3	r07	2rx	7
+힐링터야관문능이백숙	3	q2x	88z	7
+가마솥구운통닭	4	qo6	2bu	7
+가마치통닭내수청주점	4	qzu	2pf	7
+국제닭강정내수점	4	qw4	2tb	7
+굽네치킨내수점	4	qt8	2oo	7
+네네치킨내수점	4	px1	1us	7
+노랑통닭청주내수점	4	r10	2nt	7
+뉴씨엠치킨	4	qvs	2sn	7
+도날드꼬꼬	4	qhl	296	7
+로렌드치킨	4	qr9	2qy	7
+멕시카나치킨충북내수점	4	ps1	1z7	7
+목우촌또래오래내수점	4	qzj	2o5	7
+봄이네	4	q4x	1e9	7
+비에이치씨내수점	4	qrz	2on	7
+에그파파치킨내수점	4	ptg	32a	7
+에밀아저씨피자앤치킨	4	p30	3r9	7
+왕천파닭내수점	4	r0i	2n7	7
+자담치킨	4	qhi	26o	7
+조치원파닭내수점	4	r2j	2q1	7
+처갓집양념치킨내수점	4	qio	2vz	7
+치킨신드롬내수점	4	qu1	2o7	7
+파드러슈	4	r3e	2s9	7
+페리카나내수점	4	ppb	31d	7
+내수왕족발	5	qio	2vz	7
+호랑이족발	5	r2i	2n1	7
+구녀성가든	6	pvq	8gi	7
+굴세상	6	r55	2su	7
+내수역돔횟집	6	qee	1uf	7
+내수활어직판장	6	qxd	2sq	7
+마산아구찜	6	qxe	2v3	7
+민가네생선조림	6	r0i	2r8	7
+참바다	6	qnh	2uq	7
+화끈불끈쭈꾸미	6	qio	2vz	7
+고쿠락순대	8	qsl	2ph	7
+다시봄날삼계탕	8	o77	1p	7
+만석해장국	8	r0s	2mj	7
+소문난장터순대	8	r0a	2qz	7
+순대렐라	8	qo7	7pn	7
+이석가마솥추어탕	8	q5w	50v	7
+작두산뼈해장국	8	qlr	2u6	7
+장미숙소머리국밥	8	r0m	2ty	7
+제일순대	8	qzp	2qr	7
+진명추어탕	8	r0z	2qo	7
+한가네한우내장탕	8	qy8	36y	7
+행복촌순대마을	8	r33	2mg	7
+형제설렁탕	8	nr2	2mv	7
+다경바지락칼국수	9	qso	2tr	7
+대왕정칼국수	9	qrn	6qm	7
+딜리버링	9	r06	2tf	7
+맛고을칼국수	9	pzb	7gd	7
+면부장칼국수	9	q99	1t8	7
+부민냉면	9	r1d	2q9	7
+삼정칼국수	9	r0y	2pa	7
+시골집칼국수	9	r1n	2qs	7
+우림칼국수내수점	9	qio	2vz	7
+우정잔치국수	9	r3o	2qz	7
+초정봉칼국수	9	qsa	7wu	7
+충실한냉면	9	qbw	2zu	7
+평양초계탕막국수	9	qt7	7ie	7
+현희바지락칼국수	9	r79	2x5	7
+1일1닭	10	ppb	31d	7
+25시가든	10	qmh	7no	7
+712삼겹	10	qyd	2w4	7
+감성포차짠쪼	10	qhi	26o	7
+골라먹는도시락	10	qt4	344	7
+김가네	10	qoo	73i	7
+꼭지식당	10	r2b	2sf	7
+나들목가든	10	q99	7zo	7
+내수고향왕족발보쌈	10	qxe	2v3	7
+내수송어	10	q1f	30j	7
+농가맛집다농	10	qmz	76f	7
+달빛식당	10	ps1	1z7	7
+대가뜰	10	qnz	2d3	7
+대박집내수	10	r3e	2s9	7
+대원밥상	10	qze	2qu	7
+덕암골	10	o75	44o	7
+돈탑내수점	10	r1u	2m6	7
+돌부리	10	r2p	2pa	7
+돌부리	10	ppb	31d	7
+돼지두루치기	10	r0p	2qa	7
+두리	10	r2i	2n1	7
+두찜청주내수점	10	qqw	2vc	7
+둘리	10	r1e	2r0	7
+마로니에	10	qdn	2vg	7
+무지개식당	10	qhl	296	7
+미복	10	qdw	237	7
+미옥이네	10	r0m	2ty	7
+민이네포차	10	r2i	2n1	7
+백세할머니밥상	10	r3k	2sx	7
+별빛창고	10	qxx	2ua	7
+병천토종순대&수육국밥	10	qnl	7r7	7
+보배생삼겹살	10	r03	2sb	7
+본	10	r3o	2qz	7
+본가집안동국밥곰탕	10	qyc	36x	7
+본죽앤비빔밥충북내수점	10	qy1	2w1	7
+비상식당	10	p6l	66c	7
+사랑가득샤브&구이	10	qy1	2w1	7
+산마루가든	10	q6d	87q	7
+삼미식당	10	r0t	2qu	7
+삼시세끼	10	qhl	296	7
+삼일보신	10	qy8	36y	7
+삽다리집	10	qys	2q6	7
+서산식당	10	qyl	2rz	7
+선녀와나무꾼포차	10	r1f	2x2	7
+손선	10	r1f	2so	7
+수빈야식	10	pre	31e	7
+십리버들	10	q6c	1ms	7
+알찬손찐빵만두	10	qr5	7nz	7
+알찬인영씨	10	qr9	2qy	7
+오색정	10	q1w	8a2	7
+원조옛날밥상	10	q6h	2x1	7
+유호정	10	pvi	7vh	7
+이가푸드	10	p2b	24y	7
+이모네맛집	10	r0i	2n7	7
+자연의맛	10	qtj	2tp	7
+장수밥상	10	qy6	2s4	7
+장호식당	10	r63	2sx	7
+전주밥상	10	q5a	53k	7
+정성드림식당	10	r1z	2su	7
+제주도야지족발	10	qy0	2xo	7
+조선설렁탕&숯불갈비	10	qyf	3b6	7
+주성식당	10	p1x	3ot	7
+진달래식당	10	q99	1t8	7
+참도토리묵밥집	10	qjf	7s3	7
+천보가든	10	ozw	4sr	7
+천보식당	10	p5s	570	7
+청안	10	nx5	1n	7
+청일가든	10	qbc	80i	7
+초정216가든	10	q0o	8dl	7
+초정묵집	10	qnm	738	7
+초정예강우렁쌈밥	10	qtk	7y3	7
+촌놈밥상	10	p1x	3ny	7
+캠프데이	10	q9g	3jc	7
+파스카장례식장	10	qei	2zp	7
+표가네명품순두부	10	qyo	2ws	7
+하늘마당	10	piv	jw	7
+한창정육점식당	10	qyd	2wg	7
+해광촌	10	qjn	670	7
+해돈	10	qr9	2qy	7
+해찬푸드	10	qbw	2zu	7
+황금밥상	10	qxi	2pg	7
+경도양꼬치내수점	11	qm3	2ch	7
+난향	11	p00	3p4	7
+대동관	11	r4r	2sk	7
+대왕손짜장	11	qpe	7mv	7
+대청마루	11	r0b	3a7	7
+동보성	11	qy3	2z4	7
+동주짬뽕	11	qyw	2x4	7
+삼육당	11	r3z	2sz	7
+삼일반점	11	qo6	2bu	7
+성민관	11	qy3	2yc	7
+이가짬뽕	11	px1	1us	7
+취영루	11	ps1	1z7	7
+김사부마라탕	12	r2k	2m4	7
+찐하오마라탕내수점	12	qwf	2t3	7
+김밥아지트	13	qsl	2ph	7
+나드리김밥천국내수점	13	r1g	2pt	7
+내수꼬마김밥	13	r0n	2qz	7
+분식집	13	r3o	2qz	7
+소문난집내수농협점	13	qxu	32t	7
+신전떡볶이청주내수점	13	r0i	2n7	7
+야스미나할랄푸드	13	pbw	445	7
+용우동내수점	13	r4f	2s7	7
+우리할매떡볶이내수점	13	qz5	2rt	7
+정또와분식	13	ps1	1z7	7
+태봉이수제만두	13	qxd	2wf	7
+1인칭피자시점청주내수점	14	qw4	2tb	7
+59피자청주내수점	14	qnz	2d3	7
+다올카페	14	nj7	w7	7
+롯데리아내수점	14	qto	2t1	7
+맘스터치내수점	14	r1x	2qf	7
+범버거	14	r1p	2oy	7
+뽕뜨락피자청주내수점&스시마당	14	r35	2rx	7
+수피자	14	q0x	306	7
+피굽남내수점	14	qzc	2vl	7
+피엠푸드내수점	14	qmt	2ay	7
+돈마니양껏	15	r2z	2pt	7
+베트남쌀국수	16	r3k	2sx	7
+다인한식뷔페	17	qmx	34o	7
+늑천정가든	10	f4q	xot	8
+사우정	10	efp	106c	8
+쌍용민박식당	10	ehy	108p	8
+쌍용폭포설악가든	10	dai	zsl	8
+운수대통	10	e9m	10bh	8
+거북식당	10	jvw	3b	9
+왕가천숯불갈비	0	4l4	oeh	a
+우정식당	0	4n7	ojc	a
+페리카나마로점	4	4mp	oj4	a
+다둥이네족발	5	4mi	oqg	a
+마로횟집	6	2y3	oq5	a
+연정쭈꾸미	6	4oe	oi9	a
+송현국밥집	8	4nl	pz2	a
+아리랑소머리국밥	8	4nd	okt	a
+경성가든	10	2y3	oq5	a
+광산김씨양간공파전리공자손종중	10	5zz	s16	a
+구병산매점식당	10	5ik	s6b	a
+금강어죽	10	4op	oi4	a
+기대염소탕	10	2ka	okg	a
+동일관	10	4md	oo4	a
+뚱땡이식당	10	4mi	oki	a
+미락	10	4n8	oo5	a
+미소식당	10	4o6	oym	a
+산들바람	10	4nb	ohx	a
+우리집	10	4ll	ovf	a
+전통이가네순대국밥집	10	4mt	ojt	a
+키다리식품속리산(청휴게소	10	5ld	sgz	a
+한중정육점식당	10	4gu	ofn	a
+힐링센터식당	10	4l2	sv6	a
+일미식당	11	4n8	oo5	a
+천하제일손짜장	11	4nl	pz2	a
+태화루	11	4mk	ooz	a
+별난식당	13	4mt	ojt	a
+힐링센터푸드	13	4l2	sv6	a
+거기돈가스	15	4mg	ok6	a
+발렌타인	15	4mp	oj4	a
+봉이네	15	4ml	on7	a
+고구마	0	lk8	1uu	b
+숲속애여름	10	lhk	1z8	b
+약수터가든	10	lkg	1ur	b
+메밀천지	13	l9z	12u	b
+가족농원식당	0	snl	hfk	c
+부부농장	0	awm	15	d
+성남집	0	b7w	12c	d
+삼동소바상당점	9	cfb	98	d
+춘천막국수	9	cgp	9k	d
+대청마루	10	ay7	1	d
+박규선임대	10	c0x	7t	d
+연촌염소탕문의점	10	cct	7u	d
+참살이콩이야기	10	c27	6t	d
+청남대도원정육자율식당	10	axy	1i	d
+대가짬뽕	11	ci0	ab	d
+강남수제갈비	0	js7	bw3	e
+닭장애웬오리청주 본점	0	k6l	c6q	e
+대박이네	0	jz0	bxl	e
+산내음가든	0	ke9	cz3	e
+은하숯불생고기 전문점	0	jsf	bvc	e
+천농장식당미원점	0	k8c	cd1	e
+초원식당	0	k6h	c5n	e
+충북식당	0	jua	buh	e
+한우마을식당	1	hie	e1t	e
+닭&오리숯불바베큐	3	jqv	bvz	e
+비에이치씨치킨청주미원점	4	jy3	bwu	e
+아이벗치킨	4	jtb	bxl	e
+치킨카페	4	i2v	e64	e
+페리카나치킨	4	juh	bu2	e
+봉화왕족발	5	jus	bxs	e
+미스터풍차쭈꾸미미원점	6	k44	c5b	e
+상촌매운탕	6	ju3	bxy	e
+해신수산	6	jy9	bzc	e
+공주보신탕	8	jup	bv7	e
+미원국밥집	8	kaw	c71	e
+바다양푼이동태탕	8	k8e	cb4	e
+삼거리순대국	8	jqv	bvz	e
+울엄마양평해장국	8	k8r	c58	e
+강물처럼	10	juh	bu2	e
+강변식당	10	it5	h4x	e
+금관원조식당	10	j0c	hdh	e
+금관절경	10	isw	h0d	e
+꽃피는산골	10	jsn	bou	e
+다경	10	j19	fib	e
+다연	10	jaw	cmf	e
+단군의식탁	10	lzp	eli	e
+달밤	10	js7	bw3	e
+대성식당	10	jxo	bwi	e
+대청마루	10	jqe	bl6	e
+등산로가든	10	owy	861	e
+뜨란채순두부 본점	10	jqv	bvz	e
+목원	10	k5r	bwt	e
+미원식당	10	js7	bw3	e
+미원염소가든	10	jx7	byv	e
+미원집밥	10	k26	c70	e
+밤나무고을	10	m57	eir	e
+산넘어남촌에는	10	ogv	8qo	e
+삼다리가든	10	i7m	e0p	e
+삼일보신	10	jr3	bum	e
+소나무집	10	k22	c5s	e
+소다미	10	jze	bxi	e
+시골밥상	10	jt9	buw	e
+시골손두부	10	n7b	g68	e
+신선휴게소	10	ige	jk0	e
+아담식당	10	jv5	bvk	e
+엄가네왕족발보쌈	10	jx1	bw0	e
+연잎사랑	10	jc7	cip	e
+옛날식당	10	jwf	bwb	e
+옥화대쏘가리	10	ikm	flq	e
+유성송어장	10	i7l	bul	e
+은하식당	10	jtb	bxl	e
+이티성영토	10	owa	874	e
+인정식당	10	jv8	buj	e
+자매식당	10	iia	fbo	e
+천경식당	10	j16	f72	e
+청운식당	10	jv8	buj	e
+할매올갱이	10	jsa	bx6	e
+현식당	10	jym	bwk	e
+화두	10	lnj	bn2	e
+휴양림휴게소식당	10	hcs	eeu	e
+흥부와놀부	10	jup	bv7	e
+희락	10	jyw	bw6	e
+모리화	11	m6n	eow	e
+손짜장일번지	11	k36	c40	e
+왕서방	11	jsn	bou	e
+짜장타운	11	n5p	g2e	e
+김밥이랑라면이랑	13	jsc	byc	e
+꼬마김밥	13	jy7	bwz	e
+데이앤데이수목원점	13	jaz	cl4	e
+미소네분식	13	jx1	bw0	e
+신바람난찐빵집	13	k24	c2j	e
+커피&별난만두	13	js7	bw3	e
+오즈의움직이는버거	14	jxe	bw9	e
+캠토미원점	14	k00	c16	e
+피자레코드	14	jsi	bwq	e
+엘셰프	15	k2l	c8y	e
+단골집	0	hfh	kk	f
+담가화로구이청주동남방서점	0	hs8	tp	f
+식껍	0	hls	tp	f
+임지훈의시골생고기	0	hbw	9t	f
+착한정육점	0	hfh	2o	f
+청원정	0	hmq	a1	f
+하서방숯불갈비살	0	hgb	89	f
+광주서울곱창청주방서점	2	hc0	b7	f
+미친닭갈비	3	hjx	sv	f
+춘천호반닭갈비&막국수방서점	3	hfw	9b	f
+누구나홀딱반한닭청주방서점	4	hg6	7q	f
+닭장수후라이드	4	hgw	7z	f
+또래오래하나로마트청주점	4	hpb	k6	f
+또봉이통닭방서점	4	h77	9i	f
+비비큐청주방서점	4	hal	an	f
+왕천파닭지북;방서;효촌점	4	hge	1r	f
+처갓집양념치킨방서지구점	4	h57	6c	f
+성화왕족발	5	hck	az	f
+가라스시	7	hs8	tp	f
+가라스시방서점	7	hs8	tp	f
+김호권의청년어부청주동남지구점	7	hll	tp	f
+스시히어로청주하나로점	7	hps	kf	f
+회동	7	hg1	l6	f
+가마솥투뿔곰탕양금탕	8	hjc	be	f
+샤브향방서점	9	h5b	8j	f
+서리서리멸치국수청주하나로점	9	hps	kf	f
+아기숟가락청주점	9	hhi	j7	f
+학천면옥	9	hfk	9g	f
+학천면옥대머리점	9	hmx	6z	f
+더가든레스토랑&와인	10	hs8	tp	f
+동읍리방서점	10	het	8f	f
+본죽&비빔밥	10	h77	9i	f
+안성깍뚜기청주방서점	10	hgw	7z	f
+유화	10	hps	kf	f
+장삼	10	hfz	l6	f
+진주집	10	hfi	kj	f
+철통닭갈비 동남점	10	hfi	kj	f
+도야짬뽕동남지구점	11	hjo	vy	f
+성지짬뽕	11	hmv	7w	f
+순흥식당	11	hgy	x5	f
+짬뽕관청주동남지구점	11	hjx	sv	f
+홍짜장청주하나로점	11	hps	kf	f
+마라순코우청주점	12	hh1	8i	f
+김밥스토리	13	hh7	lj	f
+김밥천국방서점	13	hfh	2o	f
+맛사랑	13	hsm	ht	f
+맛사랑	13	hps	kf	f
+방서분식	13	h57	6c	f
+봉이하우스	13	hjx	sv	f
+뽀끼떡볶이	13	hjr	jt	f
+소운나김밥하나로점	13	hpb	k6	f
+용우동방서점	13	h7h	cu	f
+롯데리아하나로점	14	hps	kf	f
+맘스터치방서지구점	14	h7h	cu	f
+버거바	14	hh1	8i	f
+피자마루방서지구점	14	hge	1r	f
+디파파	15	hqw	7j	f
+창길자연을담은돈까스청주하나로점	15	hps	kf	f
+가든플라자	16	hs8	tp	f
+베트남노상식당청주하나로점	16	hps	kf	f
+리페프리미엄프라이빗뷔페	17	hlc	v7	f
+부광푸드한빛골한식뷔폐	17	hjo	vy	f
+갈비천국	0	890	h28	g
+고구려	0	8e1	h1i	g
+길목황토삼겹살	0	8eq	g96	g
+돌쇠뒷고기	0	8bh	gzk	g
+돼지야	0	8be	go2	g
+보은대추애떡갈비	0	8fv	h32	g
+삼보정갈비	0	8fi	gvs	g
+어사촌갈비식당	0	82h	gxy	g
+운영식당	0	8a2	gtt	g
+은현이네부대찌개생삼겹살	0	8lh	hj6	g
+이가숯불갈비 전문점	0	8bg	gof	g
+청년고기장수 보은점	0	8j8	gyb	g
+한라산	0	8oz	h21	g
+혜성정육점식당	0	8ay	h4i	g
+홍콩삼겹살	0	8go	gwn	g
+황돈	0	8bt	gyv	g
+임성한우	1	8a8	gz0	g
+착한우	1	8jm	he8	g
+한우명가목우원	1	8hp	hca	g
+미가막창	2	8ek	gtt	g
+보리막창	2	8ah	h3l	g
+보은생막창	2	8as	gye	g
+두마리찜닭두찜충북 보은점	3	8dr	gsu	g
+보은누룽지백숙	3	833	gz0	g
+보은닭갈비 본점	3	8kf	h02	g
+장원옻닭	3	81o	h98	g
+가마치통닭 보은점	4	8qo	grs	g
+교촌치킨보은 대리점	4	8kz	gsi	g
+굽네치킨	4	8jr	gte	g
+네네치킨	4	8cs	guc	g
+노랑통닭충북 보은점	4	8m7	gth	g
+닥이오	4	8rd	hiu	g
+덤브치킨충북 보은점	4	89e	gt6	g
+반가통닭구이	4	8g7	gso	g
+보은대추닭강정	4	8b6	gsb	g
+비에이치씨충북 보은점	4	8hp	hca	g
+빅원치킨충북 보은점	4	8fd	gsu	g
+새벽닭옛날통닭	4	8g7	h24	g
+왕천파닭	4	8qh	gsf	g
+우리집양념통닭	4	8an	gwy	g
+처갓집양념치킨 보은점	4	8b7	h10	g
+큰통치킨	4	8fi	gv3	g
+페리카나치킨	4	89z	gx4	g
+대가한방족발	5	8hk	gwg	g
+돈통마늘보쌈 보은점	5	8le	hcj	g
+보은왕족발	5	8nd	hg9	g
+심도족발	5	8jp	h1u	g
+우리나라1등족발우일족	5	8aa	gz8	g
+일만족발 보은점	5	8hh	h2i	g
+장수왕족발	5	8fn	gxs	g
+강산메기매운탕	6	a8w	gjm	g
+갯마을아구찜	6	8jt	gwj	g
+굴세상	6	894	gt0	g
+금수회관식당	6	8dn	gne	g
+마산아구찜	6	8ah	h3l	g
+바다로	6	8jp	h1u	g
+별법왕해물찜.탕	6	8f5	gw6	g
+보은송어	6	8s4	hex	g
+부산횟집	6	8hj	gti	g
+생선구이	6	8fc	gtn	g
+생선명가거북명태	6	892	grr	g
+제주항식당	6	8ha	gti	g
+푸른바다횟집	6	8ah	h3l	g
+고바우순대	8	8ah	h3l	g
+곤지암한우소머리국밥 보은점	8	8rh	gpp	g
+돈뼈락감자탕	8	8i5	h08	g
+동산소머리곰탕	8	67p	i3h	g
+땅스부대찌개 보은점	8	8ec	gxo	g
+보은순대	8	8e6	gzr	g
+보은추어탕	8	89q	h31	g
+산수해물탕	8	8ac	gzp	g
+새벽해장국	8	8p1	gt7	g
+설악남가네추어탕 보은점	8	8o3	hgo	g
+순대나라	8	89r	h14	g
+울엄마양평해장국	8	8mu	hgl	g
+유가네원조추어탕	8	89c	h0f	g
+일품양평해장국 보은점	8	8bg	gof	g
+전주거꾸로콩나물국밥	8	88x	gq5	g
+조마루감자탕	8	8le	hcj	g
+착한감자탕 보은점	8	8wo	hof	g
+태성해장국	8	8e5	gxp	g
+강서면옥	9	89p	h65	g
+공주얼큰이칼국수	9	8rh	gpp	g
+길쭉이칼국수	9	8qy	gdu	g
+김세복대추밀냉면	9	8b2	gx9	g
+능이칼국수	9	ajj	ju8	g
+다래정들깨칼국수	9	8v1	hh1	g
+대전식당	9	9c0	grj	g
+동편칼국수	9	88n	gyk	g
+보은지역자활센터오백국수	9	8ja	hfb	g
+보은칼국수	9	8hj	gu2	g
+시골막국수	9	86r	glh	g
+엄마손칼국수	9	892	grr	g
+이모네식당	9	890	h6r	g
+장군	9	8en	h1g	g
+장신칼국수	9	87z	gne	g
+3종삼겹	10	8gk	gsu	g
+59년왕대포	10	83r	gy0	g
+가로수포차	10	8ig	gzc	g
+가야식당	10	8hi	guw	g
+경희식당	10	8af	gs1	g
+골목길	10	8eo	gvj	g
+김대감	10	8hp	hca	g
+김보스	10	8fs	gvr	g
+김이박부대찌개 보은점	10	8og	he6	g
+김천식당	10	89q	h31	g
+까망염소	10	8fe	gko	g
+꼬끼오식당	10	8fv	gum	g
+나그네	10	8pp	gta	g
+낭만집	10	8bg	gnp	g
+다미촌	10	8ga	gvj	g
+돈이술술	10	8f0	h90	g
+두레박	10	88w	gpq	g
+둘리야식	10	8bq	gu9	g
+먹짱	10	8ar	gxb	g
+무궁화식당	10	8as	h2g	g
+무애포차	10	8fs	gtx	g
+민물나라	10	88z	gqt	g
+밥맛나는세상	10	8g0	gxd	g
+별미식당	10	8fc	gtn	g
+보라색나비	10	89z	gx4	g
+보람전집	10	88w	gpq	g
+보원식당	10	7ey	h2x	g
+보은맛차	10	894	h5m	g
+보은정	10	8r0	gtw	g
+본죽	10	8ds	gtm	g
+불사조부대찌개	10	8az	gy9	g
+비버스	10	8jn	gsp	g
+사이공푸드	10	8jp	h1u	g
+산외식당	10	8do	gyd	g
+삼년산성송어장	10	97x	j4y	g
+삼산리	10	8e1	h0o	g
+삼삼구이	10	89u	gpr	g
+삼오식당	10	8bj	gzw	g
+샤크라식당	10	8bq	gzh	g
+성별식당	10	8an	gqi	g
+세미야	10	8ah	h3l	g
+소담한상	10	8a5	h14	g
+속리산갤러리카페	10	az5	jy1	g
+속리산산식당	10	8ix	gpu	g
+송포차	10	8jm	he8	g
+송화식당	10	8gw	gfi	g
+수라상	10	8lh	hj6	g
+수적골보리밥	10	8bf	gy3	g
+수한식당	10	8ie	h06	g
+쉬리	10	8aa	gzp	g
+스마일식당	10	8ca	gyr	g
+신라식당	10	8j5	grd	g
+신사동왕족발삼계탕	10	8i4	guh	g
+신촌가든	10	86z	gbz	g
+신토불이 보은점	10	cca	gv4	g
+실비식당	10	8b6	gsb	g
+아구랑대구랑	10	8bj	h21	g
+알프스식당	10	8d6	h0r	g
+양푼동태찌개	10	892	grr	g
+어여기네	10	8cz	h1q	g
+영미포차	10	8ig	gzc	g
+예촌	10	8ip	h0r	g
+오가내	10	8er	gw5	g
+오봉쌈밥	10	8lh	hj6	g
+오비식당	10	8bb	gy6	g
+옥천순대국밥집	10	8bc	gox	g
+올래식당	10	8ai	h0s	g
+왔다야식	10	8aw	gxw	g
+용감한포차	10	8cw	h0u	g
+우렁이쌈밥	10	952	hik	g
+우리집밥상	10	8bl	gp8	g
+유정	10	8gu	gv5	g
+윤스키친	10	8io	gti	g
+윤식당	10	8gg	gtf	g
+은정가든	10	8ga	gvj	g
+이까야퓨전회포차	10	8a6	gyh	g
+이원식당	10	8ps	hdt	g
+이평식당	10	8ql	jkr	g
+일품가마손두부	10	7tq	h5n	g
+잎새사랑	10	9fg	ibz	g
+장녹수	10	8aa	gv5	g
+장안정육점	10	8e1	gz5	g
+장터	10	8i4	hgm	g
+정은야식방	10	8e4	guw	g
+제일식당	10	8h7	gwh	g
+종가집식당	10	8ak	h0z	g
+중앙식당	10	8e2	gu8	g
+쥬떡	10	8bq	gu9	g
+지글지글전마을	10	8ci	h0x	g
+지지고샵	10	8ah	h3l	g
+찐이야	10	8a5	h14	g
+촌두부	10	89q	h31	g
+출출할때	10	8gv	gx9	g
+코끼리식당	10	8hy	gzm	g
+파닭꼬치앤닭갈비	10	8fc	gtn	g
+파파식당	10	8h3	gug	g
+풍미식당	10	8e2	gv6	g
+하모니	10	8af	h06	g
+하수오종가	10	bev	h1r	g
+한솥도시락충북 보은점	10	89t	gvh	g
+한양식당	10	8l1	ggn	g
+한정가든	10	8ay	goz	g
+해산물집	10	8ej	guw	g
+행복식당	10	8bg	gz1	g
+헤센포차	10	8hn	g99	g
+헤이마님	10	aq2	hsn	g
+화개장터	10	8dv	gya	g
+화성가든식당	10	8kl	h1a	g
+환요성식당	10	8ek	gtt	g
+경도양꼬치 보은점	11	8fc	h15	g
+다우래	11	83e	gsb	g
+못난이양꼬치	11	8aa	gz8	g
+보은반점	11	8l4	gth	g
+비룡꼬막짬뽕 전문점	11	8m7	gth	g
+영빈관	11	9at	ij7	g
+조성양꼬치	11	8et	guj	g
+차이나궁	11	89l	gh5	g
+하림각	11	8kn	h1r	g
+하오츠	11	8jm	he8	g
+황비홍	11	9j4	ine	g
+길옆마라탕	12	87k	h63	g
+중경마라탕	12	8fr	gth	g
+新김밥나라	13	8bo	gsv	g
+김가네	13	89r	h14	g
+김가네김밥	13	8ax	h33	g
+김밥천국	13	8cs	guc	g
+달콤분식	13	8g3	gyn	g
+명인만두 보은점	13	8ns	hd9	g
+미소김밥	13	8hh	h2i	g
+보은떡볶이	13	8dg	gx4	g
+보은분식	13	8b5	gqg	g
+봉구스밥버거	13	8g3	gyn	g
+샤브랑만두랑	13	8f5	gfk	g
+숨커피&호프	13	8lt	h0o	g
+신전떡볶이 보은점	13	8c7	gw4	g
+얌샘김밥	13	8g2	h1h	g
+어디야냥까페	13	8h6	h0j	g
+임가네튀김	13	8d4	gtp	g
+정든식당	13	8am	h1o	g
+중앙떡볶이	13	8e1	gxt	g
+한국김밥분식	13	8ev	gwk	g
+롯데리아 보은점	14	8ag	gtx	g
+맘스터치	14	8je	hbh	g
+산토리니식당	14	8du	h2q	g
+임실치즈피자명인	14	8am	h1b	g
+청년피자 보은점	14	8g7	h24	g
+카페먹자골목	14	8ar	h26	g
+피자구구	14	8bs	gx3	g
+피자마루 보은점	14	8ap	gup	g
+피자스쿨 보은점	14	8hh	h2i	g
+피자이레	14	8jp	h1u	g
+달본	15	8ay	gqh	g
+소소테이블	15	8gg	gtf	g
+이라이타코야끼	15	8g2	h1h	g
+최고당돈까스	15	8h7	gwh	g
+킴브로스 보은점	15	8cr	gn4	g
+민따이콴베트남요리 전문점	16	8a8	gyt	g
+베트남가게	16	8hq	goo	g
+베트남전통쌀국수	16	8fi	gv3	g
+베트남전통쌀국수 전문점	16	8g7	h24	g
+포트리스베트남쌀국수 보은점	16	8al	h1h	g
+한월당	16	88q	gt1	g
+만남한식뷔페	17	8g3	gyn	g
+초정불고기	0	qdy	5yn	h
+옛맛매운탕	6	qwo	7mr	h
+타이어하우스	9	s2n	2bt	h
+구일산업	10	rxv	22x	h
+초인가든	10	seo	1we	h
+화죽현옥식당	10	spi	9s	h
+춘화루	11	sam	3e8	h
+생활의달인장호덕손만두청주내수점	13	rq3	1a8	h
+보라언덕	15	rmy	4it	h
+굿청와대한식뷔페	17	slh	1mh	h
+왕솥뚜껑	10	ga	181	i
+장수장식당	0	m82	3b2	j
+제주올래고기국수	0	lhq	395	j
+산성쭈꾸미	6	mbc	35e	j
+원조중원탑막국수상당 산성점	9	mb7	36r	j
+효순이네칼국수	9	lh7	3la	j
+개성집 산성점	10	lgb	34o	j
+경북식당	10	m96	3b6	j
+꼭지네손두부	10	mam	387	j
+낭송원	10	m7y	3al	j
+느티나무	10	ma1	3c2	j
+대성장	10	mam	387	j
+동문장	10	m8p	3cy	j
+사슴집	10	ma5	37m	j
+산성골맛집	10	le4	3oy	j
+상당산성화정식당	10	m9g	39c	j
+상당집	10	m8w	39m	j
+손맛집	10	m92	3c9	j
+송학식당	10	mbt	36t	j
+신라장식당	10	maj	36q	j
+연송집	10	m9d	3a4	j
+옛길어죽	10	lio	345	j
+이음	10	lg2	38n	j
+장수촌	10	lk3	3fh	j
+진미집	10	m9m	3b3	j
+황서방왕갈비탕	10	lhq	395	j
+더비1	14	m97	390	j
+아시가든	0	d7g	him	k
+청천식당	0	dl9	hwl	k
+보은BHC&큰맘할매순대산외점	4	fhn	j8c	k
+광천식당	10	dl9	hv0	k
+속리산계곡가든;펜션	10	ewz	kys	k
+일억조식당	10	dlv	hu8	k
+일상화	13	g73	f9a	k
+멕시칸치킨식당	4	1kx	hzm	l
+날마다해장국	8	1o9	hr3	l
+반촌순대	8	1p3	hxk	l
+큰맘할매순대국보은삼승점	8	45r	hxh	l
+밀촌손칼국수	9	1qr	hw6	l
+쉼터칼국수	9	3bn	ht3	l
+금적가든	10	4j8	gsr	l
+달님식당	10	1kx	hxn	l
+돌식당	10	1lh	hyb	l
+두꺼비식당	10	1na	hwg	l
+맛고을	10	39b	hs2	l
+밥심	10	3qs	i0v	l
+서산갯마을실내포차	10	1lq	i03	l
+엄마의밥상	10	1s6	hvg	l
+원남수한식당	10	1oh	hvn	l
+원남식당.정육점	10	1j6	hxu	l
+조은식당	10	1gq	he6	l
+한울타리	10	1pn	hxz	l
+금수래	11	1m4	hrr	l
+진성각	11	1p4	hwr	l
+분식에나라	13	1nw	hx2	l
+청담한식뷔페	17	3pz	hz0	l
+고기마루	0	c1f	otc	m
+누렁소와꿀꿀이	0	c7c	opd	m
+돼지세끼	0	alp	nwr	m
+소와돼지향	0	c0r	osd	m
+속리산자연산버섯요리 전문점	0	byy	oqw	m
+신돼박생고기	0	c1z	ox6	m
+속리산한우가든	1	9rb	nnr	m
+BBQ펀앤정한마리반치킨	4	byy	oqw	m
+또래오래속리산점	4	byy	oqw	m
+보은대추꽃닭강정	4	am0	nxw	m
+보은대추닭강정속리산점	4	c1y	owj	m
+페리카나속리산점임실N치즈피자	4	c18	ot4	m
+믿음초밥	7	byy	oqw	m
+배영숙산야초밥상	7	c0k	osr	m
+권가제면소속리산점	9	c16	ow7	m
+속리산능이송이칼국수	9	bsz	oos	m
+속리산손칼국수	9	c7c	opd	m
+양가네칼국수	9	c23	oy7	m
+연송집	9	b0i	oev	m
+옹심이메밀손칼국수	9	c8q	ov5	m
+웰빙양푼칼국수	9	amh	nyg	m
+개성식당	10	bx7	opp	m
+경희식당	10	c4u	ot4	m
+구병산골가든	10	8cb	skz	m
+금강식당	10	bsz	oos	m
+기사님식당	10	alj	nys	m
+길손식당	10	bsz	oos	m
+남경식당	10	9gw	s4l	m
+대성식당	10	bsm	opf	m
+덕림향토음식마을	10	c6k	p0c	m
+동아리식당	10	by2	oq8	m
+로얄한식당	10	c4q	ov6	m
+로얄호텔	10	c4b	orc	m
+맑은물식당	10	byy	oqw	m
+멍석집	10	bu4	opf	m
+문장대식당	10	c0x	ov6	m
+배영숙산야초	10	byy	oqw	m
+백가네	10	c8g	p26	m
+버섯촌	10	bv1	oob	m
+법주식당	10	bsz	oos	m
+본가장수촌속리산점	10	c10	owt	m
+상판식당	10	anq	nyq	m
+새다래식당	10	c3n	ous	m
+석정	10	c2s	oxn	m
+세심정	10	c7y	p9h	m
+속리산산들맛집	10	bv1	oob	m
+속리산수라간	10	by2	oq8	m
+속리산스테이펜션호텔	10	c1w	opm	m
+속리식당	10	bsz	oos	m
+속리토속음식점	10	c1y	owj	m
+솔고개	10	akm	nvw	m
+솔향기	10	bxw	orv	m
+송림식당	10	c46	oum	m
+송연식당	10	alw	nxo	m
+송학식당	10	c3s	os7	m
+숀리합숙캠프	10	a4e	nko	m
+순양식당	10	bsz	oos	m
+신토불이약초식당	10	c29	owx	m
+알프스산장식당	10	8b5	slm	m
+어래식당	10	c4f	ox2	m
+영남식당	10	byy	oqw	m
+옛고을	10	byy	oqw	m
+옛고을 2호점	10	byy	oqw	m
+은성식당	10	bwm	oqx	m
+이호식당	10	bsz	opt	m
+일양정	10	b2r	ms0	m
+전주식당	10	bsz	oos	m
+정이품식당	10	c43	oxc	m
+청솔식당	10	bu1	oqc	m
+청정식당	10	bur	oqk	m
+큰집	10	c26	ouw	m
+태평휴게소	10	cl8	qh0	m
+통일식당	10	bwz	or7	m
+팔도식당	10	c0t	ot4	m
+평양식당	10	bxh	ork	m
+한성식당	10	byy	oqw	m
+한정식마실	10	bzn	or5	m
+향천식당	10	btn	op7	m
+형제식당	10	c10	owt	m
+화풍정	10	am0	nxb	m
+짬뽕9단	11	c2p	ovi	m
+짬뽕볶은아재	11	aok	nw4	m
+태동관	11	bv1	oob	m
+봉황더휴	13	afl	niw	m
+소나무식당	13	c7x	p20	m
+우리식당	13	bv1	oob	m
+무공돈까스속리산점	15	c3h	owi	m
+정이품로카페	15	asc	o9f	m
+신미쭈꾸미	6	7wi	e47	n
+강순자옛맛김치찌개	8	5qa	fbr	n
+삼선미나주곰탕 보은점	8	7vr	fzp	n
+양노리순대국	8	7js	fmb	n
+수한칼국수	9	84i	f8s	n
+발산가든	10	7uy	fq7	n
+보은요양병원장례식장식당	10	7xm	fem	n
+산아래염소고을	10	43p	dy3	n
+송가네왕갈비탕	10	77q	fmh	n
+시골밥상	10	77q	fmh	n
+용궁식당	10	7yo	frp	n
+토속가든식당	10	5mz	fig	n
+황금소나무	10	6ih	fl4	n
+후평식당	10	83o	fa8	n
+드림포레스트	15	78	b7	o
+드림포레스트팡시온지점	15	78	b7	o
+드블랑	15	68	af	o
+레이크뷰	15	40	a6	o
+뺑드미	15	6j	b4	o
+팡시온2	15	78	b7	o
+라끄블루	15	0	9u	p
+달달이치킨	4	1ff	cav	q
+신미이발관	4	1fj	cb3	q
+카페프란스편의점	4	3q	amg	q
+가산식당	10	1hy	948	q
+국빈식당	10	1gx	ccv	q
+나래식당	10	1fo	cdt	q
+바다네가든	10	1iw	d06	q
+산수사철가든	10	1ca	b4w	q
+수정집	10	1ft	caz	q
+원두막	10	1ji	fj9	q
+육각정가든	10	3bx	cwg	q
+은성식당	10	1fj	cen	q
+이가네가든	10	1lm	d16	q
+이은희해물 전문점	10	1hb	c8w	q
+전원식당	10	1fc	ccx	q
+이가네옛날짜장	11	1hr	d3c	q
+나래식당	13	1f4	ccy	q
+주막집	0	rxz	11qn	r
+희양산염소	10	s25	11vm	r
+금천숯불뒷고기	0	iy1	m4	s
+꼬꼬닭마을	0	irq	5n	s
+꽃돼지생삼겹살	0	izv	kd	s
+미녀돼지고깃집	0	iyn	tu	s
+삼영부속구이	0	iwg	ov	s
+조아조아고기먹자	0	iow	6b	s
+맥시칸양념통닭영운체인점	4	ipt	5n	s
+조치원파닭 3호점	4	iwm	q5	s
+초닭	4	ixp	q2	s
+치킨본부영운점	4	izk	qz	s
+명동해물，아구찜	6	iol	1b	s
+어부횟집	6	iwp	qo	s
+청주활어	6	ipl	77	s
+송어마을	7	iss	5h	s
+엄마감자탕	8	ipv	33	s
+우리순대	8	iz1	ks	s
+교차로기사식당	10	ixc	ra	s
+바다와육지	10	iwr	na	s
+산마을	10	itx	gx	s
+송정낙지칼국수	10	ix8	nm	s
+연일염소탕	10	ivj	lg	s
+영원식당	10	ip6	74	s
+우정손순두부	10	ior	c3	s
+토박이	10	irv	bz	s
+휴게소영운점	10	irv	bz	s
+1키로탕수육청주영운점	11	irv	bz	s
+월드컵짬뽕	11	in5	5k	s
+맛사랑	13	iqx	b1	s
+자연요리연구소오감	13	iow	6b	s
+행복마루	13	iws	oh	s
+피자클래스제로	14	ioh	1s	s
+돼지게티상당점	15	iyx	j0	s
+헝그리브라더스필라프앤파스타영운점	15	irv	bz	s
+바람의노래식당	10	2zz	2gu	t
+안골황토방식당	10	33v	2id	t
+강남집	0	js4	c7	u
+고기있수다	0	jti	f4	u
+고향축산물불고기	0	jr3	hd	u
+구이구이쪽갈비	0	jqz	f1	u
+대한불고기/대한축산물	0	k07	ah	u
+돼지도있소	0	jym	11b	u
+명암갈비	0	kbe	uq	u
+소굽소굽	0	jqp	fu	u
+순대네국밥집	0	jrh	hn	u
+약속	0	kbe	uq	u
+장자촌생고기 전문점	0	jqp	h5	u
+진천집생고기	0	jru	i0	u
+태산생고기	0	jyg	ym	u
+팔복상회	0	jrq	d8	u
+한일석갈비	0	k19	cv	u
+바른육회	1	js4	e4	u
+증평인삼한우 전문점	1	jur	f1	u
+순삭곱창 청주금천점	2	js4	c7	u
+황소곱창	2	js4	c7	u
+야생토종닭	3	k0y	c9	u
+참숯닭갈비	3	jqz	f1	u
+타짜오리하우스	3	kbe	uq	u
+히어로닭발	3	jud	fy	u
+교촌치킨금천 광장점	4	jsw	gu	u
+네네치킨용담 광장점	4	jta	fn	u
+노랑통닭 금천점	4	jtw	e6	u
+다사랑치킨&피자 금천점	4	jtd	du	u
+아이벗치킨금천.용담점	4	k04	pp	u
+푸라닭 청주금천점	4	kbe	uq	u
+가장맛있는족발금천 광장점	5	jsf	g2	u
+족발야시장금천 광장점	5	jtl	ek	u
+괴강매운탕	6	k0t	f6	u
+괴강민물매운탕	6	k0y	et	u
+백마강참숯민물장어	6	kbe	uq	u
+섯다장어	6	jzb	ba	u
+충북송어직판장 금천점	6	jxf	ce	u
+팔팔장어	6	jvk	da	u
+미소야	7	jtz	gw	u
+성진상회	7	kbe	uq	u
+소소리	7	ka8	p5	u
+스시이안앤 청주금천점	7	jt7	eb	u
+철길부산집 청주금천점	7	jrk	fg	u
+안동본가국밥	8	jsx	bf	u
+최씨고집양평해장국금천 광장점	8	jsq	cj	u
+보말진칼국수김밥 청주금천점	9	jqn	fu	u
+양푼국수집	9	jqz	f1	u
+영월관한상칼국수	9	kbe	uq	u
+우동의신	9	jsf	g2	u
+정우동	9	jud	fy	u
+칡냉면땡기는날	9	jsw	gu	u
+감성포차별밤노가리	10	jrj	dr	u
+꽃게주는보리밥명암점	10	kbd	st	u
+달마설렁탕&숯불갈비금천 광장점	10	jsv	er	u
+더맛있는족발보쌈금천 광장점	10	jrk	fg	u
+뚝배기감자탕	10	jvk	da	u
+맹여사옛날만두찐빵	10	jqa	gv	u
+명장복국 청주금천점	10	jt8	bx	u
+본죽&비빔밥금천용담점	10	jqp	fu	u
+샤브마니아명암 타워점	10	kbe	uq	u
+선화식당	10	juy	99	u
+소플러스명암호수점	10	k9e	tn	u
+싱싱산꼼장어	10	js4	c7	u
+연탄집	10	jyo	dm	u
+오뚜기대성식당	10	k1g	b0	u
+육즙공간	10	jsl	ip	u
+을찌로가맥청주금천 광장점	10	jsf	g2	u
+일차로영양탕	10	jy6	da	u
+일층	10	jta	fn	u
+일품대패	10	jwo	b9	u
+전쉐프의찬	10	js7	ic	u
+정드림흑염소 청주금천점	10	jtt	dg	u
+쾨강송어회	10	jzy	db	u
+포차중문	10	jqz	f1	u
+표가네명품순두부용담 광장점	10	jtr	c3	u
+풍경한상	10	kkg	pz	u
+한국집금천 광장점	10	jrj	dr	u
+한솥도시락 금천점	10	jse	h2	u
+한양식당명암레이크점	10	kbd	st	u
+해물부추칼국수랑만두	10	k0m	6j	u
+헤라닭발야식	10	jqz	f1	u
+동보성	11	kbd	st	u
+래미향	11	js7	ic	u
+브라더짬뽕	11	jtz	gw	u
+샹츠마라청주점	12	jse	h2	u
+광장김밥떡볶이	13	jse	h2	u
+미소김밥	13	jxh	71	u
+봉구스밥버거	13	jse	h2	u
+불닭발땡초동대문엽기떡볶이 청주금천점	13	jqa	gv	u
+신기떡볶이 청담동	13	k0v	xe	u
+신전떡볶이 금천점	13	jud	fy	u
+쌀똑핫도그in떡볶이청주호미지구점	13	k0v	xe	u
+오늘;김밥	13	jud	fy	u
+지니야김밥	13	jqp	fu	u
+현이네가정손만두	13	jy1	5a	u
+긱스피자	14	jsh	d1	u
+맘스터치용담점	14	jr3	hd	u
+푸드핏	14	jtz	gw	u
+피자스쿨 금천점	14	jub	kk	u
+인더키친	15	kbd	st	u
+작은이태리	15	kbe	uq	u
+훗스테이크청주점	15	ka5	119	u
+두끼떡볶이알차 금천점	17	jse	h2	u
+갈골집 용암점	0	ire	k6	v
+갈골집동남지구점	0	iko	1bj	v
+갓갈비청주동남지구점	0	imf	1bx	v
+갓성비소고기청주점	0	ivq	10f	v
+고기관	0	ilp	a4	v
+고기굽는정육식당	0	ifl	cg	v
+고기궁전	0	imr	n5	v
+고깃집;용박골	0	iuh	21z	v
+고깃집아저씨	0	ib3	l5	v
+고돼지 용암점	0	ikt	b3	v
+고산축산물불고기	0	ig4	5y	v
+그리고고기	0	iqj	j8	v
+금대솔정육점생고기	0	ij0	1am	v
+낙가정갈비	0	imx	19t	v
+남영동양문청주동남지구점	0	iko	1bj	v
+달봉이	0	ine	hx	v
+닭장	0	iu7	nt	v
+담꾸소소고기화로	0	iko	1bj	v
+대가돈구이	0	in5	i4	v
+대구칠성뭉티기	0	ilw	1aq	v
+대패고집동남지구점	0	huj	1hq	v
+대학로오징어보쌈	0	in1	176	v
+대한민국갈비	0	i72	12f	v
+더덕솥뚜껑삼겹살	0	hrx	eo	v
+도담생고기	0	il8	ji	v
+돈대박	0	hy1	kr	v
+돈우정숯불생갈비	0	ivl	xy	v
+돈이돼지	0	hro	18x	v
+돼지꿈	0	ipt	my	v
+돼지만정육점식당	0	isa	l6	v
+랑성오리	0	igy	2d	v
+마장동김씨동남지구점	0	ilw	1aq	v
+명성생고기축산물	0	j93	1eb	v
+명장복국 용암점	0	if1	9	v
+박가네등갈비동남지구	0	ifk	1a0	v
+봉용불고기용암	0	ixu	ye	v
+봉팔이한우한마리돼지한마리	0	i7b	128	v
+불만난돼지	0	hzp	h8	v
+불타는구공탄	0	iyt	1af	v
+삼사-월	0	ikf	1dl	v
+세원한우곱창	0	ipz	nt	v
+소문난생고기	0	hv7	gt	v
+수암골쪽갈비마을 용암점	0	i15	bo	v
+수육당	0	hyc	fu	v
+숙성고기육칠이 용암점	0	hzv	gf	v
+시골생고기 본점	0	it6	qq	v
+아재갈비	0	i1p	d3	v
+양평동장군집	0	huo	qw	v
+오돈생고기	0	ijs	1ea	v
+오리대감	0	hzg	hn	v
+오월가든석갈비	0	hxo	6x	v
+왕차돌용암 광장점	0	i0q	bb	v
+용암불고기	0	ins	r0	v
+용암생고기시오야끼	0	hxp	l8	v
+용암식당	0	hu4	ad	v
+우돈명가	0	htl	rz	v
+우보천리	0	iq3	ip	v
+윤가네갈비	0	hx1	dj	v
+음메하면돼지	0	i7r	13d	v
+임대장동남지구점	0	ik8	1an	v
+임지훈의시골생고기 동남점	0	io8	16t	v
+임지훈의시골생고기동남지구점	0	io8	16t	v
+장가네참숯뒷고기	0	i2j	71	v
+진천집생고기 용암점	0	i42	b4	v
+참살이오리 전문점	0	iwm	w4	v
+참숯구이 전문점	0	iwt	13m	v
+참숯석갈비촌	0	i1y	cj	v
+청렴	0	imh	18x	v
+통통쪽갈비	0	iko	1bj	v
+파삼672	0	imj	mc	v
+팔복상회	0	hzm	8u	v
+팔팔돼지	0	hwv	l9	v
+푸줏간고기도시락 용암점	0	iyz	1b3	v
+한마음정육식당 동남점	0	ilp	189	v
+한미육	0	ij9	1ca	v
+향천생고기	0	hzt	i7	v
+호랭이갈비집	0	iq7	mf	v
+홍싸리	0	ijr	1c7	v
+화곱돌생고기	0	i0l	h0	v
+화담석갈비	0	ivw	12c	v
+황금촌	0	iko	a8	v
+황제왕갈비왕냉면	0	ixd	xm	v
+경아육회	1	if8	1aa	v
+공감육회	1	ik2	19h	v
+대성정육식당	1	irs	t8	v
+용정한우포차	1	ir8	q8	v
+육회바른연어청주 동남점	1	io5	1d9	v
+홍경한우촌	1	hta	g8	v
+7080두진한우생곱창	2	ipg	hz	v
+곱분이곱창동남지구점	2	ilb	1cu	v
+군자대한곱창청주 동남점	2	ilp	189	v
+대구반야월막창동남지구점	2	imh	18x	v
+두진한우생곱창구이	2	hyg	ez	v
+만세곱창동남지구점	2	ik8	1an	v
+벽돌곱창동남지구점	2	imh	18x	v
+연막창동남지구점	2	ilp	189	v
+초대창청주동남지구점	2	imx	19t	v
+호곱창	2	iko	1bj	v
+공덕닭발왕	3	ilb	1cu	v
+광수생각춘천닭갈비	3	iwf	136	v
+닭발용암점 코리아	3	i1y	cj	v
+동면닭갈비	3	ivp	zd	v
+미미참숯닭갈비	3	iq8	ng	v
+별난닭갈비 용암점	3	i4p	87	v
+산야초오리백숙	3	io8	hd	v
+석호네닭발동남지구용정점	3	ino	18h	v
+성화옻닭 용암점	3	ir2	p3	v
+신후다닭발	3	hvg	pu	v
+심쿵닭발	3	iwm	11n	v
+정닭갈비	3	iqv	18e	v
+지완이네우연닭갈비	3	ipy	m5	v
+진미춘천닭갈비	3	hz7	j1	v
+치즈를사랑한찜닭	3	i0e	hc	v
+하정아동충하초오리골	3	hy0	eh	v
+60계치킨용암 금천점	4	inp	pi	v
+가마치통닭 용암점	4	hyc	nq	v
+가마치통닭동남지구점	4	j2b	1ig	v
+경아두마리치킨 용암점	4	il2	a6	v
+고수닭 동남점	4	iit	15d	v
+교촌치킨동남지구점	4	ina	17r	v
+교촌치킨용암 1호점	4	ixb	106	v
+교촌치킨용암2호	4	htk	gy	v
+굽네치킨 용암점	4	imk	ii	v
+굽네치킨동남지구점	4	ihw	1lx	v
+기영이숯불두마리치킨청주 용암점	4	i5o	4b	v
+깻잎두마리치킨청주 1호점	4	ij7	bc	v
+꼬끼오옛날통닭	4	iov	pg	v
+노랑통닭 용암점	4	ikj	93	v
+놀부옛날통닭	4	i8e	81	v
+누구나홀딱반한닭청주동남지구점	4	ije	1el	v
+다사랑치킨청주 동남점	4	hqh	17x	v
+동근이숯불두마리치킨	4	hyc	nq	v
+또래오래동남방서점	4	iuc	1k8	v
+로렌드치킨 용암점	4	i2j	pv	v
+맥시칸치킨 용암점	4	j53	17c	v
+멕시카나 용암점	4	ile	a4	v
+멕시카나청주동남지구점	4	isd	1ge	v
+멕시칸치킨호프	4	i6f	n8	v
+방방파닭 용암점	4	i6f	11o	v
+복치킨하우스	4	hu1	1mq	v
+복치킨하우스 2호점	4	ig7	1i3	v
+부어치킨금천 용암점	4	il9	ct	v
+부여상회	4	img	bv	v
+비비큐청주 용암점	4	ire	k6	v
+비비큐청주방서 용암점	4	hwr	ia	v
+비에이치씨동남지구점	4	ils	1ds	v
+비에이치씨청주 용암점	4	im2	pu	v
+비에이치씨치킨방서 동남점	4	hv6	q3	v
+삼덕통닭용암 광장점	4	i2j	9f	v
+석호네닭발 용암점	4	i2g	dl	v
+세원양념치킨	4	i43	wf	v
+아라치치킨용암 금천점	4	ike	jz	v
+아이벗치킨 용암점	4	ip8	n1	v
+왕천파닭 용암점	4	iko	jr	v
+왕천파닭동남지구점	4	ij9	1ca	v
+지코바동남지구점	4	iod	18d	v
+지코바숯불양념치킨	4	igu	3f	v
+징기스칸 용암점	4	ib3	l5	v
+처갓집양념치킨 용암점	4	i1l	ik	v
+처갓집양념치킨동남지구점	4	ihw	1lx	v
+청년치킨	4	iom	pu	v
+치킨신드롬용암 1호점	4	i84	3s	v
+파닭참잘하는집동남방서점	4	ihl	18i	v
+파닭파닭1510	4	i10	t	v
+페리카나치킨 용암점	4	hwp	e5	v
+푸라닭청주 용암점	4	iig	m4	v
+하하푸드	4	iip	lo	v
+행운치킨호프	4	ihj	av	v
+허브컵치킨	4	i7e	1nt	v
+호식이두마리치킨 용암점	4	iz6	19r	v
+가장맛있는족발 용암점	5	i1f	bz	v
+가장맛있는족발용암동남지구점	5	ijr	1c7	v
+기품있는족발	5	in5	i4	v
+달밤족발동남 직영점	5	ip8	1a3	v
+마왕족발	5	isn	lm	v
+완미족발	5	ijc	1e0	v
+용암동족발명장	5	ihh	5j	v
+으뜸왕족발	5	hx6	ir	v
+족도리청주 용암점	5	iy4	11j	v
+족발로일등하는집청주 용암점	5	i02	13	v
+족발명장	5	ihh	5j	v
+호랑이족발청주상당점	5	im2	n1	v
+가마솥추어매운탕	6	igl	ay	v
+갑돌이	6	iqi	of	v
+강금옥쭈꾸미	6	iko	1bj	v
+군산활어회	6	htu	b0	v
+굴세상	6	iv9	zq	v
+꼬막태 용암점	6	i1r	7z	v
+나주홍어 전문점	6	imu	i9	v
+마라도횟집	6	inr	md	v
+마산오동동아구찜	6	iyg	118	v
+바다회수산	6	iqk	19x	v
+별미아구찜	6	iow	id	v
+비금도횟집	6	hys	il	v
+산더미	6	io0	fo	v
+성산아구찜	6	i5z	4d	v
+송하	6	hxs	jg	v
+엄박사포장전문	6	io9	os	v
+용암수산	6	iqx	mi	v
+우럭한마리	6	i4i	3v	v
+월매아구찜	6	ith	pz	v
+인생아구찜청주 용암점	6	i75	3g	v
+일품풍천장어	6	hyd	j9	v
+조개바다	6	hzg	9z	v
+좋은남자회사랑	6	huj	tq	v
+지성이해물찜	6	igz	31	v
+진설미	6	hwz	ij	v
+최가네풍천민물장어	6	iip	lo	v
+최고집민물장어	6	i7z	13t	v
+택이네조개전골청주 동남점	6	ik8	1an	v
+하마네아구찜청주점	6	int	167	v
+하이벳수산	6	id7	l	v
+항아리짜글이송어비빔회	6	in3	cb	v
+황제명태명가	6	izu	10f	v
+회짱	6	hvt	g0	v
+1990야끼니꾸도쿄화로청주동남지구점	7	imh	18x	v
+간장나라초밥공주	7	i08	2f	v
+기소야	7	ix4	18q	v
+다이닝미향	7	ho2	136	v
+다이닝야경동남지구점	7	ik2	19h	v
+단풍이야기	7	iey	19l	v
+더오징어더참치	7	i93	xk	v
+맛있는스시	7	irg	191	v
+미소야 용암점	7	i42	b4	v
+바른초밥청주 동남점	7	ilb	1cu	v
+범카츠청주 동남점	7	ilw	1aq	v
+사랑회	7	him	133	v
+삿포로숲카레	7	ijq	1fu	v
+소코아청주 동남점	7	ioo	186	v
+스시쿄다이	7	ioz	180	v
+시미집	7	ilp	189	v
+야키토리동작청주동남지구점	7	ik2	19h	v
+오니아이요	7	ikh	16b	v
+오쿠만	7	iod	18d	v
+용암동원참치	7	i28	91	v
+유미초밥청주 동남점	7	io5	1d9	v
+육회한사시미동남지구점	7	hwc	ct	v
+제이커틀렛	7	ia3	qx	v
+참인사참치에인생을건사나이	7	ila	148	v
+참치마트 본점	7	ilb	1cu	v
+참치와친구들	7	i2j	8l	v
+참치타임	7	i2t	d2	v
+카츠동남	7	ilp	189	v
+팔팔어시장 용암점	7	itb	me	v
+하나비	7	ino	18h	v
+해리초밥	7	ilb	p3	v
+해진미	7	inl	1b3	v
+행복카세	7	im5	13t	v
+혜화동돈까스극장청주 용암점	7	in5	i4	v
+홍익돈까스	7	idy	p	v
+24시전주명가콩나물국밥	8	i2w	6e	v
+개성해장국	8	j95	1et	v
+광안천지식당	8	j0k	15l	v
+국보순대	8	iqr	lo	v
+김치찜명가 용암점	8	hvl	kg	v
+남다른감자탕 용암점	8	hyp	ch	v
+남일해장국	8	is2	kx	v
+놀부부대찌개&철판구이	8	i3o	7q	v
+도도레시피뼈해장국 용암점	8	hz4	ah	v
+땅스부대찌개 용암점	8	i2j	pv	v
+마지고향순대	8	iy3	106	v
+바다향해물전골돌구어	8	ive	11g	v
+병천토종순대	8	hvx	h0	v
+삼산회관	8	ilw	1aq	v
+서문해장국	8	ixn	10n	v
+서문해장국2	8	hsy	ap	v
+서문해장국용암분점	8	hsy	ap	v
+서민등뼈찜ㆍ감자탕 동남점	8	ino	18h	v
+서울녹각삼계탕	8	izf	18h	v
+소보양본가 용암점	8	j2a	13k	v
+수유리혼밥왕&국제시장국밥	8	isp	ry	v
+수한우곰탕	8	hvm	gb	v
+신촌설렁탕	8	i0b	84	v
+아부찌부대찌개청주점	8	i0b	i7	v
+옛날순대	8	i6f	11o	v
+오복추어탕	8	iod	rk	v
+은혜감자탕	8	ilq	k2	v
+이경미감자탕	8	i0g	ee	v
+재석이네순대어묵	8	hqx	1hu	v
+전주추어탕	8	hvc	ks	v
+전주팔미콩나물국밥 용암점	8	i0b	84	v
+전주현대옥청주동남지구점	8	imm	1eg	v
+정다운감자탕	8	hvj	oj	v
+찌개공방상당점	8	iyz	1b3	v
+최씨고집양평해장국.뼈해장국용암 광장점	8	i0q	bb	v
+최씨고집양평해장국;뼈해장국동남지구점	8	ilw	1aq	v
+한우내장탕	8	ilw	1aq	v
+활력추어탕	8	hye	b2	v
+황토방뼈해장국	8	hue	r7	v
+고향홍굴부추칼국수	9	htp	sf	v
+꾸석지돌판한우동남지구점	9	ikt	161	v
+등촌샤브칼국수동남지구점	9	ilb	1cu	v
+막내네손칼국수	9	ht6	eo	v
+밀킹해물칼국수	9	imz	kd	v
+부민세숫대야냉면용암동	9	imt	h6	v
+삼색웰빙칼국수	9	ikc	o3	v
+서리서리	9	ijq	1gz	v
+서울칼국수	9	ime	at	v
+세미바지락칼국수	9	iif	ld	v
+시골할머니손칼국수	9	igr	3p	v
+얼큰이공주칼국수	9	ijh	5n	v
+원조공주칼국수	9	hvm	lh	v
+장터칼국수	9	hwo	tu	v
+즘심엔칼국수	9	hsp	c7	v
+채우리국수	9	i1l	ik	v
+천하장사세수대야냉면	9	imy	bs	v
+청주본우동	9	ifv	57	v
+칡냉면땡기는날	9	iac	22	v
+칡냉면비빔밥1번가	9	il4	mk	v
+평양손만두.냉면	9	itn	pg	v
+043라운지	10	hyp	7c	v
+가마솥순대국밥청주 용암점	10	i2m	bs	v
+가족식당	10	hvg	fr	v
+강남포차	10	i0b	84	v
+강촌	10	ikz	6j	v
+거북이	10	iit	17j	v
+경아식당동남지구점	10	inl	1b3	v
+고성동태명가	10	hx4	3w	v
+고요 동남점	10	ijs	16t	v
+고향뼈찜백반	10	j1b	194	v
+굴천지 용암점	10	hk7	13y	v
+궁채	10	ix4	18q	v
+김가네	10	i1i	8h	v
+꽃집밸류	10	hxq	lz	v
+낭성산마루	10	iop	me	v
+누떡당동남지구점	10	inl	1b3	v
+다온	10	ilb	1cu	v
+다온밥상	10	ip5	iw	v
+달리는려석들용암 동남점	10	imb	mo	v
+달마설렁탕&숯불갈비 용암점	10	isd	pt	v
+담소	10	ioo	18x	v
+담터	10	ir1	jq	v
+대박집	10	iws	10p	v
+대성가마솥두루치기	10	ise	rm	v
+대연대패삼겹살	10	i03	aq	v
+대영이네	10	hvz	fp	v
+대천해물촌	10	i7z	13t	v
+더족쌈	10	irg	lq	v
+도가네대패삼겹살	10	ise	rm	v
+동남식당	10	ime	at	v
+동이동이	10	ii5	aj	v
+두꺼비식당	10	ilb	1cu	v
+두찜청주 용암점	10	ion	i1	v
+들마루	10	ivb	xh	v
+따식이네	10	iyn	1av	v
+뚱's푸드	10	iml	8p	v
+뜨굽지꼼장어	10	isa	l6	v
+마루족발보쌈	10	ioz	hd	v
+마루청주동남지구 본점	10	ine	16k	v
+마실	10	imr	lb	v
+만나밥상	10	ikl	na	v
+만나식당	10	i04	gn	v
+만석집	10	ik8	1an	v
+맛깔참죽	10	j0k	15l	v
+맛지비재	10	hx0	1ir	v
+명사십리	10	hz6	fo	v
+명작카세	10	j0k	15l	v
+명호식당	10	j0r	189	v
+모도리동네포차 용암점	10	hzu	cn	v
+무궁화주택청주동남지구점	10	ik8	1an	v
+무쇠판지지미	10	hwv	l9	v
+문숙이네보리밥&김밥	10	iop	me	v
+미남회포차	10	imb	jr	v
+미당	10	hy8	eq	v
+미분당청주동남지구점	10	io5	1d9	v
+미식가닭 본점	10	im9	9l	v
+미인계 동남점	10	ils	1ds	v
+반지하 동남점	10	ilp	189	v
+밤페이지	10	iku	14o	v
+밥주세요	10	ip3	sj	v
+밥풀릭스 용암점	10	hzp	h8	v
+방이옥청주 동남점	10	ilw	1aq	v
+방탄부대찌개용암동 본점	10	i2f	3t	v
+백송푸드	10	i02	13	v
+백운식당	10	ivp	zd	v
+별촌숯불닭갈비	10	hxk	j9	v
+보양미역국청주 용암점	10	imb	7v	v
+보은뚝배기해장국	10	im3	kl	v
+복댕이맛집	10	ilp	a4	v
+복받어유	10	hza	bx	v
+본가감자탕해장국 용암점	10	i7n	131	v
+본도시락청주 동남점	10	in1	176	v
+본죽&비빔밥용암현대점	10	i35	cf	v
+본죽&비빔밥카페청주 동남점	10	ijq	1gz	v
+봉명가닭도리탕용암 금천점	10	imj	mc	v
+봉평메밀	10	hvw	os	v
+뼈의전설	10	iy9	yw	v
+산촌흑염소	10	imm	k3	v
+상군집	10	ifx	8n	v
+새벽집bythe푸드샵	10	iwr	zb	v
+샤브마니아 동남점	10	ij0	1am	v
+서대골	10	ipj	lo	v
+서연이네	10	ioo	rx	v
+설봉아구탕찜	10	i3u	9y	v
+세원아구찜해물탕	10	i6f	11o	v
+소문난오리궁댕이	10	hzm	g6	v
+속리산염소요리 전문점	10	iov	qv	v
+송자의밥상	10	ijq	1gz	v
+수제햄고래부대찌개동남지구점	10	ipy	1ag	v
+신날개	10	ilz	o7	v
+신발가게 본점	10	ioc	17g	v
+신토불이	10	i6f	11o	v
+씨스페이스 용암점	10	img	bv	v
+아저씨네과일가게	10	hxf	mg	v
+야래	10	i3u	9y	v
+양은이네용암동점	10	isl	qs	v
+양지보리밥	10	hxd	eu	v
+에스	10	ilb	1cu	v
+에스에이치에프앤비	10	imf	1bx	v
+에이원바	10	hqq	cf	v
+에이치엔	10	ijy	ae	v
+열정푸드	10	hvj	cv	v
+예나	10	ix4	18q	v
+온	10	ipn	174	v
+온유당	10	iql	183	v
+옹골촌할머니족발보쌈	10	i5d	46	v
+와사비톡톡	10	ik2	19h	v
+용암골	10	j8x	1dd	v
+용암꼬치	10	ioo	rx	v
+용암동일번지	10	i2j	8l	v
+우담뜰	10	ix3	z3	v
+우렁골	10	hyx	ff	v
+우리식당	10	hvr	nq	v
+우이락청주동남지구점	10	imf	1bx	v
+우짱베기 용암점	10	iqj	j8	v
+울대마을	10	hwj	i1	v
+웍쟁이	10	isv	op	v
+유턴	10	iwm	11n	v
+육교	10	io0	197	v
+육선회관동남지구점	10	ilp	189	v
+육식사관학교청주 용암점	10	iqx	px	v
+육이	10	imh	18x	v
+윤가네식당	10	i1n	32	v
+윤뚱	10	ikf	1dl	v
+이모네	10	in2	lm	v
+이산각	10	ixo	121	v
+이치센	10	inc	gc	v
+인생고깃집 용암점	10	hyc	nq	v
+일품대패	10	hxt	bd	v
+잡담	10	ihw	1lx	v
+장인식당	10	hwl	ev	v
+장터	10	hzh	au	v
+정가네	10	ish	sc	v
+정드림흑염소청주 용암점	10	i3o	7q	v
+정성가득	10	ilz	o7	v
+정성의한끼대접	10	hm1	17h	v
+제이엠하우스	10	iri	tk	v
+제주해물알찜 용암점	10	iki	6t	v
+제주향기	10	ilp	189	v
+조은집왕족발보쌈	10	huj	tq	v
+진1926청주 동남점	10	imx	19t	v
+짜글이대가&뽁순이볶음밥 용암점	10	inf	ok	v
+청년	10	htx	cj	v
+청담	10	iko	1bj	v
+청미한식밥상	10	iej	d	v
+청석분식&수제돈까스	10	ike	jz	v
+청솔통닭닭발	10	ir1	la	v
+청아연	10	hug	qg	v
+청주왕족발보쌈	10	inw	li	v
+청주홀덤킹덤용암광장	10	i2j	71	v
+초뺑이	10	ilb	1cu	v
+커다란족발보쌈	10	ijh	172	v
+케이엠쥐엠청주동남지구점	10	imf	1bx	v
+킹스클럽	10	hzg	9z	v
+탐족족발보쌈청주용암 본점	10	iqt	or	v
+태상정	10	imf	1bx	v
+토종황토생삼겹살	10	i0t	29	v
+편백회관	10	hzt	b4	v
+평화로운집동남지구점	10	ilb	1cu	v
+포항어시장	10	i72	133	v
+퐁당동남지구점	10	ilw	1aq	v
+프렌즈식당	10	hhy	13l	v
+하누래	10	ijr	1c7	v
+한솥도시락	10	hx1	n9	v
+한솥도시락청주동남지구점	10	ijq	1gz	v
+한식대장 용암점	10	j45	17q	v
+한옥정원	10	ipy	17e	v
+핫쭈	10	i3b	3r	v
+해가한정식	10	iyz	136	v
+해뜨는닭마을	10	ht4	fg	v
+해주아구찜;쭈꾸미	10	i6t	12r	v
+행복식당	10	io8	hd	v
+행복한집	10	hpu	yp	v
+헤즈업동남지구점	10	ilb	1cu	v
+혜진이네눌림이네꼬기왕	10	irp	sl	v
+호야	10	ihn	169	v
+홍기와집동남지구 본점	10	iqx	19o	v
+홍등식당	10	isc	qh	v
+홍포차	10	iko	jr	v
+황금돼지감자탕	10	i8w	cm	v
+회오리회포차	10	ijr	1c7	v
+흥원식당	10	hyp	f6	v
+희돈	10	ib3	l5	v
+25시반점 용암점	11	it3	m5	v
+뉴월드양꼬치	11	isu	lw	v
+니하오	11	io5	ls	v
+대기만성동남지구점1	11	hsh	14t	v
+대기만성동남지구점2	11	hsq	14n	v
+대왕성	11	i45	8r	v
+대흥반점	11	ikk	io	v
+동남반점	11	j1p	19w	v
+만리성	11	hw8	ds	v
+사천성	11	j2q	171	v
+상하이객잔 용암점	11	i2t	d2	v
+순흥짬뽕 동남점	11	ije	14h	v
+신짬뽕나라	11	in3	cb	v
+양꼬치1984	11	hzf	ir	v
+용궁중화요리	11	iqy	tk	v
+용암반점	11	inh	e4	v
+월광	11	imh	18x	v
+이비가짬뽕	11	hzi	dh	v
+조기종의향미각	11	ilb	1cu	v
+조선반점	11	huo	m8	v
+조선반점 2호점	11	iwb	117	v
+중대장	11	i99	4t	v
+진교동짬뽕	11	inl	g0	v
+짬뽕애	11	iqi	uc	v
+짬뽕지존동남지구점	11	ilp	189	v
+착한양꼬치	11	ijl	1dq	v
+챠이팔사	11	j8t	1cw	v
+칭다오양꼬치	11	ij0	1am	v
+태원	11	ilw	1aq	v
+태풍반점	11	itj	mo	v
+팬더짬뽕 전문점	11	ipn	pu	v
+라와마라탕	12	hxe	gk	v
+진향원마라탕	12	io3	1c0	v
+찐하오마라탕	12	inl	1b3	v
+천미마라탕	12	i8v	kz	v
+초원마라탕	12	inw	li	v
+최애마라 본점	12	iik	aq	v
+춘리마라탕	12	ino	hq	v
+탕화쿵푸마라탕	12	ijq	1gz	v
+공원상회	13	j3z	17d	v
+길동우동	13	imx	19t	v
+김밥나라	13	i61	9j	v
+김밥나라 동남점	13	io0	197	v
+김밥세상	13	ioo	t0	v
+김밥이야기	13	ixa	14w	v
+김밥천국	13	i9p	ak	v
+김밥천국	13	i93	xk	v
+김밥천국 동남점	13	isd	1ge	v
+김밥타임	13	hy1	kr	v
+네네치킨앤봉구스밥버거용암 행복점	13	i9i	3i	v
+놀러와분식	13	i9u	3z	v
+다모아분식	13	ik1	ns	v
+달토끼의떡볶이흡입구역	13	ilb	p3	v
+댕댕마을	13	imy	p8	v
+더만나꼬마김밥	13	hu7	ql	v
+덕화주막	13	i6j	13d	v
+두가지떡볶이청주 동남점	13	irh	1jy	v
+둥이네떡볶이	13	ihj	kz	v
+떡군이네떡볶이 용암점	13	igu	3f	v
+떡볶이는여기야	13	ioo	rx	v
+또또꼬마김밥청주 동남점	13	inl	1b3	v
+리한이네	13	j5r	193	v
+만두가	13	j1b	16o	v
+만두부인	13	i0o	hn	v
+만두빚다	13	hxx	an	v
+맛있는김밥	13	hom	16n	v
+먹어야산다	13	i2j	pv	v
+메가요거트 용암점	13	ig2	ag	v
+멜로우모먼트	13	hqx	1hu	v
+모락로제떡볶이&닭강정	13	iqi	uc	v
+모퉁이공방카페	13	hub	an	v
+문의면공주떡볶이12	13	j2a	1cj	v
+미쁘당	13	imm	1eg	v
+벌떡청주 용암점	13	imr	n5	v
+봉스꼬마김밥봉'S 용암점	13	i43	wf	v
+북문로떡볶이상당점 롯데마트	13	ix4	18q	v
+불닭발땡초엽기떡볶이청주동남점 동대문	13	ip7	1bm	v
+샐러픽동남지구점	13	io5	1d9	v
+속편한만두	13	i75	3g	v
+스텔라떡볶이충북청주 용암점	13	iv9	12a	v
+신나고왕만두	13	ht6	ea	v
+신성당 동남점	13	i4l	1p3	v
+신전떡볶이	13	ilt	pl	v
+썬쓰키친	13	j5d	17q	v
+얌샘김밥청주 동남점	13	ijq	1gz	v
+역전엘베강	13	hxg	kg	v
+오케이김밥	13	iiz	kw	v
+옥이분식	13	hu2	rc	v
+와글와글댕댕	13	ib3	l5	v
+요아정청주 용암점	13	htc	sv	v
+용암분식	13	hqx	1hu	v
+용우동 동남점	13	io5	1d9	v
+용우동 용암점	13	hzc	jm	v
+우리할매떡볶이	13	iu2	zf	v
+원떡국물떡볶이.닭발	13	ilk	nq	v
+원조호떡집	13	ikz	1eq	v
+유담	13	j1q	17v	v
+이배달마약삼겹떡볶이상당구점	13	ikv	om	v
+이쁜이떡볶이	13	i1l	ik	v
+이여사엄마손만두	13	isc	qh	v
+입이즐거운그만두 용암점	13	hvr	p6	v
+장미분식	13	ije	1el	v
+정성한줄	13	iuc	1k8	v
+쫄봉이네	13	itb	nh	v
+청주왕숯불닭갈비	13	i00	hx	v
+칠사7/4떡뽀끼	13	ii6	lq	v
+카페보타닉120	13	i7i	12q	v
+카페폼	13	iqx	u7	v
+캠토 용암점	13	hv8	mm	v
+한잎꼬마김밥청주 동남점	13	hrt	1cv	v
+햇살머믄꼬마김밥 용암점	13	iup	11d	v
+7번가피자 용암점	14	ijk	kk	v
+네오피자	14	iju	b9	v
+노모어피자청주 용암점	14	ip7	1bm	v
+노브랜드버거동남지구점	14	imx	19t	v
+라바게트용암 금천점	14	ioz	mq	v
+롯데리아 용암점	14	i5s	9u	v
+롯데리아청주 동남점	14	ik2	19h	v
+맘스터치 용암점	14	in5	qa	v
+맘스터치용암2동점	14	hxz	lm	v
+맘스터치청주동남지구점	14	imm	1eg	v
+모찌대왕	14	ip0	19j	v
+미지의케이크	14	j2v	1dg	v
+민푸드	14	il9	ct	v
+바운스무드	14	ils	1ds	v
+버거킹청주 동남점	14	io3	1c0	v
+번쩍피자청주 용암점	14	irx	s9	v
+보틀베어	14	irh	1jy	v
+빡빡버거	14	hvj	cv	v
+산도하우스	14	io5	1d9	v
+아이작푸드	14	ifc	7k	v
+언노운피자 용암점	14	iii	k3	v
+영칼로리포케동남지구 용암점	14	io5	1d9	v
+옥구네피자	14	iny	hj	v
+왓더버거청주 동남점	14	ijq	1gz	v
+움버거앤윙스청주동남지구점	14	ioh	1a8	v
+청년피자용암 수곡점	14	imk	ii	v
+청담	14	inh	e4	v
+코미코미가게	14	hxk	2x	v
+키토곰스테이블	14	hqx	1hu	v
+파파존스피자청주 용암점	14	i0j	hx	v
+프랭크수제버거	14	imw	qo	v
+프레드피자 용암점	14	id3	6p	v
+플렉스피자	14	ih2	bp	v
+피굽남;유떡청주 동남점	14	irh	1jy	v
+피자나라치킨공주청주 용암점	14	inu	176	v
+피자런상당 용암점	14	hvc	dq	v
+피자마루동남지구점	14	isd	1ge	v
+피자먹다&뽕뜨락피자 용암점	14	hzc	jm	v
+피자스쿨 용암점	14	i2j	pv	v
+피자스톰청주 용암점	14	ikc	o3	v
+피자알볼로 용암점	14	io7	sf	v
+피자캣	14	igk	4d	v
+피터컴퍼니	14	imh	18x	v
+해밀	14	iuc	1k8	v
+경희키친	15	ile	a4	v
+남산왕돈까스	15	im3	7h	v
+믹스터	15	iqi	195	v
+바424	15	ii4	177	v
+베어스타코	15	j1q	17v	v
+보노보노웍 용암점	15	hyj	g3	v
+브바청주브루클린바이브 동남점	15	iih	17t	v
+뽀르따멜로	15	ijs	145	v
+삼남매돈까스	15	hqx	1hu	v
+아메리칸타코맨	15	ilm	139	v
+알리케밥	15	hqx	1hu	v
+에스티레스토랑	15	ilw	1aq	v
+오일이	15	ik2	19h	v
+요로네	15	hsv	r7	v
+인브스키친청주점	15	hnr	13f	v
+자연을담은돈까스	15	iju	kd	v
+진'S푸드	15	ino	hq	v
+체리돈까스	15	inl	1b3	v
+테니아	15	hyk	4k	v
+파스타입니다	15	ijk	kk	v
+파스타제작소파스타&필라프 용암점	15	i08	2f	v
+피그네버레스트	15	i0n	jz	v
+호이안식당	15	il2	154	v
+고부기청주 동남점	16	imf	1bx	v
+사이공스퀘어 동남점	16	ijf	1fe	v
+월미당동남지구점	16	ils	1ds	v
+차동	16	ij4	17a	v
+하노이별	16	inl	1b3	v
+더덕솥뚜껑삼겹살	0	j3g	va	w
+미나리생삼겹살&쌈밥	0	jks	1e4	w
+석암생고기	0	jhb	15a	w
+숲속의산양	0	jft	1sg	w
+양궁장가든	0	jgj	1qq	w
+오륙도수산	0	j30	uo	w
+용정진갈비	0	j45	125	w
+용천	0	jen	1t2	w
+장작집	0	j57	x7	w
+조은날	0	jl7	1cy	w
+토방석갈비	0	j3u	113	w
+통통92	0	j5w	z2	w
+햇살촌	0	jkp	19y	w
+곱창나라	2	j60	13z	w
+오닭꼬치	3	jl3	17v	w
+쩡아네닭발	3	jlz	1dw	w
+호미골산삼백숙	3	k2w	1cv	w
+멕시카나청주용정점	4	j09	v7	w
+비발디호프	4	jl1	19a	w
+처갓집양념치킨호미지구점	4	jvs	10x	w
+치킨신드롬용정점	4	jls	19h	w
+홍조닭발	4	j42	vk	w
+려원족발	5	j4u	wp	w
+성화왕족발 금천점	5	j4l	12t	w
+고창장어마을	6	j28	zb	w
+동해바다활어회	6	j2f	x8	w
+목포뻘낙지	6	j3a	y9	w
+삐삐네횟집	6	jbe	1cy	w
+설악동태찜	6	j0e	xo	w
+어보횟집	6	je3	18r	w
+언덕쭈꾸미	6	jg2	1qa	w
+청주횟집	6	j20	yz	w
+하이벳수산	6	jhu	1dg	w
+구름계란덮밥용정 동남점	7	jby	1d3	w
+대관령양푼이동태찌개찜	8	j5a	13t	w
+더존맛감자탕	8	j6t	15w	w
+봉명가순대	8	j4u	wp	w
+일품양평해장국용정점	8	jd1	1ce	w
+청주가마옥설렁탕	8	j3a	vh	w
+한우곰탕예찬	8	jil	13z	w
+공주얼큰이칼국수	9	j0t	us	w
+공주칼국수	9	j8i	17d	w
+용자1	9	j9g	190	w
+용정당우동	9	j4v	xi	w
+일미칼국수	9	j4t	134	w
+칼스토랑	9	jkj	16x	w
+한마당손칼국수	9	j9u	19k	w
+할머니손칼국수	9	jbm	1da	w
+153번길	10	j6m	z7	w
+감동해해물집	10	j2u	tl	w
+길성이 본점	10	jm0	1l3	w
+낭만포차	10	j42	vk	w
+대구왕뽈때기	10	j8r	17q	w
+덮밥파는집	10	jc9	18t	w
+두메산골	10	j4d	12h	w
+막퍼줘	10	j30	uo	w
+몽땅	10	j5m	13h	w
+밥심	10	j17	uh	w
+빈쿨룸상당구점1	10	j1q	v8	w
+살아생전	10	jke	1eh	w
+선프라자컨벤션센터	10	j8k	1kt	w
+술짠	10	j51	13h	w
+시골밥상	10	jkg	1cj	w
+아모르	10	jd7	18x	w
+양이많닭	10	j2m	t9	w
+에스카페	10	j8k	1kt	w
+에이치에스투자개발	10	jj4	1g5	w
+엠씨티한식당	10	jxa	1j4	w
+여울목	10	jhu	14r	w
+오라오라	10	jiw	13o	w
+오리날아	10	jkj	16x	w
+이설옥청주	10	jg3	1tq	w
+자연산버섯마을	10	j42	yc	w
+정담이앤씨	10	jen	1t2	w
+천농장식당	10	jgf	1bf	w
+청주돈포차	10	jlz	1dw	w
+호박이넝쿨째굴러오네	10	jd1	1ce	w
+후끈매운양푼갈비찜	10	j7c	16f	w
+힐링스포츠	10	jj4	1g5	w
+교동짬뽕	11	j49	vy	w
+룡룡팔사	11	jlw	1c5	w
+만리홍	11	jj4	1g5	w
+매화	11	j2i	zv	w
+천리향	11	jid	1ox	w
+청년짬뽕	11	j1a	yf	w
+청주동부반점	11	jds	1bg	w
+신가네매운떡볶이용정점	13	jk1	19l	w
+즐거운소풍	13	jl8	19r	w
+태자손	13	jje	1ep	w
+해맑은꼬마김밥	13	jj2	1eu	w
+디어마이프렌즈	14	jb9	19k	w
+토스트앤커피	14	jkl	1aw	w
+프랭크버거청주용정점	14	jl3	17v	w
+도로시파스타연정용정 금천점	15	j3a	vh	w
+비스트로윤	15	jks	1bf	w
+빈쿨룸상당구점2	15	j1q	v8	w
+푸드 코리아	15	j2c	uq	w
+힐링돈까스청주 본점	15	jjr	1ek	w
+백년손님서서갈비청주점	0	hy1	22l	x
+연희네닭강정운동동 본점	4	hua	1xk	x
+대를잇는밥상	6	hd9	10u	x
+소나무불쭈꾸미청주점	6	hw4	280	x
+싱그레복집	6	hce	z7	x
+곤드레남원추어탕	8	hwy	258	x
+박혜경예담추어명가	10	hw9	294	x
+안골묵집	10	hwy	258	x
+송가네괴산고추만두	13	hcd	yk	x
+투뿔가마솥곰탕	8	i5h	2ii	y
+두부향기	10	ik3	37d	y
+선비묵집	10	icw	2wb	y
+시골집	10	iv9	3kl	y
+월오동묵집	10	jdd	3pc	y
+청주시장례식장운영회주	10	knb	3ht	y
+카페아리아	10	jp8	3no	y
+올바른개성손만두청주 월오점	13	j34	3nc	y
+고향축산물불고기 율량점	0	mai	1f	z
+고화갈비살 율량점	0	mbj	tq	z
+돈탑율량2지구점	0	mbo	8	z
+상리의하루	0	mdu	1hm	z
+수희마을야키니쿠	0	mby	2o	z
+암소한우암돼지	0	lzv	po	z
+잔치집생고기	0	mab	3l	z
+상리한우	1	m1f	14a	z
+상리한우식당	1	m1f	14a	z
+율량한우	1	me6	f	z
+신후다닭발	3	m1e	j9	z
+율량닭발	3	mcv	0	z
+아라치치킨청주 율량점	4	m03	p3	z
+정원치킨호프	4	lyy	sm	z
+고가네생선구이	6	m0m	160	z
+대게랑	6	mgk	2h	z
+별빛광어청주대광어숙성회횟집	6	mc2	28	z
+상리라운지	6	m1f	14a	z
+신화쭈꾸미	6	ma6	sf	z
+한양시래기명태조림	6	ma6	sf	z
+정스시&참치	7	mey	j	z
+키친윤슬	7	mcs	15	z
+병천순대동청주세무서점	8	m03	p3	z
+이우철한방누룽지삼계탕	8	m0m	160	z
+청원면옥	9	mae	2a	z
+청주서이령칼국수	9	m0m	160	z
+충북청원지역자활센터면사무소	9	m0j	nt	z
+황현식함흥면옥	9	m9j	ti	z
+가끔	10	mcs	15	z
+강민주의들밥	10	lvp	18s	z
+까망흑염소	10	m9j	ti	z
+다모여포차	10	lz8	i4	z
+복사꽃피는집청주점	10	mbj	tq	z
+상리식당	10	mb0	x7	z
+수라일미	10	m0m	160	z
+신촌한우설렁탕	10	mal	y	z
+안민율량	10	mbl	z	z
+영동교자	10	lzc	rd	z
+장뜰부동산	10	mde	1r	z
+한끼뚝딱	10	lzc	rd	z
+한입두잎	10	m0m	160	z
+라라드래곤반점청주 율량점	11	m03	hc	z
+예지현	11	mai	1f	z
+엄가네김밥	13	lyy	sm	z
+삼대푸드	14	mgi	3b	z
+다담뜰한식뷔페북청주점	17	m9j	ti	z
+이가	0	7ki	l1n	10
+형제정육점식당	0	72v	m6g	10
+가온에프앤에스우진플라임점	10	6gr	nzp	10
+관기식당	10	726	m62	10
+대궐가든식당	10	960	ky2	10
+복해가든	10	7d8	mi2	10
+서원두부밭	10	849	n2z	10
+신장안식당	10	72h	m68	10
+안도리식당	10	82a	oih	10
+장재송어장식당	10	8wy	kzj	10
+청솔가든	10	85d	n92	10
+풀무원푸드앤컬처병무청사회복무교육원	10	87o	no5	10
+장안반점	11	740	m6f	10
+카페안다미로	13	73u	m7o	10
+쌍촌본가	0	n10	8m	11
+청주율량홍어무침	6	mww	21	11
+동동메밀집	7	n2d	4q	11
+우아한보리밥	10	n3g	55	11
+진영가든	10	n3g	55	11
+충북지방경찰청후생시설매점	10	n5p	24	11
+등천홍	11	njd	9	11
+왕미각	11	njn	f	11
+주성루	11	n0p	58	11
+진홍	13	mww	21	11
+어반크루즈	15	n3g	55	11
+늘푸른가든	10	1uk	2kr	12
+흙사랑	10	2wy	2qo	12
+토지	0	rir	8uc	13
+손두부촌식당	10	qck	aq4	13
+약식동원가사랑방	10	rzm	92e	13
+율리마을식당	10	qd7	aof	13
+은하수식당	10	phn	bnp	13
+스윗푸드	13	swe	9i5	13
+율리돈가스	15	qe9	aoq	13
+양촌장어가	6	gxe	h7	14
+25시해장국	8	grs	hq	14
+미추추어탕	8	gmu	jo	14
+음성해장국	8	go7	iv	14
+엄마손밥상청주청남시니어클럽	10	gyd	hk	14
+유지홍의정부부대찌개	10	glx	jt	14
+표가네명품순두부	10	grs	hq	14
+동경	11	go7	iv	14
+엄마손만두청주청남시니어클럽	13	gyd	hk	14
+오육회	1	5a	mbq	15
+시골가든	10	141	i2z	16
+새마을식당	0	pn5	hmv	17
+바다양푼이동태탕	8	phu	hsj	17
+큰맘할매순대부흥점	8	phl	hs1	17
+골목	10	pme	hrd	17
+느티나무집	10	pit	hpu	17
+대박	10	ph5	hq1	17
+대접골가든	10	sca	fdl	17
+로미하우스	10	oxi	hcw	17
+미래식당	10	pjx	hqt	17
+백두대간	10	sn2	bic	17
+법인흑백염소연구소	10	qqo	dyv	17
+부흥송여식당	10	oqu	iiw	17
+부흥집	10	pl7	hq3	17
+손맛두부촌	10	pjw	hp3	17
+원조할머니손두부	10	pji	hpj	17
+금성식당	0	mo8	nys	18
+금평숯불갈비	0	n1m	jrp	18
+동천주막촌	0	nra	mcl	18
+돼지식당	0	m49	sx7	18
+두물휴게소식당	0	nkc	nhk	18
+중앙불고기	0	lzb	idf	18
+청수정	0	nu6	m49	18
+경아두마리치킨청천점	4	m0c	i94	18
+아이벗치킨청천점	4	lyg	ic8	18
+여름카페&이춘봉치킨	4	nar	ruu	18
+처갓집양념치킨청천점	4	lwy	iec	18
+괴산강쇠솥뚜껑낙지	6	k4q	j2f	18
+바다양푼이동태탕찜&황금손두부	6	lw4	ic3	18
+복지회관식당	6	m4u	svr	18
+금평어진	7	nb5	k79	18
+병천순대청천점	8	m0c	i94	18
+순대촌	8	lwy	iec	18
+이평한옥설렁탕	8	m7w	ssb	18
+청천올갱이해장국	8	mjr	ggu	18
+황제곰탕	8	qj4	mz7	18
+청천칼국수	9	lzo	if2	18
+가마솥	10	n11	jrb	18
+고인돌	10	jlf	u8k	18
+관광식당	10	np5	mce	18
+구름다리식당	10	r9m	o81	18
+남미식당	10	lt7	ibi	18
+녹수청산가든	10	q6m	nck	18
+능운대휴게소식당	10	mfy	ody	18
+다정식당	10	nui	nh1	18
+대가펜션식당	10	muj	rpo	18
+덕수궁	10	lxb	iej	18
+덕평미소식당	10	rdf	nfl	18
+동원식당매점	10	mm0	o56	18
+뒷들가든	10	lwj	jo8	18
+들밥	10	lwh	iee	18
+레인보우펜션식당	10	mv4	rlr	18
+마을식당	10	nc4	k5w	18
+만남의광장	10	qj4	mz7	18
+명암식당매점	10	mqr	qzd	18
+밥향기	10	lx0	icz	18
+산꽃	10	pd9	q6l	18
+산장가든	10	q8t	nbv	18
+삼거리식당	10	lpt	itc	18
+선유동휴게소식당	10	nr6	t3o	18
+선유화식당	10	oif	ubj	18
+솔뫼골식당	10	mvn	s0e	18
+송림가든	10	mtj	s4e	18
+승암식당	10	maq	luo	18
+승암털보식당;털보농장	10	m54	lv9	18
+신토불이	10	nrt	kzk	18
+양반고을	10	ly0	i79	18
+영탁이네	10	n3w	jwk	18
+올갱이마을	10	lvl	ihq	18
+용추식당	10	p82	qho	18
+우리한식	10	lyv	i9e	18
+운영식당	10	mnx	nwj	18
+은선휴게소식당	10	nm0	ssj	18
+정기사님식당	10	n61	jva	18
+정화식당	10	nia	nf9	18
+진수성찬	10	lyg	ic8	18
+촌닭	10	njb	nik	18
+토박이네	10	lyu	ib0	18
+팔각정휴게소식당	10	mz7	nc0	18
+하늘정원	10	lyn	lv5	18
+행운식당	10	lw4	i90	18
+형암펜션가든	10	q02	nfl	18
+화송식당	10	mrh	qzc	18
+화양동관광농원초롱이캠프	10	kph	tpe	18
+화양식당	10	mmd	o4q	18
+황금정	10	lxb	icv	18
+희망이네	10	nqj	mx3	18
+사나이짬뽕	11	rf8	nbn	18
+솔밭짬뽕	11	lvh	ii0	18
+송면가든	11	mw7	rw9	18
+으뜸원	11	lw4	ijr	18
+중산짬뽕	11	ja7	nu8	18
+별난만두cafe	13	m0c	i94	18
+자연휴게소	14	mie	qpg	18
+오라	15	lwv	i9d	18
+토리식당돈까스와식사	15	lzo	if2	18
+갈론주막	0	rsg	r6s	19
+그린하우스	0	ss1	utr	19
+광전식당	10	sot	q6p	19
+군자산가든	10	soe	uy0	19
+노적봉식당	10	rf6	vl0	19
+떡바위산장	10	s6c	v2n	19
+보개산장	10	sw4	uwp	19
+산막이마을시골집	10	spc	q67	19
+산막이산장	10	spb	q7i	19
+산막이옛집	10	spt	q75	19
+산막전유	10	sqc	q7e	19
+송이버섯마을	10	sd0	v2r	19
+쌍곡맛집	10	rzv	v4e	19
+쌍곡휴게소	10	ree	vla	19
+칠보산산장	10	rm4	vhk	19
+쌍곡반점	11	ssb	utn	19
+시골식당	4	58t	j92	1a
+사골순대	8	5dj	nms	1a
+꾸어보까	10	4kt	nlq	1a
+시골맛집	10	4af	mvu	1a
+신군갈비	0	jip	a	1b
+우만숯불갈비	0	jtt	4q	1b
+왕천파닭	4	jsi	3i	1b
+그집막국수·삼계칼국수	9	js6	8u	1b
+삼손칼국수	9	jsi	3i	1b
+돈미품프리미엄숙성삼겹청주상당점	10	jnz	3l	1b
+약속한정식	10	jsi	3i	1b
+장수마을	10	jtu	30	1b
+다온	13	jpz	1z	1b
+갈령천운식당	9	841	xf9	1c
+갈골관광농원	10	820	tyb	1c
+곤지암돼지국밥	10	5lf	vcp	1c
+금동가든	10	8oz	tdx	1c
+문장대관광농원	10	8wu	wuu	1c
+물텀벙	10	920	wsk	1c
+우복동카페	10	4kr	sxa	1c
+우복동반점	11	4kr	sxa	1c
+가람정	0	yw	z3b	1d
+현대식육식당	0	106	z4k	1d
+화동식당식육점	0	10q	z5l	1d
+치킨아트	4	108	z2h	1d
+청운횟집	6	1k4	y2a	1d
+착한감자탕	8	y	yzo	1d
+강산식당	10	10z	z0a	1d
+대성식당	10	13n	yx9	1d
+모란식당	10	10a	yzz	1d
+요목정	10	106	z49	1d
+화동식당	10	10q	z5l	1d
+만리장성	11	xu	yww	1d
+대가식당	0	hyy	oi1	1e
+바로커치킨	4	ebt	wez	1e
+문장대회가든	6	ey4	vo4	1e
+오송송어장	6	f1j	uj9	1e
+장각폭포송어장	6	cup	w2j	1e
+화북불향쭈꾸미	6	eaf	wfx	1e
+전주콩씨네콩나물국밥&식육식당	8	ebx	we1	1e
+남도식당	10	ebl	we6	1e
+도장산가든	10	ehc	wdn	1e
+머루와다래	10	g5y	v8a	1e
+묘봉두부마을	10	gz2	oay	1e
+문장대가든화북점	10	f2o	uoj	1e
+문장대식육식당	10	eau	web	1e
+산들가농가맛집	10	hgt	p70	1e
+새나네식당	10	ei4	wly	1e
+소나무식당	10	f27	un0	1e
+시루봉식당	10	ec8	wdt	1e
+아랑	10	ebx	we1	1e
+예향	10	ebw	wfp	1e
+우복동가든	10	f5i	x6p	1e
+장바우손두부	10	exv	vp0	1e
+천운식당	10	f4d	x3e	1e
+청화산농원휴게소식당	10	hdo	uxd	1e
+화북식당	10	ecj	wdr	1e
+화북반점	11	ea0	wgi	1e
+빈스앤피자	14	ecj	wh9	1e
+경춘관	0	5em	yrs	1f
+선남참숯갈비식당	0	5ay	yln	1f
+선주식당	0	5dc	ysc	1f
+화령골가든	0	5j1	1073	1f
+화로궁	0	5h8	z3z	1f
+착한참숯한우	1	5h3	z6d	1f
+천하일품막창식당	2	5cc	yr4	1f
+꼬꼬치킨	4	5dq	yq3	1f
+나폴리치킨.피자	4	59i	yk2	1f
+원조촌닭	4	59o	yrq	1f
+토닭토닭치킨	4	5b0	yo9	1f
+강혜정맛집동태;아구찜탕	6	5cv	yp6	1f
+돌고래송어장	6	7io	zcv	1f
+야한주담	6	5da	yru	1f
+천안매운탕	6	5ag	yqt	1f
+화령참숯장어	6	5gp	xo0	1f
+먹벙감자탕	8	5dz	yta	1f
+미숙이네양푼이동태탕	8	5ay	yus	1f
+장터국밥	8	5bk	yte	1f
+아리솔식당	9	591	ykj	1f
+유가네칼국수	9	5cy	ytf	1f
+금실네해물촌	10	5b7	yvq	1f
+다다미	10	5di	yvv	1f
+대지식당	10	5aw	yqo	1f
+루미에르	10	6nk	10zn	1f
+먹골촌	10	5ah	ytf	1f
+모퉁이	10	5cb	ysj	1f
+목화식당	10	5ba	yo2	1f
+문장대가든	10	59n	125z	1f
+문화식당	10	5aw	ys0	1f
+성미식당	10	5c4	yrh	1f
+시장전집	10	5bp	yqn	1f
+심미식당	10	5ai	yn1	1f
+연홍정	10	5fb	yxk	1f
+옹기종기	10	5b3	yno	1f
+유성티엔에스화서휴게소	10	5b7	wm3	1f
+조은아지트	10	5dy	yu0	1f
+찜이랑탕이랑	10	5cm	ysf	1f
+토토기사식당	10	59r	ynt	1f
+황소네식당	10	59c	ym3	1f
+성수식당	11	5dw	yuo	1f
+송원식당	11	5aj	yow	1f
+철가방	11	5dq	yq3	1f
+화령반점	11	5fb	yxk	1f
+백프로수제	13	5b1	ylm	1f
+소꿉놀이분식	13	5bw	yp2	1f
+자매분식	13	5ek	yrd	1f
+이태리다락방	14	5gj	xof	1f
+로뎀나무	15	5fo	yzo	1f
+보은생고기식당	0	5dc	680	1g
+우정식당	6	498	2xo	1g
+자연횟집	6	4by	3du	1g
+판장횟집	6	4zw	5eu	1g
+다경식당	10	5d5	67i	1g
+록원식당	10	5nq	57n	1g
+솔밭	10	4iq	4p7	1g
+송림가든	10	4pq	552	1g
+양지공원가든	10	4h1	4ys	1g
+종점식당	10	496	301	1g
+유화정	11	5c1	67l	1g
+금린레스토랑	15	4il	3w2	1g
+제일식당.정육점	0	8wa	7jr	1h
+내사랑치킨	4	8zd	7jx	1h
+나드리집	10	8ya	7l5	1h
+달동네	10	8zu	7il	1h
+복다실	10	8xu	7h8	1h
+진미식당	10	8w6	7ik	1h
+청주식당	10	8w6	7ik	1h
+초가집가든	10	b9n	6p2	1h
+피반령산골가든	10	bla	687	1h
+짜장나라	11	919	7iz	1h
+대삼집	13	80d	9gj	1h
+눌곡밥상한식뷔페	17	8im	7y6	1h

@@ -1,0 +1,820 @@
+고부면|고수면|고창읍|공음면|공평동|구룡동|금붕동|남면|내장동|농소동|담양읍|대산면|대전면|동화면|망제동|묘량면|무장면|변산면|복흥면|봉산면|부안면|부전동|북면|북이면|북일면|북하면|삼계면|상동|서삼면|성내면|성송면|소성면|송산동|수북면|수성동|시기동|신림면|신월동|신정동|심원면|쌍암동|쌍치면|아산면|연지동|영광읍|용계동|용면|월산면|입암면|장명동|장성읍|정우면|줄포면|진서면|진원면|칠보면|해리면|황룡면|흥덕면
+예작카페	29	rvd	lav	0
+카페고부	29	sei	l1a	0
+고수커피창고	29	a2a	f2t	1
+노을정원	29	cws	dzv	1
+다이얼노래방	23	e8a	f0s	2
+선운노래연습장	23	dte	iiz	2
+질러넷동전노래연습장	23	e7z	faw	2
+황제노래연습장	23	e0h	fch	2
+엔터나인PC방	24	ecv	f2o	2
+오엑스피씨 고창점	24	e45	g7w	2
+SBS당구클럽	26	e8o	f8z	2
+골드당구클럽	26	e5w	g9b	2
+다모아당구클럽	26	e5n	f3q	2
+땡큐당구장	26	ecp	f43	2
+오백당구장	26	e90	f49	2
+큐맨당구장	26	e8j	gai	2
+태양당구클럽	26	dzs	f7s	2
+한울타리당구클럽	26	e5t	g61	2
+갤러리	29	dzi	flv	2
+고창군장애인복지관운영카페아이갓에브리씽 고창군청점	29	e7w	flb	2
+고창오월의정원	29	e07	fxi	2
+고창지역자활센터무궁화카페	29	ef6	fco	2
+나눔까페	29	e55	fua	2
+다담다원	29	e0e	flf	2
+다온	29	dlz	h71	2
+담마협동조합	29	e4g	gcd	2
+더리터 고창점	29	e7u	fi2	2
+더벤티전북 고창점	29	e5t	g7a	2
+드롭탑웰파크 병원점	29	dvn	ibz	2
+들꽃카페	29	f03	day	2
+들뫼풍경	29	evr	e1d	2
+디저트39전북 고창점	29	e5m	ela	2
+루아커피	29	e1h	g30	2
+르시엘블루	29	e5c	fnq	2
+마리	29	etq	f0n	2
+매산105	29	eps	bnk	2
+메가엠지씨커피전북 고창점	29	e5d	fjx	2
+모로가게	29	dxz	fj1	2
+모양성마을관리사회적협동조합모양성마을카페	29	dwg	g01	2
+바른카페	29	e7m	ff3	2
+백운마루	29	dlm	g9o	2
+별다방	29	e3b	g83	2
+별카페	29	e9m	fbe	2
+빵긋빵긋	29	e7o	fb4	2
+빽다방 고창군청점	29	e55	fkn	2
+사랑새봄	29	dg4	hdr	2
+새고창까페	29	eay	eri	2
+샵사계절	29	dv2	ie2	2
+설빙 고창점	29	e7d	gb2	2
+송다방	29	dzl	fjj	2
+스위트번스전북 고창점	29	e2v	fog	2
+엘피카페까사	29	dr2	hku	2
+엠카페	29	dw2	ii8	2
+오늘도	29	dyq	g34	2
+와플레이 고창점	29	e4h	fkq	2
+요거프레소 고창군청점	29	e2s	fms	2
+이음카페	29	e4t	fx9	2
+정다방	29	e0u	f6x	2
+제일카페	29	efh	g9j	2
+주민공정여행사팜팜	29	dxz	fj1	2
+차향	29	flm	f25	2
+카페160	29	dtf	ifw	2
+카페;서서	29	e0a	f57	2
+카페베네고창 병원점	29	e9h	ewy	2
+카페복	29	dkn	f78	2
+카페아담	29	ei2	f4c	2
+카페차뜰	29	e7e	emn	2
+카페청보리	29	ep0	f08	2
+커피&와플	29	e2y	f70	2
+커피로드뷰 고창점	29	ej1	ezf	2
+커피를부탁해	29	e4s	g7f	2
+커피콩볶는샌드위치	29	e6a	gen	2
+컴포즈커피고창 터미널점	29	e5x	f2a	2
+컴포즈커피전북고창 월곡점	29	e4s	g7f	2
+콩가듀에	29	e9z	f2c	2
+텐퍼센트커피고창성산점	29	efp	f4a	2
+투썸플레이스 고창점	29	e39	frd	2
+풀러팅샐러드&쥬스	29	edy	fe7	2
+하루애단비	29	edw	fe9	2
+할리스커피전북 고창점	29	e6r	f6u	2
+호디당	29	ecr	fcc	2
+화이재	29	dvg	iv3	2
+힐링카페	29	dp7	fbk	2
+솔그루	29	am5	2s7	3
+참나무정어울림협동조합	29	9tv	17t	3
+라아카페	29	pki	pg3	4
+화송유통	27	ox0	s9o	5
+말고개카페	29	op0	s8f	5
+샵바이허브원	29	o85	uh6	5
+아일렛	29	p4u	su3	5
+하우스매니지먼트	29	m5r	tu3	6
+블랙야구단	26	gn	nps	7
+워킹타우너	29	10n	nd4	7
+진남맴생이탕	29	b0	nvi	7
+단풍노래연습장	23	iq4	wy7	8
+내장산커피	29	iw1	wz6	8
+비스타dicaffe	29	k3w	vmq	8
+산아래	29	j0s	wzr	8
+카페브라운	29	irf	wxv	8
+해미리쉼터	29	is3	wx1	8
+청자다방점 롯데마트	29	pal	q7u	9
+카페라파	29	poh	r4i	9
+깜보노래연습장	23	5jx	11eu	a
+마돈나노래연습장	23	505	11k5	a
+백악관노래연습장	23	4zh	11dy	a
+비엠비노래연습장	23	4jt	117w	a
+콜노래연습장	23	4vr	11bs	a
+브이아이피PC방	24	4j6	116d	a
+특실PC방	24	4yo	11cg	a
+피씨토랑	24	4j6	116d	a
+구슬방당구장	26	4xh	11d9	a
+담양무인당구클럽	26	4jt	117w	a
+당구장	26	4j6	116d	a
+세븐당구장	26	4yl	11fy	a
+아방궁당구클럽	26	4yl	11fy	a
+죽향당구장	26	53q	1170	a
+2층은CAFE	29	6ax	120q	a
+The1stcoffee	29	5k1	11du	a
+갤러리다연	29	5k5	115p	a
+고맙습니다.감사합니다.	29	5aa	11e1	a
+고카페	29	4qo	117j	a
+광주엠비씨프렌즈	29	5bd	116d	a
+길카페	29	56a	10a9	a
+끌림	29	4if	112i	a
+끽다연	29	5k9	11cg	a
+나누미카페협동조합	29	4iq	11mb	a
+남촌미술관	29	50a	11uh	a
+낼름	29	5dg	117x	a
+다미담갤러리&카페	29	5gh	113h	a
+다온	29	4iv	118x	a
+달달살롱	29	5ci	11ga	a
+달순	29	5lh	11a8	a
+담	29	5kj	11du	a
+담다	29	69h	10rw	a
+담빛예술창고문예카페	29	5jh	121u	a
+담빛카페	29	5xo	10ea	a
+담양당	29	5l9	11d6	a
+담양죽녹원눈꽃카페담설	29	5je	11e2	a
+담양커피	29	5nw	11ik	a
+대담;대담민박	29	5oy	11av	a
+대숲한방카페	29	5jx	11eu	a
+덕인카페	29	45e	1121	a
+드림커피	29	59z	114q	a
+디아	29	5k1	114h	a
+디저트마망	29	5ag	118n	a
+디프커피	29	54i	11aj	a
+디피크닉	29	5kr	11eb	a
+라센다커피	29	5k4	11ez	a
+라울라울	29	4wp	yt1	a
+리모트	29	3vs	10ea	a
+마실&과일카페	29	5uf	11on	a
+맛담푸드	29	5on	11n7	a
+맛있담	29	5on	11n7	a
+메가엠지씨커피담양 터미널점	29	4yn	11b7	a
+메가엠지씨커피담양담빛점	29	4n5	yug	a
+명가혜	29	5qz	zib	a
+모하이	29	50a	10yb	a
+미각	29	5gd	1170	a
+밀알플라워카페	29	5l9	11d6	a
+버트BERT	29	54e	1044	a
+벌크담양점	29	50y	11ao	a
+벌크커피담양점	29	50y	11ao	a
+봄날	29	59g	11du	a
+블랙드롭	29	5ic	119w	a
+빽다방담양죽 녹원점	29	5kj	11fp	a
+삼쩜사오	29	4fs	11g6	a
+설빙담양점	29	5i9	11gl	a
+세모세상의모든주스	29	5ao	117r	a
+세원리츠	29	4n5	yug	a
+세원리츠/고창면옥	29	4n5	yug	a
+소예르Soller	29	55g	11s3	a
+솔로투담양점	29	5e3	12gc	a
+수바레	29	4ye	10rr	a
+쉐마	29	4va	yjy	a
+쉐마테라스	29	4va	yjy	a
+스댕	29	5gv	115p	a
+슬담	29	6vj	129m	a
+시와노래	29	54k	11g7	a
+신선한커피창고	29	4ah	11cr	a
+심쿵다방	29	5pq	11m0	a
+씨월드존	29	52b	11ht	a
+아름다움을새기다	29	5li	111h	a
+아우터베이크하우스	29	5k7	10p9	a
+아워레이어	29	53t	11fo	a
+안	29	4f5	11bf	a
+양각리cafe	29	56r	10kb	a
+어라운드파이버	29	5jd	11fm	a
+엘앤와이	29	5hz	112y	a
+오드	29	69y	11k9	a
+옥담길	29	5jd	11i7	a
+유카페	29	4lk	116k	a
+이디야커피담양 터미널점	29	4wd	11al	a
+이키가이	29	5ci	11ga	a
+일화오엽	29	5i0	1145	a
+조아당	29	6b0	11k6	a
+죽녹원봉황루	29	5p2	11jo	a
+천변정미다방	29	53h	110q	a
+청자다방담양점	29	4yw	11a2	a
+추월당카페	29	67d	11hb	a
+칠링스	29	5ga	11al	a
+카카듀카페	29	5sc	120a	a
+카페	29	6aj	1245	a
+카페366	29	5lp	11c9	a
+카페더몽	29	549	110h	a
+카페로사	29	59p	11jl	a
+카페마실	29	5uf	11on	a
+카페미리산	29	4ml	11ar	a
+카페쿠잉롤	29	5il	11f4	a
+카페파밍하우스빵&커피	29	5ws	y90	a
+카페푸른밤	29	5e2	11hn	a
+커피나라	29	5gb	1154	a
+커피대통	29	5i8	11nr	a
+커피로드뷰담양담빛점	29	4np	ywc	a
+커피스테이션	29	4yl	11fy	a
+컴포즈커피담양백동주공점	29	4u4	11ix	a
+컴포즈커피전남담양 터미널점	29	4x2	11bg	a
+컴포즈커피전남담양담빛 마을점	29	4wl	yh7	a
+컴포즈커피전남담양매화점	29	3mc	12i9	a
+크렘	29	5je	11e2	a
+텐퍼센트커피담양브라운도트점	29	4go	11b9	a
+템프라노커피랩	29	5h9	113f	a
+토닥토담	29	5an	11aa	a
+투썸플레이스담양담빛호수점	29	518	ypl	a
+투썸플레이스담양백동 사거리점	29	4fr	1134	a
+퍼프슈담양점	29	58t	ybk	a
+플래티커피	29	5fi	113a	a
+하루키의서재	29	4b6	115b	a
+중앙커피숍	29	6qv	7qz	b
+제이케이풋살축구센터	26	0	tep	c
+구름모자	29	3dm	tag	c
+놀	29	10k	v8h	c
+담대한봄날	29	1xg	tv2	c
+담양대나무숲명상카페	29	373	vy2	c
+멍포레	29	2ho	ut6	c
+숲	29	1xv	txm	c
+스포트라이트커피	29	2ag	u8s	c
+아마존	29	38l	tew	c
+오늘애	29	1wu	tvb	c
+이슬재	29	2qo	tf9	c
+인플로우	29	36a	thx	c
+카페모드니	29	2fa	usj	c
+카페비스타	29	3ag	taw	c
+카페오프더커프	29	2sp	vbz	c
+카페온다	29	3b7	tc0	c
+하고잡이	29	2y5	vhu	c
+하늘마루	29	532	shj	c
+하이퍼스탠다드커피랩빌라로지아점	29	2v9	vm1	c
+한재골카페드림	29	3ce	tc6	c
+썬카페	29	2h2	ib4	d
+하늘카페	29	2er	i6h	d
+헤이키커피장성동화점	29	2id	ihl	d
+단커피	29	rgr	qad	e
+여민동락법인	29	hn	3d7	f
+카페오다	29	22m	2va	f
+케이당구클럽	26	cmk	4n3	g
+레드핀휠	29	cwg	4li	g
+우리다방	29	cqe	4i9	g
+거북이라떼	29	pmo	dp	h
+티라카페	29	po8	f7	h
+다래원	29	g12	wzf	i
+카페담소	29	dw8	x9w	i
+구공담화	29	2ee	zl1	j
+면앙정갤러리카페	29	2d5	zih	j
+모과향기	29	2ti	z88	j
+반달카페	29	1b7	103x	j
+쌍교다방	29	5w	ywn	j
+쌍교커피	29	3s	yxb	j
+쎄임벗담양	29	5q	y8w	j
+옥담	29	1l2	106d	j
+카페단cafe旦	29	1al	y3o	j
+카페시드니	29	5q	y8w	j
+커피볶는민주	29	1v	y9a	j
+모모	29	k6u	dea	k
+아르메리아	29	jr0	d4n	k
+템앤파크	29	jwr	bbp	k
+하나하	29	k9a	bfi	k
+휴	29	k7n	djv	k
+1894달하루카페	29	lbm	ufi	l
+달달	29	leu	ui5	l
+카페달초롱	29	l62	un7	l
+카페히어로즈	29	kvl	ukv	l
+까로치아북면점	29	rz5	ub7	m
+더벤티북면점	29	s0s	ucj	m
+동원홈푸드투썸플레이스 정읍점	29	rr6	uqq	m
+아온	29	rec	tej	m
+오스트로	29	s2b	udv	m
+이디야커피	29	s04	vyg	m
+한교리쌍화	29	rxc	uau	m
+루몽드917	29	e58	na9	n
+사유커피	29	dn8	nte	n
+소금창고	29	dub	nw1	n
+카페그리다	29	dla	nph	n
+카페따리네시아	29	dx4	o16	n
+투세븐	29	dno	npo	n
+담서	29	b4d	jed	o
+엔학고레	29	bt1	joo	o
+카페아름 장성점	29	99h	nmy	o
+세븐노래방	23	c88	tk6	p
+꽃뜨락	29	c9o	tjv	p
+느루	29	dgn	t6x	p
+더쉼	29	g24	qbt	p
+메이플힐	29	djq	t6n	p
+백양상사	29	btf	v0o	p
+소홍	29	del	t98	p
+스톤하우스	29	c3j	str	p
+시월애	29	de9	t97	p
+카페이야기숲	29	5ox	shx	p
+신바람노래연습장	23	c7	d3g	q
+팡팡노래연습장	23	7v	d9h	q
+프렌즈PC방	24	bh	d43	q
+고동주프로당구클럽	26	9u	d8d	q
+감성커피 삼계점	29	fv	czs	q
+그라제커피	29	8y	d96	q
+까페설렘	29	d8	d21	q
+댕글댕글	29	3fd	a66	q
+랜반커피	29	3fk	a2q	q
+루나카페	29	97	d73	q
+블리스	29	ly	cnt	q
+어스coffee	29	gs	dbf	q
+청자다방 삼계점	29	bz	d44	q
+카페달빙고	29	bh	d43	q
+카페담청	29	3fk	a2q	q
+컴포즈커피장성 삼계점	29	gx	cx2	q
+컴포즈커피장성상무대점	29	p8	do2	q
+yes노래연습장	23	nl9	stz	r
+갤럭시코인노래연습장	23	nn5	svq	r
+미소노래연습장	23	nrr	scz	r
+플렉스코인노래연습장	23	nql	sen	r
+가자PC방	24	nw8	ses	r
+토니PC방 상동점	24	nxi	sf2	r
+더원	25	nyh	rqj	r
+굿당구장	26	nvq	s6a	r
+뉴에이스당구클럽	26	npv	sqq	r
+대박당구장	26	nrv	sg5	r
+서래봉당구클럽	26	np2	sde	r
+스크린야구승마장	26	nuf	sqv	r
+도토리	27	nqg	shq	r
+세븐게임랜드	27	nzi	rwe	r
+공차	29	nqz	shc	r
+그레이스	29	nx5	s7l	r
+달콩커피	29	nku	sbj	r
+더리터 상동점	29	ns1	sgp	r
+디저트39정읍 상동점	29	nkm	sch	r
+땡스커피	29	nkx	sv4	r
+록시드갸토	29	nj7	ss9	r
+메가엠지씨커피정읍 상동점	29	nlo	st7	r
+메가엠지씨커피정읍미소 거리점	29	nqg	shq	r
+미미요	29	nno	sp0	r
+바빈스커피 전문점	29	nrf	sik	r
+베풂	29	nyj	scw	r
+벤티프레소정읍 상동점	29	nrl	t05	r
+빵긋	29	nhe	ss7	r
+빽다방정읍 상동점	29	nrb	sry	r
+사랑방	29	nyi	rvu	r
+상동로48	29	nz4	s57	r
+설빙 상동점	29	npn	sid	r
+세븐데이즈카페	29	nxx	smu	r
+소소블리	29	o28	sqv	r
+수풀	29	nj1	stk	r
+아라	29	nhi	st0	r
+아리네과자	29	npu	t2p	r
+에버다인	29	ni4	t33	r
+오롯	29	nqj	sat	r
+이디야정읍 상동점	29	nsr	sa7	r
+전원일기	29	nkl	sgu	r
+정읍금손쌍화차	29	nt5	skq	r
+카페건강나라	29	nhx	sy9	r
+카페새록	29	o4j	sh8	r
+카페에레쯔	29	nla	soq	r
+카페지음	29	o8k	s0e	r
+커피.학산로	29	nsx	sx5	r
+커피스토리지 상동점	29	nsw	scn	r
+커피안녕	29	o5j	slx	r
+컴포즈 상동점	29	nrt	syu	r
+컴포즈커피정읍상동충정로점	29	npd	sil	r
+클로버	29	nio	slj	r
+키키	29	noy	sqa	r
+텐퍼센트커피정읍 상동점	29	nl9	stz	r
+토리한전통차&커피향	29	nzk	rzv	r
+더힐링갤러리	29	9bm	jds	s
+추암로198	29	650	ibv	s
+안나공예	29	myg	jtp	t
+카페갈산	29	7ph	9z0	u
+홍화원정원식사와차	29	6li	8vm	u
+정읍샌드	29	njh	lt0	v
+와일드필드커피	29	mab	swd	w
+카페라붐	29	nbb	svx	w
+메로우	29	50w	xvd	x
+메종드카페	29	41c	xm4	x
+목림	29	37z	y13	x
+서동진의커피랩담양점	29	3zo	x4d	x
+카페예은	29	3v9	x3r	x
+카페주평	29	4j7	xu0	x
+커피빌리지	29	3yf	x2s	x
+컴피코지	29	4mq	w3e	x
+한옥이야기	29	3ii	w98	x
+나노래연습장 코리아	23	pid	rjn	y
+락앤락노래연습장	23	pfg	rdb	y
+럭키코인노래연습장	23	pd7	rj5	y
+뮤직타운노래연습장	23	ock	r75	y
+새천년노래연습장	23	pip	rge	y
+콤마코인노래연습장	23	obm	r86	y
+파라오노래연습장	23	pdj	rkv	y
+PC크루	24	pi5	rdc	y
+The블루오션PC	24	pis	ret	y
+아이센스리그PC방정읍 본점	24	obb	r6p	y
+제너스PC정읍 수성점	24	phr	rdx	y
+크라우드PC정읍 수성점	24	oaz	r7f	y
+당구풍월	26	pga	rdx	y
+동네당구장	26	pjc	r8v	y
+명동당구장	26	oa3	rbc	y
+명품당구갤러리	26	pg5	rcb	y
+승리당구장	26	pf8	rf4	y
+에스큐당구장	26	pi5	rdc	y
+위너포켓볼	26	pda	rdp	y
+캐롬빌리지	26	phd	rf3	y
+쵸이스게임랜드	27	oey	r8a	y
+펀잇	27	ok7	qz1	y
+106카페	29	pqo	rot	y
+Lovely	29	p4d	r7a	y
+공차정읍 수성점	29	pgs	rfh	y
+궁찻집	29	oc4	rjt	y
+그카페	29	p7m	rf2	y
+녹두꽃쌍화탕	29	oga	rcs	y
+녹원전통찻집	29	pl3	rmn	y
+다모이야기&청담	29	od0	rio	y
+다선	29	ofi	rcg	y
+다선쌍화차 2호점	29	obo	rkb	y
+다인촌	29	ohb	rda	y
+달이랑	29	obw	rjn	y
+둥스	29	pib	r84	y
+둥지쌍화탕법인 정읍지점	29	of2	rc6	y
+라떼야커피정읍 시청점	29	oho	rh5	y
+란	29	oj2	r7v	y
+로우콘트	29	oaw	raa	y
+루엘	29	pnl	rw8	y
+메가엠지씨커피정읍 수성점	29	ph2	rcu	y
+메가엠지씨커피정읍 제일점	29	oai	r8k	y
+모두랑	29	ocy	rhq	y
+미드나잇	29	pg0	ri9	y
+민들레뜨락	29	pc9	reg	y
+베리트커피	29	ojw	r6l	y
+빽다방정읍 수성점	29	pga	rdx	y
+빽다방정읍 중앙점	29	oce	r8l	y
+사임당쌍화차	29	of8	rdc	y
+샘골호프카페	29	oan	r9l	y
+선샤인	29	oi5	r9p	y
+설	29	pb3	r8z	y
+설빙 정읍점	29	oaq	r7y	y
+세렌디피티	29	ohn	rdl	y
+소월	29	obw	rk1	y
+순대놀이터	29	prz	rnb	y
+스타벅스 전북정읍DT	29	om0	r5g	y
+신세계다방	29	off	rav	y
+씨엔커피	29	oh5	r1u	y
+씨엘	29	pcl	reu	y
+아시아레스토랑	29	oex	rc2	y
+아이유#카페	29	oqs	rii	y
+아프리카커피가게	29	pgu	rnp	y
+어반13-3	29	oeo	r57	y
+업소명없음	29	pon	rqb	y
+에뜨랑제	29	pf5	rd2	y
+엠모들갤러리카페	29	p7o	r8t	y
+여유당	29	ogu	rf4	y
+연	29	obw	rk1	y
+오월의커피	29	pqn	ru5	y
+우연히;봄	29	pr1	rqt	y
+우주라이크커피 정읍점	29	pdm	rie	y
+우지커피정읍 제일점	29	of8	rbk	y
+유캔두잇 정읍점	29	of9	rgn	y
+이디아	29	pet	rcm	y
+자연이래쌍화차	29	ocq	rj5	y
+전통찻집인사동	29	od5	rhi	y
+제이커피	29	pfh	r9v	y
+주주밀	29	odh	r73	y
+죽림당타로사주세상	29	oa3	rdf	y
+차밥나무쌍화탕	29	obc	rkg	y
+차오름 1호점	29	ocq	rj5	y
+차와인생	29	oid	r6i	y
+청자다방 수성점	29	oae	rac	y
+치치하하	29	of2	ref	y
+카페coffeeday	29	p8q	qzx	y
+카페욤	29	pqd	rnn	y
+커피나무79	29	pe6	ran	y
+커피로드뷰정읍 수성점	29	ok0	r1v	y
+커피스토리지정읍 수성점	29	ofw	r8w	y
+커피집	29	oo5	rgq	y
+컴포즈커피 수성점	29	phz	re7	y
+컴포즈커피정읍수성 CGV점	29	oiw	qzu	y
+콩수니커피하우스	29	pc9	reg	y
+크로앙쥬정읍 중앙점	29	oco	r9m	y
+텐퍼센트커피	29	oj4	rdb	y
+퐁치커피 정읍점	29	ol5	r7q	y
+혜원당쌍화	29	oem	rdg	y
+킹코인노래연습장&사격장	23	od7	r2a	z
+명품PC	24	o7i	r1l	z
+우리당구클럽	26	ods	qy5	z
+하트나인당구클럽	26	od0	r2l	z
+호남당구클럽	26	nqk	r1q	z
+감성커피전북 정읍점	29	nnd	rcs	z
+다화이야기	29	npm	rfh	z
+달하빛	29	nmk	rsm	z
+대학휴게소	29	mxu	rxy	z
+더벤티정읍사점	29	ne5	s5b	z
+떡카페시루	29	o0b	rbf	z
+마이데스티니	29	nfi	ruj	z
+메가엠지씨커피정읍시기예다음점	29	nm2	rut	z
+메고지고효정점	29	o48	rm1	z
+몽키토샌드	29	n9o	s2m	z
+백억커피 정읍점	29	o2o	rbs	z
+벚꽃로343	29	o5i	r23	z
+빽다방정읍호남고점	29	nsw	r4o	z
+소울	29	naf	sak	z
+소은	29	nb9	s6d	z
+아리울	29	nxg	r85	z
+아비앙또	29	oaz	r5o	z
+알리바바커피 정읍점	29	nsh	r41	z
+어떤하루	29	oaz	r2w	z
+어아뜰찻집	29	naq	s3p	z
+엠엘엠지	29	nqp	qxe	z
+월드투어카페인	29	nn6	rrw	z
+인터그리티	29	n3z	s02	z
+정담찻집	29	nb5	s8t	z
+정읍시립미술관카페까미나레	29	n7j	rvt	z
+정읍지역자활센터커피숲515원예농협점	29	naw	s1j	z
+정향	29	npu	rcb	z
+차마루	29	nqw	r89	z
+차우림	29	nrw	r5z	z
+차향전통찻집	29	nxk	rmi	z
+카페들랑	29	o5j	rcs	z
+카페홀	29	oc3	r36	z
+컴포즈커피정읍 중앙로점	29	occ	r3l	z
+컴포즈커피정읍시기 코아루점	29	np0	rd0	z
+코하이	29	o9s	r7r	z
+토프레소	29	nqw	r2y	z
+푸드짱	29	oeg	qxc	z
+프로방스	29	oa4	r7v	z
+땡스덕베르베르의집	29	g6m	fg2	10
+제이포렛	29	m5t	rk3	11
+날빛	29	jlw	pi7	12
+더벤티전북정읍 첨단점	29	jqw	q12	12
+쉼	29	jre	pvy	12
+아모르	29	jpe	puz	12
+정읍지역자활센터에듀북카페카페보네 정읍점	29	jfe	qqn	12
+카페신정마루	29	j8a	q96	12
+카페온더블럭	29	jym	qcw	12
+카페지금;좋은날	29	jps	qag	12
+태연의바람길카페	29	jsz	rcv	12
+심원당구장	26	l1p	40s	13
+태양당구뱅크	26	kzw	3wc	13
+골든스테어	29	m0s	47o	13
+두어리특화어촌위원회영어카페두어물	29	l7d	318	13
+산내들까페	29	kzk	7bq	13
+카페베리	29	l5d	4pg	13
+카페연화리	29	l21	3zb	13
+법인솔티	29	k0i	ubr	14
+숲속카페	29	jzn	ua7	14
+아가타	29	i6e	10mm	15
+에스640206	29	jtx	yda	15
+고창청년1번가	29	jcj	6nx	16
+도솔암찻집	29	hn3	4yp	16
+마중	29	jeg	6p2	16
+빨간목탁	29	ii9	5tu	16
+카페꼬미	29	jlr	7on	16
+하눌구르미	29	jif	79w	16
+스캔들노래	23	p0r	qn5	17
+모두의게임PC	24	oqq	qli	17
+연지점	24	oox	qr6	17
+길손다방	29	owy	qg1	17
+뜨란정	29	ogu	ql2	17
+메가엠지씨커피전북 정읍점	29	onv	qs3	17
+본아미	29	ok5	qn5	17
+빽다방정읍 터미널점	29	orc	qqd	17
+아네모네키친	29	oi3	qvm	17
+애마다방	29	ov5	qo0	17
+오렌지페코&연지	29	o6r	qpz	17
+온마루카페	29	ogk	qvu	17
+정가커피	29	otu	qnd	17
+쪼매니사진카페	29	ooi	qi7	17
+청자다방정읍농협하나로점	29	ov7	qhl	17
+카페봄봄정읍 터미널점	29	oqe	qpn	17
+카페유림	29	p00	qn6	17
+커피앤클래스	29	ov5	qo0	17
+컴포즈연지 중앙점	29	os2	qvm	17
+텐퍼센트정읍 터미널점	29	orq	qp0	17
+파인드룸	29	oqa	qry	17
+핑크다방	29	ory	qlv	17
+홍피낭	29	oyq	qqo	17
+TJ퍼펙트싱어동전노래연습장	23	1q0	wn	18
+콘서트노래연습장	23	1u6	6i	18
+큐브노래연습장	23	1ut	yq	18
+노블레스PC방	24	1vm	ha	18
+뉴욕PC방	24	1xr	e1	18
+스페이스pc방	24	1qy	3w	18
+영광볼링장	25	1tc	hb	18
+쓰리포당구장	26	1nu	186	18
+아지트당구클럽	26	1rt	39	18
+어울림당구클럽	26	1vj	yz	18
+에이스당구장	26	1vf	jv	18
+오렌지당구클럽	26	1vb	0	18
+프로당구장	26	1xv	78	18
+뽀바뽀바뽑기방	27	1th	x8	18
+영광게임랜드	27	1qm	2w	18
+365카페	29	1yy	4a	18
+고려다방	29	1ve	74	18
+공차전남 영광점	29	1uf	x9	18
+그믐;날	29	1k9	cn	18
+꽃피우다	29	1v1	xz	18
+남도땅	29	1z9	u6	18
+다락해더영광커피	29	1te	te	18
+댜향	29	1xr	xt	18
+더리터 영광점	29	1u4	xb	18
+디저트39 영광점	29	1s0	1c	18
+만민다방	29	1tn	6s	18
+메가MGC커피영광 터미널점	29	1vi	5p	18
+메가엠지씨커피영광군청점	29	1wq	zg	18
+바나타이거전남 영광점	29	1wb	8c	18
+바다카페;다방	29	1xg	as	18
+벌크커피 영광점	29	1wl	1s	18
+블루포트영광축협하나로마트점	29	1sc	7s	18
+빽다방영광터미널농협점	29	1x4	4j	18
+빽다방전남 영광읍점	29	1pl	xf	18
+사과당 영광점	29	1t9	x9	18
+사우다방	29	1s5	w5	18
+샐러드있어you	29	1tf	xb	18
+샬레	29	1u5	c7	18
+설빙영광 터미널점	29	1vi	5p	18
+시애틀	29	1x9	19j	18
+어느날;오후	29	1lw	15p	18
+에이치카페	29	2fb	2i	18
+엔제리너스 영광점	29	1yt	w	18
+영광여성의전화	29	255	11n	18
+영광여성의전화나비날다	29	255	11n	18
+요거프레소	29	1v8	u0	18
+전당카페그린	29	1m5	nq	18
+쥬스스타	29	1vs	xm	18
+짝꿍cafe	29	1gz	11q	18
+청아카페	29	1w6	117	18
+청자다방 영광점	29	1uv	wg	18
+청자다방영광단주 사거리점	29	25n	1e	18
+카페1131	29	1vs	y0	18
+카페드림	29	1xr	xt	18
+카페브라이언	29	1qy	5z	18
+카페효차	29	2d4	1f	18
+커피하다&호밀호두	29	1ql	6	18
+컴포즈커피영광군청점	29	1t2	xb	18
+컴포즈커피전남영광스카이점	29	26u	q	18
+텐퍼센트커피영광군청점	29	1ww	sv	18
+투썸플레이스전남 영광점	29	1w3	do	18
+파란만잔전남 영광점	29	1st	we	18
+포레스트커피	29	34u	4z	18
+포티포티투	29	20w	aa	18
+글로벌라피스라떼야커피정읍아산 병원점	29	pzv	p19	19
+담만장	29	dbe	12au	1a
+리즈티	29	8tp	11hs	1a
+베이트	29	b4c	12f6	1a
+복더빵	29	8jk	11kl	1a
+소소헌	29	9gt	11ji	1a
+수평	29	anf	zt3	1a
+아리에뜰	29	bp1	12g0	1a
+인우	29	aai	zuw	1a
+지.지.봄	29	apj	102c	1a
+카페써니싸이드	29	82z	11vq	1a
+카페추월	29	bln	12k6	1a
+카페호시담	29	anf	zt3	1a
+월산당구장	26	6s8	yqr	1b
+기역니은디귿	29	6ea	zx1	1b
+끌텅	29	7xt	whr	1b
+담월	29	6xh	z4k	1b
+머루랑다래랑	29	7z7	wmv	1b
+밀크레페	29	635	103n	1b
+아키올로지	29	6vs	z3b	1b
+자연속의풍경	29	814	v21	1b
+카페프로젝트냠냠냠	29	6gn	zne	1b
+푸드카페;담빛한과	29	6ec	zv0	1b
+프루커피	29	6o2	ylg	1b
+카페람사르	29	jk0	mq7	1c
+카페아론	29	jj5	mnp	1c
+다소니	29	obi	rlk	1d
+차밥나무	29	obi	rlk	1d
+초모	29	oc3	rkx	1d
+커피in하녹1926	29	o9s	rmt	1d
+명가노래방	23	56w	mzh	1e
+무무코인노래연습장	23	3n5	lq3	1e
+아방궁깝노래연습장	23	3rc	lpm	1e
+만땅PC	24	3my	lp2	1e
+삼호당구클럽	26	3v7	lus	1e
+세종클럽	26	44y	lzb	1e
+Coffeeinharu	29	3ks	lq1	1e
+공원다방	29	3k8	lpq	1e
+괜찮은하루	29	3yy	m4t	1e
+나루	29	3z1	ldg	1e
+늘:채움	29	41q	m7w	1e
+다향만리	29	5r9	ngk	1e
+더리터 장성점	29	3z3	m20	1e
+더벤티장성황룡점	29	32o	l91	1e
+레몬트리	29	4h2	lpw	1e
+레이디벅스	29	3zh	lqp	1e
+리리호두	29	3y6	lzb	1e
+메가MGC커피 전남장성점	29	3r1	lsd	1e
+무무빵집	29	3j4	log	1e
+미래	29	3h7	lof	1e
+백억커피 전남장성점	29	47a	mei	1e
+보통날	29	3tf	m7u	1e
+빽다방 전남장성점	29	3s9	ls1	1e
+새담	29	3y6	lzb	1e
+소풍	29	7d2	olh	1e
+소풍	29	5e4	nc2	1e
+썬셋	29	797	ok5	1e
+아모르	29	5fn	n81	1e
+에스프레소 데일리	29	3x5	lzr	1e
+에이메이징	29	75j	oh3	1e
+에이피티커피룸	29	39f	l82	1e
+여유	29	4aa	m0e	1e
+오늘도맑음	29	5fo	mkl	1e
+온	29	3xq	lvz	1e
+온다	29	3pn	lo9	1e
+울랄라커피	29	4f2	lmp	1e
+이디야커피 장성점	29	3qd	lqw	1e
+제이316	29	5e4	nc2	1e
+지인커피	29	3wd	lx7	1e
+차를탐하다	29	5hr	n6a	1e
+청자다방	29	3qz	lpt	1e
+초록향기	29	3th	lzs	1e
+카페227	29	42d	m4t	1e
+카페더코크	29	3qi	lm9	1e
+카페산토스	29	751	ogg	1e
+카페어울림장성시니어클럽	29	47i	m5k	1e
+카페요아정 전남장성점	29	3n5	lq3	1e
+카페하늘몽이	29	8su	ns0	1e
+카페하늘정원	29	461	l6k	1e
+커피원두막	29	5c6	n32	1e
+커피타임	29	46t	lq7	1e
+컴포즈커피전남장성역점	29	3qq	lpd	1e
+쿠키당	29	3tj	lxw	1e
+텐퍼센트장성군청점	29	3w8	lx1	1e
+토굽스커피 장성점	29	3pl	lqd	1e
+투컨셉	29	3u7	lwx	1e
+하이오커피 전남장성점	29	45x	lzt	1e
+허밍버들	29	7ap	ome	1e
+효성다방	29	3hb	lpi	1e
+희정씨커피집&술	29	5md	lqm	1e
+힐링카페	29	4w2	o7s	1e
+메이플캠프	26	srj	ti0	1f
+오늘카페	29	sll	um7	1f
+세븐당구장	26	q5u	dt0	1g
+달고은	29	pxj	dn7	1g
+만인다방	29	pzh	dqo	1g
+문화다방	29	q1d	dqu	1g
+부안카페45-1	29	q4b	drr	1g
+연화호프	29	q1s	dnm	1g
+영다방	29	q20	drz	1g
+장수전통찻집	29	q8q	dsa	1g
+카페W	29	q92	dqg	1g
+서영노래연습장	23	q1y	80d	1h
+쉼터노래연습장	23	qje	96q	1h
+스페샬노래연습장	23	q03	7wv	1h
+곰소당구장	26	pxv	8ef	1h
+석포당구장	26	rby	58j	1h
+케이-원당구장	26	q0k	8jr	1h
+777스타라이더카페	29	qme	4eo	1h
+곰소리11	29	q6n	7yk	1h
+곰소마루	29	pwi	7w3	1h
+내소사가는길에인사동고갤러리	29	r62	9cd	1h
+달빛카페	29	q5y	83j	1h
+로프트886	29	q2z	8t3	1h
+산사의하루	29	rti	6ve	1h
+아리곳간내 소사점	29	rpx	6u4	1h
+올드로그	29	pub	3y8	1h
+웅연찻집	29	px6	8ox	1h
+웨이브4	29	pt9	3sn	1h
+이디야부안내 소사점	29	rro	6ug	1h
+작당21	29	pye	3hu	1h
+쟨94	29	q1g	5fs	1h
+추억을나누며	29	px8	3ej	1h
+카페	29	qgr	8yb	1h
+커피볶는집카페마실	29	pz7	8ul	1h
+커피한잔	29	pvu	8c4	1h
+한옥	29	qq1	25d	1h
+화이트브릭	29	rqv	6zz	1h
+휴야찻집	29	rei	9ne	1h
+구르미머무는	29	61	s1i	1i
+더오데온	29	1ki	puo	1i
+따뜻하고우아한삶스테이196	29	t9	otr	1i
+블롬	29	ls	ocw	1i
+상림빈티지카페	29	1i5	ru7	1i
+진원커피	29	1mg	pqm	1i
+카페 Cafe 잇다	29	1lr	p9u	1i
+카페드봉봉	29	2p	s1w	1i
+카페일루이스	29	c1	nzd	1i
+태미	29	1l7	pry	1i
+푸른하늘모퉁이	29	1tr	qfq	1i
+해이븐	29	13o	s42	1i
+삼화다방	29	r44	11zg	1j
+섬그리고뜰	29	r0o	11f7	1j
+칠보다방	29	r56	11z8	1j
+카페고현	29	r4g	11zp	1j
+해리당구장	26	g5o	31w	1k
+1852미터	29	g04	367	1k
+도리화	29	hct	1jq	1k
+해바라기	29	g4h	32q	1k
+그린카페	29	30a	l0e	1l
+꽃피는소원	29	4il	jj0	1l
+마루	29	2zo	kyh	1l
+우리동네까페	29	30b	l4e	1l
+이다컴패니	29	407	iub	1l
+카페오늘	29	2zp	kzh	1l
+카페톡	29	39i	kgh	1l
+행복작당따뜻한섬온도지점	29	3bb	ktc	1l
+주당구클럽	26	kpi	fdr	1m
+다올전통찻집	29	krn	fe4	1m
+로사스커피	29	kro	fk4	1m
+마이타임	29	kmh	fdd	1m
+빽다방고창 흥덕점	29	knb	fcn	1m
+엘림	29	kma	ffb	1m
+인애카페로와	29	kj9	fnf	1m
+차마고도	29	ki9	fht	1m
+카페송송	29	kn4	fer	1m
+흥덕하모니협동조합	29	ks7	foe	1m

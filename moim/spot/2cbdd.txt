@@ -1,0 +1,2020 @@
+가남읍|가업동|가현동|감곡면|강천면|개군면|개운동|관설동|교동|귀래면|금사면|능현동|단계동|단구동|단현동|대신면|대월면|멱곡동|명륜동|무실동|문막읍|반곡동|백운면|봉산동|부론면|부발읍|북내면|삼교동|상거동|상동|서원면|설성면|세종대왕면|소초면|앙성면|양동면|양평읍|엄정면|연라동|연양동|오학동|용문면|우산동|원동|월송동|인동|일산동|장호원읍|점동면|점봉동|중앙동|지정면|지평면|창동|천송동|태장동|판부면|평원동|하거동|하동|학성동|행구동|현암동|호저면|홍문동|횡성읍|흥업면|흥천면
+대형노래연습장	23	61f	3er	0
+세븐스타코인노래연습장여주가남점	23	625	3fg	0
+유림노래연습장	23	5y7	3hx	0
+유성노래연습장	23	5wb	3gs	0
+팡팡노래연습장	23	635	3bd	0
+아지트PC방	24	5yt	3gr	0
+오뚜기게임랜드	24	5yw	3ij	0
+가남당구장	26	5u3	3bc	0
+제이당구클럽	26	619	3e5	0
+한강당구장	26	61o	3bs	0
+한강프라자	26	61o	3bs	0
+한울당구장	26	61f	3er	0
+CAFESTAY카페스테이	29	5tu	3cy	0
+L.cafe엘카페	29	6p3	38n	0
+가남다방	29	623	3ia	0
+고래다방	29	608	3g7	0
+고잉투커피	29	7xo	1ym	0
+곰다방	29	5wb	3gs	0
+과일욤가남점	29	5yg	3je	0
+권혜정의꽃차이야기	29	6xd	2dm	0
+난찻집	29	5yw	3k3	0
+딸기다방	29	5zk	3hl	0
+로프	29	6xg	67r	0
+목장카페은아	29	6qu	97n	0
+발리	29	61k	3xq	0
+복찻집	29	5zi	3jp	0
+봄마지	29	61b	3co	0
+불다방	29	61z	3il	0
+브라운페이퍼커피로스터스	29	4ap	4r0	0
+블루커피	29	67r	3af	0
+빽다방여주태 평리점	29	65h	3bk	0
+세이보리커피	29	65s	3d1	0
+수이커피	29	7n1	4is	0
+수정다방	29	5xo	3i3	0
+스타벅스 여주자유CC	29	6ez	4sv	0
+쌍쌍찻집	29	61k	3h2	0
+어바웃타임카페	29	69l	39r	0
+언더레이티드	29	8rs	639	0
+에스제이유통	29	8ul	566	0
+오노레	29	6tc	355	0
+오어	29	5yb	3j7	0
+용커피숍	29	5yi	3hg	0
+이디야커피여주가남점	29	60s	3jh	0
+장미다방	29	5yd	3ho	0
+카페55번가	29	68h	3b0	0
+카페도토리	29	7oo	4fh	0
+카페띠아모	29	63j	3d7	0
+카페영일	29	722	2m2	0
+카페오름	29	7je	4h8	0
+카페하임	29	6qi	4lm	0
+커피에반하다	29	5zr	3ik	0
+코너카페	29	75d	2op	0
+퀸즈카페	29	7bn	247	0
+흑석로	29	5hm	51d	0
+서하	29	bh2	937	1
+갤러리카페	29	krt	y2u	2
+빽다방원주무극부대점	29	kgi	y7m	2
+상생	29	krt	y2u	2
+POPCOIN노래연습장	23	1b3	ay9	3
+영노래연습장	23	1eb	b2u	3
+쉼터당구장	26	1eb	b2u	3
+카페이탈리아극 동대점	29	8p	avf	3
+강천당구클럽	26	bcr	gd3	4
+강천책방	29	cpj	dyg	4
+굿샷	29	cse	icy	4
+달빛베이커리카페	29	b7m	go5	4
+도전56	29	id8	hut	4
+멍스블리스	29	cur	icr	4
+아뜨리움	29	cpk	dyd	4
+여주	29	aqu	gu7	4
+장수폭포카페베르데	29	ffm	it7	4
+카페202	29	cfi	icd	4
+카페반디	29	gqa	jar	4
+카페시유	29	bj6	fg7	4
+카페플루비아	29	9al	gzw	4
+커피전설미아몰리에주	29	b9p	hhb	4
+양평노래방	23	qjw	2g2	5
+차차차노래방	23	ng9	2uw	5
+썬PC	24	n58	2wc	5
+양평볼링펍	25	qjw	2g2	5
+당구아카데미	26	n8p	2tx	5
+Mr.J카페갤러리	29	ns5	2r1	5
+그린망고	29	puh	1xi	5
+녹지다방	29	n7d	2v8	5
+댕댕그라운드	29	q7j	2vo	5
+도율사주이야기	29	n8w	2x3	5
+별빛다방	29	n9p	2te	5
+복다방	29	n6s	2up	5
+수정다방	29	n99	2t7	5
+신향상회	29	n6n	2vl	5
+여양로2111	29	m85	2ym	5
+카페마중	29	q8o	22r	5
+카페이연	29	no4	2b8	5
+커피꼴랑	29	n9f	2up	5
+포리커피	29	n5n	2tb	5
+퐁당카페	29	nan	2p6	5
+홍소	29	qef	2fv	5
+흑유재	29	qfo	2af	5
+금부자노래연습장	23	fwq	ysl	6
+둘리노래연습장	23	ght	z5j	6
+신나래노래연습장	23	gu6	z6h	6
+원노래연습장	23	fy3	ytt	6
+명품PC	24	g21	ysw	6
+당구당구하게	26	gir	z8w	6
+더쌍화원주시점	29	gl6	z5o	6
+랜덤커피	29	gfh	zr6	6
+로비	29	g0t	ykq	6
+리미티드커피	29	gw1	z1l	6
+메가엠지씨커피원주명륜초점	29	go1	zat	6
+메가엠지씨커피원주의료원점	29	g4y	yia	6
+물레방아다방	29	gj9	z6z	6
+버터상점	29	gif	zed	6
+번트그린	29	gde	yux	6
+보다	29	gil	z73	6
+수효랑	29	gd6	yv7	6
+에스엔투	29	g7f	yqv	6
+예인로스팅	29	fyn	yjd	6
+우물가	29	gpl	z3e	6
+우주라이크커피원주남부 시장점	29	gk7	yv8	6
+원다방	29	gs9	z30	6
+원주천씨씨커피개운점	29	gmf	z4l	6
+위치커피	29	gri	z2x	6
+이끼이야기	29	go4	zb9	6
+참샘커피	29	gh9	yyw	6
+카페IN	29	gc6	z12	6
+카페반곡길	29	gko	ztp	6
+카페베네롯데시네마	29	fva	ynh	6
+컴포즈커피원주개운점	29	gex	yri	6
+컴포즈커피원주원주고점	29	giv	z4z	6
+포레스트커피	29	g2y	ymd	6
+회다방	29	gd1	z5h	6
+공원노래연습장	23	f0t	zip	7
+도깨비노래연습장	23	esh	101p	7
+돼지노래연습장	23	f2p	zib	7
+유정노래연습장	23	f29	zi7	7
+차차차노래연습장	23	f24	zgh	7
+치악노래방	23	f2c	zjh	7
+풍차노래연습장	23	f19	ziy	7
+홍자노래연습장	23	f1e	zgz	7
+라온PC	24	f12	zlt	7
+유니PC방원주관설점	24	f1n	zg4	7
+잭슨PC방	24	f2x	zjn	7
+300당구장	26	epv	zew	7
+공굴리기	26	ex9	zve	7
+나이스당구클럽	26	f1g	zif	7
+대왕당구클럽	26	f1n	zg4	7
+매치업당구장	26	f1u	zh7	7
+모아당구장	26	f3x	zo0	7
+에코당구장	26	f15	zhk	7
+역산활법원	26	emo	zhl	7
+올레당구클럽	26	f39	zh0	7
+이큐당구클럽	26	f0t	zip	7
+팡팡당구클럽	26	esh	101p	7
+뽑끼노리터	27	f2o	zkj	7
+스마일토이단관	27	f1e	zgz	7
+꽁꽁보드게임	28	eqq	zgt	7
+가비	29	ey4	zp8	7
+갑부농원	29	egv	119m	7
+나이스카페인클럽원주치악점	29	er9	zex	7
+다온커피앤디저트	29	ez1	zne	7
+달다구리	29	f3e	zq2	7
+더리터원주관설점	29	ezd	zsz	7
+더벤티관설점	29	ezc	zrh	7
+더카페관설동치악고점	29	eqh	zd0	7
+더판다	29	enl	zel	7
+도란도란1400	29	ef9	10kx	7
+로이스트브레드앤커피	29	f5m	zm0	7
+메가엠지씨커피원주치악고점	29	emz	zj3	7
+뷰	29	er7	zmc	7
+산타나	29	f29	zi7	7
+솔	29	ew0	zti	7
+신가	29	f39	zh0	7
+아라비카1948단구관설점	29	f2q	zeo	7
+얌미	29	eng	zgk	7
+엘코커피	29	eqm	1059	7
+온-베이	29	ewt	zsn	7
+우진빌딩	29	f2e	zei	7
+원스하우스관설점	29	epr	zgb	7
+위시랜드원주점	29	el4	10eh	7
+이디야커피원주치악로DI점	29	ekg	10cu	7
+진심제과	29	era	zbn	7
+천씨씨커피관설점	29	f49	zm2	7
+카무	29	f7b	zm2	7
+카페805	29	dat	10kp	7
+카페IN관설점	29	eyk	zps	7
+카페린	29	eqq	zpy	7
+카페부르봉	29	epn	zim	7
+카페안녕	29	exe	zo7	7
+카페여우꼬리풀	29	eqw	zgb	7
+커피라디오관설점	29	eq2	zeb	7
+컴포즈커피원주관설 홈플러스점	29	ewx	zu7	7
+컴포즈커피원주치악점	29	erg	ze3	7
+텐퍼센트커피원주하나로마트판부농협점	29	f1z	zsi	7
+투썸플레이스원주관설점	29	enx	zvt	7
+프롬유케이	29	eb9	zpt	7
+피네	29	egb	11c4	7
+짱구노래연습장	23	bo4	aib	8
+코인쏭노래뮤비방	23	bkn	ajj	8
+여주우슈체육관	26	bxc	acw	8
+티앤에이치빌리아드	26	b41	ai8	8
+더러블리	29	cbk	9s9	8
+더레몽	29	b50	aig	8
+더리터 여주교동점	29	btn	add	8
+디저트39여주역점	29	bt5	aht	8
+레츠그루	29	bhc	aiz	8
+메가엠지씨커피여주세종초점	29	bxp	ags	8
+바이더폰드	29	ckq	9mj	8
+사랑방	29	bce	ak2	8
+설빙여주대점	29	bfs	aiq	8
+이디야 교동점	29	bm9	ali	8
+카페다람쥐	29	bwv	9t0	8
+카페산책	29	boe	a22	8
+카페트리	29	bo4	aib	8
+커피엔라떼	29	bfs	aiq	8
+투썸플레이스여주대점	29	bfp	aiw	8
+히든오아시스	29	b50	aig	8
+귀래당구장	26	3fh	tku	9
+당구장마실	26	3fh	tku	9
+작은찻집	29	3f0	tlv	9
+카페라온	29	3hr	ts3	9
+코벤트가든	29	5q8	uh5	9
+퓨즈	29	7fl	tda	9
+하와이코나커피	29	4n9	tjg	9
+대박노래연습장	23	kmb	2jv	a
+178-12카페	29	kvc	2sh	a
+나무꾼과선녀	29	lb3	2ee	a
+늘도	29	nls	1hu	a
+돼지다방	29	ktk	2oq	a
+렉카페	29	kns	2g3	a
+씨에스로직	29	kss	2rn	a
+우연다방	29	kt2	2pf	a
+이여로나인	29	lal	2m2	a
+이포토종한우전문;테라스커피	29	ldp	2or	a
+찐그릭씨네여주이포점	29	ksm	2n3	a
+행운다방	29	ktb	2r8	a
+이엘숲	29	ajp	buj	b
+C2노래연습장	23	h5a	x8u	c
+고래고래노래연습장	23	h7a	xa9	c
+궁노래연습장	23	h6p	wwk	c
+궁전노래연습장	23	gya	xog	c
+나가수노래연습장	23	hcl	ws8	c
+나비노래연습장	23	gxu	x3p	c
+더블유노래연습장	23	h5o	wvc	c
+딩동댕노래연습장	23	h0c	x0i	c
+딸기노래연습장	23	gqh	xth	c
+멜론코인노래연습장	23	h5a	x8u	c
+바다노래연습장	23	hac	x1s	c
+봉스타코인노래연습장	23	gvk	x6g	c
+불꽃노래연습장	23	gxl	xp3	c
+뷰노래연습장	23	h6h	wv4	c
+빵빵노래연습장	23	h77	x2h	c
+산울림노래연습장	23	gk7	x9p	c
+샤방샤방노래연습장	23	gpu	xx4	c
+세븐스타코인노래연습장원주단계점	23	h14	x62	c
+소리새노래연습장	23	gl0	xck	c
+수노래연습장	23	h53	xai	c
+스틸노래연습장	23	h6q	wwj	c
+씽씽노래연습장	23	gg6	x98	c
+엠-스타노래연습장	23	h40	wv4	c
+이노래연습장	23	h6h	wv4	c
+친구네노래연습장	23	h5w	x6i	c
+퀸스타노래연습장	23	h32	xd6	c
+필노래연습장	23	hv0	x4c	c
+황실노래연습장	23	h8y	x9z	c
+라이존PC	24	hor	xgv	c
+바다PC	24	gsf	xeh	c
+샹떼피씨방원주단계점	24	h5m	x8v	c
+아이비스PC방원주단계점	24	gzk	x3y	c
+오로라게임장	24	h1j	xcv	c
+오엑스피씨방원주단계점	24	h5a	x8u	c
+이-편한피씨(PC)방	24	h5e	xb4	c
+진PC방	24	h4g	x9u	c
+큐브PC방	24	h3z	x9r	c
+터미널PC방	24	gvu	x43	c
+팝콘PCcafe	24	gys	x3b	c
+피에스타PC방원주단계점	24	hdr	wrn	c
+원주메가나이스락볼링	25	gys	x3b	c
+858당구클럽	26	h5z	x28	c
+삼구친구당구클럽	26	gqh	xxx	c
+아테나당구클럽	26	h5m	x8v	c
+어!당구장	26	hdr	wrn	c
+원주당구클럽	26	h6q	wy8	c
+이건식스포츠클럽	26	gnv	xdf	c
+제이제이당구클럽	26	h1a	x49	c
+쨩앤안강원지점	26	h0a	xbj	c
+최선주당구클럽	26	he5	wrf	c
+콜당구장	26	hub	x5s	c
+프렌즈당구클럽	26	h1y	x0t	c
+한국당구장	26	h1g	xau	c
+메가오락실단계점	27	h5c	x9z	c
+왕오락실	27	h5q	x84	c
+캐치팡팡	27	hcd	wub	c
+쿠보원주단계점	27	h2r	x9k	c
+히어로보드게임카페원주점	28	h5d	x82	c
+12안젤로	29	h6h	wv4	c
+Pie-꽁뜨	29	h93	wvs	c
+곰베	29	h15	x7p	c
+공차단계점	29	h0o	x9z	c
+굽냥제과	29	h9h	x9y	c
+궁다방	29	h0q	x7l	c
+그릭몬스터	29	hc8	x4j	c
+기리커피	29	hax	x83	c
+노이쾰른	29	gtf	xdz	c
+단계단	29	gyt	xp5	c
+단계동더밴티상가	29	h5o	wvc	c
+단단그라운드	29	gfx	xdc	c
+더벤티원주단계점	29	h5o	wvc	c
+더벤티원주원예하나로클럽점	29	goy	xtj	c
+더벤티원주점 롯데마트	29	h0o	wx7	c
+더엘빈	29	hox	w3f	c
+더오아시스	29	haf	wuy	c
+더움	29	h8m	x1g	c
+더테라스	29	hal	wwf	c
+도트커피	29	gig	x5l	c
+동대문	29	h1j	x3t	c
+동신운수터미널1층푸드코트탐앤탐스	29	gye	x5x	c
+랑데자뷰원주점	29	h0o	wx7	c
+랑데쟈뷰원주점	29	h0o	wx7	c
+르브쑝	29	hir	x37	c
+마이네임이즈	29	h70	x3u	c
+메가엠지씨커피원주 터미널점	29	h0o	x9z	c
+메가엠지씨커피원주봉화산 푸르지오점	29	hv4	w8g	c
+메가엠지씨커피원주봉화산점	29	h6q	wwj	c
+모드커피	29	hlj	xf4	c
+미스터힐링원주점	29	h18	x72	c
+민다방	29	gjm	xe5	c
+바다에내리는눈	29	gjp	xbe	c
+바빈스커피원주 1호점	29	h33	wvu	c
+바우로스터리카페	29	hno	w61	c
+반달커피원주단계점	29	gj1	xn5	c
+백간길커피	29	hap	wx9	c
+벌툰원주단계점	29	h14	x62	c
+봉구이&커피	29	h84	x7f	c
+봉명동내커피	29	gpd	x8m	c
+봉커피	29	gt7	xs1	c
+브레더스	29	h2u	wv5	c
+브루잉커피바유난	29	gls	xn9	c
+비주류커피	29	hie	x0s	c
+빅토리아	29	hbx	wkp	c
+빌레	29	hlv	w05	c
+빙수회관	29	gdv	xcp	c
+빽다방원주장미공원점	29	h5a	x8u	c
+새렘카페	29	hwp	xgm	c
+샤르뜨	29	he8	xak	c
+소미담원주단계점	29	h40	wv4	c
+소요	29	glr	x6s	c
+스타벅스 원주봉화산DT	29	hjv	wjc	c
+스타벅스 원주터미널	29	gvn	x70	c
+스프레드	29	hum	x33	c
+시온	29	hk4	xbk	c
+썬다방	29	h5c	x9z	c
+씨앤씨	29	hb3	wx5	c
+아이갓에브리싱(SK텔레콤원	29	gy6	wzt	c
+아토하우스	29	gqd	xce	c
+앵커피	29	gsl	xst	c
+오소	29	hjp	wms	c
+왈왈이	29	h1j	xcv	c
+워라밸카페	29	hit	xfb	c
+원	29	h4v	wp6	c
+원주청원학교카페모두 3호점	29	hgz	xkj	c
+웨이비커피	29	gxb	x3m	c
+윤씨커피	29	hph	xcb	c
+이디야원주 터미널점	29	gvu	x43	c
+이디야커피원주봉화산점	29	hri	w66	c
+이플	29	h5o	wvc	c
+이화가	29	gef	xct	c
+이화카페	29	gq4	xi5	c
+인바이트룸	29	hwp	xe2	c
+잇츠라이크	29	hud	x5f	c
+자미당단계점	29	het	x95	c
+제이핸드	29	gda	xi1	c
+쥬씨단계점	29	hk5	xa0	c
+천씨씨커피단계이화점	29	gf7	xav	c
+카페264	29	gi2	xpw	c
+카페;행복지수	29	h9b	wxr	c
+카페나무	29	h3s	xc7	c
+카페너프	29	hnc	w7h	c
+카페단	29	gkt	xd9	c
+카페로와	29	gsf	wt1	c
+카페모란길	29	i5g	xps	c
+카페엘랑	29	hnf	w1a	c
+커피더판다단계점	29	h9t	x93	c
+커피마당	29	h8g	wql	c
+커피모도	29	gel	xdm	c
+커피베이단계점	29	h9z	ww5	c
+커피빈원주AK플라자점 코리아	29	h0o	wx7	c
+커피와나무	29	h40	wv4	c
+커피차윤	29	h9e	wsi	c
+컴포즈커피원주 터미널점	29	h09	x44	c
+컴포즈커피원주단계공원점	29	goe	xv1	c
+컴포즈커피원주단계봉화점	29	hdr	wrn	c
+컴포즈커피원주단계북원여고점	29	hl5	x7y	c
+코나포유원주점	29	hb8	wqv	c
+코코버블티	29	h0v	x89	c
+쿠킹카페	29	gpu	xx4	c
+타이피카	29	ht0	xam	c
+텐퍼센트스페셜티커피원주 터미널점	29	h19	x2n	c
+투썸플레이스원주단계봉화산점	29	hii	wjh	c
+투플로어커피	29	h2n	wud	c
+파스쿠찌원주봉화산점	29	h5w	wza	c
+팡그라미	29	gt7	x98	c
+포레파이브커피	29	hxf	x0l	c
+폴스웨이커피&브런치봉화산점	29	hks	w33	c
+프레젠트포유카페	29	has	wrl	c
+피노키오	29	hbv	xbj	c
+헤라	29	h87	x4v	c
+호머스커피	29	hlk	w4o	c
+M.S노래연습장	23	fsf	yme	d
+꿀잼코인노래연습장	23	fvz	yj2	d
+네박자노래연습장	23	ffh	y03	d
+네싱노래연습장	23	fg1	y0o	d
+노래방	23	flm	y7x	d
+딩동댕노래연습장	23	faf	z8n	d
+땡기네노래연습장	23	fl1	y88	d
+락노래연습장	23	faj	z85	d
+림노래연습장	23	fdj	y0u	d
+마야노래연습장	23	fe7	z7o	d
+멜로디노래연습장	23	fte	yjp	d
+무지개노래연습장	23	fdv	zb7	d
+바글바글노래연습장	23	f9f	zdh	d
+봉스타코인노래연습장 원주단구점	23	ft1	yne	d
+뿅가노래연습장	23	fk1	y5v	d
+쉼노래연습장	23	fab	z9l	d
+스카이노래연습장	23	fq7	zao	d
+스타노래연습장	23	eyh	zzm	d
+신바람노래연습장	23	fck	zk4	d
+썬노래연습장	23	flm	y7x	d
+아이비노래연습장	23	gd0	zrg	d
+애플노래연습장	23	fao	z9u	d
+어울림노래연습장	23	fb8	zac	d
+엠에스노래연습장	23	faa	z7u	d
+올레노래연습장	23	fdv	zds	d
+유승노래연습장	23	eyq	zzz	d
+전국노래자랑노래연습장	23	far	z71	d
+찐이야노래연습장	23	frs	ymr	d
+케이팝스타코인노래연습장	23	gdi	zqh	d
+톡톡노래연습장	23	f9m	z9o	d
+파티파티노래연습장	23	fbl	z91	d
+팡팡노래연습장	23	fdw	z8a	d
+프리노래연습장	23	f98	zdw	d
+하니노래연습장	23	fku	zfe	d
+황금노래연습장	23	f9n	zaw	d
+휴노래연습장	23	fa8	z6k	d
+더엑스PC 단구점	24	gdi	zqh	d
+럭셔리피씨방	24	fdw	z8a	d
+샹떼PC방 원주단구점	24	frs	ymr	d
+이게PC방이다	24	fsf	yme	d
+인터파크수 단구점	24	f3d	yjf	d
+제우스PC방	24	fcb	xy6	d
+크라우드PC 원주단구점	24	fu7	yjp	d
+탑플레이스PC카페원주 본점	24	fv7	yk7	d
+원주나이스볼링센터	25	f88	yxc	d
+구곡당구클럽	26	fm5	y8l	d
+당구장 동대문	26	ffm	zdg	d
+대한민국당구장	26	fbq	z79	d
+오수정캐롬클럽	26	fhu	z26	d
+유일당구클럽	26	fj2	y4f	d
+조이당구장	26	fmp	zet	d
+최재동당구클럽	26	eyq	zzz	d
+치악당구클럽	26	fv9	yuy	d
+케이2당구장	26	fsf	yme	d
+티지당구클럽	26	f9b	zaa	d
+피비씨캐롬	26	fnq	zgi	d
+하늘동방	26	fnq	zgi	d
+뽑기방	27	fa9	z7v	d
+크레이지팡	27	fv8	yi5	d
+탑인형뽑기	27	ffk	zdg	d
+핑크홍원주점	27	fv8	yi5	d
+쉼표보드게임	28	fv7	yk7	d
+1리터커피특별시원주점	29	fpg	zb0	d
+가배리치	29	f80	y1t	d
+개고생개와고양이생각	29	f9d	y6s	d
+고고독	29	fsh	yo9	d
+공차 원주단구점	29	fv7	yk7	d
+길목다방	29	f8i	z0y	d
+나우커피 원주단구점	29	f0z	z5i	d
+다정빵집	29	gby	z49	d
+달링스	29	fp7	ytx	d
+더드림	29	fai	ykt	d
+더벤티 단구점	29	ft1	yne	d
+더벤티원주단관점	29	far	z71	d
+더블레싱	29	en4	z4n	d
+더좋은날	29	foi	z6p	d
+더홍	29	f8n	y62	d
+데이롱카페 원주단구점	29	er1	ygo	d
+도로커피2호 단구점	29	f3h	zb2	d
+들국화다방	29	foi	ze3	d
+띠	29	fay	z6i	d
+라움	29	fnf	zb3	d
+로뎀에스프레소 단구점	29	ffh	z5u	d
+루나예나	29	fur	yvp	d
+마이끌레르	29	fpm	yys	d
+마젤토브커피	29	f7v	z8s	d
+메가엠지씨커피 원주단구점	29	fvz	yj2	d
+메가엠지씨커피원주단관점	29	f5g	z0e	d
+메가엠지씨커피원주유승점	29	eyh	zzm	d
+메이드	29	fc5	y52	d
+멜로디의커피트리	29	f1v	zb7	d
+모리쉬	29	f0z	za4	d
+모모의찻잔	29	flr	ydw	d
+문팰리스 단구점	29	f88	yxc	d
+밀데이	29	euq	105o	d
+바나프레소 원주단구점	29	fta	yld	d
+백억커피 원주단구점	29	f5b	z5w	d
+본떼베키오	29	ft9	z02	d
+볼타커피	29	evc	z0c	d
+봉명동내커피 단구점	29	fp7	ytx	d
+블루하트	29	frz	zht	d
+비엔나커피하우스	29	fb3	z7c	d
+빈스마운틴	29	fbn	ylb	d
+빽다방원주단관점	29	f5d	z22	d
+빽다방원주단구GS점	29	fu7	yjp	d
+사월숲	29	fpj	zaz	d
+선카페	29	fdj	zar	d
+설빙 원주단구점	29	fvz	yj2	d
+수화더하기농아인사회적협동조합	29	fdg	zpp	d
+스타벅스 원주단구DT	29	fox	yx5	d
+스프링	29	f5t	z9z	d
+시간의향기	29	f8t	yl7	d
+아미쿠스	29	evz	z0u	d
+아원당	29	f65	zan	d
+안단테	29	f70	ylg	d
+엘피스토리	29	f74	z26	d
+우지커피원주 반곡점	29	gdi	zqh	d
+원스하우스천매점	29	fdq	y5v	d
+위드카페	29	fbv	y6b	d
+이디야단관점	29	f7c	z5c	d
+이디야커피원주단구동점	29	frs	ymr	d
+이피커피	29	etf	z84	d
+인앤아웃	29	fj8	yjf	d
+일공이	29	fic	y5k	d
+잔잔	29	fc5	y52	d
+점프카페	29	f6h	z39	d
+종려나무	29	f3u	zu1	d
+준과랑	29	f5g	zd4	d
+진스카이	29	ffm	zdg	d
+천씨씨커피 원주단구점	29	fei	y0m	d
+카페디	29	fco	ypa	d
+카페리움	29	f3z	zcc	d
+카페서희	29	f91	zed	d
+카페인중독 원주단구점	29	f2e	zbi	d
+커피내음	29	fdu	z96	d
+커피라디오 단구점	29	ezr	zy2	d
+커피에르빈	29	fbl	xyp	d
+커피체리	29	fid	z8p	d
+커피하우스바흐	29	ev2	z2r	d
+커피하우스코지	29	fn8	zdl	d
+컴포즈커피 원주단구점	29	f83	z4p	d
+컴포즈커피원주 반곡점	29	gdi	zqh	d
+컴포즈커피원주남원주초점	29	f8w	yno	d
+컴포즈커피원주단구 롯데시네마점	29	ft1	yne	d
+코이네	29	fgk	y5n	d
+코코네	29	f4u	zc8	d
+쿠마	29	euk	z4g	d
+텐퍼센트스페셜티커피 원주단구점	29	fvz	yj2	d
+텐퍼센트스페셜티커피원주단관점	29	ff3	zae	d
+투썸플레이스원주단구 롯데시네마점	29	fue	yle	d
+플러스82&요아잇 원주단구점	29	fq3	z0x	d
+피크닉어반	29	frx	z57	d
+후르츠봉봉	29	f6o	zvd	d
+훈콥스	29	f5w	z9z	d
+히어;여기	29	er9	z6c	d
+히읗아티스티큐	29	f72	yhw	d
+커피마마강천보우리집	29	byi	drx	e
+고향노래연습장	23	jd4	5yi	f
+신바람노래연습장	23	j51	6g9	f
+즐거운노래연습장	23	j0d	6kj	f
+준당구장	26	j5v	6gt	f
+E4커피하우스이포	29	lf0	3id	f
+길찻집	29	j5d	6ga	f
+나란카페	29	lin	3lz	f
+느티나무	29	j8x	6lv	f
+별커피숍	29	j8m	6l3	f
+봄	29	lgy	3ul	f
+샘터찻집	29	j75	6kl	f
+아카페라	29	j6h	6fb	f
+여양커피	29	lgz	3lu	f
+올드타임갤러리카페	29	leo	3ka	f
+용다방	29	j8x	6lv	f
+제니스커피블루헤런점	29	jxb	b0r	f
+커피마마이포보전망대점	29	lmi	3av	f
+탐앤탐스	29	lg6	3hd	f
+태양다방	29	j7z	6m7	f
+티아크디저트카페	29	lis	3ow	f
+티커피	29	jfp	5v1	f
+플로라든	29	jkh	5nv	f
+필우재카페&갤러리	29	law	3po	f
+핑클다방	29	lf5	3hu	f
+행운다방	29	j7h	6jb	f
+대월PC	24	7ib	1rp	g
+그린스톤	29	a5d	clf	h
+마미앤도터	29	a3h	cr3	h
+개구리노래연습장	23	g3p	y6z	i
+끼노래연습장	23	gpy	yy3	i
+뉴테크노노래연습장	23	fpa	y6a	i
+도영노래연습장	23	g5d	y5g	i
+렛츠고노래연습장	23	g5j	y2l	i
+앗싸노래연습장	23	fy4	ycn	i
+오성노래연습장	23	goo	xy1	i
+로얄당구클럽	26	fgo	xy3	i
+명륜당구장	26	ghx	yrt	i
+반야당구장	26	g1g	y0o	i
+1250도	29	fmf	y5e	i
+469수피아	29	fj9	xwy	i
+갤러리	29	fpv	y3i	i
+금강	29	fz2	xzp	i
+꼬세르	29	g3s	y8u	i
+나우커피명륜점	29	g4j	y60	i
+나타드네	29	glp	xzv	i
+도란도란	29	gtj	yzl	i
+로뎀에스프레소명륜점	29	gfw	yal	i
+루야	29	g5v	xuv	i
+마망스	29	fjd	y09	i
+메가엠지씨커피원주명륜점	29	fgx	xxq	i
+메가엠지씨커피원주치악초점	29	g1g	y0o	i
+명륜커피	29	g8l	xv7	i
+모닝커피	29	fjp	xoy	i
+미량식당	29	gtj	yzl	i
+배채움	29	g6q	y1w	i
+버드랜드커피클럽	29	gi0	yqe	i
+베이커리루루	29	fjd	y09	i
+봄날 3호점	29	gs0	yyj	i
+브레드테이블	29	gj9	ypv	i
+블루웨이브프루츠	29	fwp	y7d	i
+새별방아	29	fjj	y1n	i
+세븐정거장	29	gtj	yzl	i
+쉼;갤러리	29	gb9	yjt	i
+스타벅스 원주명륜DT	29	g9r	ymx	i
+쏘디	29	flu	y4l	i
+아나엘티하우스	29	fuh	ybh	i
+오늘도소담	29	gmi	yfu	i
+오늘은좋은날	29	gtj	yzl	i
+요거둥	29	gjg	yo0	i
+요거프레소향교점	29	gd0	yj0	i
+청춘까페남부점원주시니어클럽	29	gtj	yzl	i
+카페디디디	29	gmb	yv0	i
+카페룬다	29	gdp	yft	i
+카페리브	29	fn0	xyw	i
+카페브리커	29	gnf	xvt	i
+카페써니	29	fyv	y6s	i
+카페인명륜점	29	gnu	yld	i
+컴포즈커피원주명륜1동점	29	gn6	yvr	i
+컴포즈커피원주명륜도영쇼핑점	29	g3y	y3b	i
+컴포즈커피천매 사거리점	29	fh9	xx6	i
+콩콩콩커피숍	29	fpv	y3i	i
+포제1994	29	fnf	xyv	i
+픽앤롤	29	gj5	y5a	i
+핑거커피보물섬점	29	gez	y0z	i
+하삼동원주진성주유소점	29	gj2	yst	i
+훌리건스	29	g3v	ydh	i
+꿀잼코인노래연습장	23	g58	x3o	j
+더샵노래연습장	23	gaw	wyb	j
+도.미.솔노래연습장	23	gdo	xb3	j
+링코인동전노래연습장 원주시청점	23	gck	wvp	j
+별밤지기노래연습장	23	g2v	x2z	j
+보네르노래연습장	23	g9j	wyt	j
+빅스타노래연습장	23	g1i	wnd	j
+세븐스타코인노래연습장원주 무실점	23	g4l	x31	j
+악쓰는하마노래연습장 무실점	23	g5b	x1p	j
+에이스노래연습장	23	gck	wvp	j
+오페라노래연습장	23	gbg	wxg	j
+콘서트노래연습장	23	g1d	wou	j
+팝노래연습장	23	g12	x3n	j
+레인보우PC방	24	geu	x9a	j
+맥스PC방	24	g4l	x31	j
+미니PICK	24	gfp	wvq	j
+샹떼PC방원주무실동점	24	ga5	wzk	j
+샹벌떼피씨방	24	fyt	wud	j
+무실나이스펍볼링장	25	g1v	x2j	j
+원주볼링파크bowlingpark	25	fit	wsy	j
+남원주당구클럽	26	ga9	wxr	j
+노블캐롬클럽	26	gr0	wn3	j
+무실당구장	26	gjv	wqu	j
+오페라당구클럽	26	gdo	xb3	j
+호보당당	26	g2f	x3l	j
+메가오락실 무실점	27	g3q	x1n	j
+캐칭덕원주 무실점	27	g4l	x31	j
+미르코보드게임룸카페무실	28	g2v	x2z	j
+엠브이피보드게임카페	28	g6j	x47	j
+cucinadi세나쿠치나디세나	29	g0d	wjc	j
+감성커피원주 무실점	29	fv2	xa6	j
+고려원	29	f8g	w53	j
+공차	29	g3l	x6k	j
+굿:카페원주 법원점	29	g4m	x77	j
+그믐달셀프스튜디오원주 무실점	29	g3q	x1n	j
+길리카페	29	gia	wss	j
+김조커의보드게임카페	29	g58	x1o	j
+꿈앤카페라온	29	gpg	wa4	j
+나의호시	29	g3t	wl3	j
+나이스카페인클럽원주 무실점	29	g4m	x77	j
+너답다	29	g3b	wmg	j
+뉴케어원주공간대여무실동카페	29	fnk	w3g	j
+닙커피	29	fi9	x6t	j
+다들	29	g1x	x05	j
+달리는커피원주 무실점	29	g1x	x05	j
+댄싱컵원주 무실점	29	g1x	x05	j
+더글라스커피	29	g0h	x6v	j
+더벤티 원주시청점	29	glg	wi4	j
+더카페제이제이	29	gd1	xad	j
+더코너	29	g13	x63	j
+디저트39 무실점	29	g99	x0y	j
+또다시봄	29	g1v	x2j	j
+뚜에이오	29	gfa	wv8	j
+뜨레조	29	fy4	x7y	j
+라마커피랩	29	g0j	x8b	j
+로빈	29	ghf	wry	j
+루즈엔드	29	fz3	wmr	j
+마들렌	29	g0n	wiz	j
+마이네임	29	gnt	wi1	j
+메가엠지씨커피 원주시청점	29	gm5	wkk	j
+메가엠지씨커피원주 무실점	29	g4l	x31	j
+메가엠지씨커피원주무실 중앙점	29	gd7	wup	j
+메가엠지씨커피원주무실초점	29	g3a	wkl	j
+메가엠지씨커피원주솔샘초점	29	fvm	wyf	j
+메가엠지씨커피원주이화점	29	gdo	xb3	j
+메종드슬로비	29	g3b	wii	j
+멜로데이	29	g2l	x1f	j
+미넷	29	fxv	xbh	j
+미라클5.5	29	g2r	wmk	j
+민스와플앤커피	29	gb5	ww6	j
+밋미	29	fzm	wjg	j
+바나프레소원주 무실점	29	g5b	x1p	j
+백억커피원주 무실점	29	g58	x3o	j
+벌툰원주 무실점	29	g4l	x31	j
+베스트빈스커피 원주시청점	29	gcy	x0l	j
+베챠커피	29	gop	wgz	j
+봉다방	29	fzo	wne	j
+빽다방원주무실동점	29	g6j	x47	j
+사과당원주 무실점	29	gbg	wxg	j
+샤론스런	29	gms	wpg	j
+설빙원주 무실점	29	g58	x3o	j
+소림사	29	g3q	x1n	j
+스타벅스 원주무실	29	g1q	x4i	j
+스타벅스 원주시청	29	gmx	wmp	j
+스토리즈	29	fxq	xaa	j
+시밀레	29	gr0	wn3	j
+아늑오븐	29	gow	wio	j
+아삭아삭과일카페	29	fzf	wv7	j
+아스레와말레	29	g6q	wbg	j
+어뮤즈카페	29	gmm	wjn	j
+에그카페 무실점	29	gaw	wyb	j
+옐로우캔원주역점	29	eum	wcg	j
+오늘봄	29	g33	wmt	j
+오늘을그리다	29	g6j	x47	j
+오클라우드 무실점	29	fy6	wtu	j
+요거프레소원주 법원점	29	g58	x3o	j
+우지커피원주 무실점	29	gaw	wyb	j
+유얼그릭	29	gop	wgz	j
+이디야 무실점	29	gdo	wtq	j
+이디야원주 법원점	29	g4l	x31	j
+이프유캔커피원주점	29	ex7	wch	j
+인더무드	29	gfz	wzy	j
+전광수커피하우스	29	fxy	xdk	j
+카페100	29	g0m	wn2	j
+카페HOBAK호박	29	gme	weo	j
+카페게이트원주 무실점	29	g12	x3n	j
+카페델리스	29	fzz	wki	j
+카페드크래프트원주역점	29	epz	wg9	j
+카페보메	29	gpl	wjh	j
+카페상하목장	29	ff3	wxv	j
+카페엠	29	fyv	x8u	j
+카페요아정원주 무실점	29	gck	wvp	j
+카페원에프	29	gfl	wxv	j
+카페인중독 원주시청점	29	gkm	wj1	j
+카페한입감자	29	gpw	wlw	j
+커피zip	29	elz	wlb	j
+커피바리스타	29	gex	wyu	j
+커피블럭	29	g4a	wl4	j
+컴포즈커피원주 무실점	29	g5e	x63	j
+컴포즈커피원주무실만대로점	29	g2l	wju	j
+컴포즈커피원주무실제일풍경채점	29	fu9	x7h	j
+컴포즈커피원주시청로점	29	gc3	wuo	j
+큐브트리(원	29	g6j	x47	j
+타로&카페	29	g6j	x47	j
+터닝페이지	29	gim	wm2	j
+텀브커피원주 무실점	29	g4m	x77	j
+텐퍼센트 무실점	29	g3n	x4c	j
+투썸플레이스 원주시청점	29	gmx	wmp	j
+투썸플레이스원주무실 중앙점	29	g3n	x4c	j
+투썸플레이스원주무실DT점	29	fu9	wqh	j
+폴스웨이커피	29	fkj	x4l	j
+피스오브에잇	29	g4b	wmj	j
+피아민	29	g0b	x2t	j
+하우워즈잇	29	g1v	x2j	j
+허니그릭	29	gme	weo	j
+휘낭소리	29	ehy	w02	j
+0심이노래연습장	23	f9n	pc7	k
+가족노래연습장	23	ee4	ogk	k
+딩동댕노래연습장	23	dzz	o9m	k
+바운바운스노래연습장	23	fdc	pcm	k
+비비노래연습장	23	fcj	pbq	k
+샤샤코인노래연습장	23	e60	ogl	k
+아라노래연습장	23	f8p	pd3	k
+오페라노래연습장	23	ego	oc2	k
+풍차노래연습장	23	egf	obk	k
+현진노래연습장	23	f82	pcb	k
+화이트노래연습장	23	f98	pck	k
+럭셔리PC방	24	edn	ofp	k
+와고래고래	24	fba	pcd	k
+왕건PC	24	fyj	phq	k
+탑플레이스피씨방문막점	24	f6z	ph1	k
+하이센스PC방	24	fc1	pbx	k
+형제PC	24	ex5	pel	k
+문막유성볼링장	25	e9t	ole	k
+문막당구장	26	fbm	pbz	k
+승마클럽주 코리아	26	g65	pa0	k
+에스비에스당구클럽	26	f8p	pd3	k
+영당구클럽	26	ee4	ogk	k
+제이당구클럽	26	eyy	pg5	k
+퀸당구클럽	26	e60	ogl	k
+프리미어아레나승마클럽	26	g65	pa0	k
+현대당구장	26	e67	ohi	k
+58-3번지카페속이야기	29	ekj	oq0	k
+공차원주문막점	29	elf	ony	k
+궁전다방	29	dx9	oat	k
+그라운드57	29	eg5	pzi	k
+다다	29	ed9	odv	k
+더벤티원주문막점	29	el7	opg	k
+동화담	29	g8o	pg8	k
+리얼빈스	29	e6s	oeu	k
+마이부티크	29	eyy	p9o	k
+메가 코리아	29	ex6	pel	k
+메가엠지씨커피원주건등점	29	ekz	ona	k
+메가엠지씨커피원주동화초점	29	fir	pbd	k
+문막다방	29	dx9	oat	k
+문막의크리스마스	29	dr3	o8w	k
+분홍카페	29	eyy	pg5	k
+샌드&커피팩토리	29	fws	qwr	k
+샘다방	29	e14	ocu	k
+석지	29	er6	o73	k
+소곤소곤	29	f9x	pbn	k
+스타벅스 원주문막IC DT	29	ff7	qaf	k
+스튜디오이제	29	g5o	rk6	k
+앨리스	29	f7c	pb6	k
+에이치앤제이카페	29	exe	pb0	k
+여시다방	29	ds9	o96	k
+연다방	29	dzz	o9m	k
+유림다방	29	dyt	oab	k
+이디야문막극동점	29	elw	oql	k
+카페던	29	fxw	pgp	k
+카페별하	29	el1	qd6	k
+카페산책가자	29	f9z	qgz	k
+카페아르케	29	een	ofx	k
+커피박스	29	fxo	pjl	k
+커피이야기	29	duj	njm	k
+컴포즈커피원주문막점	29	fap	pcu	k
+케시티#	29	axm	mz5	k
+코다커피원주반계리	29	cw5	mfa	k
+코베티경동대원주문막점	29	art	mhb	k
+태경산업문막제2영업소주	29	g7n	rkc	k
+토도리커피	29	e93	ohf	k
+투썸플레이스문막점	29	erq	owd	k
+풍경	29	ezd	pj1	k
+하나로카페	29	e18	oar	k
+홀츠가르텐	29	exm	pjd	k
+금영노래연습장	23	fjs	11ds	l
+메가코인노래연습장	23	fmw	11gy	l
+미스트롯노래연습장	23	g25	zlh	l
+스타노래연습장	23	fdx	1102	l
+청노래연습장	23	fgn	10uw	l
+킹스뮤직파크노래연습장	23	fmq	11l5	l
+ON&ON	24	ffe	10qi	l
+더엑스PC 혁신점	24	fas	1110	l
+메가PC방	24	fni	11fw	l
+세계로피시방	24	fdx	11l3	l
+원PC	24	fjs	11ds	l
+파라다이스PCzone	24	fat	113b	l
+혁신나이스락볼링센터	25	fmw	11gy	l
+당구다방	26	fi2	11ke	l
+아담당구장	26	g25	zlh	l
+혁신당구장	26	fg2	10vx	l
+뽑다	27	fgn	10uw	l
+아이팡플레이	27	ff8	11kz	l
+미르코보드게임룸카페	28	flz	11eo	l
+감사커피	29	fe8	11m5	l
+고에이프	29	fno	11lb	l
+공차원주 혁신도시점	29	fn5	11qg	l
+구루미	29	fqq	11oi	l
+그라츠커피랩원주 혁신점	29	fod	11qk	l
+글러그커피	29	fn9	11jv	l
+나무커피	29	fm9	11lz	l
+나우커피원주 혁신점	29	fat	113b	l
+나이스카페인클럽원주 혁신도시점	29	fcg	10ux	l
+넘버17	29	fna	11m4	l
+놀숲원주 혁신점	29	flz	11eo	l
+뉴욕쟁이디저트원주 혁신도시점	29	fj5	11fp	l
+닥터허커피	29	flq	11as	l
+더블크	29	fav	10zv	l
+더조은메디컬폴스웨이커피 혁신점	29	fgc	10vg	l
+더쿠키 데일리	29	fdz	11k0	l
+듀렛	29	fjk	114t	l
+라라펍	29	fdq	111i	l
+레옹	29	fll	11jf	l
+루비스	29	fl1	1194	l
+루비스카페	29	fkv	11a2	l
+리베로카페	29	fog	11hd	l
+리을리을커피로스터스	29	fnh	11ms	l
+마지라운지	29	fmt	119n	l
+매머드익스프레스심평원 사거리점	29	fat	113b	l
+매직캣.살렌토커피	29	flz	11eo	l
+메가MGC커피원주혁신 중흥점	29	f1l	10kq	l
+메가엠지씨커피원주 반곡점	29	gcq	zv4	l
+메가엠지씨커피원주건강보험공단점	29	fgs	11kb	l
+메가엠지씨커피원주봉황 사거리점	29	fx4	11u3	l
+메가엠지씨커피원주혁신도시	29	fb1	10ym	l
+메가후르츠원주 혁신점	29	fat	113b	l
+메리비	29	fnh	11lr	l
+메이키	29	fbw	10vw	l
+메종누아젯	29	fjs	118w	l
+모리커피원주 혁신도시점	29	fm7	11ib	l
+미크플로&더쌍화	29	fgl	11lb	l
+바우하우스카페	29	f05	10gu	l
+버터플라이	29	fon	11m2	l
+범산목장OrganicMilkHouse	29	frf	11l4	l
+베리웰	29	fk1	11gx	l
+봄날 2호점	29	f1r	11pn	l
+비하인드유	29	fl1	11f8	l
+빽다방원주 혁신도시점	29	fas	1110	l
+빽다방원주건강보험공단점	29	fdj	11k5	l
+쁘띠푸르	29	fdq	111i	l
+상구물자	29	fds	10ll	l
+샘스베이글	29	fl5	11ad	l
+생과방원주점	29	fmw	11gy	l
+설빙원주 혁신도시점	29	fas	1110	l
+소노마커피로스터스	29	fe8	11m5	l
+소셜티클럽	29	fmt	1188	l
+스타벅스 원주반곡DT	29	f0u	10bo	l
+스타벅스 원주혁신도시	29	fas	1110	l
+시어드컴퍼니	29	fgi	11mm	l
+시올카페	29	fz4	102x	l
+시즈온	29	fln	115e	l
+심쿱협동조합	29	f85	1105	l
+씨티개발	29	gb4	10d4	l
+아라비	29	gi6	104x	l
+아리차	29	fuf	11x8	l
+아이갓에브리싱국민건강보험공단본부	29	fea	11ga	l
+아이갓에브리싱국민건강보험공단본부별관	29	f2k	11kp	l
+아이갓에브리씽미리내도서관점	29	ffz	119h	l
+아이갓에브리씽심평원점	29	f43	110b	l
+앤트빌라	29	fh7	114s	l
+어버트	29	fgi	11mm	l
+업소명없음	29	ff8	11kz	l
+예쁜카페	29	f2z	10i0	l
+오디	29	fi1	115o	l
+오올커피	29	fst	10bv	l
+우밀타	29	fe8	11m5	l
+우밀타	29	flr	1172	l
+우지커피원주 혁신도시점	29	fav	10zv	l
+읍천리382원주 혁신도시점	29	fdj	11k5	l
+이디야커피원주혁신건강보험공단점	29	fg4	11kg	l
+인셀덤서울본부원주티엠비티	29	fix	1132	l
+자기봄	29	ff8	11kz	l
+잼스푼	29	fll	11jf	l
+주노시스	29	fle	11ap	l
+지노커피로스터스	29	fe8	11m5	l
+책봄	29	fb1	10ym	l
+천씨씨커피 반곡점	29	gb7	zw6	l
+치아커	29	fi2	11ke	l
+카페게이트원주 혁신도시점	29	fd9	10th	l
+카페그레	29	fi3	1172	l
+카페꽃이피다원주 혁신점	29	fet	10yi	l
+카페다온	29	fj5	11fp	l
+카페라떼떼원주 혁신도시점	29	fk1	11gx	l
+카페비앙	29	fmt	118o	l
+카페예스	29	g1m	zqc	l
+카페유알피원주	29	fdb	11qa	l
+카페코너	29	ff8	11kz	l
+카페코이드	29	fe5	10tt	l
+카페플로우	29	fgl	11lb	l
+카페홈즈	29	fat	113b	l
+커피그립	29	fhw	11jl	l
+커피나인원주혁신도시	29	fgl	11lb	l
+커피니국민건강보험공단본부점	29	fea	11ga	l
+커피마을	29	fkh	11gc	l
+커피빈코리아원주 혁신도시점	29	fat	113b	l
+커피헤브론	29	fhw	11jl	l
+컴포즈커피원주미리내도서관점	29	fie	117g	l
+컴포즈커피원주엔터비즈 타워점	29	fmt	10uf	l
+컴포즈커피원주채움플러스 혁신점	29	fkt	11rt	l
+컴포즈커피원주혁신 중흥점	29	f1v	10l5	l
+컴포즈커피원주혁신도시건강로점	29	fg4	11kg	l
+컴포즈커피원주혁신심평원점	29	fbg	10wz	l
+컴포트	29	ffu	111h	l
+크렘샹티이	29	ff8	11kz	l
+텐퍼센트원주혁신세계로점	29	fe8	11m5	l
+텐퍼센트커피원주 혁신도시점	29	fcg	10ux	l
+템퍼러리 혁신점	29	fi0	11l9	l
+툇마루전통차	29	f3t	10g8	l
+투썸플레이스원주 혁신도시점	29	fl2	11d8	l
+투썸플레이스원주혁신에이치 타워점	29	ffe	10qi	l
+티카페청화	29	fm7	11ib	l
+파란만잔원주혁신건강보험공단점	29	fhw	11jl	l
+파르케	29	frk	11lx	l
+플러스82원주 반곡점	29	fe9	10zm	l
+필립스커피	29	ff8	11kz	l
+한스베이커리	29	fni	11fw	l
+해밍	29	fk8	11ec	l
+생태숲노래연습장	23	6tv	z0d	m
+공간숲	29	6wk	zay	m
+브룩클린	29	6o4	znp	m
+포레스트541	29	6vn	ywr	m
+골든노래연습장	23	gqz	zzw	n
+니꼴노래연습장	23	gqc	zvc	n
+서라벌노래연습장	23	gq7	ztp	n
+여정노래연습장	23	gqd	zu9	n
+천만불노래연습장	23	gqb	zsl	n
+라이또PC 봉산점	24	gqb	zsl	n
+공때려당구장	26	gqc	zvc	n
+뉴삼익당구장	26	gqe	zus	n
+알파고당구클럽	26	gq5	zs3	n
+띠아모원주삼광점	29	gqw	zrr	n
+르브레노로스터리카페	29	gv4	zny	n
+메가엠지씨커피원주삼익점	29	gqc	zvc	n
+전다방	29	h74	z67	n
+카페꽃피다숲피다	29	hk2	10oh	n
+카페서로1010	29	gof	zst	n
+커피쿠잉	29	h67	z5b	n
+칭구노래연습장	23	6fc	j7s	o
+내다방	29	6eu	j7p	o
+다온카페	29	6ev	j6n	o
+리버	29	6gw	j63	o
+별다방카페	29	6gv	j7d	o
+빽다방원주부론산단지점	29	acr	ljo	o
+삼도다방	29	6e6	j8i	o
+소라다방	29	6ev	j6n	o
+이찻집	29	6aj	j81	o
+트레커스빈	29	4p6	oey	o
+오디션노래연습장	23	8rl	13w	p
+태극호스파크	26	db3	2rx	p
+고백	29	d33	36c	p
+더반올가닉	29	bcu	lk	p
+부흥로일번지	29	d2q	2lk	p
+오.늘	29	8e4	1ru	p
+천비솔경기남부지사럭하우스	29	cql	g9	p
+테이크그린	29	92i	ho	p
+트인	29	bwi	7	p
+희원	29	8zw	1h2	p
+희원	29	8z4	1fx	p
+열창노래연습장	23	fnd	dwm	q
+우리노래연습장	23	fjh	du6	q
+북내당구클럽	26	fjo	dw5	q
+꽃누리다방	29	fnd	dwm	q
+담우리꽈배기커피점	29	fl8	duc	q
+로만티카카페	29	fo8	dvr	q
+목화다방	29	fkv	du4	q
+백조다방	29	fnu	dvy	q
+소소재	29	g3w	ecr	q
+썬다방	29	flf	dva	q
+잠시;숨고르기	29	f9a	dmg	q
+커피하우스	29	fme	dxu	q
+홍두깨카페	29	hwd	geb	q
+카페삼교	29	97h	bjs	r
+29-77카페	29	956	93z	s
+달콤한꿀냥이	29	93c	95c	s
+스타벅스 여주P.아울렛	29	9bn	8lj	s
+스타벅스 여주P.아울렛입구	29	9bn	8lj	s
+스타벅스 여주프리미엄빌리지	29	92j	8ts	s
+여주시노인복지관청춘카페 2호점	29	8pl	88x	s
+여주프리미엄공차 빌리지점	29	943	8t3	s
+카페남촌스테이	29	9lm	9uo	s
+프리미엄아울렛공차여주점	29	8pl	88x	s
+우리집노래연습장	23	d6i	ak6	t
+전국노래연습장	23	d6l	aw8	t
+달리는커피여주 시청점	29	d8n	art	t
+디어하우스	29	csx	bym	t
+미지니	29	crj	c0v	t
+보드로	29	cx7	bq6	t
+쉼터	29	d6i	ak6	t
+스모키빈커피	29	cxz	bme	t
+아지트:간지	29	d4r	aoc	t
+여주시노인복지관청춘카페	29	d03	as0	t
+오늘은;커피	29	cwf	ar9	t
+인투	29	ct8	bt4	t
+카페미려	29	d9z	ard	t
+커피콩	29	d3q	atu	t
+클라츠	29	cm2	b4h	t
+핑거커피원카페	29	cwh	brn	t
+나무아래	29	ref	qaz	u
+봉즈살롱	29	rfw	p2v	u
+우리노래연습장	23	kc	1h4	v
+JUN당구클럽	26	lf	1in	v
+그집	29	1no	10g	v
+길모퉁이카페	29	k3	1hu	v
+만남다방	29	ic	1iz	v
+별다방	29	j3	1i8	v
+설다방	29	hz	1iu	v
+와우목장카페	29	ga	yx	v
+진다방	29	ex	1hy	v
+커피에반하다이천설성점	29	4dg	yz	v
+토마스카페	29	eh	1i5	v
+포크테일	29	ac	er	v
+달PC	24	dee	5nw	w
+능서당구클럽	26	deg	5k8	w
+구석	29	dex	7ev	w
+귤낭	29	f50	8e4	w
+순한커피	29	deq	5im	w
+스타벅스 서여주IC DT	29	dcg	7ue	w
+아베	29	hm7	5lv	w
+알바트로스커피로스터스	29	f4h	8fh	w
+여주카페	29	f49	8er	w
+카페.스승	29	dvh	8il	w
+퍼키커피	29	dga	5rz	w
+다온	29	jfe	124s	x
+더벤티원주소초점	29	jy9	10lt	x
+떼루와원주점	29	jwn	10m7	x
+몽그리즈	29	ivg	12e1	x
+수다	29	j0t	12e4	x
+어반티디엠	29	je8	125d	x
+컴포즈커피원주송문 사거리점	29	jtz	10jh	x
+대복느티나무집	29	5pd	ime	y
+앙암285	29	9r	i9x	y
+작예정쉼터	29	hj	m48	y
+스타노래연습장	23	mkn	jo8	z
+장미노래연습실	23	mqo	jjl	z
+양동당구장	26	mf7	jht	z
+그린커피호프	29	mj5	jmr	z
+드림카페	29	mql	jid	z
+로즈	29	mqo	jjl	z
+영신다방	29	mo7	jju	z
+용궁다방	29	mrm	jhz	z
+젬마의뜨락	29	jsg	ich	z
+카페엠	29	mn1	jky	z
+카페이룸	29	mr1	jjb	z
+쿠카쿠커피동 양평점	29	me1	jhw	z
+하림한식뷔페냉면	29	ma2	jja	z
+황금PC	24	s9k	22g	10
+양평대대클럽	26	s00	2v	10
+콜당구장	26	s6t	2o	10
+가소담	29	px5	oz	10
+네모	29	saj	28p	10
+담소	29	soe	7u	10
+디케이	29	snp	1dl	10
+로스팅커피	29	r7r	m1	10
+백안리커피	29	stk	1eu	10
+비비베이커리	29	shl	gj	10
+소담	29	qo4	er	10
+양평병원매점길마트	29	sgi	70	10
+양평빵다방	29	sa3	1kq	10
+위드독	29	ssm	6t	10
+이디야커피양평점 롯데마트	29	s41	4o	10
+이디야커피양평파크점	29	s6s	tw	10
+카페'윤슬'	29	s5b	1kv	10
+카페베라카	29	sgy	j9	10
+카페유유	29	smk	7x	10
+카페하림	29	skc	182	10
+커피나무	29	sdw	2r	10
+쿠마커피	29	s9b	26r	10
+투썸플레이스양평 터미널점	29	s75	0	10
+파우제	29	snl	14t	10
+플레이보드	29	s23	45	10
+한별	29	sih	3c	10
+카페과일꽃팜핑농장	29	d5	vhy	11
+영재카페	29	adl	7tm	12
+커피휴게소	29	a4s	84a	12
+불야성노래연습장	23	cyi	csy	13
+알펜시아	29	d0o	chu	13
+여주카페하늘천따지	29	ct3	cm3	13
+연양정원	29	cvx	cp9	13
+카페머무르	29	cwi	clt	13
+오학노래연습장	23	e61	azf	14
+오학당구장	26	dm5	b3e	14
+윈당구클럽	26	e4m	ayz	14
+진양당구클럽	26	dm9	b93	14
+태선당구클럽	26	e65	azh	14
+달콤상점	29	ear	b04	14
+디저트39	29	dpj	b87	14
+라안커피LAANCOFFEE	29	dlx	bak	14
+라온마당이디야커피남 한강점	29	dko	b73	14
+로드스톤	29	ey1	bfi	14
+로스터리카페순덕이	29	dr0	b0u	14
+리히트	29	etl	b8h	14
+무이숲	29	eyf	c2x	14
+올스커피	29	eg8	b7r	14
+제니스키즈카페여주점	29	dw1	azy	14
+카사블랑카	29	dn4	b1h	14
+카페코르크	29	dv1	b1g	14
+카페희다여주 오학점	29	dpu	bab	14
+용문노래방	23	s0i	7b8	15
+칠읍산장노래방	23	ptx	726	15
+행운노래연습장	23	rs3	79p	15
+스위트피씨카페	24	ros	754	15
+아이프리피씨방	24	rt2	77v	15
+골든쌔들	26	skg	78w	15
+비에스당구클럽	26	rho	6wv	15
+연주당구장	26	rq3	777	15
+용문VIP당구장	26	rr0	78r	15
+용문당구장	26	s0i	7b8	15
+코코당구장	26	rlu	767	15
+양평2게임클럽	27	rp7	783	15
+158카페	29	rje	5ny	15
+530로스터리카페	29	spf	7y9	15
+가비	29	rvh	75i	15
+과수원	29	rzm	78i	15
+굿커피로스터스	29	qz3	8eo	15
+그린다방	29	rnk	730	15
+꽃다방	29	rm2	71p	15
+꿈볶는카페양평군종합사회복지관	29	rf7	6ta	15
+다너	29	rql	6ye	15
+담소용문다목적 청사점	29	s2f	7l7	15
+댄싱컵양평 용문점	29	rn1	71v	15
+더블유커피호프	29	rif	6wh	15
+도프	29	rm5	6zi	15
+둥지다방	29	rq3	75u	15
+뚝방	29	s0x	6vh	15
+로사랑	29	rn9	724	15
+루체아트	29	rpg	81q	15
+머무는자리	29	s8e	6yc	15
+메가커피	29	rkz	74w	15
+별내이야기	29	qwb	51a	15
+별카페	29	rps	76f	15
+빈블럭	29	r7c	8iv	15
+선다방카페	29	rmh	76u	15
+설담	29	rjx	6ws	15
+숀커피	29	rzy	7ed	15
+수연카페	29	rp4	74s	15
+스퀘어가든	29	shi	82w	15
+시골카페	29	rot	76a	15
+약속다방	29	rlu	767	15
+양평사랑나눔봉사단착한카페로뎀하우스	29	rrq	72i	15
+영보다방	29	rt2	77v	15
+오늘여기	29	shi	82w	15
+원다방	29	roe	74a	15
+이공커피 용문역점	29	rli	76g	15
+이디야용문 중앙점	29	rq6	716	15
+이디야커피	29	sqz	7y4	15
+자영식당	29	rr0	78r	15
+정커피	29	rqo	76k	15
+준179	29	st1	7oj	15
+중앙다방	29	rr2	75n	15
+천년카페	29	rot	78k	15
+카페1977	29	rpe	770	15
+카페36-5	29	q96	7w6	15
+카페롬	29	sm8	5v2	15
+카페쉼표	29	rv8	7c9	15
+카페하날	29	so0	7u4	15
+커피메르시	29	s4p	7ka	15
+컴포즈커피양평 용문점	29	rpc	74q	15
+콘크리트정글	29	rli	5bt	15
+킷사오로라	29	rle	5jn	15
+투썸플레이스양평 용문점	29	rtb	6tr	15
+플로렌스	29	rn3	75d	15
+피오레	29	rm0	77s	15
+행운카페	29	rqc	76i	15
+호누	29	ryq	732	15
+홈커밍	29	rwp	7e0	15
+K-POP코인노래연습장	23	ivi	xlw	16
+뉴하나노래연습장	23	iub	xtj	16
+링코인동전노래연습장 상지대점	23	ipm	xkw	16
+민들레노래연습장	23	j2y	xuo	16
+비엠비노래연습장	23	ivq	xoc	16
+여우노래연습장	23	ij9	xjh	16
+조약돌노래연습장	23	is1	xmm	16
+터미널노래연습장	23	inz	xu4	16
+팡팡노래연습장	23	ivy	xj2	16
+해피송노래연습장	23	j1b	xz6	16
+홍콩노래연습장	23	is5	xt1	16
+힐링노래연습장	23	i99	xax	16
+3POPPC방원주 상지대점	24	ipm	xkw	16
+PC방	24	itf	xlu	16
+더샵PC방	24	iu8	xna	16
+디지탈아이	24	iu2	xls	16
+랜덤피씨원주 본점	24	i99	xax	16
+럭스피씨	24	irc	xme	16
+우산게임장	24	iog	xtj	16
+케이탑PC방	24	itf	xlu	16
+행운PC	24	is5	xt1	16
+대중당구장	26	j12	xuc	16
+리빙당구클럽	26	ioh	xkj	16
+비바체당구클럽단계점	26	i9c	xcs	16
+상지당구장	26	iw2	xhu	16
+왕당구장	26	iv4	xnq	16
+원당구장	26	iwo	xmj	16
+일호당구장	26	ivy	xj2	16
+카카오당구장	26	iqd	xmo	16
+케이지비당구장	26	iw5	xmg	16
+홍백당구장	26	ij9	xjh	16
+뽑다	27	is7	xlo	16
+스마일토이	27	irh	xlf	16
+어뮤즈월드	27	iu2	xls	16
+공감다방	29	ik0	xnd	16
+그래요거단계 우산점	29	iqc	xfh	16
+동아다방	29	ir0	xsi	16
+라온카페	29	j0a	xv4	16
+루티풀인삼	29	j7h	xx4	16
+마실다방	29	j28	xtn	16
+메가엠지씨커피원주 우산점	29	iue	xm4	16
+메가엠지씨커피원주신일유토빌점	29	j7h	xx4	16
+메가엠지씨커피원주한라비발디점	29	i9c	xcs	16
+메이드열두달봄	29	ih9	xqm	16
+명동다방	29	ipd	xlz	16
+베프42	29	ir1	xhq	16
+빼꼼시즌2	29	j1p	xze	16
+생각나무	29	iwz	xnt	16
+세인폴커피하우스	29	j7t	xyz	16
+쉼카페	29	iqd	xmo	16
+써니샘카페	29	j1w	xrh	16
+아름다운사람들	29	iw7	xgu	16
+아보하	29	j12	xx0	16
+에그카페 상지대점	29	iw6	xl2	16
+요거프레소 상지대점	29	iwt	xgw	16
+워크앤레스트	29	iuw	xu1	16
+이디야 우산점	29	itl	xn8	16
+이디야커피원주한라비발디점	29	i99	xax	16
+작은천국다방	29	ipl	xru	16
+카페누아	29	iwm	xi9	16
+커피나무	29	jpl	xwj	16
+커피에스투	29	j13	xv7	16
+커피인디고	29	iqx	xio	16
+커피플리즈	29	ir1	xhq	16
+컴포즈커피원주 우산점	29	ipb	xn0	16
+컴포즈커피원주상지대길점	29	itg	xve	16
+피딩데이	29	ixt	xxu	16
+한빛커피&식사	29	ilp	xtt	16
+호붕이	29	i9t	xsm	16
+MS노래방	23	h3b	yhy	17
+이브PC방	24	gzp	yx4	17
+펜타곤－XPC클럽	24	gud	y62	17
+성지당구클럽	26	gz6	yxg	17
+천당구장	26	gta	y67	17
+포인트당구클럽	26	h3b	yhy	17
+끽다래	29	gxi	yz2	17
+나만아는	29	gxr	yhz	17
+나직나직;천천히	29	gxr	yhz	17
+베리앤베리	29	h4n	ypc	17
+소보로로	29	gxn	ygh	17
+싱글카페	29	h4i	yq9	17
+컴포즈커피원주원동 사거리점	29	gw1	y5v	17
+타임스페이스	29	h5l	yqd	17
+까페스톤	29	bq8	8ka	18
+셀렉토커피여주월송점	29	ckc	9eb	18
+수화	29	cbz	8op	18
+카페가배베이커리르방	29	cfa	91a	18
+카페여주남로	29	c5j	8nm	18
+카페우디	29	cej	87u	18
+카페정원	29	ccn	8pz	18
+투썸플레이스여주월송점	29	bot	82s	18
+행복하게	29	cbn	8rr	18
+아하노래연습장	23	h43	yxh	19
+코끼리노래연습장	23	h22	yz4	19
+허리우드당구장	26	h2c	yxt	19
+팡팡게임장	27	h33	yx3	19
+에이브레	29	h0h	z0o	19
+제로테이블	29	h27	ywe	19
+카페청담	29	h27	ywe	19
+개미노래연습장	23	h33	yfn	1a
+소리질러노래연습장	23	hah	yjo	1a
+솔솔노래연습장	23	gzb	y7b	1a
+써니노래연습장	23	h5c	ykv	1a
+에코노래연습장	23	hdm	yhl	1a
+엔돌핀노래연습장 중앙점	23	hbq	yin	1a
+올스타노래연습장	23	h6m	ymo	1a
+정윤희노래연습장	23	gzw	y8e	1a
+청춘노래연습장	23	h7y	yle	1a
+투투노래연습장	23	hde	y6w	1a
+비젼PC방	24	hde	y6w	1a
+아이러브PC방	24	hec	y70	1a
+유성볼링장	25	gzt	xut	1a
+나우커피 중앙점	29	h7b	yh6	1a
+더모닝샐러드	29	h5f	y4q	1a
+더벤티원주 중앙점	29	h9n	ylp	1a
+더플래닛로스팅컴퍼니	29	hfd	yf4	1a
+메가엠지씨커피원주 중앙점	29	hc0	yj0	1a
+메가엠지씨커피원주원동 사거리점	29	gwv	y4n	1a
+봉스타핑거무인까페	29	h4z	xy7	1a
+부산수퍼	29	hff	y26	1a
+소프소프	29	h45	xx6	1a
+신춘다예	29	han	y4a	1a
+쏠리에보	29	hf0	ye1	1a
+암스퀘어커피로스터스	29	hbu	y4v	1a
+에뚜왈	29	gsd	xzz	1a
+온리	29	h7f	y4b	1a
+우밀타두번째이야기	29	h9w	yjm	1a
+원주민413	29	ha7	yjg	1a
+원주빽다방빽스커피 중앙1호점	29	hc7	yho	1a
+읍천리382원주점	29	hbc	yi4	1a
+이디야 중앙점	29	hco	yh8	1a
+이상누각	29	h89	ym4	1a
+정지길	29	hff	y26	1a
+카페달팽이	29	hcg	ydo	1a
+카페리조이스	29	hgl	y47	1a
+카페베네연세원주장례사업소점	29	ha8	ye9	1a
+카페엘리	29	h3u	xwx	1a
+카페오루엘르	29	hin	ybt	1a
+카페인중독원주 중앙점	29	hel	yfc	1a
+커피큰거한잔 일산점	29	ha1	xxn	1a
+컴포즈커피원주 중앙점	29	ha2	ylb	1a
+템퍼러리	29	hce	y44	1a
+픽미픽미아이스원주일산근린공원점	29	h8s	xw4	1a
+할리스연세대학교원주장례식장점	29	ha8	ye9	1a
+할리스원주세브란스기독 병원점	29	ha8	ye9	1a
+감성커피이천이황리상승대점	29	2vo	5qa	1b
+랑커피	29	cs	8t0	1b
+리원커피컴퍼니파네다커피 이천점	29	2xf	5mt	1b
+마루명상카페	29	16l	9df	1b
+적요	29	gg	7yp	1b
+카페1986	29	2ts	5pu	1b
+카페다원	29	1mv	6gl	1b
+휴카페	29	0	8ob	1b
+스마트노래연습장	23	6il	cmj	1c
+조이당구장	26	6cu	cib	1c
+디아	29	5f7	gnx	1c
+머드커피	29	6il	cmj	1c
+민들레카페	29	6aa	cfy	1c
+요거프레소여주점동점	29	67l	cct	1c
+이화에월백하고	29	61f	cb5	1c
+작은정원	29	579	cdp	1c
+점동사랑사회적협동조합	29	627	c9p	1c
+흔암뜰	29	8sd	dzm	1c
+발리노래연습장	23	awn	ao1	1d
+부영노래연습장	23	apa	apm	1d
+세븐스타코인노래연습장여주대점	23	axx	amz	1d
+친구노래방	23	awn	ao1	1d
+킹콩노래연습장	23	ase	aqu	1d
+여주대캠프PC방	24	at1	aq5	1d
+헌터PC여주대점	24	awn	ao1	1d
+3구4구당구클럽	26	awn	ao1	1d
+부영당구장	26	apa	apm	1d
+비엔비;매점	26	ase	aqu	1d
+그린폰드	29	av3	adv	1d
+메가엠지씨커피여주점봉 부영점	29	auj	ap7	1d
+바하리야	29	9pi	b3p	1d
+스타벅스 여주DT	29	avl	am0	1d
+우즈	29	9j3	azl	1d
+제니카페	29	9cb	blg	1d
+커피점봉	29	ao2	apf	1d
+맘모스노래연습장	23	h9c	yqj	1e
+봉스타코인노래연습장원주 중앙점	23	ha7	ymx	1e
+중앙당구장	26	h7u	yrb	1e
+뉴스타게임장	27	h6v	yt2	1e
+간현제빵소도래미 시장점	29	hgr	ym1	1e
+경희찻집	29	hdb	yjj	1e
+고은방찻집	29	hcp	yl4	1e
+공주님찻집	29	hdb	yjj	1e
+공차원주 중앙점	29	hc9	yk6	1e
+꽃사슴	29	hdb	yjj	1e
+다감차	29	hcp	yl4	1e
+다모집	29	hdb	yjj	1e
+다복카페	29	hgd	yjj	1e
+대복다방	29	h72	yv0	1e
+동원다방	29	hfc	ylk	1e
+모코롱	29	hcp	yl4	1e
+문화싸롱까페	29	hcp	yl4	1e
+미니찻집	29	hdb	yjj	1e
+미로커피	29	hcp	yl4	1e
+믿음	29	hcp	yl4	1e
+봄메이원주	29	hcp	yl4	1e
+샘터	29	hcp	yl4	1e
+설희찻집	29	h8i	ytz	1e
+스타찻집	29	hdb	yjj	1e
+쌍둥이찻집	29	hdb	yjj	1e
+썸스토리	29	h50	yw4	1e
+아이러브커피	29	hdb	yjj	1e
+어게인커피	29	had	ypr	1e
+예스찻집	29	hdb	yjj	1e
+옛날집	29	hdb	yjj	1e
+옥다방	29	h8b	ytw	1e
+옥선아지트	29	hdb	yjj	1e
+온정원	29	hdb	yjj	1e
+우지커피원주 중앙점	29	hal	ypo	1e
+원주문화관광협동조합무지개	29	hcp	yl4	1e
+은찻집	29	hdb	yjj	1e
+이든	29	hd8	yqe	1e
+이층	29	h5q	yue	1e
+자유１층찻집	29	hdb	yjj	1e
+작은공간	29	hdb	yjj	1e
+젤리앤조이	29	hcp	yl4	1e
+청은찻집	29	hg9	yku	1e
+카페보니따	29	hdb	yjj	1e
+카페브러리청춘	29	hcp	yl4	1e
+카페온담	29	hec	yoa	1e
+커피와이유	29	h7s	yto	1e
+키커피	29	hea	yig	1e
+텐퍼센트커피원주 중앙점	29	hc4	ykb	1e
+페이트커피바	29	h8a	yq0	1e
+합자회사금정	29	hai	yna	1e
+호수찻집	29	h5c	ywn	1e
+명품노래궁라이브	23	j87	t00	1f
+세븐틴코인노래연습장	23	jv7	snz	1f
+엔젤스코인노래연습장 원주기업도시점	23	jur	spx	1f
+오크밸리노래연습장	23	nuf	ojl	1f
+탑노래연습장	23	jv7	snz	1f
+게임Q	24	k1j	uka	1f
+샹떼pc방	24	j8l	t2f	1f
+스타세븐볼링장	25	j7v	soo	1f
+오크밸리볼링장	25	nuf	ojl	1f
+생각속의집원주간현	26	j1f	nel	1f
+해인당구클럽	26	j8t	stj	1f
+가족오락관	27	jup	spz	1f
+엔젤오락실	27	ju6	sok	1f
+미르코보드게임룸카페 2호점	28	j8a	sw3	1f
+간현소금찜질방카페	29	i8z	pcm	1f
+강풍경스넥바	29	ikm	p2e	1f
+공차 원주기업도시점	29	j7v	soo	1f
+국민우유집 원주기업도시점	29	j8o	sdn	1f
+더벤티 원주기업도시점	29	j8f	sva	1f
+덕구빼꼼	29	kfc	to9	1f
+드웰	29	jjy	sip	1f
+라플랜비	29	ik3	n66	1f
+라플레르	29	mbl	pza	1f
+러스틱	29	hdn	qk3	1f
+로톤다	29	hbt	r7h	1f
+메가엠지씨커피 원주기업도시점	29	jtm	sp9	1f
+메인건설기업도 시지점	29	j8t	stj	1f
+모멘도르	29	kuj	ski	1f
+복고다방	29	j9i	sr7	1f
+빙하카페	29	kq2	m8b	1f
+빽다방 원주기업도시점	29	jup	spz	1f
+빽다방원주간현점	29	ihs	pma	1f
+사운드오브사일런스	29	i0c	n90	1f
+설빙 원주기업도시점	29	jur	spx	1f
+셀렉토커피 원주기업도시점	29	j7v	soo	1f
+스타벅스 오크밸리	29	nuf	ojl	1f
+스타벅스 원주기업도시DT	29	j0f	sl8	1f
+스타벅스 월송리CC	29	ma8	osv	1f
+스톤크릭	29	iy2	msw	1f
+시애틀커피베이커리카페	29	j8l	t2f	1f
+아기사자	29	gej	qp4	1f
+아뜰리에안	29	hml	lyh	1f
+아이갓에브리씽원주샘마루도서관점	29	jet	t01	1f
+앤트빌라간현점	29	iji	pji	1f
+에이300	29	irc	uck	1f
+에이프럴릴리	29	j64	t6l	1f
+여시재	29	lch	ssv	1f
+오늘	29	m5e	puc	1f
+오독오독	29	iba	sxe	1f
+오월	29	j72	t9v	1f
+우지커피 원주기업도시점	29	ju6	sok	1f
+우지커피원주유 보라점	29	j8h	se4	1f
+월송커피	29	ldf	qex	1f
+은석씨	29	ke3	tot	1f
+이너웨일	29	jsw	mcd	1f
+이디야 원주기업도시점	29	j87	sxe	1f
+이십오점오기업도시점	29	j52	spi	1f
+작은새	29	icp	q10	1f
+지우	29	hwo	rui	1f
+차올라카페	29	iir	pk1	1f
+체리테일러	29	k2u	roz	1f
+초록놀이터	29	khn	sc1	1f
+카페 데일리	29	io8	qcp	1f
+카페간현	29	ieh	pz9	1f
+카페공감	29	hs2	mv5	1f
+카페마인	29	k2q	t29	1f
+카페명가	29	j87	sxe	1f
+카페블라썸	29	iqx	nrb	1f
+카페소울	29	j0p	sry	1f
+카페토브	29	jb0	szd	1f
+커피몬	29	ib8	uni	1f
+커피스푼	29	jd0	tdp	1f
+컴포즈커피 원주기업도시점	29	jv7	snz	1f
+컴포즈커피원주기업롯데 캐슬점	29	ji1	syy	1f
+컴포즈커피원주샘마루공원점	29	ja6	spm	1f
+키핀	29	j69	t8h	1f
+키핀기업도시점	29	j69	t8h	1f
+텐퍼센트커피 원주기업도시점	29	jtm	sp9	1f
+편한사람들	29	kcm	ruv	1f
+포트힐	29	igz	n42	1f
+프렌치투어리스트	29	j72	t73	1f
+핀란드사우나카페	29	hrp	sls	1f
+한입행복	29	jfk	t74	1f
+홀츠가르텐원주점	29	h50	qsw	1f
+신세계노래연습장	23	r0i	agc	1g
+디케이보드카페	28	r6l	9zo	1g
+153커피앤아트	29	qwh	afj	1g
+데이지	29	nxi	96h	1g
+스마일	29	rbs	9ua	1g
+온더데이카페	29	ohw	9ao	1g
+자카르카페	29	r7h	9zt	1g
+지엔뷰	29	rdy	ag1	1g
+지평돗가비	29	qzg	aj0	1g
+지평싸롱	29	qz6	aka	1g
+카페;소율	29	ox9	d9g	1g
+카페앤커피데이	29	qxw	agc	1g
+카페촌	29	mjb	8nd	1g
+커피볶는집	29	r1m	ag7	1g
+퓨파캠프커피앤스터프	29	mgi	8q3	1g
+헬로슈슈	29	qyz	ami	1g
+고양이노래연습장	23	d3h	aai	1h
+골드노래연습장	23	cvf	acc	1h
+대장금노래연습장	23	cww	a8y	1h
+똥광노래방	23	d3u	a76	1h
+벅스노래방	23	d2n	aau	1h
+비타민노래연습장	23	d5m	a6t	1h
+신바람노래연습장	23	d3m	abr	1h
+중앙노래연습장	23	d9d	abg	1h
+큐노래연습장	23	d3m	abr	1h
+클럽노래연습장	23	d1e	a2i	1h
+풍차노래연습장	23	d22	ae2	1h
+하모니노래연습장	23	d36	acn	1h
+킹당구장	26	d2b	ada	1h
+그린모그	29	db9	abs	1h
+별다방	29	d4m	a4x	1h
+빅보스커피	29	dcj	adu	1h
+빈밸런스	29	d2j	a9m	1h
+스냅커피랩	29	d7r	a9s	1h
+하이오커피여주한글 시장점	29	dat	ac6	1h
+할리스여주교동DI점	29	cl9	a4b	1h
+후루추피아	29	d9b	add	1h
+강변노래연습장	23	dem	bui	1i
+남강노래연습장	23	djm	bf3	1i
+일성노래연습장	23	dla	bk7	1i
+구르미	29	ddu	bs3	1i
+멍스타	29	ec0	d1h	1i
+반달카페	29	di6	bun	1i
+복카페파크골프	29	dv6	br1	1i
+샌커	29	dog	beu	1i
+소나무	29	dkj	bq5	1i
+스타벅스 여주남한강DT	29	diz	bcw	1i
+신륵사길	29	ded	by5	1i
+여담카페여주도서관점	29	dh1	bla	1i
+여주시노인복지관청춘 카페3호점	29	dgu	bre	1i
+오직	29	dli	bfc	1i
+원스키친	29	dlp	byf	1i
+카일라라이브카페	29	dcz	bwg	1i
+카페노출	29	edb	c17	1i
+카페바라이동카페	29	dez	d6g	1i
+카페연화	29	dam	c9n	1i
+카페유어프레즌트	29	dl1	bst	1i
+컴포즈커피여주KCC스위첸점	29	dli	bfc	1i
+케이커스CAKERS	29	dli	bfc	1i
+가족노래연습장	23	jzq	yir	1j
+강변노래연습장	23	jwr	z5l	1j
+그린노래연습장	23	i6m	z2p	1j
+도미솔노래연습장	23	jxq	ynv	1j
+동보노래연습장	23	i85	zg5	1j
+불티나노래연습장	23	jv1	ym6	1j
+아바다노래연습장	23	jzw	yh0	1j
+토토노래연습장	23	htq	z3g	1j
+투투노래연습장	23	jux	ymm	1j
+팡팡노래연습장	23	jt4	yia	1j
+핫코인노래연습장	23	jz3	ykg	1j
+해연노래연습장	23	jvz	yiz	1j
+호돌이노래연습장	23	jtn	ykp	1j
+황금노래연습장	23	hpw	z2u	1j
+따봉PC	24	jt0	yhg	1j
+애플PC	24	hsk	z4k	1j
+인터파크수PC방태장 2호점	24	jor	ynx	1j
+쿡피씨방	24	jyr	yl3	1j
+탑플레이스PC방태장점	24	k4u	yk2	1j
+양빵당구장	26	k0h	ysk	1j
+에스에스당구장	26	i6t	z40	1j
+우리당구장	26	jxq	ynv	1j
+윤호당구장	26	jux	ymm	1j
+제일당구장·노래연습장	26	lcc	ysx	1j
+토마토당구장	26	jwz	za7	1j
+황오시당구장	26	jz3	yuh	1j
+꼭지다방	29	hp6	yzq	1j
+더벤티원주태장점	29	k1n	yhg	1j
+듬뿍커피	29	jwo	z7s	1j
+디츠커피	29	jdl	104x	1j
+떡카페청춘원주시니어클럽	29	k07	yjz	1j
+로체	29	jyi	ys9	1j
+리얼브런치	29	hzc	z95	1j
+만랩커피원주태장점	29	jte	ygr	1j
+메가엠지씨커피원주학성초점	29	ia2	zcq	1j
+봄날원주시니어클럽	29	jv4	yvh	1j
+빨간고래	29	i5o	yva	1j
+소일마을	29	iz8	zw3	1j
+스타벅스 원주IC DT	29	jn2	yk8	1j
+아이올라	29	jxy	ym5	1j
+오빠다방	29	hrx	z42	1j
+우디트	29	jz5	ysx	1j
+우지커피원주태장점	29	jz3	yuh	1j
+원주관광농원커피앤허브빌리지	29	ir6	zxk	1j
+유커피태장점	29	jqg	ylq	1j
+이디야커피원주태장점	29	k1g	yvf	1j
+이시스	29	l6x	yzb	1j
+저마다	29	jyh	ylx	1j
+지니네찻집	29	k7d	yjs	1j
+추카페	29	jpb	yja	1j
+카페글로우	29	jz9	yp8	1j
+카페꾸미	29	jer	yxi	1j
+카페보스원주태장점	29	k2z	zaw	1j
+카페보스태장 대박점	29	jz2	yx9	1j
+카페하임	29	k3z	ym4	1j
+캠프롱카페	29	kak	ylg	1j
+커피는내친구	29	jpb	yja	1j
+커피트리	29	htq	z3g	1j
+컴파운드	29	jta	yjd	1j
+컴포즈커피원주태장1동점	29	i80	z7t	1j
+컴포즈커피원주태장점	29	jzt	yv7	1j
+하루커피	29	l1o	yvo	1j
+봉당구장	26	f4u	y3k	1k
+그리너리복숭아빙수점	29	cci	xxc	1k
+날으는자전거	29	cp8	127p	1k
+달팽이숲	29	e06	x49	1k
+더블루	29	eyy	yjy	1k
+더커피클럽	29	f38	y38	1k
+라비따	29	ct6	xqp	1k
+만토	29	f8a	xn0	1k
+모놀로그	29	eys	ynz	1k
+부엉이커피	29	der	xmj	1k
+샘물하얀집	29	cim	xgc	1k
+소브루	29	d8e	xxa	1k
+숲엔휴	29	c4c	xzx	1k
+스위트	29	f2t	y1m	1k
+안녕당신	29	cla	1216	1k
+안앤컴퍼니	29	f2q	yao	1k
+용수골길카페	29	c1n	xys	1k
+카페.에스!	29	cs2	106u	1k
+카페같이	29	f22	y4n	1k
+카페베이크팜	29	f3s	y21	1k
+카페서곡리	29	f0r	y2b	1k
+카페위로부터	29	exg	yjo	1k
+카페포레스트서곡점	29	euz	xmp	1k
+커피잇	29	ej3	x0s	1k
+커피큰거한잔 본점	29	f1l	y71	1k
+커피하우스별	29	e3e	x38	1k
+토브카페	29	d9r	xop	1k
+포티커피 2호점	29	f8a	xn0	1k
+허니포레스트	29	di2	y8h	1k
+화이트클라우드	29	cmr	xou	1k
+휴지기	29	f41	y78	1k
+구일찻집	29	hak	yy8	1l
+소도	29	h6e	yzb	1l
+연찻집	29	hh4	yq4	1l
+오래오래다방	29	hed	ysh	1l
+원터가든풍물 시장점	29	h7w	yyi	1l
+유림다방	29	he8	yrk	1l
+카페경선장	29	hhd	yrp	1l
+컴포즈커피원주중앙 시장점	29	hhl	yoi	1l
+카페2B	29	7kh	apy	1m
+가고파노래연습장	23	d7l	a4v	1n
+빠담노래연습장	23	dbh	a8l	1n
+아싸노래연습장	23	d92	a5c	1n
+알라딘노래연습장	23	dfl	9ua	1n
+우현노래연습장	23	dfo	a2c	1n
+포카노래연습장	23	ddc	a4v	1n
+행복노래연습장	23	d94	a64	1n
+달다방	29	dat	a6t	1n
+복다방	29	d9v	aa1	1n
+봉봉커피	29	d69	a34	1n
+비오브	29	dhm	a6a	1n
+삼룡이커피	29	djl	9dt	1n
+순한커피 2호점	29	d9r	9ph	1n
+여강다방	29	ddz	9zz	1n
+연카페	29	ddh	9zt	1n
+올데이밀크우유카페	29	dke	9ke	1n
+카페숲	29	dld	9r8	1n
+카페오씨엘	29	dje	9sr	1n
+카페하리	29	dmf	9e4	1n
+홀리랜드	29	d45	9zx	1n
+휘네카페	29	dd2	a43	1n
+사과노래공간	23	hsv	y6s	1o
+웃끼네투노래연습장	23	hjo	yem	1o
+테마노래연습장	23	hv7	xpp	1o
+파트너노래연습장	23	hp3	ye4	1o
+대박PC	24	hwm	xz5	1o
+오아시스PC방	24	hm8	yb8	1o
+포지션당구장	26	hjg	yic	1o
+까페아지트	29	huo	ypi	1o
+너는나의숲	29	hoc	yd5	1o
+늘봄다방	29	hmv	yc6	1o
+명야다방	29	hq1	ydb	1o
+별카페	29	hsm	y4o	1o
+봉선화찻집	29	hmz	yeb	1o
+시간과공간	29	hz2	xu2	1o
+엘림	29	hpw	y2l	1o
+원문로7	29	hsu	y53	1o
+제이에스모터스위드카페	29	htr	xmd	1o
+카페로히	29	i1b	xuv	1o
+카페리나	29	huh	y81	1o
+커피마노원주하진파파	29	hn9	yas	1o
+컴포즈커피원주축협 본점	29	huy	y3y	1o
+피어라풀꽃사회적협동조합	29	hs5	y5x	1o
+학성골목빵콩	29	hk3	y8b	1o
+황실다방	29	hmc	yd9	1o
+용궁노래연습장	23	gnq	10ey	1p
+그린당구클럽	26	go4	10ds	1p
+쉐빌롯당구클럽	26	gtk	11j9	1p
+킴스당구클럽	26	gnq	10ey	1p
+홍익	26	gtk	11j9	1p
+메가엠지씨커피원주 행구점	29	gmt	10dh	1p
+봄빛정원	29	glr	1117	1p
+부동산임대	29	he1	126w	1p
+샤녹커피	29	gzp	10lu	1p
+아이갓에브리씽원주점	29	goo	128k	1p
+오두막	29	gxc	114m	1p
+오리상회	29	ge7	12co	1p
+유앤소울	29	g5t	11yy	1p
+저스트도그	29	gvw	125v	1p
+카페궁	29	guy	11q3	1p
+카페마마꾸	29	gm7	1129	1p
+카페블리스	29	gwa	10tx	1p
+카페지니	29	gc5	11ea	1p
+커피복덕방	29	gt8	11gi	1p
+컴포즈커피원주 행구점	29	got	10ag	1p
+켈리토스트카페	29	gmt	10dh	1p
+크레이저커피원주 행구점	29	gy2	114l	1p
+크렘미엘	29	gz7	113c	1p
+프롬229에스티	29	hc7	12cz	1p
+행구포장마차	29	gtk	11j9	1p
+나도가수다노래연습장	23	e1u	as4	1q
+스타노래연습장오학소울점	23	e4z	aus	1q
+어울림노래연습장	23	e48	awc	1q
+판타스틱코인노래연습장	23	e1u	as4	1q
+오렌지PC방	24	e1x	av1	1q
+몽도리당구장	26	e1u	as4	1q
+누벨르	29	e6s	amb	1q
+다올	29	efc	a8u	1q
+로베네	29	e08	atw	1q
+블루하라	29	e0i	apt	1q
+실버바라	29	e40	aqv	1q
+앤드카페	29	efa	ajc	1q
+여담카페	29	dxe	ahn	1q
+여주카페여류	29	e4z	apz	1q
+오학카페	29	dzp	ao2	1q
+유캔두잇여주 오학점	29	edm	asj	1q
+이디야커피여주 법원점	29	eh7	aa3	1q
+컴포즈커피여주 오학점	29	e1x	av1	1q
+햅	29	eh1	a6o	1q
+만종스포츠당구장	26	hl6	ur9	1r
+라파누이	29	lp1	wtt	1r
+만종다방	29	hl6	ur9	1r
+만종역카페	29	hml	uin	1r
+베리필즈	29	hi2	u6e	1r
+사니다카페	29	lq0	vwo	1r
+스위니sweeney	29	idm	vvz	1r
+청년산삼농장카페	29	i1i	v38	1r
+카페우호가	29	lpz	wdj	1r
+카페이야기담	29	p2k	tyg	1r
+돼지노래연습장	23	d4l	ajj	1s
+락스타노래연습장	23	d5y	ahn	1s
+로얄노래연습장	23	cqo	aj7	1s
+무지개노래연습장	23	dbi	ajz	1s
+비비텍노래연습장	23	d6p	adg	1s
+빵빵노래연습장	23	ctr	ah3	1s
+스타노래연습장	23	d5c	aek	1s
+스타노래연습장뚜껑점	23	crs	ad5	1s
+아싸통통동전노래연습장	23	d8f	aim	1s
+앵콜노래연습장	23	d53	ahk	1s
+열린노래연습장	23	cqx	ah4	1s
+올래노래방	23	cqu	ai9	1s
+첼시노래연습장	23	csb	adq	1s
+케이팝노래연습장	23	d6p	adg	1s
+히트노래연습장	23	d64	aed	1s
+탑티어PC	24	ctn	adx	1s
+피씨테그	24	d3p	ah2	1s
+여주라온볼링센타	25	cqz	ae0	1s
+강남당구장	26	crf	aba	1s
+극장당구클럽	26	cqx	af3	1s
+락큐빌리아드클럽	26	ctn	ahj	1s
+비비텍당구장	26	d6p	adg	1s
+세종빌리아드	26	d5t	akw	1s
+큐당구클럽	26	c5o	aqi	1s
+와이랜드	27	d6b	ads	1s
+인형뽑기	27	cqz	ae0	1s
+공차여주 중앙점	29	d6h	afy	1s
+과일생각여주점	29	d7c	ajs	1s
+굿심플	29	cug	aga	1s
+길모롱이	29	ctr	ah3	1s
+더벤티여주 터미널점	29	csm	abl	1s
+데니스	29	d7v	adi	1s
+라이브대운하	29	cqu	ai9	1s
+뮬란	29	d57	ajz	1s
+백억커피여주 시청점	29	d5n	amo	1s
+빽다방여주 중앙점	29	d71	ahy	1s
+송이공방;카페	29	d5c	aek	1s
+약속다방	29	dbi	ajz	1s
+요거프레소 중앙로점	29	d82	agl	1s
+웨어위워	29	cre	aa4	1s
+이디야	29	ca2	ae6	1s
+이디야커피여주 중앙점	29	d6m	aev	1s
+이디야커피여주 터미널점	29	cqz	ae0	1s
+진커피	29	c6m	ao2	1s
+짐카페	29	da7	alk	1s
+카페IGOTEVERYTHING여주 시청점	29	dct	agu	1s
+카페르블랑	29	d49	agz	1s
+카페멜로우	29	cd4	aeb	1s
+카페앤	29	crt	aah	1s
+카페인중독여주 중앙점	29	d58	afk	1s
+컴포즈커피여주 중앙점	29	d4p	ahc	1s
+태양다방	29	d5h	ad6	1s
+텐퍼센트커피여주점	29	d9z	ah7	1s
+하라즈	29	d7l	ak1	1s
+하라즈	29	d56	ae1	1s
+하빔	29	csd	am3	1s
+386노래연습장	23	s4z	11e4	1t
+고래고래노래연습장	23	sgc	11rb	1t
+꿀잼코인노래연습장	23	s4m	11eu	1t
+노래공원노래연습장	23	seb	11o4	1t
+놀러와노래연습장	23	s5m	11nn	1t
+딩동댕노래연습장	23	s51	11lf	1t
+무지개노래연습장	23	s95	11lg	1t
+미스트롯노래연습장	23	ruf	1184	1t
+뽀뽀뽀노래연습장	23	skk	11jv	1t
+섬강노래방	23	sny	11cg	1t
+시계탑노래연습장	23	s5o	11fh	1t
+운동장노래연습장	23	sko	11gh	1t
+준노래연습장	23	s9w	11jb	1t
+중앙노래연습장	23	shg	11sk	1t
+테라스노래연습장	23	svn	11tn	1t
+물라PC	24	s67	11gz	1t
+사이버게이트PC방	24	s2p	11fu	1t
+이노베이션PC	24	s3y	11f4	1t
+제일좋은PC방	24	s5q	11ez	1t
+라이징볼	25	rq9	113x	1t
+횡성볼링장	25	s71	11e0	1t
+VIP당구장	26	s68	11eg	1t
+운동장당구장	26	sko	11gh	1t
+월드당구클럽	26	rvb	11en	1t
+은성당구클럽	26	s1w	11fi	1t
+즐거운당구장	26	sko	11ly	1t
+퍼펙트당구장	26	s11	117r	1t
+가족오락관	27	s84	11ip	1t
+77다방	29	s9w	11jb	1t
+감성커피 횡성점	29	s84	11ip	1t
+까페14-7	29	s3o	11yt	1t
+더벤티강원 횡성점	29	s3p	11cp	1t
+들꽃	29	rxg	1184	1t
+디저트39 횡성점	29	rso	1172	1t
+딜리커피 횡성점	29	skl	11e4	1t
+로타리다방	29	s84	11j5	1t
+메가MGC커피강원 횡성점	29	s3e	11f1	1t
+메이드	29	s79	11zw	1t
+모스트모어	29	s6u	11iv	1t
+미니찻집	29	s4h	11j9	1t
+별다방	29	s9x	11kq	1t
+보트151	29	s2j	11dy	1t
+봄날	29	ryd	115m	1t
+브래드카프	29	rwf	10li	1t
+빽다방강원 횡성점	29	s59	11fu	1t
+샤론의꽃	29	s1i	11od	1t
+서민카페샵앤샵	29	sb6	120s	1t
+석다방	29	s5c	11db	1t
+섬강다방	29	s5l	11mp	1t
+송카페	29	s51	11k8	1t
+숲	29	shy	11lv	1t
+시골카페	29	s9o	11vt	1t
+썸	29	si8	11gv	1t
+썸머산타	29	s0r	11od	1t
+아미카페	29	s1s	10lc	1t
+약속다방	29	s8r	11jg	1t
+연카페	29	s2n	11jx	1t
+오후	29	suv	11pv	1t
+원스하우스	29	si1	11np	1t
+음메음메	29	rsy	115c	1t
+이슬찻집	29	s5n	11k4	1t
+작은나귀커피	29	s8i	111n	1t
+정다방	29	s3g	11go	1t
+제이랑빈	29	s2p	11fu	1t
+카페;수다	29	sjl	11ff	1t
+카페봄봄	29	s2s	118m	1t
+카페소준호	29	slj	11f7	1t
+카페어울림	29	s9t	11wd	1t
+카페인	29	sgz	11n7	1t
+커피다방	29	s51	11lf	1t
+커피시계	29	s1g	11x4	1t
+커피채널	29	sfv	11no	1t
+커피행성	29	sit	11gg	1t
+컴포즈커피강원 횡성점	29	rsh	114a	1t
+컴포즈커피강원횡성 시장점	29	s3u	11ge	1t
+컴포즈커피강원횡성운동장점	29	sli	11ew	1t
+콜다방	29	s9p	11k9	1t
+크루즈커피	29	s8b	117e	1t
+투썸플레이스 횡성점	29	s84	10vz	1t
+트레블래빗	29	rzg	11oe	1t
+하랑스카이	29	s7z	11de	1t
+하이놀자	29	s1y	1160	1t
+한국장애인부모회횡성군지부카페아이갓에브리씽횡성군청점	29	sba	11cz	1t
+행복카페	29	r7a	10xv	1t
+헤아려담다	29	s7w	11cc	1t
+현주다방	29	s80	11ia	1t
+홍탕	29	sa3	11jz	1t
+횡성소금빵	29	s6t	11ni	1t
+횡성수정다방	29	s7q	11kr	1t
+횡성지역자활센터지점	29	rsz	10ga	1t
+노래야노래야코인노래연습장흥업 사거리점	23	dok	wdb	1u
+디노노래연습장	23	dna	wae	1u
+엔젤노래연습장	23	bsf	vig	1u
+인터넷노래연습장	23	boq	vff	1u
+탑코인노래연습장	23	bsf	vig	1u
+파티존둥지노래연습장	23	byk	vn1	1u
+학사노래연습장	23	dp2	wb7	1u
+한라코인노래연습장	23	dsu	vbo	1u
+더캠프PC 연세대점	24	byh	vnt	1u
+라이또PC방한라대점	24	dv5	vpn	1u
+펀펀PC	24	dsa	wg1	1u
+피에스타PC방	24	bsf	vig	1u
+매지프라자당구장	26	byk	vn1	1u
+매지프라자당구클럽	26	byk	vn1	1u
+우리당구장	26	dpp	wcu	1u
+호수당구장	26	byh	vnt	1u
+후루꾸	26	bpm	vep	1u
+더뽑고	27	djl	wcp	1u
+강릉원주대학교소비자생활협동조합	29	dw4	whz	1u
+계절소리	29	d8v	vey	1u
+길가에카페	29	c56	vs9	1u
+달항아리	29	a1f	vk9	1u
+닻별	29	9xq	vkj	1u
+메가엠지씨커피원주흥업 사거리점	29	dq1	wcz	1u
+버번로스터리	29	ds5	web	1u
+복술앤복금	29	g4x	snh	1u
+빽다방원주흥업점	29	dkh	wda	1u
+셀렉토커피원주흥업점	29	dn9	wc9	1u
+스테이션민	29	bq7	vf3	1u
+어웨이크B연세대학생회관점	29	bjv	v4h	1u
+에포크567	29	bbh	t27	1u
+올모	29	c8h	vsa	1u
+이디야흥업점	29	ds6	wbw	1u
+청솔	29	d0b	vs7	1u
+카페357	29	ca2	vhj	1u
+카페둥둥	29	bjv	v4h	1u
+카페딕셔너리	29	bjv	v4h	1u
+카페딕셔너리연세플라자점	29	bjv	v4h	1u
+카페로사리아	29	dm5	wfh	1u
+카페마니	29	arn	sv5	1u
+카페탭한라대점	29	dsu	vbo	1u
+카페풍경화	29	eay	uua	1u
+커피마실	29	eb2	tcm	1u
+컴포즈커피원주흥업점	29	dqc	wd1	1u
+클래식하트	29	dvm	vna	1u
+터득골북샵	29	b0o	sn3	1u
+파인	29	bzx	t0u	1u
+포에스트	29	bu4	vik	1u
+프레임	29	fa4	ujr	1u
+헤세드	29	bxj	vmo	1u
+로뎀나무	29	fz2	2wq	1v
+아기사자	29	fi4	3te	1v
+플러피펍	29	i75	fm	1v

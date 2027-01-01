@@ -1,0 +1,1155 @@
+경동1가|고군면|군내면|금동1가|금화동|남교동|달동|대성동|대안동|대양동|대의동1가|대의동2가|대의동3가|동명동|만호동|명륜동|무안동|문내면|보광동1가|보광동2가|보광동3가|복만동|북교동|산이면|산정동|삼향읍|삼호읍|상동|상락동1가|상락동2가|서산동|석현동|신의면|안좌면|암태면|압해읍|양동|연산동|영해동1가|영해동2가|옥암동|온금동|용당동|용해동|일로읍|자은면|장산면|죽교동|죽동|중동1가|중동2가|중앙동1가|중앙동2가|중앙동3가|진도읍|창평동|축복동1가|축복동3가|측후동|하의면|항동|해안동2가|해안동3가|행복동2가|호남동|화원면|황산면
+전남목포지역자활센터청년상회	29	lv0	qj2	0
+한일당구장	26	0	l97	1
+금골마루협동조합	29	2k4	k0f	2
+꿈의세계카페	29	527	kkk	2
+녹진커피	29	5hp	jzs	2
+명량츄러스	29	4yt	kdd	2
+금동	29	lsk	qja	3
+둥지다방	29	lsa	qmj	3
+1987카페호프	29	lis	q7z	4
+영화소리사	29	lk6	q5j	4
+바바노래연습장	23	meu	qll	5
+뉴투	29	mk3	qe4	5
+메밀꽃찻집	29	mjy	qfg	5
+백야	29	mg4	qi5	5
+지구별서점소목포	29	miv	qbl	5
+카페갓바위	29	mk0	qbh	5
+카페모도리	29	mgh	qkj	5
+카페이꽃미술관	29	mh8	qkv	5
+라르고하	29	ju0	ooy	6
+벌크커피목포해상 케이블카점	29	l0a	ouw	6
+카페써니스가든	29	l0e	lfa	6
+커피제이콥	29	jd4	oo9	6
+커피파나쉐전망대점	29	la9	oqp	6
+파스쿠찌신항만점	29	jd4	oo9	6
+다정노래방	23	mzl	qlq	7
+당구클럽 코리아	26	n10	qbj	7
+9찬김치찌개	29	mxu	qkx	7
+뜨아아아	29	mrc	qn3	7
+플로렌스	29	mqp	qog	7
+파티노래연습장	23	mc2	qnt	8
+로데오당구클럽	26	mch	qqa	8
+보보스당구클럽	26	mc2	qnt	8
+몽실몽실지구오락실	27	ma9	qok	8
+런디드오프	29	mcu	qp7	8
+마메종	29	ma9	qok	8
+메가엠지씨커피목포역점	29	mct	qoo	8
+바흐커피칸타타	29	mgi	qql	8
+봄날에	29	mih	qrx	8
+빽다방목포역점	29	mbu	qpr	8
+웨이브	29	mc4	qo2	8
+이니시오	29	mek	qpn	8
+인스파이어링커피	29	me6	qpp	8
+컴포즈커피목포역점	29	mbz	qos	8
+탐앤탐스	29	mdd	qpc	8
+후르츠볼	29	mce	qpv	8
+팡팡PC방대양점	24	pvm	u0e	9
+슈퍼당구클럽	26	pvm	u0e	9
+3X라지커피목포대양점	29	pmg	tdo	9
+디디커피대양점	29	pvf	u2v	9
+산단커피	29	p6y	s3v	9
+지중해	29	q4q	rya	9
+다좌원	29	lyp	qpt	a
+컴포즈커피목포근대역사점	29	lzm	qo8	a
+인디파사드	29	m0y	qfw	b
+가비1935	29	ly8	qeh	c
+다가올	29	lz1	qdv	c
+모짜르트	29	lxy	qdh	c
+무가보	29	lzj	qfk	c
+소피의커피	29	lyf	qcm	c
+카페희다목포근대역사점	29	lye	qfs	c
+테이크목포	29	lz9	qe7	c
+잉글리쉬크림티하우스영국다방	29	m9f	r9e	d
+썸머네	29	lx1	qo2	e
+슈퍼맨노래연습장	23	m96	qov	f
+꿈바다협동조합라운지꿈	29	m8b	qpt	f
+미소밀크티	29	m95	qpv	f
+사회적협동조합함께평화	29	m88	qp5	f
+온각	29	mgp	qt3	f
+우인	29	mgh	qtc	f
+혹호	29	mb7	qr6	f
+불꽃노래홀	23	m4c	qs5	g
+브릭레인	29	m7b	qmh	g
+컵스CUPS	29	m6n	qpd	g
+포셀린	29	m6c	qpo	g
+우수영당구장	26	7bf	l45	h
+즐거운당구장	26	76b	kzo	h
+명	29	78w	l31	h
+버큼	29	7ck	l5r	h
+봉'스커피	29	753	lbd	h
+월드다방	29	7bn	l7a	h
+정재카페	29	6po	kw6	h
+카페블랙	29	7gx	l2a	h
+카페울돌	29	5fz	kyf	h
+트윈브릿지	29	5hw	kn1	h
+하늘바다카페	29	5n9	kwc	h
+향기다방	29	7ae	l4i	h
+마리나베이호텔커피숍	29	lyj	qzt	i
+메가엠지씨커피목포근대역사점	29	ly4	qz6	i
+대호다방	29	m0r	qwj	j
+썬다방	29	m1j	qvw	k
+잉꼬다방	29	m1n	qvi	k
+퍼니PC방	24	m3g	qsm	l
+동굴카페씨크릿	29	m26	qrb	l
+빵빵다방	29	m2x	qu3	l
+수영다방	29	m2x	qu3	l
+테이크아웃	29	m2e	qtw	l
+멜레온	29	mil	qai	m
+옥단이마을기업	29	mes	qae	m
+혜나루카페	29	mgb	qam	m
+화가의집	29	mes	qae	m
+그랑블루	29	bfy	unp	n
+마루	29	az6	vjx	n
+시도	29	eo6	oe4	n
+오림카페	29	aga	wiy	n
+카페솔라시도	29	b07	vjh	n
+커피콩테이너	29	eqr	oi4	n
+가인노래홀	23	n9x	pdq	o
+골든노래연습장	23	mih	rks	o
+궁노래연습장	23	nbx	qpv	o
+까치노래연습장	23	n6t	pjo	o
+나가수노래연습장	23	mi7	rhq	o
+놀이터노래연습장	23	nj8	pvh	o
+놀자노래연습장	23	nlc	pzi	o
+뉴베니스노래연습장	23	n8w	phb	o
+뉴코인노래연습장	23	nov	pvj	o
+독도노래연습장	23	n76	pjx	o
+딤플노래홀	23	n9h	pda	o
+란노래연습장	23	npk	q67	o
+마카오노래연습장	23	n6s	pi8	o
+모모노래연습장	23	n6h	qcu	o
+방송국노래연습장	23	nbq	q5p	o
+별빛노래연습장	23	nkw	pxs	o
+비너스노래연습장	23	nay	q4d	o
+사랑노래연습장	23	m8g	ro4	o
+성광노래연습장	23	mi7	s4f	o
+쇼쇼쇼노래연습장	23	mi6	rl2	o
+시드니노래연습장	23	n9f	pgn	o
+심쿵코인노래연습장	23	nfa	pxl	o
+엔돌핀노래연습장	23	mgd	rtn	o
+옥스PC&코인노래연습장목포 북항점	23	nj8	pvh	o
+장군노래연습장	23	n7l	pit	o
+정노래연습장	23	nf6	q3c	o
+정아노래연습장	23	m7x	rlg	o
+조코씽노래연습장	23	noh	q45	o
+짝꿍노래연습장	23	ns2	q6e	o
+짝노래연습장	23	nib	pu5	o
+청개구리노래방	23	nqa	q26	o
+칸노래연습장	23	niq	pr7	o
+태양노래연습장	23	m7k	s5p	o
+테스형노래연습장	23	ndm	q0z	o
+팝콘노래연습장	23	nbn	q5s	o
+팡팡노래연습장	23	nlt	q0p	o
+프로노래연습장	23	mgl	rkq	o
+항구노래연습장	23	nrb	q19	o
+허브노래연습장	23	nkm	pyg	o
+골드클래스PC방	24	n7u	qa6	o
+광PC	24	nfu	q3r	o
+광PC방산정	24	mj3	rbs	o
+뉴행운PC방	24	nic	pxx	o
+묵찌빠피시방	24	naj	pg4	o
+미스고PC	24	nnm	q3k	o
+부엉이PC	24	nic	pxx	o
+스타케이피시방	24	mif	re5	o
+엔터나인플러스PC방	24	ngr	pv9	o
+위너PC방 목포점	24	ni2	pty	o
+폴PC	24	nf3	q19	o
+피에스타PC	24	nv1	q3x	o
+행운pc	24	n5n	rff	o
+허브PC방	24	nv6	qt7	o
+형제PC방	24	nl7	pqs	o
+국제볼링타운	25	ngf	pvu	o
+7당구클럽	26	nbq	q5p	o
+근화당구장	26	nut	qu4	o
+길당구클럽	26	n7z	qix	o
+다마당구클럽	26	n6t	pjo	o
+비치당구클럽	26	niw	pnt	o
+삼학당구장	26	m4i	rox	o
+삼학당구장	26	mgd	rtn	o
+쉼터당구장	26	mi6	rl2	o
+아지트당구장	26	mif	re5	o
+연당구클럽	26	noh	q45	o
+오렌지당구클럽	26	mi4	rjq	o
+용당구클럽	26	n70	qb5	o
+춘당구장	26	nm3	pi0	o
+칠성당구장	26	n9f	pgn	o
+캐롬당구클럽	26	nnb	q2c	o
+큐당구클럽	26	mjd	s2t	o
+통당구장	26	nms	pzo	o
+통합당구장	26	n8d	pgm	o
+포인트당구클럽	26	nkm	pyg	o
+풀코GABRIELSCLUB	26	nlc	pzi	o
+한성당구장	26	nfr	pwj	o
+해동당구장	26	nas	q2t	o
+행운당구장	26	nf3	q19	o
+뽑끼#	27	nim	pvu	o
+뽑짱	27	nix	pws	o
+뽑짱	27	nkm	pyg	o
+아케이드존	27	n78	qjk	o
+핫플뽑기샵	27	ni1	prz	o
+놀이터보드카페	28	nkm	pyg	o
+35번길카페	29	m8s	rsj	o
+골목커피	29	n98	pv4	o
+그래니스가든	29	n8y	r8f	o
+길목찻집	29	n8m	pho	o
+김대중노벨평화상기념관카페테리아	29	lnv	rah	o
+다올	29	nme	qoq	o
+다육앤카페	29	nou	q4b	o
+달콤커피목포 북항점	29	nln	p8e	o
+더벤티목포 대성점	29	n52	qfd	o
+데니스커피목포노을공원점	29	nln	p8e	o
+디저트39목포 산정점	29	nhf	puq	o
+또와요호떡커피	29	mgq	rdp	o
+뜨락	29	nvf	q48	o
+띠아모	29	n5y	q61	o
+림까페	29	npm	q1y	o
+마루이	29	n2f	qrt	o
+매머드익스프레스목포삼학점	29	mia	s18	o
+메가엠지씨커피목포 대성점	29	n6l	qil	o
+메가엠지씨커피목포 북항점	29	nh2	psx	o
+메가엠지씨커피목포삼학점	29	mi6	rl2	o
+무드비	29	nfa	pxl	o
+바다풍경	29	lpq	r3u	o
+벌크커피산정 연산점	29	n45	q7v	o
+봉명동내커피목포 북항점	29	nfw	puj	o
+비성힐링찜질방	29	m8j	rkp	o
+빽다방목포 대성점	29	n7h	qi3	o
+빽다방목포 연산점	29	nty	qb7	o
+빽다방목포북항골든점	29	nix	pws	o
+빽다방목포활어회플라자점	29	nil	p8w	o
+빽다방전남목포삼학점	29	mgp	ru1	o
+산대로6	29	n57	r96	o
+설빙목포 산정점	29	n45	q7v	o
+세틀	29	ne0	qqo	o
+순희	29	nba	q18	o
+스타벅스 목포북항DT	29	nnm	pts	o
+스페셜	29	nha	ps4	o
+쓴물단물	29	nd5	r6k	o
+씨와이피개발	29	nln	p8e	o
+알퐁스카페	29	n6z	pub	o
+여르메	29	mgq	rky	o
+예이제	29	mey	rsg	o
+요거프레소 북항점	29	nbm	pzd	o
+우노커피	29	n2f	qrt	o
+유캔두잇목포 산정점	29	nex	pj2	o
+이디야 대성점	29	n7z	qix	o
+이디야커피 북항점	29	nln	p8e	o
+자유커피휴	29	mfy	s4j	o
+카페57스트	29	mf1	s10	o
+카페AA더블에이	29	nld	pri	o
+카페산정	29	n7e	r19	o
+카페실로	29	nse	q0k	o
+칼디케이크	29	ni2	pxi	o
+커피5코너	29	md3	r8t	o
+커피스마일	29	no0	pzr	o
+커피애	29	mhz	rtx	o
+커피창고로	29	nln	p8e	o
+커피하우스티	29	n0t	rbs	o
+컴포즈커피목포 북항점	29	ni2	pty	o
+토프레소	29	nso	qcp	o
+투세븐빈	29	ma8	rf3	o
+투썸플레이스목포 북항점	29	nj8	pvh	o
+파스쿠치목포 북항점	29	ntf	q1y	o
+프레즌트	29	nv6	qt7	o
+프티프르	29	ndh	r7k	o
+하삼동커피목포 북항점	29	nix	pws	o
+한신협동조합	29	n8j	q97	o
+헤이	29	mhz	s33	o
+홍	29	n77	raj	o
+대박노래연습장	23	nx0	wox	p
+사운드홀릭노래연습장	23	ns8	woz	p
+쇼노래연습장	23	nw8	wm6	p
+신중앙노래연습장	23	nxr	wsy	p
+체리노래연습장	23	nyn	wp9	p
+프린스노래연습장	23	nv5	wm5	p
+레드포스PC아레나목포 남악점	24	nyq	wnh	p
+옥스PC 무안남악점	24	num	ww9	p
+크라우드PC방 남악점	24	o0z	wsz	p
+팡팡PC방	24	o0m	wf4	p
+남악비씨	25	nyp	wxw	p
+남악퍼펙트볼링장	25	nyp	wxw	p
+남악당구클럽	26	nyn	wt6	p
+당구창고	26	nqw	xji	p
+바론당구장	26	nzz	wog	p
+신대륙빌리어드클럽	26	nw3	ww9	p
+아담당구장	26	nyn	wp9	p
+업소명없음	26	nzz	wog	p
+청우당구장	26	ny7	wm8	p
+허슬러	26	ns8	woz	p
+ID게임랜드	27	nsr	wm7	p
+냥냥스테이션 남악점	27	nw9	wni	p
+뽑아핑 남악점	27	nxb	wux	p
+뽑짱	27	nxw	wni	p
+공차목포 남악점	29	nxw	wni	p
+교회회복사역원도청카페	29	o98	wi1	p
+군탁커피 남악점	29	o6x	wgu	p
+그레이레이지	29	nx4	wph	p
+그루버	29	o2f	wnq	p
+그린브루	29	o2f	wt4	p
+꼰띠고	29	nxr	wsy	p
+꽃과함께	29	nsq	xpe	p
+꽃피는뜨락	29	ofp	yd8	p
+꿀망고	29	nc2	wxn	p
+꿈꾸는작은숲장애학생직업체험관	29	o7t	x5t	p
+나설cafe	29	noq	xl6	p
+남악커피	29	o2d	wun	p
+낭만라이브cafe	29	nx0	wox	p
+놀숲 무안남악점	29	nyn	wt6	p
+다미	29	n6a	x6t	p
+달달구리	29	nss	wnk	p
+달토끼&머드	29	o2o	x0x	p
+당과담 남악점	29	nsa	wi1	p
+더벤티 전남도청점	29	nzz	wuw	p
+디저트39 전남도청점	29	nw9	wni	p
+디초콜릿앤드	29	oem	x8e	p
+마녀의레몬향기	29	nuk	x5a	p
+마실	29	nss	wwa	p
+마이누크	29	nzw	x3x	p
+마이리틀포레스트	29	o2e	x4b	p
+맨션드뉘앙스	29	nsp	wkm	p
+머피닝	29	nub	xm5	p
+메가MGC커피무안오룡점	29	nq6	xgb	p
+메가엠지씨커피 전남도청점	29	nyp	wxw	p
+메가엠지씨커피남악 신도시점	29	no8	wi0	p
+메가엠지씨커피남악중앙공원점	29	o01	wpf	p
+메가엠지씨커피목포 남악점	29	nzu	wgf	p
+멜로우	29	nr7	wpa	p
+모리커피 무안남악점	29	o0j	wm6	p
+모모	29	nwd	xc6	p
+무이	29	o2f	wnq	p
+미쁘다	29	nwb	xkh	p
+바이빈아웃	29	nwe	xfm	p
+백억커피목포 남악점	29	nzt	wek	p
+버터피크닉	29	o84	wau	p
+베러먼데이 전남도청점	29	o8v	wfu	p
+베르샤또	29	nv6	wuw	p
+베지가든	29	o2b	wez	p
+보다나까페	29	o9b	x4w	p
+봉명동내커피남악 신도시점	29	nf7	wek	p
+블레스롤 전남도청점	29	nsr	wm7	p
+빽다방남악도청 사거리점	29	o6x	wgu	p
+빽다방무안 전남도청점	29	nyq	wnh	p
+빽다방무안남악 시장점	29	nr7	xfm	p
+빽다방무안한양에드가점	29	o01	x0f	p
+설雪밀당 남악점	29	o2o	x0x	p
+소미담목포 남악점	29	nzt	wf5	p
+순이커피	29	num	wuy	p
+스타벅스 목포남악	29	nzw	wng	p
+스타벅스 전남도청DT	29	ns0	wkd	p
+아키타입	29	o2c	wpc	p
+앵무새카페플레이버드	29	nup	wxw	p
+어드레스에이116	29	nc2	wxn	p
+영커피 무안남악점	29	o0j	wm6	p
+옐로우팜목포 남악점	29	num	ww9	p
+오드	29	nf7	wek	p
+요거프레소 남악점	29	nkx	xie	p
+윈썸만화카페	29	nxw	wni	p
+읍천리382 전남도청점	29	nsa	wi1	p
+이동정미소	29	psj	xi9	p
+이디야커피 전남도청점	29	nyn	wt6	p
+이디야커피무안남악점 롯데마트	29	n97	wvq	p
+이레	29	nnb	xne	p
+전남무안지역자활센터커피클래이	29	npn	wlg	p
+참새커피	29	nrb	wy5	p
+카페감땅	29	nt4	wph	p
+카페다가티	29	oal	wcs	p
+카페명이	29	po8	xds	p
+카페보스전남무안점	29	nx4	wti	p
+카페봄봄남악도청점	29	npq	x0f	p
+카페사하라	29	njx	wi6	p
+카페유교	29	qp3	ux2	p
+카페유알피 전남도청점	29	oc3	wxq	p
+카페인중독남악오룡점	29	nph	wi2	p
+카페토스피아 무안남악점	29	nkw	xjd	p
+커피베이	29	nue	xnv	p
+커피베이 전남도청점	29	nuo	wkh	p
+커피보틀	29	nyn	wt6	p
+커피정원	29	r19	t4r	p
+커피창고	29	o0z	wsz	p
+커피친구	29	nuk	x2q	p
+컴포즈커피남악뉴 캐슬점	29	njx	wi6	p
+컴포즈커피목포 남악점	29	nkx	xhl	p
+컴포즈커피목포남악 아이파크점	29	nzt	wfs	p
+콜라이드커피로스터즈	29	nk7	x0k	p
+킹덤수제착즙	29	nf7	wek	p
+텐퍼센트커피	29	nsa	wi1	p
+텐퍼센트커피남악중앙 시장점	29	ndm	wui	p
+투세븐빈	29	p6u	vzr	p
+투썸플레이스 전남도청점	29	nxg	wi0	p
+트리플에이커피남악도청점	29	nx4	wkj	p
+트리플에이커피남악중앙 시장점	29	nc2	wxn	p
+퍼스트커피랩 전남도청점	29	nup	wxw	p
+포모스	29	oor	yc9	p
+푸르파파 전남도청점	29	nsa	wi1	p
+프랭크커핀바 남악점	29	nss	wwa	p
+프린지	29	nqf	xka	p
+하삼동커피 전남도청점	29	nys	ww8	p
+하이오커피목포 남악점	29	o01	x0f	p
+하피커피	29	nxg	wi0	p
+할리스커피	29	nxg	wi0	p
+향유카페	29	qfl	u7s	p
+헤이미쉬	29	nsa	wi1	p
+헬로우왕산	29	qj7	tf0	p
+황토방찻집	29	ph7	vpa	p
+대불노래연습장	23	jbk	w4p	q
+삼호노래연습장	23	it8	xox	q
+에스노래연습장	23	jh1	w74	q
+카나리아노래연습장	23	ivg	qd5	q
+현대노래연습장	23	iyv	q3q	q
+광PC방	24	j1d	pz7	q
+노리터PC	24	jef	w3v	q
+제이피씨토랑	24	ixi	wuj	q
+지니PC방	24	iuh	wvs	q
+팔팔피씨	24	jco	vv4	q
+금호볼링센터	25	iz9	x2a	q
+삼호볼링센터	25	ixp	qjt	q
+38빌리어즈클럽	26	jiz	vxc	q
+F1당구클럽	26	jkv	w4y	q
+K7당구장	26	jk4	vv3	q
+대불승마클럽	26	jl7	wyo	q
+드래곤당구장	26	iud	qbr	q
+리더스	26	izc	wwz	q
+삼호당구클럽	26	jhy	w7s	q
+세븐당구장	26	j13	q1o	q
+스핀당구장	26	iss	xmb	q
+에이원당구장	26	j1d	pz7	q
+엠에스포켓클럽	26	ji5	vxz	q
+영암군어울림당구클럽	26	iv8	xkh	q
+올림프OLIMP	26	jh7	w5h	q
+케이알케이당구클럽	26	j60	qis	q
+한게임당구장	26	iz2	ppg	q
+함로라운지	26	iyw	pnj	q
+대불질러존	27	iyp	yj6	q
+아지트게임존	27	iv8	xkh	q
+35만남샵	29	jjh	w18	q
+35카페	29	inf	xie	q
+8586카페	29	jff	vtj	q
+꿈꾸는작은숲	29	iae	wiy	q
+나무131	29	kil	xyu	q
+더벤티커피	29	jd0	wap	q
+디엑스레이서레오카페 코리아	29	irs	yba	q
+리더스	29	izc	wzk	q
+마이커피	29	jlk	vxp	q
+마터즈	29	ix5	ttr	q
+메가엠지씨커피영암 삼호점	29	jf4	w9k	q
+메가엠지씨커피영암삼호읍점	29	iw4	wyn	q
+메가엠지씨커피영암삼호한마음점	29	iqy	qbl	q
+메가엠지씨커피영암현대 삼호점	29	i9t	r1j	q
+메고지고삼호읍점	29	irg	wzp	q
+몽블랑	29	jim	wn6	q
+무인카페153	29	j05	q3v	q
+민나노커피	29	jfy	w26	q
+밀가루공방	29	iss	xmb	q
+봉명동내커피영암 삼호점	29	itc	xtv	q
+블랙원	29	jkm	vo4	q
+빽다방삼호대불점	29	jhg	w85	q
+빽다방영암 삼호점	29	ixg	q62	q
+쉘브르	29	ka7	rdq	q
+신아림카페	29	jmq	vyc	q
+썸Bar&Cafe	29	jfq	w67	q
+엘림앤커피	29	iz7	yi0	q
+영산강레저타운;영산호선상카페	29	lrl	wwx	q
+유라다방	29	iwh	wy6	q
+이디아커피	29	jo8	w49	q
+좋은날카페	29	iua	qar	q
+차밍	29	iuh	wvs	q
+채움	29	ixo	xj4	q
+카페마마	29	jd8	wa7	q
+카페무화	29	jaa	xkh	q
+카페브릭스	29	iuc	x94	q
+커카롱	29	ipa	xic	q
+커피70	29	jjh	w18	q
+커피바이린	29	jb8	wdz	q
+커피앤디저트	29	iyw	pnj	q
+컴포즈커피영암 삼호점	29	iqv	xia	q
+컴포즈커피영암대불점	29	jfp	w95	q
+컴포즈커피영암삼호현대점	29	j0g	q14	q
+하이큐엠	29	jd9	w00	q
+휴잉	29	j5r	wkl	q
+금，노래클럽	23	no9	tm1	r
+놀러와오락실	23	n6i	tv2	r
+뉴시드니노래연습장	23	n4z	twd	r
+느리게걷기노래연습장	23	n6i	tv2	r
+도깨비노래홀	23	mqt	u8p	r
+딸기노래연습장	23	nmk	trk	r
+라일락노래연습장	23	mzy	u76	r
+락휴노래연습장	23	mug	ub7	r
+란노래연습장	23	nmf	tn9	r
+매화도어쩌다노래연습장	23	n30	u6q	r
+몬드리안노래연습장	23	mqw	uj6	r
+뮤직몬스터코인노래연습장	23	n72	tw5	r
+별밤노래연습장	23	mvf	ugc	r
+볼륨업노래연습장	23	n5q	tw0	r
+비노래연습장	23	mwn	u9p	r
+비파노래연습장	23	nkm	thw	r
+삼성노래연습장	23	nmn	tm5	r
+슈퍼맨투노래연습장	23	o0o	t0b	r
+스크린노래연습장	23	n1v	u9q	r
+썸노래연습장	23	nbg	tux	r
+씨스타노래연습장	23	mrt	uat	r
+씨스타노래홀	23	mrt	uat	r
+아이엠노래연습장	23	nno	tlf	r
+야구장노래연습장	23	mv7	ueo	r
+어울림노래연습장	23	oa3	tbp	r
+어울림노래연습장	23	mqg	uji	r
+엠엔스타코인뮤비방	23	n5h	tsf	r
+여시노래홀	23	mvn	ud0	r
+예스노래연습장	23	mrz	ulj	r
+올리브노래연습장	23	mw2	u8t	r
+유토피아노래연습장	23	nkl	tnl	r
+인디안노래연습장	23	ns3	tni	r
+쟁반노래연습장	23	mwb	u96	r
+참빛노래연습장	23	o0y	szr	r
+캉캉노래연습장	23	mu0	uej	r
+캐슬노래연습장	23	mrl	uac	r
+케이팝노래연습장	23	n3f	tt1	r
+코인박스노래연습장	23	n6e	txf	r
+코캉스코인노래연습장	23	njr	tp2	r
+퀸노래연습장	23	mm5	u98	r
+팬텀코인노래연습장	23	n40	tpr	r
+해시태그노래연습장	23	mug	ub7	r
+현대노래연습장	23	nvl	t6i	r
+홍대노래연습장	23	n7e	tv0	r
+황금성노래연습장	23	n3d	tls	r
+PC방임대	24	myl	u6f	r
+나라컴퓨터	24	mt9	uer	r
+나우피시방	24	n4l	u6x	r
+노리터PC방 터미널점	24	nvv	t96	r
+맥스PC	24	nin	toz	r
+맥스피드PC방하당점	24	ns6	thh	r
+빙고PC	24	nhi	tps	r
+셰프PC목포 상동점	24	n7i	tzj	r
+아지트PC	24	nlg	tv2	r
+에쓰PC클럽	24	nb7	tf3	r
+엠박스	24	n3u	u0a	r
+오엑스피씨목포상동 1호점	24	oa3	tbp	r
+케이원피시방	24	nw1	t4q	r
+크라우드PC목포하당점	24	n4v	ttz	r
+탑피시방	24	mso	u8k	r
+프리게임존	24	nml	tt0	r
+화이트피씨방	24	nne	tmj	r
+드림락볼링	25	n15	toq	r
+드림볼링장	25	n15	toq	r
+시네마볼링센터	25	mxb	uge	r
+광당구장	26	nlc	tpz	r
+구슬치기당구장	26	nm0	tmm	r
+당구야놀자목포하당점	26	n4g	tgz	r
+당구의신	26	n3u	u0a	r
+더샷빌리어드	26	n9e	u4g	r
+디에스당구클럽	26	n5m	u73	r
+똘레랑스빌리아즈클럽	26	nfe	u07	r
+매니아당구클럽	26	mu5	umn	r
+목화당구장	26	nw1	t4q	r
+브이엔빌리어드	26	nmq	tmz	r
+블랙펄포켓당구장	26	n4v	ttz	r
+빅박스당구클럽	26	n5k	tqq	r
+쉼표당구클럽	26	mx6	uas	r
+쉼표더하기당구클럽	26	mu9	ua6	r
+스트라이크하당구장	26	ms6	u8s	r
+어울림당구장	26	oa3	tbp	r
+에이스당구클럽	26	n6z	tti	r
+월드당구클럽	26	n3j	tzl	r
+작당영산강프라자	26	mx8	u97	r
+주원주	26	ndh	swl	r
+초이스당구클럽	26	nrw	tpi	r
+텐3쿠션경기장	26	nao	tum	r
+파이어폭스당구장	26	n3p	tto	r
+판테온캐롬클럽	26	nos	tng	r
+퍼펙트당구클럽	26	naz	tvd	r
+프로당구클럽	26	nkl	tnl	r
+프롬당구클럽	26	mv7	ueo	r
+플러스당구클럽	26	nci	te4	r
+현재당구클럽	26	n2o	tn2	r
+내꼬네꼬	27	n8l	u44	r
+라스게임랜드	27	nj9	tok	r
+리얼뽑기샵	27	n2p	u0q	r
+상동게임존	27	o6w	ten	r
+스타오락실	27	mv4	uc8	r
+월드게임존	27	mxb	uge	r
+조이월드	27	o0c	t7j	r
+평광오락실	27	mwb	u96	r
+더홀릭보드게임카페목포평화 광장점	28	msb	ubv	r
+보드게임카페레드버튼목포평화 광장점	28	mx6	uas	r
+1974유달동미스박	29	naf	tvk	r
+1999메이커	29	mw1	tfr	r
+23번가닭튀김	29	mye	tl9	r
+공차목포장미 거리점	29	n40	tpr	r
+공차목포평화 광장점	29	mvq	uab	r
+그랜마당	29	n23	tqj	r
+까사비앙카	29	mkg	u5u	r
+꽃나래플라워까페061	29	nep	soi	r
+나우커피하당점	29	n6e	txf	r
+노스타운	29	nky	tsf	r
+누가	29	mop	u89	r
+뉴해밀	29	mkn	u7g	r
+다림전통찻집	29	mwx	teg	r
+달달카페앤디저트	29	n3t	tcl	r
+달리는커피 목포점	29	nbr	tba	r
+달콩이디저트카페	29	n8x	tad	r
+더리터목포평화 광장점	29	mxb	uge	r
+더벤티목포한국 병원점	29	nnx	t4x	r
+더스톤	29	mj1	u43	r
+더왈츠	29	mu1	tkf	r
+디나인카페	29	n4z	t26	r
+디저트39	29	nb0	ter	r
+또봄	29	nfb	tll	r
+또옴커피	29	n6h	u2l	r
+레테커피	29	nrj	tdo	r
+리버스커피	29	nw0	tod	r
+리안	29	n2i	u45	r
+리연샌드	29	nnu	teg	r
+리틀제이콥스	29	myi	tj7	r
+만남	29	oh4	sq3	r
+망고루 목포점	29	mkq	u66	r
+매머드익스프레스목포신세계병원	29	n44	t6h	r
+메가엠지씨커피목포 상동점	29	nck	tnn	r
+메가엠지씨커피목포 터미널점	29	nvy	t8g	r
+메가엠지씨커피목포미항점	29	mrd	ulg	r
+메가엠지씨커피목포상동 중앙점	29	o8v	tb8	r
+메가엠지씨커피목포상동장미점	29	n8o	typ	r
+메가엠지씨커피목포평화 광장점	29	mx6	uas	r
+메가엠지씨커피목포하당점	29	n3b	tr0	r
+메가엠지씨커피전남상동비파점	29	nk4	tnz	r
+모아티	29	n7q	tet	r
+민들레영토	29	nz7	t2n	r
+바람의정원	29	mo7	u52	r
+백억커피목포 터미널점	29	nwj	t9j	r
+밴앤제리스	29	mu2	u26	r
+버닝	29	mu4	tj8	r
+베소	29	o0v	t24	r
+봉명동내커피	29	njs	tvo	r
+블루포트목포과학대점	29	nle	sn9	r
+비파	29	nml	tt0	r
+빽다방목포 터미널점	29	nvv	t96	r
+빽다방목포장미의 거리점	29	n44	tq2	r
+빽다방목포중흥S클래스점	29	nix	ts7	r
+빽다방목포평화 광장점	29	mw2	u8t	r
+사랑방	29	nv8	t7j	r
+상동디디커피	29	nkj	tma	r
+설빙	29	n4g	tt4	r
+설빙하당점	29	mqs	uk9	r
+솔로	29	mv4	uc8	r
+스타벅스 목포터미널DT	29	nr2	t6r	r
+스타벅스 목포평화광장	29	mr7	ukz	r
+스타벅스 목포하당	29	naf	tf3	r
+스트로우베리팩토리	29	n1y	tkf	r
+쑈쑈다방	29	mzq	u8w	r
+씨씨커피	29	n5k	tqq	r
+아르볼	29	o7k	tcc	r
+아모르	29	n9r	t9e	r
+엄작가커피	29	n76	u53	r
+에브리커피	29	n34	tql	r
+에일린의하루	29	mwh	tmj	r
+여유	29	nco	tk4	r
+예다향	29	mwm	tln	r
+오너리스 목포점	29	ml3	u8b	r
+오리진커피로스터즈	29	mjj	u54	r
+오브케이크	29	n1y	tlk	r
+오지파머스커피	29	nwg	te5	r
+오키나와파라솔	29	mmx	u6s	r
+오프그레이커피	29	nzi	t62	r
+와플랑	29	mlk	u80	r
+요리일기	29	n5p	teb	r
+요미요프	29	nhb	tz0	r
+우리다음	29	mow	u4m	r
+웰크레페	29	n3r	trx	r
+이디야커피목포기독 병원점	29	nbu	tej	r
+이디야커피평화 광장점	29	mqo	ujw	r
+일층꺄페	29	mu2	tjj	r
+좋아서	29	o8l	stn	r
+지노커피	29	na4	u29	r
+차오르다	29	mrs	umf	r
+청자다방평화 광장점	29	n0m	uis	r
+초이스모터스	29	nch	ttl	r
+카페드로잉	29	ngp	tgq	r
+카페디	29	n0e	tlq	r
+카페라이더	29	n3f	tt1	r
+카페마일로	29	mte	uhg	r
+카페모퉁이	29	n9q	u0m	r
+카페몬드리안	29	mqw	uj6	r
+카페봄봄하당점	29	n69	tuk	r
+카페브런치1009	29	mqs	uk9	r
+카페브릿지	29	nwg	t35	r
+카페섶	29	nfn	su6	r
+카페온24	29	mwu	uj1	r
+카페인24하당점	29	mu0	trk	r
+카페일리터	29	n4p	tvr	r
+카페클래식하우스	29	nex	u0f	r
+커피마시기좋은날	29	nmq	tmz	r
+커피박스	29	n23	sxw	r
+커피베이평화 광장점	29	mmb	u6i	r
+커피스미스목포 디티점	29	mu2	u26	r
+커피앤스토리마녀의식탁	29	mjr	u5f	r
+커피지애 목포점	29	mvm	umd	r
+커피창고로	29	mnm	u92	r
+커피창고로Changgoro얼리버드점	29	mmc	uay	r
+커피플라야	29	nqn	tn3	r
+커피플러스	29	nbv	tnx	r
+컴포즈커피목포 터미널점	29	o0c	t7j	r
+컴포즈커피목포상동호반점	29	o7l	tdg	r
+컴포즈커피목포평화 광장점	29	msb	ubv	r
+컴포즈커피목포하당점	29	nbj	tww	r
+컴포즈커피장미의 거리점	29	n48	tqm	r
+케냐에스프레소평화 광장점	29	mqz	ukm	r
+콩카페목포평화 광장점	29	ms0	ums	r
+콩툰	29	n47	tsp	r
+퀸트5	29	n37	to6	r
+타투스페이스	29	nh3	tlr	r
+탐앤탐스 상동점	29	mvv	ufj	r
+터치카페목포 상동점	29	n5f	swp	r
+텐퍼센트커피목포평화 광장점	29	myq	ugl	r
+텐퍼센트커피장미의거리	29	n7d	twr	r
+투썸	29	myk	uc0	r
+투썸플레이스목포백년대로점	29	nds	tln	r
+티타임무인카페	29	ngz	t1h	r
+파스쿠찌목포센텀스퀘어	29	myk	uc0	r
+파스쿠찌목포하당점	29	n9g	the	r
+파스쿠찌목포한국 병원점	29	npl	t57	r
+파스쿠찌장미의 거리점	29	n7j	u01	r
+페어링	29	mrk	ult	r
+평화로3	29	mt8	u1q	r
+플랜트아워	29	n7t	u19	r
+하당노인복지관웰빙카페	29	myn	tcj	r
+하삼동커피목포 터미널점	29	nw1	t4q	r
+하삼동커피하당점	29	neq	trx	r
+하삼동커피하당현대점	29	n3u	u0a	r
+하이오커피목포 상동점	29	nop	tlx	r
+하이오커피목포하당점	29	n9o	tw6	r
+할리스커피	29	n37	to6	r
+할리스커피목포평화 광장점	29	mqg	uji	r
+하니다방	29	m41	qup	s
+낭만청춘	29	m5s	qrk	t
+둥지다향	29	m52	qsl	t
+마마스카페	29	m5e	qs3	t
+오거리커피	29	m52	qsf	t
+오월의하루	29	m6u	qq3	t
+카페에스오	29	m7h	qpn	t
+타임	29	m81	qs6	t
+DC당구장	26	lns	qbo	u
+까페치노	29	lhh	pt5	u
+달몬트	29	lhf	ptx	u
+스타벅스 목포해안로	29	lg2	pxi	u
+연희네다방	29	lky	q4v	u
+월당	29	lpz	q6q	u
+월당;남성각	29	lpz	q6q	u
+컴포즈커피대반동점	29	lhh	pxv	u
+프롬서산	29	llm	q3n	u
+그릭베리목포석현점	29	o0s	tjp	v
+담.Dam	29	p2f	t6z	v
+메가MGC커피목포신청호 시장점	29	o9z	tpv	v
+메가엠지씨커피목포석현 중앙점	29	omk	tkj	v
+메가엠지씨커피목포석현점	29	o2k	tkr	v
+목포커피생각	29	ogi	u3c	v
+벌툰목포석현점	29	oj1	tfw	v
+빽다방목포 상동점	29	o43	tlp	v
+빽다방목포석현점	29	olr	tls	v
+쌍둥이푸드	29	o5l	tky	v
+원하당	29	o7z	tof	v
+이도컴퍼니	29	oxn	t5z	v
+커피쿡목포석현점	29	osj	tm4	v
+파스쿠찌석현점	29	o0s	tjp	v
+퐁치커피익스프레스목포석현점	29	orf	tzt	v
+헤이커피	29	p3a	tfa	v
+하영당구장	26	6er	457	w
+카페도이	29	jc5	6se	x
+퍼플섬행복한카페	29	jfw	6py	x
+남강당구클럽	26	n96	67v	y
+해송당구장	26	p23	5ue	y
+1930사랑채카페	29	rhx	6h3	y
+공간	29	pyz	5pf	y
+꽃들도	29	q16	5kp	y
+남강	29	n7m	68q	y
+카페S1025	29	rf9	6le	y
+카페꽃길	29	p6e	5re	y
+거시기노래방	23	qqz	f5f	z
+꼬숩다	29	s13	l1f	z
+달곰커피	29	rzb	lbx	z
+더담다	29	rzx	l0o	z
+만남	29	rxk	ldz	z
+밀가루공방&cafe	29	ryf	lb9	z
+블랙페이퍼	29	qcp	gd9	z
+산티아고카페	29	q99	gg7	z
+신안지역자활센터	29	pku	o53	z
+신안지역자활센터	29	s3s	l5i	z
+이디야신안천사DI점	29	ru2	lm9	z
+카페송공리	29	qpt	enu	z
+카페올래	29	s08	l2a	z
+비마이갸또	29	mmj	q9v	10
+화음노래연습장	23	nu2	qjh	11
+넥스트PC까페	24	nwj	qr3	11
+땡큐당구클럽	26	od7	rcy	11
+스카이당구클럽	26	nvx	qsa	11
+조아조아놀이터	27	oda	rb0	11
+내일도디저트카페	29	nvx	qh9	11
+다온커피	29	nuw	qgm	11
+더리터연산삼창점	29	oxr	rim	11
+더벤티 용해점	29	odw	rbm	11
+도담도담	29	o72	r9n	11
+드림카페	29	o3z	qkd	11
+딥커피숍	29	oar	r82	11
+메가엠지씨커피목포 연산점	29	nys	qhj	11
+메가엠지씨커피목포 용해점	29	ocs	rao	11
+벙커	29	oxr	rim	11
+베르나르	29	nu5	qip	11
+베스트빈스	29	oaj	qd2	11
+봉명동내커피연산 백련점	29	ocd	r6y	11
+빽다방목포 용해점	29	oca	r9y	11
+스매피	29	np7	qj9	11
+엘	29	nn2	qk6	11
+오프커피	29	oaa	r4z	11
+카페오가다	29	o9h	rax	11
+카페요아정 북항점	29	noe	qh6	11
+커피화수분	29	ob9	r47	11
+컴포즈커피연산 백련점	29	oi9	r6m	11
+타다!	29	oaq	r6y	11
+텐퍼센트커피연산 백련점	29	ohk	r38	11
+페로어페로목포 용해점	29	oab	r9f	11
+해피베이킹데이	29	ohk	r38	11
+신삼호다방	29	lv9	qu8	12
+신해운다방	29	lvu	qtw	12
+페이퍼플라워	29	lwt	qse	12
+카페숲	29	ly7	qq8	13
+쿠레레	29	lyk	qqy	13
+도전노래연습장	23	nes	uap	14
+둥근노래연습장	23	ner	uhb	14
+마인노래연습장	23	njh	u3y	14
+바다노래연습장	23	npn	tv1	14
+샤넬노래연습장	23	naz	u9h	14
+씨티노래연습장	23	nwr	vm2	14
+아싸가오리노래연습장	23	n4t	uls	14
+알리앙스노래뱅크	23	nch	u7n	14
+오렌지노래뱅크	23	n3e	ub2	14
+와노래연습장	23	nnb	txj	14
+웃찾사노래연습장	23	nlo	uta	14
+질러	23	n8u	u7n	14
+평광노래연습장	23	mtv	upl	14
+스타로PC방	24	nm2	uu3	14
+아이리스PCPOP	24	nei	u2u	14
+헌터PC플러스	24	nmm	uvb	14
+당구재미	26	npm	ux6	14
+당구충전소	26	nga	ud2	14
+멜론당구클럽	26	o06	tog	14
+목포당구재료;마스터당구클럽	26	nah	u8g	14
+빌스포츠당구클럽	26	nwr	vm2	14
+삼구당구장	26	ne9	u8i	14
+와당구클럽	26	n36	ubq	14
+케이당구클럽	26	nfd	ub4	14
+코아루당구장	26	nmm	uvb	14
+현대당구클럽	26	nn7	twu	14
+호박스포츠	26	nwr	vm2	14
+96스트릿	29	nl8	u0e	14
+가배차 목포점	29	nm9	uuj	14
+가치	29	nlq	txs	14
+꼬시랑	29	mw5	utq	14
+꽃마리	29	nxu	v8c	14
+끼아라CHIARA	29	o0k	tpi	14
+내안의커피	29	nh1	u21	14
+달콤커피펠리시티몰점	29	n58	v10	14
+더38스트리트	29	npo	uzd	14
+더벤티목포 남악점	29	njv	vye	14
+더벤티목포하당점	29	n9w	u76	14
+도자기홍	29	nxp	v6e	14
+드롭탑 옥암점	29	nui	vl7	14
+디디커피	29	nwn	vsz	14
+라망	29	np6	vg2	14
+레드블랙	29	myv	utk	14
+로뎀나무	29	nip	vrx	14
+로얄패밀리	29	n9m	ur3	14
+마마스그린주스	29	nj9	u4t	14
+마실커피	29	nj6	u39	14
+메가엠지씨커피목포 신흥점	29	ne9	u8i	14
+메가엠지씨커피목포 옥암점	29	nvr	vsa	14
+메가엠지씨커피목포옥암 코아루점	29	nlo	uta	14
+메가엠지씨커피목포옥암 푸르지오점	29	nqe	vf8	14
+메가엠지씨커피목포이마트 오거리점	29	ns8	ttt	14
+메일빈24시	29	nae	uwa	14
+모닉	29	nnp	u5e	14
+모서리다방	29	nd8	u48	14
+벌크커피	29	nyz	vdo	14
+벌크커피 옥암점	29	nun	ty7	14
+보니또평광점	29	mxy	uty	14
+블러썸	29	nsn	vlk	14
+블리스	29	nwz	vjb	14
+빽다방목포 옥암점	29	nlo	uta	14
+빽다방목포옥암부주점	29	nui	vl7	14
+산들소리찻집	29	nza	v78	14
+수작	29	nvj	u6v	14
+스타벅스 목포옥암	29	nk3	tzn	14
+스타벅스 목포이마트	29	nvt	tu1	14
+스텝업	29	ng4	uo0	14
+아날로그	29	o15	vkb	14
+아이차	29	nap	upa	14
+안스	29	no7	uxx	14
+어썸	29	ny5	v7b	14
+엔제리너스 옥암점	29	ni5	u0c	14
+엔제리너스법원 프라자점	29	ntq	vd3	14
+이든누림	29	njt	vcw	14
+이디야목포 법원점	29	nxg	v8k	14
+이디야커피목포 부영점	29	n9o	u64	14
+주예리커피와죽	29	nml	ubt	14
+지오유커피	29	n0p	urg	14
+청년과일	29	o2z	vj1	14
+청자다방목포 1호점	29	nnz	ud9	14
+카페달링옥암 남악점	29	n5f	ui8	14
+카페로사	29	n1z	udr	14
+카페요아정상동;석현점	29	nqa	tuh	14
+카페인중독목포하당점	29	nc0	ubx	14
+카페플러스	29	nn2	u3z	14
+커피이십센치 목포점	29	nc0	uoa	14
+컴포즈커피 상동점	29	np1	tvf	14
+컴포즈커피 옥암점	29	n9l	ulb	14
+컴포즈커피COMPOSECOFFEE한라비발디점	29	nja	w1m	14
+컴포즈커피목포 법원점	29	nx5	va7	14
+컴포즈커피목포옥암 코아루점	29	nm2	uu3	14
+탐앤탐스하당점	29	nit	u0l	14
+탭플레이 목포점	29	nvt	tu1	14
+토굽스커피 옥암점	29	nj4	vw2	14
+토브	29	naf	uj2	14
+토브공작소	29	n1v	ul4	14
+트리플에이커피남악 옥암점	29	nr2	w5c	14
+티하우스클리프	29	nwk	v86	14
+파스쿠찌목포옥암 법원점	29	ny3	vc3	14
+파흐	29	n0o	uyb	14
+푸르미르	29	muu	usl	14
+핑크핑크해	29	n3e	ub2	14
+하늘꿈카페	29	nzo	vit	14
+하라커피	29	n5f	ui8	14
+하복당 목포점	29	njs	u4j	14
+향이은은	29	nay	up1	14
+헬로벨로	29	n5k	vf7	14
+희영빌딩	29	mug	urq	14
+디오에스유달산장	29	m46	qav	15
+뉴SBS노래연습장	23	n8q	rh8	16
+명창노래연습장	23	nbl	ri9	16
+부엉이노래연습장	23	n9t	rfk	16
+수노래연습장	23	nbn	rgl	16
+아리랑노래짱	23	ne7	rv6	16
+청하노래연습장	23	nfa	rta	16
+컴백노래연습장	23	n66	rnd	16
+아이칸스pc방	24	n9i	rk1	16
+아이팝피씨방엠비씨점	24	ngo	s1z	16
+와와PC방	24	n8w	rhr	16
+345당구장	26	ngo	s1z	16
+동문당구클럽	26	nd6	rd0	16
+레이디당구장	26	nf1	r6o	16
+마루당구장	26	nbk	rmq	16
+엠비씨당구클럽	26	nge	s0f	16
+유난희신나는한국사교댄스스포츠	26	n5t	rmm	16
+찬스당구	26	ntx	r9q	16
+가배옥	29	njf	rcl	16
+기찻길315	29	nqh	rxx	16
+나무나루	29	ncq	rsq	16
+낭만열차1953협동조합	29	nss	rpl	16
+노아카페	29	ndg	s4r	16
+니즈커피	29	nag	rrc	16
+니즈커피굿디드	29	nag	rrc	16
+더카페목포이랜드점목포이랜드노인복지관	29	n4l	rtu	16
+동부다방	29	nb3	rfg	16
+동성	29	n6y	rht	16
+디디커피용당점	29	n18	ryb	16
+라온	29	n0i	rj5	16
+룽고	29	nbs	rti	16
+메가엠지씨커피목포용당점	29	nbj	rj4	16
+모노그램	29	nsw	run	16
+붕어앤커피	29	n6k	ru3	16
+블루머그	29	naf	rt0	16
+빽다방목포용당점	29	n9h	rfx	16
+아마빌레	29	nop	r1d	16
+어쩌면사무소	29	nrh	rnw	16
+엔엠커피	29	n76	rtt	16
+오늘의페이지	29	nqu	rl7	16
+와와커피	29	n8w	rhr	16
+정담카페	29	nej	rbf	16
+준힐링	29	nkt	r20	16
+짚북재	29	ne0	rt5	16
+차휴	29	not	r1p	16
+카페달링	29	njv	s1h	16
+카페라이	29	nr5	rje	16
+카페만나	29	mxs	rma	16
+카페새날수제차앤커피	29	njl	s0z	16
+카페아띠	29	n00	ryw	16
+카페인투	29	nbj	rj4	16
+카페투레빗무인카페	29	ntx	r4j	16
+카페희온	29	n73	s1f	16
+커피마마	29	nfs	rx3	16
+컴포즈커피목포용당점	29	nbu	ri4	16
+컴포트카페인	29	mvd	ro1	16
+토끼`S커피&토스트	29	mr7	s2p	16
+토리토리	29	nf4	roc	16
+티모르커피	29	neu	ry6	16
+티하우스효재	29	n3u	rnn	16
+포이닉스	29	nux	rkc	16
+퐁치커피익스프레스목포용당점	29	nv2	rgk	16
+피카커피	29	n0w	rjq	16
+현창음료	29	nad	rck	16
+화온당	29	npy	rwu	16
+황후공차	29	nd5	rwj	16
+고래노래연습장	23	oao	rq6	17
+대화노래연습장	23	n3l	sfm	17
+뷰코인노래연습장	23	n4k	sjx	17
+세븐스타코인노래연습장목포 용해점	23	n3q	sdv	17
+짱오락실.짱동전노래연습장	23	oam	rtu	17
+패밀리노래연습장	23	n3l	shi	17
+포미노래연습장	23	oan	rso	17
+광피씨방포미	24	oao	rq6	17
+더블에이치피시방	24	oam	rre	17
+만땅PC	24	n3q	sdv	17
+신천사피시	24	n3l	sfm	17
+탑사이버	24	n4t	sdd	17
+대화볼링센타	25	n1n	sjn	17
+보스당구클럽	26	o47	rxa	17
+빌킹당구클럽	26	obw	rqr	17
+상광당구장	26	nhj	snj	17
+신당구장	26	n2r	sih	17
+인스빌당구장	26	n7r	sk1	17
+지성당구장	26	obz	rsv	17
+1982무인카페	29	olv	ra6	17
+꽃바테	29	nf8	s9c	17
+디디커피 용해점	29	nwb	rld	17
+머뭄	29	nan	sd3	17
+메가엠지씨커피목포 포미점	29	oam	rqs	17
+메가엠지씨커피목포이로초점	29	neg	sc3	17
+목포자연사박물관카페테리아	29	mi3	tij	17
+빽다방목포 포미점	29	oao	rq6	17
+빽다방목포용해이로점	29	nf7	sc9	17
+스타벅스 목포용해DT	29	opa	rfw	17
+야자수	29	nv1	rnn	17
+어울마루퓨전카페	29	o1z	ruq	17
+유달커피	29	mzj	sno	17
+카페아트	29	mn9	smk	17
+카페희희	29	o70	ryv	17
+카페흰수염고래	29	n0d	sjm	17
+커피다옴	29	o99	rt1	17
+커피마마퀸	29	nu5	rtc	17
+컴포즈커피목포 용해점	29	obx	rq6	17
+컴포즈커피목포이로초점	29	n9j	sdh	17
+투썸플레이스목포 용해점	29	oao	rt6	17
+프렌즈	29	nyo	rs1	17
+중앙노래연습장	23	qno	za8	18
+코코코인노래연습장	23	qo5	zah	18
+세븐당구장	26	qql	z0l	18
+The설레임	29	qt7	za3	18
+감성커피오룡지구점	29	nm4	ybu	18
+과일양품일로점	29	qs2	yyt	18
+늘봄	29	qvc	yxu	18
+달믿상회	29	rbu	z0r	18
+메가엠지씨커피무안오룡 우미린점	29	mnr	y7n	18
+메가엠지씨커피무안오룡지구점	29	nbb	yf1	18
+메가엠지씨커피일로읍하나로점	29	qr8	z7c	18
+벌크커피오룡점	29	niv	y9r	18
+블리스일로	29	qko	ypi	18
+빽다방무안오룡점	29	nhm	ykp	18
+새콤달콤이과일&카페	29	nob	ygg	18
+세라드림키즈	29	n8h	y9u	18
+스타벅스 무안오룡	29	mnu	yab	18
+아지트	29	qq2	z1q	18
+애정카페	29	mpe	yec	18
+우다다	29	qle	yu6	18
+우후청	29	qok	yxm	18
+원앤식스	29	qp7	z9t	18
+이디야카페무안오룡지구점	29	n9d	yc2	18
+일로와	29	qxv	zep	18
+일로일로	29	rff	zjn	18
+장터커피	29	qnj	z61	18
+커피다	29	qrq	z5e	18
+커피라온세번째이야기	29	qy4	ywe	18
+컴포즈커피무안오룡 우미린점	29	mpe	yec	18
+컴포즈커피무안오룡 푸르지오점	29	mu0	xte	18
+텐퍼센트스페셜티커피남악오룡파르세나점	29	mwf	xq3	18
+텐퍼센트커피남악오룡에듀포레점	29	nbb	yf1	18
+토브아카데미농업법인지구촌지점	29	rbu	z0r	18
+파란만잔무안오룡점	29	mnw	yg4	18
+자은도노래연습장	23	rp4	14a	19
+1004CAFE 장산점	29	9wp	be9	1a
+국제노래연습장	23	mw1	q8e	1b
+북항노래연습장	23	ng5	paz	1b
+뉴올래피시존	24	mse	q7o	1b
+바이킹PC방	24	mzh	q45	1b
+복당구장	26	mse	q7o	1b
+나리옥	29	ltw	pg7	1b
+낭만미카	29	mki	q0t	1b
+뉴풍경마루;풍경마루게스트하우스	29	md4	pzu	1b
+달성커피	29	mey	q56	1b
+더뷰	29	m2y	pdz	1b
+라니카이	29	ndg	p9l	1b
+라온드커피	29	m6u	qcf	1b
+메가엠지씨커피목포북항노을점	29	ng5	paz	1b
+목포수산업협동조합	29	nk3	p4j	1b
+버드클리프	29	n2e	pq7	1b
+봄날	29	mov	peo	1b
+솔빈커피앤케익	29	ng5	paz	1b
+앨리스	29	m4z	qd2	1b
+예스	29	ls6	pfu	1b
+요거프레소북항회타운점	29	nai	pah	1b
+유달산카페YES	29	mxu	pkq	1b
+유달유업	29	n2l	pp5	1b
+점빵사진관	29	m9f	qdh	1b
+청춘카페	29	mdu	q3x	1b
+카페닻	29	mjo	ozg	1b
+카페델마르	29	m4g	p9o	1b
+카페수무	29	mkm	pxg	1b
+카페유달	29	mhv	q13	1b
+카페인엔젤	29	mxu	pkq	1b
+커피랜드	29	ncc	pap	1b
+커피만땅	29	n9n	pak	1b
+커피이한	29	n9p	p9f	1b
+커피포차	29	n4t	ph7	1b
+콩177.1	29	nae	p9z	1b
+풀초담	29	mjv	pv0	1b
+풍전에프앤비	29	mco	pbu	1b
+플로리안	29	lwg	pgj	1b
+하얀풍차	29	m4z	qec	1b
+원더우먼노래연습장	23	m84	qno	1c
+황제당구장	26	mcf	qmv	1c
+꿈꾸는정원	29	mew	qer	1c
+만인계마을기업	29	mak	qid	1c
+브릭레인	29	mby	qn4	1c
+수문당	29	me7	qjf	1c
+여정다방	29	m8j	ql3	1c
+연우재	29	m7v	qma	1c
+접시꽃	29	ma4	qms	1c
+케이커	29	mab	qmj	1c
+마노커피	29	ltx	ql7	1d
+스텔라	29	ltg	qku	1d
+데이	29	lsr	qim	1e
+1897카페	29	lxj	qml	1f
+롤앤베이크	29	lxv	qlj	1f
+목포난영다방1;2	29	lwe	qlv	1f
+몽글푸딩	29	lwo	qln	1f
+유달동의로망스	29	lx3	qgu	1g
+리네아	29	lwm	qfu	1h
+차차	29	lwh	qc2	1h
+카페번화로	29	lwi	qbs	1h
+행복이가득한집	29	lxm	qfe	1h
+프론트	29	18s	ec2	1i
+달수	29	mfo	qog	1j
+에그무인카페	29	mjh	qnr	1j
+더벤티목포수산 시장점	29	lzy	r2p	1k
+매일다방	29	m32	qy9	1l
+길카페	29	m54	qfy	1m
+신안지역자활센터1004cafe하의점	29	87m	0	1n
+빽다방목포여객 터미널점	29	lnz	qos	1o
+테르	29	lk6	qhn	1p
+나스타샤와당나귀	29	ljm	qg2	1q
+명다방	29	m0j	qsn	1r
+손소영갤러리앤카페	29	m0a	qsf	1r
+뉴비너스노래연습장	23	mjx	qoq	1s
+공감세상셀렉토커피목포역점	29	mc2	qtj	1s
+용궁카페	29	m85	r4y	1s
+카페월파	29	m7w	r39	1s
+캑티	29	m8t	r88	1s
+오렌지노래연습장	23	cv2	mdh	1t
+비에스케논	26	cv2	mdh	1t
+보니또커피화원점	29	cny	m8r	1t
+오니카페	29	fag	nsf	1t
+주막세참/강들녘환	29	cwt	meb	1t
+커피마녀	29	ctg	mgo	1t
+구구다방	29	5r4	uqn	1u
+꽃다방	29	5nl	u7b	1u
+솔다방	29	5qa	ule	1u
+아리랑다과	29	5os	ufi	1u
+은하수다방	29	5p6	uez	1u
+카페남리	29	5jy	u97	1u
+태성카페	29	5q3	uo0	1u
+하나로까페	29	5pu	un6	1u

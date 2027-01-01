@@ -1,0 +1,1119 @@
+갈산동|개복동|검산동|경암동|경장동|계화면|고부면|고창읍|교동|구암동|금동|금암동|나운동|남중동|내장동|내흥동|담양읍|대명동|대야면|동산동|동흥남동|마동|모현동1가|모현동2가|목천동|무장면|문화동|미룡동|미장동|백산면|백수읍|법성면|변산면|봉산면|부송동|부안읍|북면|북하면|비응도동|산북동|삼계면|삼학동|상동|상하면|서수면|서암동|서흥남동|성송면|소룡동|송학동|수북면|수성동|수송동|시기동|신동|신용동|신창동|신태인읍|신풍동|심원면|어양동|연지동|영광읍|영동|영등동|영원면|영화동|오룡동|오산면|오식도동|옥도면|옥산동|옥산면|옥서면|요촌동|용지면|월명동|월산면|위도면|인화동1가|인화동2가|임피면|장명동|장미동|장성읍|장재동|조촌동|주현동|죽성동|줄포면|중앙동1가|중앙동2가|중앙로1가|중앙로3가|지곡동|진서면|창성동|창인동1가|창평면|칠보면|태인면|평화동|홍농읍|황등면|흥덕면
+오공주	18	1gz1	1hpd	0
+인디무드	18	1khd	z9r	1
+하쿠나마타타	18	1kgn	z9t	1
+누룩꽃피는날	18	163o	1e14	2
+도영	18	160z	1e03	2
+술빨로맨스	18	16d5	1dxf	2
+연한식주점	18	16gq	1e0l	2
+오이장맥주	18	16cn	1dz6	2
+1도씨맥주검산점	19	16cn	1dv3	2
+별난아재맥주 김제점	19	16d8	1dya	2
+스타맥주	19	16bs	1dz2	2
+크라운호프 김제점	19	16dg	1dx8	2
+펀비어킹	19	16d8	1dya	2
+가볍게맥주한잔	18	1js3	10jh	3
+간이역	18	1jso	10h9	3
+막내식당	18	1jsq	10hz	3
+비무장지대	18	1jsn	10jl	3
+엘배강	18	1k67	10tp	3
+좋은만남	18	1k67	10tp	3
+좋은생각이났어니생각#	18	1k5e	10q0	3
+친구	18	1jrb	10dh	3
+퐁당퐁당	18	1k7e	109o	3
+기분좋게한잔어때	19	1js1	10dt	3
+꼴통맥주	19	1k67	10rp	3
+별난아재맥주	19	1jv7	1034	3
+팔팔호프	19	1jvw	10qb	3
+미스티문	18	1jcx	10ur	4
+현가맥	18	1jj5	10tv	4
+마시꼬가게맥주	19	1j8a	10nn	4
+바다	19	13cz	xwu	5
+단골네포차	21	sad	13sf	6
+그곳에	18	dpr	11an	7
+길맥주	18	ecv	z24	7
+대주객	18	dsy	y8z	7
+더블유투	18	dod	11c1	7
+땡벌	18	e2t	y90	7
+란희	18	e51	y0n	7
+바니걸스	18	e5z	y32	7
+블랙홀	18	e26	yyy	7
+비스트로오늘	18	e07	yjo	7
+빨간트럭	18	dk6	y0v	7
+소주특별시	18	drr	xyx	7
+술이땡기는시간	18	e4h	xzo	7
+오케이82노래룸타운	18	e98	xuc	7
+정다운치킨호프	18	dgm	xwm	7
+토방호프	18	dqh	y73	7
+파라다이스	18	dtp	xuu	7
+향단이네	18	dx5	xy9	7
+흐를류	18	ea9	y5x	7
+1도씨맥주 고창점	19	e4a	y0f	7
+고돈정육호프	19	e4z	z0p	7
+달빛경성맥주 고창점	19	dwo	yvp	7
+무지개맥주 고창점	19	e3v	y6y	7
+백스비어 고창점	19	e44	z15	7
+별난아재맥주	19	e25	z6c	7
+보니또커피 고창점	19	dph	10a4	7
+역전할머니맥주 고창점	19	e2z	y2x	7
+오리맥주	19	e4f	y1u	7
+월간맥주 고창점	19	dys	yac	7
+자작나무	19	e3p	z7o	7
+올레길포장마차	21	e51	y0n	7
+해뜰날회포차	21	e56	xzi	7
+철닭써니	18	161n	1byj	8
+동아리꼬치 전문점	20	1jyl	128r	9
+대관령	19	1ktg	yth	a
+크래프터	19	1kq9	ztm	b
+7080발리	18	1inq	xdi	c
+79대포군산나운점	18	1iw0	ye3	c
+거래처	18	1j1j	y7d	c
+구어조은닭나운점	18	1ios	y6r	c
+군산청춘호텔	18	1ip8	xyj	c
+달려라	18	1j7t	y3u	c
+달빛창가에서	18	1it4	xuw	c
+대중이네	18	1j9v	y4b	c
+대포한잔	18	1ixg	yvv	c
+더칸	18	1j5v	y49	c
+더한잔	18	1imm	xg0	c
+동네가맥	18	1iwd	y5y	c
+또들르마	18	1j7j	y77	c
+맥주나라	18	1j2m	yco	c
+모두	18	1ivv	yfx	c
+뮤지션7890라이브	18	1irz	xf8	c
+미생이네	18	1jad	y59	c
+민들레향기	18	1iwu	y5i	c
+바글바글	18	1j7j	y77	c
+밴드	18	1ikx	xh5	c
+비단시와비죠	18	1iqi	xkz	c
+사계절꽃게	18	1im3	xh3	c
+삼각지	18	1iuh	xrt	c
+샤방샤방	18	1imi	xhe	c
+세느강	18	1inj	xdw	c
+센스	18	1j9u	y52	c
+소풍7080	18	1ipg	xj8	c
+수호천사	18	1iz3	y6u	c
+술	18	1j7j	y77	c
+아찌네	18	1j7t	y35	c
+어느멋진날	18	1j8t	xwt	c
+엘	18	1imx	xdc	c
+엘베강	18	1iwf	yf8	c
+옛촌	18	1j7t	y35	c
+오늘은오므라이스&청연	18	1if5	y8n	c
+유앤아이	18	1j7f	yjq	c
+임대	18	1iyn	yz7	c
+잔치집	18	1ixv	yzm	c
+장보고	18	1j75	yku	c
+정다운집	18	1it4	xuw	c
+주마등	18	1iwm	xsb	c
+줌	18	1j7r	y79	c
+처음처럼	18	1in4	xil	c
+천하장사	18	1j7t	y35	c
+청목	18	1iyo	yy3	c
+청춘이발관	18	1ivv	yfx	c
+청춘클럽	18	1it3	xfy	c
+체인지	18	1iu7	xts	c
+친구야	18	1iku	xz2	c
+케이	18	1j7r	y4a	c
+쿠담	18	1j63	y5x	c
+투다리	18	1ie3	ybk	c
+투다리나운 동백점	18	1j79	y27	c
+투다리나운점	18	1ikh	xgw	c
+티엘시	18	1j6w	y2l	c
+포장맛차	18	1j7o	y2x	c
+한남동그집군산나운점	18	1iw0	ye3	c
+해바라기	18	1j9b	y19	c
+해방촌	18	1j9f	yl3	c
+해와달	18	1ikx	xh5	c
+호호야	18	1ijc	xfz	c
+군산돌담맥주	19	1jc5	yiq	c
+군산맥주1977	19	1iy7	yz7	c
+금별맥주나운점	19	1j5r	y6j	c
+누구나맥주	19	1j4x	y7r	c
+더블루	19	1j9u	y52	c
+동네호프	19	1ikx	xh5	c
+동백	19	1j1j	y7d	c
+말자싸롱 청담동	19	1j5h	y57	c
+맥가맥	19	1ip8	xyj	c
+맥아	19	1j27	y8p	c
+몽실네	19	1j7t	y3u	c
+민정이네슈퍼맥주	19	1ikx	xh5	c
+바이킹	19	1iq2	ybl	c
+바이킹통닭호프	19	1jb0	xx3	c
+반딧불	19	1j9u	y52	c
+백스비어군산나운점	19	1j92	ykj	c
+선술끼리	19	1iph	ybr	c
+소리	19	1iv5	yhq	c
+술을담다	19	1iai	yil	c
+아리수	19	1iqi	xkz	c
+야인호프	19	1jae	y6o	c
+역전할머니맥주나운점	19	1j4g	y6t	c
+오!해피데이	19	1iuh	xrt	c
+이리맥주군산나운점	19	1j7r	ybd	c
+전일맥주나운점	19	1j6s	y4j	c
+플렉스	19	1ipr	xb1	c
+히든싱어	19	1j7r	y79	c
+변사또꼬치구이현대점	20	1iw0	ye3	c
+나도포차다	21	1iv5	yhq	c
+달려라포차	21	1inf	xfr	c
+작은포차	21	1iu5	xrc	c
+변사또남중점	18	1hp0	1hhz	d
+북부치맥	18	1hvz	1i0f	d
+비어치킨	18	1huk	1hyz	d
+세느강	18	1huk	1hzi	d
+유정집	18	1hzw	1i3i	d
+장터풍경	18	1hua	1i0r	d
+주막식당	18	1hze	1i3v	d
+투다리	18	1hue	1i0a	d
+민속호프	19	1h98	1hqy	d
+엘베강	19	1hv3	1hxd	d
+연희네	19	1hti	1hwu	d
+한잔더포차	21	1hwm	1hxu	d
+월드컵	18	ilr	1ft0	e
+투다리	18	1li6	12c6	f
+전일맥주내흥점	19	1ljj	12hh	f
+낮엔밥상밤엔술상	18	4u8	1k5j	g
+다원	18	52n	1k14	g
+담양의밤담밤 본점	18	4wi	1kbt	g
+돌탑통닭호프	18	487	1k8z	g
+만석회관	18	50g	1k0g	g
+보담	18	4uw	1k67	g
+브이아이피빌리어드클럽	18	4fj	1jy1	g
+비엔나	18	5di	1jx7	g
+빙그레	18	4u5	1k77	g
+오픈	18	515	1k0h	g
+종착역	18	5cz	1jyd	g
+촌놈	18	4u7	1k6n	g
+김복남맥주담양점	19	4ud	1k2z	g
+만재맥주	19	422	1kbd	g
+백동리100	19	4ah	1kau	g
+푸조나무	19	4h1	1kbm	g
+사나포차	21	4u8	1k5j	g
+학교포장마차	21	59k	1jy9	g
+양철지붕	18	1juw	zxz	h
+번개상회	19	1k6q	zpb	h
+터미날호프	19	1jxj	100m	h
+선녀와나무꾼포차	21	1jzm	zre	h
+탑천호프	19	1h9e	16k8	i
+칸꼬치구이	20	1hik	16qm	i
+골키퍼	18	1giu	1ihe	j
+까투리동산 대박점	18	1g4e	1ia0	j
+남부집	18	1gbj	1i8d	j
+동네맥주	18	1g4i	1i80	j
+동산가맥	18	1giu	1ihe	j
+맥스호프	18	1g12	1i63	j
+몰디브	18	1g5c	1iac	j
+미스터땡초	18	1giu	1ihe	j
+베를린	18	1fyt	1i62	j
+사탕수수	18	1gl3	1iku	j
+서동막걸리국수	18	1gb8	1i8m	j
+아미고	18	1gat	1j0p	j
+엘강	18	1gc9	1iro	j
+오늘;한끼	18	1g11	1i62	j
+오늘도전	18	1ggx	1idg	j
+오두막연탄구이	18	1g2c	1iib	j
+카페153	18	1ggz	1iez	j
+투다리	18	1ghq	1iuw	j
+황궁	18	1gk6	1ii4	j
+가맥	19	1gfz	1idp	j
+로얄자카르타동산점	19	1gn8	1ioz	j
+맥주태풍	19	1g42	1i83	j
+문호프	19	1g2n	1ico	j
+미생동산점	19	1g12	1i63	j
+미생맥주동산 2호점	19	1gbv	1iwd	j
+미생맥주익산동산 3호점	19	1gk6	1ii4	j
+엉클뚱스비어	19	1gi6	1iju	j
+역전할머니맥주동산 2호점	19	1g12	1i63	j
+오라이비어	19	1gj7	1ifw	j
+올인	19	1gfz	1idp	j
+이리맥주동산점	19	1gk6	1ii4	j
+인생술집	19	1gi6	1iju	j
+잔비워	19	1gi6	1iju	j
+전일맥주동산점	19	1giv	1ifa	j
+전일맥주익산동산 2호점	19	1g4r	1i7n	j
+크라운호프 익산동산점	19	1gla	1il9	j
+킹콩맥주	19	1g4i	1i80	j
+가락동리어카포차 익산동산점	21	1gm1	1ima	j
+대밭집포차	21	1gh6	1id9	j
+두꺼비포차	21	1gi6	1iju	j
+엔투포장마차	21	1gl2	1ika	j
+조여사포차	21	1gfl	1irq	j
+메이드홀덤펍	22	1gm1	1ima	j
+초가마루	18	1jmq	1012	k
+고래등생막걸리	18	1gom	1isx	l
+공주호프	18	1glp	1ife	l
+마동열린마당	18	1grb	1ia1	l
+미스터강	18	1glj	1ihr	l
+빨때	18	1gms	1ien	l
+사노라면	18	1hhj	1ipb	l
+오늘도연탄구이동산점	18	1glo	1igd	l
+자연호프	18	1gqi	1ism	l
+주차장	18	1gl4	1igu	l
+참새와막걸리	18	1hex	1ipv	l
+한국관	18	1gkq	1ig0	l
+한잔해	18	1gks	1iua	l
+미생맥주마동 자이점	19	1h4a	1inh	l
+생생호프 익산동산점	19	1glr	1iia	l
+스카이호프	19	1gqg	1it3	l
+아지트	19	1gsp	1iwd	l
+역전할머니맥주 마동점	19	1glb	1iha	l
+오투	19	1gte	1ive	l
+지니호프	19	1gr3	1j72	l
+한남호프	19	1gjf	1id2	l
+만개전포차	21	1gml	1ika	l
+히든홀덤펍	22	1gn7	1ilj	l
+79대포익산 모현점	18	1hys	1gpl	m
+강남호프	18	1hua	1gng	m
+고향엄니	18	1h4h	1gyq	m
+까투리모현체인점	18	1h94	1gx4	m
+꾼	18	1h62	1gv5	m
+달빛호프	18	1hn8	1h84	m
+도쿄바	18	1hy6	1gop	m
+만개모듬전	18	1hx0	1goy	m
+맥주트럭	18	1hxg	1gn5	m
+베를린	18	1h9v	1gxf	m
+사랑방호프	18	1hdl	1h08	m
+삿갓	18	1h9j	1gxv	m
+서해막걸리	18	1hom	1h7t	m
+스카이호프	18	1hx0	1goy	m
+스타호프	18	1hvy	1glf	m
+스탠다드가든	18	1i2i	1h6y	m
+스트리트	18	1hxg	1gn5	m
+아리랑먹거리	18	1hbv	1gy5	m
+엘베강독일	18	1hb2	1gkd	m
+오늘애김밥익산 모현점	18	1ht9	1gkd	m
+은주 모현점	18	1hz7	1gs2	m
+이마오 코리아	18	1hj1	1gtn	m
+이백집	18	1hr6	1ha1	m
+정거장주막	18	1hll	1gt1	m
+찐호프	18	1hav	1gwa	m
+투다리장신점	18	1hpd	1gcd	m
+형제맥주	18	1hl7	1h5d	m
+홍'스비어	18	1i0t	1h0i	m
+훈민정음익산모현지점	18	1hyi	1gnl	m
+개집비어 모현점	19	1hyu	1gqu	m
+더비어	19	1hjd	1h1w	m
+더한잔	19	1hmx	1h31	m
+맥주의전설	19	1hyn	1gq2	m
+맥주팡팡	19	1hl9	1g6c	m
+미생맥주 모현점	19	1hy6	1gop	m
+미생맥주모현 2호점	19	1hji	1gxr	m
+바카스	19	1hwr	1gpu	m
+삼광호프	19	1hul	1gmh	m
+상상엠	19	1hfc	1gyd	m
+샤이닝인생맥주	19	1hm4	1h5x	m
+서울맥주	19	1i13	1gzq	m
+소세지야!맥주집 모현점	19	1hhe	1gyb	m
+스트라이크FNB	19	1hvy	1glf	m
+시고르비어	19	1hea	1h0f	m
+역전할머니맥주	19	1hyy	1gow	m
+오크통	19	1hz6	1h01	m
+울랄라	19	1hoa	1h7e	m
+움	19	1hy0	1gpd	m
+이리맥주	19	1hy0	1gpd	m
+일도씨맥주 모현점	19	1hhq	1h1i	m
+전일맥주 모현점	19	1hji	1gxr	m
+케비야호프	19	1h6a	1guz	m
+케이팝호프	19	1hy0	1gpd	m
+크라운호프모현 1호점	19	1hzk	1goa	m
+크라운호프익산모현 2호점	19	1hd5	1gyo	m
+노군꼬치 모현점	20	1hzo	1gno	m
+블랙홀덤펍	22	1hv3	1gp9	m
+부타웅	18	1i6p	1grj	n
+원주왕막걸리	18	1fce	1ga2	o
+다온호프	18	cn3	n9g	p
+술마시기좋은날	18	1jia	yfl	q
+와봐	18	1jc3	yw1	q
+가맥먹태촌	18	1iep	wbu	r
+교동국수군산대점	18	1hiy	x77	r
+변학도	18	1hbu	xf1	r
+싱가폴식당	18	1hso	xm6	r
+캠프원	18	1hfn	x7i	r
+한잔하까	18	1hau	xl3	r
+호반식당	18	1hso	xm6	r
+김복남맥주군산대점	19	1hfb	x6h	r
+바람	19	1hlv	x7k	r
+세븐티투	19	1hj4	x56	r
+소주랑맥주랑	19	1heq	xdy	r
+썸	19	1hje	x69	r
+역전할머니맥주군산대점	19	1hi1	x6c	r
+유별난호프	19	1ify	wcb	r
+종로맥가 3호점	19	1hb6	xkd	r
+찐호프	19	1idy	wdp	r
+크라운호프군산대점	19	1hiy	x77	r
+79대포군산미장파인빌점	18	1j9c	10av	s
+투다리 미장점	18	1iql	10q7	s
+광장호프	19	1ixs	10ke	s
+김복남맥주 미장점	19	1ipr	10pc	s
+맛있는술집미술관	19	1ipq	10ov	s
+백스비어군산 미장점	19	1iov	10np	s
+역전할머니맥주 미장점	19	1j8h	109u	s
+역전할머니맥주미장 2호점	19	1iot	10lt	s
+전일맥주	19	1ipq	10oe	s
+종로맥가군산 미장점	19	1it5	109x	s
+별포차미장동	21	1iqi	10lv	s
+자니BeerS	19	1a8k	1cdt	t
+쉼터	18	6op	9xk	u
+별난아재맥주영광법성포	19	8ct	ea4	v
+엔젤호프	19	89i	e8q	v
+고향전집	18	spw	gk6	w
+궁항마리나가맥&카페	18	r9b	gaw	w
+무한도전	18	sx2	go3	w
+샹스커피	18	t15	gig	w
+피어51	18	t91	ggs	w
+세바퀴	19	sny	gkd	w
+수다방	19	syn	go4	w
+이번지	19	vp6	kos	w
+파틀러	19	sqq	gn5	w
+봉산간이	18	1t8	1hz5	x
+까투리	18	1ir8	1k7d	y
+난타	18	1ifo	1kll	y
+날라리	18	1ipl	1kjo	y
+남원집	18	1ig2	1kk7	y
+놀아줘7080	18	1iig	1khi	y
+라스베가스	18	1iik	1kiz	y
+맥앤쏘	18	1ipf	1kfe	y
+맥주창고	18	1igd	1klj	y
+물불	18	1igd	1klj	y
+뮌헨1988	18	1idt	1kfw	y
+변사또 부영점	18	1ip2	1knu	y
+별헤는밤	18	1iqe	1khn	y
+서동가	18	1ihb	1ki2	y
+술과담소	18	1ids	1kew	y
+술독	18	1ihr	1kl7	y
+아지트라이브	18	1imt	1kft	y
+업소명없음	18	1i9s	1kp2	y
+엘베강	18	1ilb	1l4v	y
+역전엘베강부송우미점	18	1idu	1kvx	y
+오늘은냉삼	18	1iqe	1khn	y
+이리맥주삼성 직영점	18	1ip9	1khw	y
+족발이맛있다 본점	18	1idt	1kfw	y
+크리스탈	18	1io2	1kgt	y
+킹콩	18	1ic2	1l48	y
+투다리	18	1i9m	1kdo	y
+투다리 익산점	18	1isf	1kak	y
+투다리동아점	18	1igm	1l9r	y
+홀닭	18	1ikw	1l6b	y
+김복남맥주부송점	19	1ipg	1kim	y
+똥광	19	1iqh	1kl3	y
+로얄자카르타동아 직영점	19	1iiu	1l7x	y
+로얄자카르타부송점	19	1isu	1kcp	y
+로얄자카르타주공부송점	19	1ick	1kd0	y
+맥주의전설 익산부송점	19	1iqt	1kf3	y
+미생맥주부송 직영점	19	1iny	1kfl	y
+미생맥주부송점	19	1ioq	1klc	y
+비어댐	19	1io5	1khf	y
+빈센트라이브존	19	1ipg	1kim	y
+뿅가	19	1iq3	1kjj	y
+역전할머니맥주부송점	19	1igp	1klf	y
+이리맥주부송점	19	1iie	1l6d	y
+전일맥주부송점	19	1iqh	1kl3	y
+청욱	19	1iqg	1kf7	y
+크라운호프 익산부송점	19	1ifo	1kll	y
+크라운호프익산부송 2호점	19	1inj	1kfo	y
+하이맥주	19	1ihd	1kl9	y
+히어로호프	19	1ih3	1klb	y
+변사또꼬치구이	20	1i9s	1kp2	y
+미스미스터포차	21	1ioy	1kmg	y
+숙이네포차	21	1ifa	1kkd	y
+욕쟁이포차	21	1ihh	1kiy	y
+이리포차	21	1ie4	1kie	y
+퓨전포차알콜충전소	21	1ioy	1km2	y
+나그네소주방	18	10lt	10tt	z
+둘리치킨호프	18	103e	10rp	z
+등나무집	18	103l	10su	z
+마로니에	18	10gm	1159	z
+미인호프	18	10h1	10om	z
+밤이슬	18	10mw	10oh	z
+별이빛나는밤에	18	10p9	10zw	z
+보금자리	18	10ct	10xd	z
+부안까투리 행운점	18	10bg	10wp	z
+비타민호프	18	10mt	10zf	z
+사도시	18	10fv	117i	z
+서해포마	18	10is	1177	z
+세바퀴	18	10p9	10zw	z
+소소한연어	18	10gm	11bl	z
+손마	18	10f0	110h	z
+술독에빠진날	18	10jz	10q6	z
+어우러기	18	10fo	10wl	z
+웃어라청춘	18	10eu	10wf	z
+초가집	18	10r3	114y	z
+추억의7080라이브주점	18	10ok	10ys	z
+카라	18	10hy	10om	z
+해궁7080난타	18	10ii	1121	z
+현대가맥	18	1074	10w7	z
+홍콩닭발	18	10n2	10zr	z
+흑백지대	18	10sj	10ws	z
+３.６.９호프	18	10hz	10nx	z
+그린호프	19	10da	1175	z
+동그리호프	19	10h1	10om	z
+로얄자카르타 부안점	19	10m3	10ce	z
+망치호프	19	102v	10w6	z
+별난아재맥주 부안점	19	10n3	110n	z
+서울호프	19	10fk	10xw	z
+세븐	19	10nt	10zd	z
+역전할머니맥주부안 터미널점	19	10fv	117i	z
+연예인hof	19	10gs	118k	z
+오프너	19	10fv	117i	z
+유정호프	19	1015	10tu	z
+주선	19	10fw	1167	z
+청춘싸롱	19	10gr	117y	z
+크라운호프	19	103t	11da	z
+테마	19	10fy	1191	z
+티아라	19	10nh	10yk	z
+푸른솔호프	19	1095	10ln	z
+한라맥주 부안점	19	10af	11ak	z
+도시포차	21	10gn	1164	z
+전라민국포차	21	10br	116v	z
+코끼리포차	21	10em	115s	z
+미식가	18	r4n	1cgl	10
+성원레스트호프	18	rwn	1d18	10
+영마차	18	bzl	1cba	11
+삐용	18	1gu3	kxn	12
+세븐	18	1gsy	ktq	12
+꼬지사께	18	1j6r	wnt	13
+더마시까	18	1j97	wpc	13
+두식이	18	1ja6	wo1	13
+사적인공간	18	1j6y	wiq	13
+소주한잔	18	1j5i	wzp	13
+오늘만	18	1j6p	wn3	13
+오스카	18	1hy9	vce	13
+좋은날	18	1ixw	wlg	13
+집합장소	18	1ja2	wp9	13
+투다리산북점	18	1j50	wzo	13
+포장맛차산북소룡점	18	1jaf	wlq	13
+황태1번가	18	1j6y	wiq	13
+두리호프	19	1j48	wk4	13
+렉시	19	1j6y	x0n	13
+말자싸롱산북점 청담동	19	1j9q	wki	13
+술빠빠호프	19	1j9o	wj3	13
+술호프	19	1ja8	wn8	13
+쏘주맥주콜	19	1j4y	wl7	13
+역전할머니맥주산북점	19	1j7n	wlc	13
+올래비어	19	1j9o	wj3	13
+와우호프	19	1j70	wk7	13
+전일맥주산북점	19	1j6t	wla	13
+조은호프	19	1jaa	wmc	13
+크라운호프산북점	19	1j5r	wk4	13
+파티	19	1j9z	wq8	13
+쪼마담피맥살롱	18	82	w2c	14
+투다리	18	8b	vwk	14
+팡팡노래타운	18	48	w15	14
+리얼펍	22	cv	vp3	14
+그리움한잔	18	1jul	z0p	15
+꿀꿀이곱창	18	1jtj	yw9	15
+돈수레	18	1jtj	yw9	15
+둘레길	18	1jwy	z2r	15
+문창옥	18	1jwv	z23	15
+양파전	18	1k2r	z9e	15
+인생한잔	18	1jwd	yza	15
+장미마당	18	1jwu	z00	15
+11번가	19	1jwz	z0c	15
+역전할머니맥주삼학점	19	1jvt	yyk	15
+간이역 상동점	18	nkv	1bcp	16
+꼬지마당	18	nm6	1b5r	16
+누룩 정읍점	18	nom	1b73	16
+담다	18	njj	1bci	16
+동네집막걸리	18	nlz	1bfk	16
+동아리호프	18	nm8	1bie	16
+막이오름정읍 상동점	18	no7	1b67	16
+매머드익스프레스정읍 상동점	18	nmu	1b7d	16
+맥주랑소주랑	18	nlp	1bn2	16
+목로주막	18	ntq	1af2	16
+미소two	18	nop	1b5x	16
+미소호프	18	nqn	1b68	16
+부킹7080	18	nyu	1ajp	16
+비어하우스	18	nk7	1bmc	16
+사랑가맥	18	nyg	1baw	16
+술먹는바보들	18	nml	1bgi	16
+안동역	18	nk8	1bbv	16
+정거장노래	18	nxl	1aj3	16
+투다리 미소점	18	no4	1b4n	16
+투다리 상동점	18	no9	1bk3	16
+금별맥주정읍 상동점	19	nnp	1b5c	16
+달빛맥주	19	ne5	1bk4	16
+레몬호프	19	nnc	1b89	16
+백스비어정읍 상동점	19	njl	1bgm	16
+상동맥주	19	nqg	1azh	16
+역전할머니맥주정읍 상동점	19	nhn	1bge	16
+월간맥주 정읍점	19	nmu	1b7d	16
+인쌩맥주정읍 상동점	19	nnl	1b8s	16
+쭌영맥주	19	nop	1b5x	16
+이자카야심술포차	20	nop	1b5x	16
+여우비퓨전포차	21	ns4	1b56	16
+통기타포차1994	21	nl3	1bmt	16
+꼬꼬식당	18	epq	i4x	17
+하트호프	19	1k9g	1c0l	18
+랭크앤파일	18	16f1	1c7x	19
+내고향민속촌	18	1jn4	yxt	1a
+서광가맥	18	1jky	z14	1a
+왠통닭	18	1jp3	ze2	1a
+화개장터	18	1jn5	z06	1a
+제일회관	18	8ph	u20	1b
+까투리	18	1jv8	wta	1c
+나인	18	1jcx	wlw	1c
+날보러와요	18	1jhv	wc5	1c
+달달한밤	18	1jaw	wss	1c
+달리고달리고	18	1jas	wp5	1c
+미애네집	18	1jau	wtr	1c
+바바	18	1jan	wru	1c
+베어킹	18	1jb4	wke	1c
+소룡동7080	18	1jko	whc	1c
+여기어쩌	18	1jaq	wq0	1c
+오시오	18	1jas	wp5	1c
+오투호프	18	1jb4	wke	1c
+주땅만땅	18	1jt6	wpb	1c
+차차차	18	1jh6	wc4	1c
+찰랑찰랑	18	1jhi	wc4	1c
+카라	18	1jb0	wra	1c
+0654가맥	19	1jbk	wke	1c
+거봐!인생은Beer	19	1jb1	wra	1c
+국가대표맥줏집	19	1jal	wki	1c
+더한잔	19	1jbl	wsu	1c
+동백맥주	19	1jmh	wfg	1c
+로얄자카르타산북점	19	1ja6	wkj	1c
+발리	19	1jd4	wvn	1c
+벨라	19	1jcj	wj8	1c
+사계	19	1jbh	wqa	1c
+설림맥주	19	1jul	woh	1c
+시원한호프	19	1jb0	wra	1c
+엄마가생맥주	19	1jal	wki	1c
+에이바	19	1jan	wru	1c
+작은벤치	19	1jaq	wq0	1c
+제이바	19	1jbl	wsu	1c
+지평선생뒤고기	19	1jai	wur	1c
+청춘	19	1jrp	wmp	1c
+초이스	19	1jan	wru	1c
+해달별	19	1jdb	wly	1c
+화이브	19	1jan	wru	1c
+군산포차	21	1jas	wp5	1c
+금빛포차호프	21	1jhe	wog	1c
+막리단길	18	1h5o	1gtc	1d
+솜리맥주	18	1hcn	1g4g	1d
+원샷원킬송학점	18	1h8v	1gjl	1d
+웰빙먹거리	18	1gxl	1gw4	1d
+주촌	18	1gzv	1ghb	1d
+킴스	18	1hhw	1g4i	1d
+리즈비어	19	1h49	1fuj	1d
+미생맥주송학점	19	1h5r	1fuo	1d
+센트럴호프	19	1h5r	1fuo	1d
+역전엘베강	19	1gwf	1gm5	1d
+전일맥주송학점	19	1h0t	1fnp	1d
+히말라야	19	1h6f	1gr4	1d
+수상한해물포차	21	1h83	1gks	1d
+꽃비	18	3ye	1fnz	1e
+쉼터치킨호프	18	3sn	1g1s	1e
+가바시수성 1호점	18	ozs	1a5r	1f
+굳세어라광순아	18	pg1	1ag5	1f
+까투리부영 대박점	18	phd	1ajb	1f
+꽁뜨	18	o9b	1a2v	1f
+나이스호프	18	p28	1a7w	1f
+동네가맥	18	pb0	1a55	1f
+땡벌	18	pbj	1a5m	1f
+라이브난타7080	18	ob9	19y0	1f
+럭스	18	pbi	1a4q	1f
+리버스노래	18	o9w	1a5x	1f
+만남7080	18	pes	1a8r	1f
+맥앤김	18	peo	19zs	1f
+맨날술이야	18	p7i	1a8u	1f
+무조건7080	18	pbp	1a5r	1f
+미남	18	pa7	1ac2	1f
+베르디	18	o6r	1a5d	1f
+아하차노래	18	obh	19yc	1f
+여기	18	pc0	1a19	1f
+오늘도빛나;주	18	pht	1aon	1f
+오늘의한상	18	pei	1ad2	1f
+오빠!순이야	18	piq	1abe	1f
+잔	18	pbx	1a8w	1f
+청춘상회	18	pbb	1aaa	1f
+크라스	18	p0p	1a6o	1f
+토속막걸리	18	o9q	1a32	1f
+투모아 수성점	18	pd7	1a4w	1f
+필노래	18	pd5	1a75	1f
+한잔의추억들	18	p81	1ad7	1f
+1도씨맥주 수성점	19	paz	1a80	1f
+술시	19	pdo	1a46	1f
+썬가맥	19	o9x	1a4a	1f
+역전할머니맥주정읍 수성점	19	p9n	1a5d	1f
+오식이네맥주	19	pat	1a8l	1f
+오야	19	pbx	1a8w	1f
+촌댁맥주 수성점	19	pc0	1a33	1f
+크라운호프정읍 수성점	19	pa6	1a1z	1f
+미소경희포차	21	pig	1ahj	1f
+더문펍	22	pci	1a82	1f
+감나무집 수송점	18	1j2e	zoj	1g
+곱창이최고예요	18	1ixh	zne	1g
+구사이오	18	1j0z	zkr	1g
+그란테	18	1ir8	yzl	1g
+까투리수송 대박점	18	1in7	zad	1g
+누룩꽃피는날 수송점	18	1iyf	ziy	1g
+다가양조장군산 수송점	18	1iz2	zn0	1g
+단술	18	1is6	z0g	1g
+더한잔	18	1j01	zn0	1g
+동백이머무는곳	18	1iap	101c	1g
+레트로키친	18	1j0a	zh8	1g
+바이킹통닭	18	1j65	z2l	1g
+밤술	18	1io0	zl6	1g
+방자전	18	1j1t	zmb	1g
+볼륨룸소주방2	18	1j0u	zhp	1g
+볼륨룸소주방3	18	1j0u	zhp	1g
+세월촌	18	1iym	zk3	1g
+술독 군산점	18	1j26	zo3	1g
+신날개	18	1isv	zmz	1g
+심야식당쥬라이	18	1j1t	zlw	1g
+싱글앤싱글	18	1j05	zks	1g
+쎄시봉	18	1itp	zft	1g
+아우라	18	1iz0	zkr	1g
+오늘	18	1isk	z0f	1g
+오늘도연탄구이군산 수송점	18	1iz0	zjo	1g
+오늘밤	18	1itl	zmy	1g
+오타마	18	1j1s	zmz	1g
+옥이네	18	1j6s	z2f	1g
+장터	18	1je1	zgp	1g
+주야제군산 수송점	18	1j03	zl7	1g
+준코-군산수송	18	1j0u	zh8	1g
+통북어상회	18	1ja7	z19	1g
+투다리수송 2호점	18	1is0	ziy	1g
+투다리수송 제일점	18	1j36	z4r	1g
+포장맛차수송 미장점	18	1j0z	zmy	1g
+피플호프	18	1im8	zl6	1g
+가토	19	1j1t	ziz	1g
+곤주	19	1j88	zhp	1g
+낭만접시	19	1j0k	zo2	1g
+달빛경성맥주 수송점	19	1ix0	zn0	1g
+말자싸롱 청담동	19	1izg	zn1	1g
+미생맥주군산 수송점	19	1j38	zkc	1g
+밀월양조장군산 수송점	19	1j1e	zo3	1g
+바보스군산 수송점	19	1ith	zbl	1g
+별빛맥주군산 수송점	19	1inx	znv	1g
+술마시러와	19	1iq1	yzj	1g
+쌩다리호프 수송점	19	1iz0	zlw	1g
+엄마가생맥주	19	1inx	zmh	1g
+역전할머니맥주 수송점	19	1j0k	zl6	1g
+오투비어	19	1inb	z7g	1g
+온도	19	1iqu	zbk	1g
+일프로	19	1irx	yzk	1g
+자매맥주	19	1iu3	zoi	1g
+전일맥주 수송점	19	1j88	zhp	1g
+트랩	19	1j27	zl7	1g
+한라맥주군산 수송점	19	1iz1	zma	1g
+황금족발	19	1ioc	ziy	1g
+신풍참숯양꼬치	20	1iu0	zma	1g
+가맥이다	18	nk0	1a01	1h
+간이역시기점	18	nta	19zm	1h
+김삿갓막걸리	18	o4s	1a0s	1h
+꼬지마루시기점	18	ns0	1a0k	1h
+꽃피면달이생각나고	18	npu	1adl	1h
+녹두마을	18	non	19v8	1h
+다섯손가락	18	o1q	1aao	1h
+라이브가요	18	o4v	1a4c	1h
+비키니노래	18	nzd	1ail	1h
+수지노래마당	18	o9q	19t5	1h
+술카페달마루	18	ny7	1abk	1h
+오늘은국수랑김밥	18	nmx	19te	1h
+카페초산	18	nkm	19ze	1h
+현치킨나라호프	18	o87	19qc	1h
+생활맥주정읍시기점	19	nld	1a4o	1h
+누룩꽃피는날	18	1io5	1i2w	1i
+록원	18	1ie2	1ibb	1i
+미라클또한번의기적	18	1im8	1i6r	1i
+바다이야기	18	1ip4	1i0i	1i
+변사또청솔점	18	1igt	1ipy	1i
+비어톡스	18	1igk	1ie2	1i
+서울식당	18	1ihm	1iky	1i
+신동아구찜	18	1ib9	1hyy	1i
+오늘도한잔	18	1ig2	1iqb	1i
+오늘밥상	18	1ihx	1if5	1i
+오술차원광대점	18	1io7	1i02	1i
+용용선생익산원광대점	18	1inz	1hz5	1i
+우주상사	18	1inf	1i1x	1i
+이모네해물파전	18	1irs	1i2n	1i
+지금보고싶다.원광대점	18	1imt	1i1w	1i
+투다리 금호점	18	1ifl	1if5	1i
+학사주점학창시설	18	1imp	1i4p	1i
+해피월드	18	1ikc	1if1	1i
+독일	19	1ipi	1i2o	1i
+미생맥주원대점	19	1il8	1i4v	1i
+생생호프익산원광대점	19	1imy	1i1g	1i
+심야광장	19	1iop	1hzi	1i
+심야주방	19	1ins	1i0j	1i
+역전할머니맥주 신동점	19	1imf	1i6d	1i
+이리맥주 본점	19	1ifu	1ih8	1i
+이리맥주원광대점	19	1inx	1hzy	1i
+청욱익산신동지점	19	1ikv	1iql	1i
+의대쉼터	18	1joi	1hm2	1j
+향기식당&호프	19	1jkw	1hx2	1j
+메카닉	18	1kl0	yzl	1k
+산오름	18	1kl2	yzr	1k
+야키토리치카라	20	1kly	yyg	1k
+까투리신태인점	18	xoj	1clw	1l
+비.엠.더블	18	xmv	1ckr	1l
+제일회관	18	xmu	1cnu	1l
+한진호프치킨	18	xpf	1cyw	1l
+역전맥주	19	xos	1cf9	1l
+해도수산포차	21	xw8	1c98	1l
+가맥아저씨	18	16ga	1dg8	1m
+그자리	18	16e4	1dk0	1m
+까투리	18	16ca	1dju	1m
+바다향기	18	1k17	yo9	1m
+범맥주 김제점	18	16cy	1diw	1m
+서동막걸리	18	160e	1d4h	1m
+쏘맥점빵	18	16cz	1dig	1m
+양은주전자	18	1604	1dzb	1m
+오원집 김제점	18	16d9	1df1	1m
+옥이네달빛주막	18	16dm	1dji	1m
+상구비어 김제점	19	16cv	1dju	1m
+역전할머니맥주 신풍점	19	16dm	1dji	1m
+역전할머니맥주검산점	19	15yv	1e0t	1m
+베스트프렌드포차	21	15yv	1e0t	1m
+소재지호프마차	18	kyk	mrt	1n
+간이역 쌍용점	18	1hxw	1jym	1o
+골목길	18	1iju	1jzq	1o
+데이트	18	1i0d	1juw	1o
+독일칸맥주	18	1hya	1k2q	1o
+변사또	18	1ia5	1jpp	1o
+변사또부영1차점	18	1iee	1jrc	1o
+변사또어양 1호점	18	1i06	1jvy	1o
+부영치킨	18	1idp	1jso	1o
+뽕이비어	18	1hyu	1k65	1o
+새벽시장	18	1if1	1jsk	1o
+술뽀뽀차	18	1hyu	1k65	1o
+알보커피바 어양점	18	1ivi	1k3j	1o
+오늘은맥주	18	1ibd	1jsd	1o
+우리라이스	18	1j1m	1k47	1o
+웃찾사호프	18	1iez	1jqz	1o
+익산맥주집	18	1ijp	1k0i	1o
+정이네집	18	1hzs	1jvz	1o
+친구	18	1hyf	1jqm	1o
+카라카스	18	1ibb	1jq1	1o
+투다리	18	1hzf	1jw0	1o
+풀하우스	18	1ijd	1jz9	1o
+25번가	19	1i1l	1k4r	1o
+달빛호프	19	1ioo	1jxc	1o
+맥주ZIP	19	1i0d	1juw	1o
+맥주친구	19	1i8q	1kcp	1o
+맥주프렌즈	19	1i06	1jvy	1o
+미생맥주 어양점	19	1im6	1jys	1o
+미생맥주익산 부영점	19	1if1	1jsk	1o
+민속가게맥주	19	1i19	1jvh	1o
+보라	19	1i2j	1khj	1o
+어양생맥주	19	1i1a	1jvv	1o
+역전할머니맥주 어양점	19	1iq4	1jz6	1o
+프로포즈	19	1ikk	1jz2	1o
+호프하우스	19	1ia4	1jst	1o
+달달포차	21	1hzf	1jw0	1o
+라라포차	21	1imq	1jyn	1o
+까투리연지 행운점	18	oq4	19dx	1p
+내사랑7080	18	osd	19eg	1p
+베짱이	18	ovh	19c3	1p
+서부식당	18	orm	19l3	1p
+스타킹	18	oub	19a9	1p
+엔돌핀	18	ouu	19ci	1p
+연호프	18	onz	19js	1p
+오뚜기주막	18	opp	19i1	1p
+조양집	18	ofm	19p3	1p
+잔모아	19	ots	19dc	1p
+전일맥주정읍 연지점	19	omn	19jm	1p
+금상포차식당	21	oun	19b9	1p
+포차처음처럼	21	ow9	19dh	1p
+간이역	18	1vw	ip5	1q
+노래하는곳에	18	1s3	j78	1q
+노래하는돈클럽	18	1ne	iug	1q
+별미상회	18	1nz	jo9	1q
+석쇠구이	18	1tq	j47	1q
+선도	18	1vo	iu5	1q
+성공상회	18	1pu	j0r	1q
+세계맥주칸	18	1q0	irj	1q
+아무데나	18	1vw	ip5	1q
+오늘도삼겹	18	1v9	iz0	1q
+원샷153	18	1s7	io6	1q
+제일슈퍼	18	1vv	j4c	1q
+중앙먹거리	18	1s2	jnb	1q
+추억의식당	18	29h	it3	1q
+칠산클럽	18	1sp	isf	1q
+카페마실	18	1v2	jmf	1q
+카페카누	18	1lz	j47	1q
+형순이네	18	1it	isr	1q
+혜정주막	18	1my	jrq	1q
+호프 청담동	18	1pf	isp	1q
+02비어	19	1r3	inl	1q
+1℃맥주 영광점	19	1od	it0	1q
+사계절호프	19	1p1	ixt	1q
+썬데이호프	19	1tc	iqq	1q
+역전할머니맥주전남 영광점	19	1rk	iss	1q
+월간맥주	19	1ya	ip5	1q
+잔잔	19	1tp	jcl	1q
+전일맥주	19	1x1	iqp	1q
+카누	19	1t2	jtn	1q
+펀비어킹전남영광 터미널점	19	1mz	iuk	1q
+쓰리펍앤바	22	1sp	isf	1q
+날드바운스N우드리버스튜디오	19	1kjd	zdx	1r
+1바	18	1ijz	1jry	1s
+강서방호프	18	1hld	1is6	1s
+깜장고무신	18	1iju	1jp0	1s
+누룩꽃피는날익산 영등점	18	1ihz	1jpq	1s
+다가양조장익산 영등점	18	1ijb	1jn8	1s
+대작 영등점	18	1iig	1joe	1s
+대장군 영등점	18	1i6l	1j47	1s
+더블유	18	1ijc	1jmr	1s
+두래	18	1hxu	1jck	1s
+디오픈	18	1hmq	1ity	1s
+마니마니식당	18	1huf	1iwo	1s
+메티스	18	1il0	1jrr	1s
+모찌	18	1iiy	1jm7	1s
+반갑다친구야	18	1iuu	1j9c	1s
+산골마을	18	1i4a	1j2f	1s
+새벽시장	18	1ihu	1jmr	1s
+스페셜	18	1i4f	1j1u	1s
+싱스트리트	18	1ijg	1jpi	1s
+써니데이	18	1hwv	1jgy	1s
+썬샤인	18	1ikw	1jod	1s
+에비앙	18	1ik9	1jll	1s
+에이비씨7080	18	1hht	1isq	1s
+엘베강	18	1i5l	1j4i	1s
+여백	18	1i82	1j2e	1s
+오늘도연탄구이	18	1iiv	1jkr	1s
+원쿼드러플	18	1i4a	1jpa	1s
+은주	18	1iju	1jq1	1s
+잔비어스	18	1ila	1jn5	1s
+쟁이쟁이라이브	18	1iaj	1j1k	1s
+친구야7080	18	1i86	1j1x	1s
+카우보이	18	1ihn	1jnu	1s
+카페첼시	18	1ijf	1jq2	1s
+투다리	18	1ila	1jbr	1s
+투다리제일 2호점	18	1i7i	1j6h	1s
+개집비어익산 영등점	19	1ihx	1jnu	1s
+고센	19	1ikf	1jqz	1s
+구구비어	19	1i5b	1j4e	1s
+군함맥주익산 영등점	19	1ild	1jq2	1s
+도니슈퍼가맥	19	1iik	1jsf	1s
+로얄자카르타동부 시장점	19	1hld	1is6	1s
+르브바	19	1ijw	1jsd	1s
+마이너스일도씨	19	1i84	1j5i	1s
+마피아	19	1ikf	1jqf	1s
+메종	19	1i8c	1j4u	1s
+비어친구	19	1i87	1j3y	1s
+사시사철가맥	19	1is5	1j9g	1s
+생생호프익산 영등점	19	1iij	1jmt	1s
+선길	19	1ikq	1jn9	1s
+싱싱맥주	19	1hme	1isd	1s
+쌩다리호프익산 영등점	19	1ihu	1jp7	1s
+썸	19	1ikg	1jrd	1s
+엘베강샘물점	19	1ik9	1j79	1s
+역전엘베강	19	1ilg	1jr7	1s
+역전엘베강 동부점	19	1hme	1isd	1s
+역전할머니맥주	19	1hm5	1itw	1s
+역전할머니맥주영등 2호점	19	1i5m	1jay	1s
+역전할머니맥주익산 영등점	19	1ijl	1jp0	1s
+영희비어	19	1hm5	1itw	1s
+우리맥주	19	1hzy	1jji	1s
+이리맥주 영등점	19	1ijp	1joa	1s
+청춘맥주	19	1i2v	1jhv	1s
+치얼스	19	1ijh	1jr0	1s
+칠번상회	19	1ijr	1j2l	1s
+크라운호프영등 1호점	19	1hxu	1jck	1s
+크라운호프영등 2호점	19	1iiy	1jp1	1s
+헤일로	19	1ik8	1jjc	1s
+헤즈업 영등점	19	1ihx	1jr0	1s
+혀니맥주	19	1hme	1isd	1s
+모두랑퓨전포차	21	1hzy	1jji	1s
+종점통닭호프	18	ubn	11rk	1t
+거북이식탁	18	1kt4	z3q	1u
+골뱅이청춘기지	18	1kqr	z0k	1u
+미항	18	1ksg	z8b	1u
+제일상회	18	1ktg	z4j	1u
+주소	18	1ku7	z33	1u
+해무	18	1krz	z0u	1u
+머지랩	19	1krn	z1i	1u
+이글스크럽	19	1kts	z2w	1u
+작은새	19	1ks4	z49	1u
+만취	18	1k0v	yyb	1v
+역전엘베강장신점	19	1hlj	1g4n	1w
+갤러리	18	1ivb	nwd	1x
+까르페디엠	18	1ivf	nx4	1x
+나는가수다	18	1ivb	nwd	1x
+다국적노래클럽	18	1hly	o0r	1x
+런던	18	1ipx	o02	1x
+맨하탄복면가왕	18	1ixk	nx2	1x
+무명가수	18	1ipm	nxo	1x
+벨리타	18	1iu2	nwj	1x
+쿵쿵따7890라이브	18	1it3	nzh	1x
+한잔해주점	18	1ir6	o0f	1x
+황제	18	1ipk	o0k	1x
+히든싱어	18	1ixo	nz2	1x
+불량마녀호프	19	1izf	nwv	1x
+블루	19	1iux	nsh	1x
+역전할머니맥주군산오식도점	19	1iu7	nzg	1x
+오식도생맥주광장	19	1itv	nve	1x
+체리	19	1ixo	nz2	1x
+판옥이네점빵	19	17hg	ezk	1y
+물망초	18	161v	1cd2	1z
+구불길쉼터	18	1h8b	11yh	20
+어울림	18	1hyg	zdg	20
+마루	18	1fj4	t26	21
+엔써	18	1fkd	t8a	21
+울브즈덴	18	1fkd	t8a	21
+웨어하우스	19	1fk7	t4s	21
+플렉스킹	19	1fj4	t26	21
+골든벨	18	1630	1cjc	22
+난마차	18	164n	1cgs	22
+다비어	18	16rv	1cks	22
+라스베가스	18	163p	1cfp	22
+막사모	18	167j	1cvz	22
+맥주창고	18	16mf	1d2a	22
+물망초	18	16km	1cfx	22
+바글바글	18	16rp	1d4x	22
+사랑이야기	18	16q7	1d34	22
+소녀와나뭇꾼	18	16mf	1d4k	22
+쉼터식당	18	1673	1cx6	22
+신바람난타라이브	18	166e	1coo	22
+야정	18	163i	1cke	22
+엉터리호프	18	16n0	1czz	22
+이모네집	18	161u	1cfj	22
+지평선호프	18	16nc	1cek	22
+천지	18	166l	1cyg	22
+필드	18	16on	1d4l	22
+활주로	18	16kz	1d8z	22
+지평선호프	19	16pk	1d4z	22
+선술집	20	162c	1cfy	22
+용지호프	18	1adl	1hxi	23
+다양	18	1kkg	yy6	24
+월미당	18	1kkv	ys3	24
+투다리월명점	18	1kih	yrv	24
+군산쉼가맥커피	19	1kk6	yy1	24
+모드니애	19	1kgb	yrt	24
+대나무통닭	18	6pj	1hnd	25
+위도빌리지호프	18	q9o	11k	26
+청해호프펜션	19	pp5	0	26
+여인천하	18	1gal	1hld	27
+유림	18	1gkk	1hg3	27
+헤라	18	1gbz	1h9x	27
+황궁라이브	18	1g6o	1hgi	27
+제이	19	1gcq	1hbn	27
+대박모듬전	18	1gf7	1hwa	28
+돔	18	1g80	1ht4	28
+숑숑7080	18	1g9i	1hpk	28
+오늘도공휴일	18	1gee	1hr0	28
+파파스생맥주	19	1g5v	1hr9	28
+1981노래하는포차	21	1g8k	1hrd	28
+시골비어	18	1kev	19ti	29
+각시다리가맥	18	o5c	1ak6	2a
+낭만촌	18	o2h	1ald	2a
+사하라	18	1koz	zhp	2b
+시간여행	18	1kqi	za5	2b
+주마담	18	1kp6	zgx	2b
+메트로	19	1kmy	zbg	2b
+엘피바온에어	19	1km5	z9b	2b
+제이에스호프	19	1kqt	za5	2b
+리턴1990	18	3pf	14m3	2c
+비전	18	438	14k0	2c
+아방궁노래홀	18	3np	14ha	2c
+자운영노래홀	18	3vr	14ty	2c
+점핑하이 장성점	18	3vg	14to	2c
+칠구빵빵통닭&비어	18	3kv	14gd	2c
+카투샤	18	3km	141g	2c
+힐링7080	18	3ji	14hr	2c
+역전할머니맥주 장성점	19	3nd	14gf	2c
+카샤	19	3pf	14kt	2c
+둥지포차	21	3np	14gf	2c
+진구포차	21	404	14fu	2c
+서해바다	18	1jxu	zsj	2d
+동네	18	1jl0	10w1	2e
+스터	18	1jti	11hs	2e
+엘배강	18	1jp1	11hm	2e
+용용선생 군산조촌점	18	1jue	11ik	2e
+일일수작디오션점	18	1jte	11jg	2e
+잔나비	18	1jqe	11kf	2e
+즐거운심야식당	18	1juf	11gy	2e
+지인들	18	1jo7	10qd	2e
+토리아에즈 군산조촌점	18	1jue	11jf	2e
+투다리 푸르지오점	18	1k3c	1158	2e
+투다리조촌점	18	1jqe	11kf	2e
+포장맛차조촌디오션점	18	1jti	11hs	2e
+프렌드가맥	18	1jil	10wu	2e
+김복남맥주 군산조촌점	19	1juf	11gy	2e
+노빠꾸	19	1jo3	10y8	2e
+로즈	19	1j7i	10wq	2e
+생생호프군산디오션점	19	1jtj	11h0	2e
+역전할머니맥주조촌점	19	1juv	11d8	2e
+전일맥주조촌점	19	1jue	11ik	2e
+킹비어	19	1jop	11iq	2e
+그놈포차군산디오션점	21	1jue	11jf	2e
+가을이야기	18	1gif	1hzx	2f
+돼랑이네	18	1gj2	1ibr	2f
+오늘도한잔	18	1ghj	1i89	2f
+한양호프	18	1gj3	1hxd	2f
+체리비어	19	1gjv	1ibl	2f
+동네치킨호프	18	1kiv	zkc	2g
+스타가요주점	18	1kiv	zkc	2g
+낭주호프	18	pyt	whh	2h
+달과별	18	q4n	wk8	2h
+서울가요주점	18	q27	wko	2h
+영마차	18	pxz	wjh	2h
+오늘도한잔	18	q0r	wk3	2h
+자유공간	18	pxy	wi2	2h
+현주호프	19	pyy	wjn	2h
+더호프	18	1h0v	1hau	2i
+르물랑	18	1h00	1hfx	2i
+술한잔인생한입	18	1gya	1hda	2i
+캄보디아	18	1gyl	1hek	2i
+이리맥주	19	1gvi	1hc3	2j
+청사초롱	18	1kri	yy3	2k
+파랑새	18	1krs	ywb	2k
+피네	19	1kns	yze	2k
+공주네집	18	1k4l	znv	2l
+함평집	18	1k6j	zoe	2l
+골목대장	18	1idv	z00	2m
+군산가맥	18	1ibq	yzz	2m
+몽마르죠	18	1icd	z1k	2m
+베르	18	1ifc	ynr	2m
+블루문	18	1idh	z2i	2m
+블링블링	18	1ien	ysd	2m
+스완	18	1ifd	ymn	2m
+싱글앤커플	18	1ifd	ymn	2m
+쌍둥이네	18	1ibn	z0n	2m
+오늘도물회;아귀찜	18	1iib	ylr	2m
+요리가정다운집지곡점	18	1iae	z0n	2m
+음악이야기	18	1ico	z2j	2m
+투다리지곡점	18	1hzt	zaw	2m
+티비츠	18	1iig	yuo	2m
+호호불닭발	18	1idu	yxg	2m
+내가조선의치킨이고맥주다 군산점	19	1if0	z1i	2m
+달빛경성맥주점 군산지곡	19	1idw	z1j	2m
+도서관	19	1hz5	zas	2m
+말자싸롱지곡점 청담동	19	1idh	z2i	2m
+바나나	19	1ife	yzw	2m
+술타벅스	19	1ics	z5b	2m
+역전할머니맥주지곡점	19	1idv	z00	2m
+윈	19	1if9	yrl	2m
+전일맥주지곡점	19	1icq	z0j	2m
+종로맥주	19	1idu	yzg	2m
+크라운호프점 군산지곡	19	1idf	z1z	2m
+포스타비어	19	1ib6	ym4	2m
+힘찬맥주	19	1hz5	zas	2m
+곰소호프	18	pyb	qs1	2n
+기분좋은날	18	pt6	r56	2n
+콘서트7080	18	qfr	rye	2n
+정담	18	1kct	z9o	2o
+7080난타	18	1h24	1hk3	2p
+계란집	18	1h6i	1hgv	2p
+승리식당	18	1hcc	1hfd	2p
+신토불이구운족발	18	1h4i	1hu1	2p
+요요요	18	1h81	1hfc	2p
+하림맥시칸통닭	18	1h69	1hmw	2p
+베를린	19	1h3k	1hcz	2p
+하심당	18	0	1l71	2q
+메아리노래광장	18	r0t	1kqq	2r
+스타가요광장	18	ure	1h0y	2s
+써클치킨호프	18	usp	1gwe	2s
+뚱이비어	19	1gfl	1gsu	2t
+달	18	azh	eki	2u
+발리	18	b36	eml	2u
+오늘은덮밥	18	auz	em1	2u
+오늘한끼	18	b9q	ewq	2u
+핫킨스	18	auz	ejw	2u
+즐겨찾기	19	b0b	etd	2u
+킹비어킹	19	ay9	ejn	2u
+순식간에싹비워	18	1lnc	1h2k	2v
+술맛이넝쿨채	18	knr	y97	2w
+정카페	18	kk1	y5m	2w

@@ -5,18 +5,19 @@ window.Go=(()=>{const LIVE=false,KAKAO=false,API="https://bjrgtoyjrggxmdexnwib.s
 const call=b=>fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)}).then(r=>r.json()).catch(()=>({ok:false}));
 const m=(a,b,c,d)=>Math.hypot((a-c)*111000,(b-d)*88300),walk=x=>Math.max(1,Math.round(x*1.3/67));
 const near=j=>memo[j]||(memo[j]=(async()=>{const d=await fetch(`/moim/near/${j}.json?v=0101f`).then(r=>r.json()).catch(()=>({x:[],f:[]})),s=Metro.S[j];d.src="osm";
+if(window.Spot&&!KAKAO){const q=(stage,kinds,n)=>Spot.find({la:s[2],lo:s[1],stage,kinds,n});try{const[f,b,c,v]=await Promise.all([q(0,null,60),q(1,null,24),q(2,[29],16),q(2,[23],16)]),z=(L,k)=>L.map(x=>[x.n,k,x.kn===k?"":x.kn,x.la,x.lo]);d.f=[...z(f,"밥"),...z(b,"술"),...z(v,"노래방"),...z(c,"카페")];d.src="sbiz"}catch(e){}}
 if(KAKAO){const[a,b]=await Promise.all(["밥","카페"].map(kind=>call({action:"near",lat:s[2],lon:s[1],kind})));if(a.ok&&a.f.length){d.f=[...a.f,...(b.ok?b.f:[])];d.src="kakao"}}
 /* 혼자 먹기 좋은 체인은 뒤로 */
-const CH=/맥도날드|McDonald|롯데리아|버거킹|Burger King|KFC|맘스터치|서브웨이|Subway|노브랜드|쉐이크쉑|Shake Shack|파파이스|Popeyes|이삭|토스트|본죽|김밥|한솥|봉구스|편의점|도시락|고시|구내식당/i;if(d.src==="osm")d.f=[...d.f.filter(f=>!CH.test(f[0])),...d.f.filter(f=>CH.test(f[0]))];
+const CH=/맥도날드|McDonald|롯데리아|버거킹|Burger King|KFC|맘스터치|서브웨이|Subway|노브랜드|쉐이크쉑|Shake Shack|파파이스|Popeyes|이삭|토스트|본죽|김밥|한솥|봉구스|편의점|도시락|고시|구내식당/i;if(d.src!=="kakao")d.f=[...d.f.filter(f=>!CH.test(f[0])),...d.f.filter(f=>CH.test(f[0]))];
 d.f.forEach(f=>{const e=exit(d,f[3],f[4]);f.x=e&&e.no;f.w=e?e.w:walk(m(f[3],f[4],s[2],s[1]))});return done[j]=d})());
 const exit=(d,la,lo)=>{let b=null;for(const e of d.x){const z=m(e[1],e[2],la,lo);if(!b||z<b.z)b={z,no:e[0]}}return b&&{no:b.no,w:walk(b.z)}};
-const KINDS=[["밥","밥집"],["술","술집"],["카페","카페"]];
+const KINDS=[["밥","밥집"],["술","술집"],["노래방","노래방"],["카페","카페"]];
 /* 못 먹는 것: 이름과 음식 종류로 거른다 */
 const AV={"해산물":/해산물|횟집|회집|수산|초밥|스시|조개|장어|낙지|쭈꾸미|주꾸미|새우|게장|대게|참치|연어|생선|아구|해물|오징어|꼼장어/,"날것":/횟집|회집|수산|초밥|스시|육회|참치|연어/,"돼지고기":/돼지|삼겹|족발|보쌈|돈까스|돈카츠|대패|순대|부대|감자탕|갈매기살|한돈/,"소고기":/소고기|한우|육회|스테이크|규카츠|곱창|대창|우육|소갈비|설렁탕|곰탕/,"양고기":/양꼬치|양갈비|양고기|징기스칸/,"매운 것":/마라|떡볶이|닭갈비|부대|짬뽕|불닭|매운/,"곱창":/곱창|대창|막창|양대창/};
 const pick=(d,k,no=[])=>d.f.filter(f=>f[1]===k&&!no.some(a=>AV[a]&&AV[a].test(f[0]+" "+f[2])));
 const place=(n,j)=>"https://map.naver.com/p/search/"+encodeURIComponent(n+(j>=0?" "+Metro.name(j):""));
 const at=f=>f.x?`${f.x}번 출구에서 ${f.w}분`:`역에서 ${f.w}분`;
-const src=d=>d.src==="kakao"?"가게는 카카오 자료예요.":"가게랑 출구 위치는 © OpenStreetMap 기여자 자료예요. 문을 닫은 집이 섞여 있을 수 있으니 네이버 지도에서 확인하세요.";
+const src=d=>d.src==="kakao"?"가게는 카카오 자료예요.":d.src==="sbiz"?"가게 자료는 소상공인시장진흥공단 상가정보(2026년 9월)고 출구 위치는 © OpenStreetMap 기여자 자료예요. 문을 닫은 집이 섞여 있을 수 있으니 네이버 지도에서 확인하세요.":"가게랑 출구 위치는 © OpenStreetMap 기여자 자료예요. 문을 닫은 집이 섞여 있을 수 있으니 네이버 지도에서 확인하세요.";
 /* ---------- 길 ---------- */
 const LN=r=>/^\d$/.test(r)?r+"호선":/^\d급$/.test(r)?r[0]+"호선 급행":/^인천/.test(r)?"인천 "+r[2]+"호선":({"공항철도":1,"GTX-A":1,"에버라인":1})[r]?r:r==="김포골드"?"김포골드라인":r==="의정부"?"의정부경전철":r+"선";
 const LC={1:"#0052A4",2:"#009B3E",3:"#EF7C1C",4:"#00A4E3",5:"#8936A0",6:"#A5501F",7:"#747F00",8:"#E6186C",9:"#8A7B3F","경의중앙":"#5FA88B","수인분당":"#E0A134","경춘":"#178C72","공항철도":"#0090D2","신분당":"#D31145","경강":"#0054A6","서해":"#81A914","김포골드":"#A17800","신림":"#6789CA","우이신설":"#B7C452","의정부":"#FDA600","에버라인":"#509F22","인천1":"#7CA8D5","인천2":"#ED8B00","GTX-A":"#9A6292"},lc=r=>LC[r.replace("급","")]||"#6B4A40";

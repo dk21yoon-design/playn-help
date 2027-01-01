@@ -1,0 +1,291 @@
+가야면|가조면|구지면|논공읍|다사읍|다산면|대가야읍|벽진면|선남면|성산면|성주읍|신당동|쌍림면|야로면|옥포읍|왜관읍|유가읍|초전면|파호동|현풍읍|호림동|호산동|화원읍
+라스베가스	18	8bl	9ly	0
+솔밭쉼터식당	18	8l8	9m1	0
+써니	18	8go	9nb	0
+에이스소주방	18	86p	9mj	0
+한잔해	18	8ia	9pp	0
+라비	18	4dg	4a	1
+봉자호프	18	4dz	0	1
+더말랑구지점	18	uj	v5n	2
+땡큐노래타운	18	dy	urm	2
+쎄씨봉호프	18	2r	v17	2
+오늘은보쌈&김치구지대표점	18	0	uxz	2
+오늘은집밥	18	a	uyr	2
+오늘한잔	18	26	v0w	2
+일품안동찜닭&찜갈비	18	1r	v2s	2
+김복남대구구지점	19	cs	v8k	2
+별빛맥주대구구지점	19	lk	v8p	2
+씨네마맥주대구구지점	19	66	v7i	2
+역전할머니맥주대구구지점	19	4z	v9i	2
+일구칠팔	19	9y	v8m	2
+그놈포차대구구지점	21	ol	ujy	2
+드림포차	21	5q	v2k	2
+제이라운지	22	40	v3h	2
+논공역점	18	5zd	xd4	3
+달구지생막창	18	5nq	xic	3
+또와	18	5x9	x7d	3
+밀양얼음막걸리	18	5vl	x3n	3
+사이곤뮤직	18	5vs	xeo	3
+오가국수	18	5y0	xcv	3
+투다리식당	18	5q5	xji	3
+논공포차	21	5um	x6r	3
+마당포차	21	5xe	x7p	3
+아일랜드펍	22	5tv	xg2	3
+3대갈비	18	ftp	ymp	4
+79대포 서재점	18	gxg	117d	4
+간이역	18	gyg	zql	4
+간이역	18	gn0	y4x	4
+간이역왕선역점	18	g6i	z01	4
+다온카페	18	g8u	wob	4
+대담히 다사점	18	fx2	ysl	4
+벙커	18	h49	zqm	4
+솔밭	18	hac	11a1	4
+오늘도국수	18	f6n	yxz	4
+짝태시대다사죽곡점	18	fx1	yrw	4
+최고집빈대떡	18	gdl	y3s	4
+축제	18	g0v	yd9	4
+태영막창	18	fya	yr9	4
+토마토7080라이브카페	18	fwp	ysa	4
+히토리	18	frp	yps	4
+김복남맥주대구 서재점	19	glq	10y4	4
+마시로	19	gwg	zte	4
+씨네마맥주 대구세천점	19	h3y	zth	4
+씨네마맥주대구 다사점	19	fy0	yqv	4
+역전할머니맥주 대구세천점	19	ha4	ztg	4
+역전할머니맥주다사죽곡점	19	frc	yok	4
+크라운호프대구죽곡점	19	fpd	yqq	4
+크라운호프세천점	19	hcp	zs3	4
+크라운호프힐스테이트다사역점	19	gdo	y1i	4
+펀비어킹 대구세천점	19	gxa	zqm	4
+한라맥주대구 다사점	19	fya	yr9	4
+103포차	21	gyq	zp5	4
+땡초우동in포차	21	hbo	zri	4
+술꽃포차	21	gn0	y4x	4
+날마다생생한우	18	d8h	xi9	5
+청춘	18	d7j	xib	5
+각시방	18	5yp	jo5	6
+궁중구이	18	5qe	jdn	6
+길막창	18	4np	it9	6
+꽃돼지마을막창	18	5ns	jo1	6
+들녘	18	5qf	jj5	6
+똥집마을	18	4np	it9	6
+런	18	5pa	jc8	6
+맥스앤하이트	18	5yd	jiu	6
+먹소숯불막창	18	5sz	jjq	6
+미강7080	18	5r3	jh1	6
+새벽집구이	18	5ng	jj7	6
+자연집막창	18	5rl	jh4	6
+주산	18	65k	jpw	6
+카페서로서로	18	5qs	jip	6
+한우리	18	5r9	jji	6
+1박2일	19	5qy	jhc	6
+청춘비어	19	5zm	jul	6
+별빛포차	21	5yj	jo2	6
+싸다구실내포차	21	5y7	jkt	6
+왕릉포차	21	5nj	ji4	6
+맛존치킨호프	18	mvu	fn0	7
+베스트리아치킨호프	18	hoe	rnp	8
+황가네쉼터	18	7lg	rm1	9
+24시설비	18	kpc	l7p	a
+군통령&조커닭성주점	18	kj3	l6b	a
+달빛여우	18	kjr	l1p	a
+두레박	18	kkm	l7e	a
+모모카페	18	kln	l1e	a
+미스터비어	18	kgj	l4q	a
+비엔나	18	koi	l5p	a
+아이비레스토랑	18	kjb	l5w	a
+오늘도뽁자	18	k5e	kvr	a
+좋은생각	18	kld	lbd	a
+주막	18	kkm	l7e	a
+처음처럼	18	klj	l7i	a
+청춘갈매기	18	kkm	l7e	a
+투다리성주점	18	kj9	l45	a
+팔팔식당	18	kep	kwq	a
+향수구이	18	kla	l7v	a
+환희	18	keu	kf5	a
+역전할머니맥주경북성주점	19	kph	ke7	a
+하이라거매니아	19	kjw	l4i	a
+백포차	21	kjr	l1p	a
+GUEST	18	fok	10x5	b
+건어물의달인	18	fl6	1115	b
+꼬오맥	18	fij	111t	b
+너나들이막창	18	ft9	116y	b
+도서관식당	18	foj	1108	b
+디오션	18	fpv	10xw	b
+마요네즈성서계대점	18	fkk	10zu	b
+몽골양다리바베큐	18	foh	113c	b
+벌떼둥지	18	fqk	11gb	b
+뼈대있는집	18	fu1	11gy	b
+샵도쿄시장 계명대점	18	fl9	10yx	b
+샷다	18	fk2	111u	b
+석촌막창산호아나고	18	fhk	110k	b
+스쿨게이트	18	fk4	10xw	b
+알콜	18	fn4	111y	b
+엠지	18	fl9	10zt	b
+영이네	18	fo7	11a9	b
+오늘은	18	fto	10xz	b
+오빠막창	18	fum	11gg	b
+이층	18	fl8	10zc	b
+인생술집	18	fuc	11gy	b
+장미맨숀대구 계명대점	18	fla	10y0	b
+저팔계	18	fhj	1103	b
+정든밤계대점	18	fl9	10xl	b
+청춘사업계대점	18	fl9	10zt	b
+테라조	18	fl9	10zt	b
+페스티발	18	flx	10zc	b
+포퀸	18	fpk	111z	b
+하늘북	18	fl6	1115	b
+랜돌프비어대구 계명대점	19	fkh	112v	b
+발키리	19	fns	110a	b
+잇츠비어	19	fl9	10yx	b
+포카드성서점	19	flx	10zs	b
+하드락	19	fl6	1115	b
+한라맥주 계명대점	19	fkl	10yb	b
+5.AM포차	21	flq	1136	b
+백고등밤포차	21	fra	11gc	b
+2002월드컵주점	18	3fe	i7b	c
+귀원호프	18	1tv	hg1	c
+싱싱막창	18	21u	hmu	c
+하얀궁전가요주점	18	1uv	hfl	c
+카라주점	18	42d	by9	d
+간이역옥포역점	18	9qn	wtn	e
+오늘도족발에한잔	18	9q4	ws4	e
+오늘한쌈송해공원점	18	939	10pf	e
+투다리옥포	18	9vj	x0d	e
+마로니에호프	19	ax5	xz5	e
+맥주밤거리대구 옥포점	19	9vl	wx6	e
+아오나기	19	aqy	yv7	e
+역전할머니맥주 옥포점	19	9ye	wyc	e
+2층포차	21	9xy	x25	e
+도리토리	18	phh	tnp	f
+레인카페	18	qql	ujt	f
+보라네	18	qe7	tna	f
+봉구kitchen	18	q26	tnw	f
+봉춘	18	qk1	tz8	f
+수레차군	18	pg2	trx	f
+술술	18	pcu	tc4	f
+스카이노래타운	18	pa2	tnv	f
+아카데미	18	q3b	trb	f
+애플	18	pek	tfs	f
+요리주점	18	q7z	tlr	f
+이조주촌	18	q3b	to1	f
+촌주	18	q81	tnw	f
+카스식당	18	qkm	u01	f
+코러스노래광장	18	pt8	trg	f
+태강주점	18	qmr	tmf	f
+투다리달오점	18	p1a	tt4	f
+프렌즈호프&소주	18	pwp	tpy	f
+금별맥주	19	pnt	u0n	f
+금지게호프	19	q9v	tmy	f
+노가리엔비어	19	poa	tzl	f
+대왕호프치킨	19	q7p	to1	f
+말자싸롱칠곡왜관점 청담동	19	pa2	tnv	f
+몽키스비어왜관점	19	pl3	tmo	f
+백두대간	19	q78	ton	f
+백스비어칠곡왜관점	19	pis	tp9	f
+역전할머니맥주칠곡왜관점	19	pgo	tno	f
+청해수산	19	pgk	tst	f
+퀸	19	q04	tnw	f
+별난바다포차	21	pg4	tcq	f
+라포이트홀덤펍	22	pg2	trx	f
+칵테일	22	p9y	tou	f
+칵테일2	22	p9y	tou	f
+그전집	18	3fm	yf1	g
+맛상맛춤한상	18	300	ybh	g
+미츠	18	31a	yi0	g
+백마루	18	31a	ydy	g
+브라운디어	18	31a	yi0	g
+삼각대	18	3gc	yfe	g
+소리제이	18	304	yhy	g
+오늘도통통 테크노폴리스점	18	303	yg8	g
+준코뮤직타운대구현풍점	18	31c	yj4	g
+짝태시대	18	32c	yga	g
+킹카1986	18	300	ybh	g
+경성맥주 테크노폴리스점	19	2xx	ylu	g
+고래맥주창고현풍점	19	35f	z75	g
+공공맥주	19	31b	yg9	g
+씨네마맥주대구봉리점	19	2xx	ylu	g
+씨네마얼음맥주현풍유가점	19	3fl	ygh	g
+하루맥주	19	31f	yf1	g
+땡초우동포차	21	3gd	yah	g
+뜨밤포차 현풍테크노점	21	32d	yf2	g
+봉리610포차	21	32a	ydz	g
+황금포차	21	31a	ycg	g
+발렌타인	18	olj	j77	h
+오아시스주점	18	onb	j99	h
+장미레스카페	18	oqq	jbk	h
+주전부리	18	om2	j4b	h
+한잔해	18	onx	ja0	h
+수연레스호프	19	omu	j9i	h
+야	18	fd1	zpb	i
+야키토리켄짱	20	fdk	zjd	i
+5000냥해뜰때까지	18	3cf	x72	j
+닭발상회 본점	18	3jw	y77	j
+대박카페	18	3d9	x31	j
+동아황소막창식당	18	3dp	xda	j
+맛있는오칠구 테크노점	18	3hl	y4p	j
+미수다	18	3fb	x3l	j
+아시아79	18	36r	ww5	j
+어쭈구리	18	3dp	x88	j
+연	18	3g9	y3q	j
+오늘도바	18	303	y26	j
+오늘도제육	18	37s	x1f	j
+오늘은집밥	18	3hc	xnx	j
+우정식당	18	38h	x8w	j
+착한비어	18	3dd	x77	j
+천지노래방식주점	18	3gx	x1g	j
+카페라이더	18	3fp	y03	j
+통큰대구막창 테크노점	18	3hm	y6k	j
+투다리 테크노폴리스점	18	3e9	xxj	j
+핑크	18	34t	xa3	j
+향수카페	18	36k	x6f	j
+현풍오늘국수	18	38n	wy0	j
+황라	18	3dp	x88	j
+역전할머니맥주현풍유가점	19	303	y26	j
+크라운호프현풍 테크노폴리스점	19	31g	y2e	j
+현풍맥주	19	331	xkh	j
+한신포차대구 테크노폴리스점	21	303	y26	j
+현풍명물포차	21	314	xjm	j
+보스	18	ecy	10qa	k
+에스노래클럽	18	ec3	10o9	k
+황후	18	e8m	10ql	k
+김복남맥주	19	edq	10qc	k
+뉴월드라이브	18	ej0	10rw	l
+단지막창	18	f7q	10f2	l
+대왕	18	eld	10qh	l
+동아리막창	18	f8r	10fq	l
+복숭아	18	ehc	10rz	l
+성서산호식당	18	ef7	10q8	l
+애플	18	ek8	10qo	l
+엔젤	18	fak	10f0	l
+오브닝	18	fc1	10f0	l
+정선생계대 정문점	18	f5z	10f8	l
+정원통신	18	f7f	10f0	l
+젤	18	egn	10rt	l
+추억속으로	18	ei6	10qj	l
+투다리	18	f8n	10dv	l
+프린스	18	ekd	10oi	l
+한빈	18	ein	10mf	l
+홍고추불닭발	18	f81	10dw	l
+미스김이태리술집	19	fb9	10dw	l
+벤틀리	19	ehc	10rz	l
+씨네마맥주대구성서모다점	19	egn	10rt	l
+엉클비어	19	fa9	10ey	l
+이지스	19	eio	10oy	l
+이차전지	19	ejo	10pp	l
+고고고호프포차	21	ehc	10rz	l
+간이역식당	18	bt1	11gy	m
+둥지레스호프	18	bsb	110l	m
+먹거리갈비생막창	18	bqy	11en	m
+명곡막창	18	b5t	1159	m
+명곡쉼터	18	b9r	10th	m
+쉼과행복cooking	18	bqr	113b	m
+양키즈	18	bca	117i	m
+오늘도찜이네	18	bum	11dj	m
+코스모스막창	18	ba7	110z	m
+화원실내포장	18	bip	11g6	m
+씨네마맥주대구화원 명곡점	19	b96	10ys	m
+역전할머니맥주 명곡점	19	bah	112k	m
+준라이브	19	bq4	1136	m
+타이거호프	19	bqw	119w	m
+써니포차	21	bsq	11gh	m

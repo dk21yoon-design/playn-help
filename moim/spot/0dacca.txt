@@ -1,0 +1,1687 @@
+고암동|교동|남천동|동현동|두학동|명동|모산동|무릉도원면|백운면|봉양읍|서부동|송학면|신동|신림면|신백동|신월동|영천동|왕암동|의림동|장락동|주천면|중앙로1가|중앙로2가|천남동|청전동|판부면|하소동|화산동
+돈대박집	0	2m4	ghj	0
+식껍 제천점	0	2mi	gu9	0
+우돈명가 본점	0	2ie	gkq	0
+진원소우제천 고암점	1	2pz	glb	0
+고암생막창	2	2m2	gjd	0
+춘천호반닭갈비막국수	3	2pi	giq	0
+가마치옛날통닭	4	2k3	goe	0
+신통치킨 고암점	4	2k0	gvw	0
+처갓집양념치킨고암장락점	4	2k3	goe	0
+청와삼대 제천점	5	3h3	iru	0
+고래미장어	6	29g	i4b	0
+담을	6	2rd	h20	0
+양수리매운탕	6	2rt	gzu	0
+장어정	6	2ry	gxh	0
+카노	7	2ma	gzc	0
+당모루둔전골대동회	8	3im	hl5	0
+봉화산설렁탕	8	2kc	hoo	0
+메밀뜰	9	2pn	gjr	0
+옹심이메밀칼국수막국수	9	2rs	gn3	0
+강릉집	10	29q	i4v	0
+내토한방국밥과밀면	10	2hn	hqt	0
+대성정육식당 고암점	10	2d4	gu8	0
+두발네발	10	2ie	gkq	0
+만복이쭈꾸미낙지볶음 제천점	10	2uw	gov	0
+모락모락	10	2id	hou	0
+바른푸드	10	2k5	gpq	0
+백제기사식당	10	3l1	iu3	0
+보광식당	10	3jo	ipl	0
+보양각	10	3a9	ibq	0
+본죽&비빔밥명지 병원점	10	2w6	hxz	0
+부대찌개대사관제천 고암점	10	2re	gzw	0
+소담	10	3b1	i3j	0
+식당 명지	10	2w6	hxz	0
+유림식당	10	2jn	hlo	0
+정원 제천점	10	2rw	h13	0
+터질목	10	2pw	gk9	0
+흑담	10	2rt	gzu	0
+강짬뽕	11	2ey	gsf	0
+김가네김밥	13	2lv	gnk	0
+바푸리숯불김밥 고암점	13	2jz	gqg	0
+뿅가곱창&신춘떡볶이	13	2k3	goe	0
+엄마손분식	13	2lv	gnk	0
+자미당제천 고암점	13	3i6	inz	0
+테그42제천청전점	14	2cq	gth	0
+파파돈까스	15	2ox	gs9	0
+정비소숯불닭갈비	0	1a3	h29	1
+선돌정육식당	1	ze	gyu	1
+자담치킨	4	141	gk0	1
+신선장어	6	154	guu	1
+박가네순대	8	134	gh5	1
+용두천순대	8	1b9	gjn	1
+국가대표	10	17n	gid	1
+기쁨	10	14e	gj6	1
+다모아포차	10	130	ghf	1
+맛있는식당	10	118	ggh	1
+산골형제들	10	17c	gls	1
+예인	10	13q	gh1	1
+하늘섬	10	18h	h03	1
+도깨비푸드	13	15x	gi7	1
+도미노피자 제천점	14	13q	gh1	1
+개성단고기	0	qp	g73	2
+동네삼겹살	0	mq	glt	2
+사는게다고기서고기	0	r3	g6v	2
+청기와식당	0	rk	gd8	2
+낭만치킨	4	mq	glt	2
+또래오래치킨&피자제천 중앙점	4	qx	g9k	2
+페리카나명보점	4	xm	gdp	2
+동이보쌈	5	sl	gft	2
+싱싱세꼬시횟집	6	r3	g6v	2
+어랑해물찜 전문점	6	po	gmd	2
+제일횟집	6	rp	g7v	2
+참치명가	7	sa	g9w	2
+동막골감자탕	8	y2	ge3	2
+블랙국밥제천 중앙점	8	yj	gge	2
+서해바지락칼국수	9	tf	gcu	2
+초원국수	9	ts	ga0	2
+꽃길카페	10	pe	g6a	2
+농부네집밥	10	tj	ga8	2
+대풍족	10	ns	g7t	2
+보리밭보리밥집	10	rk	ghw	2
+산천식당	10	r4	g7n	2
+새명성식당	10	o5	g6r	2
+서연식당	10	xz	ge4	2
+시골닭개장	10	w2	gd9	2
+월악식당	10	yc	ghp	2
+중앙김밥나라만두천국	10	ts	ga0	2
+최자매부대찌개	10	wg	gd4	2
+포항식당	10	si	gik	2
+대구식당	11	tl	gdk	2
+민생반점	11	z3	ggy	2
+제천명물제천빨간오뎅	13	sn	g9y	2
+제천원조빨간오뎅보금자리	13	sn	g9y	2
+돈카츠야메가박스점	15	rt	g9s	2
+다문화카페아오바바협동조합 제천지점	16	ra	gm8	2
+모이면돼지	0	n2	gn5	3
+호식이두마리치킨 3호점	4	mq	gu9	3
+용천막국수	9	od	gt8	3
+한끼칼국수	9	o9	gr9	3
+가마솥염소탕	10	j7	gxl	3
+본김치찌개 전문점	10	oo	gq2	3
+본김치찜&갈비찜 전문점	10	ok	gqi	3
+오키닭도리탕	10	is	gwd	3
+미락원	11	lh	gut	3
+최고집손짬뽕	11	n5	gtn	3
+뚱보분식	13	nj	gvn	3
+보올Bowl	13	o5	grh	3
+소소한담소공간	13	ns	gsc	3
+하마김밥 전문점	13	p7	gol	3
+수돈까스	15	j5	gwc	3
+알미장어촌	6	3n	hss	4
+알미두메가든	10	9u	i4z	4
+옛날순두부집	10	c1	j70	4
+은숙이네순두부	10	fd	j6h	4
+강호돈	0	z8	g0y	5
+고원갈비	0	wt	g1a	5
+꼬불꼬불１.５.３	0	o0	fqe	5
+꿀삼겹살	0	y1	g0r	5
+대명숯불생고기	0	z2	fxt	5
+대추나무집	0	tj	fw8	5
+맛뜨락	0	10x	fwn	5
+삼삼맛집	0	y0	fx5	5
+소문난더덕생삼겹살	0	xi	g2d	5
+우미관	0	wr	g28	5
+청원갈비	0	nk	ftw	5
+한우숯불갈비	0	y1	g0r	5
+황소숯불갈비	0	y1	g0r	5
+소가네곱창	2	zn	fvq	5
+호식이두마리치킨제천 2호점	4	wm	fwp	5
+구산복집	6	qh	frs	5
+남도아구찜	6	zr	fzl	5
+대광	6	xy	fyr	5
+제천홍어집	6	mu	fyk	5
+내토가마솥추어탕	8	ji	fpf	5
+삼거리해장국	8	x3	ftu	5
+신사동한방설렁탕	8	ng	fw9	5
+연희칼국수	9	yi	g3x	5
+김범정먹거리	10	xe	g0m	5
+더콤마	10	y9	fy0	5
+딜리버리푸드	10	yh	fwj	5
+만나밥집	10	ui	fyj	5
+맛깔참죽서울 병원점	10	10o	fvt	5
+명성맛집	10	n4	fpi	5
+밀밭	10	kg	fpi	5
+샤인푸드	10	qo	fqc	5
+성진약선식당	10	y9	fy0	5
+시민포차	10	xu	g1s	5
+엄마밥상	10	10a	fvm	5
+예당순두부	10	xu	g1s	5
+요거피플충북 제천점	10	xx	fze	5
+육대장 제천점	10	yh	fwj	5
+제천한방닭갈비	10	xm	g3d	5
+짜글이닷컴	10	zl	fw5	5
+참좋은밥상	10	u8	fwi	5
+청풍명월이천쌀밥집	10	mo	fuq	5
+토파즈카페	10	wh	g01	5
+티담	10	xf	g3m	5
+하나식당	10	yk	fup	5
+송학반점	11	v7	fxg	5
+야래향	11	xb	g3s	5
+흑용각	11	ro	fr5	5
+길동우동 제천점	13	qr	fvw	5
+썬	13	ql	g08	5
+옆구리터진김밥	13	r8	frs	5
+제천만두국	13	pp	ft4	5
+무무	14	of	frk	5
+업텐브로피자 제천점	14	u8	fwi	5
+베트남쌀국수	16	z6	fxi	5
+돈도니석쇠한판불고기	0	2op	g9v	6
+돈페테리아	0	49l	fmn	6
+숯불갈비대동	0	3ac	g8s	6
+우림정	0	36r	gav	6
+웃으며먹는박장대소	0	4ao	fiw	6
+더꼬치다	3	49m	fup	6
+승원능이백숙	3	40b	fxj	6
+와와닭발모산점	3	4au	fl0	6
+일미리금계찜닭세명대점	3	4av	flr	6
+비에이치씨제천세명대점	4	485	g1s	6
+의림지솔밭흑마늘닭강정	4	4e1	fq5	6
+청춘치킨	4	49l	fmn	6
+돗가비불쭈꾸미의림지점	6	3zx	g81	6
+용두장어촌	6	4cw	fww	6
+의림낙지명가	6	34e	g89	6
+이가장어	6	39f	g87	6
+황금코다리 제천점	6	48i	g1k	6
+동경일식	7	37r	gas	6
+엉클잭	7	3rv	fz5	6
+국밥생각	8	4al	fgo	6
+수원지동순대국	8	45p	g3i	6
+우자매순대국	8	43z	g4u	6
+원주추어탕	8	2yh	g7t	6
+삼동소바 제천점	9	3i7	g7r	6
+의림지막국수	9	3zx	g81	6
+의림지칼국수	9	3z8	g34	6
+황금뜰장칼국수	9	34e	g89	6
+꿀참나무	10	42v	g06	6
+노송가든	10	3j2	g2u	6
+다담	10	2pv	gad	6
+대학로실내포차	10	48e	fxi	6
+도담뜰	10	4b4	fx0	6
+두부마을	10	3xg	g9d	6
+로렌스	10	41n	g5f	6
+모란칡냉면양평해장국	10	2q2	g9b	6
+미가산들바람	10	2yy	gct	6
+세명김치찌개	10	49l	fmn	6
+소복소복	10	3zx	g81	6
+속초명가집	10	2yt	gbx	6
+예원	10	49l	fmn	6
+오디향	10	467	g32	6
+오봉도시락제천세명대점	10	4an	fhp	6
+의림지육개장·곰탕	10	3zx	g81	6
+이가네	10	39f	g87	6
+인생밥집	10	4a1	fyo	6
+장수가	10	2ym	gat	6
+티제이푸드	10	48n	fz4	6
+피스	10	4bt	fq4	6
+한솥도시락세명대점	10	4au	fkg	6
+호도나무휴게소	10	3zq	g4v	6
+호반식당	10	3y9	g9u	6
+황금밥상	10	3yy	g25	6
+낭만짜장	11	40l	gas	6
+설원	11	4av	flr	6
+이가짬뽕 제천점	11	48n	fz4	6
+짬뽕타운 본점	11	32i	g88	6
+차이나북경모산	11	37r	gas	6
+마라순코우마라탕	12	493	fhl	6
+두리소반	13	49l	fmn	6
+서울마트분식	13	4aq	fjm	6
+소풍	13	4hh	ftd	6
+맘스터치세명대점	14	493	flw	6
+부리또인	15	4an	fhp	6
+선수제돈까스	15	43b	g56	6
+스테이크팩토리	15	3zx	g81	6
+쏘생크	15	48n	fz4	6
+포카츠	16	4ah	fuz	6
+주천강장어	6	ctc	imf	7
+구룡농원	10	cyp	fhz	7
+달꽃	10	d1l	fnv	7
+고기랑국밥	0	12h	1jw	8
+산아래박달재석갈비	0	1lf	35h	8
+살로메식육식당	0	111	1lq	8
+종가집숯불갈비	0	12i	1lu	8
+박달재한우촌	1	1lc	30c	8
+수향정육식당	1	10g	1po	8
+천등산닭갈비	3	xs	1if	8
+교촌치킨포레스트리솜점	4	2i8	3i2	8
+굽네치킨제천백운리솜점	4	yx	1rc	8
+둥지치킨	4	zz	1r7	8
+비에이치씨백운리솜점	4	ym	1tu	8
+운학옛날통닭&양푼찌개	4	649	d4	8
+처갓집양념치킨황기춘추리솜점	4	1oy	3cl	8
+치킨플러스제천 백운점	4	10h	1ot	8
+모요우	7	2i8	3i2	8
+곤지암할매소머리국밥 백운점	8	102	1vy	8
+부농순대국	8	w2	1w5	8
+장가네순대국	8	10t	1o1	8
+들깨메밀칼국수	9	14i	1od	8
+감자의진심	10	1oy	3cl	8
+달빛포차	10	ym	1tu	8
+대복염소정육식당	10	10t	1o1	8
+대흥식당	10	vk	1wp	8
+더진지	10	1f2	2tc	8
+도담	10	w2	1w5	8
+드시옹	10	2i8	3i2	8
+들밥애	10	2i8	3i2	8
+밥벗박달로62	10	1au	36j	8
+백운가마솥	10	11k	1mf	8
+별이네	10	136	1nm	8
+솔이네맛집	10	142	1n1	8
+씨제이프레시웨이	10	2i8	3i2	8
+어울림포차	10	11e	1o3	8
+열두달밥상	10	1lf	2w6	8
+영화손두부집	10	1jw	28t	8
+오뚜기식당	10	w2	1w5	8
+자라바위가든	10	13r	17a	8
+천등산손두부	10	w2	1w5	8
+태경	10	12h	1jw	8
+행운식당	10	10o	1nb	8
+동락원	11	zz	1r7	8
+백운성	11	ym	1tu	8
+이비가짬뽕 리솜포레스트점	11	2i8	3i2	8
+김밥킹제천백운리솜점	13	yx	1rc	8
+명인만두제천포레스트리솜점	13	2i8	3i2	8
+박달령휴게소	13	1a5	2b6	8
+부산어묵	13	2i8	3i2	8
+분식하우스	13	10d	1mk	8
+콩바람X그냥떡볶이	13	zz	1r7	8
+큐어	13	6a5	10x	8
+썬데이브리지 제천점	15	2i8	3i2	8
+나인벨리가든	0	332	87f	9
+또바기가든앤바베큐	0	3nx	749	9
+맑은샘가든	0	3gx	8wr	9
+명성참숯생고기	0	2jb	c97	9
+미소가든부동산	0	3jd	8uf	9
+미학유원지가든	0	244	7op	9
+법인푸드샵 제천지점	0	5e3	bl3	9
+별장식당	0	33s	847	9
+옥전가든	0	3io	7gm	9
+왕암숯불갈비 본점	0	2ld	ce0	9
+향록	0	4so	8gp	9
+봉양닭갈비	3	ni	9r3	9
+또래오래치킨	4	ju	9e6	9
+맥시칸치킨봉양점	4	ni	9r3	9
+처갓집양념치킨봉양점	4	ni	9r3	9
+치킨과바람피자	4	2hb	c39	9
+탁사정치킨	4	2wh	89e	9
+미당장어촌	6	36f	czz	9
+불끈낙지 제천점	6	2dl	btt	9
+성림민물매운탕	6	4q4	7r5	9
+오가네매운탕	6	jp	7hq	9
+다슬기판매;해장국	8	my	9om	9
+안경다리해장국	8	1ux	9jw	9
+웅지순대국전문	8	1ld	9cj	9
+달달보드레	9	5dm	d8q	9
+명자네칼국수	9	hx	9dr	9
+미당광천막국수	9	2n1	chh	9
+미당미당한방막국수	9	2ns	ci4	9
+팔송황기더덕막국수	9	km	97w	9
+계절따라	10	1zp	9tt	9
+고향밥상	10	2gd	arq	9
+금카페	10	j1	9br	9
+나인벨리식당	10	332	87f	9
+노목산장가든	10	3rj	6z8	9
+농심식당	10	jr	9ii	9
+늘고자리	10	k1	6zh	9
+대패꽃피네	10	mp	9nv	9
+동원가든	10	4rv	7yj	9
+동희네밥상	10	mq	6yl	9
+둥굴게농장	10	5gd	9sd	9
+또랑길	10	2f4	81t	9
+명도리식당	10	2gl	9u7	9
+명도리옻닭백숙	10	2lu	boh	9
+명암수연가든	10	4xp	adr	9
+명암일출가든	10	539	9uy	9
+모락모락베론점	10	2qs	8cj	9
+모락모락왕암점	10	22q	abt	9
+목원가든	10	597	7c0	9
+묵마을	10	ns	8m0	9
+미당농가밥집	10	32l	d2v	9
+미당라이브	10	2hb	c39	9
+배론의아침	10	27q	7cc	9
+봉양보리밥집	10	j1	9bf	9
+사또가든	10	2pr	8ef	9
+사실골가든	10	5d9	bqf	9
+산기슭메밀촌	10	h5	9v4	9
+산마을	10	28v	7dn	9
+산채건강마을	10	51r	b0i	9
+산천초목	10	ok	9e0	9
+샆230	10	262	91g	9
+송가네	10	ix	9ex	9
+시골밥상봉양점	10	n3	8rv	9
+시인과농부	10	24a	anf	9
+여수식당	10	ni	9r3	9
+웰빙왕미쌈밥	10	2cr	bvx	9
+장가네맛집	10	ia	9dw	9
+정든식당	10	3ob	87z	9
+초연식당	10	j9	9gc	9
+탁사정다리골	10	37y	808	9
+탁사정송어·팬션힐링	10	34p	8ba	9
+특미로소불백	10	2l5	c86	9
+풀향기	10	388	81p	9
+피재골가든	10	5cx	bxv	9
+하은가든	10	2yh	88o	9
+학산기사식당	10	5rf	7hn	9
+한마음식당	10	2hb	c39	9
+미당반점	11	2f3	c7c	9
+바띠에짬뽕	11	2qd	cnn	9
+일미식당	11	il	9ee	9
+중국성	11	1t6	9do	9
+요기꼬마김밥	13	mp	9nv	9
+그루	15	2y4	87b	9
+꼬블랑	15	15k	5wj	9
+봉양돈까스	15	jr	9ii	9
+낙원정갈비	0	oh	fhb	a
+소도둑 제천점	0	ke	feq	a
+승호네	0	r4	fmq	a
+행복한숯불구이	0	pg	fe0	a
+돈치킨	4	15b	fkd	a
+쏘.빠.메민물장어	6	10v	fqy	a
+화미동쭈꾸미	6	17f	fkj	a
+오월의식당	7	zd	fua	a
+덕재순대집	8	xc	ft4	a
+바우네나주곰탕	8	15b	fkd	a
+밥통령	8	17f	fkj	a
+태성추어탕	8	qt	fli	a
+한모네소문난순대 서부점	8	su	fls	a
+고기박사냉면초계막국수	9	127	fjc	a
+애경칼국수	9	yb	frl	a
+울산식당	9	17o	fk9	a
+칼국수와만두국	9	xw	fsn	a
+할머니손칼국수	9	xq	fp4	a
+고향맛집	10	p3	fok	a
+남도명가	10	v9	fjy	a
+다닐목	10	x3	fjp	a
+명락	10	st	fjy	a
+수가성식당	10	ug	flb	a
+시골밥상 서부점	10	s9	fm3	a
+엄마손식당	10	zn	fuf	a
+온정생아구찜	10	116	fr2	a
+초록색식당	10	su	ffd	a
+출출이야식	10	zn	fuf	a
+현성관	10	16p	fks	a
+대광식당	11	xq	ft3	a
+영강춘	11	yv	ftr	a
+청해짬뽕	11	si	fm2	a
+떡볶이참잘하는집떡참충북 제천점	13	yk	ftj	a
+신전떡볶이	13	wn	fon	a
+모퉁이58.5	14	qm	fn5	a
+다담뜰한식뷔페 제천점	17	w0	fra	a
+옥성	0	4cb	g6z	b
+제이에이치컨설팅	0	755	grc	b
+미담진수성찬&맥시칸치킨	4	5cs	in3	b
+동강숯불장어	6	4so	fwz	b
+에스골장어마을	6	4l6	g6d	b
+의림지장어촌	6	4l5	gd1	b
+의림지장어촌본관	6	4l5	gd1	b
+의림지화덕고등어	6	4ae	fzr	b
+장어사냥	6	5az	iy5	b
+채가네들깨칼국수	9	4e9	h40	b
+감자의진심의림지점	10	4b6	fzr	b
+금강기사식당	10	456	ic2	b
+산에들에	10	4yf	fyy	b
+샘골가든	10	5p7	ixi	b
+윤식당카페	10	5ge	ip9	b
+의림지솔밭가든	10	4lz	ftl	b
+정호식당	10	5dx	ing	b
+지실가든	10	4fo	im4	b
+창원기사식당	10	bk	cl4	c
+석동숯불구이	0	6yl	3v0	d
+아우룸맛집	0	7w9	69i	d
+한우담소식당	1	9mj	ats	d
+두산치킨	4	ajz	eor	d
+둥지치킨&닭강정	4	9mq	av9	d
+또래오래목우촌참피자 신림점	4	826	68o	d
+바로커치킨양념통닭	4	akr	esn	d
+방방치킨	4	81t	68o	d
+페리카나신림분점	4	82q	68t	d
+프로치킨	4	82l	63n	d
+뉴월드송어횟집	6	6mb	4z5	d
+버들치송어장횟집	6	c7v	foc	d
+불끈민물장어	6	8hh	5e2	d
+솔치송어파티;솔치송어횟집	6	b2k	fcl	d
+추원복송어장	6	a00	ev9	d
+황둔수산	6	aa1	esr	d
+황둔수산송어장횟집	6	9sw	f0a	d
+대야리한우소머리국밥오로라점	8	6kr	4mk	d
+바다양푼이동태탕 신림점	8	80i	69g	d
+병천장터순대	8	aj3	eli	d
+본가토종순대국	8	8xu	6pk	d
+누이칼국수	9	873	5ud	d
+신림면옥	9	a74	dq1	d
+신림중앙막국수	9	95s	6ny	d
+치악산막국수	9	8yd	6pk	d
+황둔막국수	9	aja	erc	d
+황둔칼국수	9	a3u	dg0	d
+구학가든	10	64q	4xm	d
+굴뚝	10	aag	3f1	d
+까페트리아	10	90q	4m0	d
+대교가든，민박	10	d7j	ex5	d
+동네밥상	10	81g	693	d
+들꽃이야기	10	bb7	646	d
+미봉식당	10	ais	exi	d
+상원산장	10	bzy	6j9	d
+성남가든펜션	10	bxq	6k1	d
+성남골	10	9d7	6m6	d
+성황가든	10	azd	6ek	d
+성황림숲길	10	b0h	6gb	d
+세종에스엠에스오로라	10	5zq	392	d
+소담뜰	10	84c	5vu	d
+소롯길	10	c3o	6g5	d
+신림느티나무	10	ab1	6c6	d
+신림정육포차	10	7zp	68s	d
+심밭골가든	10	8e5	2wi	d
+안골마당	10	82q	68t	d
+약수가든	10	avy	6cl	d
+언당촌	10	8xa	6ph	d
+여수돌산가든	10	ays	dw7	d
+오미원	10	9eu	ey4	d
+자연과사람들	10	cro	f9p	d
+잠시만요밥먹고가요	10	8n1	6m5	d
+정이가든 본점	10	8vx	3xe	d
+진주식당	10	7zv	67o	d
+치악산클럽	10	a5l	6b9	d
+치악재기사식당	10	aa2	37c	d
+풀잎향기두메식당	10	9s3	acq	d
+학고을	10	8nw	6s6	d
+해와달 신림점	10	6n3	6r4	d
+향온	10	7z1	68u	d
+호텔토랑	10	ae3	ckc	d
+황둔순대족발막국수	10	ak3	et0	d
+황둔집	10	aj6	ekw	d
+황둔행복한식당	10	aij	eri	d
+횡성한우갈비탕	10	ak7	ete	d
+성남반점	11	a64	6bd	d
+신림반점	11	848	689	d
+신림실크로드	11	ajc	epv	d
+신림짬뽕	11	8a6	5qu	d
+연가해물짬뽕	11	92k	6r0	d
+황금룡	11	989	4kh	d
+별난찐빵만두	13	83a	69c	d
+앤틱카페로이	13	akm	6g1	d
+청년;우리의꿈	13	a5l	3oo	d
+행복한분식	13	82o	644	d
+황둔협동장터	13	9o5	at5	d
+황제돈가스앤커피	15	81j	67p	d
+1978남대	0	j1	hmt	e
+금강산도식후경	0	u0	hcp	e
+내가키운도야지	0	ll	hbf	e
+돈돈숯불구이	0	kw	hg5	e
+돼지세상	0	iy	hhe	e
+막돼먹은돼지신백점	0	rb	hbz	e
+시골생고기	0	ch	hji	e
+예담정육참숯구이	0	c1	him	e
+이리오삼	0	cl	hj0	e
+특미로숯불갈비	0	e7	hiz	e
+텃골한우촌	1	hh	hiv	e
+한우뜰	1	ij	hoo	e
+동서네곱창	2	qb	hbp	e
+신백곱창집	2	kb	hhq	e
+동막골닭갈비	3	h7	hkl	e
+복오리숯불구이	3	8o	h7s	e
+신백닭갈비	3	j6	hji	e
+청풍닭갈비	3	bc	h87	e
+가마치옛날통닭신백점	4	s8	hdf	e
+교촌치킨신백점	4	cl	hj0	e
+네네치킨신백점	4	ft	hd0	e
+맛있어서미안하닭	4	cs	hfx	e
+비에이치씨신백점	4	cx	hdc	e
+세븐치킨	4	rn	hd9	e
+오성통닭	4	eg	hds	e
+전설의치킨제천신백점	4	k5	ha7	e
+삼대족발	5	ll	hbf	e
+바다마을회센타	6	ct	hcd	e
+옥식이쭈꾸미	6	kf	hfz	e
+우리코다리	6	7l	h6s	e
+진가네생선구이	6	e7	hiz	e
+홍두깨해물아귀찜	6	kk	hfq	e
+곤지암소머리국밥	8	io	hah	e
+일조순대	8	jy	hbb	e
+투가리감자탕	8	9c	h7r	e
+냉천막국수선샤브칼국수	9	w1	hha	e
+설원칡냉면신백점	9	j3	hfm	e
+홍여사손칼국수	9	qn	hcg	e
+곰순이	10	de	hd3	e
+공갈박식당	10	bc	h87	e
+다영이네식당&수라간	10	jy	hbq	e
+도화국밥김밥	10	e7	hiz	e
+마을식당	10	7t	hbf	e
+모락모락도시락	10	sm	hag	e
+목포항	10	sf	hbg	e
+불로초영양탕	10	h2	h8y	e
+석이네꼼장어	10	7y	h8b	e
+수라찬	10	6x	h76	e
+아맛나	10	gc	h9f	e
+윤희포차 2호점	10	7t	hbf	e
+장터삼겹	10	ks	hby	e
+정이네식당	10	ry	hbz	e
+주희네밥집	10	iy	hhe	e
+햄토리부엌	10	ka	h9u	e
+황금왕족	10	pi	hbm	e
+자수성	11	na	hb3	e
+자수성	11	j8	hi9	e
+친미	11	ks	hby	e
+김밥킹신백점	13	e9	hec	e
+내토맛집	13	p7	hh8	e
+도영이네푸드 2호점	13	jh	h9w	e
+짱떡볶이분식	13	ky	hb9	e
+한끼김밥	13	rn	hd9	e
+맘스터치신백점	14	kc	hh1	e
+피자스쿨제천신백점	14	b3	hiz	e
+더블핸스테이크	15	oq	hc2	e
+맘돈까스	15	p7	hh8	e
+포베트남& 코리아	16	qd	hdy	e
+고기담	0	28n	em3	f
+대학촌	0	3f9	ey1	f
+신월동고기조개	0	3fr	eyk	f
+디케이동키치킨	4	3ft	ez0	f
+못말리는파닭	4	3j1	ezz	f
+피자컴퍼니	4	3jn	eyv	f
+봉선장어촌	6	2dm	ewl	f
+제천황기명태 본점	6	21k	ej1	f
+감탄카츠	7	227	e7l	f
+개성상황버섯삼계탕 신월점	8	22j	eg8	f
+남원가마솥추어탕	8	2nn	exm	f
+은실래해장국	8	3hx	ex0	f
+최부자수제순대	8	3hi	ewx	f
+세명대학교S:MU푸드랩	9	3nv	ew9	f
+속초코다리막국수	9	3h6	es1	f
+하이네막국수	9	222	ehr	f
+나이스푸드	10	20j	edq	f
+대보명가	10	203	egz	f
+대원뜰	10	2zf	exi	f
+뜰이있는집	10	26x	eq2	f
+미미싸롱	10	3ed	exu	f
+바다만찬	10	363	f1h	f
+밥이좋아	10	3jl	ezz	f
+백반/한정식	10	32r	emh	f
+쁘띠샹들리에	10	1yc	ekm	f
+산너울	10	24s	dwd	f
+세네뜨리아	10	3r2	f24	f
+신월	10	2px	ehc	f
+옛궁	10	2gm	eop	f
+용두산황기순두부	10	3ka	eul	f
+장수촌	10	29g	dxm	f
+진땡이막국수치킨	10	2nn	exm	f
+질고개쌈밥	10	2gc	dgm	f
+해뜰집	10	3ie	f00	f
+고향반점	11	35a	ezk	f
+대학반점	11	3is	eyy	f
+취란 제천점	11	2bd	dv6	f
+퓨전중화요리루	11	33n	ez8	f
+홍반장	11	281	elx	f
+65번가	13	3r2	f24	f
+동그라미네모	13	3ef	eyj	f
+미스터빠삭&프리타임포차 제천점	13	3io	f00	f
+백팔십도	13	3j1	ezz	f
+학사분식	13	3is	eyy	f
+피자나라치킨공주제천세명대점	14	3dj	eyd	f
+하늘29	14	23a	e5k	f
+라포르께따	15	31r	ew6	f
+솔비알	15	3kg	f88	f
+아꼴에	15	3r8	ebc	f
+소담한식뷔페	17	26c	dxh	f
+역전상회	0	en	fuj	g
+영천숯불갈비	0	gb	frz	g
+전주짱돌네고깃간	0	gt	fsr	g
+천마촌삼겹살	0	gn	fn9	g
+천명삼겹살타운	0	hg	fni	g
+총각바베큐	0	gb	frz	g
+굴다리막창	2	5f	fit	g
+내곱창돌리도	2	bc	fsp	g
+춘천이모닭갈비	3	c7	fmq	g
+역전페리카나	4	e5	fte	g
+강화한방순대	8	hn	fny	g
+동강올갱이해장국	8	cb	ftb	g
+바우해장국	8	hq	fr5	g
+소백산육개장	8	as	fsj	g
+인자네국밥	8	ev	fmc	g
+청진동해장국	8	hn	fqd	g
+또바기칼국수	9	4d	fhv	g
+종이네칼국수	9	41	fkf	g
+청천면옥	9	dj	fs7	g
+경희식당	10	cl	fon	g
+골목쌈밥	10	4c	fhg	g
+김가네복집，아구찜	10	f8	fty	g
+달	10	go	ft2	g
+더한잔카페	10	dd	fsq	g
+돈아람	10	c3	fsz	g
+동희네집	10	gz	fli	g
+레인보우푸드	10	a6	fop	g
+마산아구찜복어탕	10	gv	fp7	g
+맘모스부대찌개	10	jc	fu1	g
+모두랑	10	en	fuj	g
+모란식당 본점	10	4d	fj2	g
+부광식당	10	fm	fty	g
+비룡한우육개장	10	4n	fhw	g
+비지니스	10	go	ft2	g
+산골보리밥	10	3y	fli	g
+산우리	10	50	fdw	g
+서울집	10	gb	frz	g
+소담포차	10	e5	fte	g
+신화성식당	10	5r	fjl	g
+엄마애밥상	10	gb	frz	g
+역전오거리염소탕	10	et	fu1	g
+잔치식당	10	cp	fp0	g
+제일기사식당	10	d4	fnn	g
+쥐눈이콩마을	10	fw	fq9	g
+금룡각	11	gz	fnh	g
+나래궁	11	4z	fcm	g
+만복원	11	aq	fs5	g
+영천관	11	4s	fl9	g
+태평복	11	gp	fvc	g
+해동반점	11	aa	fs5	g
+이소반	13	72	fiz	g
+돈카츠야강제 본점	15	1v	fky	g
+샤브올데이제천 영천점	17	0	fit	g
+하나고기식당	0	2c3	d2o	h
+춘천본가숯불철판닭갈비	3	2bw	d4l	h
+BBQ치킨하소왕암점	4	2d8	d62	h
+교촌치킨왕암점	4	29j	czn	h
+비에이치씨치킨&큰맘할매순대국제천바이오밸리점	4	28v	cyx	h
+킹콩부대찌개바이오밸리점	8	27r	cxq	h
+한촌설렁탕제천왕암점	8	27v	czm	h
+희야네해장국	8	2cf	d54	h
+왕암콩국수	9	2de	d8d	h
+천광막국수	9	22f	c0p	h
+더드림	10	2d3	d4x	h
+동그라미	10	1ff	c91	h
+동막골감자탕막국수	10	28k	d1d	h
+명품중국요리	10	28g	cyg	h
+밸리광장	10	2bk	dcj	h
+선굼터	10	29b	d5i	h
+오세요	10	286	cy9	h
+왕미가람	10	1mc	cdj	h
+왕암옥이네순대국밥	10	27d	d25	h
+우리의밥상	10	26o	brk	h
+육순이	10	1qo	cda	h
+종가집식당	10	29b	cze	h
+도원짬뽕	11	29d	ct7	h
+김밥킹	13	29q	d12	h
+무인라면카페	13	28m	d0f	h
+복복수제돈까스	15	2ax	d47	h
+김가이가	0	11b	g1y	i
+김박사숯불갈비	0	1cm	g8v	i
+꼬기야	0	1d5	ft5	i
+명성생고기식당	0	1cb	g42	i
+새영동숯불갈비	0	12v	g1x	i
+성광갈매기살	0	16v	fzz	i
+성광갈매기의림점	0	19c	g46	i
+은화정	0	11l	g2d	i
+장군집	0	13l	g0b	i
+채쉐프스토리	0	14j	g2r	i
+촌집삼겹살	0	18t	g51	i
+풍년갈비	0	1ce	g6z	i
+한방대박숯불구이	0	1ig	fxh	i
+대운소곱창 제천점	2	161	g3l	i
+동궁찜닭 제천점	3	1cv	fzs	i
+불타는닭갈비	3	15p	g3f	i
+엄마닭갈비	3	1cy	g5e	i
+찜닭777	3	1i8	fw4	i
+경아두마리치킨	4	1dm	fre	i
+교촌치킨청전점	4	1do	g8e	i
+네네치킨제천1점	4	152	fxd	i
+맥시칸치킨	4	1g9	fv3	i
+비비큐제천 중앙점	4	1aq	gbc	i
+비에이치씨제천 중앙점	4	19i	gat	i
+명품하루두번삶는족발	5	126	g2f	i
+성원정	6	12d	g1p	i
+영광회수산	6	1cz	ftq	i
+월성집	6	125	g1k	i
+유리네벌교꼬막정식	6	1bn	g5c	i
+장가네왕코다리찜	6	1g9	fv3	i
+기점	7	1g9	fv3	i
+공룡감자탕	8	14u	fpc	i
+광성추어탕	8	13e	g0w	i
+도우네곰탕	8	1c6	g9f	i
+영재설렁탕	8	1et	g3z	i
+일품양평해장국 제천점	8	197	g0m	i
+전주종가콩나물국밥전문점제천의림 터미널점	8	16p	g3u	i
+국수카페	9	1dj	g8c	i
+남정골	9	13j	fri	i
+동희네집 2호점	9	1db	g88	i
+딸부자네	9	1hm	fve	i
+상동막국수	9	12l	g1s	i
+서민막국수	9	1gd	g51	i
+정동진칼국수	9	1g9	fv3	i
+한일제면소	9	143	g2l	i
+홍굴부추칼국수	9	103	g2q	i
+강남야식	10	161	g3l	i
+대장금	10	14m	fyt	i
+돈마을	10	170	g3z	i
+마로니에	10	13g	g24	i
+매운기억	10	14j	g2r	i
+바우본가	10	17m	g0x	i
+병천토종순대&수육국밥	10	1d0	g85	i
+본도시락 제천점	10	18t	g51	i
+서울모듬전	10	1in	g2b	i
+식도락	10	1cf	g3h	i
+약선음식거리자율상권조합	10	16p	g3u	i
+엄마식당	10	1bh	g6f	i
+연당맛자랑	10	1c1	g39	i
+연희식당	10	1fu	g29	i
+영이	10	1fq	fv7	i
+옛날토종순대국밥	10	1ak	g5w	i
+오미식당	10	1be	g9x	i
+유림이네	10	1d6	fw8	i
+육해공	10	13v	fz6	i
+의림식당	10	1bj	g1t	i
+의정부부대찌개	10	1ck	g0g	i
+인사동밥집	10	1dp	fuh	i
+조은식당	10	1co	g7z	i
+집밥도시락	10	1ak	g5w	i
+참좋은쌍둥이네	10	1dt	g31	i
+채쉐프스토리 2호점	10	1h8	fwr	i
+청원식당	10	1bj	g32	i
+청춘	10	16g	g3u	i
+킹푸드	10	10z	g0m	i
+향촌식당	10	17c	g4b	i
+헤라	10	11w	g2g	i
+홍기와집	10	16i	g28	i
+홍시포차	10	10z	g0m	i
+횡성한우해장국	10	1fs	g5z	i
+수진향	11	1c6	g9f	i
+연변양꼬치	11	14j	g2r	i
+왕중왕	11	1dg	fru	i
+유성원	11	1ce	g6z	i
+제천훠궈	12	12y	g0o	i
+덩실분식	13	132	fzt	i
+의림동떡볶이	13	1cj	fzp	i
+의림분식	13	15h	fwg	i
+조코만삼겹떡볶이제천다온점	13	1bd	gbl	i
+터미널분식	13	1av	g78	i
+토기장이	13	1fh	g6x	i
+할매분식	13	1by	g6q	i
+버거마이야르	14	1d0	g85	i
+빅스타피자	14	1a9	g14	i
+스프링캔&스탠바잇버거 제천점	14	1ax	gbg	i
+청년피자 제천점	14	152	fxd	i
+유유예식장레스토랑	15	10k	g1y	i
+고기GO	0	2or	h27	j
+고기포차	0	2ct	hfk	j
+김형제고기의철학 제천점	0	2mr	hbu	j
+남일숯불갈비	0	21f	gs0	j
+노다지삼겹살	0	2h2	h9e	j
+다한우정육식당	0	21e	gtk	j
+닭페장락점	0	2fx	hik	j
+당골숯불닭갈비	0	2d3	hde	j
+대박	0	2d1	he3	j
+대복이네밥집	0	2k3	hhp	j
+돈의맛	0	2c4	hdn	j
+리어카포차제천장락점	0	2ij	h6p	j
+먹쇠삼겹살	0	2i7	h93	j
+바른식당	0	2gl	h5s	j
+복현	0	2qq	h2g	j
+삼촌식당	0	2g2	h76	j
+소소한	0	2jy	hcf	j
+소소한숯불갈비 제천점	0	2jy	hcf	j
+수레맛집	0	27x	heu	j
+숙달돼지 제천점	0	2j6	h8j	j
+엉클맘삼겹살	0	1x1	gxl	j
+예림	0	2ij	h9c	j
+오늘고기	0	2lw	hci	j
+오동통	0	219	gxz	j
+옹달샘삼겹살	0	1yw	h19	j
+유진식당	0	21a	gwt	j
+육덕숯불구이	0	2ms	h5d	j
+육솥솥뚜껑 전문점	0	2ld	h8l	j
+장락생고기	0	1wg	h64	j
+정민고깃집	0	2b2	hcc	j
+좋은고기	0	263	ha5	j
+초원생고기구이	0	2ht	hal	j
+초원숯불구이	0	21b	gvn	j
+통통닭갈비	0	2h2	h9e	j
+한마음정육식당제천장락점	0	2gj	h7b	j
+한우갈비의습격	0	28t	hbv	j
+홍이갈비	0	2oe	hat	j
+다원축산정육식당	1	2fx	hik	j
+더존육회장락점	1	2k3	hgw	j
+백정정육식당	1	200	h8z	j
+부부정육식당	1	1xu	h1t	j
+연남물갈비 제천점	1	2ct	hfk	j
+제천한우마을	1	1rp	hcp	j
+11번지생막창	2	2iu	h8f	j
+곱이곱다	2	2ij	h6p	j
+곱창부심	2	27j	hbl	j
+금비네막창	2	22k	heh	j
+봉이네막창	2	2fx	hik	j
+숙이네소곱창	2	2ct	hfk	j
+왕십리곱창	2	2hb	h6w	j
+수내닭꼬치제천장락점	3	2a7	h68	j
+수정닭갈비	3	1yw	gxx	j
+원조안동찜닭	3	1x7	h1z	j
+유가네닭갈비 제천점	3	2nt	h3s	j
+차칸오빠불닭	3	2ht	h7r	j
+가마치통닭장락점	4	26k	hcr	j
+강호동치킨장락 고암점	4	2lw	hci	j
+교촌치킨장락점	4	2fm	h71	j
+굽는치킨	4	2fq	h8r	j
+나로도치킨 제천점	4	2a7	hcr	j
+담리	4	281	hbv	j
+목우촌또래오래치킨장락점	4	24k	gzz	j
+베스트왕파닭&파닭치킨	4	21d	gui	j
+부어치킨장락점	4	2fs	hf2	j
+비비큐	4	27j	hbl	j
+비에이치씨장락점	4	2cm	h6j	j
+서부통닭	4	2bt	h73	j
+씨케이닭	4	231	hbm	j
+옛날통닭	4	21d	guw	j
+와그너치킨장락점	4	1po	h55	j
+장락포차	4	27x	heu	j
+참나무누룽지장작구이	4	2oe	hat	j
+큰집닭강정 제천점	4	214	h84	j
+페리카나치킨장락 고암점	4	2mi	h1y	j
+피자크라상멕시카나청전장락	4	26a	hay	j
+홍희통닭장락점	4	21f	grn	j
+훌랄라숯불닭오리바베큐제천1점	4	2fs	hf2	j
+훌랄라치킨숯불바베큐장락점	4	1v1	gwz	j
+가장맛있는족발제천장락점	5	2no	ha3	j
+정감족발	5	21g	gsr	j
+족발슈퍼장락점	5	21e	gtz	j
+충북제천족슐랭	5	2ht	h7r	j
+강릉엄지네꼬막집 제천점	6	2ms	h5d	j
+동희네조개구이	6	2jl	hib	j
+바다도감	6	2d1	he3	j
+바보형제쭈꾸미 제천점	6	2mu	h76	j
+술에취한바다	6	1xa	gyv	j
+아재부산낙곱새 전문점	6	1vi	gwx	j
+우리동네	6	2fx	hik	j
+울돌목	6	2br	hcq	j
+택이네조개전골	6	2fj	h7v	j
+팔딱팔딱회포차	6	2ct	hfk	j
+권초밥 본점	7	2hb	h62	j
+다옴	7	2mv	h4r	j
+쇼쿠스시본사직영 제천점	7	2fs	hf2	j
+우리동네참치정육점 제천점	7	2lz	hcj	j
+우스시	7	2bt	h73	j
+참치라이더 제천점	7	2kx	hc6	j
+땅스부대찌개 제천점	8	2d2	h7k	j
+방이샤브샤브	8	2nn	h4j	j
+부촌감자탕	8	2h3	h8m	j
+왕실국밥	8	1tu	gxe	j
+제천장군감자탕	8	2dw	h80	j
+개수리막국수제천장락점	9	2g6	hgq	j
+국시가	9	2lx	hbg	j
+국일수제비	9	21f	grn	j
+샤브향	9	2lz	haj	j
+오;유미당	9	2nw	h39	j
+용천막국수장락 직영점	9	2on	ha2	j
+한울칡냉면 본점	9	22m	h0v	j
+1등갈비만두	10	21g	gqs	j
+감자골	10	1um	gwx	j
+고섶	10	2ji	hah	j
+고향이야기	10	2dx	h7e	j
+골든터틀	10	2jk	hjh	j
+골목고깃집	10	2e2	he7	j
+곱돌	10	2n6	h6m	j
+굴까세	10	1iu	h98	j
+그레인데이	10	2ir	ha3	j
+금메달족발보쌈	10	1xl	gw5	j
+김성훈포차	10	2ds	hdq	j
+깻잎막회 제천점	10	2i0	h79	j
+꽃돼지삼겹살	10	21g	gsr	j
+내덕콩마을식당	10	2kn	hct	j
+노릇	10	2kn	h9w	j
+대만족제천장락점	10	2fq	h8r	j
+대화숯불가든 제천점	10	2nt	h96	j
+돈주리순대국밥	10	2b6	hbt	j
+두구메염소탕	10	1f2	hjt	j
+마주	10	2me	h6s	j
+막밤	10	2kc	hax	j
+명가박달재	10	2ok	hdn	j
+모락모락도시락	10	2is	hin	j
+모인	10	1tz	gye	j
+무타	10	2dr	hel	j
+미락정	10	1vx	gwv	j
+밀물가든	10	2mu	h76	j
+바다를찜하다	10	2jk	hg4	j
+반주	10	2i0	h79	j
+밥사랑	10	2fs	hf2	j
+배가네	10	2bo	hdh	j
+산채식당	10	21c	gwf	j
+상상오리	10	1yw	h19	j
+소소양	10	2ht	h7r	j
+수라간	10	2lz	hcj	j
+수락간	10	1x8	gzy	j
+수연이네	10	27s	hfj	j
+아구맛나	10	273	hbe	j
+아구앤대구찜	10	2a7	hcr	j
+엄마집밥	10	1yw	gxx	j
+오작교	10	2ij	h9c	j
+왕수니	10	2jr	h9j	j
+일공공샤브앤편백찜 제천점	10	2kx	hc6	j
+장락전선생	10	2ds	hdq	j
+장수왕족	10	2hl	hbd	j
+정월	10	2l8	hb2	j
+제천대방동	10	2jr	h9j	j
+좋은친구	10	1xv	gyz	j
+쭈꾸홀릭	10	2kj	hbv	j
+찌개랑구이랑	10	28d	hbz	j
+채선당 제천점	10	2ji	hah	j
+춘자네뽈살냉삼겹	10	27s	hfj	j
+털보올갱이	10	20t	h9h	j
+토치미장락점	10	2ew	h8g	j
+포차삼거리	10	2lw	h80	j
+해탄충북 제천점	10	2n9	has	j
+감동짬뽕 제천점	11	2qs	h30	j
+돌위에짜장	11	2k0	hbo	j
+라운지목화제천장락관	11	2du	hdl	j
+명성루	11	2jb	hh9	j
+선양양꼬치 제천점	11	281	hbv	j
+아리산	11	1x8	gy1	j
+오성반점	11	2ln	h9k	j
+용문각	11	21f	gt7	j
+일오칠양꼬치	11	2du	hdl	j
+전가복	11	2jl	hib	j
+하나양꼬치	11	2nc	h5w	j
+라화공방장락점	12	2kj	hbv	j
+마라야제천장락점	12	22g	h2m	j
+샤오마라 제천점	12	2h2	h9e	j
+천향마라탕 제천점	12	2g2	h76	j
+김밥천국장락점	13	25u	har	j
+김밥천국청솔점	13	219	gxm	j
+내토분식	13	1g1	h35	j
+미미김밥도시락	13	26k	hcr	j
+본만두 제천점	13	2ms	h5d	j
+봉구스밥버거장락점	13	2ew	h8g	j
+분식촌	13	2b5	h6p	j
+불닭발땡초엽기떡볶이제천장락점 동대문	13	2kj	hbv	j
+사닥다리	13	2d9	h6y	j
+샘터분식	13	2ew	h8g	j
+선비꼬마김밥 제천점	13	2bt	h73	j
+포케하우스	13	25s	h70	j
+맘스터치장락점	14	2n9	has	j
+방가방방	14	2ct	hfk	j
+뽕뜨락피자장락점	14	2gl	h96	j
+어바웃피자제천장락점	14	2fq	h8r	j
+피자나라치킨공주	14	215	h63	j
+피자알볼로 제천점	14	22g	h2m	j
+맛있는통살돈까스장락점	15	21f	gt7	j
+무공돈까스장락점	15	2ir	ha3	j
+셰프스노트	15	2nn	h4j	j
+소소한양식당	15	2l8	hb2	j
+포인비에트 제천점	16	2n6	h6m	j
+명륜진사갈비제천장락점	17	2is	hin	j
+나그네밥상	10	8ff	iio	k
+아리아리식당	10	aom	gbx	k
+영월꿈꾸는농부민박식당	10	ct1	ibc	k
+특미로고기국수	0	zy	gc1	l
+내토정육식당	1	x0	ga8	l
+농가옛날통닭	4	x0	ga8	l
+효강정	4	vo	g86	l
+경북순대식당	8	xl	gax	l
+제천황기순대	8	sa	g48	l
+옥순이네칼국수	9	vo	g86	l
+가실골농장	10	vo	g86	l
+거북식당	10	vo	g86	l
+괴산식당	10	rr	g3y	l
+교동미밀전	10	xe	g9x	l
+노랑콩	10	yl	g8o	l
+담담	10	vo	g86	l
+로얄로드	10	vo	g86	l
+만나왕족	10	yg	gb7	l
+명광식당	10	u1	g8i	l
+본죽&비빔밥 제천점	10	wa	g5b	l
+부흥식당	10	y6	gbj	l
+양지마을	10	xu	gaw	l
+영이네엄마김치	10	vp	g83	l
+청풍호반포차	10	wp	gbc	l
+코다리랑백숙이랑	10	10d	g4p	l
+토마스와박산발	10	ui	g6q	l
+골드반점	11	x5	gbl	l
+홍콩반점0410제천 중앙점	11	zd	g7c	l
+화성춘	11	xy	ga6	l
+만두박사	13	z5	g6o	l
+바불리옛날왕만두	13	vo	g86	l
+배꼽시계	13	zg	g8l	l
+뽕순이네꼬마김밥	13	uu	g5l	l
+삼소라	13	ui	g6q	l
+서울분식	13	vo	g86	l
+서울왕만두	13	vo	g86	l
+세모만두	13	tr	g53	l
+썸타는떡볶이	13	zi	g94	l
+에덴분식	13	vo	g86	l
+오손도손 제천점	13	vo	g86	l
+중앙분식	13	vo	g86	l
+효분식	13	vp	g83	l
+로미스샌드	14	vo	g86	l
+롯데리아 제천점	14	z2	g77	l
+제이엠씨버거	14	vo	g86	l
+라비올리	15	zg	g8l	l
+우스타	15	vp	g83	l
+커신	16	vp	g83	l
+거기솥뚜껑삼겹살	0	13y	g3e	m
+고기한판삼겹살	0	16o	g4x	m
+김화자한우육회	0	15e	g46	m
+대박골	0	14e	g40	m
+대영식당	0	18l	gc6	m
+도가네	0	17r	g7k	m
+돈이좋아	0	150	gbh	m
+따봉숯불등갈비	0	11n	g3k	m
+먹쇠촌삼겹살	0	190	gcu	m
+몬스터푸드	0	19b	gca	m
+복돼지	0	10v	gdn	m
+산해진미	0	1a1	gcz	m
+선미식당	0	15t	gbs	m
+선은정	0	14o	gei	m
+중앙유통식당	0	15i	get	m
+청풍명월	0	1g3	g9u	m
+최병서2막5장	0	185	g5m	m
+토담오리진흙구이	0	14d	g4d	m
+더존육회	1	159	gcf	m
+60계치킨제천 명동점	4	16d	g4s	m
+굽네치킨	4	1gm	gf0	m
+소망닭집	4	114	gcw	m
+별난왕족보쌈 전문점	5	1ae	gd3	m
+소문난명가보쌈	5	17v	gc5	m
+강구항	6	17b	gd2	m
+목포아구찜	6	16a	gbu	m
+제천대게홍게 전문점	6	16s	ggz	m
+하루엔소쿠제천 중앙점	7	13s	g9r	m
+고향원조감자탕	8	1hm	g9q	m
+남원골추어탕	8	10u	gcn	m
+두메골감자탕 본점	8	14c	gb7	m
+방가삼대얼큰한뼈해장국제천 중앙점	8	1d9	gfx	m
+설화네감자탕	8	1bg	gd3	m
+아사감자탕	8	1gv	ga9	m
+우성순대	8	10v	gdn	m
+우성순대별관	8	11h	gdu	m
+제천왕족내토순대	8	11c	gev	m
+지성해장국	8	13l	gc7	m
+도도칼국수	9	1ig	g9r	m
+명동손칼국수	9	10z	g9h	m
+성화칼국수	9	139	gc3	m
+웰빙평창메밀막국수	9	14j	gaf	m
+토속칡국수	9	1gg	gay	m
+홍두깨칼국수	9	11h	gdu	m
+다미보리밥	10	11g	geg	m
+대박난기와집	10	121	gf3	m
+대성식당	10	10b	gdc	m
+덕선이네장칼국수손만두	10	zz	gau	m
+도공식당 2호점	10	1fa	gbp	m
+도도왕족발보쌈	10	19s	gcy	m
+동두천부대찌개 전문점	10	14e	gav	m
+동문	10	11y	ge5	m
+동문식당	10	134	gd3	m
+동문옛날보리밥 본점	10	14f	gc7	m
+두꺼비식당 본점	10	19c	ghy	m
+만남의광장	10	1bl	gin	m
+무궁화식당	10	10b	gdc	m
+문식당	10	14x	gd4	m
+물방아야식	10	16m	gbz	m
+민들레촌	10	16m	gbz	m
+버선발	10	18h	gcs	m
+복실이네	10	11m	gd3	m
+부성식당	10	12r	g2w	m
+세라젬웰카페제천 중앙로점	10	1g9	gdq	m
+수연식당	10	1ep	gg8	m
+수진식당	10	17s	gcr	m
+식사하세요요기서	10	17x	gfk	m
+신신포차	10	16d	g4s	m
+써니	10	1a2	gdt	m
+옛날맛집	10	11h	gdu	m
+원미식당	10	10p	gcz	m
+유정식당	10	13q	ge9	m
+제천왕새우직판장	10	1hk	gfr	m
+참보리촌	10	16x	g7u	m
+초계한우갈비탕제천 중앙로점	10	1jp	gam	m
+초롱이네맛집	10	13l	gc7	m
+추억의도시락	10	11g	geg	m
+충청도식당	10	10b	gdc	m
+케이에스	10	168	g61	m
+콜럼비아	10	13n	gb5	m
+통영석화	10	15e	gb5	m
+해연포차	10	1aq	gdf	m
+현정이카페	10	1aj	gdy	m
+황가네	10	12z	gf5	m
+봉림장조개짬뽕	11	15k	g7m	m
+양자강	11	1cg	gga	m
+마녀마라 제천점	12	10u	g8y	m
+고샅길김밥	13	152	gb7	m
+날으는떡볶이	13	12t	ga9	m
+동산분식	13	12d	g52	m
+불닭발땡초엽기떡볶이 동대문	13	184	gbp	m
+시장분식	13	11g	geg	m
+아란분식	13	126	gd8	m
+옥전만두국집	13	11y	ge5	m
+청년다방제천 중앙점	13	12a	gc0	m
+반올림피자샵 제천점	14	1fz	gdf	m
+블랙캡피자 제천점	14	1i0	ge8	m
+샌드타임	14	12d	g52	m
+탐나는피자 제천점	14	10z	g62	m
+라라코스트제천	15	143	g99	m
+카페에이	15	1h7	g9k	m
+미향베트남쌀국수 2호점	16	10b	gaf	m
+알리바바레스토랑	16	17o	g8m	m
+우리베트남쌀국수	16	109	gdx	m
+두끼 제천점	17	11w	g8i	m
+선별고기	0	gf	es9	n
+하늘소	0	gd	evr	n
+설봉정육식당	1	ej	dhm	n
+설봉한우	1	ej	dhm	n
+명가백숙	3	dz	eld	n
+자담치킨하소점	4	ko	ex2	n
+착한낙지	6	ii	esd	n
+샤브향하소점	9	k8	ezf	n
+금왕	10	eq	e5v	n
+나들이	10	gj	exg	n
+보릿고개	10	je	esf	n
+부원정밥상	10	e0	ejm	n
+옛골식당	10	h1	e3v	n
+우리소갈비	10	f0	e3m	n
+자매부엌	10	gj	exg	n
+큰집가든	10	fq	e7x	n
+황금연못	10	eq	ek3	n
+혜주의요릿집혜루	11	gc	ets	n
+황해반점	11	ge	euy	n
+라라스낵	13	gi	ey0	n
+파스타나야	15	hd	esh	n
+포아이니	16	gc	ets	n
+갈비포차	0	2hr	ghu	o
+강박사냉면숯불갈비	0	1ta	fzf	o
+고기듬뿍국물두루치기	0	1r8	gax	o
+곤드레만드레	0	1n3	g7e	o
+꽃돼지집	0	1nn	g8c	o
+닭페	0	1px	g3h	o
+대화숯불갈비	0	1qt	g98	o
+돈이랑꼬꼬랑	0	1vw	gbk	o
+동화숯불생고기 전문점	0	1h8	fka	o
+돼지부속구이	0	1fn	foq	o
+돼지부속구이 본점	0	2ca	gqo	o
+마마묵은지삼겹살	0	1mo	fwc	o
+막돼먹은돼지	0	1ot	gsu	o
+만이갈비	0	1vx	gco	o
+무한차돌	0	1ro	g9n	o
+미당손두부와등갈비	0	273	gf4	o
+박대감화로구이	0	1vq	gc8	o
+삼진	0	1uo	gc3	o
+상상돼지	0	1mr	g9g	o
+석이네숯불구이	0	1td	gcr	o
+소백산할매갈비	0	1mi	gax	o
+송림정	0	1tc	gbt	o
+솥뚜껑돼지집	0	1nn	g8c	o
+신장군부속구이	0	1kn	g0p	o
+예촌재래식석쇠구이	0	1ra	gds	o
+오늘한점제천청전점	0	1qv	gab	o
+오리낭자삼겹살도령	0	1l7	go1	o
+용갈비	0	1gg	fmk	o
+용두골드럼통숯불구이	0	23o	ggr	o
+우앤양	0	1we	gai	o
+일미닭갈비파전	0	1si	gce	o
+장대감	0	1tj	gd3	o
+정가네오리와돼지	0	1jh	g0q	o
+제천갈비	0	1lx	g73	o
+존가네 제천점	0	1mv	gle	o
+착한갈비	0	1if	fka	o
+철뚝집 제천점	0	2a4	ge4	o
+청전동원식당	0	1lu	g3n	o
+청풍원	0	28r	gei	o
+청풍참숯불구이	0	1lb	ga1	o
+큰손숯불갈비	0	1pi	g2u	o
+한돈식육식당	0	2du	gix	o
+한방고기타운	0	1rp	g8h	o
+해인생고기 전문점	0	2h6	gir	o
+향촌	0	1rg	fvv	o
+형과아우	0	2j1	gjr	o
+홍싸리	0	1ne	g69	o
+화로마을	0	1on	g8h	o
+대성정육식당	1	1ny	g79	o
+무해돌정육식당	1	1rd	g62	o
+육회의전당제천청전점	1	1mc	g5z	o
+제천일품육한우브랜드회	1	226	gi0	o
+태봉정육식당	1	2ij	ghm	o
+뽕남이네소곱창	2	1sp	gbk	o
+선우소막창	2	1f5	fmz	o
+청전원조소막창	2	1ps	gby	o
+꼬끼오닭갈비	3	26o	gf7	o
+미소닭갈비	3	23e	ggu	o
+새터오리촌	3	1t9	fx4	o
+서제천닭갈비	3	1m3	ga7	o
+소담안동찜닭마을	3	23g	ghc	o
+소양강닭갈비	3	22k	gh4	o
+웅이네오돌뼈 제천점	3	1nk	gab	o
+원조춘천골닭갈비	3	1tg	gas	o
+일미리금계찜닭	3	1v8	gd1	o
+춘당닭갈비	3	23z	ggp	o
+후니불닭발&스타곱스&찜닭킹	3	1nv	ghy	o
+60계충북제천청전점	4	1tr	gah	o
+갓튀긴후라이드 제천점	4	1l4	g29	o
+강호동치킨678제천 1호점	4	1n6	gac	o
+기영이숯불두마리치킨제천청전점	4	2c9	gq9	o
+네네치킨청전점	4	1sk	gb7	o
+소망닭집 2호점	4	1oa	gs9	o
+슈퍼크리스피 제천점	4	2ho	gbn	o
+씨앤씨	4	2bi	gmh	o
+여황제치킨&정여사닭강정	4	2et	gk9	o
+오븐마루치킨제천청전점	4	1nf	gjc	o
+오성통닭청전점	4	1n2	g5h	o
+우리집피자별하나치킨	4	22l	go1	o
+장터옛날통닭	4	1or	gew	o
+지코바치킨	4	24n	gh2	o
+처갓집양념치킨청전점	4	1nj	g44	o
+청전옛날통닭	4	1sz	g9x	o
+치킨플러스청전점&아메리칸피자 제천점	4	1wc	gl7	o
+푸라닭제천청전점	4	1qb	g9m	o
+후라이드참잘하는집 제천점	4	1mr	fyr	o
+훌랄라	4	1oa	g6z	o
+가장맛있는족발제천청전점	5	1fh	fpe	o
+봉평메밀에족발	5	24y	ggx	o
+삼삼왕족보쌈	5	1sc	ga0	o
+족발야시장	5	1un	g9w	o
+갈릴리회집	6	25v	ggq	o
+김순자꼼장어	6	1rs	gd4	o
+느티나무횟집청전점	6	1m6	g9p	o
+대구왕뽈때기원조대구왕뽈찜	6	1rk	g6e	o
+동강민물장어구이	6	1kw	g0h	o
+명태식당	6	1ot	g6l	o
+미락장어	6	1im	gi6	o
+바다사랑	6	1xh	gba	o
+서해바다해물찜	6	1r6	g5p	o
+송어골	6	1zw	gfi	o
+수사가	6	1is	fzm	o
+어전	6	1rl	g7d	o
+오복집	6	1lf	g6b	o
+웰빙알쌈쭈꾸미	6	1mj	g6b	o
+정수산	6	1u8	gb6	o
+팔복장어	6	1mn	g8c	o
+한국관복어집	6	25q	gg9	o
+홍어대가	6	1mr	g9g	o
+회사랑	6	2hr	ghu	o
+나루	7	1ku	g6d	o
+내가사케	7	1nx	gaf	o
+조오칸	7	1ne	g69	o
+청전	7	1nt	g3t	o
+토리진	7	1nl	g6l	o
+24시전주명가콩나물국밥	8	1mf	gf6	o
+고방감자탕	8	1jc	fz4	o
+국밥의대가 제천점	8	1s5	g7h	o
+동막골감자탕청전점	8	2b0	gqc	o
+명가한방순대	8	2go	gi7	o
+목동만복순대국	8	20u	giu	o
+미성설렁탕	8	1o1	gim	o
+서대문김치찜&김치찌개	8	1tc	gbt	o
+소백순대	8	1kp	g34	o
+소보양본가 제천점	8	25b	gfd	o
+솔잎해장국	8	1up	gag	o
+시루향기 제천점	8	1u7	gde	o
+약초곰탕	8	1n7	ghe	o
+양지말해장국	8	1mq	frp	o
+어쩌다감자탕 제천점	8	1r5	gc3	o
+오대육개장 본점	8	1ma	fqt	o
+용솟골순대국	8	22l	go1	o
+이리순대	8	1p8	g9i	o
+이우철한방누룽지삼계탕 제천점	8	2cm	gd4	o
+일월산추어탕	8	1we	gk2	o
+장군곰탕	8	263	gg5	o
+장원순대국	8	1lz	glg	o
+조마루감자탕	8	228	gjz	o
+조프로뼈구이감자탕제천청전점	8	1vz	g9t	o
+평해추어탕	8	1pa	g2g	o
+교동칼국수	9	2du	gix	o
+단골손칼국수	9	2io	gjt	o
+별미칼국수	9	1tz	gf2	o
+삼한막국수	9	29r	gh7	o
+손안에칼국수	9	1n1	fx1	o
+옛날국수	9	1hi	gh0	o
+오!콩	9	1my	gr4	o
+옹심이칼국수	9	24i	ggk	o
+이가바지락칼국수	9	2hs	gil	o
+이색샤브칼국수	9	1tz	g23	o
+청전칼국수	9	2ho	gbn	o
+경북집	10	1qb	g47	o
+고암맛집	10	2i0	gk1	o
+골목식당의두부이야기	10	1t0	gen	o
+골목집	10	1ux	gas	o
+구주제천청전점	10	1pf	g9t	o
+꼬돈	10	2eq	gjh	o
+다정메밀전	10	1jo	g2o	o
+달콤한동네	10	2es	gju	o
+달콤한요리이야기	10	1kj	fzh	o
+더립스	10	1mf	gmw	o
+독도해물알찜	10	1p2	g95	o
+돌우물집 제천점	10	1o2	g92	o
+동궁집	10	1v4	gb4	o
+동태가찜한날	10	233	ggy	o
+두꺼비부대찌개	10	1l9	fzl	o
+두찜제천청전점	10	23e	gmq	o
+뜰안에	10	1uq	fxg	o
+맛골	10	1kj	gao	o
+맹이네촌가	10	1ue	gbm	o
+명동왕족	10	1cr	fou	o
+명태랑갈비랑	10	1bt	gk1	o
+바른보쌈족발	10	1pa	g2g	o
+바비	10	1qz	g5e	o
+배달의신	10	23e	gmq	o
+백송화로	10	27e	geq	o
+번개푸드	10	1rr	g6s	o
+보리보리밥	10	297	gqv	o
+보리향	10	1ly	gav	o
+본가왕족발보쌈	10	1lw	gmg	o
+본죽&비빔밥청전점	10	22l	go1	o
+비둘기식당	10	1rf	ghm	o
+새터손두부마을	10	1l6	fxk	o
+샤브마니아 제천점	10	2cm	gd4	o
+소울푸드	10	1hr	gh1	o
+송탄최네집부대찌개	10	1sp	gcq	o
+시골영양탕	10	1x4	gbm	o
+영양식당	10	1n7	ghe	o
+영자네반찬집	10	1pr	g1n	o
+오뚜기야식	10	1pb	geu	o
+오징어에빠진돼지	10	22r	gll	o
+옥정야식당	10	2io	gjt	o
+올푸드	10	1rc	gcd	o
+올푸드	10	1r3	g8g	o
+욜로	10	1oa	g9g	o
+으뜸식당	10	1k4	gal	o
+이집이야최가네밥상	10	1o9	gdz	o
+자연촌두부	10	1xm	gg3	o
+작은공간	10	2hf	gjt	o
+제이에이치푸드코트	10	1ud	gcd	o
+주막집	10	2hh	gk6	o
+찌개가있는밥집	10	1og	g85	o
+찌개방	10	1l4	g29	o
+참좋은인연	10	2ho	gbn	o
+청전	10	1oa	g9g	o
+초평집	10	1tu	gdg	o
+최가네해물퓨전	10	1n3	ftz	o
+탄광촌	10	2ic	gjw	o
+할로윈	10	1vg	gbn	o
+현주네한끼	10	1j3	g04	o
+현죽청전점	10	22l	go1	o
+혜리네갈비탕	10	1pi	g2u	o
+황호식당	10	1kk	fnx	o
+8월의중식 제천점	11	1rj	gan	o
+김이가반점	11	1hf	fmh	o
+도야짬뽕제천청전점	11	1f6	fq9	o
+래래장	11	2hc	gjh	o
+미스터박양꼬치	11	1r3	g48	o
+산동차이나	11	1l0	g5f	o
+차이나북경	11	1hf	fmh	o
+행밥푸드	11	1fa	frr	o
+황금성	11	1we	gk2	o
+만나네마라탕	12	1n2	g5h	o
+금방아	13	2h2	gkb	o
+김밥나라청전점	13	22l	go1	o
+김밥천국청전점	13	22l	go1	o
+나미김밥	13	2bn	grx	o
+다온	13	1kw	g51	o
+달롱도르요거트아이스크림 제천점	13	1nk	gab	o
+동그리부엌	13	1sb	gc0	o
+두진하우스	13	1lo	g4s	o
+떡군이네떡볶이 제천점	13	274	grk	o
+떡볶이 동대문	13	203	gig	o
+먹자닷컴	13	23e	gmq	o
+미쓰리	13	2gr	giu	o
+번창오뎅	13	1nb	g7s	o
+비둘기김밥 전문점	13	203	gig	o
+신빨간오뎅	13	1xd	ggh	o
+신전떡볶이장락청전점	13	23e	gmq	o
+오드리김밥	13	1on	fzk	o
+의림만두국	13	1da	foq	o
+카트만두스토어	13	1tb	g9o	o
+행복한D푸드	13	1ud	gcd	o
+롯데리아청전점	14	22c	gll	o
+마음담아	14	1kc	fp8	o
+시장피자청천점	14	22a	gkq	o
+쑤기샐러드&샌드	14	1on	fzk	o
+왓더버거 제천점	14	1jq	g19	o
+크리스피자&홍탕	14	1j2	ghc	o
+토치미제고점	14	1gy	gl8	o
+토핑몬스터 제천점	14	1mb	fym	o
+프랭크버거제천청전점	14	22a	gkq	o
+프레드피자 제천점	14	1tb	g9o	o
+피자스쿨제천청전 사거리점	14	264	gmx	o
+피자투어	14	2db	ggf	o
+피자투어청전점	14	1m6	g5l	o
+피자헛 제천점	14	1qi	gg2	o
+피자헛충북 제천점	14	22a	gkc	o
+돼지게티 제천점	15	241	gh7	o
+모모타코	15	22a	gkq	o
+아랑회관 본점	15	1kd	gd2	o
+유나돈까스	15	22l	go1	o
+파스타스토리	15	1rz	g9f	o
+나타	16	1og	g3a	o
+랍랩	16	1p8	g7b	o
+마리아	16	1qr	g4x	o
+베트남식당	16	1qi	g4j	o
+벱항배오	16	1os	g4f	o
+짱식당	16	23e	gmq	o
+타슈켄트	16	1vh	gau	o
+홈베이커리	16	1n1	g4k	o
+진수성찬한식뷔페	17	1sf	ggl	o
+궁중누룽지백숙	3	c1x	4u	p
+그린가든	6	aer	2s2	p
+치악계곡식당	6	aw1	23m	p
+171카페	10	c5g	15j	p
+계곡산장	10	cu0	16q	p
+금대가든	10	bik	zm	p
+금대계곡집	10	b8s	xn	p
+금대집	10	bil	ub	p
+높은다리집	10	as3	1us	p
+둥지본가	10	bke	w2	p
+들림집	10	bd1	x7	p
+보원가든	10	bmy	82	p
+산뜨락	10	ast	22k	p
+아흔아홉골가든	10	bpu	3e	p
+옹기뜰	10	bqu	b0	p
+와와카페	10	c9c	0	p
+윳쿠리	10	b6c	u8	p
+청운산장	10	ccr	12w	p
+치악가든	10	b83	1gm	p
+큰곰	10	ble	140	p
+통나무집분점	10	azw	1b4	p
+금대짬뽕	11	awo	1qy	p
+판부화덕피자	14	bl6	i8	p
+구워돼지	0	1gw	f7e	q
+노총각바베큐	0	182	fah	q
+늘솔길	0	yi	f3p	q
+다리꼰돼지	0	15c	f8z	q
+대림숯불갈비	0	vn	f5c	q
+돼지먹는날	0	1im	f6i	q
+미성숯불구이	0	1g8	f7p	q
+신마포갈매기하소점	0	1b5	fa3	q
+신의고기정육식당	0	101	f8z	q
+연탄집	0	166	fcg	q
+오마카우	0	15q	fbx	q
+음메꿀꿀사랑이야기	0	16w	fcp	q
+인생고기	0	17v	fcj	q
+제주촌	0	1d8	fds	q
+제주흑돼지	0	19k	fc2	q
+최가네수제숯불갈비	0	15w	fc8	q
+해돈	0	wj	f5j	q
+화진식당	0	166	fcg	q
+대림한우 전문점	1	vn	f5c	q
+용두정육식당	1	15y	f9f	q
+이화정육식당	1	ht	f72	q
+평강정육식당	1	1fo	f7y	q
+막창시대	2	15d	fc0	q
+강원막국수닭갈비 본점	3	16f	f95	q
+낭낭오리제천하소점	3	y8	fam	q
+하소닭갈비	3	yw	fak	q
+가마치옛날통닭	4	14f	fcf	q
+교촌치킨 명동점	4	1b5	fa3	q
+굽네치킨제천하소점	4	16w	fcp	q
+달닭	4	1ck	fae	q
+바로커치킨	4	1hb	f42	q
+비에이치씨하소점	4	mm	f25	q
+영월옛통닭	4	1ed	f8o	q
+오븐에빠진닭하소점	4	10g	f6b	q
+인생닭강정하소점	4	1dj	f92	q
+치킨의민족 제천점	4	172	f92	q
+페리카나하소점	4	1e2	fbf	q
+하소강정치킨	4	179	f8b	q
+훌랄라숯불바베큐	4	1ck	fae	q
+마왕족발제천하소점	5	166	fcg	q
+설레족발	5	ll	f4x	q
+엄마보쌈	5	19k	fbp	q
+족발삼촌네	5	18w	far	q
+족발신	5	14u	fci	q
+금강장어	6	17l	fej	q
+대박수산회포차	6	136	f9j	q
+미스터회수산	6	1bc	f98	q
+왕손쭈꾸미	6	xw	f4g	q
+마카모이	7	ve	fat	q
+미미초밥	7	14x	fcy	q
+야키토리광	7	16p	fbz	q
+하루엔소쿠제천 시청점	7	lc	eza	q
+가마솥추어탕	8	16f	f95	q
+골말감자탕	8	1b7	fer	q
+금강도가니설렁탕	8	188	fcp	q
+바다양푼이동태탕	8	xg	fao	q
+용두골순대	8	1ck	fae	q
+황금옥찹쌀순대	8	vp	f6n	q
+국수무라	9	166	fcg	q
+봉칼국수	9	19g	f9c	q
+설원칡냉면하소점	9	z0	fck	q
+아리랑전통칼국수	9	19i	feq	q
+자매해물칼국수	9	1ec	f88	q
+춘양옥국시방	9	xl	f9r	q
+구들장	10	sj	f5h	q
+누이네식당	10	12h	f7u	q
+도도	10	15s	fbv	q
+두찜제천하소점	10	rk	f8l	q
+딜라익스프레스 제천점	10	1gl	f6d	q
+마실	10	172	f92	q
+만수네콩밭	10	18l	fe1	q
+매코미통닭발	10	15g	f7t	q
+먹구대학교	10	16w	fcp	q
+명순네포차	10	19i	feq	q
+반찬을부탁해	10	1ae	f9c	q
+밥벗	10	1dt	fdi	q
+배불뚝이	10	1ck	fae	q
+베이크앤메이크	10	16o	f0x	q
+본죽&비빔밥제천하소점	10	155	fac	q
+살림터	10	w7	f4v	q
+수정식당	10	1ck	fae	q
+안다미로	10	14f	fcf	q
+약수터식당	10	13a	f8s	q
+어진실비식당	10	172	f92	q
+오가네식당	10	ts	f72	q
+와락포차	10	1ck	fae	q
+용순대족발	10	13o	f7z	q
+윤식당	10	1eu	f8e	q
+윤아네빈대떡	10	16w	fcp	q
+은다래	10	19i	feq	q
+은이네	10	1fu	f73	q
+이모네집	10	12q	f8s	q
+이화식당	10	ht	f72	q
+일로일로	10	184	fds	q
+주공	10	12v	fdr	q
+토담사철탕	10	xi	f9h	q
+하소리포차	10	13n	faz	q
+하소식당	10	x0	f5b	q
+한솥제천하소점	10	15o	fab	q
+희야네찬앤전	10	182	fah	q
+교동짬뽕	11	14b	f7j	q
+미미반점	11	14x	fcy	q
+제천교동짬뽕하소점	11	16r	fbx	q
+태양각	11	xm	faz	q
+향화성	11	1ec	f7u	q
+소림마라 제천점	12	1ec	fc1	q
+야미마라탕	12	18o	fco	q
+공간분식	13	12s	fdq	q
+땡초김밥	13	1fd	f80	q
+마피아떡볶이	13	1ck	fae	q
+별난만두 제천점	13	14i	fc0	q
+북문로떡볶이하소점	13	14z	f73	q
+사닥다리하소점	13	14c	fcy	q
+스텔라떡볶이충북 제천점	13	1ck	fae	q
+신김밥천국	13	182	fah	q
+안흥찐빵과덮밥	13	18p	f9e	q
+오늘은김밥	13	1fj	f90	q
+우리할매떡볶이 제천점	13	16w	fcp	q
+원뜰키친	13	1e0	f6z	q
+하얀집스넥	13	1et	f62	q
+학교앞분식집	13	nn	eyh	q
+59쌀피자하소점	14	1ck	fae	q
+롯데리아롯데마트 제천점	14	15f	fey	q
+맘스터치제천하소점	14	14z	fbw	q
+샐러드제천하소점	14	lp	f3u	q
+자가제빵선명희피자	14	14r	fb9	q
+토치미하소점	14	19i	f9y	q
+피자먹다 제천점	14	14x	fcy	q
+라비올리하소점	15	166	fcg	q
+보나비아브런치다이닝	15	jt	f6v	q
+비갬	15	lo	f4g	q
+아점컴퍼니	15	pb	eza	q
+반미362제천산아래점	16	1dt	fdi	q
+월미당 제천점	16	16s	fb6	q
+동호네돼지우리	0	g8	fy8	r
+민지식당	0	bq	fu7	r
+삼성생고깃집	0	bb	fv5	r
+생장어숯불갈비	0	jc	g75	r
+태현식당	0	8r	fxt	r
+장안정육식당	1	bu	fv1	r
+69춘천닭갈비	3	c9	fuj	r
+닥엔돈스제천역점	4	4o	g6m	r
+림스치킨제천 3호점	4	b2	fyz	r
+바이더치킨&피자	4	6y	ggu	r
+오닭강정	4	8l	fx6	r
+처갓집양념치킨제천A점	4	jk	g06	r
+태권치킨화산점	4	6j	gce	r
+노송식당	6	87	gde	r
+마산할매아구찜	6	lm	gj3	r
+반도배달횟집	6	9m	g6m	r
+역전생선구이	6	81	fyw	r
+약초밥상	7	7f	gv7	r
+5일장터국밥	8	5v	g3f	r
+내토해장국	8	7y	g82	r
+명가닭곰탕	8	an	fvn	r
+성원해장국	8	p2	g33	r
+송원감자탕	8	9v	fwy	r
+특미로내장탕	8	9o	gn7	r
+한방소머리국밥	8	7f	gv7	r
+대복감자옹심이칼국수	9	be	gkd	r
+물댄동산수제비	9	q2	g33	r
+솔잎칼국수	9	hs	g2c	r
+시골장칼국수	9	9q	ftx	r
+시골칼국수	9	6a	g8u	r
+역전가락국수	9	a2	fw4	r
+제천막국수	9	am	gmt	r
+행복한우동가게 제천점	9	as	ftm	r
+향토칡국수	9	3d	glh	r
+홍익우동	9	a0	ftg	r
+노다지	10	9e	gm1	r
+대일식당	10	9v	fwy	r
+대추야	10	7f	gv7	r
+백반마을	10	kl	fzy	r
+번창식당	10	5o	gpe	r
+보령식당	10	9q	ftx	r
+본가영양식당	10	bu	fv1	r
+산곡기사식당	10	7a	ghw	r
+산골식당	10	p2	g33	r
+선비촌	10	5z	gpp	r
+소현이네식당	10	8s	fwk	r
+시장골목식당	10	aa	ftv	r
+식사임당	10	au	g39	r
+아리랑포차	10	ey	fvz	r
+엄마밥집	10	d4	fwo	r
+여기가좋겠네	10	b5	fvv	r
+역전자매식당	10	b3	ftu	r
+열차야식	10	bq	fx9	r
+영아식당	10	6g	gk1	r
+예원맛집	10	on	g2t	r
+우리맛집	10	be	fvq	r
+장가네뼈나라 본점	10	8e	gnh	r
+정담찻집	10	k8	fzt	r
+정원	10	ji	gi2	r
+제천시락국	10	7u	fwr	r
+중호네집	10	9v	fwy	r
+진짜맛있는집	10	89	fyg	r
+집밥	10	b7	fvm	r
+청마루	10	9u	gez	r
+충청도식당 역전점	10	be	fvq	r
+한양	10	bq	fu7	r
+해천식당	10	bu	fv1	r
+현금식당	10	be	fvq	r
+현진이네포차	10	o9	g2j	r
+화산동고깃집	10	76	gor	r
+화산식당	10	9q	gjf	r
+황금들	10	et	fy3	r
+자비성	11	if	g3c	r
+광장분식	13	a2	fw4	r
+웰빙김밥천국	13	ny	g0n	r
+팔팔분식	13	9y	fuz	r
+혜진네분식	13	bq	fu7	r
+37.5시그니처	15	3d	glh	r
+수제돈가스	15	na	g2z	r

@@ -1,0 +1,1602 @@
+교동|구이면|금구면|금산면|대성동|동서학동|동완산동|삼천동1가|삼천동2가|삼천동3가|상관면|색장동|서서학동|서완산동1가|신덕면|신평면|용복동|운암면|원당동|이서면|전동|전동3가|중인동|중화산동1가|중화산동2가|평화동1가|평화동2가|평화동3가|효자동1가|효자동2가|효자동3가
+강촌떡갈비	0	dsk	br7	0
+강촌떡갈비앤풍경카페	0	dsk	br7	0
+최부자회관	0	ds5	bi4	0
+남천마루	9	dsd	bo7	0
+심야우동	9	ds5	bi4	0
+황제명가한옥점	9	dt7	bgq	0
+교동사랑	10	dth	bji	0
+그네	10	dtc	bvh	0
+남양집	10	du5	c5f	0
+미가옥한옥 마을점	10	dtk	bl5	0
+봄해언니	10	dtp	bnc	0
+옹정	10	dtp	bnc	0
+우전재자연밥상	10	duk	bpz	0
+이오당	10	dvl	bqe	0
+이화원힐링공간	10	dtt	bp0	0
+전주한옥마을시방카페	10	dvp	bmc	0
+쥬스식스-전주한옥 마을점	10	duk	bua	0
+한옥진까	10	dte	bkq	0
+화순집	10	du7	c5z	0
+교동집	11	du6	bmj	0
+로띠팜	13	dtq	bhi	0
+무슈빠따뜨	14	dv2	bn7	0
+구이고기촌	0	53w	93u	1
+구이식당	0	7sb	938	1
+꿈의정원	0	1qb	8a5	1
+목향밥상1	0	8mg	97g	1
+산촌	0	7o7	8bl	1
+오봉산정	0	1bc	8q2	1
+굽네치킨구이점	4	7xr	94v	1
+비에이치씨완주구이점	4	7ml	925	1
+풍년치킨	4	7rs	94e	1
+속초코다리찜 전문점	6	8zb	9fk	1
+풍천장어	6	7h2	86k	1
+남도감자탕	8	7wg	93u	1
+국수한그릇	9	7sr	93b	1
+담양현재국수모악점	9	7h1	82e	1
+옛날국수집	9	7o5	8dg	1
+원조다슬기수제비	9	7r4	92h	1
+고향산천	10	7yi	954	1
+구암슈퍼음식점	10	89n	amk	1
+구이본가	10	7st	949	1
+다담	10	7iq	87w	1
+단군나라	10	7hu	81r	1
+덕천참옻	10	8e2	al8	1
+등산로집	10	7n7	8c0	1
+맛고을	10	3w9	8q1	1
+모악산소야식당	10	7iw	8f4	1
+모악산손두부	10	7gj	84d	1
+모악산콩나물국	10	7h1	82e	1
+모예	10	7t3	86i	1
+모학촌	10	7hu	847	1
+무애곡	10	1du	8uq	1
+민들레순대국밥	10	8fy	aeo	1
+박가네순대국밥	10	4xt	97x	1
+별마당	10	7no	8tv	1
+보영가든	10	21s	8ct	1
+부용집	10	975	9fb	1
+산고을	10	8ah	an1	1
+상학정	10	7i0	82r	1
+섬진강다슬기마을	10	7ml	925	1
+성덕호수	10	59l	92f	1
+성미촌	10	8xa	9fn	1
+안덕식당	10	4tr	7j0	1
+엄지식당	10	7nz	91l	1
+예가	10	7h0	84d	1
+옛촌	10	7i5	8dl	1
+우렁각시	10	8ew	app	1
+자연가든	10	7zj	97z	1
+접시꽃	10	7p2	8e6	1
+찡찡이밥상	10	7qa	93s	1
+카페모악	10	7mt	8al	1
+학래촌	10	7t0	958	1
+해성식당	10	mn	7rq	1
+화산궁	10	7i1	87y	1
+구이반점	11	7rd	930	1
+모악반점	11	7t2	931	1
+오봉산가든중화요리	11	0	7ne	1
+우리밀짜장모악산가는길	11	7ib	8e0	1
+청명반점	11	9ac	9hb	1
+콩짜장	11	7ip	8e7	1
+태양반점	11	8f3	aq1	1
+구이별장	13	6vc	8jl	1
+촌민분식	13	7v3	93n	1
+고기팜바베큐	0	b5u	sy	2
+금구생고기	0	awc	e9	2
+남촌	0	ayk	h1	2
+부뚜막	0	b29	pe	2
+대운한우암소회관제1 직영점	1	btr	20y	2
+대운한우촌	1	b10	nz	2
+대율정육식당	1	ce4	369	2
+한우원	1	ap0	bv	2
+자연닭집	3	c7h	4pv	2
+우정통닭	4	aor	bg	2
+자담치킨김제금구점	4	b1q	nw	2
+치순이통닭	4	ayk	oc	2
+치킨매니아	4	asb	96	2
+갈치랑고등어랑	6	avg	m1	2
+민물장어구이셀프	6	c52	32g	2
+금구소머리곰탕	8	aym	na	2
+금구추어탕	8	aso	93	2
+샵사또감자탕	8	aw5	nb	2
+양평해장국금구점	8	azs	cy	2
+현대옥김제금구점	8	b20	fn	2
+금구팥죽칼국수	9	b1s	nf	2
+금호가든	9	c7o	20s	2
+누리네마당	9	b0c	lz	2
+예촌	9	ay0	ny	2
+골프톡-더나인골프클럽	10	cjw	2i5	2
+금구식당	10	apd	8y	2
+금구흑염소집	10	auc	tq	2
+금전기사식당	10	b0o	e3	2
+금천호수가든	10	bxk	1qs	2
+다솜궁	10	b8p	1s6	2
+다솜차반	10	c4y	2b7	2
+당월냉골가든	10	a9t	2ua	2
+대우순대국밥집	10	b2d	p1	2
+바랑산	10	c76	200	2
+밥줘요	10	aw5	oa	2
+산내들밥상	10	at9	j3	2
+삼선가	10	cbh	4ji	2
+서도가	10	as0	4p	2
+송림가든	10	blj	18r	2
+애호박돼지국밥	10	b36	cy	2
+약선흑염소에스페란사점	10	dgu	eb	2
+양석냉굴	10	bpr	3fv	2
+엄마식당	10	b0t	dt	2
+엘에프에스더나인골프클럽	10	cjw	2i5	2
+은행나무집	10	ccv	32s	2
+인정집	10	9mt	0	2
+정선식당	10	bxd	kn	2
+참숯가마찜질방	10	dfo	jr	2
+태화가든	10	c8p	34n	2
+토방	10	av9	li	2
+풀무원푸드앤컬처	10	b4y	12y	2
+한옥왕족발감자탕	10	aw0	om	2
+함지박	10	b02	l3	2
+다래원	11	azl	6a	2
+신풍각	11	atl	jj	2
+왕중왕짜장	11	ci7	3ib	2
+차이나궁	11	aw0	om	2
+금호휴게소	13	bur	25i	2
+단짠놀이터	13	cbh	4ji	2
+병원상회	13	awu	oa	2
+피자마루	14	b0o	jy	2
+노록	15	bv3	2sq	2
+가마골참옻닭.오리마당	0	82g	3fq	3
+첫마을첫집	0	8u8	412	3
+촌집	0	6wk	2jz	3
+한소담	0	787	2xe	3
+홍가네숯불갈비	0	6n4	o	3
+흥부바지걸쳐입고	0	7zk	3cc	3
+고향산천정육식당	1	7ub	3e9	3
+815꼬꼬하우스	4	6m0	31z	3
+낙지연가	6	7vp	3cr	3
+밥도둑게장마을	6	7cw	2zq	3
+진미회관	6	6kv	31k	3
+수구레국밥	8	6mi	2u7	3
+양평해장국금산사점	8	6me	307	3
+금산해물칼국수	9	6kv	31k	3
+김제금산국수	9	6ph	2ha	3
+원평면옥	9	6n3	6d	3
+광주식당	10	6l6	2zv	3
+그린회관	10	6m0	31z	3
+금산사백제회관	10	6kh	2zs	3
+금태양장꽃맛카페	10	94j	54	3
+김제식당	10	6kh	2zs	3
+남강	10	79i	31e	3
+느티나무집	10	6ls	2zz	3
+동곡식당	10	6tw	1ov	3
+락원가든	10	6mb	r1	3
+만석꾼	10	7u7	3ag	3
+무릉도원가든	10	6o9	28i	3
+미소밥상	10	99c	1h	3
+미자네곤드레추어정	10	7od	35m	3
+사철왕림가든	10	773	30f	3
+산속가든	10	8ot	3q3	3
+온수집	10	7ah	1l6	3
+이지비부대찌개 원평점	10	6m8	dg	3
+일범식당	10	6kv	31k	3
+조양월	10	6z8	1o8	3
+청원골검정콩두부수제비보쌈	10	6q4	2jk	3
+한어울	10	6i3	ge	3
+한일회관	10	6l6	2zv	3
+한화가든	10	7qc	37q	3
+호수산장	10	6jh	tj	3
+금산옛날짜장	11	6mb	a8	3
+틸로	13	8h9	3gq	3
+인향	14	6h2	314	3
+그랑비아또	15	8ln	3p9	3
+정산할매국수	9	czb	cz2	4
+대성풍년식당	10	cq7	d08	4
+산해진미	10	cte	crf	4
+왕애지	10	cy0	dfz	4
+우리집	10	cvt	dkt	4
+은행나무가든	10	cu8	dhz	4
+제이휴비앤비대장금	10	cvz	djj	4
+낙지쟁반짜장	11	cur	djx	4
+왕의지밀	11	cy0	dfz	4
+돼지한마리	0	do0	bl1	5
+바베큐79	0	dde	bog	5
+진안숯불구이	0	dbs	bmp	5
+학동꼬치	0	dcz	bo0	5
+착한정육식당	1	djh	bmw	5
+일미리금계찜닭평화서학점	3	dn7	bm9	5
+모모닭강정	4	ddy	bn1	5
+충만치킨동서 학동점	4	ddc	bjv	5
+치킨과바람피자	4	dnw	bn1	5
+가정회관 3호점	6	deg	blh	5
+다이닝교	7	dol	bl6	5
+스시선	7	dm7	c3n	5
+동서남원골추어탕	8	dbs	bmp	5
+맛자랑팥고향집	9	dng	bml	5
+엄마국수	9	ddy	bn1	5
+개미와베짱이	10	ddf	bno	5
+김씨네꼼장어닭발	10	de8	bl3	5
+당근퓨전포차	10	dos	blx	5
+동서가맥	10	dnw	boh	5
+뚠뚠이네	10	dnw	bn1	5
+만남의집	10	dni	blm	5
+바게트리	10	dna	bon	5
+부전식당	10	dhq	bjs	5
+스틸펍	10	doc	bn6	5
+업소명없음	10	dnx	blf	5
+오시는날	10	dd7	bji	5
+이대감집	10	dnw	bqm	5
+학촌마을	10	dnl	btw	5
+동보성	11	dn7	bob	5
+짜앤짬이야기	11	dne	bvm	5
+김밥본부	13	dl6	bo0	5
+만찐두빵	13	ddo	br0	5
+소풍가는날	13	dkv	bn8	5
+구프오프	15	dlt	bn7	5
+솔솔반점	15	d9m	bvr	5
+유어재즈서학점	15	dnw	bmm	5
+돈방석차슈삼겹살전문	0	dr4	b09	6
+동네방네	0	dr4	b09	6
+호남고기마을	0	drz	b43	6
+옛날통닭	4	dr4	b09	6
+하림맥시칸치킨완산점	4	drz	b08	6
+대야순대	8	dsn	b1p	6
+완산골소머리국밥	8	drj	b0b	6
+새벽장	10	ds6	b3o	6
+오후청	11	drm	axy	6
+태희분식	13	dsn	b1p	6
+동쿡바게트바	14	dnr	b03	6
+갈매기야	0	crr	8s7	7
+거마꽃돼지	0	cut	928	7
+고기궁전완산점	0	cji	8xt	7
+금정돼지 삼천점	0	cqu	8ob	7
+나이스투미츄전주 삼천점	0	csf	8jg	7
+늑대와양	0	cs4	8ks	7
+댓기리한우곱창	0	csh	8h0	7
+돼지골	0	cr0	8mg	7
+또와도돼지	0	cq5	9ca	7
+마이돈앤돈	0	cft	9cv	7
+마포주먹고기	0	cpu	9dx	7
+맛있는집	0	ctq	8wf	7
+백탄참숯불구이	0	cq0	8o5	7
+삼천동양푼갈비	0	cvj	8x6	7
+삼천소갈비	0	cq0	8o5	7
+섬진강변민물고기	0	d0x	a1z	7
+세종대왕갈비	0	cki	9h7	7
+솔밭숯불생고기	0	cja	98s	7
+순이네숯불구이	0	czi	9yn	7
+영심이네숯불구이	0	csr	8vp	7
+우미네등갈비찜	0	csf	8jg	7
+웃는돼지	0	cyn	9we	7
+원서민뒷고기	0	cp8	9e2	7
+일품대패 삼천점	0	csu	8lz	7
+장미식당	0	c7a	8ts	7
+진안오겹살구이	0	cpy	9sd	7
+청우정육	0	coa	916	7
+초원숯불갈비	0	cae	92j	7
+칠봉농원유황오리참숯구이	0	cvg	9ti	7
+화로로화로구이 본점	0	ctw	8gt	7
+꾸석지돌판한우 삼천점	1	ctu	8kp	7
+벌떼정육식당	1	csw	8xy	7
+법인완산칠봉생구이숯불정육식당	1	d05	9zt	7
+제일정육식당	1	coa	916	7
+푸줏간정육식당	1	csr	8wo	7
+한우랑구이	1	csu	902	7
+한우리정육식당	1	cjs	8ld	7
+금주네생곱창	2	csv	916	7
+막대곱창	2	cqi	9cj	7
+벽돌곱창 삼천점	2	cst	8io	7
+왕벌막창	2	ctq	8yx	7
+두마리찜닭두찜전주 삼천점	3	cqa	9d1	7
+모던불닭	3	cq1	9dh	7
+요달의찜닭 삼천점	3	cl5	91u	7
+일미리금계찜닭삼천 중화산점	3	csu	90m	7
+장군닭발	3	csh	8h0	7
+49통닭호프	4	cke	9iw	7
+B.B.Q유나인	4	ciz	8w2	7
+가마치통닭	4	cpg	9hz	7
+교촌치킨삼천 1호점	4	cr4	9c7	7
+굽네치킨 삼천점	4	c9q	8va	7
+다사랑치킨피자 삼천점	4	cns	8v0	7
+닭강정공방전주 삼천점	4	cns	90s	7
+멕시카나 삼천점	4	cx0	943	7
+버즈치킨	4	cqr	9fa	7
+보드람치킨전주 삼천점	4	cx0	8m3	7
+비비큐완산소방서점	4	csf	8jg	7
+비손	4	c91	8zz	7
+신리진미치킨	4	csf	8jg	7
+오늘통닭 삼천점	4	coj	9a7	7
+자담치킨 삼천점	4	car	8tz	7
+조선치킨 삼천점	4	ci3	9k3	7
+지코바삼천 1호점	4	cst	8yj	7
+처갓집양념치킨 삼천점	4	ckb	8ir	7
+충만치킨삼천삼익점	4	cko	9hz	7
+커피자와치킨	4	cjn	9i4	7
+티바두마리치킨	4	cp5	91v	7
+팔도가맥	4	col	9f6	7
+호식이두마리치킨전주 삼천점	4	cxz	8vv	7
+호치킨전주 삼천점	4	cmv	8kv	7
+후라이드참잘하는집 삼천점	4	cs1	9af	7
+도도랑족발보쌈 삼천점	5	crz	8t3	7
+매일만나는족발매일만족전주 본점	5	cow	8o7	7
+족발야시장 삼천점	5	cst	8mk	7
+족발타령삼천 효자점	5	ctv	8ik	7
+진수곱창 삼천점	5	csh	8h0	7
+참맛있는족발	5	clk	9k2	7
+풍요로운족발전주 본점	5	cn6	8ll	7
+24시셀프풍천민물장어 삼천점	6	cpx	8c2	7
+가족수산	6	cyh	955	7
+광달이	6	cow	8o7	7
+군산아구찜	6	cy7	9vg	7
+금강산오징어 전문점	6	csa	99y	7
+나루터	6	cst	8np	7
+다미횟집	6	cwd	91f	7
+대물민물장어	6	cnt	8k5	7
+대한수산	6	cq9	8kx	7
+리윤생선집 삼천점	6	cr9	8l8	7
+만강풍천장어	6	d1k	a26	7
+박장원백김치새싹막회	6	c97	90n	7
+백두수산	6	csu	8zj	7
+싸다아구찜앤탕 삼천점	6	cn2	92n	7
+아구사랑	6	cab	8va	7
+영희네해물아구찜	6	clu	997	7
+코다리각시	6	ccz	978	7
+해미수산	6	cd3	8wl	7
+황가네닭발꼼장어삼천점 전문점	6	ctv	8ka	7
+회뜨는김사장	6	csv	97g	7
+기린초밥	7	cbe	8tw	7
+대양참치	7	ctv	8i3	7
+숯토리 삼천점	7	csg	8ld	7
+스시여행	7	c7a	8ts	7
+어사랑회앤초밥	7	c4f	8jz	7
+육회로운연어로만	7	cpn	9f4	7
+참다랑어막주는집참치정육점 삼천점	7	d14	9b4	7
+코다	7	cr0	8kc	7
+강할머니감자탕	8	cz4	9i9	7
+국일순대	8	cow	8o7	7
+남원광한루추어탕	8	cwt	9rb	7
+삼동뚝배기	8	cr0	8kc	7
+소담순대	8	c95	8va	7
+양평해장국 삼천점	8	csh	8h0	7
+완산고을콩나물국밥	8	cvt	9ty	7
+완산성순대국	8	csh	99e	7
+웅이네감자탕	8	ctq	8x7	7
+전주소머리곰탕	8	cd4	8zl	7
+전통남원추어탕	8	cn4	8vn	7
+중화산동목로국밥	8	cjs	9ge	7
+현대옥삼천 강변점	8	csh	8h0	7
+호남피순대	8	csj	8rc	7
+호순이감자탕	8	csx	8bi	7
+국수마리	9	cvu	8z4	7
+깡우동전주 삼천점	9	cst	8io	7
+다오면	9	cr9	8l8	7
+대동국수 삼천점	9	ctv	8iz	7
+돈쌈냉면 삼천점	9	cs1	8ku	7
+산낙지칼국수	9	c59	8l4	7
+삼천동옛날멸치국수	9	cjz	914	7
+솔가함흥냉면 삼천점	9	cr2	8bk	7
+어우동	9	cow	8o7	7
+옛날양푼국수	9	cx1	8fn	7
+우리집칼국수	9	csb	8xu	7
+이북할머니멸치국수 삼천점	9	cjr	9ih	7
+일품회관	9	cdo	90b	7
+전주냉면	9	ctq	915	7
+전주면옥	9	cxf	9w3	7
+전주제사음식	9	cvu	8z4	7
+정들면	9	c9q	8va	7
+천담다슬기수제비민물요리 전문점	9	cid	96j	7
+추억의낭만국수	9	co1	98v	7
+한양소바	9	csn	8n4	7
+호로록국수	9	cf7	8v1	7
+강남야식	10	ctr	90s	7
+경성보리밥	10	c6l	8qy	7
+경이네부뚜막	10	cqc	9dp	7
+골라먹는도시락	10	cn3	8x7	7
+골목전	10	cjt	9au	7
+국제상회 삼천점	10	ctv	8ju	7
+그때그사람	10	ctq	8xt	7
+그린가맥	10	cff	91w	7
+그집	10	ctq	8wf	7
+김미경부대찌개	10	cox	9el	7
+다온백반	10	cic	92z	7
+대룡이네	10	cdp	93f	7
+대운소곱창앤왓커피 삼천점	10	ctw	8h8	7
+더킹회관	10	ctw	8gc	7
+덕있는집숯불통오리바베큐	10	cmn	9ij	7
+돈족돈족	10	co8	9ex	7
+동막골시래기마을	10	cwi	92z	7
+땡큐어때	10	cjs	9ge	7
+렛츠고	10	cvj	8xu	7
+만나식당	10	cwy	9tf	7
+맘식당	10	cy7	9vg	7
+맛있는밥상앤드즐거운술상	10	cll	916	7
+맛집	10	ctr	8y7	7
+메밀꽃향기	10	cor	8c3	7
+모모그린	10	cjj	9cz	7
+미가옥 삼천점	10	c7a	8ts	7
+민들레	10	ctq	8yk	7
+밀밭길식당	10	co5	9g4	7
+바른정푸드	10	cjh	8x8	7
+보다식품	10	d0v	9sx	7
+보리보리새알팥죽	10	cob	992	7
+보신촌	10	cvk	8y8	7
+본죽앤비빔밥	10	cl6	8q0	7
+본죽앤비빔밥 삼천점	10	cpn	9f4	7
+봉실가든가맥	10	cq8	9ai	7
+부라더컴퍼니	10	ctq	8yk	7
+부자메기	10	cha	9j4	7
+북새통	10	cgv	915	7
+불구멍전주 삼천점	10	csf	8jg	7
+블레싱테이블	10	ckr	96h	7
+사또영양돌솥밥	10	cu8	8xt	7
+산과강	10	ckt	8ld	7
+삼별집	10	cn5	8ke	7
+삼천명가	10	cl7	9h0	7
+샤브연리지 전주완산점	10	cso	8ec	7
+성보식당	10	ck9	9ij	7
+소담골	10	ciy	8zb	7
+순이네	10	csh	99e	7
+스마일포차	10	clb	9he	7
+신날개 삼천점	10	csv	8fm	7
+신다도	10	czs	a25	7
+신대박	10	cq8	9ai	7
+신시골밥상	10	ciz	8zo	7
+아빈	10	cst	8w7	7
+아씨네김치젓갈	10	cjx	9ki	7
+안행집	10	d17	a85	7
+야밤상회	10	cms	97f	7
+양은이네전주삼 천동점	10	csg	8ld	7
+예원밥상	10	cns	8yy	7
+오원집삼천 직영점	10	cry	8bh	7
+오키네밥상	10	ckb	8ir	7
+온고을보쌈족발	10	czt	999	7
+왕벌집	10	ctq	8wt	7
+우리집	10	cmf	9hk	7
+우어니	10	coz	9fk	7
+율담 삼천점	10	csw	8kh	7
+은희네포차	10	ciz	8wt	7
+음식연구소	10	ckh	99v	7
+이동교양계장	10	cvq	91j	7
+일상애락 삼천점	10	cl0	8n5	7
+자연깃든흑염소	10	csv	8x6	7
+전라회관	10	cyq	a0j	7
+전주갈비전골세상	10	cpb	9ex	7
+정동진	10	cx3	8w4	7
+정식당앤우리들만의리그	10	cek	977	7
+즐겨찾기	10	cpk	9eg	7
+진안골다슬기	10	clj	9a9	7
+천하태평	10	cmx	8m9	7
+초벌집	10	csw	8kh	7
+초원가맥포차	10	csu	90m	7
+카페안테나	10	cd6	90i	7
+카페어반	10	cts	91i	7
+카페에이블	10	ctv	8i3	7
+카페요아정전주 삼천점	10	cs2	8fo	7
+카페코레아노	10	cj9	9e3	7
+태평양회관	10	ciq	99m	7
+토담골식당	10	cm2	8zs	7
+통큰집	10	cu0	999	7
+한마당갈비전골	10	cjr	9dx	7
+한울정육상회	10	csh	8h0	7
+함지박	10	csf	8jg	7
+홍시해물포차	10	cnx	8js	7
+흑염소 전문점	10	c7a	8ts	7
+급한마음탕수육 삼천점	11	ctv	8jf	7
+도야짬뽕 삼천점	11	ctt	8ll	7
+보배반점전주 삼천점	11	ctw	8gc	7
+봉봉반점	11	cab	8va	7
+영흥수타	11	czm	95n	7
+진짜루	11	c7o	8tx	7
+태화루	11	ced	91i	7
+하얼빈	11	cgm	9ga	7
+향유항	11	csp	8o2	7
+호중화요리	11	cyh	97s	7
+탕화쿵푸마라탕삼천 효자점	12	cst	8v1	7
+1989역전꼬마김밥	13	clh	8o0	7
+감탄떡볶이 삼천점	13	cf2	8tt	7
+김밥세상 삼천점	13	cr8	9qh	7
+김밥천국삼천삼익점	13	cpg	9hl	7
+김밥천국흥건점	13	cl6	8q0	7
+김밥친구들	13	d1v	9jg	7
+꼬치파는사람들	13	cyl	8v4	7
+네네치킨앤봉구스밥버거삼천 행복점	13	csv	916	7
+맛뜨랑분식	13	cwt	93n	7
+밀밭분식	13	d2d	9e6	7
+벨라젤라	13	cmj	97t	7
+부라더떡볶이 삼천점	13	ctq	8yk	7
+부부분식	13	ck2	9fg	7
+빵숙이네	13	d03	8m9	7
+선비꼬마김밥전주삼천	13	cpg	9hl	7
+신전떡볶이	13	cju	8nb	7
+신포우리만두３호점	13	cm8	9lg	7
+써니네	13	cmj	9ac	7
+아리아리분식	13	cwf	8z6	7
+엠돈가스샌드위치	13	cxo	958	7
+옛날당근김밥	13	cvg	8uz	7
+오;늘김밥	13	cq3	9bi	7
+오선모옛날김밥	13	cvq	91j	7
+와우휴게음식점	13	cbe	8tw	7
+욜로펍	13	csh	8h0	7
+용우동전주 삼천점	13	cb3	92b	7
+우리할매떡볶이	13	cks	8v0	7
+웅이네분식	13	cde	91r	7
+자미당 삼천점	13	cif	8tw	7
+전북전주덕진지역자활센터참참떡볶이	13	cjj	9jm	7
+정직한김밥	13	c8c	8rl	7
+행복분식	13	cxq	8wd	7
+후토루전주 삼천점	13	csp	8dx	7
+59쌀피자삼천 1호점	14	cif	8tw	7
+뉴욕버거 삼천점	14	cjt	8m7	7
+다노이621	14	cjo	9dd	7
+롯데리아전주 삼천점	14	csc	8po	7
+맘스터치 삼천점	14	csu	91p	7
+올스타피자삼천평화점	14	cjb	9bt	7
+이삭전주 삼천점	14	cj7	8lr	7
+지정환피자삼천 효자점	14	coq	8v1	7
+피자스웨그전주삼천 효자점	14	clu	8j4	7
+피자스쿨삼익점	14	ckx	9j6	7
+피자스쿨전주 삼천점	14	cka	8tv	7
+피자알볼로	14	cs1	9af	7
+피자애 삼천점	14	csh	8h0	7
+피자에땅완산구점	14	cql	8r2	7
+황금쉼표	14	cvi	9f8	7
+글레이드	15	cb9	8q9	7
+돈까스닷컴	15	ctv	8ik	7
+돈팡돈까스	15	cva	927	7
+배터지는생돈가스삼천. 효자점	15	coa	927	7
+서양주택 삼천점	15	cr0	8kc	7
+스마일다이닝	15	cda	91d	7
+오뚜기수제왕돈가스	15	ciz	8wt	7
+카페뷰	15	cry	8bh	7
+샤브올데이전주 삼천점	17	cb7	905	7
+우가원정육식당	1	cab	7wm	8
+교촌치킨효천점	4	clo	805	8
+동해수산	6	cev	8bo	8
+서영회센터	6	c3k	7y0	8
+서해수산	6	cev	8bo	8
+유니티아	6	cae	8ad	8
+제일수산횟집	6	cev	8bo	8
+청하횟집	6	ce2	8a3	8
+청해수산횟집	6	cev	8bo	8
+태풍해삼집	6	cds	889	8
+해물나라회센타	6	cev	8bo	8
+현대수산	6	cev	8bo	8
+화려한불맛쭈꾸미잘하는집	6	bsy	7x1	8
+덕암식당청국장	8	b56	7qa	8
+대장금팥칼국수	9	c9u	7zs	8
+망향비빔국수 전주완산점	9	cds	81q	8
+미사리밀빛초계국수	9	b24	7h7	8
+세엄마칼국수 삼천점	9	c47	7yc	8
+솝말칼국수효천점	9	cae	8ad	8
+오복면가오복냉면	9	caf	8bf	8
+이선생소바앤드닭요리 전문점	9	cc7	87m	8
+전주메밀	9	c47	7yc	8
+감나무골함라산갈매기	10	cex	86w	8
+감성식탁앤도시락	10	ckq	7zg	8
+금강산우렁쌈밥	10	b33	7ir	8
+김제집효천점	10	cae	8ad	8
+김판쇠전주우족탕중인점	10	b90	7sz	8
+남양베스트에프엔씨	10	bn7	80r	8
+삼천궁	10	caa	7zm	8
+샤브마니아 전주완산점	10	ce5	878	8
+아구세상효천점	10	chw	7xh	8
+어화둥둥	10	bfl	7zm	8
+엄마손김치찌개효천점	10	cex	86w	8
+육담	10	ce8	7zv	8
+육일식당	10	cav	89l	8
+장금이밥상	10	b96	7ty	8
+정드림흑염소전주 삼천점	10	ccj	82c	8
+조선별관	10	cat	80n	8
+짱태효천점	10	chw	7xh	8
+칸스효천점	10	ckb	7z0	8
+토박이	10	bmv	81s	8
+통나무집추어탕갈비탕	10	c8x	7xz	8
+경성반점	11	ccl	806	8
+장가계손짜장	11	bcr	7wd	8
+진미원	11	cex	86w	8
+대박이네	13	bau	7vc	8
+카페칠육일일	15	b4c	7iv	8
+송가	0	cu1	6r2	9
+개스트하우스	10	ckk	6jd	9
+대박	10	ccm	66g	9
+삼천종점식당	10	d3t	5z6	9
+수정원	10	ciw	6db	9
+푸디스트전주보훈요양원점	10	ckz	5at	9
+방가네	0	a97	fi0	a
+토닭토닭	0	8sw	g2c	a
+행복한식당	0	aen	g2z	a
+상관명품한우	1	awf	fm6	a
+상관정육식당	1	a44	ggb	a
+멕시칸치킨상관점	4	adc	g11	a
+비에치씨완주상관점	4	ajz	fzl	a
+상록수회관	6	6v2	htt	a
+가마솥곰탕	8	8d0	gzt	a
+표순대	8	aek	fz5	a
+대동국수	9	acq	g0n	a
+내고향가든	10	8bb	h0j	a
+백산바위	10	afv	g19	a
+수라가든	10	a7j	fa4	a
+수생상관지점불칸	10	a4u	f8f	a
+숲내음법인	10	8fy	fvj	a
+쌈사랑	10	8my	g7r	a
+씨스페이스	10	a8b	fmt	a
+예담	10	8m0	fuz	a
+울산바위식당	10	6we	hsq	a
+은정유	10	a8b	fmt	a
+장수흑염소	10	a9g	fmk	a
+전주회관	10	afs	g0s	a
+태교산장	10	asj	fy6	a
+편백기사식당	10	8uv	guq	a
+매일만나	11	a9p	fjq	a
+북경반점	11	afl	g2b	a
+타이후태호반점	11	766	ho0	a
+꿈꾸는마실길	13	a9g	fmk	a
+신리로74	13	ajc	g0h	a
+양꼬치&훠궈	13	ait	g0w	a
+와라분식	13	am0	fv8	a
+맘스터치상관;신리점	14	am0	fv8	a
+토마토.임실치즈피자	14	afl	g2b	a
+야미돈까스	15	am0	fv8	a
+한마음뷔폐	17	a9g	fmk	a
+최사또생선구이	6	cvk	dns	b
+법인원색명화마을	10	cy7	efe	b
+호림이네	10	csx	e09	b
+제이제이타코	15	bll	f1t	b
+고기왕특수부위 전문점	0	cuw	bhb	c
+남노갈비서학점	0	d9t	bab	c
+솥뚜껑삼겹살	0	ddk	bix	c
+장승골	0	d1i	b70	c
+청정정육식당	1	cuw	bhb	c
+굽네치킨서학점	4	d4f	b7o	c
+또래오래전주평화서학점	4	czq	b4w	c
+멕시카나서학 교대점	4	daf	bf4	c
+비에이치씨서학점	4	cuw	bhb	c
+치순이통닭	4	d5d	be0	c
+순이네순대	8	cs8	bf8	c
+약수터원조감자탕	8	dof	bj2	c
+할매해장국	8	cu9	beg	c
+헬로부찌전주점	8	d7i	b9o	c
+한옥마을	9	dex	bcz	c
+돔보	10	cp8	bek	c
+삼온달	10	cu9	beg	c
+소문난집	10	ddj	bcs	c
+엄마네밥상	10	cu9	beg	c
+오거리집	10	dfx	bg5	c
+이모네	10	dj7	bby	c
+자매집	10	dbk	bce	c
+집밥박명태	10	d4f	b7o	c
+황토농원	10	cdt	bpp	c
+신화신각	11	cyc	bgb	c
+털보네반점	11	dcl	bah	c
+김밥의정석	13	d5z	b8q	c
+디저트307	14	cym	b0v	c
+잇애니띵	15	dm2	bjc	c
+두찜 전주완산점	10	dmc	aeu	d
+완산골	10	du4	alx	d
+밤재골다슬기수제비	9	3zh	dl1	e
+도연식당	10	6sm	b0b	e
+산마루가든	10	5v1	b9l	e
+한국가든	10	3hm	cr1	e
+신평불고기	0	1uy	h53	f
+유막래수라간	10	12a	i7t	f
+일품가든	10	1rd	h3s	f
+하늘가든	10	1s6	h43	f
+한성식당	10	1qm	h2s	f
+호암성	10	1wl	hh0	f
+수궁반점	11	1r7	h2v	f
+원조풍천민물장어	6	a6r	4zv	g
+은주네	9	aiq	5op	g
+독배천하태평	10	a4p	4y6	g
+마님밥상	10	clh	4u5	g
+맛집이구만	10	c7r	4zf	g
+영남농장	10	ab7	5tq	g
+황분순장독대	10	aiq	5op	g
+입석산장	0	9l	bq6	h
+구암산장	10	h	bkm	h
+국사봉산장	10	t5	as7	h
+나루터식당	10	28z	byh	h
+상운암전주식당	10	21v	c6c	h
+옥정호한우정육식당	10	2hu	bra	h
+한일반점	11	29v	bwm	h
+엠제이	13	5	blk	h
+컴퍼스365	13	5	blk	h
+동적골가마솥곰탕	8	9dk	98i	i
+곤주쌈	10	aa2	8c6	i
+운암가든	10	9j8	92j	i
+황토오리	3	cjt	3jf	j
+모넬로전주점	10	ck9	3a0	j
+이서휴게소상	10	d27	1th	j
+육회왕자연어공주	1	duk	b9l	k
+다올콩나물국밥	8	duu	b74	k
+진미집	9	drw	bfm	k
+구이식당	10	duj	bbg	k
+남문소한마리탕	10	dt1	bdr	k
+삼번집	10	dvd	b8i	k
+성수식당	10	duu	b74	k
+어진사람들	10	dv9	bea	k
+옛날시골양푼동태	10	duu	b74	k
+우리식당	10	dvd	b8i	k
+풍남댁	10	dvf	b9g	k
+동래분식	13	duu	b74	k
+두번째동래분식	13	dvd	b8i	k
+봉봉만두	13	duu	b74	k
+리리88	14	duu	b74	k
+백수의찬	15	duu	b74	k
+한국닭집，한국정육점	4	dvj	b53	l
+옛날피순대	8	dvj	b53	l
+운남콩나물국밥	8	dvj	b53	l
+풍남피순대	8	dvj	b53	l
+현대옥남부 시장점	8	dvj	b53	l
+중앙집	10	dvj	b53	l
+풍남콩나물	10	duu	b74	l
+젤리스팝	13	dvj	b53	l
+천년갈비	0	ajk	7dz	m
+소들녁한우타운	1	b6y	7ue	m
+우리한우	1	big	834	m
+충만치킨중인점	4	aaa	70y	m
+한도령본가추어탕중인점	8	bdz	80p	m
+한양동태탕	8	a84	700	m
+계도국수	9	a9j	70i	m
+가림	10	a0z	6rb	m
+감나무집	10	9ni	6y2	m
+길목	10	9j7	6is	m
+대감집	10	a73	6xo	m
+도계팽나무집	10	9ju	6jc	m
+뜰안	10	axv	7lb	m
+맨날오는집	10	a6o	6wz	m
+모악산여울	10	9vb	6px	m
+모악산정	10	a0a	6tb	m
+미래	10	acw	7av	m
+살구나무집	10	asw	6of	m
+시골가마솥집	10	a6o	6y4	m
+온정식당	10	9o8	6k0	m
+제이집푸드	10	b51	7s8	m
+종점순대전골	10	a7q	6zo	m
+초원흑염소	10	abx	73c	m
+케이더블유	10	bd4	80k	m
+푸른집식당;정육점	10	a8z	6zj	m
+풀꽃세상	10	bbf	81e	m
+풀꽃세상채식	10	bbf	81e	m
+프리미엄쌈가	10	bfb	81z	m
+황토집	10	9sy	6ub	m
+모악수타면가	11	acu	75y	m
+공원슈퍼분식	13	ai9	7ft	m
+버디안	13	aio	7oe	m
+아이언스푼	15	ae3	75l	m
+하림맥시칸 중화산점	4	dso	9zc	n
+황제면가	9	du3	9ue	n
+김실장	15	dvj	a0o	n
+테트리스찜닭 중화산점	3	dta	9gi	o
+김종구식맛치킨·전기바베큐옛날통닭전주 중화산점	4	du9	9mk	o
+김종구찜닭두마리&참숯바베큐치킨	4	du8	9ml	o
+노랑통닭전주 중화산점	4	dtj	9i8	o
+인생닭강정 중화산점	4	dqw	9qd	o
+페리카나 중화산점	4	dta	9gi	o
+가장맛있는족발	5	dtq	9ps	o
+한방가마솥족발 중화산점	5	dt8	9ls	o
+곤지암할매소머리국밥 중화산점	8	dty	9qa	o
+남원찐추어탕	8	dv0	9ip	o
+땅스부대찌개 중화산점	8	dtq	9gj	o
+현대옥예수 병원점	8	dr9	9q6	o
+리틀하서방	9	dta	9gi	o
+구이삼	10	dtp	9fd	o
+늘버들식당	10	dvo	9hk	o
+면밥	10	dsc	9lo	o
+수지네한끼	10	dv3	9hz	o
+시골밥상 중화산점	10	dr1	9pd	o
+율이맘푸드	10	dta	9gi	o
+이레팥죽	10	dnd	9mv	o
+진안숯불생구이	10	dsg	9o6	o
+등대식당	11	dsi	9no	o
+장수원	11	ds1	9nk	o
+꼬꼬마분식	13	dp4	9qp	o
+솔이네땡글이김밥	13	dpn	9pu	o
+이모김밥	13	dtb	9km	o
+임실치즈피자 중화산점	14	dtm	9ho	o
+피자마루 중화산점	14	ds2	9ff	o
+명륜진사갈비 중화산점	17	dus	9g2	o
+고기싸롱평화점	0	cm0	a87	p
+꿀순이앤꿀돌이평화점	0	cf4	a36	p
+남노갈비평화점	0	cja	aa3	p
+농부애갈비	0	cob	a10	p
+다다갈비	0	cd1	aer	p
+다슬기와흑돼지	0	clp	aen	p
+덕미네숯불구이	0	ce9	adf	p
+돼지고기1호선구이역	0	cim	a46	p
+돼지우리평화	0	cjy	afu	p
+박은백돼지한마리	0	cqp	adl	p
+복돼지꿈	0	cc1	adw	p
+산마을오리정평화점	0	cdl	aes	p
+서울장위동유성집	0	cg6	9vt	p
+소문난갈매기살	0	cdm	9y1	p
+숯불오겹살	0	ckk	ajw	p
+양푼나라왕갈비	0	cgm	ade	p
+완산돈	0	cip	a38	p
+우리한돈	0	cnm	a6h	p
+이가네숯불갈비	0	ckb	a8l	p
+이대감한우곱창	0	chg	a51	p
+참진한우리한우우리돼지	0	chx	a7c	p
+채뚜껑삼겹살	0	cjm	agf	p
+투가리	0	clq	aai	p
+한상바오와갈비평화 본점	0	co6	aep	p
+홈런왕	0	cl9	adp	p
+서울대정육식당	1	cjk	aeo	p
+신이지비야막창	2	clm	adl	p
+태양곱창전주평화점	2	chz	adc	p
+춘천닭갈비비비리	3	cdx	a48	p
+김종구식맛치킨전기바베큐옛날통닭전주평화 사거리점	4	cj6	a2r	p
+꺼구리시장통닭평화점	4	chv	9yk	p
+꾸브라꼬숯불치킨전라전주평화점	4	cki	a3z	p
+네네치킨평화 1호점	4	cfk	af8	p
+다사랑치킨피자평화점	4	cff	a2a	p
+대파랑통닭평화점	4	ceu	add	p
+델리치킨닭갈비	4	cqj	a25	p
+또봉이통닭평화점	4	cdk	a43	p
+멕시카나평화점	4	cil	adb	p
+부어치킨평화점	4	cks	abv	p
+비에이치씨전주삼익점	4	cfb	a04	p
+비에이치씨치킨전주평화 2호점	4	ckq	adf	p
+아이커치킨가맥	4	cjl	ah9	p
+조선치킨평화 2호점	4	coh	ap1	p
+처갓집양념치킨평화점	4	cgv	a4y	p
+충만치킨	4	cjh	afx	p
+충만치킨일성점	4	cjh	afx	p
+평화로208통닭	4	cji	add	p
+후켄평화점	4	cjb	abn	p
+훌랄라참숯치킨	4	cm3	afr	p
+가장맛있는족발평화점	5	cgz	a3i	p
+도도랑족발보쌈평화점	5	ceo	a30	p
+부광족발	5	ci9	adm	p
+계화도회막회집	6	cdb	9z3	p
+낙지연평화점	6	cdr	9zp	p
+또랑낙지한마당	6	cdv	a2u	p
+사랑회산오징어 전문점	6	ccy	adb	p
+산해바다	6	cew	9zz	p
+아구세상	6	cox	abz	p
+아구찜&랍스타	6	cgx	9wn	p
+장동장어	6	cjc	a9i	p
+킹아구찜평화점	6	cdr	9x7	p
+평화술제철소	6	ce9	adf	p
+본참치평화동 본점	7	cil	adb	p
+봄	7	cl3	a7z	p
+오늘도사시미평화점	7	cjp	a3j	p
+참치매니아	7	cib	ac7	p
+평화동초밥	7	cfb	a04	p
+평화실비참치	7	cin	a76	p
+꽃밭정이추어탕	8	cg2	ag7	p
+뜨란채전복삼계탕전주 본점	8	cit	aqp	p
+원평시골피순대평화점	8	ckx	a4s	p
+정원콩나물국밥	8	cdn	9z6	p
+정직한모자감자탕	8	clf	a9g	p
+팔복감자탕평화점	8	cns	afo	p
+평화순대 백화점	8	csw	ata	p
+홍익궁중전통육개장전주평화점	8	cja	ac7	p
+마루국수	9	cl6	a5r	p
+면수	9	ck0	aeo	p
+봉봉칼국수	9	cg8	a3a	p
+불땡국수	9	cmz	abk	p
+엄마국수	9	cr2	ao6	p
+옛날소문난멸치국수	9	cum	arp	p
+욕쟁이할매불냉면	9	cna	aey	p
+우김면가	9	cgz	a3i	p
+평화면옥	9	cbl	adq	p
+할매국수평화점	9	cax	ad0	p
+해초냉면 전문점	9	cj9	a8l	p
+가정식당	10	cqy	aee	p
+계서당평화점	10	cke	a6o	p
+김칫독	10	cmw	adg	p
+꽃마름전주평화점	10	chx	a7c	p
+끌림청풍가	10	cl5	aaz	p
+넉넉한밥상	10	chx	a7c	p
+늘봄포차	10	ckb	a7x	p
+늘푸른다슬기	10	co5	a7e	p
+담소원	10	cku	aay	p
+대박가맥	10	cgx	adb	p
+동선꽃게아구무교동낙지	10	cg7	adf	p
+들꽃밥상	10	cf7	a3s	p
+땅골	10	cn9	a75	p
+마루감자탕보쌈	10	cfl	9z1	p
+마린보이동태;해물찜코다리1번가	10	cip	ady	p
+매일한끼	10	coi	a7x	p
+미나리쌈겹살	10	cc3	ada	p
+미성오리	10	cla	a8m	p
+반찬하는엄마야식	10	cu0	atq	p
+본도시락전주평화점	10	cem	9zw	p
+본죽평화점	10	cl6	a5r	p
+부영막걸리	10	cr2	ao6	p
+빙글빙글	10	coh	ap1	p
+뽀글이부대찌개	10	chl	ade	p
+사계절가맥	10	cmx	aep	p
+산전수전	10	cfp	9yk	p
+상운암전주식당평화점	10	cdh	adi	p
+서도도시락	10	cej	aeu	p
+섬진강백반	10	cnx	a6y	p
+섭이네	10	cit	a4a	p
+송해정	10	crg	adq	p
+수목포차	10	ce9	adf	p
+수진이네	10	cdr	9x7	p
+수화네집	10	crw	ap8	p
+신평화집	10	cr2	ao6	p
+심원아구	10	cfh	a38	p
+아이것이갈비탕이다	10	cwm	awi	p
+안녕식당	10	cjc	a9i	p
+야시장1999비엔엠	10	clm	adl	p
+양지집	10	cul	ap0	p
+엉터리무한대패평화 삼천점	10	cm3	ado	p
+엘엠케이황금식당	10	ct4	ame	p
+영희네	10	cth	ax2	p
+오가내한우곱창	10	cf9	9yw	p
+오성급갈비한우	10	cim	a46	p
+오성수산식당	10	chg	a3s	p
+오수신포집평화점	10	cki	aag	p
+오원집평화 직영점	10	cm0	a87	p
+오유민동태마을평화점	10	cih	abe	p
+옥경이네달빛포차	10	cfe	adg	p
+우리집밥	10	cc4	afe	p
+육해명가	10	ckg	aj3	p
+장수보양촌	10	cg4	9xx	p
+저팔계왕족발보쌈	10	cf9	9yw	p
+전주지역자활센터가족애찬평화점	10	cjw	af3	p
+전주지역자활센터우렁각시	10	ci5	9xc	p
+정을담다정담	10	cfk	a3u	p
+진강촌숯불닭갈비	10	chu	a3x	p
+짜글짜글양푼집뽀글뽀글양푼집，체인본부	10	cdy	9yk	p
+참사랑가맥	10	cm3	afr	p
+캔디	10	cjr	afy	p
+큰손아재	10	cib	ac7	p
+태평양	10	cka	aax	p
+토방평화점	10	cin	a76	p
+평화전집	10	ce9	adf	p
+평화팥죽	10	csq	aiz	p
+한길로	10	cjq	aae	p
+호야돌솥밥	10	cmz	abk	p
+금용각	11	crx	aqq	p
+다미원	11	cx8	avv	p
+메이찬중화요리평화점	11	cmz	abk	p
+미래반점	11	cp5	ai1	p
+역전뚝배기짬뽕평화점	11	ciu	af4	p
+용문객잔	11	cno	ana	p
+용중화요리	11	chx	a7c	p
+한나중화정	11	ceu	add	p
+화평루	11	cal	acw	p
+황가네짬뽕	11	cls	ahm	p
+훠궈하우스	12	cne	a62	p
+공간다온	13	cc1	adw	p
+김밥나라평화 3호점	13	csm	ara	p
+김밥속의이야기	13	csd	al4	p
+만복분식	13	ckw	aqf	p
+뽀빠이상추튀김	13	chg	a51	p
+생생일품만두평화점	13	ceb	a4c	p
+성현이네엄마	13	ckk	ajw	p
+신김밥천국평화점	13	cgs	a5q	p
+신전떡볶이평화점	13	cfb	a04	p
+오늘의김밥	13	cjr	akk	p
+추억에먹거리	13	ck2	al2	p
+노모어피자전주평화점	14	ckt	a4d	p
+롯데리아전주평화	14	cff	a26	p
+롯데리아전주평화점	14	cf4	a1u	p
+빽보이피자전주평화점	14	cem	9zw	p
+수제만두토스트	14	cu0	atq	p
+써브웨이전주평화점	14	chg	a2k	p
+왓더버거전주평화점	14	cl1	a5g	p
+임실치즈피자평화동 본점	14	cdr	9zp	p
+피자써클평화점	14	ck2	al2	p
+피자의생명은치즈다평화점	14	cdj	a2q	p
+한국맥도날드전주 디티점	15	cga	a2b	p
+휴식당	15	csq	ayr	p
+그곳에가면	17	cjb	abn	p
+무한리필김대호 본점	17	ce9	adf	p
+갈비전문점엘에이평화 직영점	0	c2h	9wm	q
+고기랑야채랑평화 신성점	0	c1d	a7x	q
+국민연탄구이	0	c46	a9p	q
+만원의행복우미가	0	bys	9v1	q
+맏내로	0	c9k	9tn	q
+모악산한우정육식당	0	c7m	9xq	q
+부뚜막한입고기 본점	0	c30	aaj	q
+왕통큰숯불구이	0	c7i	9wq	q
+율담	0	c79	aak	q
+일품대패평화점	0	bzo	9xc	q
+전주맛집왕뚜껑삼겹살	0	c98	aa9	q
+전주물갈비	0	c3z	aaq	q
+정가네한우숯불갈비	0	c3m	a9h	q
+평화동뒷고기	0	c9t	ad5	q
+평화마을	0	bl6	9wr	q
+모악산한우정육점	1	c7m	9xq	q
+육회바른연어평화현대점	1	bww	a1m	q
+불막열삼평화점	2	c3a	aak	q
+교촌치킨평화 1호점	4	c0g	a9p	q
+굽네치킨평화점	4	c2y	a99	q
+바른치킨전주평화점	4	brp	akc	q
+비비큐	4	c58	ab5	q
+비비큐전주평화올리브점	4	c02	9vl	q
+비에이치씨치킨평화 1호점	4	bvo	9te	q
+솜리치킨평화점	4	c2w	ado	q
+아리랑88통닭	4	bxo	9wy	q
+자담치킨	4	c70	abr	q
+전주아라치평화 삼천점	4	bro	a3u	q
+조선치킨평화점	4	bls	a14	q
+치순이통닭	4	bxp	a2m	q
+치순이통닭동신점	4	ccd	9cf	q
+치킨신드롬평화점	4	c4i	acv	q
+컬투치킨	4	cb9	a7c	q
+큰복닭강정	4	bxp	a2m	q
+페리카나평화점	4	bol	9sh	q
+푸라닭치킨전주평화점	4	bve	a1t	q
+호돌이치킨	4	cai	a59	q
+호식이두마리치킨전주평화점	4	c2v	a77	q
+오병이어민초들보쌈	5	cad	9ur	q
+육감만족평화점	5	c1p	a8x	q
+이리족발전주평화점	5	c4d	aau	q
+전주애항아리보쌈평화점	5	byf	a9f	q
+고창민물장어수산	6	c0l	9xj	q
+낙지마당평화점	6	c8u	9x8	q
+다오세자원	6	blc	a8w	q
+달빛에구운고등어평화점	6	c1f	9yq	q
+바다와갯벌왕새우숯불장어구이	6	bwd	9yo	q
+바른민물장어전주평화점	6	c8h	aaz	q
+미미가스시	7	buo	9sx	q
+미카도스시평화점	7	c97	acp	q
+카츠란	7	c9t	ad5	q
+홍익돈까스평화점	7	bwk	9tt	q
+고순이감자탕평화점	8	c80	ac5	q
+명품설렁탕	8	byp	9z0	q
+미미콩나물국밥	8	bvx	a0i	q
+박가네순대	8	c2o	a8a	q
+순대일번지전주평화점	8	c68	abh	q
+양평해장국평화점	8	bwl	9wg	q
+옛날가마솥곰탕	8	c4j	a9p	q
+월미순대	8	c9p	9y4	q
+이바돔감자탕평화점	8	caf	9yp	q
+전주전통순대전문	8	bzp	9tk	q
+전주함지박콩나물국밥	8	bwk	9tt	q
+조프로뼈구이감자탕전주평화점	8	bkh	9ym	q
+큰집돌솥추어탕	8	ca6	abe	q
+큰집명품삼계탕	8	c7i	ac6	q
+현대옥평화점	8	c9p	9xj	q
+국수하다	9	ccd	9cf	q
+부송국수평화점	9	bkm	a0t	q
+삼동소바모악점	9	cf3	9l3	q
+샤브향전주평화점	9	buo	9sx	q
+역전우동0410전주평화점	9	bwj	a32	q
+평화동열국수	9	c32	9z6	q
+평화동칼국수평칼	9	bxb	9zh	q
+고여사가맥	10	blx	9xw	q
+구미당모악산점	10	c4m	8v3	q
+구이로	10	bq1	9qo	q
+꼬기꼬기	10	c8h	aaz	q
+남도	10	c68	abh	q
+남원집	10	blq	9yx	q
+다슬기나라	10	cct	9x1	q
+덕천순대국밥	10	c6x	aca	q
+덮덮밥전주평화 삼천점	10	c4i	acv	q
+마루	10	cf9	9nu	q
+먹물대장	10	c3m	aak	q
+명랑순두부	10	c1k	9w9	q
+모악골	10	ccr	9xq	q
+모악시골밥상	10	c55	8ti	q
+미각만족	10	c9p	adw	q
+본죽앤비빔밥평화현대점	10	c0l	9xj	q
+숙이네밥상	10	bke	9z4	q
+시골집	10	bld	9y5	q
+아짐손불곱창갈비	10	c3m	aak	q
+알펜시아앤푸드 코리아	10	bs0	9qz	q
+엄마밥상	10	bys	9v1	q
+엄특벳	10	c5u	aba	q
+올데이푸드	10	cbk	9xy	q
+윤이네팥죽	10	c49	9wr	q
+은행나무갈매기평화점	10	bwd	9yo	q
+이가원	10	c97	af6	q
+장수천	10	c8i	9yc	q
+전라도이야기	10	c8w	9wt	q
+전주부대찌개	10	bxo	9wy	q
+정원	10	c3t	adg	q
+죽이야기평화현대점	10	bxp	a2m	q
+초원식당	10	c65	9xx	q
+평화촌 본점	10	bme	9db	q
+학산집생구이평화	10	c6l	abl	q
+행복한맛집	10	c8m	9sp	q
+형제골뼈다귀순대국	10	ci0	9ug	q
+홍스삼겹	10	c24	acv	q
+황금옥	10	c9a	9x3	q
+대성원	11	c24	acv	q
+대하반점	11	c4e	adm	q
+보배반점전주평화점	11	bqj	9qn	q
+산돌	11	cbf	a55	q
+상하이반점	11	cc4	9wd	q
+우미가	11	c14	9w6	q
+이비가짬뽕평화점	11	buo	9sx	q
+전주돌짬뽕	11	c3f	8ve	q
+평화양꼬치	11	c58	ab5	q
+미미마라평화점	12	by1	a11	q
+탕화쿵푸마라탕전주평화점	12	byq	a19	q
+감탄떡볶이평화점	13	bz6	9wy	q
+고봉민김밥인평화점	13	byd	9z9	q
+김밥나라평화현대점	13	bww	a1m	q
+김밥천국지곡점	13	bx1	a0q	q
+김밥칭구	13	byc	9zw	q
+또와분식	13	c7t	a4j	q
+레몬하우스	13	bn0	9ya	q
+만두사오평화점	13	by5	a0f	q
+미소김밥	13	c7l	8z5	q
+방앗간분식	13	bxo	9y8	q
+불닭발땡초엽기떡볶이전주평화점 동대문	13	c02	9vl	q
+신포우리만두평화점	13	bxg	9yw	q
+제이나	13	bla	a1e	q
+짱구분식	13	bvr	a11	q
+꿀딱평화점	14	bvx	a0i	q
+노브랜드버거전주평화점	14	c0l	9xj	q
+맘스터치평화점	14	by1	a11	q
+오가샐러드	14	c3m	a9h	q
+지정환피자평화점	14	c32	9z6	q
+킹스타피자평화점	14	c6o	9vs	q
+피엠푸드	14	bzm	acl	q
+피자스쿨평화점	14	c1e	a9w	q
+험블키친전주평화동 본점	14	byq	a19	q
+라라코스트평화점	15	c0l	9xj	q
+베스트	15	bvo	9te	q
+조하우스	15	c80	ac5	q
+귀빈갈비	0	biq	8yy	r
+하늘가	0	biy	8w7	r
+벚꽃한우	1	bu8	8ht	r
+양지본가	10	blj	8l7	r
+원수산제철수산	10	bi6	8ws	r
+인오식당	10	b95	8ri	r
+제일식당	10	b7c	99l	r
+채선당샤브전주평화점	10	bj9	9db	r
+고기굽는방앗간전주 삼천점	0	ctu	8ne	s
+고기극찬전주완산구점	0	dv8	8ok	s
+고기면육회리	0	dui	8nc	s
+남노갈비서부 시장점	0	d9s	9le	s
+돼지잔치	0	dcs	9ry	s
+돼지치마집 삼천점	0	cvg	8n8	s
+맛깔공작소	0	dm6	8o9	s
+옥자네생고기	0	dq4	8s5	s
+완산한우곱창	0	dgz	921	s
+육칠이전주 효자점	0	dv3	8s6	s
+전주양가	0	dni	8mc	s
+전주연갈비	0	dbq	8ra	s
+조은식당	0	dpe	8sl	s
+참다인	0	dd7	9ou	s
+푸드모바일 효자점	0	drp	8os	s
+한우리	0	dau	8r5	s
+해달뒷고기	0	dpj	8px	s
+효자동고기	0	dth	8ph	s
+효자숯불갈비	0	dra	8y3	s
+각시명품한돈정육식당	1	d63	9jj	s
+금빛한우	1	d7z	abp	s
+소야한우야	1	dca	8q1	s
+곱창소리	2	dn9	8qy	s
+꽉찬소곱창	2	dq6	8um	s
+오리흙갈비	3	czp	a4t	s
+원조국물닭발&내가바라던	3	dfn	97r	s
+해압리통삼겹오리바베큐장작구이	3	dsx	8ox	s
+행복한찜닭 효자점	3	dtv	8yu	s
+BHC전주삼천 1호점	4	cts	8qy	s
+교촌치킨 효자점	4	d6z	8r9	s
+교촌치킨안행점	4	ddc	9pr	s
+굽네치킨효자;중화산 2호점	4	dfr	93u	s
+굽네치킨효자중화산 1호점	4	d9i	9sl	s
+금빛통닭전주안행점	4	d3p	a1o	s
+김종구식맛치킨ㆍ전기바베큐옛날통닭전주 효자점	4	dhd	8sn	s
+꿀보다닭강정	4	d8g	8o9	s
+나정오리날개튀김 효자점	4	dtr	8np	s
+네네치킨 효자점	4	d2q	8n0	s
+노랑통닭 효자점	4	da3	8ow	s
+대박치킨효자서부시장	4	d8l	9lo	s
+롯데광장치킨	4	dk4	8io	s
+멕시카나효자	4	dpi	8px	s
+멕칸치킨	4	dgt	9v6	s
+비비큐 효자점	4	dbi	9jv	s
+비비큐치킨피자 중화산점	4	dud	99p	s
+순살만공격 효자점	4	dfn	97r	s
+숯양두마리치킨완산점	4	dt1	8yw	s
+오븐마루치킨전주삼 천동점	4	cuw	8nc	s
+자담치킨전주 효자점	4	dc0	8s6	s
+자담치킨전주효자 금호점	4	d8j	9t0	s
+젤라치킨	4	dhn	8lr	s
+조선치킨 효자점	4	dre	8p2	s
+천년닭강정	4	dv3	8xv	s
+치킨신드롬	4	d8g	8o9	s
+치킨인오븐	4	ctw	8pn	s
+페리카나 효자점	4	dni	8mc	s
+푸라닭전주 효자점	4	d6c	8tn	s
+햇살효자	4	dc5	9dx	s
+효자동치킨	4	d2k	a2y	s
+후라이드치킨집 효자점	4	dr6	8tv	s
+가장맛있는족발	5	ctr	8qi	s
+기대만족전주 효자점	5	dph	8wm	s
+마왕족발전주 효자점	5	dso	8oc	s
+일만족발	5	d4c	8rn	s
+장충동왕족발보쌈 효자점	5	dsx	8ox	s
+진도야족발 효자점	5	dil	8t7	s
+꽃게밥상	6	dg1	981	s
+낙곱새끝판왕	6	dni	8mc	s
+대물푸드	6	dov	8rq	s
+소문난대구왕뽈찜;탕	6	dk8	8r2	s
+순이영산포홍어효자	6	duz	8yy	s
+안행회수산	6	d20	a4q	s
+여수싱싱야채막회수산	6	dmd	8rc	s
+오수장어안행점	6	d60	aaq	s
+와이에스푸드	6	dt1	8yw	s
+인생아구찜효자 삼천점	6	djo	8ni	s
+청보리민물장어	6	di7	8pw	s
+황가네꼼장어닭발숯불구이 효자점	6	dil	8t7	s
+긴꼬리초밥	7	dfg	9qk	s
+다온초밥	7	dqm	8pd	s
+전일초밥	7	df1	8g2	s
+츠쿠요미	7	dni	8mc	s
+혜화동돈까스극장	7	dhr	97u	s
+화담스시	7	dpf	8t5	s
+김치찜은못참지 전주완산점	8	dq8	8pj	s
+남원골추어탕 효자점	8	dkj	8tu	s
+명랑부대찌개 효자점	8	das	8ko	s
+문씨네김치찜	8	dph	8wm	s
+부자순대집	8	cvg	8o6	s
+서부남원추어탕	8	dft	9uu	s
+옛날순대	8	cuw	8nr	s
+원조효자소머리곰탕	8	dqa	90h	s
+유씨네본가누룽지삼계탕	8	dk8	8r2	s
+이태리부대찌개전주 효자점	8	d9i	8ng	s
+장모님해장국	8	cx8	8n9	s
+전주보신탕	8	dby	99v	s
+청솔순대	8	d41	a1h	s
+현대옥효자 홈플러스점	8	djq	8ro	s
+현이네토종순대	8	dmw	8r5	s
+효자순대	8	d9c	9m0	s
+흥부네피순대	8	doc	98a	s
+건윤	9	dga	8qv	s
+교동국수	9	d1d	a35	s
+국수나무힐스테이트어울림 효자점	9	dml	9gy	s
+내고향국수	9	dd6	946	s
+동경소바	9	cuh	8om	s
+뜨락칼국수	9	dcq	97y	s
+메밀꽃소바	9	dbl	9l4	s
+명동할머니국수	9	dga	8qv	s
+미숙이칼국시	9	dt3	8po	s
+본소바	9	d2t	a6g	s
+삼삼국수	9	cvh	8os	s
+아줌마국수	9	dpg	8ts	s
+여기유	9	dc7	97h	s
+영옥이네국수집	9	dr9	8zd	s
+원조사계절칡냉면	9	cuh	8nr	s
+주마본	9	dcd	8nu	s
+천수냉면 효자점	9	drq	8yx	s
+청수원본함흥냉면	9	d3u	945	s
+하서방해물칼국수	9	ded	9s0	s
+군산아구탕	10	dk2	8sp	s
+길손푸드	10	dr6	8po	s
+김순례묵은지생등갈비찜	10	dme	8sz	s
+김치돼학교 중화산점	10	dth	8ph	s
+남도명가김치찌개	10	d75	99n	s
+남양옥	10	dvg	8mt	s
+놀라닭 효자점	10	dnj	8yb	s
+다모아식당	10	dq6	8ts	s
+다채원	10	dfc	8n7	s
+다향카페	10	dg1	981	s
+대박삼겹김치찜앤초대박등갈비김치찜완산구점	10	dvb	8vo	s
+두리	10	dnn	8qr	s
+또랑강진다슬기	10	d7v	9tc	s
+뚱이네한끼 본점	10	dr1	8qm	s
+리치메이커 효자점	10	dr6	8tv	s
+마슨있네	10	dtr	8np	s
+맛한상	10	doj	8uo	s
+메디푸드랩스	10	dgn	8y2	s
+문씨네	10	dph	8wm	s
+미찬식당	10	dc8	97g	s
+밥구정로데오 효자점	10	du1	8xz	s
+밥플릭스 효자점	10	dvd	8lv	s
+본가프랜차이즈	10	dk8	8r2	s
+본죽앤비빔밥전주 효자점	10	ddz	8uq	s
+본죽효자서부 시장점	10	del	9nc	s
+사위밥상	10	dna	8rp	s
+사탕발림	10	dtz	8oc	s
+새다사랑회관	10	dun	8wh	s
+석화도	10	dcd	8nu	s
+송정생구이	10	dqh	8qz	s
+수빈이집	10	d75	99n	s
+수유리혼밥왕 효자점	10	du1	8xz	s
+쉬리	10	d3s	956	s
+신포집	10	dcd	8nu	s
+쌩메구로	10	doy	8p3	s
+양푼집효자 삼천점	10	cug	8o6	s
+엄마손김치찌개	10	dq5	8xv	s
+엄마손푸드	10	dqo	8yy	s
+여기밥집	10	dqb	90y	s
+연기나는마을	10	cux	8p2	s
+연와미당	10	d9g	9f1	s
+연와미당신관	10	d8s	9fd	s
+오리하는남자	10	dbl	9l4	s
+오창이네	10	dhn	8lr	s
+요리조리	10	dvo	8ow	s
+우리동네집밥	10	dbe	8lc	s
+우리집밥상	10	dpv	8pq	s
+육식사관학교전주 효자점	10	dni	8mc	s
+율이네생삼겹살	10	d3y	9fj	s
+이웃사촌식당	10	dcd	96c	s
+이찌미식당	10	dvp	8oc	s
+인생요리삼천평화점	10	cvw	8n8	s
+임금님오리	10	d9m	9ta	s
+자연애미도시락	10	dau	9jj	s
+장수투가리	10	dpd	8s2	s
+장수투가리별관	10	dq4	8s5	s
+전주안행골	10	d4c	a19	s
+전주짜글이완산점	10	dv9	8wq	s
+전주흑염소본가	10	dcf	9ab	s
+전통팥죽	10	d8g	8o9	s
+정담은푸드박스	10	du1	8xz	s
+제이와이푸드	10	drp	8os	s
+진진	10	d4k	9fp	s
+진현키친	10	dpf	8t5	s
+천하일면완산점	10	dku	8qs	s
+청춘맛집	10	dbl	9l4	s
+평범한식탁	10	duj	8xi	s
+포차어울림	10	dcx	965	s
+한끼푸드	10	dq6	8um	s
+한옥마을전주비빔밥전주 효자점	10	dfc	8n7	s
+한입푸드	10	dq6	8um	s
+항상이집	10	dbz	98m	s
+황제촌 본점	10	cuv	8on	s
+황태도둑서도점	10	dbe	8lc	s
+효자백반	10	dao	8n6	s
+골목짬뽕	11	dga	8qv	s
+다래성	11	daq	9li	s
+복성원	11	dpg	8ts	s
+비사벌반점	11	du7	90x	s
+신.동명각	11	dq0	8r8	s
+우리동네지옥짬뽕	11	dga	8qv	s
+이가네짬뽕	11	dbx	996	s
+조선칼수제비짬뽕	11	dt1	8yw	s
+중화요리성용삼천 본점	11	cx9	8oq	s
+중화요리호남성	11	cuw	8q6	s
+짜장왕왕서방	11	dga	8qv	s
+청춘짬뽕	11	dq8	8xk	s
+하동각	11	dmo	8i2	s
+한들각	11	dem	a71	s
+효신성반점	11	dny	8s7	s
+소림마라 효자점	12	dga	8qv	s
+감탄효자 서부점	13	del	9nc	s
+강변김밥	13	cxa	8mv	s
+개정판김밥의정석	13	ddj	8ut	s
+김밥나라효자 서부점	13	del	9nc	s
+대박튀김	13	dd9	9ny	s
+떡군이네떡볶이 효자점	13	dr5	8nj	s
+마성떡볶이 효자점	13	dfc	8n7	s
+마왕핫도그	13	dpe	8sl	s
+만나별미	13	d65	8uu	s
+만두아저씨	13	d46	8tj	s
+명랑부대찌개앤황제떡볶이삼천 효자점	13	das	8ko	s
+백세김밥국수	13	dno	96i	s
+범앗간	13	dg8	8ug	s
+불닭발땡초동대문엽기떡볶이 효자점	13	di6	8s8	s
+상산떡볶이	13	dao	8n6	s
+서도분식팥죽칼국수 전문점	13	dcd	8nu	s
+소문난김밥분식	13	dcf	8th	s
+솔솔김밥	13	dcv	8m6	s
+스텔라떡볶이전북전주 효자점	13	czf	8mw	s
+신포우리만두 효자점	13	ddz	8uq	s
+얌스효자 삼호점	13	dpx	8of	s
+엄마김밥	13	d3v	9ui	s
+연미옥	13	dc5	9l9	s
+우리푸드	13	dvd	8lv	s
+윤콩쥐팥쥐로	13	cxs	8n9	s
+정가네꼬마김밥	13	d8g	8o9	s
+정숙분식	13	daq	9li	s
+튀김반장	13	db2	9rv	s
+파오파오	13	dil	8t7	s
+푸드이츠	13	drp	8os	s
+호호짱	13	dca	9nb	s
+1동101호	14	dpn	94f	s
+끝판왕피자전주점	14	dmu	9el	s
+더피자홈플러스 효자점	14	dfc	8n7	s
+도미노피자전주 효자점	14	da8	9c7	s
+롯데리아전주효자 씨지브이점	14	dga	8qv	s
+맘스터치전주서부 시장점	14	dc9	9o2	s
+비비노	14	d9f	acc	s
+수타5900	14	cuw	8mv	s
+에이셉피자전주 효자점	14	djo	8ni	s
+이수열피자	14	dd6	946	s
+제이푸드	14	du8	90b	s
+토핑몬스터피자	14	dcf	8th	s
+피자나라치킨공주 효자점	14	dfr	93u	s
+피자스쿨 효자점	14	dqm	8pd	s
+피자스쿨서부 시장점	14	del	9nc	s
+피자헛전주 효자점	14	dej	97x	s
+더돈까스홈플러스 효자점	15	dfc	8n7	s
+도로시파스타 효자점	15	doe	8qf	s
+돼지게티 효자점	15	dge	8l8	s
+맥도날드전주 효자점	15	dd5	8g9	s
+범쉐프식탁	15	dpf	8t5	s
+뿜뿜	15	drz	8pi	s
+스테이크펍앤브런치	15	dc2	958	s
+아오테아이터리	15	dc9	8sv	s
+안행교	15	dfo	8ei	s
+파스타입니다	15	dpf	8t5	s
+풀풀전주 효자점	15	duj	8xi	s
+한국맥도날드전주 효자점	15	dd5	8g9	s
+한국맥도날드전주효자DT점	15	dd5	8g9	s
+몽글몽글	16	dta	8ui	s
+이랜드이츠애슐리퀸즈전주STS점	17	dga	8qv	s
+쿠우쿠우전주 효자점	17	dga	8qv	s
+가나안유황오리	0	cu2	7bw	t
+강변갈비	0	dm1	77u	t
+고기가십칠번지	0	d8c	7fy	t
+고기，그리고맛있는솜씨	0	dja	7yy	t
+고롭	0	dvm	7pd	t
+논가마	0	d5h	7d2	t
+다선왕갈비	0	dlp	7zm	t
+돈이네연탄구이	0	dq8	81y	t
+돼지치마집 효자점	0	do7	7ac	t
+마루벌돌구이	0	dni	79q	t
+빵빵한슈퍼삼겹살	0	do5	7bb	t
+사랑오리	0	cx7	6xr	t
+장수한우곱창	0	do8	771	t
+차린	0	cu6	85h	t
+참맛소	0	dlq	80b	t
+최가돈	0	dr9	74r	t
+한양불고기	0	db6	86o	t
+한우당;짬뽕 광화문	0	d8v	7m8	t
+효자동연탄갈비	0	dkc	7yx	t
+효천농장	0	dga	743	t
+두마리찜닭두찜전주 효자점	3	dro	830	t
+천변집황칠능이백숙	3	djc	87b	t
+춘천닭갈비비비리	3	dmo	75n	t
+2피자1치킨상회	4	doh	76a	t
+BBQ 신도시점	4	dqz	825	t
+교촌치킨신시가점	4	dra	80y	t
+굽네치킨전주효천점	4	d23	7po	t
+굽네치킨효자 신시가지점	4	dk8	7s7	t
+노상치킨전주효자 1호점	4	cxv	74c	t
+다사랑치킨피자 신시가지점	4	djy	7sy	t
+당신은지금치킨이땡긴다 신시가지점	4	dpy	76f	t
+덤브치킨전주 효자점	4	djl	7tq	t
+맥시칸치킨 효자점	4	dat	85n	t
+비비큐전주대점	4	dqh	769	t
+비비큐전주효자 휴먼시아점	4	dlm	7s0	t
+비에이치씨효자 신도시점	4	dkn	7zc	t
+솜리치킨삼천효천점	4	d7c	87h	t
+옥수수씨비큐	4	da5	85g	t
+전주닭강정	4	csz	7yo	t
+조선치킨 신시가지점	4	doa	848	t
+처갓집양념치킨 신시가지점	4	dpi	76l	t
+충만치킨 효자점	4	doq	77a	t
+치순이통닭 효자점	4	d8g	7db	t
+한마음족발치킨	4	doc	75u	t
+호식이두마리치킨전주대점	4	dqh	769	t
+후켄전주대점	4	dn4	78v	t
+구구족전주 효자점	5	dk8	7s7	t
+도도랑 효자점	5	dn2	7zv	t
+삼백칼국수보쌈	5	d9w	7k6	t
+조선보쌈·국수	5	d4c	7k1	t
+강쇠야장어먹자	6	dss	74a	t
+거기가착한코다리	6	cwy	7j8	t
+낙곱새끝판왕	6	dor	779	t
+낙지누리	6	dpl	80w	t
+낙지사랑	6	dlc	73o	t
+돌산복집	6	dlq	80b	t
+빡빡이수산	6	da8	7bz	t
+으뜸쭈꾸미	6	cxd	72t	t
+장어마을	6	d73	7kl	t
+해변의꽃게	6	dl3	7ti	t
+스시달	7	d3z	7ik	t
+어초당	7	d3a	7qj	t
+이자카야고양이	7	djr	7xv	t
+정초밥	7	d71	7ih	t
+초록수산	7	dn3	7zw	t
+카츠레츠	7	dvm	7pd	t
+행복은간장밥전주 효자점	7	djy	7sy	t
+효자동초밥	7	dp8	81w	t
+두거리우신탕효천점	8	d6u	7m6	t
+땅스부대찌개 효자점	8	dkf	7re	t
+봉이순대 2호점	8	d6o	882	t
+양평해장국효천점	8	d6e	7md	t
+용인백암순대	8	d5n	7jl	t
+전주콩나루콩나물국밥 휴먼시아점	8	dn5	78u	t
+채우미콩나물국밥	8	dnq	758	t
+해물나라동태탕	8	d6a	7o7	t
+현대옥전주대평생교육원점	8	dnq	78f	t
+금례국수집	9	dbl	85y	t
+메르밀진미집 효자점	9	dhx	856	t
+명인면옥	9	cqy	7ob	t
+미스터면장국수맛있는집 효자점	9	d3d	7eb	t
+박가네해물칼국수	9	dkh	7yi	t
+영동얼큰이칼국수	9	d53	7hb	t
+전주예촌소바	9	dbm	7ry	t
+가고픈집	10	d8u	86s	t
+구찌부찌	10	doc	75u	t
+군침식탁앤과일	10	ds9	75l	t
+꼬치데이전주 효자점	10	dv9	7pd	t
+꾸지뽕시대	10	d60	7jb	t
+대왕코다리&쭈꾸미	10	dkb	7yw	t
+더반	10	dos	70c	t
+동학소반	10	cy9	79i	t
+만기막회	10	dn4	78v	t
+만수식당박물관점	10	cx7	6vo	t
+미가옥본가	10	d6o	7kx	t
+미스터김치왕전주 신시가지점	10	drx	81k	t
+바이드림	10	dot	75n	t
+배불러	10	drx	73q	t
+별빛포차	10	dny	79k	t
+본죽앤비빔밥전주효천점	10	cu6	85h	t
+본죽효자 휴먼시아점	10	dkn	7vg	t
+삼광	10	d6o	7kx	t
+삼삼오오	10	do3	76e	t
+서리옥	10	d64	7go	t
+스마일	10	d6a	7o7	t
+심술	10	do8	771	t
+안주한상	10	do3	76e	t
+양반밥상	10	d7j	7lq	t
+언니네밥상엔술상	10	do3	76e	t
+여기가포차	10	duu	7pd	t
+예향돌솥밥	10	dc4	7rx	t
+오원집효자 직영점	10	do7	7ac	t
+완주로컬푸드협동조합로컬푸드와소풍	10	dim	82n	t
+왕뚜껑	10	dl3	7ti	t
+우정식당	10	d69	7y1	t
+윤식당	10	dsr	83t	t
+전주가본집 효자점	10	d6d	7j4	t
+정통쌈밥	10	dmd	833	t
+죽이야기효자 휴먼시아점	10	djl	7tq	t
+진수성찬	10	cxp	6xs	t
+쪽갈비에반하닭	10	dos	7ci	t
+찬애푸드협동조합	10	do8	7cr	t
+콩들	10	dos	70c	t
+한솔정	10	d5b	7k1	t
+황금대패	10	dny	79k	t
+효자네제철이	10	dp8	81f	t
+효자전집	10	dny	79k	t
+효천카페	10	d80	83c	t
+예궁	11	d6f	7h9	t
+정성짬뽕	11	cxd	72t	t
+중국성	11	dmm	7an	t
+중화요리성용	11	dkw	7uc	t
+중화요리초마초마	11	dtk	742	t
+청하반점	11	dn2	731	t
+마녀마라전주대점	12	dqy	762	t
+감탄떡볶이효자 휴먼시아점	13	dmw	7c0	t
+김밥천국 휴먼시아점	13	dk8	7s7	t
+꽁다리김밥	13	csz	7yo	t
+다영분식	13	dat	85n	t
+더블유푸드	13	dql	80y	t
+맛집분식	13	doc	75u	t
+미얌샐러드	13	dad	7n4	t
+벌떡전주대점	13	dqy	762	t
+비알전주효천	13	cu6	85h	t
+얌스 휴먼시아점	13	dmr	7bb	t
+언니분식	13	dsr	83t	t
+우리할매떡볶이 효자점	13	dme	7ph	t
+응급실국물떡볶이전주 효자점	13	drx	81k	t
+청담김밥	13	dkn	7vg	t
+카페맘마	13	dua	7js	t
+호키토키	13	dpy	76f	t
+효자왕만두	13	dmp	7ti	t
+남매피자전주대점	14	dth	73h	t
+딜라이트스푼	14	d6q	7gd	t
+라따블데뤼땡	14	daz	7ns	t
+롯데리아전주효자 서부점	14	dmp	7or	t
+맘스터치전주효천점	14	d23	7po	t
+머거버거	14	dij	6tw	t
+모루	14	dum	7z2	t
+본하우스	14	dmf	832	t
+엑시트피자	14	dok	826	t
+자연을담다	14	daf	7nj	t
+지정환피자서부 신시가지점	14	dlg	7ag	t
+콩샌우전초점	14	dc0	85s	t
+피자스쿨 휴먼시아점	14	dmm	7an	t
+피자스쿨전주효천점	14	cv5	85z	t
+피자알볼로전주 1호점	14	dn5	7d1	t
+홍루이젠효천점	14	csw	7vw	t
+까사디노이	15	d82	7fc	t
+달인매콤돈까스	15	d8k	7eu	t
+썬타코	15	dpx	76f	t
+아젤리아유	15	cv8	6zr	t
+오페라하우스	15	cyd	75u	t
+차녀	15	dtj	74i	t
+피아또	15	du7	7js	t
+허브롤까스	15	dsu	75p	t
+효자동키친	15	dom	76v	t
+포차나	16	dtg	73h	t
+감동찜닭	3	du9	7c9	u
+미라클푸드	4	du7	74s	u
+다오샘	10	dua	78q	u
+이비가짬뽕	11	dpi	728	u
+정명기김밥	13	du9	768	u
+찐김밥	13	dvg	7av	u
+찬이네	13	dua	7dg	u

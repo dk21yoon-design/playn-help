@@ -1,0 +1,738 @@
+갈공동|감곡면|검산동|교동|금산면|덕천면|동진면|백산면|복죽동|봉남면|부량면|부안읍|서암동|성덕면|신태인읍|신풍동|연정동|영원면|옥산동|옹동면|요촌동|용동|이평면|장화동|정우면|죽산면|태인면|하동|황산동|황산면
+유씨네본가누룽지삼계탕	8	d3k	9an	0
+맷돌순두부	10	d39	95g	0
+정주가마솥사골곰탕	8	6fs	dlh	1
+녹야농원참솔황토한증막	10	586	i44	1
+봉황집	10	6jn	drb	1
+선일식당	10	6ko	dw7	1
+우리고을	10	6cy	diu	1
+은혜가든	10	5t5	ic9	1
+한울타리회관	10	6g4	dp8	1
+대명장	11	6jm	dv5	1
+김가네삼겹살	0	ddj	bqk	2
+깡통집	0	dq8	bd1	2
+만경회관숯불갈비	0	cx4	bws	2
+봉화골화로구이	0	d5q	btd	2
+솥뚜껑삼겹살	0	d5g	bow	2
+일품대패	0	d91	bqq	2
+정성로스	0	d6z	bsr	2
+제주옥탑 김제점	0	dd7	bqn	2
+촌돼지	0	cwj	bx6	2
+총각네삼겹살	0	db2	btq	2
+화양	0	dkh	cki	2
+황금돼지	0	d94	btn	2
+구백정육식당	1	doy	cpv	2
+연남물갈비	1	dca	bqg	2
+연남물갈비전북 김제점	1	dd7	bqn	2
+조가한우	1	d7s	bu9	2
+참예우한우프라자전주김제완주축협	1	dm8	c8i	2
+신림황소곱창	2	deu	bqz	2
+공룡닭발	3	d84	buq	2
+오리박사	3	d88	bqv	2
+60계전북 김제점	4	d7x	by1	2
+꺼구리시장통닭 김제점	4	d7c	bw5	2
+돌아온송가네치킨	4	d42	bsn	2
+비비큐 김제점	4	d84	buq	2
+심심이가맥	4	dkg	b4q	2
+아미	4	cyg	bv0	2
+오꾸꼬 김제점	4	dca	bxo	2
+장수통닭 김제점	4	d3d	bte	2
+처갓집양념치킨신풍;검산점	4	d8s	btu	2
+카페수르 김제점	4	de4	bgs	2
+푸라닭전북 김제점	4	dbt	bw1	2
+해피타임	4	dlo	bdr	2
+가장맛있는족발 김제점	5	d96	br6	2
+구구족 김제점	5	d8z	bvy	2
+족발신선생 김제점	5	d76	btc	2
+족발야시장	5	d83	bu5	2
+족발예찬 김제점	5	d84	buq	2
+24시생각날때	6	dnz	be0	2
+신선海수산	6	d8p	bui	2
+장어마을	6	d88	bqv	2
+청하횟집	6	de6	c1l	2
+택이네조개전골	6	ddo	byh	2
+해뜰날짱어식당	6	dga	bvq	2
+황금코다리 김제점	6	dif	bvj	2
+미미초밥	7	d8f	bzu	2
+미유스시	7	dc7	c30	2
+미카도스시 김제점	7	dld	c1u	2
+주당	7	d84	buq	2
+하루식당	7	db8	bue	2
+고순이감자탕 김제점	8	d7v	bs9	2
+국밥참맛있는집김제검산점	8	d7x	bt2	2
+김제더본감자탕	8	dqf	bav	2
+놀부부대찌개 김제점	8	d8s	bvd	2
+담소사골순대	8	d84	bvn	2
+두거리우신탕 김제점	8	df8	bvg	2
+땅스부대찌개	8	daf	bvc	2
+은주네얼큰해장국	8	dci	bst	2
+조점례남문피순대 김제점	8	def	bpi	2
+현대옥김제검산점	8	dd6	box	2
+효자동설렁탕김제 본점	8	d7v	bs9	2
+국수나무 김제점	9	dfh	bja	2
+모정산골냉면	9	dg3	bzj	2
+보보칼국수	9	ddd	byn	2
+삼동소바 김제점	9	d4a	bqq	2
+상수	9	d9k	buy	2
+팥쥐마을	9	dd5	brw	2
+허면옥	9	dhw	cna	2
+히노아지 김제점	9	d7e	buf	2
+깻잎막회 김제점	10	dca	bxo	2
+두가촌	10	de8	bux	2
+두찜김제검산점	10	d8b	bze	2
+뚱땡이네	10	dcp	cd6	2
+만배식탁김제검산점	10	dc2	bwv	2
+미가옥	10	dc4	bsx	2
+벼고을	10	cqw	c04	2
+본죽앤비빔밥김제검산점	10	dau	bsu	2
+샤브마니아 김제점	10	dbt	bw1	2
+에스아이푸드	10	dkg	b4q	2
+오느른집밥	10	de4	bgs	2
+오며가맥	10	d4g	bri	2
+원백집	10	djk	bgq	2
+일온스	10	dk3	bge	2
+자연치즈피자에빠진닭	10	czk	byk	2
+청와대	10	dgz	bkk	2
+친정엄마	10	dcc	bvr	2
+토실배기	10	d8e	bty	2
+행복한쌈	10	dd2	bvf	2
+현식당	10	dpx	cr9	2
+홍두깨 본점	10	d8y	bqb	2
+국가대표짬뽕	11	do9	cou	2
+대흥각	11	ddn	bpv	2
+스타반점	11	cyg	bv0	2
+패밀리참숯양꼬치	11	d9g	bry	2
+야미마라탕	12	d9b	bu6	2
+탕화쿵푸마라탕 김제점	12	d9k	bsg	2
+딸기분식	13	djk	bgq	2
+배꼽시계	13	dk3	bge	2
+배블배블	13	d1z	c1x	2
+북촌손만두 김제점	13	dgz	bkk	2
+불닭발땡초엽기떡볶이김제검산점 동대문	13	d7x	by1	2
+신포우리만두검산점	13	d5g	bow	2
+얌샘김밥김제검산점	13	d84	buq	2
+용우동검산점	13	d8b	bze	2
+우리할매떡볶이 김제점	13	d7j	bwm	2
+청년다방전북 김제점	13	d4g	bri	2
+통통김밥PRIME	13	dea	bth	2
+플레모드	13	d20	caw	2
+미스터피자 김제점	14	de5	bke	2
+커피콩볶는샌드위치	14	d9y	btm	2
+피자애반하다 김제점	14	dme	b9o	2
+피자플레넷 김제점	14	dc2	bwv	2
+피크닉	14	dpn	b9g	2
+라라코스트 김제점	15	dau	bsu	2
+마가리타	15	drr	byo	2
+브라운돈까스김제검산점	15	dli	bz0	2
+비에니	15	d8j	bw6	2
+히말라야인도네팔음식점	16	d5j	bsz	2
+명륜진사갈비 김제점	17	d4u	bry	2
+묵은지왕솥뚜껑삼겹살	0	cxg	9un	3
+낙지마당	6	d0o	944	3
+와르르조개구이 김제점	6	ctb	9yg	3
+교동국밥	8	ctb	9yg	3
+인생냉면 김제점	9	d0o	944	3
+단야	10	d12	a2q	3
+향교집	10	d2o	9xv	3
+만리장성	11	cur	a28	3
+다리미삼겹살김제 원평점	0	6ka	iss	4
+로타리21번가	0	6vy	isz	4
+버드나무집	0	6kz	j3h	4
+아！옛날	0	6fv	hxh	4
+대운한우암소회관	1	6mh	iw5	4
+명품원평한우	1	7kg	ipn	4
+원평터미널한우촌	1	6c9	ini	4
+일등한우식당	1	6u8	j8x	4
+지평선청보리한우촌	1	6lj	iyh	4
+겐스빌치킨	4	6ir	iwn	4
+비에이치씨 원평점	4	6vu	ivw	4
+아메리칸치킨피자	4	6pm	ivr	4
+남원추어탕	8	6rq	iwt	4
+원조원평시골집순대 1호점	8	6es	ikq	4
+원평원조시골집순대	8	679	ikj	4
+국수&주막집	9	6cc	imt	4
+금산국수	9	6hs	iqx	4
+원평사골칼국수	9	6g2	iv7	4
+거북회관	10	6f4	ip9	4
+금강산	10	6i2	iy9	4
+두레집밥	10	6hj	iqs	4
+민들레	10	6l8	isc	4
+보뚝집	10	6j9	iyf	4
+부길회관	10	6ed	ims	4
+부흥농장가든	10	6yb	im9	4
+삶의향기	10	5bz	izy	4
+시장팥죽집	10	6h9	isb	4
+엄마손	10	7br	iiy	4
+연화회관	10	64m	il2	4
+옥이네순대국밥	10	6m8	itw	4
+원마당	10	6ft	iol	4
+원조원평소머리순대국밥	10	6bu	inm	4
+원평시골장터	10	6eq	il2	4
+원평팥죽	10	6i3	iz3	4
+정집	10	6j0	ivx	4
+정희네집밥	10	6vu	ivw	4
+강병중화요리	11	6d0	io1	4
+고구려	11	6fr	ipn	4
+신풍각 1호점	11	6dt	ioj	4
+엄마랑아빠랑	13	6fd	ipk	4
+원카페	15	6vo	ivs	4
+토박이한식뷔페	17	7br	iiy	4
+가보세가든	10	9w	6kr	5
+신송	10	0	78k	5
+장미가든	10	fg	75z	5
+파랑새가든	10	eo	684	5
+민물탕가든	10	8kl	19k	6
+소우	10	8fb	10o	6
+옛맛촌가든	10	8rm	19i	6
+호박가든	10	92o	1l8	6
+동진강식당	10	5lz	2u8	7
+백산가든	10	6t7	4hj	7
+백산식당	10	6tm	4hp	7
+임방식당	10	5wq	2ww	7
+만복성	11	5t4	2vr	7
+삼복집	6	dms	7fx	8
+봉황금평집	0	9mu	g8t	9
+남원장터소머리국밥	8	872	i69	9
+로스마을	10	9jx	gaz	9
+벚나무집	10	9j7	ght	9
+영빈식당	10	9hl	ggs	9
+김제한우촌	1	9le	7xj	a
+고각	10	9le	7xj	a
+바르게살기여성회	10	9le	7xj	a
+벽골마루	10	9le	7xj	a
+벽골제맛담터	10	9n1	7u1	a
+벽골제밥집	10	9le	7xj	a
+신맛고	10	9le	7xj	a
+죽산주막	10	9le	7xj	a
+홀랜드	10	9le	7xj	a
+고각	11	7yn	7br	a
+도영	13	9le	7xj	a
+우리할매떡볶이	13	9le	7xj	a
+식의한수	14	9le	7xj	a
+행중오리철판주물럭	0	65r	oh	b
+부홍장어구이	6	83d	6w	b
+장화목장5호태양광	6	4yp	5d	b
+종갓집들깨와팥나라	9	824	0	b
+달바라기	0	dib	9au	c
+솔가숯불갈비김제	0	djs	a3w	c
+왕돈생삼겹	0	dp6	9m7	c
+다오래오리구이	3	dym	ab2	c
+부자수산회센타	6	d7m	a6t	c
+예우랑양지뜰추어탕	8	dkb	a4u	c
+진국밥	8	dk7	a93	c
+섬마을바지락칼국수	9	di0	a3p	c
+김치랑동태랑	10	d9y	9b5	c
+뜰안에서	10	dhb	9jo	c
+라이프카츠	10	d9z	a2h	c
+맛에미친소	10	dus	9g9	c
+바다이야기	10	dc5	a42	c
+옥금정	10	d8e	a5a	c
+지평선아나고	10	dtr	9ef	c
+나라손짜장	11	d8m	a47	c
+손짜장수타킹	11	d9i	9fj	c
+홀랜드	15	dcd	a4j	c
+성덕식당	10	dxf	2zf	d
+김가네숯불구이	0	4j9	aci	e
+동네반상회	0	4kz	avz	e
+만나숯불갈비	0	4ux	awq	e
+이가네떡갈비	0	4l6	ajd	e
+초록마을가든	0	55w	9xk	e
+팔도미한우회관	1	4cm	ajo	e
+마니마니통닭	4	4cm	ajo	e
+멕시카나치킨신태인점	4	4j7	ajp	e
+비에이치씨정읍신태인점	4	4ib	am6	e
+자담치킨신태인점	4	4ep	ajd	e
+부운횟집	6	4cm	ajo	e
+달빛회포차	7	4dh	afg	e
+손으로만든우리피순대 2호점	8	4iz	ae7	e
+창골순대	8	523	abb	e
+국수나무정읍신태인점	9	4hx	ajj	e
+백가칡냉면	9	4gn	al3	e
+경주식당	10	4sw	a6b	e
+귀빈식당	10	4cm	ajo	e
+대박이네	10	4lk	al7	e
+빛과소금&포차	10	4hn	ag8	e
+산해진미식당	10	4cs	ahl	e
+새집	10	4br	ahj	e
+숙구지가든	10	6ng	6jq	e
+신태인장수회관	10	4li	ao4	e
+일가	10	4ok	aon	e
+장금이백반나라	10	4kz	avz	e
+전나무가든	10	6as	7w3	e
+정자가든	10	75z	6vh	e
+창원회관	10	4jx	acg	e
+토박이	10	4cm	ajo	e
+팥사랑	10	4mr	an4	e
+하이트회관	10	4j0	ajn	e
+항상아름다운자리	10	4cm	ajo	e
+화호가든	10	6oc	6xa	e
+황토가든	10	65o	7qi	e
+흑두부가마솥	10	4g4	ajz	e
+길용이네중국집	11	4x1	b1e	e
+대홍운	11	4jb	aji	e
+신희로짬뽕	11	4f3	aes	e
+왕짬뽕	11	4cm	ajo	e
+행운중화요리	11	4jh	al8	e
+향란반점	11	4ef	af3	e
+김밥나라신태인점	13	4he	aes	e
+물레방아분식	13	4mq	aam	e
+새분식	13	4by	amq	e
+신포우리만두신태인점	13	4if	ahu	e
+양파분식	13	4lk	al7	e
+지정환임실치즈피자	14	4k4	ap9	e
+마녀치킨&돈까스신태인점	15	4fn	afq	e
+고기듬뿍대왕비빔밥 김제점	0	cth	byz	f
+누가네가든	0	d9c	bc5	f
+돈우뒷고기집	0	d9r	bfr	f
+돼지왕소금구이	0	cwv	bv7	f
+돼패집	0	d99	bd7	f
+싸가지없는갈비	0	dcg	bdf	f
+정가네	0	d88	bdo	f
+천지연숯불갈비	0	d2l	bhc	f
+추억의쪽갈비	0	d34	bgl	f
+푸줏간	0	d96	bgl	f
+한우리갈비	0	d5j	bfw	f
+고백정육식당	1	ddl	bbj	f
+1번지소곱창	2	cwv	bv7	f
+최강곱창	2	cwv	bv7	f
+태영생막창&뀨야식당	2	da9	bf6	f
+교촌치킨 김제점	4	d95	bh2	f
+굽네치킨신풍검산점	4	d17	blu	f
+꾸브라꼬숯불두마리치킨전북 김제점	4	cvf	bvi	f
+다사랑	4	dcg	bhw	f
+맥칸치킨	4	d97	bk2	f
+밤마실	4	d9a	bf8	f
+버지니아치킨	4	cl8	bpd	f
+비에이치씨김제 신풍점	4	d6w	bhp	f
+새마을통닭	4	cl5	bnn	f
+수상한쑥맥 신풍점	4	cvo	bwe	f
+옛날시골통닭	4	cxp	bps	f
+자담치킨 김제점	4	d6i	bi7	f
+치순이통닭 김제점	4	cwv	bv7	f
+카스테라	4	cwj	bvn	f
+김제군산복횟집	6	d3u	bhe	f
+꿈꾸는어부	6	cwt	b0p	f
+다오세	6	d7w	bf0	f
+동서네낙지 김제점	6	d3j	bgl	f
+소라수산	6	d8n	bdr	f
+한나낙지마당	6	d9k	bds	f
+홍어마을	6	dao	beb	f
+도원스시	7	d9u	bf5	f
+정가는스시	7	cwv	bv7	f
+대관령양푼이동태찌개	8	db4	bee	f
+박여사동태탕	8	cth	byz	f
+선웅이네곰탕	8	ctb	be0	f
+아리랑명품추어탕	8	d0p	blb	f
+양평해장국 신풍점	8	d1a	bh2	f
+열정국밥	8	d1a	bh2	f
+유가네순대	8	dc4	bgu	f
+가정식백반	10	clh	brc	f
+갈비탕의정석	10	cv4	bbf	f
+금성하우스	10	cyz	b5d	f
+김찌 김제점	10	d6w	bhp	f
+뀨슐랭가이드	10	cx6	bbc	f
+다미도시락	10	cvt	bdc	f
+단짝백반	10	cuf	bxw	f
+대성기사식당	10	clh	brc	f
+덮덮밥 김제점	10	d96	bg3	f
+돈너미	10	dbq	bbw	f
+돈두막	10	d8f	bgx	f
+두가네	10	cuf	b6p	f
+두손	10	d8j	bfj	f
+등촌구이	10	d22	bf6	f
+메밀촌	10	chh	bgm	f
+무교동낙지춘천닭갈비	10	d97	bfl	f
+밥상	10	cx5	buv	f
+배가네배터지는집	10	cjk	bff	f
+불똥	10	cwj	bvn	f
+빈랑예찬	10	da6	be9	f
+사계포차	10	d8q	bcq	f
+삼미식당	10	cku	bny	f
+삼춘바다포차	10	d95	bh2	f
+석장군	10	d97	bfl	f
+신사동인동 김제점	10	dbo	bdz	f
+실비집	10	clf	bdy	f
+심야공원	10	d9a	bf8	f
+쌍둥이네산꼼장어	10	ctr	byr	f
+약선흑염소 김제점	10	dck	bha	f
+양지식당	10	cmd	bm3	f
+엄마의손맛	10	dc7	bfd	f
+역전식당	10	ckj	bq4	f
+원조자매볼테기	10	dbq	bbw	f
+원조현대맛집	10	cjb	bgj	f
+육식사관학교김제 신풍점	10	d17	blu	f
+은가네금돈	10	dbm	bfw	f
+종가집	10	cko	bo5	f
+지영이네	10	ci8	bgg	f
+지평선맛집	10	db4	bb9	f
+진수성찬	10	cw8	b2b	f
+최푸드	10	clh	brc	f
+친구사이	10	d96	bhv	f
+친구사이2	10	d97	bk2	f
+풍년쌈밥식당	10	chz	bd9	f
+한식찬	10	dc3	bcd	f
+한양기사식당	10	cer	bl6	f
+행복한집밥	10	cy0	b6x	f
+황가네꼼장어	10	d97	bk2	f
+양고집	11	d3l	bg9	f
+영광짬뽕	11	cz2	azz	f
+오복성황제짬뽕	11	dch	bia	f
+우리원	11	cql	bio	f
+풍미각	11	cyd	az8	f
+하우치	11	dc7	bfq	f
+마부마라탕	12	d17	blu	f
+감탄	13	d97	bk2	f
+고봉민김밥인김제 신풍점	13	d17	blu	f
+김밥사랑	13	cqk	brr	f
+마당김밥	13	dda	bc3	f
+베스킨라벤스 김제점	13	dcg	bjl	f
+신전떡볶이 김제점	13	d97	bk2	f
+와우밥버거&핫도그	13	d97	bk2	f
+조선김밥	13	cxo	b8d	f
+청년국물떡볶이 김제점	13	cxy	b73	f
+59피자	14	d3f	bl2	f
+뉴욕버거 김제점	14	crw	bi3	f
+도미노피자 김제점	14	dcy	bdk	f
+피자먹다 김제점	14	da8	bl5	f
+피자의생명은치즈다	14	d95	bh2	f
+모도리식당	15	cq9	bj2	f
+전북베트남인회	16	crn	b34	f
+달빛에구운고등어 김제점	6	czd	8w1	g
+농부밥상	10	cs0	8rt	g
+블루레빗	14	csv	8ss	g
+행복한맛집뷔페	17	csv	8ss	g
+황토현영원한우황토현영원한우마을	1	1sw	2nb	h
+농부식당	10	1vc	2m7	h
+영원각	11	228	2qi	h
+두끼뷔페	17	216	2q6	h
+신맛고	0	cve	a7h	i
+지평선정육로스	0	d3j	a6z	i
+삼촌네정육식당	1	cv2	a6m	i
+총체보리한우촌	1	cnh	9um	i
+싱싱횟집	6	cuk	alc	i
+정통일식모모	7	cw1	a6o	i
+만석뚝배기	8	cxb	a8k	i
+바다해물탕	8	cw6	a9f	i
+토종순대국	8	cwm	a7m	i
+멸치국수	9	d49	a7u	i
+두부반장	10	ch7	a8o	i
+모악정	10	cnh	9um	i
+밥무꼬술무꼬	10	cxf	aa5	i
+벽계수맛집	10	cp6	9v0	i
+별주부전	10	cxp	aa1	i
+순이네집	10	cwm	a7m	i
+옛날팥죽	10	cx4	a9c	i
+이화로스	10	cw1	a6o	i
+장금이	10	cwi	a6y	i
+지평선식당	10	d3u	a7l	i
+하늘먹은흑염소목장	10	chk	a86	i
+현대야식	10	cv2	a6m	i
+명문각	11	cvb	a73	i
+삼촌네반찬;분식	13	cul	a7a	i
+콩쥐팥쥐	13	d49	a82	i
+이리옷수련원	10	3dt	i85	j
+가람숯불구이 전문점	0	dof	aue	k
+꽃사슴로스	0	d4v	b1p	k
+돈의맛	0	dnf	ah7	k
+뒷고기	0	dk1	ars	k
+만나숯불생구이	0	dmq	azc	k
+맛있으면돼지	0	dm0	b01	k
+명성	0	dkk	b17	k
+바른고기	0	czh	asr	k
+샤브50 김제점	0	deg	aix	k
+성지로스	0	cz1	ar4	k
+신비가든	0	d7w	axb	k
+애향촌	0	dha	b4t	k
+오늘은갈비	0	dim	avi	k
+용지로스	0	d0i	av9	k
+주영숯불갈비	0	dne	ags	k
+지평선원조뒷고기	0	d2n	au9	k
+징게양푼촌	0	dmo	b2c	k
+태능숯불갈비	0	dow	b1i	k
+두꺼비회관지평선한우	1	czv	amd	k
+생고기제작소전북지사	1	ddq	b8o	k
+청정한우촌	1	dn8	al6	k
+풍성막창	2	cwr	aan	k
+남도옻닭	3	deb	b8y	k
+닭한마리	3	dl1	b0h	k
+동궁찜닭 김제점	3	d7b	avr	k
+솔잎오리촌	3	dln	ama	k
+최고집오리명가	3	deg	aix	k
+29역가맥	4	dme	b2i	k
+2피자1치킨상회 김제점	4	d4h	b2q	k
+겐스빌양념통닭사자탑체인	4	ddl	abi	k
+굽네치킨 김제점	4	dh4	aut	k
+기영이숯불두마리치킨전북 김제점	4	d28	amr	k
+더꼬치다() 김제점	4	dje	b4a	k
+두배옛날통닭	4	dd2	abp	k
+또래오래 김제점	4	cym	acc	k
+로로치킨	4	d5p	a9h	k
+맥시칸치킨요촌점	4	d4h	b2q	k
+멕시카나치킨	4	dko	b3i	k
+바보닭집	4	d6m	ah1	k
+비비큐김제요촌점	4	dnj	atf	k
+솜리치킨 김제점	4	d7b	avr	k
+오백cc	4	dlq	ab5	k
+조선치킨 김제점	4	d4j	aq7	k
+처갓집양념치킨김제장모님족발;보쌈 1호점	4	cxq	aak	k
+커피콩	4	de0	ako	k
+케이	4	dio	b0j	k
+코리엔탈깻잎칩킨	4	dc4	atk	k
+페리카나 김제점	4	d6r	agj	k
+호식이두마리치킨	4	czc	aw8	k
+두손왕족발	5	d6h	abk	k
+유태실비족발	5	dlp	b0d	k
+장군왕족발	5	czd	amf	k
+광주복집	6	ddo	asf	k
+광주집	6	d1a	aok	k
+그집쭈꾸미	6	dil	apf	k
+대관령코다리	6	d5y	b1f	k
+대성아구찜	6	dnh	b0z	k
+생선옥	6	djc	b3u	k
+수미네식당	6	dio	b2e	k
+어육상회	6	d1i	ae1	k
+오유민동태마을	6	dhl	ai5	k
+요촌민물매운탕	6	dhv	aud	k
+운암매운탕	6	d8d	ax7	k
+원조미순네아구찜	6	dgs	akb	k
+장어촌	6	dlt	b1m	k
+천산회관	6	dh6	ax4	k
+홍어사랑	6	d3b	aqo	k
+본참치	7	dcf	abv	k
+스시990	7	dex	b69	k
+참조은참치	7	cz4	atz	k
+카페103차와돈부리	7	dgq	ai3	k
+24시전주명가콩나물국밥 김제점	8	d28	aj6	k
+24시콩나물국밥	8	d0j	agd	k
+곤지암할매소머리국밥	8	dll	atn	k
+김제해장국	8	d2b	ajr	k
+두레박콩나물국밥	8	djf	ajd	k
+또와해장국	8	d07	adv	k
+무봉리토종순대국 김제점	8	dg0	alx	k
+백제삼계탕	8	dl1	aje	k
+부부닭내장탕 전문점	8	czj	ax2	k
+불타는순대	8	di5	b4f	k
+송가네설렁탕	8	d1i	af0	k
+신선국밥	8	dh4	aco	k
+양평해장국요촌점	8	dfg	als	k
+왕큰소곱창&피순대	8	dmr	ac6	k
+원이네국밥	8	d2p	asa	k
+원조해장국	8	d1i	ah1	k
+유여사국밥	8	d72	abd	k
+임도령남원추어탕	8	deh	aqi	k
+전주콩뿌리콩나물국밥	8	dne	ad7	k
+전통소머리국밥	8	don	acs	k
+전통순대 백화점	8	df9	b4d	k
+전통콩나물해장국	8	d86	awu	k
+조만영의벌떡순대국	8	cxe	ag1	k
+큰맘할매순대국전북 김제점	8	dkb	aur	k
+황가네감자탕	8	djm	axd	k
+김제지평선시니어클럽새참국시	9	d4h	ac8	k
+만복수제비	9	dl4	b22	k
+민들레국시	9	dld	aur	k
+서울콩국수서울칼국수	9	d6z	am3	k
+손가네바지락손칼국수	9	d1n	al1	k
+송가면옥함흥냉면	9	de0	apb	k
+순이네칼국수	9	d6w	a97	k
+옛날멸치국수	9	d3w	air	k
+우리꼬기냉면	9	db9	ars	k
+이가네국수학교	9	dir	amc	k
+추억의칼국수	9	cx3	acx	k
+가람식당	10	dni	asi	k
+거북식당	10	d07	adv	k
+곰돌이네집	10	dfm	aca	k
+광양집	10	dtd	afw	k
+금만식당	10	d14	aml	k
+김제육전	10	d5p	a9h	k
+꿀꿀이로스	10	dki	azf	k
+낭만포차	10	cyl	afr	k
+내가바라던비빔밥	10	dd0	b5c	k
+다니엘의식탁	10	d3r	afs	k
+다인	10	dhr	aux	k
+단골집	10	ddv	arx	k
+닭나라직화구이	10	d4r	a8c	k
+돌담	10	df6	aqr	k
+또;오새우	10	dm6	b1h	k
+또또	10	dd0	b5c	k
+또바기	10	d09	arm	k
+마당집	10	dcg	b6j	k
+말순이네밥상	10	d6w	a9a	k
+매일회관	10	cwm	ajz	k
+명가돼지국밥	10	dgj	adf	k
+목화회관	10	cz2	ahh	k
+무지개팥죽	10	dc6	add	k
+미림	10	di6	am4	k
+밥심이	10	dp7	b41	k
+밥집	10	doj	ake	k
+백송회관	10	dhe	aiq	k
+복주머니	10	d6w	a97	k
+본아르떼	10	dof	aue	k
+본죽	10	dcx	b2e	k
+사돈네팥죽	10	d6z	aes	k
+삼시세끼 본점	10	dlb	aaw	k
+소문난보리밥	10	dls	b2v	k
+술빛	10	djs	aaa	k
+아구세상 김제점	10	dop	b2j	k
+아지트가맥	10	deg	b0t	k
+양촌리식당 김제점	10	ddn	ar0	k
+연숙이네보리밥집	10	dbu	aby	k
+영화가든	10	d8u	b3n	k
+우리집	10	dgu	awo	k
+월촌팥죽	10	d3k	aad	k
+은혜식탁	10	dnk	b1d	k
+이삭이네맛집	10	dgj	adf	k
+이조야식	10	d1s	aaf	k
+이화식당	10	d2r	aqn	k
+장가네맛집	10	cx3	acx	k
+전주식당	10	d6q	agi	k
+전통팥죽	10	dax	ad8	k
+정다운밥상	10	dlr	aq0	k
+주석궁	10	dfd	azf	k
+지음	10	dh6	aja	k
+지평선도깨비	10	dn5	azc	k
+지평선바지락죽	10	dg1	aju	k
+지평선백반	10	dnj	atf	k
+진이네맛집	10	d33	at2	k
+찜	10	d6j	b0z	k
+참나무	10	dfp	amt	k
+청춘하우스	10	cyx	axu	k
+촌집	10	cyi	alw	k
+콩사랑뚜부장수	10	dlh	aqs	k
+텃밭	10	dim	awq	k
+토담골	10	dhv	aud	k
+포차	10	dky	aaq	k
+플랜트빈카페	10	doj	ato	k
+힘찬흑염소	10	cx3	acx	k
+국일반점	11	d4n	a8t	k
+궁짜장	11	d9l	b90	k
+김제호남성고추밥 전문점	11	dip	abz	k
+동화현	11	dnh	arg	k
+미담	11	dme	b2i	k
+성황루	11	dmh	b15	k
+야래향	11	da8	axc	k
+중국성	11	dlc	b0j	k
+중수원	11	d40	ae2	k
+중화요리친친	11	det	arf	k
+짬뽕의신	11	dof	aue	k
+채영각	11	daz	aix	k
+청하루	11	dkh	auc	k
+화궁반점	11	dnb	aef	k
+김밥나라	13	dik	b4r	k
+김밥대장	13	ddm	b3i	k
+김밥찾사	13	d4h	b2q	k
+김밥천국 김제점	13	ddy	bag	k
+깨순이김밥	13	d3z	ams	k
+냠냠연구소	13	d5p	a9h	k
+네네치킨앤봉구스밥버거 김제점	13	d7b	avr	k
+미원분식	13	d4n	a9c	k
+바사삭수제튀김	13	d4j	aq7	k
+세화분식	13	d6w	a97	k
+소풍김밥	13	d2n	au9	k
+스위트라라	13	d3u	ai4	k
+시장분식	13	d6w	a97	k
+신당동옛날떡볶이	13	d39	ana	k
+신포우리만두요촌점	13	dew	ac6	k
+오!레시피	13	dhx	am4	k
+오늘의김밥	13	dkk	aao	k
+일품	13	dkh	ayz	k
+자매분식	13	ddl	abi	k
+전북김제지역자활센터모두라면	13	d0d	avn	k
+코코가맥	13	dnf	aos	k
+롯데리아 김제점	14	d28	amr	k
+맘스터치 김제점	14	d29	aor	k
+맘스터치김제 터미널점	14	dcb	b4j	k
+미미키친	14	d3f	ake	k
+반올림피자샵 김제점	14	czz	atn	k
+샌드잇	14	dm9	abd	k
+아이비	14	diy	aoy	k
+이재	14	d3m	aob	k
+임실N치즈피자	14	d1u	apn	k
+지정환임실치즈피자	14	ddm	b3i	k
+청년피자 김제점	14	d3n	ama	k
+피자나라치킨공주	14	d38	aog	k
+피자스쿨 김제점	14	d45	ap7	k
+피자에땅	14	czj	ax2	k
+마루MARU	15	d5p	a9h	k
+스퀘어앤컴퍼스	15	d4d	ani	k
+알바라카	15	d2b	ajr	k
+이브라힘호지오타	15	dfw	b6f	k
+훈미향	16	d3c	ao1	k
+낙원뷔페회관	17	cxg	aj7	k
+나드리	10	btt	asj	l
+동방식육식당	0	2ms	6s5	m
+송참봉조선동네	0	345	3aq	m
+신대화가든	0	2x9	762	m
+청포백제식당	0	2mb	6ow	m
+동학식당	10	2m6	6sj	m
+만석식당	10	2m1	6rp	m
+이평대성식당	10	2mp	6nt	m
+이평반점	11	2nr	6ti	m
+임정원	10	asv	8cm	n
+한우사랑수정소	1	cm	b26	o
+정우소머리국밥	8	wk	9oz	o
+감나무집농원	10	29g	alz	o
+닭잡아먹고오리발	10	uy	9q1	o
+신창회관	10	12w	9ql	o
+옥자네	10	wh	9mz	o
+청아한	10	xu	9pc	o
+가락장	11	vk	9p8	o
+밀라노	15	101	9qv	o
+달인왕꽈배기새마루점	4	9ta	2at	p
+엘치킨	4	ase	555	p
+마따소머리국밥 김제점	8	atg	52k	p
+죽산국수	9	ata	58c	p
+새마루왕새우종어	10	9ta	2at	p
+시골밥상	10	aqp	53t	p
+입맛대로	10	9ta	2at	p
+축제	10	arc	567	p
+해창식당	10	aqg	54e	p
+현갤러리민속카페	10	aui	53w	p
+소림성	11	at2	54t	p
+죽산반점	11	arc	567	p
+한식뷔페는그집죽산점	17	azk	4wg	p
+피향정가든	0	1ma	epd	q
+치킨하우스	4	1nj	eu3	q
+태인송원바베큐치킨	4	1m1	epy	q
+두다리목장어구이	6	1xm	f51	q
+태인횟집	6	1ms	ewo	q
+태인바지락칼국수.팥칼국수	9	1n1	ery	q
+군산아구집	10	1mj	eqz	q
+깡통에추억	10	1mt	esg	q
+대가	10	1mf	e9w	q
+대일정	10	1no	ev5	q
+뜰안채	10	1ma	ewb	q
+머거주기	10	1nu	ez0	q
+모두랑	10	1mz	eso	q
+밥먹고가식당	10	1nj	eu3	q
+백학정	10	1o2	ese	q
+셀프기사식당	10	1u0	eb5	q
+신정원한식 전문점	10	1qf	evn	q
+오성식당	10	2cu	fzr	q
+우리참순대국밥	10	1nf	exc	q
+태인가든	10	2nn	dr5	q
+푸른가든	10	1nm	eor	q
+호남식당	10	1mu	ej4	q
+황제식당	10	1nq	esz	q
+기라성	11	1v9	exc	q
+남경루	11	1mh	ere	q
+친구야분식	13	1m7	en9	q
+희망분식	13	1ns	ekf	q
+둥지	15	1pc	f2u	q
+파인마트	4	dt6	azi	r
+광활댁	10	dvb	b4s	r
+신참부대찌개	10	dua	b24	r
+산들내	13	e1d	b9s	r
+살살디저트	14	duf	b00	r
+샐러리맨	14	e0n	bf1	r
+풍차	15	e0s	bdk	r
+대흥기사식당	10	bqa	cvf	s
+만리향	11	brn	d0l	s
+북경반점	11	brn	d0l	s
+송정아시골백반	10	cul	f9v	t
+의곡식당	10	con	ev7	t
+하루애	10	cpt	ewg	t
+한초식당	10	cq5	eyi	t
+황산식당	10	cph	f1e	t
+황산정육점식당	10	cqk	eym	t
+황산반점	11	cqk	eww	t
+희망을여는황산면복지센터사회적협동조합황산북카페	13	con	esf	t

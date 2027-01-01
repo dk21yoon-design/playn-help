@@ -1,0 +1,1468 @@
+고대면|고덕면|기산동|대덕동|대호지면|도고면|득산동|면천면|방축동|배미동|봉산면|서신면|석문면|선장면|송산면|송악읍|수석동|수청동|순성면|시곡동|신인동|신창면|신평면|실옥동|안중읍|양감면|염치읍|영인면|오성면|온천동|용연동|용화동|우강면|우두동|우정읍|운산면|원당동|음봉면|음암면|읍내동|인주면|장안면|점양동|정미면|채운동|청북읍|초사동|팔탄면|팽성읍|포승읍|합덕읍|행정동|향남읍|현덕면
+고대노래연습장	23	d9c	7qg	0
+행운노래방	23	d9q	7ru	0
+체리PC	24	dd1	7p9	0
+쉼터당구장	26	d8u	7sn	0
+고대로41	29	d79	7ef	0
+매그넘	29	di7	7zu	0
+수다방	29	d9v	7nj	0
+약속다방	29	d8e	7hi	0
+카페고대런	29	d8e	7hi	0
+우유농가	29	3sa	foo	1
+그린브리즈	29	kl	10g9	2
+노커	29	ew	106v	2
+논사이하우스	29	ep	104a	2
+문카페	29	gi	zye	2
+민들레카페	29	pk	10f9	2
+법인자리	29	na	10db	2
+신정호수의좋은아침	29	qt	10d6	2
+카페아산	29	o4	10dp	2
+카페안낙	29	uq	10fv	2
+뱅뱅노래연습장	23	acj	a4k	3
+세븐노래연습장	23	ac4	adq	3
+오쏘리노래연습장	23	aco	abv	3
+정다운노래연습장	23	a9m	a4y	3
+골프PC	24	aaf	a7u	3
+프라임	24	acc	a6b	3
+당구존	26	a9j	abe	3
+산체스당구클럽	26	acj	a4k	3
+아트당구클럽	26	a97	a53	3
+휴먼존당구장	26	acl	a7a	3
+15스테이션	29	a66	a4e	3
+더핸드	29	a9j	a7w	3
+도노	29	a3h	b4i	3
+디저트39충남 당진점	29	a7o	b53	3
+메꽃로스터리커피바	29	a79	a5d	3
+바른커피람	29	a7f	a8e	3
+브리스크	29	a5s	a4h	3
+셀렉토커피당진 문예의전당점	29	a9n	ads	3
+아디스브라운	29	921	axp	3
+아보앤코	29	a75	a4b	3
+예쁘네오늘도	29	9js	bwc	3
+이디야커피충남 당진점	29	a7n	b68	3
+카페마실	29	a74	b2a	3
+카페봄봄당진 대덕점	29	a34	av6	3
+커피브라운	29	a7b	b2p	3
+키아라	29	a6s	b53	3
+포레스트	29	9le	brm	3
+한옥카페차차	29	a13	bjm	3
+호두나무CAFE	29	a5i	a8i	3
+차차차노래연습장	23	bd8	0	4
+대지다방	29	bcn	45	4
+94당구장	26	no	tfw	5
+월드당구장	26	v9	trn	5
+대박게임랜드	27	v7	tt7	5
+뽑기왕	27	sl	tow	5
+달빛정원	29	ta	ti4	5
+도고창고카페	29	8d	s4s	5
+둥지카페	29	x1	s6o	5
+솔다방	29	rx	tpc	5
+영웨이브	29	hr	s70	5
+오스벵디	29	s6	tyz	5
+이공이공	29	v1	tyh	5
+인유카페	29	rd	say	5
+초우다방	29	ro	tne	5
+추억카페	29	mr	tf7	5
+카페보리	29	ta	ti4	5
+무인카페제이	29	2mi	1008	6
+또와당구장	26	4u1	ci9	7
+갤러리타임	29	416	dpo	7
+면천가는길	29	7mm	bgb	7
+모가당	29	4xw	cvk	7
+서울다방	29	4u1	ci9	7
+수카페	29	4t8	ctx	7
+안샘가든	29	4xf	cr9	7
+우리동네커피집	29	4y9	clq	7
+자양다방	29	4yr	cph	7
+청솔카페	29	4xg	cqp	7
+카페나도미	29	4mu	cnz	7
+팝콘	29	50t	d0h	7
+하이런빌리어드클럽	26	2fz	11sz	8
+2F이프카페	29	1sh	10wi	8
+노벰벌스오븐November'sOven	29	2ie	11wy	8
+라프커피	29	14j	10ns	8
+메가엠지씨커피아산방축 사거리점	29	2hf	11mk	8
+메가엠지씨커피아산신정호점	29	1ol	10xh	8
+봄날	29	2i4	11u3	8
+블랙쿠바프리덤	29	1sz	115v	8
+빽다방아산신정호점	29	1o2	10ya	8
+샬롬	29	1bo	10ue	8
+스타벅스 아산방축DT	29	2e4	11u5	8
+신정호느티나무카페	29	zh	10hh	8
+아마르라운지신정호카페	29	1qa	10xz	8
+아마르카페신정호수점	29	1qa	10xz	8
+안녕;오늘도카페	29	2ef	11l6	8
+오브	29	1qx	10ww	8
+오션블루	29	1uk	116f	8
+오엠엠	29	2cx	11o4	8
+우즈베이커리카페	29	19d	10rz	8
+제이컴퍼니	29	25q	113v	8
+지구빵집	29	29p	11e7	8
+카페모들	29	1dg	10wm	8
+컨스턴트	29	1tj	10v0	8
+타다시카페	29	1bx	10x1	8
+벤투스당구클럽	26	2q9	zzh	9
+디디카페	29	2v5	zvd	9
+메가엠지씨커피아산배미점	29	2r8	zuk	9
+별밤	29	2tc	zke	9
+셀렉토커피아산배미점	29	2qs	1028	9
+카페루아흐	29	2p6	10eg	9
+커피타임	29	3g2	10jm	9
+백설농부	29	ow	duz	a
+궁평항노래연습장	23	s3r	e0t	b
+대성노래연습장	23	sej	e64	b
+궁평항가는길	29	s2h	e1r	b
+궁평항카페	29	s3r	e0t	b
+나우엘티케이	29	shm	e4f	b
+서신면주민자치회사회적협동조합서신노을카페	29	sc0	eua	b
+전망대카페	29	s1d	dt0	b
+초이스원	29	s45	e1h	b
+카페라무르	29	slv	e2v	b
+카페뱅크	29	s1d	dt0	b
+커피브라운	29	s57	dti	b
+행복10호	29	s1d	dt0	b
+골드노래연습장	23	k71	2kj	c
+능금노래연습장	23	hq6	6z2	c
+대지노래연습장	23	mtv	tb	c
+둘리노래연습장	23	k5s	2xw	c
+보스노래연습장	23	k7k	2w5	c
+삼봉노래연습장	23	k40	2mv	c
+석문노래연습장	23	hiw	6y5	c
+아방궁노래연습장	23	k3j	2lx	c
+열창노래연습장	23	mu0	nj	c
+오노래클럽	23	mn3	1vc	c
+장고항노래연습장	23	ll7	45x	c
+코요테노래연습장	23	k1z	2pu	c
+모아당구클럽	26	hje	6ym	c
+삼봉당구클럽	26	k5q	2wu	c
+석문당구클럽	26	j4i	71q	c
+우승당구클럽	26	k91	2gv	c
+원당구장	26	k7q	2jx	c
+갤러리카페당진이야기	29	lzs	2qq	c
+난봉구까페	29	kk9	54r	c
+달리	29	lez	4eo	c
+더카페인커피	29	hnu	6vb	c
+돌다방	29	k5u	2pf	c
+등대까페	29	lg1	4fz	c
+레트로커피아이스브라운휴게점	29	jjq	3sd	c
+메가엠지씨커피당진석문 산단점	29	j27	738	c
+무인카페24	29	k6o	2vc	c
+복돼지	29	mtl	wg	c
+브라보골프당진그늘집	29	jj2	7j9	c
+삼성다방	29	k3j	2lx	c
+상록수	29	k6a	2o1	c
+소라카페	29	mur	ui	c
+소풍가는날	29	lph	3nm	c
+수카페	29	k4r	2xv	c
+쉼	29	lus	2xd	c
+신준호카페	29	lx3	2ou	c
+쓰리봉다방	29	k1z	2pu	c
+아트바젤유니의정원	29	moe	1w1	c
+이디야당진석문산업단지점	29	jlk	7ck	c
+장고목	29	llu	4b5	c
+천씨씨커피당진석문점	29	hfk	6r4	c
+컴포즈커피당진석문점	29	hfj	6q3	c
+키피콩	29	mc2	21x	c
+펜카페	29	k5w	2sm	c
+포트라이프커피	29	k1x	2qq	c
+카페선장	29	2qa	ros	d
+컴포즈커피아산선장점	29	2t6	scs	d
+궁전노래연습장	23	fsv	evg	e
+뉴팡팡노래연습장	23	fmu	en5	e
+서울노래연습장	23	dyy	dqf	e
+세븐노래연습장	23	g1v	f32	e
+스타노래연습장	23	g8s	en4	e
+신황진이노래방	23	fti	es7	e
+오디션노래연습장	23	frb	eq9	e
+카라노래연습장	23	fs2	es1	e
+파도노래연습장	23	fo8	ep6	e
+제이엠통신	24	fsv	evg	e
+세종당구클럽	26	fr9	emo	e
+큐당구클럽	26	g8t	ens	e
+킹당구장	26	gar	ef7	e
+현대당구클럽	26	h23	fgj	e
+누니버터하우스	29	e99	dwu	e
+다카포커피	29	hga	g5b	e
+매일여기	29	gds	f5u	e
+메가MGC커피당진현대제1냉연점	29	hq0	fj7	e
+별미로스터스	29	gmv	f7h	e
+세븐다방	29	g1v	f32	e
+송산쉼터	29	dyy	dqf	e
+스토리	29	g8m	et0	e
+여기커피	29	h23	fgj	e
+연지솔뫼	29	emm	b1z	e
+이디야	29	g8s	en4	e
+이뿐여우	29	dyy	dqf	e
+카페좋은날	29	ddq	cjs	e
+커피는당진커피	29	h2a	fd2	e
+컴포즈커피당진엠코타운점	29	g90	efa	e
+컴포즈커피당진현대제철점	29	gxd	fd2	e
+7노래연습장	23	el6	ljn	f
+88노래연습장	23	ejh	lkf	f
+갤러리노래연습장	23	ejn	llw	f
+고조선노래연습장	23	e60	iv5	f
+궁노래연습장	23	eke	lk8	f
+남도노래연습장	23	ei1	m9b	f
+뉴K2노래연습장	23	eoq	lnt	f
+뉴벤츠노래연습장	23	en6	loh	f
+뉴타임노래연습장	23	enh	lld	f
+뉴텔미노래연습장	23	emg	llo	f
+뉴흥부노래연습장	23	eiq	lm4	f
+더팡팡노래연습장	23	epf	low	f
+도토리노래연습장	23	eoa	llv	f
+두바이노래연습장	23	ej5	ll3	f
+떳다노래연습장	23	ena	lm8	f
+로미오노래연습장	23	epf	low	f
+리베노래연습장	23	enh	lld	f
+브이아이피노래연습장	23	esm	lnq	f
+빵빵노래연습장	23	ek9	lix	f
+산울림노래연습장	23	edy	iw1	f
+세븐스타코인노래연습장당진송악점	23	bmj	eiz	f
+쇼킹노래연습장	23	enu	lpl	f
+수노래연습장	23	ek9	lix	f
+스타노래연습장	23	elj	ll2	f
+애플노래연습장	23	ekh	lnf	f
+앵콜노래연습장	23	eki	li8	f
+에이노래연습장	23	elj	lga	f
+에이스노래클럽	23	bo2	ete	f
+엔젤노래연습장	23	eke	lk8	f
+오케이노래연습장	23	epy	ll3	f
+은하수노래연습장	23	h5h	j1z	f
+조아노래연습장	23	glr	les	f
+짝노래연습장	23	eke	lk8	f
+짠짜라노래연습장	23	ene	lru	f
+채희노래연습장	23	eqf	lox	f
+천사노래연습장	23	efj	iuu	f
+초대노래연습장	23	gop	lh5	f
+칸노래연습장	23	emq	lku	f
+캔디노래연습장	23	gnl	lfu	f
+퀸노래연습장	23	emc	lia	f
+크크노래연습장	23	emh	lo1	f
+키스노래연습장	23	eks	lkg	f
+키스노래연습장	23	ept	lnu	f
+탬버린노래연습장	23	ei1	iyo	f
+테마노래연습장	23	enz	lms	f
+티티노래연습장	23	es3	llb	f
+패미리노래연습장	23	elj	lga	f
+필노래연습장	23	es3	llb	f
+현대노래연습장	23	emq	lku	f
+황진이노래연습장	23	gpb	lfp	f
+마우스휘날리며	24	el0	lm9	f
+제너스PC당진송악점	24	bhk	f3z	f
+호박PC게임랜트	24	bsg	fd0	f
+송악볼링센타	25	b5h	ew2	f
+1.2.3당구장	26	elv	lmt	f
+33당구클럽	26	bkr	ebg	f
+갑빌리어드클럽	26	elz	lff	f
+구슬치기당구장	26	edy	iw1	f
+굴렁쇠당구장	26	en3	lgf	f
+나이스당구클럽	26	eoq	lnt	f
+달인당구장	26	gnj	lfx	f
+송악당구클럽	26	bqt	epx	f
+신선당구클럽	26	elj	lga	f
+에이스당구장	26	elm	lhq	f
+헤쳐모여당구장	26	exi	lu4	f
+COFFEE&GRILL자바카페	29	gud	lj4	f
+공차당진기지시점	29	bog	et5	f
+그래비티	29	bhm	eeq	f
+나이써	29	brj	ell	f
+달리는커피기지시점	29	bh1	ehm	f
+더끌림	29	boi	f7h	f
+더뉴	29	bi9	f3f	f
+더트	29	eca	mb7	f
+데이앤데이당진KG스틸점	29	hvb	ipd	f
+도연다방	29	bog	ej9	f
+디저트39당진기지시점	29	boi	epb	f
+메가MGC커피당진송악점	29	ejt	ljq	f
+메가엠지씨커피당진기지시점	29	bj7	eo3	f
+볼트에이블	29	c0p	eox	f
+빽다방당진기지시점	29	biz	epi	f
+씨브리즈	29	guy	lmd	f
+아임일리터기지시점	29	bhe	epl	f
+안단테	29	el9	lpo	f
+안스카페안스갤러리&카페	29	bs0	fky	f
+알리섬커피	29	efa	j4v	f
+에이치커피	29	hle	gzy	f
+요거프레소송악복운점	29	eiq	lm4	f
+우지커피당진송악점	29	ejh	lkf	f
+위너카페	29	fif	k2i	f
+천씨씨커피당진송악점	29	e78	iqd	f
+카페미탁	29	bgr	f21	f
+카페뷰	29	hvt	ihq	f
+카페인공작소	29	cks	fa3	f
+카페투유	29	bh0	f3x	f
+카페한나루	29	guk	llj	f
+커피베네치아	29	el0	lha	f
+커피볶는맘	29	edr	lje	f
+커피하우스	29	bwy	epy	f
+컴포즈커피당진기지시점	29	bor	euf	f
+컴포즈커피당진송악점	29	ej5	ll3	f
+토프레소송악점	29	eks	lkg	f
+투썸플레이스기지시점	29	bhe	epl	f
+하이커피	29	hkb	h2b	f
+한나의하루	29	bgd	ehi	f
+카페티오	29	28o	4t	g
+개코노래타운	23	bhh	b5s	h
+노래클럽 코리아	23	bhg	b2c	h
+더보이스동전노래연습장	23	bhh	b5s	h
+락휴노래타운	23	bhh	b42	h
+명품노래타운	23	bhg	b2c	h
+에쿠스노래연습장	23	bhh	b5s	h
+탑노래클럽	23	bgi	b2d	h
+골드PC	24	bg8	b3p	h
+원PC	24	bhh	b42	h
+제로백피씨당진 터미널점	24	bgi	b2d	h
+해나루볼링장	25	avq	ayg	h
+빵빵오락실	27	bgi	b1n	h
+뽑아핑당진 수청점	27	ahx	bt1	h
+팡팡게임장	27	bex	b48	h
+공차당진 터미널점	29	bhg	b0u	h
+꽃다방아늑	29	ams	avy	h
+달꽃다방 당진점	29	aq6	bpz	h
+더커피볶는집	29	bhh	b42	h
+로로	29	aax	b8b	h
+리틀포레스트리포 2호점	29	ahj	b8k	h
+메가엠지씨당진 터미널점	29	bhg	b2c	h
+메가엠지씨커피당진수청2지구점	29	ahx	bt1	h
+모리커피당진신터점	29	bhg	b0u	h
+모리커피당진호반써밋점	29	aht	bly	h
+버터풀앤크리멀러스당진 수청점	29	bfq	biu	h
+빽다방당진 터미널점	29	bhg	b0v	h
+상록수	29	a6p	aw8	h
+스타벅스 당진시청	29	afy	b68	h
+시청앞	29	amv	axi	h
+시청앞카페	29	amw	axh	h
+엔커피	29	af1	b4x	h
+우지커피당진동부센트레빌점	29	bcx	bj3	h
+이디야	29	bfb	b5u	h
+이지커피	29	a3y	buz	h
+제이로그	29	adi	b4w	h
+카리스카페	29	adi	b4w	h
+카페로우	29	9ow	chf	h
+카페아이갓에브리씽당진 시청점	29	akx	b2l	h
+카페오운	29	ak5	avv	h
+커피파는곳	29	ano	aw7	h
+커피폴폴	29	a7p	aue	h
+컴포즈당진수청호반점	29	ag2	blw	h
+컴포즈커피당진센트레빌점	29	bby	bfp	h
+컴포즈커피당진피노플레이트점	29	ad0	b3f	h
+코코쿠키	29	a6w	auj	h
+터미널	29	bgi	b2d	h
+투썸플레이스당진 수청점	29	ag1	bka	h
+투썸플레이스당진 시청점	29	a9u	b6l	h
+파스쿠찌당진 시청점	29	aj8	axi	h
+할리스커피당진 시청점	29	af1	b4x	h
+호두벅스	29	bjs	b1g	h
+당진승마장-전통문화승마체험장	26	6mr	eqg	i
+귀빈다방	29	6y2	gb7	i
+그려	29	6zo	gda	i
+그리심	29	5az	jut	i
+땡큐카페	29	8go	dbl	i
+라플로리	29	9js	cuq	i
+말보구	29	6mr	eqg	i
+미미	29	71p	g98	i
+미미커피방앗간	29	7dq	fq3	i
+쉼카페	29	6xk	gal	i
+아트카페세실	29	81f	e1k	i
+카페베리파이브	29	817	hf2	i
+타타스베이글 당진점	29	9gt	d64	i
+조이노래연습장	23	bkr	e6m	j
+가브리엘당구장	26	blf	dyo	j
+더끌림	29	bpj	e1g	j
+디저트39당진시곡점	29	bk3	dtz	j
+레이싱월드키즈카페	29	bpd	dxd	j
+스타벅스 당진시곡DT	29	bl5	e0p	j
+오제이카페	29	b1k	c9e	j
+요거프레소	29	bny	dyg	j
+지오시카페 당진점	29	bj7	e55	j
+카페마디	29	bo6	ccs	j
+커피만나	29	bgn	e70	j
+필-베이스볼실내야구연습장	26	s	11xk	k
+동해물과만물백두산이카페	29	hd	11o3	k
+블루포레스트	29	al	111a	k
+카페브라운	29	83	10it	k
+카페심벌즈	29	0	10uv	k
+대학로노래방	23	1vf	xed	l
+대학로노래연습장	23	1vf	xed	l
+동경노래연습장	23	2y6	yzc	l
+라이브노래연습장	23	1xh	xbu	l
+럭셔리연노래연습장	23	2cu	z3a	l
+로데오노래연습장	23	1p1	x8k	l
+브이아이피노래연습장	23	1m6	x8z	l
+사오정노래연습장	23	3f7	y3i	l
+세븐스타코인노래연습장순천향대학교점	23	1no	xb5	l
+엠지코인노래연습장	23	1mr	xa1	l
+코인싱어멀티오락실	23	1ll	xbg	l
+코코노래연습장	23	1xf	xdb	l
+갤럭시PC방	24	1kx	xbl	l
+더캠프PC방순천향대점	24	1ll	xbg	l
+업PC카페아산 신창점	24	2d3	z5v	l
+해피로PC방아산남성점	24	2y6	yzc	l
+브래그볼링장	25	22a	xd7	l
+민당구클럽	26	35g	ysb	l
+블루당구장	26	1i8	xdy	l
+아산가브리엘당구클럽	26	320	z36	l
+알따일당구장	26	1ul	xdy	l
+왕당구장	26	312	z4n	l
+제이2당구클럽	26	2d3	z5v	l
+15번가에비뉴	29	1ag	xjp	l
+고고쓰	29	1mj	x72	l
+공차아산순천향대점	29	1ng	x9g	l
+그라찌에순천향대피닉스 광장점	29	17l	wwy	l
+그라찌에커피 전문점	29	17l	wwy	l
+글로우	29	1vr	xdp	l
+더블유앤컬쳐	29	2hg	x6w	l
+루나트리카페	29	1cb	xn1	l
+메가엠지씨커피신아산모아엘가 2차점	29	2hq	yrh	l
+메가엠지씨커피아산신창 코아루점	29	2wm	yv1	l
+빽다방아산 신창점	29	2y6	yzc	l
+빽다방아산순천향대학교점	29	1ll	xbg	l
+성우하이텍매점	29	3cg	why	l
+시킴	29	nk	zmt	l
+어굿플레이스학생회관	29	1c4	x3y	l
+어굿플레이스향설관	29	17l	wwy	l
+에이루트	29	1lq	x8a	l
+엘로이	29	31o	yuz	l
+예닮약선차공방카페	29	2hg	yho	l
+웜사이트온양	29	p9	zwc	l
+유캔두잇아산순천향대점	29	1vr	xdp	l
+카페벅헤드	29	35j	z35	l
+카페별	29	1kt	x7p	l
+카페서울	29	1uc	xc0	l
+카페인중독아산 신창점	29	2nw	ylp	l
+카페짙은	29	p9	zl3	l
+컴포즈커피아산순천향대점	29	1mr	x88	l
+투썸플레이스아산 신창점	29	33e	z6k	l
+티파니정원	29	1lw	xaj	l
+파스쿠찌아산신정호점	29	op	ztu	l
+풍전에프앤비그라찌에순천향대학교향설2관점	29	17l	wwy	l
+하삼동커피아산 신창점	29	2y1	z1a	l
+노래일발장전노래연습장	23	ajq	oxn	m
+라이브노래연습장	23	9rr	jcr	m
+명가노래연습장	23	9yp	j6q	m
+아람브라노래연습장	23	ale	oum	m
+조아조아노래연습장	23	ac5	osa	m
+파티노래연습장	23	a6s	kxi	m
+남산PC방	24	9rh	lcz	m
+더캠PC방	24	a2w	jme	m
+마카오PC방	24	972	jbp	m
+아이센스리그PC당진 신평점	24	a6f	jno	m
+코인싱어	24	9iw	lep	m
+해피PC방	24	9qd	jau	m
+행운게임랜드	24	a4b	kud	m
+신평볼링장	25	a20	ka3	m
+마이큐당구클럽	26	9te	jee	m
+세한당구클럽	26	9jc	lcm	m
+신평당구장	26	a57	jrj	m
+스위트원	27	aoh	oqg	m
+체리게임랜드	27	amg	oqa	m
+갗누리공방카페	29	c4b	o3q	m
+거산카페	29	9r8	j9x	m
+광일	29	cxg	nxa	m
+금천리430-3	29	agp	kps	m
+나나	29	ak7	orc	m
+눈꽃사랑	29	aj7	os7	m
+대호다방	29	a3n	l3b	m
+더그늘	29	eup	nil	m
+로드1950	29	cpr	nxs	m
+망고식스행담도점	29	eiz	np9	m
+메가엠지씨커피당진 신평점	29	9ra	je3	m
+바다가보이는카페	29	c5h	o3p	m
+바다다	29	byd	o34	m
+보담꽃차	29	8t7	l4p	m
+블루포트세한대학교당진캠퍼스점	29	9j2	lh1	m
+빽다방당진 신평점	29	9s1	jdb	m
+삽교천무인카페	29	ajq	oxn	m
+상오리사무소	29	896	jsa	m
+셀렉토커피 신평점	29	9yv	ji9	m
+써니커피	29	ap9	opt	m
+썸씽	29	9ve	l9d	m
+아라	29	c32	o2u	m
+안도커피	29	9j0	lc1	m
+앵무세상	29	amv	osg	m
+양우지에이양우GA	29	eup	nil	m
+에이치디디	29	akz	owb	m
+엔제리너스행담도점 모다아울렛	29	eiz	np9	m
+오이씨커피매니아	29	a2w	jme	m
+이디야충남 신평점	29	9y1	jhu	m
+작은커피나무	29	aot	oqv	m
+제주스삽교천점	29	aq3	ooi	m
+진커피숍	29	a49	kr5	m
+청자다방 신평점	29	9wr	jin	m
+카페191	29	9r9	n3p	m
+카페;빈	29	a5i	l0v	m
+카페구월	29	aj7	os7	m
+카페금천	29	a50	kiv	m
+카페다온	29	9t1	jg3	m
+카페인	29	aot	oqv	m
+커피랜드	29	ali	ooz	m
+커피베이삽교호점	29	all	ows	m
+컴포즈커피당진 신평점	29	9p0	jb7	m
+콩다방	29	a44	krj	m
+파스쿠찌행담도휴게소점	29	eup	nil	m
+하이치치	29	a3m	ocz	m
+해어름지점주	29	dpa	nh1	m
+허그	29	aoh	oqg	m
+홍콩다방행담도휴게소점	29	eup	nil	m
+골든벨노래연습장	23	2xb	120q	n
+빌리월드	26	2mh	11vz	n
+가배지안정	29	32y	11wh	n
+안단테	29	3ai	11lw	n
+조은베이커리&카페	29	2ly	11w1	n
+카페미엘	29	2pe	11gj	n
+카페쉼	29	2w0	11uo	n
+쿱쿱	29	2xc	11zl	n
+화란공방카페	29	34w	1146	n
+가빈노래연습장	23	hvy	wss	o
+고래노래연습장	23	i7f	x16	o
+궁전노래연습장	23	i08	wsm	o
+락휴노래연습장	23	hss	wui	o
+루나노래뮤비방	23	hoe	x87	o
+맘모스노래방	23	i6l	wx2	o
+명품노래연습장	23	i5v	x2g	o
+백합노래뮤비방	23	hzb	wtc	o
+별밤지기노래연습장	23	hf1	wgn	o
+별밤지기노래연습장	23	hqu	x84	o
+빼빼로노래연습장	23	hsd	wva	o
+스카이노래연습장	23	hrc	wvl	o
+썬노래연습장	23	hpu	x7h	o
+썸노래홀	23	i7j	x2c	o
+엘파소노래연습장	23	i25	wrn	o
+연인노래연습장	23	i7h	x00	o
+영창노래연습장	23	i72	x27	o
+자매노래연습장	23	hya	wsc	o
+주노노래방	23	hhr	wc2	o
+짱노래연습장	23	hqv	wux	o
+청노래뮤비방	23	i2r	ws9	o
+킹스타노래뮤비방	23	i36	wtb	o
+테크노노래연습장	23	hrl	wtj	o
+티티노래연습장	23	hya	wsc	o
+팝필드코인노래연습장	23	hhr	wc2	o
+포텐코인노래연습장	23	hht	wdy	o
+픽미코인노래연습장 안중점	23	hg2	whh	o
+한판노래연습장	23	hy4	wwl	o
+허니노래연습장	23	hh9	wc2	o
+황제1노래연습장	23	hzm	wtz	o
+라이온PC안중 터미널점	24	hft	whz	o
+스타덤PC써니 안중점	24	hhr	wc2	o
+이에프씨PC카페	24	hrx	wvz	o
+카인PC	24	hhr	wc2	o
+팀플레이피씨방	24	hf1	wgn	o
+피식PC	24	hg1	wc1	o
+강산볼링센터	25	i6q	x0q	o
+2층당구장	26	i73	wun	o
+구슬당구장	26	hqa	vw9	o
+그랜드당구장	26	i4x	wv2	o
+디에스당구클럽	26	hsd	wva	o
+로또당구장	26	hfu	wa2	o
+로시당구클럽	26	hgm	wgh	o
+루키당구장	26	hht	wdy	o
+비바당구클럽	26	hfu	wa2	o
+송담당구클럽	26	hof	x88	o
+안중당구장	26	hgy	wfu	o
+오렌지대대당구클럽	26	he3	wft	o
+오렌지중대클럽	26	he3	wft	o
+우리동네당구장	26	hr6	x8a	o
+원포인트당구클럽	26	hhr	wc2	o
+럭키게임랜드	27	i8s	x50	o
+뽑기신	27	hhr	wc2	o
+탑게임랜드	27	i8i	x3m	o
+터미널게임장	27	hf1	wgn	o
+피식오락실	27	hgg	wc1	o
+더홀릭보드게임카페 안중점	28	hhs	wd6	o
+Cafe산책	29	k0v	vai	o
+감성커피평택 안중점	29	htf	x69	o
+강남다방	29	i05	wu4	o
+공차평택 안중점	29	hwr	why	o
+규현공예세상	29	i4s	wte	o
+까로치아 안중점	29	hn3	wzg	o
+나나다방	29	i0q	wqy	o
+나예다락	29	hjv	wx3	o
+노릇노릇	29	hkl	wxm	o
+다낭다방	29	i57	x2a	o
+다소니	29	i1r	wv7	o
+다옴	29	hu5	x6i	o
+달리는커피평택 안중점	29	i84	vvj	o
+더벤티	29	hgi	w5m	o
+데이트	29	i71	wc6	o
+딸기다방	29	i1e	wu2	o
+램스카페	29	ibj	xbj	o
+레인바우 평택점	29	ig0	wd5	o
+로드	29	hs0	wu9	o
+로타리다방	29	i0u	wrc	o
+린넨스토리	29	hoc	x2b	o
+멍토피아	29	k2z	yg6	o
+메가엠지씨커피평택 안중점	29	hww	wjh	o
+메가엠지씨커피평택안중송담점	29	hjc	ww5	o
+메가엠지씨커피평택안중현화점	29	hhs	wd6	o
+메디오늘	29	hf4	wt0	o
+미원갤러리카페	29	i3i	wr6	o
+바리	29	kjp	y5b	o
+벌크커피평택 안중점	29	hhr	wc2	o
+블랑쉬르	29	h8j	wtm	o
+빌리엔젤평택 안중점	29	hd5	wpm	o
+빵공원벨꾸르/정진원의커피볶는집 안중점	29	hgv	wa5	o
+빽다방평택 안중점	29	hgi	w5m	o
+서양밥집	29	hk8	wxe	o
+서울다방	29	hys	wuc	o
+석류나드리호프커피	29	i6j	wxu	o
+설다방	29	i6e	wvb	o
+설빙 안중점	29	hgi	w5m	o
+셀렉토커피평택 안중점	29	hgl	wfi	o
+솔다방	29	i69	wtj	o
+솜	29	hn5	wq1	o
+수연다방	29	hxg	wv5	o
+숨	29	i52	whh	o
+스위트피	29	hpj	wo5	o
+스타벅스	29	idp	vpr	o
+스타벅스 평택안중DT	29	idp	vpr	o
+스타벅스 평택안중서동대로DT	29	ida	xvk	o
+시에스타	29	i0g	vwt	o
+썬다방	29	i0q	wq7	o
+아이오	29	hho	wru	o
+아이캔커피 안중점	29	hly	wx7	o
+아티블랑안중농협하나로마트점	29	h9a	wny	o
+애인다방	29	hyg	ww0	o
+양지다방	29	i2u	ww4	o
+양촌리다방	29	i26	wrn	o
+어나더랜드	29	k37	vec	o
+에그카페안중지점	29	hu4	x3t	o
+에반스티하우스	29	gjn	ybv	o
+엣지846	29	hg5	wra	o
+예그리나	29	iob	yo2	o
+오또도넛	29	hkl	wxm	o
+오렌티오커피숍	29	hfq	wth	o
+이디야안중백 병원점	29	jcm	z7g	o
+이디야평택안중 홈플러스점	29	iby	vy2	o
+이승희의더치커피	29	hp6	wq6	o
+장미다방	29	i6e	wvb	o
+정다방	29	i4g	wwk	o
+조인스	29	hn3	wzg	o
+쥬시평택 안중점	29	hx2	wiu	o
+쥬씨차얌평택 안중점	29	hx2	wiu	o
+지예네커피	29	hyi	wo9	o
+차케	29	hpt	wzo	o
+천사다방	29	i17	wrl	o
+천씨씨커피평택 안중점	29	hle	wy6	o
+천씨씨커피평택안중 시장점	29	i0y	wmc	o
+첼리다방	29	i4f	wv2	o
+카툰명가	29	ht0	x4c	o
+카페가와사키	29	hj9	xf5	o
+카페공작	29	j3s	z4n	o
+카페노들	29	iw5	ww6	o
+카페노을	29	hf4	wt0	o
+카페수다	29	iae	wdy	o
+카페스페이스	29	hgi	w5m	o
+카페온실	29	hn3	wuj	o
+카페티버즈 안중점	29	hp5	x0v	o
+카페헨리	29	hvp	wri	o
+커스텀커피평택 안중점	29	hdm	wop	o
+커피마마평택현화점	29	hxs	wle	o
+커피삼촌무인카페 안중점	29	i3l	ww8	o
+커피상점 안중점	29	i4b	wff	o
+커피하루	29	hr5	wmg	o
+컴포즈커피평택안중 터미널점	29	hft	whz	o
+코히	29	hgd	wqt	o
+쿠르토스평택 안중점	29	hlm	x9g	o
+토마토	29	i53	wxu	o
+투썸플레이스	29	hha	wdx	o
+팔공티 안중점	29	hh9	wc2	o
+포인원	29	i48	ww7	o
+하루다	29	i1h	wol	o
+하트다방	29	i8a	x32	o
+해쉬커피평택안중송담점	29	hof	x88	o
+해피빈행복한카페	29	hl2	z0x	o
+햇살다방	29	i73	wun	o
+행운커피호프	29	hnk	wsp	o
+호수다방	29	i7b	ww5	o
+황금다방	29	i78	x54	o
+대성노래연습장	23	sip	11yl	p
+채플린노래연습장	23	pvy	xtl	p
+향수노래연습장	23	siz	11zb	p
+황진이노래연습장	23	pc6	y5w	p
+퍼펙트PC	24	ozj	zyb	p
+큐당구장	26	pas	y1q	p
+감성커피화성송산리점	29	r8h	11bf	p
+라운지카페	29	qbw	z1l	p
+메가엠지씨커피화성양감산업단지점	29	o4g	xmc	p
+수연다방	29	pvs	xwh	p
+일이이오	29	rb0	11h7	p
+제이엔제이커피	29	s64	113u	p
+카페루나로	29	pcs	ycd	p
+카페소풍	29	psy	zub	p
+카페투온	29	owc	xp0	p
+커피베이화성양감점	29	pc3	y7k	p
+블라썸	29	4uh	10w0	q
+소소한	29	4vt	1091	q
+피노스카페	29	5ne	110v	q
+고레노래연습장	23	7zl	ytj	r
+라이브노래연습장	23	815	yq9	r
+훈PC	24	869	ynx	r
+만석당구장	26	82f	yob	r
+까페해달	29	81t	wsm	r
+뜰방	29	7wc	yxn	r
+문솔커피&토스트	29	a3f	10bw	r
+산이랑	29	7o9	z2x	r
+웰푸드팜	29	98t	wpp	r
+카페29번길	29	7wm	z61	r
+카페영인산새벽별	29	7ob	zae	r
+카페피트	29	8kj	x1o	r
+커피와도자기	29	7u7	z24	r
+커피커피	29	7wy	yyy	r
+커피향	29	9no	x85	r
+프랭크니스Frankness	29	7m6	yqq	r
+앗싸노래연습장	23	jp8	112l	s
+필노래연습장	23	jpu	113w	s
+한일노래연습장	23	jq3	109g	s
+킹당구장	26	joc	112t	s
+황실당구클럽	26	jnw	1100	s
+공간길1	29	hy0	10dw	s
+그래비티	29	i4n	10fa	s
+노아커피	29	jpc	110q	s
+리버타워4층투썸플레이스	29	ijq	10xy	s
+사명	29	ijq	10xy	s
+삼진	29	hy0	10dw	s
+아카이브	29	i8w	10n2	s
+우지커피평택 오성점	29	jow	1164	s
+카페러빗	29	l0y	ye8	s
+화목커피숍카페	29	jnw	1100	s
+015B노래연습장	23	2tx	12do	t
+꿈돌이노래연습장	23	20f	12d0	t
+두현노래방	23	2n8	12ch	t
+드래곤노래연습장	23	2ph	126x	t
+에쿠스노래연습장	23	1zb	12cp	t
+나와PC게임장	24	1zl	127w	t
+놀러와PC게임랜드	24	1zn	12bt	t
+도파밍PC방	24	332	120t	t
+돌PC	24	2t1	125c	t
+마카오PC존	24	2pi	1299	t
+하이클래스PC방	24	2n9	1295	t
+골드당구장	26	33l	1239	t
+뉴월드당구장	26	2ph	126x	t
+드림당구클럽	26	2m6	12cd	t
+썬당구장	26	1vn	124b	t
+청춘당구장	26	2c8	129i	t
+케이빌리어즈포켓클럽	26	1zn	12bt	t
+동네게임장	27	26o	12aw	t
+땡벌게임랜드	27	1zl	12bt	t
+스타게임장	27	2lu	129p	t
+가나다방	29	2sj	127d	t
+나누어드림협동조합	29	29q	120s	t
+노이베이크샵	29	1wt	12bz	t
+롱블랙커피	29	240	12dz	t
+메가엠지씨커피아산반도미소지움점	29	33i	122j	t
+메가엠지씨커피아산온양중점	29	1ue	1285	t
+바이크랩	29	2ad	127g	t
+섹시다방	29	1ux	127a	t
+소녀다방	29	20p	12e3	t
+손수하다	29	2su	124v	t
+스타킹다방	29	1yf	12db	t
+애인다방	29	1yf	12db	t
+얼짱	29	1yf	12db	t
+여대생다방	29	2rj	127z	t
+이디야커피아산온 천동점	29	33a	121f	t
+작은풍경	29	287	125z	t
+카페모두별	29	29q	120s	t
+카페봄	29	378	121k	t
+카페피카	29	2vo	12dl	t
+커피예술	29	2qn	12cc	t
+코히숍	29	2to	127a	t
+티하우스다연	29	2pr	12cc	t
+파스쿠찌온양점	29	29s	12cv	t
+프리카페	29	1w8	124c	t
+바끼야	29	8pv	8ml	u
+커피엔정원	29	90n	8dx	u
+황제노래연습장	23	1es	120g	v
+드래곤볼	25	1sy	124l	v
+훼미리볼링장	25	21d	127n	v
+비비당구클럽	26	1uf	122q	v
+씨에스당구장	26	1es	120g	v
+과만카페	29	1wk	1236	v
+더벤티아산용화점	29	1sa	12a5	v
+도자기굽는정카페	29	177	123k	v
+메가엠지씨커피아산용화재활 병원점	29	121	121x	v
+빽다방아산온중로점	29	1qa	125r	v
+사우	29	20h	1206	v
+에브리원트	29	1o5	124i	v
+오틔움	29	20h	1206	v
+온정찻집	29	1t6	1270	v
+이씨네커피	29	1h5	120n	v
+인사동전통찻집	29	1e3	11za	v
+카페인24아산온천 마을점	29	1oe	12di	v
+플랜제로	29	1hy	1206	v
+데니스커피	29	4aw	leu	w
+정원다실	29	4j3	lnz	w
+토프레소	29	4n5	l3z	w
+피씨게임랜드	24	bgx	a0y	x
+국민짱노래연습장	23	o0v	mip	y
+명품노래연습장	23	pgb	ob8	y
+불티노래연습장	23	ph4	oeu	y
+서영노래연습장	23	plp	ok1	y
+석수노래연습장	23	pgp	ocm	y
+신세계노래연습장	23	pjr	of0	y
+쎄븐노래연습장	23	pho	oe2	y
+애플노래연습장	23	pjn	odm	y
+일번지노래광장	23	pjm	oh2	y
+찬스노래연습장	23	piq	ocw	y
+코끼리노래연습장	23	pfe	o5i	y
+코인노래연습장	23	pk9	ok7	y
+아이비스PC방화성조암점	24	pk9	ok7	y
+조암PC	24	pj3	ofc	y
+고향당구장	26	si3	o9y	y
+버들로당구장	26	rl8	nde	y
+아시아당구클럽	26	pfz	o9h	y
+에스비에스당구장	26	phe	oeg	y
+카렌스당구장	26	o2r	mml	y
+캐롬당구장	26	pk9	ok7	y
+킹당구장	26	pla	okb	y
+스타게임랜드	27	pk9	ok7	y
+잘뽀바	27	pkc	ofi	y
+13월	29	ptf	oqb	y
+감성커피화성매향스퀘어	29	mwh	kea	y
+공작카페	29	pjr	of0	y
+구인다방	29	pls	ohz	y
+금란다방카페	29	pi8	oeb	y
+노을다방	29	pjb	oja	y
+다라산길cafe	29	nmy	l5a	y
+달콤한지공방카페	29	pam	ngx	y
+더블빈	29	pz0	orx	y
+더오름	29	pxt	of1	y
+도담도담	29	pw2	o53	y
+디디커피	29	mlr	mmf	y
+로뎀카페	29	qzx	l2x	y
+로뎀카페	29	pne	odo	y
+매향리카페	29	ltx	ixz	y
+메일빈24	29	l7i	mli	y
+벌떼다방	29	ph2	oc2	y
+붕어빵&커피	29	pkn	oev	y
+비발디카페	29	ps5	oou	y
+석수다방	29	pgp	ocm	y
+수카페	29	pjn	og1	y
+숲속족욕카페	29	sn8	mei	y
+스트렝스커피 화성점	29	l93	mfu	y
+씨포케익	29	ndw	l9l	y
+오캄커피	29	s65	p8n	y
+왕자다방&카페	29	pho	oe2	y
+요거프레소화성우정점	29	s6q	ous	y
+우정다방	29	sho	mka	y
+원웨이카페	29	o23	lu6	y
+윈썸	29	q0a	p0j	y
+이디야커피화성우정화산점	29	oej	nmm	y
+이디야화성조암점	29	pg0	oav	y
+자매다방카페	29	piz	ohy	y
+정카페	29	pl7	ojj	y
+제주별하커피	29	pcu	o7i	y
+카페on온	29	prx	or3	y
+카페우디	29	o2r	mml	y
+카페테라랩	29	pel	o7v	y
+카페휴	29	sl9	mln	y
+커피마마퀸	29	pvk	op6	y
+커피베이화성드림파크점	29	mnx	k1i	y
+커피에반하다	29	pek	o68	y
+커피이십센치화성조암점	29	ppr	ogc	y
+컴포즈커피화성드림파크점	29	mxs	ke4	y
+컴포즈커피화성조암점	29	ppq	oha	y
+쿠니카페	29	lsm	ixf	y
+터미널다방	29	pfh	o6x	y
+테라커피	29	n7r	jyo	y
+포르투나	29	o8t	mb0	y
+풀향기	29	pm3	oj2	y
+하트	29	pkp	ogk	y
+할리스커피화성조암점	29	psw	o54	y
+행복다방	29	pfz	o9h	y
+호수카페	29	pjk	oeq	y
+화성치즈학교	29	mrw	k01	y
+여미당구장	26	4db	6ae	z
+다솜비어	29	4hv	6b5	z
+더리터서산운산점	29	4i4	6bh	z
+수다방꽃	29	4e7	6bu	z
+숨표	29	1wm	9kb	z
+여미갤러리	29	58t	5zi	z
+용유지북카페	29	x4	5dk	z
+초록예술공원소카페	29	2dz	5be	z
+카페브라운	29	4he	6d5	z
+카페알리움	29	1ae	30s	z
+커피마테르	29	4je	64a	z
+한가로이	29	5v	4zw	z
+향기를보다	29	gj	7vx	z
+흰당나귀	29	sn	4jp	z
+뿅뿅닷컴게임빌리지	27	btc	b3r	10
+더쉘터	29	c4q	azd	10
+데이롱카페당진한라비발디점	29	bwm	av9	10
+디저트부부85	29	btr	at9	10
+벌크커피당진점 롯데마트	29	btc	b3r	10
+블랑	29	bh9	aqi	10
+카페글렌당진원당점	29	bzh	azp	10
+카페돼펭	29	bfo	apr	10
+카페우리	29	byj	b1p	10
+카페이륜당 당진점	29	bvs	b6h	10
+아산온천당구클럽	26	7r4	111v	11
+미미푸드	29	7wx	10pk	11
+카페.오늘	29	7r9	10x1	11
+중앙노래연습장	23	2tr	cy	12
+원투당구장	26	2ua	cl	12
+다온카페	29	3nz	15a	12
+레헴커피	29	2le	jv	12
+브릭스	29	2pv	f4	12
+에셀카페	29	30c	nf	12
+이디야커피서산 음암점	29	2uh	8n	12
+카페사계절	29	sz	4p	12
+쿠치아	29	2c3	yb	12
+고고씽노래연습장	23	atv	9r3	13
+구찌노래연습장	23	bht	9x3	13
+뉴럭셔리질러존노래연습장	23	bgw	9wn	13
+락코인노래연습장	23	anm	adn	13
+락휴코인노래연습장	23	bid	9wo	13
+별노래연습장	23	az9	9zg	13
+썬노래방	23	aou	aj2	13
+아이디코인노래연습장 당진점	23	b1n	a3i	13
+에이명품노래연습장	23	apm	ag8	13
+용궁노래연습장	23	asr	9td	13
+이판사판노래연습장	23	aqo	9oj	13
+짠짜라노래연습장	23	axh	9uo	13
+칼라노래연습장	23	axd	9t1	13
+케이팝동전노래연습장	23	at8	9su	13
+판타스틱코인노래연습장당진 읍내점	23	ay3	9va	13
+풍림노래연습장	23	b1i	aex	13
+하모니노래연습장	23	az8	af1	13
+하트노래연습장	23	av2	9sw	13
+행복노래광장	23	ao7	9ug	13
+홀릭노래연습장	23	bi0	9xf	13
+훼미리노래연습장	23	bbh	a4p	13
+그린PC	24	ahd	aew	13
+다드림PC	24	b08	adr	13
+마스터PC카페	24	ahe	af0	13
+만땅PC	24	b9v	a61	13
+스타PC	24	aon	9nu	13
+스타덤PC방	24	az9	9zg	13
+스토리와우PC	24	b5z	a7a	13
+애플PC방	24	ahn	adn	13
+오셀롯PC당진 읍내점	24	ans	ak8	13
+웅이네PC	24	b5j	9s0	13
+원PC	24	be8	9ys	13
+지존PC방	24	aqg	9nw	13
+캠프PC방당진 본점	24	b5k	9l5	13
+크라우드PC당진 본점	24	atd	9tp	13
+프리미엄1987PC	24	aou	afy	13
+대호볼링센터	25	aix	a2q	13
+대호볼링장	25	aix	a2q	13
+1;2;3당구장	26	b7g	9pk	13
+노블당구클럽	26	bht	9x3	13
+두꺼비당구클럽	26	bjc	9x2	13
+미인당구장	26	ag7	a2d	13
+벽산당구클럽	26	b8x	9zu	13
+브레통대대클럽	26	b8x	9zu	13
+수	26	ano	ado	13
+스타당구	26	az9	9zg	13
+아지트당구클럽	26	aqs	9u8	13
+에이스당구클럽	26	bij	9x1	13
+큐당구장	26	anm	adn	13
+킹당구클럽	26	aod	9mc	13
+스타멀티게임장	27	bha	9xg	13
+와오락실	27	b39	a82	13
+크로바게임랜드	27	asq	9na	13
+토이랜드	27	ay3	9va	13
+토이랜드	27	bah	9pw	13
+보드별보드게임카페	28	ay2	9w1	13
+감성커피당진 읍내점	29	amr	acl	13
+골목다방	29	aoz	9lp	13
+꽃소리BLOSSOM	29	b1z	a35	13
+끌레르	29	b5z	ab2	13
+나히차	29	awx	9v2	13
+더벤티	29	awx	9v2	13
+돌체비타	29	b2p	aha	13
+디저트39당진 문예의전당점	29	ag9	aey	13
+디저트스푼	29	b3d	9sc	13
+러버스커피 당진점	29	ay5	9vy	13
+레이키	29	at9	9l1	13
+록시드갸토	29	apk	aik	13
+망고다방카페	29	apd	9rj	13
+메가엠지씨커피당진 문예의전당점	29	ans	ak8	13
+메가엠지씨커피당진 읍내점	29	avy	9ug	13
+메가엠지씨커피당진 푸르지오점	29	b9q	9p3	13
+메가엠지씨커피당진읍내 신성점	29	b4v	a88	13
+멜로우테일	29	aya	a1r	13
+명다방	29	api	9vs	13
+별무리	29	aql	9qo	13
+봉명동내커피	29	b8y	aam	13
+빙동댕 당진점	29	aox	al9	13
+빙수팡	29	aim	af7	13
+빽다방당진 문예의전당점	29	ant	ajj	13
+빽다방당진 읍내점	29	axh	9uo	13
+쁨쁨	29	av2	ajq	13
+살라지살리	29	b1u	9x1	13
+서해다방	29	ar3	9s3	13
+석류다방카페	29	akn	9to	13
+세븐카페	29	bhe	9w3	13
+슈가	29	avw	9tl	13
+스타벅스 당진문예의전당	29	aou	ajo	13
+시나브로	29	b1g	9yc	13
+썸.카페.다방	29	arf	9qy	13
+아리랑카페다방	29	aqn	9x4	13
+아미노카페	29	asz	9t4	13
+아미카페	29	b5d	a08	13
+아이캔커피 당진점	29	aub	aev	13
+약속다방	29	azv	9ve	13
+업소명없음	29	aix	9wu	13
+엔빵커피	29	bgr	9yb	13
+여우다방	29	aq3	9rh	13
+연지다방	29	aq3	9vx	13
+영아다방카페	29	ao1	9s6	13
+오거리다방카페	29	aq0	9sq	13
+오늘도미쁘다	29	b4r	a85	13
+오렌지카페다방	29	aou	9p4	13
+옥카페	29	arf	9qy	13
+우연다방	29	ap9	9qe	13
+유림다방	29	amb	9xp	13
+유월애	29	b66	a5h	13
+읍천리382 당진점	29	ans	aiy	13
+이디야읍 내동점	29	b5r	aa3	13
+인도그	29	bd3	9w8	13
+자유커피	29	anj	a1f	13
+제일다방	29	ap7	9pb	13
+주라봉베이크	29	b44	ag6	13
+지로스터	29	b49	ab4	13
+짱구카페	29	ane	9r6	13
+첫다방	29	ar8	9ut	13
+청자다방당진 1호점	29	aev	a44	13
+초롱카페	29	arf	9qy	13
+초원다방카페	29	asc	9rv	13
+카페8683	29	ajm	ahx	13
+카페다율	29	bga	9xb	13
+카페스토리	29	atk	9j4	13
+카페요아정 당진점	29	b1o	9zs	13
+카페인중독충남 당진점	29	at9	9l1	13
+커피나무	29	awn	a27	13
+커피박	29	ap1	a1w	13
+커피베이당진 읍내점	29	aqn	9v2	13
+커피콩	29	alb	9th	13
+커피팡 당진점	29	aim	af7	13
+컴포즈커피당진 문예의전당점	29	aov	aii	13
+컴포즈커피당진 읍내점	29	b7u	a7h	13
+컴포즈커피당진 푸르지오점	29	bbs	9gm	13
+컴포즈커피당진시립중앙도서관점	29	ay0	9z5	13
+크레포레	29	be3	9vo	13
+탐엔탐스커피	29	asx	9qw	13
+텀브커피 당진점	29	bcy	9v5	13
+투게더	29	alb	9th	13
+투썸플레이스당진 CGV점	29	bhx	9vo	13
+티톡	29	b66	abg	13
+파스쿠찌당진 CGV점	29	bip	9v5	13
+하나전기통상	29	be8	a7h	13
+하늘카페	29	aod	9mc	13
+하즈	29	aya	a1r	13
+할리스커피당진 푸르지오점	29	bdo	9un	13
+해빛다방카페	29	as1	9s9	13
+꽃마차노래광장	23	923	th2	14
+동신노래연습장	23	93d	tli	14
+엔젤노래연습장	23	73l	rp2	14
+비비당구클럽	26	919	tiw	14
+인주당구클럽	26	94a	tpp	14
+대박게임랜드	27	928	tfd	14
+두리게임랜드	27	928	tfd	14
+팔팔게임랜드	27	95o	tpr	14
+고메드갤러리아그래머시스퀘어현대자동차 아산점	29	7ly	su2	14
+공세리커피	29	9ya	vq2	14
+꿈공방	29	9wh	vwt	14
+꿈까페	29	9wn	vw8	14
+메가엠지씨커피아산인주점	29	92y	tev	14
+밀두리커피	29	919	tiw	14
+서해커피	29	9i1	sai	14
+연정다방	29	8z5	tk6	14
+유정다방	29	91x	tig	14
+인주다방	29	92k	tm1	14
+인주어울림상생관사회적협동조합	29	93a	tau	14
+카페;내려주세요	29	7ng	t7a	14
+카페꽃동네	29	8k0	sf1	14
+플랫	29	9vg	vw5	14
+딩가딩가노래연습장	23	oo4	o3l	15
+부킹노래연습장	23	qze	q8z	15
+골드문PC	24	r0p	q82	15
+대명볼링프라자	25	p40	o56	15
+팡팡당구장	26	prk	p1h	15
+포인트당구장	26	owg	o3e	15
+두오즈카페	29	o8w	quu	15
+멍피니스	29	ndv	qre	15
+보룸	29	pnp	qfv	15
+숨터	29	p4s	rs1	15
+스텔라커피하우스	29	qmb	rrd	15
+압구정베이커리카페	29	pmk	p55	15
+요거프레소화성 장안점	29	r0p	q82	15
+요거프레소화성장안꽃길점	29	q3m	rsc	15
+일커피	29	pyi	p81	15
+천씨씨커피화성 장안점	29	r39	qf3	15
+카페747	29	onu	o0b	15
+커피여행	29	qzz	q9x	15
+헤븐	29	pat	rk6	15
+레이크온청청	29	pr	zxv	16
+리에또	29	15z	101u	16
+마리올라	29	130	104z	16
+신정호카페윤	29	12u	104v	16
+윈터커피	29	142	104n	16
+일랑일랑	29	qd	zxl	16
+카페룩스	29	s1	1002	16
+하루	29	x9	103n	16
+제너스PC당진신성대점	24	7oq	7bt	17
+블루당구장	26	7rl	79d	17
+복지다방	29	a5s	50x	17
+블루포트신성대학교점	29	7sq	71y	17
+블루포트신성대학생회관점	29	7sq	71y	17
+승비다방	29	a4o	4c3	17
+씨앤코컴퍼니신성대학교점	29	7sq	71y	17
+아주먼옛날	29	7ce	1ha	17
+어울림카페	29	aa1	53o	17
+장미카페	29	a78	51a	17
+정다방	29	a75	52s	17
+진다방	29	a83	51e	17
+카페그레이	29	avd	552	17
+커피베리	29	7os	7ax	17
+헤븐브릿지	29	8bn	7l2	17
+수노래연습장	23	aav	9yy	18
+신나라노래연습장	23	aah	9yh	18
+플러스PC	24	aac	9w7	18
+허리우드당구장	26	aav	9yy	18
+등불	29	b1t	986	18
+메이크:MAKE	29	b0u	93l	18
+모아	29	b8e	95x	18
+미광다방	29	a58	8xm	18
+미담다방	29	aj7	9hr	18
+베리나이스카페	29	atx	9fx	18
+씨제이씨컴퍼니	29	asn	9g9	18
+인트로	29	aoe	9it	18
+차니콩	29	av7	9ga	18
+카페가든스	29	a5n	9v2	18
+금빛노래연습장	23	n1e	10is	19
+나가수노래연습장	23	kf8	vzm	19
+뉴팡팡노래연습장	23	khp	vxm	19
+스타코인노래연습장	23	khp	vxm	19
+신바람노래연습장	23	m60	x96	19
+엄지노래연습장	23	n25	10kd	19
+에이스노래연습장	23	m6j	x8w	19
+올레노래연습장	23	mzk	10fq	19
+캔디노래방	23	khu	vyb	19
+미네르바PC방	24	khp	vxm	19
+샹떼PC방 평택청북점	24	kh0	vwf	19
+청북락볼링장	25	kie	w26	19
+나이스당구클럽	26	kh0	vwf	19
+빌리어드당구클럽	26	kh2	w2p	19
+청북당구클럽	26	kfh	w0m	19
+큐당구클럽	26	n1e	10is	19
+뽑기맨	27	kg4	vyp	19
+캡틴뽑기	27	kg4	vyp	19
+보드카페PC방	28	kfb	w3s	19
+346카페하우스	29	mis	ut6	19
+공차 평택청북점	29	kh0	vwf	19
+달님디저트	29	ky9	wa8	19
+더벤티 평택청북점	29	khu	vyb	19
+매머드익스프레스평택드림테크점	29	nic	10dw	19
+메가엠지씨커피 평택청북점	29	kie	w26	19
+메가엠지씨커피평택드림 산단점	29	njj	10bn	19
+메가엠지씨커피평택서부운동장점	29	lbl	xvw	19
+뭉크커피&수제디저트	29	kth	w2b	19
+바닐라밀	29	kh0	vwf	19
+벌툰 평택청북점	29	khx	vw2	19
+벤치포레스트	29	nhs	10e0	19
+복숭아아저씨	29	ket	vwx	19
+봄날	29	kkf	w0f	19
+봄밀	29	kh2	w6b	19
+셀렉토커피 평택청북점	29	khx	vw2	19
+셀렉토커피평택 현곡점	29	lyi	y9k	19
+스타벅스 평택청북DT	29	kn3	vu3	19
+아비앙또	29	m87	xsh	19
+오늘도;숨	29	kgw	w16	19
+요거프레소청북 신도시점	29	kh6	w2p	19
+이디야 평택청북점	29	kjj	vxn	19
+자리플라워앤커피	29	kgt	w5b	19
+정커피	29	krn	w3s	19
+제이드스트릿1137	29	kth	w2b	19
+제이앤제이 제천점	29	mjd	y4d	19
+제이앤제이 평택점	29	mjd	y4d	19
+지예네커피 2호점	29	mz7	10e3	19
+카페1885	29	ngk	wpi	19
+카페732	29	mr3	109k	19
+카페923	29	o4m	vta	19
+카페거기	29	ngl	110b	19
+카페게이트 평택청북점	29	khx	vw2	19
+카페글렌청북점	29	kg6	w31	19
+카페마치 2호점	29	m9x	x9l	19
+카페서대울	29	o3i	v1d	19
+카페솔	29	ka9	viq	19
+카페에이치	29	mmz	102q	19
+카페인	29	mzk	10fq	19
+커피베이청북드림 산단점	29	nxq	104z	19
+커피와타로	29	kkf	w0f	19
+투썸플레이스 평택청북점	29	kll	vv4	19
+퐁치커피 평택청북점	29	kqj	v6k	19
+하이드밀	29	mwa	x5e	19
+혠	29	m8b	xfw	19
+황금다방	29	m83	x8n	19
+마코	29	4h	10ce	1a
+이너프레임	29	aw	107g	1a
+카페사육팔	29	24	10gj	1a
+킹스베리	29	66	10b3	1a
+다정노래연습장	23	rss	tcj	1b
+신창기업발리오스승마장	26	s2s	rml	1b
+굿빈스발리오스점	29	shs	ry1	1b
+굿빈스커피시그니처	29	shs	ry1	1b
+이디야커피화성월문 온천점	29	rzi	sor	1b
+카페로제	29	ruh	t5n	1b
+커피프로그램	29	rdw	seo	1b
+마에스트로뮤직홀	29	ej4	11nx	1c
+고래고래노래연습장	23	i3a	qmf	1d
+공단노래연습장	23	i2f	qit	1d
+동우리노래연습장	23	jje	olz	1d
+등대노래연습장	23	imn	quk	1d
+멋쟁이노래연습장	23	hx0	ti8	1d
+보스노래연습장	23	i7g	qfa	1d
+부킹노래연습장	23	i9c	qe1	1d
+삼거리노래연습장	23	in6	qq7	1d
+생생노래방	23	iby	qcp	1d
+스타노래연습장	23	ia6	qbz	1d
+씽씽노래연습장	23	imq	qv8	1d
+아이엠코인노래연습장	23	i4y	qf3	1d
+어울림노래연습장	23	g0f	rbt	1d
+올챙이노래연습장	23	hru	t9q	1d
+우일노래연습장	23	hld	t4r	1d
+투투노래연습장	23	g39	r9h	1d
+황진이노래연습장	23	icu	qhg	1d
+만호PC	24	g4q	r90	1d
+메인pc	24	g2o	r65	1d
+아이엠PC방	24	i4y	qf3	1d
+올스타즈피씨	24	i94	qcn	1d
+탑클래스PC방	24	i9v	qb1	1d
+마린볼링센터	25	hxn	qf2	1d
+드림당구클럽	26	i7z	qcd	1d
+로프트	26	ibi	qid	1d
+마스터당구클럽	26	i7a	qcz	1d
+브이아이피당구클럽	26	g39	r9h	1d
+빅박스당구클럽	26	i4y	qf3	1d
+서해당구장	26	g5j	qj4	1d
+오렌지당구클럽	26	i9v	qb1	1d
+월드당구장	26	hvu	so6	1d
+큐빌리어드	26	geh	rik	1d
+플러스당구장	26	i94	qcn	1d
+럭키뽑기	27	h7f	qbc	1d
+스타게임랜드	27	hyf	qhd	1d
+유성 포승점	27	i28	qhg	1d
+노리파크	29	i7a	qcz	1d
+달리는커피평택 포승점	29	i4y	qf3	1d
+더벤티평택 포승점	29	i4y	qf3	1d
+더카페	29	e86	tgi	1d
+데메테르	29	iaa	q67	1d
+디저트39평택 포승점	29	i35	qm2	1d
+레종드비브르	29	iog	pnd	1d
+만랩커피평택 포승점	29	iaa	q67	1d
+메가엠지씨커피평택 포승점	29	i5r	qgh	1d
+메가엠지씨커피평택포승공단점	29	h5h	qay	1d
+무인카페	29	hkr	szn	1d
+벌크커피평택 포승점	29	iad	qd6	1d
+법인평택허브팜	29	i5t	uen	1d
+붐	29	i0y	qex	1d
+브라보커피	29	h7f	qbc	1d
+빌리커피랩	29	i96	qkm	1d
+빽다방평택 포승점	29	i4l	qhb	1d
+셀렉토커피평택 포승점	29	i4w	qbm	1d
+스쿤브롯	29	iq4	q5k	1d
+아이캔커피 포승점	29	i7j	qdg	1d
+에스커피	29	ew6	r89	1d
+이디야평택 포승점	29	i4y	qf3	1d
+이플	29	ht8	tip	1d
+젤라시오	29	j41	on4	1d
+천씨씨커피평택 포승점	29	h8v	qbg	1d
+천씨씨커피평택만호점	29	gac	rdy	1d
+카페더브릿지	29	g0f	rbt	1d
+카페용소길49	29	j13	ugt	1d
+카페이앙	29	fsd	rcw	1d
+카페인중독평택 포승점	29	i67	qeq	1d
+커피베이평택항점	29	ftc	qp3	1d
+커피볶는집커피본좌	29	i7k	qi1	1d
+커피킹	29	g2h	r9q	1d
+커피통	29	ht8	t1c	1d
+컴포즈커피평택 포승점	29	i94	qcn	1d
+터프이너프	29	hri	t4m	1d
+평택농부카페	29	i4s	uci	1d
+하윤수커피	29	i6b	qml	1d
+하이오커피평택포승	29	i4y	qf3	1d
+해피빈행복한카페 포승점	29	hak	qd6	1d
+휴:온	29	jes	mcr	1d
+큐투노래연습장	23	4d0	l0v	1e
+황금코인노래연습장	23	4d4	kvg	1e
+히든노래연습장	23	4bi	kyr	1e
+노브랜드PC방당진합덕점	24	4ax	kxu	1e
+라스베가스PC	24	4dw	klr	1e
+럭키PC	24	4b7	kzn	1e
+룰라PC방	24	471	kyd	1e
+랜드빌당구클럽	26	467	klg	1e
+스포츠당구클럽	26	4dg	l04	1e
+오페라빌리어드클럽	26	4ch	kgt	1e
+럭키PC게임장	27	466	kwh	1e
+그린다방	29	4ah	kx8	1e
+다락	29	4d3	iv2	1e
+메가엠지씨커피당진합덕 읍내점	29	4b7	kzn	1e
+미소다방	29	486	l1w	1e
+부엔카미노	29	35m	lsc	1e
+순갤러리카페	29	411	l9c	1e
+약속다방	29	43r	kv0	1e
+양지다방	29	485	kwy	1e
+연지마을	29	35m	lp2	1e
+와이비푸드	29	2k3	ixv	1e
+지하다방	29	4d8	kv1	1e
+치타누오바	29	t1	kpx	1e
+카페라비아	29	379	lpf	1e
+카페피어라	29	44j	id0	1e
+커피홀당진합덕점	29	4au	l3y	1e
+크래프트1153	29	45j	gf6	1e
+풍년커피	29	44h	kge	1e
+가치놉시다	29	9g5	8bc	1f
+채화당	29	9hs	8be	1f
+카페수피아	29	9g5	8cp	1f
+2지구노래광장	23	s15	vms	1g
+궁노래빵	23	s15	vms	1g
+궁노래클럽	23	s15	vms	1g
+놀이터뮤직타운	23	pqp	v6q	1g
+로데오노래클럽	23	s15	vms	1g
+몽노래뮤비방	23	s29	vq4	1g
+뮤직V노래연습장	23	r5f	uqu	1g
+뮤직스타코인노래연습장	23	rye	vo8	1g
+발리노래광장	23	s1h	vlg	1g
+사이다노래연습장	23	rzz	vjr	1g
+샤넬노래광장	23	s15	vms	1g
+샵노래광장	23	s15	vms	1g
+설렘노래클럽	23	s1q	vkm	1g
+스타송즈코인노래연습장	23	rye	vo8	1g
+썸노래클럽	23	s1h	vlg	1g
+와노래광장	23	s1h	vlg	1g
+찬스노래광장	23	rzp	vkl	1g
+천사노래클럽	23	s15	vms	1g
+콜라노래클럽	23	rzz	vjr	1g
+콩쥐노래광장	23	s15	vms	1g
+킹노래광장	23	s15	vms	1g
+탑노래연습장	23	r5f	uqu	1g
+티오피노래연습장	23	r5f	uqu	1g
+팝스타코인노래연습장	23	s1f	vpp	1g
+팥쥐노래	23	s15	vms	1g
+폭스노래연습장	23	s1q	vkm	1g
+허니노래연습장	23	pqu	vdd	1g
+나는게이머다PC방	24	sn5	wcz	1g
+메가원탑PC 향남점	24	s0n	vp9	1g
+소울피시카페	24	s1h	vlg	1g
+아이비스PC화성향남	24	s1f	vpp	1g
+아지트PC	24	s4w	vvw	1g
+제로백피씨발안 산단점	24	pqu	vdd	1g
+캠프PC방 향남점	24	s0r	vo1	1g
+퍼니팝PC	24	s29	vq4	1g
+브래그	25	s29	vq4	1g
+키움프로샵	25	s29	vq4	1g
+향남락볼링장	25	s2c	vit	1g
+Breton당구장	26	s43	vjo	1g
+대원당구클럽	26	ps4	vb6	1g
+디에스당구장	26	rzz	vjr	1g
+라일당구클럽	26	pu9	vlg	1g
+무인당구장	26	s29	vq4	1g
+베스트당구클럽	26	ps7	vc6	1g
+오렌지당구클럽	26	qvb	uep	1g
+오페라당구클럽	26	r5f	uqu	1g
+점핑하이점핑홀릭 향남점	26	s43	vjo	1g
+파워빌리어드	26	s5p	vxp	1g
+편한당구장	26	s1f	vpp	1g
+히트당구클럽	26	s29	vq4	1g
+유성별똥 향남점	27	s1h	vlg	1g
+재미나게임	27	s0r	vo1	1g
+킹뽑기멀티존	27	s0c	vhy	1g
+향남야놀자	27	s2q	vy6	1g
+리버스이스케이프	28	rye	vo8	1g
+키키보드게임카페	28	s3a	vjc	1g
+플레이보드카페	28	rzp	vkl	1g
+갤러리카페	29	snn	wiz	1g
+고딩커피	29	sp8	wag	1g
+고망고 화성향남점	29	rxi	vnx	1g
+공차향남 신도시점	29	rye	vo8	1g
+그레인솔트 향남점	29	rwq	vgn	1g
+나우고카페	29	rxi	vnx	1g
+낭만	29	r9v	up7	1g
+다온	29	sh8	w81	1g
+다유과일&cafe	29	s1f	vpp	1g
+대성씨앤빌	29	sia	w1h	1g
+더그린스	29	r7f	wfc	1g
+더벤티향남 롯데시네마점	29	ryy	vn7	1g
+더카페 향남점	29	rxs	vja	1g
+데니스화성 상신점	29	r2x	ujg	1g
+데니스화성 상신점	29	r4m	ux4	1g
+데니스화성&나랑톡톡펠트 상신점	29	r2x	ujg	1g
+두바이유학생	29	s0n	vp9	1g
+디컵	29	r7d	ui6	1g
+라라커피	29	s43	vjo	1g
+러브스토리	29	r3s	ujn	1g
+렙틸리스	29	soi	weg	1g
+로트	29	qbs	vhy	1g
+매머드커피익스프레스화성발안산업단지점	29	pqu	vdd	1g
+메가엠지씨커피화성 향남2지구점	29	s0r	vo1	1g
+메가엠지씨커피화성발안산업단지점	29	pqw	vc4	1g
+메가엠지씨커피화성서봉 마을점	29	s3f	vwe	1g
+몬몬이야카페	29	pos	wfp	1g
+발안로708	29	spj	1100	1g
+백억커피 향남2지구점	29	s43	vjo	1g
+벌툰화성향남	29	s1f	vpp	1g
+본미디카페	29	r8q	xfl	1g
+부케	29	smf	wcf	1g
+블루컵오브커피	29	s2w	vog	1g
+블루컵오브커피	29	s1h	vlg	1g
+빽다방화성향남 로데오점	29	s29	vq4	1g
+사막커피	29	r6e	uv5	1g
+산토리니	29	rgt	wux	1g
+설빙향남 신도시점	29	s0r	vo1	1g
+셀렉토화성향남2지구	29	s1h	vlg	1g
+숲	29	pu9	vlg	1g
+스타벅스 화성향남2지구	29	s2c	vit	1g
+아이캔커피 향남점	29	spg	w9j	1g
+에이바우트 화성향남점	29	rze	vhi	1g
+오나봄	29	rav	unk	1g
+옹찹쌀카페	29	rzp	vkl	1g
+우지커피화성 향남2지구점	29	rzp	vkl	1g
+윤스커피	29	qxs	vit	1g
+이디야화성발안점	29	psi	ver	1g
+이디야화성향남 상신점	29	qvb	uep	1g
+이펙카페	29	s6h	w0i	1g
+진화쓰패밀리	29	rrc	unj	1g
+천씨씨커피 화성향남점	29	pqm	v5q	1g
+천씨씨커피향남티지점	29	sje	11y7	1g
+카페동그라미	29	r0e	v5j	1g
+카페소소소	29	spq	wku	1g
+카페아하	29	s2z	vto	1g
+카페알자스;살롱드롬	29	qrk	uoy	1g
+카페여러날	29	qbt	u02	1g
+카페오운	29	qjt	uo6	1g
+카페오월	29	q2x	w8g	1g
+카페요아정 향남점	29	s07	viy	1g
+카페작은쉼표	29	rrb	waq	1g
+커피베이 상신점	29	rbs	upb	1g
+커피제작사	29	r4e	uui	1g
+커피쿡 화성향남점	29	rzz	vjr	1g
+커피하길	29	qz2	vx9	1g
+크레마렙타일&카페	29	s1f	vpp	1g
+텐퍼센트커피 향남2지구점	29	rzp	vkl	1g
+토프레소화성향남 로데오점	29	s1f	vpp	1g
+투썸플레이스향남 로데오점	29	rwp	vnk	1g
+폴인투게더	29	r6v	uic	1g
+플러스82 화성향남점	29	s6u	w0o	1g
+하늘테라스	29	ryy	vn7	1g
+하이오커피향남 로데오점	29	s15	vms	1g
+할리스화성만세DT점	29	pg5	vob	1g
+헤라	29	ra9	v82	1g
+연인노래방	23	d8l	v3t	1h
+고요랑	29	cxm	vk3	1h
+까페시모 안중점	29	h3e	wgk	1h
+더위드	29	d6x	vni	1h
+도깨비카페	29	g3d	vbc	1h
+도대리카페	29	fme	v0e	1h
+라르고	29	gyi	wie	1h
+레드브리끄	29	d91	v3p	1h
+리버런	29	fov	104h	1h
+메가엠지씨커피평택화양 휴먼빌점	29	h8t	v26	1h
+쉼터편의점	29	ey1	vmr	1h
+시모네	29	f17	vje	1h
+아이리	29	cxk	w7z	1h
+액션커피앤브런치	29	d7h	vnm	1h
+오켈리커피	29	h8t	v26	1h
+키스하링카페	29	cvk	w2x	1h
+해와달	29	e3d	zad	1h

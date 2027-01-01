@@ -1,0 +1,2565 @@
+가음동|가음정동|가포동|감전동|감천동|강동동|경화동|고현동|관동동|광화동|괘법동|괴정동|교방동|교원동|구산동|구암동|구평동|구포동|귀곡동|남문동|남성동|남양동|내덕동|내동|내서읍|능포동|다대동|당리동|대동면|대방동|대성동|대성동1가|대원동|대저1동|대저2동|대청동|대항동|대흥동|덕동동|덕산동|덕포동|동상동|동성동|두월동1가|두월동2가|두월동3가|마천동|명동|명서동|명지동|모라동|무계동|미음동|반림동|반월동|반지동|범방동|봉곡동|봉암동|봉황동|부곡동|부림동|부원동|북부동|사등면|사림동|사파동|산호동|삼락동|삼문동|삼방동|삼정동|상남동|상동동|서상동|서성동|석동|석전동|성북동|성주동|속천동|송학동|수월동|신문동|신월동|신창동|신촌동|신평동|신포동1가|신포동2가|신호동|신흥동|아주동|안골동|안동|안민동|양곡동|양덕동|양정동|어방동|엄궁동|여좌동|연초면|오동동|옥포동|완월동|외동|용원동|용호동|월남동2가|월남동3가|월남동4가|월영동|율하동|이동|자산동|자은동|장군동3가|장군동4가|장림동|장목면|장유동|장천동|장평동|전하동|제덕동|제황산동|주례동|주촌면|죽곡동|중성동|중앙동|중앙동1가|중앙동2가|중평동|지내동|지사동|진동면|진례면|창동|창선동|창포동2가|청안동|추산동|충무동|태평동|팔용동|풍호동|하단동|하청면|학장동|합성동|해운동|현동|홍문동|화전동|화천동|회성동|회원동
+금두레박	18	pnb	f5u	0
+백두산천지	18	pmu	f6p	0
+산새식당	18	pmb	f7j	0
+시네마타운 가음점	18	pn5	f3y	0
+작품에프레스토랑	18	pn3	f68	0
+투다리	18	pqy	eh6	0
+팝콘식당	18	ps3	ei7	0
+피카소	18	pn5	f3y	0
+별난아재맥주	19	plp	f5c	0
+엘리팝창원 가음점	19	ply	f70	0
+역전할머니맥주창원 가음점	19	ps3	ei7	0
+쌈싸먹는김치찌개	18	plc	edj	1
+투다리LG점	18	plc	edj	1
+야타이	18	luy	6ex	2
+감전인생술집	18	lnd	1155	3
+궁전	18	ljz	11cz	3
+김해부식	18	lu4	11jr	3
+꿈의궁전	18	ljg	115v	3
+먹방오늘의반찬	18	lmb	111i	3
+미르	18	lkc	110t	3
+미스터세븐	18	lni	114j	3
+민기네	18	lo4	1174	3
+바람과구름	18	lpz	11bg	3
+소주천국	18	ljc	10xs	3
+유나	18	lkf	1165	3
+이지비어	18	ljz	11cz	3
+쟁반	18	ltq	11lg	3
+전가네	18	lli	10ud	3
+쮸JJU	18	lq3	11b9	3
+추억여행라이브	18	liz	11sn	3
+털보닭집	18	lpf	11fl	3
+파란	18	lny	11da	3
+델피하우스	19	ll1	10wd	3
+미인	19	ljp	10xa	3
+비어콜	19	llv	11di	3
+아이호프	19	lni	114j	3
+왕자맥주	19	ljl	11sv	3
+은맥주커피	19	liy	114n	3
+조연	19	lte	11ls	3
+추억만들기	19	lni	114j	3
+원조오대포포장마차	21	lnv	112d	3
+푸짐한포차	21	llv	11di	3
+다다식당	18	gme	12bq	4
+달마루	18	gm4	12b6	4
+둥지	18	gmk	1294	4
+불티	18	gji	12dq	4
+인생술집	18	gkw	129u	4
+통큰항아리	18	gmg	128v	4
+행복한밥상맛집	18	gpq	121z	4
+화성집	18	gkn	1282	4
+단미	19	gnw	1241	4
+맥주마실	19	glc	12cu	4
+휴호프	19	gmg	128v	4
+대박포차	21	gji	12dq	4
+실비포차	21	gkn	1282	4
+이판사판	18	qdb	xn1	5
+투다리 강동점	18	qay	xmh	5
+거리에서	18	lle	eav	6
+길손	18	ljd	dxi	6
+노무	18	llt	em8	6
+대경실비	18	lnh	elf	6
+민들레	18	lhs	dvo	6
+박장대소	18	lmq	en2	6
+수와만남	18	lt8	e2i	6
+애주가	18	li1	dw2	6
+장터마을	18	lmr	ekh	6
+좋은날호프	18	lgt	emh	6
+중부소주방	18	ljd	dxi	6
+통영다찌	18	ln0	doh	6
+티파니식당	18	lhq	eet	6
+현이네	18	ljd	dxi	6
+화이트	18	ljb	dx3	6
+시장맥주	19	ll4	el1	6
+꼬치쿠스그랑프리	20	ll3	dwj	6
+2020미남포차	21	m0q	dzi	6
+막내포차	21	ljo	dvv	6
+문성포차	21	ll1	elu	6
+아찌포차	21	ln3	ekr	6
+우두골퓨전포차	21	lli	dwj	6
+토속포차	21	lfe	dju	6
+간이역 중곡점	18	1oi	ade	7
+고무신라이브	18	n2	9k9	7
+고추밭	18	u5	9dk	7
+골드빠	18	xn	9jy	7
+굿프렌드	18	oa	9kr	7
+그냥그린	18	1dg	9vv	7
+그랜드하우스	18	om	9ij	7
+까미노까사	18	zt	9ik	7
+까투리고현점	18	ou	9fo	7
+노가리까는언니 거제고현점	18	13b	98c	7
+노래하는주막집	18	y4	9l7	7
+다래호프	18	y4	9l7	7
+달과별투	18	tn	9ck	7
+더레드바	18	1ec	9ws	7
+더술	18	10e	9b5	7
+도로시	18	14c	9ej	7
+동백하우스	18	pc	9io	7
+둥지하우스	18	vm	9jo	7
+라온	18	1h8	9m2	7
+루비	18	1fy	9pu	7
+막걸리촌	18	ny	9fe	7
+만복상회	18	10g	9kw	7
+모래시계	18	1nh	9wq	7
+모토이시	18	zm	9hz	7
+반갑다맥주	18	1df	9mo	7
+반하나	18	13j	960	7
+백만불	18	vs	9kk	7
+별별하우스	18	t5	9kb	7
+별하우스	18	ro	9fk	7
+보해	18	u5	9iw	7
+부타고야	18	12q	9jd	7
+비어홀릭	18	vu	9bi	7
+비틀즈라이브7080	18	vu	9bi	7
+상아인라이브	18	13n	990	7
+석화촌	18	1bz	9m8	7
+세이클럽	18	u1	9d8	7
+술집입니다	18	1cf	9t3	7
+아메리카	18	up	9dj	7
+안동역야간열차	18	sc	9de	7
+약속	18	mv	9k2	7
+엔돌핀뮤직클럽	18	11j	9g5	7
+옛고향하우스	18	vs	9kk	7
+오늘맥주	18	1de	9lc	7
+오늘밤밤새	18	xv	9bz	7
+오늘식탁	18	8s	9g0	7
+오늘은닭	18	1co	9kv	7
+오늘의밥상	18	c9	9hg	7
+육팔팔카페	18	1e6	9p0	7
+이야기바	18	sp	9c4	7
+일구팔이	18	1cn	9nw	7
+자갈치브라더스 거제고현점	18	1eb	9y4	7
+조운하우스	18	s6	9kp	7
+준코거제고현5층	18	zn	9g7	7
+쥬쥬	18	104	9gm	7
+지바	18	1d5	9u9	7
+참숯닭발	18	z3	9iw	7
+청춘하우스	18	tz	9gp	7
+초록당	18	1fk	9t7	7
+최고친구	18	uq	9hg	7
+커피랑맥주랑	18	xv	9kp	7
+큐브	18	ze	9hj	7
+피엠에이엠	18	10e	9b5	7
+한남동그집 거제고현점	18	1f5	9sq	7
+한잔할거제	18	11a	9hu	7
+호프둘	18	y4	9l7	7
+희야네식당	18	q8	9dg	7
+금별맥주고현점	19	11a	9hu	7
+범맥주거제 중곡점	19	1e1	9m8	7
+별난아재맥주거제 중곡점	19	1em	9pm	7
+비비에스 거제고현점	19	10e	9ft	7
+생생호프 거제고현점	19	10f	9ht	7
+설국	19	11x	93q	7
+역전할머니맥주고현점	19	10g	9hh	7
+인쌩맥주거제 중곡점	19	1ef	9po	7
+중곡동맥주광장	19	1de	9ng	7
+케이엠지엠 거제고현점	19	11o	9j4	7
+크라운호프	19	1dw	9rk	7
+하노이맥주밤거리고현점	19	1ep	9u5	7
+은모래해물포차	21	1dg	9rj	7
+중앙포차	21	xs	9ku	7
+포차천국 거제고현점	21	10z	9h4	7
+한라포차	21	1fe	9sq	7
+다리목	18	nbt	moy	8
+마로니에	18	n8w	nu3	8
+목로	18	n55	m2v	8
+삼대전가	18	nao	nn9	8
+오늘도찜닭김해장유 직영점	18	n8h	nks	8
+몽실이비어	19	n4o	ngs	8
+역전할머니맥주팔판점	19	naj	mo4	8
+닛썸커피	18	l0a	c6w	9
+더블랙호프	18	l1e	c8e	9
+막리단길진해광화점	18	l21	c8u	9
+모나코7080라이브	18	l2o	c8o	9
+목마와숙녀	18	l0y	c8b	9
+25센치	18	m9z	11ap	a
+999닭도리	18	mcn	118q	a
+가련한부엌	18	m8c	116d	a
+거기	18	m0r	11ie	a
+건아들	18	mcn	118q	a
+겐슈	18	m3i	110a	a
+고고고라이브	18	mfg	1111	a
+고추노래방	18	m1x	114l	a
+고추장숯불통	18	mgi	117z	a
+골든벨노래방	18	m8o	116l	a
+구주사상점	18	ma4	11b0	a
+궁	18	ma0	1178	a
+금방울	18	mce	1162	a
+나이스	18	m90	11bc	a
+노다지	18	me7	117u	a
+노블	18	lue	11br	a
+뉴노래타운	18	m3k	1110	a
+다시오마	18	mhc	110p	a
+달과별	18	m7q	119q	a
+대궁	18	m7u	11b0	a
+대양참치	18	m7w	11d3	a
+더볼노래타운	18	m84	11c7	a
+동경실내포장센타	18	mas	11av	a
+둥지	18	m7f	11dg	a
+딱!	18	m69	11e0	a
+땡초포장센터	18	m82	11aw	a
+마이웨이	18	lv5	11i3	a
+미니푸드	18	m8n	11ag	a
+미소가머무는곳	18	mho	118t	a
+미소호프	18	m0n	11d4	a
+별궁노래방	18	m5q	11d1	a
+별이빛나는밤에	18	mbe	111z	a
+보물섬7080	18	m9b	11bn	a
+복실이소주방	18	mgn	11aa	a
+부라보	18	mhr	112l	a
+부킹누래주점	18	m5h	11dh	a
+비타민포장스텐드	18	m3i	110a	a
+빙고	18	m1x	114l	a
+빵빠레포장센타	18	m6r	11bf	a
+사넬	18	maa	119s	a
+사마자마	18	m8f	11fu	a
+사상꼬리집	18	mdx	10zq	a
+산내양곱창	18	m9b	11bn	a
+산호라이브	18	mco	117a	a
+새천년하이트	18	mi3	116c	a
+샤샤	18	mec	116w	a
+설탕	18	maa	119s	a
+세븐	18	m5q	11bq	a
+섹시	18	mdt	110j	a
+쇼걸술마시는노래방	18	meu	1178	a
+수정	18	mhp	111o	a
+술마시는보이스노래방	18	m8n	11bc	a
+쉼;어묵그리고한잔술	18	mcl	119f	a
+스토리바	18	m7t	11e8	a
+싱싱노래방	18	mh3	112s	a
+쌍쌍가요주점	18	m8n	11bc	a
+쎄이실내포장	18	ma8	11bu	a
+아모르	18	mf5	117y	a
+앵콜	18	lqu	11bc	a
+엠바	18	m2i	116e	a
+옐로우게이트2	18	mc3	117w	a
+오늘김해생뒷고기	18	ma8	11bu	a
+오늘도갈비곳간사상점	18	m8n	11ag	a
+오메가	18	m77	11as	a
+오비어사상점	18	m7k	11by	a
+우라마치사카바	18	mcb	11be	a
+우성곱창	18	mat	11dk	a
+우주고래	18	m00	11i4	a
+워커힐식당	18	mas	11av	a
+원더걸스	18	ma2	119w	a
+원탁	18	m6r	11bf	a
+은하수회관	18	m94	113b	a
+이자까야식객	18	m6o	11cm	a
+인연	18	mf0	118m	a
+일번지	18	m58	11ec	a
+자매상회	18	mgf	11e4	a
+자유4실내포장	18	mgf	118l	a
+잔비워	18	mjs	10tq	a
+장미정	18	m9b	11bn	a
+좋은날소주방	18	mcg	11ar	a
+좋은친구들	18	mc0	11bk	a
+주문진산오징어	18	m5c	11d5	a
+주홍불	18	m9b	11bn	a
+준코뮤직타운사상점	18	m71	11a8	a
+지중해라이브	18	m7t	11e8	a
+청탁	18	mfg	118m	a
+청현	18	m8f	11fu	a
+초이스	18	mhq	113p	a
+추억코너주점	18	mc3	117w	a
+캄보디아주점	18	lwk	119r	a
+캔디	18	mct	119b	a
+타이밍	18	md8	111s	a
+태양실내포장센타	18	m6j	11b2	a
+터치노래방	18	ltl	119b	a
+테마	18	mfh	111c	a
+토토노래방주점	18	m9k	11bw	a
+티엠뮤직타운	18	m72	11cj	a
+파라오포장센타	18	mbf	117x	a
+풀코스노래방	18	meu	1178	a
+허벅지	18	m86	11as	a
+화덕구이족보통	18	m97	11d5	a
+황금노래방	18	m99	11b6	a
+황금소	18	lq8	11d1	a
+노가리사상	19	m81	110h	a
+노가리슈퍼	19	mad	11af	a
+라오반커피호프	19	mih	114l	a
+만;취	19	mho	113c	a
+무지개맥주	19	m7c	11bb	a
+상록수	19	mhq	113p	a
+생활맥주사상점	19	m98	113f	a
+서민맥주	19	m6e	11ei	a
+성우	19	lsm	11ct	a
+수맥집	19	mc9	110v	a
+역전할머니맥주사상점	19	ma2	119w	a
+영	19	lqu	11bc	a
+오춘자비어	19	m68	11dp	a
+와바사상점	19	m69	11cs	a
+잔비어	19	max	118e	a
+천미커피숍	19	lwk	119r	a
+탄광맥주사상점	19	m79	11d3	a
+태양호프	19	mfm	114k	a
+통안에서	19	m1k	119h	a
+하늘커피숍	19	mhm	114y	a
+호맥사상점	19	mdf	1193	a
+쿠시야	20	m86	11as	a
+거기포차	21	m9b	11bn	a
+골목집포장마차	21	m9w	111l	a
+굿타임포차클럽	21	mdd	118b	a
+목마포차	21	lvz	11ji	a
+원조팔도포차	21	mec	117f	a
+초원포장마차	21	m8p	10z9	a
+추억의포장마차	21	m3i	110a	a
+포차누나집	21	mc8	1189	a
+푸짐한포차	21	m8w	11da	a
+황제포차	21	mfp	118l	a
+1991비어라운지	22	m4v	11cg	a
+킹스라운지부산사상점	22	m91	11a4	a
+7080라이브류	18	h6z	11u0	b
+7080쉬리	18	h3t	122j	b
+낙원	18	h5l	11s1	b
+달마루	18	hl1	12eo	b
+더비어21	18	h8m	11wa	b
+동경코너주점	18	h89	11z8	b
+두꺼비오뎅 괴정점	18	h5x	11uq	b
+따봉	18	hfn	127m	b
+맨하탄	18	h7t	11uq	b
+목로주점	18	h7u	11ho	b
+못난이	18	h1x	11gg	b
+몽마르죠	18	h9n	11yk	b
+몽타주	18	h75	11se	b
+바나나	18	h6s	11sp	b
+보물섬	18	h9p	11xz	b
+복면가왕7080코너주점	18	h7v	11q7	b
+상록수	18	h11	11d4	b
+샘터주막	18	h3g	11sj	b
+샵키티킹콩	18	h5f	1227	b
+수7080	18	h7f	11yh	b
+술항아리	18	h4w	11rs	b
+아는언니네	18	h5a	11rg	b
+아리수	18	h25	11ee	b
+아자카야오사카	18	hc0	113o	b
+야간열차	18	hcb	123i	b
+오늘도뒷고기	18	h7v	11q7	b
+오리둥지	18	h2l	11kn	b
+요기요술	18	h8g	11pr	b
+우기	18	h6q	11w5	b
+우마이찬	18	h6w	11v4	b
+음주의품격	18	h87	11px	b
+작은공간	18	gxq	11uv	b
+잘살아보세	18	hi9	118c	b
+지글지글석쇠한판	18	h7x	11x8	b
+청담이상부산 괴정점	18	h8k	11wp	b
+캠프	18	hbj	121b	b
+케이짱	18	h2s	11wu	b
+퀸	18	hbr	121s	b
+타임코너주점	18	has	118f	b
+태양	18	hbf	12ei	b
+토닥토닥	18	h6y	11rh	b
+토박이	18	hbe	11wk	b
+파르	18	h2u	1203	b
+포항집	18	hc5	128f	b
+한잔해지계마을	18	h06	11zf	b
+향수소주방	18	hd1	12gz	b
+혜윤	18	hel	11xz	b
+호선가	18	h35	123w	b
+홍콩	18	h3g	1209	b
+홍홍	18	hnr	12cx	b
+황금	18	h8s	11ti	b
+회화주택	18	h70	11wv	b
+김복남맥주 괴정점	19	h73	11ue	b
+김복남맥주사하 힐스테이트점	19	h5l	10vz	b
+달밤202	19	h9s	11yo	b
+벤자민버튼	19	h2u	1203	b
+봉구비어 괴정점	19	h7z	11tv	b
+역전할머니맥주	19	h84	11y5	b
+인쌩맥주부산사하역점	19	h8k	119n	b
+조니4	19	h5x	11vi	b
+주인도취하는집	19	h3v	121x	b
+테마식당	19	gxo	11ng	b
+프라하	19	had	11zp	b
+호맥 괴정점	19	hkz	12f4	b
+야키토리신센	20	hjs	117h	b
+징기츠칸양꼬치 1호점	20	hbj	12ew	b
+올래올래포차	21	h6s	11sp	b
+웅이포차	21	ham	121s	b
+이모포차	21	ham	121s	b
+리오Pub&Dish	22	h3n	11e2	b
+케이펍	22	h66	11rv	b
+간이역벽산점	18	qb4	4mw	c
+교방동꽃집	18	q5g	4uv	c
+쉼;어묵그리고한잔술창원마산교방점	18	q5v	50v	c
+오데고	18	pva	4z8	c
+역전할머니맥주마산교방점	19	q66	4zk	c
+간이역교방점	18	q6m	52z	d
+까투리	18	q7x	5a9	d
+맘모스실비식당	18	q8p	58u	d
+아르페지오	18	q7x	5a9	d
+원조명태집	18	q8v	59p	d
+주마등	18	q7i	55v	d
+형제소곱창식당	18	pvt	5fr	d
+달빛부엌	18	sv4	sml	e
+맛있는오칠구	18	svl	sld	e
+밀회관김해 구산점	18	svi	sko	e
+봉'sBeer	18	svk	sls	e
+투다리 구산점	18	smz	srx	e
+투다리이진점	18	suz	s80	e
+야간열차	19	sub	skb	e
+케네디500	19	srx	sng	e
+홀인원비어	19	sv5	siy	e
+뚱이네포차	21	skh	stk	e
+레인보우	18	srx	6zw	f
+쿨	18	std	71b	f
+투다리	18	src	70e	f
+투다리신 대동점	18	sv1	7jp	f
+호프데이	19	sre	71j	f
+7080포차	21	ss5	6zq	f
+수포차	21	sr8	719	f
+성공시대	18	g9a	11gr	g
+자갈치브라더스사하구평점	18	fz6	11du	g
+모아포차	21	g75	11e2	g
+낙동노래방	18	pg8	1283	h
+단골하우스	18	p51	125w	h
+뎐벼락막창집	18	oz9	1280	h
+럭키상회	18	oxe	125x	h
+로데오치킨	18	ori	121v	h
+롯데	18	pg1	126w	h
+물	18	plp	12cl	h
+민주비어	18	ort	121g	h
+비원	18	pcj	124a	h
+생라이브Jazz음악캠프	18	pg1	126w	h
+셀리	18	phf	12aj	h
+수궁	18	ox4	125u	h
+술바다	18	oww	127w	h
+스토리라이브	18	orp	122i	h
+신나는행운열차	18	pj1	129p	h
+알콜충전	18	ot3	1256	h
+오늘도짠	18	oz4	127b	h
+요리바다족발학교	18	oxl	1225	h
+캠프7080	18	phu	12a3	h
+태양	18	pgq	127b	h
+해오름	18	pjt	12e2	h
+홍애집	18	oy4	12ba	h
+밀당브로이	19	pho	12az	h
+산수	19	ph9	12ac	h
+성지	19	owq	11s2	h
+언덕집포차	21	p4m	1273	h
+귀산스시	18	mp7	7io	i
+진주브루잉	18	mou	7hg	i
+닭코치비어선수진해 남문점	18	hpp	jba	j
+벚꽃필무렵	18	hsx	ja0	j
+오늘부터1일	18	hsv	jds	j
+투다리 남문점	18	htj	jg1	j
+역전할머니맥주진해 남문점	19	hrx	jdv	j
+유포차	21	hry	jex	j
+이십팔포차	21	hsv	jey	j
+나의18번	18	pbv	5q7	k
+노바	18	pdr	5tv	k
+막걸리전한잔	18	p3j	5u5	k
+비너스	18	pdy	5t1	k
+성미식당	18	pcq	5rr	k
+율터	18	pdh	5ps	k
+크레파스	18	peo	5sj	k
+달밤포차	21	pee	5q8	k
+포비포차	21	pbh	5vk	k
+까투리남양점	18	pvr	fn6	l
+너와나식당	18	pqc	fe2	l
+맛나고찌지미	18	q0h	flc	l
+불티식당	18	pqc	fe2	l
+위드프렌즈레스토랑	18	pqa	fmw	l
+은하촌	18	q15	ff1	l
+정다운세친구식당	18	ptv	fgi	l
+투다리남양점	18	q0h	flc	l
+투다리람세스점	18	q2t	fem	l
+미야해물포차	21	pvr	fn6	l
+퍼주는포차	21	pvr	fn6	l
+호포차식당	21	pqc	fe2	l
+달맞이	18	pdp	ox6	m
+안다미로	18	pf3	ofd	m
+감성엉클비어	19	p9s	o6x	m
+한잔할까	19	p9s	o6x	m
+건어물연구소	18	sje	s6z	n
+구야마차	18	s4w	s1c	n
+금호정	18	qbo	d03	n
+내동막걸리	18	s2p	ryk	n
+다우다찌	18	rrj	rqg	n
+도깨비	18	ru3	rr5	n
+동막골	18	rpi	s6h	n
+동백	18	rzb	sbe	n
+라이브하우스음악여행	18	rv0	s7j	n
+맥주나라	18	rsq	rnv	n
+미주정	18	qca	d1x	n
+박카스	18	s2p	s1k	n
+벤쿠버	18	ru3	sag	n
+불난새라이브카페	18	qb1	d16	n
+블루문	18	qb1	d16	n
+비어드림세계	18	qhn	cs7	n
+비타민뮤직타운	18	rqf	s8i	n
+뿅맥	18	rta	s93	n
+수라라이브카페	18	rv0	s7j	n
+예촌	18	sh9	s55	n
+오늘은찜닭	18	sgo	s0z	n
+오카페	18	rxi	sb2	n
+작은술집	18	rr5	sc6	n
+줌라이브경양식	18	rsf	ro5	n
+창원북면막걸리 내동점	18	si0	s21	n
+친친	18	rv0	s7j	n
+코코테라스	18	s9y	sck	n
+킹	18	rrm	s8s	n
+투다리동아점	18	rqv	rw8	n
+투다리창원 내동점	18	qca	d1x	n
+투다리홍익점	18	sk1	s2y	n
+투모아 내동점	18	qhn	cs7	n
+플라비노	18	sq5	s9k	n
+필3040레스토랑	18	qam	d1z	n
+매니아	19	ru8	rlw	n
+맥주를구한피자내외동 직영점	19	ru3	sag	n
+압구정봉구비어	19	ruo	s69	n
+오렌지비어	19	s2p	ryk	n
+오얏리	19	rre	s9v	n
+탄광맥주 김해내외점	19	rus	s9e	n
+허니비어	19	s54	s1l	n
+7080라이브청춘	18	spj	lj	o
+간이역이미지점	18	qvh	5t	o
+간이역청아점	18	sum	nx	o
+꼬지사께마산 삼계점	18	res	6t	o
+램키친케무리	18	rff	8u	o
+몽땅한	18	rg8	o	o
+밤마실	18	qr2	3g	o
+배씨상회	18	rb3	7c	o
+백로실내포장	18	sdn	cb	o
+뱅크롤	18	rfu	6p	o
+소리질러노래타운	18	rg2	9m	o
+수요지	18	sbm	56	o
+야매식당	18	sd3	6q	o
+야월	18	rgr	84	o
+약속	18	sdv	75	o
+옛그집	18	rf9	0	o
+올레호프	18	sd3	6q	o
+옹기종기	18	qvh	5t	o
+자이언트	18	rff	8u	o
+작은공간7080	18	ssg	19v	o
+찜닭맨 중리점	18	svf	og	o
+청풍	18	rny	7d	o
+토대력 삼계점	18	rgf	6n	o
+투다리	18	sdv	75	o
+투다리이미지점	18	qth	4m	o
+호래기나라	18	slz	kr	o
+호맥	18	rg2	9m	o
+홍어와탁주	18	srn	nf	o
+황금라이브	18	spw	lp	o
+달빛맥주마산내서점	19	res	7b	o
+맥주를구한피자마산 삼계점	19	rff	8u	o
+샵추억	19	rgu	9u	o
+신의한술	19	ssb	ni	o
+역전할머니맥주 삼계점	19	rfw	79	o
+치어스	19	rfw	79	o
+기막힌실내포차	21	rgu	9u	o
+맛집포장마차	21	qs6	4c	o
+미쓰홍포차	21	rff	8u	o
+웰빙포차	21	qz4	6g	o
+젊은이포차	21	rl3	1s	o
+추억에포차	21	rga	1a	o
+힐링포차	21	sdv	75	o
+객석	18	0	hti	p
+다락방	18	1s	hp1	p
+불여우	18	1a	hqx	p
+비턴능포점	18	11	hu7	p
+통통소주방	18	1a	hqx	p
+1박2일	18	e8p	10xl	q
+겨울바다	18	e8p	10xl	q
+고래사오늘다대포점	18	ddv	zq5	q
+골든	18	dw0	103g	q
+기장곰장어	18	d66	1030	q
+남해산장어구이	18	d66	1030	q
+녹두랑전이랑	18	ddn	zru	q
+다!대포전집	18	e1j	1066	q
+달그래드	18	dch	zsb	q
+더샵	18	de7	zsj	q
+레인	18	dux	103g	q
+로데오	18	dc0	zu4	q
+마루야	18	eos	115x	q
+만리포	18	dyc	108u	q
+멤버	18	e80	10xz	q
+모임	18	dxi	108h	q
+바다가맥주라면	18	dsc	1055	q
+바다실내포장	18	due	10bs	q
+블루레스토랑	18	etx	10vs	q
+비너스	18	e1b	10af	q
+설빈	18	ec6	117o	q
+술무꼬안주무꼬	18	dkm	10an	q
+숯불로요리하는남자숯불남	18	e8x	110c	q
+시인과농부	18	dye	104j	q
+썬	18	dwg	109n	q
+아바	18	de7	zsj	q
+여정	18	dti	104e	q
+열린호프	18	der	zsr	q
+이대표	18	dd3	zr9	q
+잔치마당	18	dw7	109q	q
+장승빈대떡	18	due	103h	q
+챠밍나누기	18	e6y	10ad	q
+청하소주방	18	dsp	102u	q
+카페아라	18	dc0	zu4	q
+쿨	18	dsw	zxa	q
+클라우드	18	eb4	1166	q
+타임실내포장	18	dym	10a9	q
+태평양곰장어	18	d66	1030	q
+통영자연산꼼장어	18	d66	1030	q
+투다리다대1점	18	dye	104j	q
+투데이	18	dy1	109b	q
+파크비어	18	due	10bs	q
+한잔하지	18	dwq	109i	q
+할매집	18	d9b	1048	q
+핫토리	18	e8p	10xl	q
+해피타임	18	ddn	zru	q
+향기	18	dvg	10aj	q
+후	18	ddn	zru	q
+히끼	18	dxi	109o	q
+김포호	19	dlr	10dd	q
+돌섬생맥주	19	da4	1056	q
+백스비어다대2동점	19	e80	10xz	q
+비니비어	19	eia	1105	q
+서끝	19	dc7	ztf	q
+역전할머니맥주다대포점	19	e83	1129	q
+인쌩맥주부산다대포점	19	e8p	10xl	q
+조은날7080	19	dc0	zu4	q
+친구호프	19	ec7	115l	q
+크라운호프다대포점	19	dwq	109i	q
+호맥 다대포해수욕장점	19	db2	zx1	q
+노군꼬치 다대점	20	dcp	zrd	q
+미야네포차	21	e1w	107a	q
+선심포차	21	dc3	zw5	q
+안동포차	21	duv	100h	q
+찬이포차	21	dtg	100k	q
+리얼펍다대포점	22	e80	10xz	q
+37.2라이브	18	hqh	105j	r
+골든호프	18	hr8	1066	r
+꿀벌	18	hgg	10oo	r
+놀이터	18	hsb	103u	r
+당리오뎅바	18	hou	10k1	r
+동경7080라이브	18	hnw	109n	r
+미가도실내포장	18	hks	10j0	r
+바다바다목로주점	18	hsg	104w	r
+바바	18	hqg	107m	r
+발리라이브	18	htk	106b	r
+방가방가	18	hq6	106x	r
+배씨상회	18	hh3	10nb	r
+보보스	18	hq9	105b	r
+보스	18	hsg	10jn	r
+비취	18	hqz	1051	r
+사계절	18	hl6	10hw	r
+소리벗음악카페	18	hif	10l0	r
+쉼터	18	hle	10hh	r
+씽씽	18	hqk	1079	r
+아큘리에	18	hs9	106q	r
+오늘술한잔	18	htk	106b	r
+오렌지	18	hgw	10o1	r
+우마이찬	18	hga	10jv	r
+월드실내포장	18	hmw	10eb	r
+이다로	18	hot	1094	r
+젠부	18	hrp	106j	r
+천탁집	18	hsg	104w	r
+카르썸노래방	18	hic	10ma	r
+카우보이	18	hif	10l0	r
+키스	18	hiw	10k4	r
+투다리	18	hqa	1064	r
+투다리당리점	18	hyd	10rb	r
+투다리사하점	18	hhz	10ku	r
+핑크핑크	18	hge	10lz	r
+홍콩	18	hp7	108r	r
+화은노래방	18	hqg	107m	r
+환영실내포장	18	hrb	104n	r
+700비어하단역점	19	hq6	106x	r
+누크	19	hqz	1051	r
+당리	19	hgz	10nn	r
+뒷담화	19	hqy	1040	r
+세화호프	19	hew	10sy	r
+올리브비어	19	hpi	109f	r
+왕자맥주	19	hpe	10ix	r
+이룩맥주	19	hz4	10sb	r
+조니5	19	hrm	1078	r
+한잔비어	19	hq1	10o2	r
+호맥	19	hqh	105j	r
+조가네펍	22	hqd	10pv	r
+대동포장마차	21	s9p	1153	s
+김영미	18	pnp	fxa	t
+까투리대방점	18	pq7	fxf	t
+더옴푸드	18	pm3	fyb	t
+물레방아민속촌식당	18	pnf	fyi	t
+미즈식당	18	q60	ftn	t
+생초실내포장	18	pzb	fzc	t
+술퍼마켓	18	pyv	fwm	t
+쉼어묵그리고한잔술창원대방점	18	pn4	fxb	t
+아지트	18	q2l	fvg	t
+아지트	18	pov	g14	t
+이수표찌지미	18	q60	ftn	t
+잔비어스레스토랑	18	pnp	fxa	t
+전이랑막걸리	18	pzo	fwc	t
+천국식당	18	pnf	fyi	t
+크로바식당	18	pzb	fzc	t
+투다리 신대방점	18	pky	fxi	t
+투다리식당	18	q6h	fr2	t
+풍덕천두꺼비집	18	plj	fzc	t
+한잔더식당	18	pzb	fzc	t
+해바라기레스토랑	18	pyv	fwm	t
+말자싸롱창원대방점 청담동	19	pnf	fyi	t
+역전할머니맥주창원대방점	19	pm9	fz4	t
+홍콩포차향항주옥	21	pnp	fxa	t
+빵빵점빵	18	s02	t5i	u
+폴인라이브펍	22	rzx	stc	u
+간이역꼬치	20	ohl	4ms	v
+야끼니꾸귀족	18	s2z	bto	w
+와바식당	18	s2z	bto	w
+윤셰프소주&비어	18	rhk	bm0	w
+초빼이식당	18	rhk	bm0	w
+투다리대원점	18	ri7	bkw	w
+파세븐	18	s3c	bpt	w
+풍차레스토랑	18	rh1	blz	w
+봉구비어창원대원점	19	rr4	bbt	w
+맛돼지	18	q3q	yip	x
+창녕상회	18	q4u	10px	x
+오늘김밥	18	mi2	z2x	y
+오늘밥상	18	mi2	z2x	y
+해신	18	nh2	z38	y
+향수	18	nh9	yw3	y
+포스펍	22	ngu	z47	y
+굿타임	18	oge	n87	z
+그리스바	18	oi3	mym	z
+꼴목	18	olm	n40	z
+다연	18	onw	n7l	z
+달막걸리	18	oje	n0r	z
+달밤	18	oo9	n8m	z
+더비틀즈	18	oee	n80	z
+메라메라	18	oo9	n8m	z
+문인블루	18	ol4	n7t	z
+바.라조	18	of7	n5n	z
+바라바	18	om2	n5h	z
+봄베이	18	ojd	n2j	z
+슈퍼스타퓨전노래타운	18	ofq	n6g	z
+아도겐김해 장유점	18	oee	n80	z
+아이리스	18	ojx	n2c	z
+야끼로	18	onw	n7l	z
+인생샷	18	oml	n3j	z
+주당	18	oml	n3j	z
+철길부산집김해 장유점	18	oon	na5	z
+청담명가	18	oiw	n12	z
+청산	18	ol3	mz1	z
+캣츠	18	odh	nbd	z
+킹아더노래광장	18	ogt	n9s	z
+탁빼기	18	o75	mq4	z
+갓생맥주 장유점	19	omq	n74	z
+김해호맥 장유점	19	omc	n2u	z
+대청동맥주	19	ofq	n6g	z
+더블랙	19	om2	n5h	z
+맥주에진심맥심	19	ofw	nbx	z
+봉구비어	19	oln	n7l	z
+비어광장	19	oix	n8l	z
+비어아지트	19	odh	nbd	z
+생활맥주 장유점	19	oon	na5	z
+엘팍푸드컴퍼니	19	oe5	ndf	z
+역전할머니맥주1982 대청점	19	oee	n80	z
+왕자맥주	19	oma	n8f	z
+크라운호프김해 대청점	19	ofq	n6g	z
+탄광맥주김해 장유점	19	oln	n7l	z
+히든에이스	19	oln	n7l	z
+국시포차	21	nw0	mwx	z
+낭만포차	21	okw	n1v	z
+수다포차	21	oe5	ndf	z
+에이스바&홀덤펍	22	ojx	n2c	z
+조이펍	22	ol4	n7t	z
+가덕도쉼터	18	aof	p5d	10
+힐링	18	l7r	c6y	11
+선창	19	k7r	5v6	12
+그때거기	18	kqv	fhq	13
+간단포차	21	kql	fgf	13
+간빠이	18	mvu	114z	14
+고향해물천국	18	mn6	110p	14
+그린	18	n4l	11m7	14
+낭만아재미스터리	18	moo	113n	14
+늘봄소주	18	mo6	113z	14
+다모아	18	mw7	1127	14
+덕포오뎅	18	mvq	1160	14
+둥글레해물촌	18	n3u	11m8	14
+만원의행복	18	moe	112t	14
+먹보대패삼겹살	18	mp5	112p	14
+북면막걸리	18	mqp	11m7	14
+사랑방	18	mqm	1129	14
+영쑤기네호프	18	mmr	1135	14
+요리주점	18	mvc	11lo	14
+청춘노가리	18	mn2	110z	14
+커피맥주오늘도한잔	18	mmh	111w	14
+케니지	18	mt5	11jy	14
+토담	18	mqc	113w	14
+틴틴호프	18	n4f	11nz	14
+푸짐한집	18	mok	111q	14
+행복한집	18	mn6	110p	14
+현아뒷통구이	18	mp5	1110	14
+화이트비어	18	mp5	1110	14
+곰	19	moc	115i	14
+달달한카스테라	19	mp4	112q	14
+도모다치	19	myo	11pa	14
+둥지	19	mw7	1168	14
+따따붓따	19	mqi	112o	14
+상구야치킨호프모덕점	19	ngd	11e2	14
+알라딘	19	n4i	11mk	14
+왕자맥주	19	mvc	11lo	14
+은하수	19	mo4	115f	14
+달달포차	21	n5d	11m7	14
+순이네포차	21	mqq	110x	14
+오늘한잔포차	21	mqp	11m7	14
+우리포차	21	mot	113b	14
+7080라이브디셈버	18	rmf	tjh	15
+간이역	18	rmu	tia	15
+동상가맥	18	s24	tof	15
+스카이	18	rpm	tg6	15
+앙코르와트	18	rqz	tf8	15
+진빼이	18	s6r	tr5	15
+투다리동상점	18	s5x	tqs	15
+친구포차	21	s0h	tt4	15
+동치미실비	18	pgz	5x7	16
+로데오	18	phv	5rp	16
+쏠라	18	p9o	5zv	16
+영노래방	18	pi4	5r2	16
+오미가미	18	pja	5uw	16
+옥이실비통술	18	ph2	5v3	16
+이모집실비식당	18	pe6	5zq	16
+젠틀맨라이브	18	pb1	61y	16
+창동라이브상상길	18	phy	5qs	16
+칼라	18	pfp	5ry	16
+한림정	18	ph2	5v3	16
+레드볼키친	19	pa9	60q	16
+마리네맥주	19	ph9	5rc	16
+오사카쿠시야	20	ph9	5rc	16
+서원식당	18	o47	4mw	17
+서호식당	18	o2s	4m8	17
+한잔해율	18	o1h	4mw	17
+해오름	18	o4d	4mz	17
+백두대간두월점	19	o3q	4no	17
+남촌레스토랑	18	nz2	4l9	18
+우리식당	18	nz9	4kj	18
+카우보이투	18	nwl	4iv	19
+대동호프	18	j8i	lvh	1a
+도모다찌	18	j6b	lvt	1a
+불로만바베큐웅동지점	18	j78	lty	1a
+골목비어	19	j79	lwi	1a
+청수백숙	18	h4c	gqv	1b
+안동역	18	s7x	bda	1c
+비어락앤호프	19	s4r	be6	1c
+힐링포차	21	st1	b7m	1c
+금빛	18	hyl	x5o	1d
+낭만노가리	18	h3m	wl5	1d
+너도가수다	18	fzw	v2t	1d
+노은희	18	h6m	way	1d
+누아르엔	18	gso	vee	1d
+뉴욕야시장	18	gp2	uzk	1d
+미광요리주점 명지	18	gue	vem	1d
+미유	18	g1u	v0z	1d
+바레오	18	gr5	vgh	1d
+바로닭발	18	htg	wgi	1d
+버디볼든	18	gsr	vjd	1d
+별라이브	18	g1u	v0z	1d
+별이빛나는밤에	18	g1u	v0z	1d
+보뇌르	18	g7t	vim	1d
+본막창	18	g44	vjt	1d
+부킹노래클럽	18	gso	vee	1d
+쉬즈	18	fyj	v2u	1d
+옛날가마솥곰탕	18	fzw	v2t	1d
+오늘도즐거운떡볶이	18	fwa	uie	1d
+오늘밀면해장국	18	h0p	wna	1d
+오늘보리밥	18	g7r	vk2	1d
+오늘은오므라이스 명지점	18	g91	vel	1d
+오엠엠파이브몰미니츠	18	gso	vee	1d
+온리우먼	18	fw6	v2v	1d
+왕벌	18	fw4	v0v	1d
+우랑주	18	hoa	wo0	1d
+웅선생	18	ftb	v0w	1d
+정亭 명지	18	gt5	v8g	1d
+조방낙지	18	h3b	wow	1d
+주인의주방	18	h1d	wmz	1d
+준코뮤직타운 명지점	18	gue	vem	1d
+집 명지	18	fuz	v07	1d
+카가야	18	gt5	v8g	1d
+키친료쿠산	18	h48	wge	1d
+토리	18	ge5	uzl	1d
+투다리더샵점 명지	18	gwj	vae	1d
+파티뮤직타운	18	gsl	veo	1d
+페로어페로브런치카페부산 명지점	18	g77	vjq	1d
+호맥 명지점	18	h3i	wmm	1d
+갓생맥주부산 명지점	19	gsl	veo	1d
+고트	19	hns	wlx	1d
+레코드인	19	gso	vee	1d
+말자싸롱부산명지점 청담동	19	h3m	wl5	1d
+맥주여행두산	19	g2k	uit	1d
+몰틀리 명지점	19	h1b	wlx	1d
+미생맥주 명지점	19	gr5	vgh	1d
+브이아이피	19	fvc	v0y	1d
+비쎄븐비어	19	g98	uiy	1d
+비쎄븐비어 명지점	19	g99	uiy	1d
+비어	19	g44	vmz	1d
+설맥 명지점	19	gso	vee	1d
+시크릿레스토랑	19	fxq	v2s	1d
+썬샤인바	19	gso	vee	1d
+쓰리몽키즈 명지점	19	h43	wh8	1d
+역전할머니맥주1982부산명지 포스코점	19	gur	v8y	1d
+역전할머니맥주오션점 명지	19	g17	v0x	1d
+오션맥주	19	fvc	v0y	1d
+인생건어물맥주	19	gt5	v8g	1d
+인쌩맥주명지국제 신도시점	19	gr5	vgh	1d
+전기맥주	19	gur	v8y	1d
+전기맥주명지국제 신도시점	19	gzj	wlz	1d
+점프카페@들통맥주국제점 명지	19	gur	v8y	1d
+주당호프	19	fs0	v0x	1d
+탄광맥주국제점 명지	19	h1t	wlz	1d
+트레비어 명지점	19	gm6	uwb	1d
+퍼스트	19	gt6	v87	1d
+한라맥주부산 명지점	19	h3d	wo6	1d
+헤즈업 명지점	19	gso	vee	1d
+호맥오션시티점 명지	19	g4q	vkl	1d
+호프비어	19	hpv	wif	1d
+25센치꼬치앤오뎅바	20	gsf	vhi	1d
+가자;사케1가자;사케2	20	gxp	wje	1d
+김양비어&포차부산 명지점	21	how	wip	1d
+땡초우동인포차	21	h3d	wnf	1d
+복고풍포장마차	21	h4g	wcy	1d
+행복주는포차	21	g8t	vk0	1d
+데이빗소셜펍	22	fs0	v0x	1d
+찰스펍	22	h3o	wlx	1d
+칠로펍	22	h1s	vyg	1d
+간이역	18	nvu	11x7	1e
+골드	18	odb	11n2	1e
+궁전	18	ogk	11y1	1e
+도화지	18	om3	120t	1e
+딸기	18	ogw	11wt	1e
+먹거리장터	18	o1u	11r0	1e
+멋진걸	18	o2j	11jw	1e
+별밤7080	18	o7o	11so	1e
+보리	18	o3x	11rt	1e
+블랙	18	oeu	11ke	1e
+비어몰박스	18	o0y	11o6	1e
+세븐	18	oc3	11oq	1e
+손오공	18	oh8	11wx	1e
+숲속	18	off	11ma	1e
+스폐샬	18	oii	11yv	1e
+써니7080라이브	18	oeg	11x3	1e
+아베크실내포장	18	oe5	11wz	1e
+야시싸롱	18	ofr	11xo	1e
+엉클비어모라점	18	ntc	11zn	1e
+왓쇼이짱	18	nzh	11qy	1e
+용궁	18	ogd	11gf	1e
+우리끼리	18	oa5	11tm	1e
+이까야	18	o3j	11lz	1e
+임페리얼	18	ohj	11yf	1e
+자유실내포장	18	oet	11n9	1e
+정원	18	o2q	11j0	1e
+취중진담	18	nxj	11ng	1e
+타코락	18	o6v	11u6	1e
+태양주막	18	nvu	11x7	1e
+투다리모라점	18	oeb	11lq	1e
+평화실내포장센타	18	oce	11ot	1e
+현대호프	18	okk	11zx	1e
+흙	18	ohv	11yk	1e
+기억하개	19	oet	11n9	1e
+꽃	19	oew	11jz	1e
+나인호프	19	nzh	11qy	1e
+높은음자리	19	o7l	11t3	1e
+다음식당	19	nx5	11tm	1e
+별밤	19	nyd	11q1	1e
+블랙화이트	19	ogw	11y5	1e
+수아맥주	19	oey	11vy	1e
+역전할머니맥주부산모라점	19	nya	11qi	1e
+한잔비어	19	nzv	11rl	1e
+꼬치의품격부산모라점	20	nzc	11rb	1e
+강남포차	21	o19	11ob	1e
+나그네포차	21	nvz	11zu	1e
+순이포차	21	odb	11n2	1e
+이야기포차	21	ofm	11y3	1e
+똥장군	18	p0y	o75	1f
+마로니에	18	oxy	o9u	1f
+샤넬	18	oxq	o91	1f
+아지트노래타운	18	oyr	o8h	1f
+장유	18	ozm	o7u	1f
+쿨라이브	18	p0s	o7x	1f
+퓨전음식디딤돌	18	p0s	o7x	1f
+노가리앤비어	19	pcs	nte	1f
+미소커피호프	19	owc	oan	1f
+시로이로	19	p0s	o7x	1f
+역전할머니맥주장유무계점	19	pby	nt8	1f
+육이오포차	21	ovq	oat	1f
+황금노래포차	21	oyn	o9w	1f
+오늘참좋아	18	krb	svx	1g
+전례동화반림점	18	rld	db9	1h
+행복실비	18	rr8	d4k	1h
+수제맥주집창원 반송점	19	rsk	d3m	1h
+크라운호프창원 반송점	19	rso	d4h	1h
+고우미	18	o8m	4mh	1i
+간이역	18	s1u	cf1	1j
+간이역까치점	18	sia	csq	1j
+썸타클로스	18	s21	cej	1j
+찌지미	18	s3h	cea	1j
+투다리반지점	18	s1l	cfk	1j
+화롯불	18	s1u	cf1	1j
+오늘도시락	18	l5h	tho	1k
+617바	18	sdy	bkr	1l
+그랑프리	18	sj0	c7v	1l
+까투리 봉곡점	18	smj	d4b	1l
+꾼노리 봉곡점	18	sft	bfu	1l
+라이브	18	sm2	d50	1l
+바다주	18	ses	bf0	1l
+보석식당	18	sl2	d3z	1l
+비비타운	18	snp	d4x	1l
+살룻	18	sf8	bgr	1l
+설화술마시는노래방	18	sde	bh7	1l
+순이노래방	18	sj0	c7v	1l
+쏘시지요창원 봉곡점	18	sfo	bi4	1l
+애그보고	18	shf	bhe	1l
+어우동	18	snr	d47	1l
+우리집	18	sdy	bks	1l
+우정통술	18	sct	bjt	1l
+원조찌지미집	18	siq	c6p	1l
+은하수	18	sct	bjt	1l
+이화식당	18	smj	d4b	1l
+일동실비	18	sfm	bj2	1l
+장금이	18	skz	d4j	1l
+좋은데이좋은친구	18	sn9	d4r	1l
+준코-창원 봉곡점	18	sca	bjc	1l
+체리식당	18	sgz	bh0	1l
+카라레스토랑	18	ses	bf0	1l
+칸토로	18	sdk	blp	1l
+태백이식당	18	smj	d4b	1l
+투다리	18	sft	bfu	1l
+투다리식당	18	snr	d47	1l
+푸짐한집식당	18	siq	c6p	1l
+풀하우스라이브바	18	se0	bm5	1l
+해궁통술	18	sby	bks	1l
+황덕선과메기	18	sf8	bjs	1l
+금별맥주창원 봉곡점	19	seg	bk4	1l
+김복남맥주 봉곡점	19	sby	bks	1l
+비비에스창원 봉곡점	19	seu	bjj	1l
+역전할머니맥주창원 봉곡점	19	se1	biv	1l
+크라운호프	19	se0	bm5	1l
+통튀김	19	sdt	bil	1l
+야키토리오키	20	sf8	bit	1l
+다정포차	21	shl	c6w	1l
+병팔이포차	21	sfr	big	1l
+소윤이네포차	21	sj0	c7v	1l
+한신포차창원 봉곡점	21	sfl	bfg	1l
+뮌헨아이스펍	22	sfz	bhc	1l
+에이스	18	qq3	7dq	1m
+투모아	18	qnb	7cp	1m
+행복한명태	18	qqt	7e9	1m
+달콤한한잔	18	r8o	ta8	1n
+동네한바퀴	18	rlv	svm	1n
+한양식당	18	r4a	swb	1n
+한잔어때	18	r7a	t9i	1n
+그집찌지미	18	p98	n5x	1o
+노다지	18	q8h	muu	1o
+마실	18	pax	n44	1o
+밥시술시	18	pj6	niu	1o
+생각비어	18	pa7	n4w	1o
+시즐팬	18	p96	nqc	1o
+신막사모	18	p98	n5x	1o
+투다리월산점	18	pkg	nhg	1o
+투다리코아점	18	p94	nog	1o
+피쉬앤그릴&치르치르 장유점	18	p7l	no8	1o
+감성맥주	19	phw	nk7	1o
+순이오픈식노래방	18	pei	5jf	1p
+이모집	18	pe4	5j1	1p
+간이역	18	rdi	tsg	1q
+개집비어주	18	r9z	tld	1q
+까꿍	18	rey	tcn	1q
+나 코리아	18	r8w	tjc	1q
+노랑나비	18	r5l	tgq	1q
+메밀꽃	18	r7j	uap	1q
+무지개	18	rbq	tc7	1q
+베드락클럽	18	rct	tdj	1q
+보릿고개	18	rio	tja	1q
+사파이어노래방	18	r9u	th6	1q
+생방송 중앙점	18	r9a	tij	1q
+센텀노래연습장	18	r5r	tk4	1q
+술집	18	r9t	tgu	1q
+오늘은	18	r9w	taj	1q
+오케스트라	18	r9f	tiy	1q
+와라와라	18	ret	tgj	1q
+채플린경양식	18	rfy	te2	1q
+청동라이브클럽	18	r7v	tfi	1q
+코끼리코너주점	18	r5r	tk4	1q
+키스	18	re3	tb2	1q
+투다리 가야점	18	r9u	th6	1q
+파랑새	18	r4o	tei	1q
+포미	18	raz	tt8	1q
+한잔어때	18	r4e	tci	1q
+한잔할래	18	rcr	tsr	1q
+분성로336	19	rcb	thj	1q
+역전할머니맥주 김해부원점	19	r8k	thq	1q
+크라운호프	19	rfl	tcq	1q
+비조래포차	21	rcw	the	1q
+올리브포차	21	rbh	tht	1q
+자야포차	21	rev	tbl	1q
+자야네실내포장	18	icn	j11	1r
+카페남파랑길	18	3gs	1ty	1s
+투다리사곡점	18	1hb	53r	1s
+간이역사림점	18	som	dn1	1t
+담장	18	sbj	e69	1t
+술&담	18	s94	eg2	1t
+은희네수제차	18	sfl	e5e	1t
+이너사이트	18	ruo	f43	1t
+투다리창원 중앙역점	18	rzk	f7b	1t
+도피	19	s68	ef4	1t
+봉구비어창원대점	19	s68	ef4	1t
+비어마을	19	sek	e3w	1t
+역전할머니맥주창원대점	19	s68	ef4	1t
+온더코너	19	s1f	f5q	1t
+빨코포차	21	sas	ekb	1t
+웅이포차	21	s9h	egz	1t
+뉴포트브리즈펍	22	ruo	f43	1t
+고여사식당	18	qoy	eu0	1u
+까투리 법원점	18	qr6	fbb	1u
+무궁화식당	18	qpt	euu	1u
+새참	18	qhg	fq9	1u
+세바퀴식당	18	qr6	fbb	1u
+시네마타운 대동점	18	qqm	evi	1u
+투모아사파점	18	qhg	fq9	1u
+팝콘레스토랑	18	qoy	eu0	1u
+레드폭스사파점	19	qiw	fif	1u
+포차포차사파점	21	qr6	fbb	1u
+8090라이브오빠시대	18	qkg	6fv	1v
+간이역	18	qda	678	1v
+골든타임	18	qld	6fb	1v
+골목상회	18	qmh	6f5	1v
+꼬미	18	qlc	6ez	1v
+날라리해남오빠	18	qcy	6gp	1v
+더아지트	18	qhl	6az	1v
+도마	18	qmu	6h9	1v
+둥지	18	ps1	6d5	1v
+만초	18	qct	66k	1v
+맷돌빈대떡	18	qe6	66r	1v
+묵고갈래	18	qiw	6g3	1v
+북면막걸리	18	q60	6nf	1v
+북새통	18	qec	6gk	1v
+빠밤뮤직타운	18	qmk	6d9	1v
+산애들애	18	ql2	6ju	1v
+산호동실비	18	ptv	61c	1v
+산호빨닭	18	qk7	6dm	1v
+수복식당	18	pta	6eq	1v
+열정	18	qle	6dr	1v
+오늘도보리밥	18	q9e	6d8	1v
+오두막	18	qj6	6g1	1v
+오딧세이산호점	18	qe4	63b	1v
+오얏리	18	qjg	6cy	1v
+오케이산호동닭발집	18	qkd	6el	1v
+오코노미	18	qjr	6hf	1v
+우럭잡는총각	18	qlv	6gw	1v
+원조합성얼큰이	18	pqf	687	1v
+월매명태전	18	qnc	6dy	1v
+일일공	18	qcb	6ml	1v
+조이노래방	18	qld	6gg	1v
+찌짐월드	18	qkg	6du	1v
+참새노래방	18	qbr	6mj	1v
+청루식당	18	qlg	6i5	1v
+친구야	18	pqn	6ea	1v
+키마루	18	qi0	6fm	1v
+태백이주막	18	qiz	69z	1v
+투다리신세계점	18	qdl	65d	1v
+투다리오동동점	18	pp5	6ak	1v
+할매집	18	q7e	6kf	1v
+해야해야	18	po8	6ah	1v
+황제노래방	18	qkw	6ec	1v
+흥부본처집	18	qkr	6n2	1v
+군함맥주마산산호점	19	qkv	6hb	1v
+레옹	19	qjh	6dn	1v
+맥주를구한피자산호점	19	ql9	6fn	1v
+백스비어마산산호점	19	qlg	6i5	1v
+생활맥주산호점	19	qkt	6h2	1v
+역전할머니맥주마산산호점	19	qm5	6dv	1v
+칠공공레스토랑	19	qlu	6cy	1v
+크라운호프마산산호점	19	qlj	6hg	1v
+하노이맥주밤거리마산산호점	19	qk7	6dm	1v
+꼬치친구	20	qlx	6jd	1v
+화씨네선술집	20	qn3	6hi	1v
+3060포차	21	po8	6ah	1v
+달리자포차위드클림트	21	qma	6dj	1v
+떳쭝카라오케	18	mwd	10zx	1w
+성예	18	mwc	110d	1w
+앗싸	18	mpe	10zw	1w
+정원소주방	18	mwe	10zg	1w
+조은데이	18	mod	10xz	1w
+오서방호프	19	mw8	111f	1w
+잔비어쓰	19	mwq	111q	1w
+하트	19	mwu	110y	1w
+아쿠아점투다리	18	o8n	nk8	1x
+여운	18	oui	mwv	1x
+오늘은청국장	18	ojn	nf7	1x
+오늘의만찬	18	ott	mxn	1x
+맥주의품격	19	ota	mra	1x
+별난아제맥주	19	oig	ng6	1x
+힐링비어&포차	21	of8	nv2	1x
+간이역 동성점	18	sn9	vgo	1y
+객주대끼리	18	scr	vrr	1y
+건어물연구소 삼방점	18	spt	v9r	1y
+검정고무신	18	sj9	vht	1y
+놋그릇막대포	18	sq0	v4e	1y
+데이투나잇	18	spu	v4w	1y
+동막골	18	sp1	vir	1y
+또와	18	sm0	vgq	1y
+뚜레박	18	sjz	vpl	1y
+마금산쌀막걸리	18	s5k	vxc	1y
+막걸리나	18	sf2	vux	1y
+막걸리한사발	18	snk	vhd	1y
+만작	18	sol	v85	1y
+맨발의청춘	18	slg	v9g	1y
+배로배로	18	som	v46	1y
+본전	18	ssf	vq1	1y
+브레이크타임	18	sdz	vho	1y
+삼안로217	18	snt	viq	1y
+소주명가	18	shx	veq	1y
+아지트	18	stj	vko	1y
+청춘실비	18	sst	v5u	1y
+초이스노래영상주점	18	sdt	vfy	1y
+투다리아람점	18	smr	vep	1y
+행복한오늘도시락	18	sp0	vpo	1y
+호프한잔	18	sbf	vu0	1y
+더하이브	19	snt	viq	1y
+무지개맥주 삼방점	19	sgf	vhr	1y
+버팀목	19	sfo	vhl	1y
+역전할머니맥주 인제대점	19	so6	v43	1y
+콤마	19	sn4	v39	1y
+공감포차	21	sl6	vg2	1y
+공팔이	18	rf9	ucl	1z
+밥물래취할래	18	r8i	up8	1z
+방앗간	18	rir	uzj	1z
+술	18	raj	upp	1z
+투다리	18	rds	uu1	1z
+투다리삼정점	18	rch	u8v	1z
+깔롱맥주	19	rmc	uyz	1z
+보쏘	19	rk6	uo6	1z
+둘리포차	21	rck	u9u	1z
+복음포차	21	rch	u8v	1z
+리얼펍살얼음맥주 인제대점	22	rir	uzj	1z
+1988스텐드Bar	18	qmw	dzo	20
+3층	18	qn4	e2t	20
+가베	18	qss	eb2	20
+가제트	18	qmd	e33	20
+간이역마산 상남점	18	q4q	5e4	20
+그린하우스	18	qo8	e3y	20
+낭만짚불구이 상남점	18	qlg	e5q	20
+노리타레스토랑	18	qmr	e5d	20
+뉴질랜드호그 상남점	18	qpw	e6a	20
+다사랑	18	pr2	5ws	20
+더코르크	18	qvr	e2v	20
+더플레이스:거기	18	qk1	e0j	20
+도쿠도쿠	18	ql3	e5e	20
+도트창원혼술바 상남점	18	qhz	dwz	20
+린생술집 창원상남점	18	qms	e3f	20
+마중식당	18	qlb	e2r	20
+말자비어상남점 청담동	18	qm8	e68	20
+메모리야	18	qna	dyq	20
+명태전대박집	18	q9c	5bg	20
+명화실비식당	18	q3t	5cn	20
+모락모락	18	qm2	e3n	20
+몬스타	18	qjq	dxj	20
+별천지	18	put	5nb	20
+부엉이산장 상남점	18	qn7	e5q	20
+북면식당	18	qss	eb2	20
+불꽃다찌식당	18	qqx	dyq	20
+비타민	18	qsa	e7h	20
+빈스214	18	qtb	ea1	20
+삼강주막 1호점	18	q86	epd	20
+샘솟골식당	18	qdj	dnq	20
+스윙레스토랑	18	qsa	e5k	20
+시월	18	qss	eb2	20
+아쿠아식당	18	q86	epd	20
+안주일체	18	qn9	e4g	20
+야키야 창원상남점	18	qqy	dvt	20
+야화혼술바 창원상남점	18	qjq	dxj	20
+어비스	18	qru	e9o	20
+어썸 상남점	18	qmo	e6l	20
+엔씨노래방	18	qo4	e6u	20
+엔젤레스토랑	18	qit	dwl	20
+엠씨+베트남노래방	18	qmw	dzo	20
+여우사냥술마시는노래방	18	qnq	e4t	20
+오늘바	18	qkz	dzb	20
+오늘은베트남	18	qk1	e41	20
+용용선생 창원상남점	18	qkp	e42	20
+원더풀	18	qn7	e5q	20
+위로	18	qox	e4g	20
+응답하라8090	18	qja	dzu	20
+이화	18	q9i	5bt	20
+잔비어스	18	q9c	5bg	20
+잠베퓨전노래방	18	qja	dzu	20
+잠자리룸주점	18	qqx	dyq	20
+조롱박식당	18	q86	epd	20
+조은날	18	qo4	e6u	20
+주디룸노래방	18	qsa	e5k	20
+주목	18	qmr	e5d	20
+준코뮤직타운 창원상남점	18	qmo	e6l	20
+직감	18	ql5	e6v	20
+찐	18	qmr	e5d	20
+천미정	18	q10	5ek	20
+천하의문타로	18	qin	e2a	20
+체리노래방	18	qsa	e5k	20
+최병서2막5장 상남점	18	qkp	e6f	20
+칸세	18	qsz	dxp	20
+캐스크앤뀌베창원	18	qn9	e4g	20
+탄생	18	qox	e4g	20
+토리도	18	qpk	dut	20
+토마루식당	18	q86	epd	20
+토월성원까투리식당	18	q86	epd	20
+투다리 상남점	18	qve	e8e	20
+투다리상하이점	18	qkz	dzb	20
+투모아토월점	18	qhp	edx	20
+팔용동이모집	18	qss	eb2	20
+팔팔막걸리	18	qdj	dnq	20
+하나bar	18	qr2	e6a	20
+한가위	18	qil	eoy	20
+호레스토랑	18	qnd	e74	20
+화신아지트식당	18	qpk	dut	20
+회원실비	18	q9c	5eh	20
+힐링데이	18	qoq	dzc	20
+갓생맥주 창원상남점	19	qmr	e5d	20
+꼼바혼술바 창원상남점	19	qsz	dxp	20
+문화카페지안	19	qiq	dvm	20
+생활맥주 상남점	19	qrq	dsr	20
+생활맥주창원스카이웰빙파크점	19	qgs	em6	20
+어나더데이상남 본점	19	qr2	e6a	20
+역전할머니맥주 창원상남점	19	qnl	e8v	20
+월하	19	qlm	e7c	20
+월하주	19	qmo	e6l	20
+윈레스토랑	19	qja	dzu	20
+인생비어	19	qex	dlk	20
+청춘연구소	19	qn9	e4g	20
+크라운호프 창원상남점	19	qlg	e5q	20
+탭피	19	qns	e3l	20
+꼬치김선생	20	qlq	e49	20
+내꼬치왕꼬치	20	qns	e3l	20
+노군꼬치 상남점	20	qo4	e6u	20
+이자카야모토	20	pty	5pu	20
+꼴목포차창원 본점	21	qnq	e7i	20
+달빛실내포차 1호점	21	qqi	e24	20
+별실비포차	21	ps6	5rm	20
+영실비포차	21	q5p	5f0	20
+오늘은여기포차	21	qqi	e24	20
+천화포차	21	pxk	5fx	20
+한신포차 창원상남점	21	qo5	e5u	20
+더홀덤펍 상남점	22	qox	e4g	20
+러너펍 상남점	22	qqx	dyq	20
+샵라운지	22	qns	e3l	20
+킹스라운지 창원상남점	22	qn4	e2t	20
+포카드홀덤펍	22	ql5	e6v	20
+헤즈업홀덤펍	22	qkp	e42	20
+고가네포장마차	21	2f	9su	21
+싱싱포차	21	2a	9wg	21
+글로88	18	rlx	tfl	22
+아트김	18	rw8	tb8	22
+재향	18	p88	5dc	23
+간꼬꾸	18	lds	fjj	24
+꼴목식당	18	lbs	fkc	24
+끌림	18	l93	foq	24
+달 석동점	18	ldd	fkz	24
+더킹	18	lep	fu7	24
+막이오름진해 석동점	18	lbd	fl1	24
+박커스	18	lbx	fjm	24
+부산문현곱창	18	lb0	fl8	24
+부산스지오뎅	18	lrh	fd3	24
+술묵자	18	lb1	foz	24
+술이맛있는집	18	l7k	fg7	24
+술집	18	l9g	fht	24
+아지트	18	la5	fof	24
+오렌지향기	18	lfh	fw1	24
+오아시스비어	18	lap	fo6	24
+오얏리	18	lav	fol	24
+요리천국	18	lbd	fl1	24
+원타임	18	l93	foq	24
+일번가	18	lcx	fkq	24
+진해오코노미	18	lc2	fie	24
+철길부산집진해 석동점	18	lan	fj6	24
+케이팝동전노래연습장	18	l9x	fim	24
+토대력투다리	18	lbq	fn2	24
+투다리우림필유점	18	llz	f4q	24
+김복남맥주진해 석동점	19	lbg	fjg	24
+달빛감자	19	lue	f55	24
+쓰윗19	19	l8z	fix	24
+언노운컴퍼니즈카페	19	lox	fmn	24
+역전할머니맥주 석동점	19	lbk	fjt	24
+이선생맥주진해 석동점	19	lca	fkf	24
+인쌩맥주진해 석동점	19	lb5	fiv	24
+크라운호프 석동점	19	lbg	fjg	24
+호맥	19	lcv	fol	24
+노군꼬치 석동점	20	lak	fk3	24
+그놈포차진해 석동점	21	lcl	fmf	24
+땡초우동인포차	21	lbd	fl1	24
+순이포차	21	law	fq8	24
+신선포차	21	ldq	fhe	24
+아지트퓨전포차	21	lcd	fnf	24
+칠공팔공찐포차	21	lao	fht	24
+한신포차진해 석동점	21	lax	fjv	24
+킹'S홀덤펍	22	lak	fk3	24
+감서네	18	rne	5vw	25
+계림식당	18	rbn	5m0	25
+까사부사노 창원점	18	rb5	5sr	25
+니꼬보꼬	18	rbt	5mv	25
+니때메한잔	18	rec	5n7	25
+맘스터치	18	rg0	5rn	25
+맞이방	18	rho	5oh	25
+모전여전	18	rht	5zi	25
+복덩이네실비식당	18	rfh	55l	25
+불꽃간이역	18	rdz	51j	25
+실버카페아리석전점	18	rdp	59s	25
+아지트	18	rby	5m6	25
+엑스	18	ruo	64l	25
+열정국밥	18	r6w	5jj	25
+이화령	18	r6p	5jt	25
+작은공간큰쉼터	18	rbw	5l8	25
+정선생석전점	18	rhw	5pn	25
+좋은친구	18	re4	5ow	25
+투다리석전점	18	rd3	5nz	25
+투다리한일점	18	rg4	5ya	25
+푸짐한실비	18	rc2	5n3	25
+행복시대	18	rcl	5oz	25
+행운	18	rgk	5yv	25
+맹자비어	19	r5x	5hv	25
+스토리	19	rcn	5q2	25
+인비어	19	rj2	5yo	25
+쿨실비	19	rnp	5vb	25
+달빛포차	21	r94	5l1	25
+석전포차	21	r2t	5gx	25
+순희네포차	21	rcl	5oz	25
+쉼터	18	e5c	pkr	26
+김가네얼큰이	18	ow0	g6z	27
+오늘도닭갈비성주점	18	pat	g8o	27
+이름없는집	18	ow0	g6z	27
+51번가비어	19	oxg	g7v	27
+금별맥주창원성주점	19	oxd	g6y	27
+김복남맥주창원성주점	19	pbe	g8p	27
+칠공공비어창원성주점	19	ow0	g6z	27
+청춘술집	18	knf	cya	28
+꼬꼬싸롱	18	l9e	cek	29
+무꼬제비	18	l8j	cnr	29
+뮤즈라이브7080	18	l8n	cec	29
+부엉이식당삼고초려	18	l7f	cni	29
+빈대떡하우스	18	l9t	c3v	29
+자야집	18	l9j	ccn	29
+잭슨경양식	18	l9h	cd9	29
+쿨	18	l9x	ca4	29
+하프생맥	18	l8m	cek	29
+109포차	21	l7o	cpa	29
+수월술집	18	1cc	aun	2a
+순이네파전	18	1d5	auu	2a
+해야달아	18	1fr	auw	2a
+맥주바켓거제수월점	19	1ex	avy	2a
+통파이브거제수월점	19	1ew	b03	2a
+투다리스카이시티점	18	nwg	oqe	2b
+화이트룸주점	18	oqp	o9a	2b
+김복남맥주김해신문점	19	omn	o2e	2b
+두레통닭	19	opl	o7k	2b
+은하수	19	osw	oay	2b
+티라노호프	19	oqd	oan	2b
+매실마을	18	r6o	epx	2c
+사랑방실비	18	r6o	epx	2c
+연인	18	r3t	eow	2c
+오늘은오므라이스성산구점	18	r7v	ere	2c
+토담민속촌식당	18	r6o	epx	2c
+투다리 신월점	18	r4v	eq3	2c
+황제	18	r5g	epa	2c
+또와	19	r4v	eq3	2c
+덕이네실내포장마차식당	21	r6o	epx	2c
+순이포차타운	21	r6o	epx	2c
+사월의바보	18	o3p	4lm	2d
+백두대간 양곡점	18	p73	9tx	2e
+캬아톡식당	18	pk4	9pg	2e
+투다리 양곡점	18	p73	9tx	2e
+신촌포차	21	p72	9tv	2e
+양지포차	21	p72	9tv	2e
+7080라이브카페쎄시봉	18	gj3	10px	2f
+갯바위	18	gm0	10ne	2f
+김청현오븐에구운닭	18	h3r	zcx	2f
+꼭지	18	h0l	zdr	2f
+나르시스	18	h7m	z9b	2f
+낙원식당	18	gk3	10ra	2f
+다올가	18	gjr	10sq	2f
+닭서리	18	gkd	10qn	2f
+델피하우스	18	gjh	10qm	2f
+몽마르죠	18	h4z	zbq	2f
+배씨상회 신평점	18	h3l	zbk	2f
+별빛노래방	18	h0t	zb7	2f
+석정	18	gqu	10fw	2f
+술도락	18	h4d	zau	2f
+술방앗간	18	gjy	10qh	2f
+술집	18	gjo	10qr	2f
+신만원의행복	18	h5q	z9s	2f
+알렉산더	18	h3x	zb6	2f
+알콜	18	gjh	10o5	2f
+오늘우리집	18	gkn	10qr	2f
+오동동비어	18	h3z	z9z	2f
+왕땡초	18	gjq	10qc	2f
+우기	18	h59	zbr	2f
+우연히	18	gl2	10od	2f
+웨스트카우보이	18	h6m	z9w	2f
+위드유	18	h68	zew	2f
+장군아	18	gla	10oq	2f
+창원북면막걸리	18	h4a	zcm	2f
+취중천국	18	gn5	10qr	2f
+테마식당	18	grm	10i9	2f
+토담집	18	gmi	10qr	2f
+투다리	18	h4n	zbo	2f
+한남동그집	18	h2w	z8q	2f
+해오름소주방	18	gl1	10qx	2f
+해피데이	18	gkd	10r2	2f
+황진이	18	gir	10sg	2f
+희빈	18	gjr	10sq	2f
+기롱아구찜	19	h4d	zbn	2f
+딱!조은비어	19	gkq	10pb	2f
+맥주당	19	gwm	zll	2f
+부라보맥주	19	h6m	z9w	2f
+역전할머니맥주신평역점	19	h47	zdd	2f
+용구비어 신평점	19	h3q	zdc	2f
+잔비어바	19	gjx	10pi	2f
+먹고보자포차	21	gl4	10oa	2f
+마린비어	18	oxj	5ny	2g
+다운실내포장	18	p1u	5fa	2h
+유케이커피앤비어	18	p25	5ou	2h
+오즈마법사	19	p3n	5p9	2h
+코너	19	p4p	5hf	2h
+술이술술포차로	21	p25	5ou	2h
+홍콩포차횟집	21	p3j	5ox	2h
+땡전	18	g4m	t3q	2i
+소주빠	18	g60	t21	2i
+씨엘로	18	g1i	t66	2i
+오늘아침	18	fum	sxa	2i
+오늘한잔	18	g3d	t2n	2i
+요술궁노래방주점	18	g96	t4y	2i
+육회도령낙지아씨	18	g4l	t36	2i
+토마토	18	g96	t4y	2i
+김복남맥주 신호점	19	g4l	t4a	2i
+더비어	19	g26	t3o	2i
+삼봉맥주	19	g4l	t36	2i
+아지트호프앤소주	19	g4l	t5y	2i
+역전할머니맥주부산 신호점	19	g4m	t3q	2i
+주신호	19	gbd	t4k	2i
+킴즈호프	19	g6l	t21	2i
+꽃길상회포차	21	g2o	t7k	2i
+삼삼오오포차	21	g4i	t77	2i
+신포차	21	fzo	sqg	2i
+초롱포차	21	g4i	t77	2i
+이화맥주	19	op8	4ya	2j
+스피드그집	18	4k	etr	2k
+피쉬앤그릴	18	8	erc	2k
+오늘도포차가자	21	1t	era	2k
+목로주점	18	h82	nma	2l
+브라더오뎅	18	han	nie	2l
+삼대	18	gji	nlg	2l
+우리동네비어	18	hbg	nc7	2l
+주유천하	18	h8w	nfy	2l
+투다리 부영점	18	hdz	nd3	2l
+가인비어	19	hch	nc8	2l
+감성충전소	19	hdw	nfn	2l
+부영호프	19	hd3	nbm	2l
+투다리 안동점	18	rwq	vri	2m
+구황작물	19	rtk	vz2	2m
+김복남맥주안동 푸르지오점	19	rwj	vqz	2m
+탄광맥주김해안동 푸르지오점	19	rwi	vpp	2m
+심포포차	21	rup	vy1	2m
+오늘도한잔	18	o1t	eqs	2n
+주당	18	o0j	eqe	2n
+청학동참숯불뒷통구이	18	o0j	eqe	2n
+디프리식당	19	o18	epj	2n
+크라운호프창원안민점	19	ny7	ent	2n
+리얼펍창원안민점	22	o0r	ejh	2n
+정자나무실비식당	18	p29	9q8	2o
+간이역터미널역점	18	qq7	6nr	2p
+갈채하우스	18	rip	6d1	2p
+고구려민속촌	18	rv1	6jk	2p
+광주리	18	rv1	6jk	2p
+노다지간이역	18	rf0	6jl	2p
+띵까띵까	18	rif	6ct	2p
+만복찌짐이	18	rcw	694	2p
+망고노래방	18	rmq	678	2p
+묵본구	18	rdr	690	2p
+북마산명태전	18	rdc	69h	2p
+빙고실비식당	18	reb	6fd	2p
+사랑TW0	18	rik	6bz	2p
+사카에	18	rcq	68x	2p
+소담	18	r93	6fe	2p
+신사푸드	18	rdr	690	2p
+야매식당양덕메트로점	18	quj	6fo	2p
+오늘	18	r93	6fe	2p
+우연히봄	18	rad	67a	2p
+울타리	18	ren	6ak	2p
+제일유통	18	qrj	6m6	2p
+좋은친구	18	ro7	6ah	2p
+주레카	18	rw0	6en	2p
+청춘거리맥주점	18	rqh	68y	2p
+카케하시	18	rbm	69k	2p
+투다리 합성점	18	rx2	6fi	2p
+투다리메트로점	18	rad	67a	2p
+합성주막	18	rw8	6er	2p
+힐튼	18	r7o	6l4	2p
+안주빨	19	rmy	6a9	2p
+앤beer앤비어	19	r93	6fe	2p
+경민포차	21	rhc	6dl	2p
+골목집포차	21	qtj	6so	2p
+바이올린포차	21	rgh	6do	2p
+좋은날포차데이	21	rhv	6f5	2p
+진해포차	21	rb5	6ag	2p
+화봉동총각포차마산 합성점	21	rvg	6e7	2p
+파이널나인홀덤펍마산 합성점	22	rx4	6fi	2p
+만나고쪽갈비수월점	18	zg	axw	2q
+아인츠	18	13r	alf	2q
+파전신랑막걸리신부	18	zr	as9	2q
+7080불타는트롯	18	sf8	v5d	2r
+나는가수다7080라이브	18	sde	v3n	2r
+나이스데이	18	rsm	uze	2r
+날마다조은날만오삼	18	s5p	uuh	2r
+뉴욕야시장 인제대점	18	sk7	v4i	2r
+더92 전문점	18	rvm	uy8	2r
+동막골	18	s11	uuz	2r
+딱오늘만	18	s5b	url	2r
+땅콩	18	sgy	v5d	2r
+련화주막	18	rsu	urz	2r
+로망스경양식	18	s7y	uvw	2r
+마금산쌀막걸리	18	s70	ush	2r
+세시봉	18	rtj	v0s	2r
+아이유	18	sku	v3g	2r
+오디션7080라이브	18	sh4	v3h	2r
+음악이좋은사람들	18	rv2	uyh	2r
+일차돌어방점	18	rqq	v01	2r
+제이엔제이	18	rwo	uy2	2r
+준코-김해인제대 1호점	18	shu	v6l	2r
+콕스테일	18	sjn	v22	2r
+테마	18	ruw	v11	2r
+투다리동원점	18	s70	ush	2r
+투다리백호점	18	rv1	uzu	2r
+투다리어방점	18	sii	v1k	2r
+한곡할래	18	sci	v3b	2r
+향단이네	18	sfn	v1m	2r
+황후	18	rtl	v0c	2r
+흥가세복가세	18	ror	v48	2r
+700비어	19	rqm	uxr	2r
+700비어 인제대점	19	sgu	v1l	2r
+김복남맥주어방점	19	sac	usl	2r
+김해회관	19	rux	v1x	2r
+마야maya	19	rtz	uxb	2r
+머니하우스	19	s1d	v2d	2r
+세븐치킨&용구비어어방점	19	run	uw8	2r
+소리공간	19	sgg	v23	2r
+엉클비어	19	sgx	v6f	2r
+왕자맥주	19	sde	v3n	2r
+이씨반주	19	rtz	uxb	2r
+쭌이야기	19	rvn	uyz	2r
+퍼뜩	19	rqj	v04	2r
+펠리체	19	sbq	v3g	2r
+골든포차	21	si4	v8y	2r
+구땡포차	21	s70	ush	2r
+꼴목포차어방점	21	sht	v5c	2r
+어방포차	21	s3e	ur1	2r
+포차시대	21	rp8	uzq	2r
+솔라운지	22	sf7	v75	2r
+딱한잔	18	jhi	10d9	2s
+리치하우스	18	j8j	10oo	2s
+북면막걸리	18	jf6	10cz	2s
+아무데나한잔묵자	18	jki	109l	2s
+짱구	18	j9w	100n	2s
+태백이	18	jpi	10b4	2s
+푸른집	18	j52	10ef	2s
+꼬지와친구들&비어	19	jgg	10is	2s
+블랙박스	19	jbf	10td	2s
+수맥집	19	ja3	108t	2s
+어반맥주	19	jlh	109y	2s
+짚불맥주 엄궁점	19	jnx	10i1	2s
+술창고	18	ljr	cez	2t
+윤하네	18	ljv	cdz	2t
+반달포차	21	ldi	cmi	2t
+코인호프	19	2z2	bxt	2u
+강림식당	18	po7	5z5	2v
+고구려민속촌	18	pjl	5z3	2v
+구공탄	18	pq8	5vc	2v
+늘벗식당	18	pj4	5vr	2v
+다락방	18	plu	62v	2v
+댓길이야	18	po7	5z5	2v
+라이브타운	18	pjn	5vi	2v
+리치	18	pj4	5vr	2v
+마시꾸버	18	pkg	5ut	2v
+몽마르뜨	18	pjy	5wf	2v
+묵도리	18	pl5	5xd	2v
+미니	18	plw	61d	2v
+바보스창원오동동점	18	pk7	6c7	2v
+벨라	18	pqg	5sv	2v
+별빛노래광장	18	pjn	5vi	2v
+블루문경양식	18	pkm	62w	2v
+세영통술식당	18	pnq	5yu	2v
+수림통술	18	pks	5ws	2v
+수정실비	18	plj	5x4	2v
+스크린	18	pkf	61i	2v
+스테이크레이브	18	pjn	5vi	2v
+쌍둥이실비식당	18	pl0	5w4	2v
+쏠래	18	pmx	6ae	2v
+아우토반	18	pl5	5xd	2v
+안단테	18	pkh	5wd	2v
+열린마당	18	pdw	62o	2v
+영진통술	18	pmf	5xq	2v
+오동동프라자	18	pki	5ww	2v
+오로라	18	pj4	5vr	2v
+올디스	18	pkd	5ze	2v
+웅이삼촌	18	pop	62b	2v
+웰빙식당	18	pl5	5xd	2v
+윤희	18	pnp	66s	2v
+조타카이	18	pj4	5vr	2v
+주유소식당	18	po3	67a	2v
+초콜릿	18	pjx	5yu	2v
+허심청실비	18	pd8	639	2v
+화이트래빗	18	pmw	62h	2v
+동양맥주오동동점	19	pkx	5yx	2v
+맥주반장오동동점	19	pm3	5y2	2v
+역전할머니맥주마산오동동점	19	piz	60l	2v
+골목포차	21	pkm	5xy	2v
+동네방네포차	21	pm5	62c	2v
+순이포차	21	pjy	5ud	2v
+아지매포차	21	pmh	5y7	2v
+예스유니포차	21	plx	5z7	2v
+정아포차	21	pjq	5y2	2v
+해물포차	21	pmj	5yx	2v
+21세기호프	18	1iv	f08	2w
+7585추억의장	18	16c	eus	2w
+가게맥주	18	1l5	f0t	2w
+고센	18	15q	f0v	2w
+긴자싸롱	18	15l	epv	2w
+까투리 옥포점	18	1nd	f1m	2w
+꼬뎅	18	1ic	epo	2w
+노래하는인생술집	18	13u	eoz	2w
+뉴필하모니	18	16g	elx	2w
+다운타운	18	13s	epe	2w
+대하소주방	18	191	f3m	2w
+뎅주거제 옥포점	18	1b7	f0o	2w
+도깨비실비	18	1kg	ega	2w
+동아리 옥포점	18	17l	evb	2w
+또우	18	1bk	f2g	2w
+레드	18	15g	esh	2w
+로즈까페	18	170	eu7	2w
+루체	18	tt	esf	2w
+마지막밤	18	141	ey5	2w
+무한도전	18	1l2	ekk	2w
+미스터세븐	18	1kd	eo1	2w
+미워	18	1ju	erf	2w
+바운스노래타운	18	18u	f1g	2w
+보스	18	11n	ew0	2w
+블리스	18	16g	elx	2w
+비오비	18	165	elb	2w
+샤이니	18	18o	ezc	2w
+수	18	1c3	eyo	2w
+쉘터	18	135	eq9	2w
+스타킹	18	17j	eq6	2w
+스픽이지	18	14u	emi	2w
+실루엣	18	1f7	erm	2w
+에이미스	18	135	eq9	2w
+엔젤	18	16b	emu	2w
+오늘;전	18	1oh	f21	2w
+오늘은맥주	18	184	ezy	2w
+오또네	18	17p	eul	2w
+와라와라	18	189	esd	2w
+원투	18	12x	ezb	2w
+위찜 옥포점	18	17z	f1h	2w
+작은술집29	18	1j3	f0w	2w
+재수좋은날	18	173	esh	2w
+제이엘	18	1c5	evv	2w
+지중해	18	1kc	emn	2w
+지중해	18	168	f14	2w
+청춘시대	18	1zs	e7n	2w
+카우보이	18	16m	epc	2w
+크리스피바	18	165	emg	2w
+클래시	18	147	eql	2w
+타이거타이거	18	16w	el9	2w
+퇴근길친구들	18	1km	f1x	2w
+튜울립	18	1gx	eyr	2w
+파라다이스	18	13s	epe	2w
+핸들바	18	14g	epw	2w
+헐크클럽	18	147	eql	2w
+헬로	18	136	erv	2w
+버니빠	19	10n	eue	2w
+여기우리	19	177	etp	2w
+역전할머니맥주 옥포점	19	1r8	ed7	2w
+통파이브 옥포점	19	168	f14	2w
+낭만포차	21	17l	eru	2w
+놀러와포차	21	172	evj	2w
+달빛포차	21	173	esh	2w
+아지트포차	21	18g	ez3	2w
+여기요퓨전포차	21	1y5	f0c	2w
+오세용포차	21	14b	eoe	2w
+요술포차	21	1j0	euj	2w
+임이네포차	21	1b6	erk	2w
+진이포차	21	1nt	ejx	2w
+청춘포차	21	179	ep9	2w
+다담	18	oso	4d6	2x
+산에산에	18	ouk	4fc	2x
+소담	18	oym	4b9	2x
+신토불이실비	18	ozo	4kb	2x
+오월에	18	oim	4ny	2x
+한옥산에산에	18	ovv	4es	2x
+25센치내외점	18	rkr	s7f	2y
+7090라이브Mine마인	18	rof	s52	2y
+간이역한국2역점	18	rcr	rz7	2y
+긴자	18	ri9	s85	2y
+낭만아지트	18	rcr	rz7	2y
+낭만에대하여	18	rlt	roi	2y
+내고향식당	18	rk0	s7a	2y
+뉴크로바	18	rnt	s4y	2y
+단골손님	18	rkl	s8l	2y
+달빛오두막	18	rm9	r20	2y
+대박	18	rof	rp2	2y
+디엔에이	18	rlk	s7c	2y
+린희	18	riv	rh5	2y
+마그마∥	18	rk0	s7a	2y
+만당	18	rhe	r43	2y
+망고뮤직타운	18	rlg	s8r	2y
+목마	18	rnn	s81	2y
+바보주막	18	rsz	rl9	2y
+밤비	18	rnf	s95	2y
+백두대간	18	rjg	s8d	2y
+부엉이산장내외점	18	rlm	s79	2y
+불난술집	18	rlg	s8r	2y
+사나이의꽃길	18	rlz	r7o	2y
+쉼터	18	rcr	rz7	2y
+스카이	18	rjj	s5a	2y
+신주공점투다리	18	rku	ro1	2y
+안젤로	18	rnf	s95	2y
+안주일체내외점	18	rmy	s92	2y
+어울림	18	rb3	s28	2y
+여기가술	18	ro7	s3l	2y
+예이제	18	rpz	rqj	2y
+오며가며	18	rie	s9k	2y
+오예뮤직타운	18	rkr	s7f	2y
+원픽뮤직타운	18	rlg	s8r	2y
+윤커피	18	q6d	d8w	2y
+은이호프	18	rn8	r5b	2y
+일구사삼	18	rkr	s7f	2y
+조은자리	18	rkb	qzo	2y
+주태백이	18	re8	s18	2y
+청불 김해내외점	18	rlk	s7c	2y
+청송얼음막걸리외동	18	rog	r2f	2y
+초코렛	18	rla	r6a	2y
+촌댁본맥주	18	rij	s71	2y
+코코바	18	rk0	s7a	2y
+콕필드	18	rjx	s8h	2y
+탁	18	rk0	s7a	2y
+토바기	18	rk0	s7a	2y
+투다리내외점	18	rm7	s8x	2y
+투다리대한점	18	rcr	rz7	2y
+투다리한신점	18	r9s	qu0	2y
+한잔술애	18	rnl	sb4	2y
+홀덤페이스	18	rjg	s8d	2y
+황금알·득	18	rnj	r4z	2y
+흥부네	18	r0q	sni	2y
+김복남맥주 김해내외점	19	rri	rig	2y
+노는아이	19	rmf	rpz	2y
+바.제제	19	rnn	s81	2y
+상구비어	19	rns	rpx	2y
+야시비어	19	rsd	rkt	2y
+역전할머니맥주 외동점	19	rlg	s8r	2y
+역전할머니맥주김해 외동점	19	rlg	s8r	2y
+이큐감성지수	19	rfm	sda	2y
+청춘비어마트	19	rm7	s8x	2y
+코스모스	19	rk0	s7a	2y
+골목포차	21	rka	r0d	2y
+낭만포차	21	ro9	reb	2y
+넌술포차 김해내외점	21	rja	s75	2y
+보영포차	21	rlu	r1e	2y
+생생포차	21	rky	qzx	2y
+생전포차 김해내외점	21	rjx	s8h	2y
+큐포차	21	rmt	rop	2y
+더블업홀덤펍 김해내외점	22	rkr	s7f	2y
+골드비어	18	hdk	o3a	2z
+달과별	18	h8e	o6g	2z
+담다참치연어	18	hdk	o3a	2z
+별&호프	18	h5d	o5l	2z
+보스라이브	18	gre	ojh	2z
+쓰리고	18	hh1	o67	2z
+여우비	18	gwj	ol4	2z
+오늘민속카페	18	gvw	ol1	2z
+오케이호프	18	hh9	nyg	2z
+옥이네통술	18	h8r	o7n	2z
+우정카페	18	h4f	omy	2z
+주사마	18	hdu	o25	2z
+초술달	18	hew	nwk	2z
+초심	18	hfr	o8g	2z
+콩가마24시	18	hes	o2b	2z
+투다리	18	hez	o1i	2z
+투다리 이지더원점	18	g9t	nxz	2z
+하량	18	h9f	oe4	2z
+한잔하지	18	gbj	o8s	2z
+향기와사비	18	hg9	nwh	2z
+휴테라피	18	gbj	o8s	2z
+고래맥주창고진해 용원점	19	hcx	o1u	2z
+골드빠	19	hdn	nya	2z
+깡통집돼갈후	19	hhg	o09	2z
+노가리&비어신항만점	19	gbh	oca	2z
+달려비어	19	h41	o97	2z
+마돈나	19	gcv	oc8	2z
+몰틀리진해신항점	19	gbg	o9y	2z
+야타임	19	heh	nyk	2z
+역전할머니맥주진해 용원점	19	hg6	ny7	2z
+역전할머니맥주진해신항점	19	gcv	o8u	2z
+오춘자비어	19	hfl	nue	2z
+퀸	19	gbj	o8s	2z
+탄광맥주 용원점	19	hh6	nz2	2z
+달빛포차	21	hfy	nzn	2z
+서민포차	21	hc8	obj	2z
+영희포차	21	gbi	oa4	2z
+일번지해물포차	21	hf4	o0t	2z
+268라운지	22	hcv	nvc	2z
+세븐듀스홀덤펍	22	hf5	o3s	2z
+쓰리바틀	22	hdk	o3a	2z
+그랑프리식당	18	rxr	e4t	30
+그레이	18	rah	dtc	30
+김가네얼큰이구이 용호점	18	rtc	dpf	30
+달빛청담	18	r7q	dul	30
+드럼	18	rbp	dvg	30
+똑순이막창	18	rrq	dk8	30
+락레스토랑	18	r9w	dsg	30
+마실	18	rq1	dph	30
+무학실비	18	rq1	dph	30
+상록수식당	18	rsc	dlg	30
+세친구무학점	18	rsc	dlg	30
+스테인	18	rx7	e43	30
+스토리	18	rq5	dlt	30
+오코노미	18	rq1	dph	30
+와츠	18	rw9	e3y	30
+우영실비	18	rrq	dk8	30
+은다래	18	rrq	dk8	30
+이심	18	ryj	e56	30
+좋은친구들레스토랑	18	rtc	dpf	30
+청담동	18	rq1	dph	30
+초심	18	rrq	dk8	30
+추억속으로	18	rcy	dwe	30
+테라스	18	ra3	dra	30
+투다리 반송점	18	rq1	dph	30
+투다리 용호점	18	raw	dsr	30
+역전할머니맥주창원 용호점	19	rc3	dvo	30
+용호동맥주집	19	rwh	e3h	30
+하루애	19	r92	dqf	30
+황맥비어	19	rrq	dk8	30
+노군꼬치창원 용호점	20	ray	dup	30
+길포차	21	rrq	dk8	30
+칸타타노래방	18	nzq	4mm	31
+창포쉼터	18	nsp	4l8	32
+아지트실비	18	nqo	4jd	33
+까투리월영 마을점	18	n3u	4hq	34
+아지트	18	n3u	4hq	34
+컴포즈월영 대동점	18	n2x	4ff	34
+투다리	18	mwm	4h6	34
+풍미절가	18	n8g	4l4	34
+하나동아리	18	nkd	497	34
+낭만포차	21	mkp	4jr	34
+동아포차	21	n3u	4hq	34
+월영포차	21	n3u	4hq	34
+세잔의와인	22	n8g	4l4	34
+시로페	18	mnv	oj7	35
+오늘은볶음밥	18	mn7	ogj	35
+오늘은볶음우동김해 율하점	18	mru	o2c	35
+오늘은오므라이스&에그이츠김해 율하점	18	mru	o2c	35
+말자싸롱김해장유율하점 청담동	19	mx4	nmx	35
+봉구비어김해 율하점	19	mu0	o49	35
+비어첸김해 율하점	19	msx	o63	35
+생활맥주김해율하먹자골목점	19	n2b	o75	35
+역전할머니맥주김해 율하점	19	n0y	o8y	35
+용이삼촌	19	n05	o76	35
+찌지미야식포차	21	n1f	o50	35
+미니펍 율하점	22	n1z	o6a	35
+기찻길	18	l11	ffb	36
+놀부민속주막	18	li7	f5c	36
+마시고비어	18	l6g	fdx	36
+복주머니	18	lca	f0k	36
+산머루소주방	18	kzk	fbj	36
+술단지	18	l36	f5r	36
+쉼터	18	l3l	f4y	36
+스카이	18	l5d	f9t	36
+이동집	18	l85	ezu	36
+체인지	18	l6l	f94	36
+추적60병	18	l86	exm	36
+허니호프	18	l5r	fcp	36
+깡비어	19	lid	f4q	36
+박넝쿨	19	l7d	ffw	36
+봄날	19	le1	epz	36
+크라운호프진해연세에스 병원점	19	lio	f59	36
+기찻길포차	21	lid	f4q	36
+낭만포차	21	l5u	fdw	36
+먹돌이우미포차	21	l6r	fbi	36
+우리포차	21	l50	f8r	36
+간이역	18	p4w	4g7	37
+광자의봄	18	pkg	4wp	37
+대사관꼬지구이	18	pld	4xs	37
+더온	18	p4w	4g7	37
+명가식당	18	p9k	4wq	37
+불로만치킨	18	p82	52e	37
+사랑채	18	p8h	51b	37
+숙이네밥상	18	p9d	511	37
+오늘;바	18	pkh	4wo	37
+오딧세이	18	pjz	4ys	37
+주촌	18	pi5	52q	37
+투다리	18	pd2	4uj	37
+투다리몽고점	18	p87	51r	37
+학봉실비	18	p9d	511	37
+봉자비어	19	pli	4w8	37
+어울림포차	21	p91	50p	37
+그전에동동주막	18	lop	g9x	38
+꼬지사께자은점	18	lkj	gfd	38
+벚꽃실비	18	lg8	g0v	38
+아지트	18	keh	fyp	38
+윤슬	18	lkv	gdo	38
+칠천냥포장카페	18	kh0	fys	38
+투다리벚꽃점	18	kxy	fy4	38
+투다리자은냉천점	18	llm	geu	38
+비어팩토리세계맥주 전문점	19	lkj	gfd	38
+역전할머니맥주자은냉천점	19	llm	geu	38
+역전할머니맥주진해자은점	19	kfi	fu9	38
+와이와이	19	kz9	fwq	38
+크라운호프진해자은점	19	ki2	fr4	38
+청개구리포차	21	l0n	fsw	38
+레이즈홀덤펍	22	leg	gd8	38
+길동무호프	18	or7	4yf	39
+넝쿨실비식당	18	omr	4uy	39
+다이애나숯불바베큐	18	oq7	4ym	39
+사랑방	18	oq6	4wm	39
+정든집	18	oq0	4xz	39
+지중해	18	oqi	4yi	39
+투다리	18	oqx	4ye	39
+까투리장군점	18	osm	4vv	3a
+좋은친구장군점	18	ory	4wj	3a
+역전할머니맥주마산 중앙점	19	osd	4zn	3a
+거래처	18	fui	102c	3b
+거인	18	fv9	zy3	3b
+골뱅이	18	fjs	10eq	3b
+기찰얼음막걸리	18	fkt	10t6	3b
+길목집	18	fri	104u	3b
+까리브레스토랑	18	fsv	104w	3b
+노을	18	ftc	zyd	3b
+더원	18	fwz	zwi	3b
+던힐	18	fl1	10oy	3b
+둥지	18	fsq	102p	3b
+레드S	18	fsv	1078	3b
+리도	18	fuc	zz1	3b
+목화	18	fwz	zwi	3b
+몽	18	fsg	10ea	3b
+뮤직박스MB	18	fsv	104w	3b
+번지있는주막	18	fl0	10rh	3b
+북면막걸리장림점	18	fi9	10r4	3b
+블랙로즈	18	fsl	10px	3b
+세이	18	fay	10my	3b
+쉘브르	18	fay	10my	3b
+아란이네노래방	18	ftz	103g	3b
+아리아	18	fwe	zus	3b
+아미고	18	f1w	10qt	3b
+아시아	18	fxh	zwg	3b
+오뎅한그릇	18	fi9	10r4	3b
+오딧세이	18	fw5	103p	3b
+오후반친구	18	fsg	10ea	3b
+장림실내포장	18	fub	107b	3b
+장수어탕국수	18	fxh	zwg	3b
+젠틀맨	18	flp	10rb	3b
+지중해소주방	18	fsk	1025	3b
+한잔더하세	18	ful	zy3	3b
+희야지인들	18	ftc	zyd	3b
+갓생맥주장림점	19	fts	109d	3b
+김복남맥주장림점	19	ftz	103g	3b
+미소	19	fuw	zyp	3b
+비어캡	19	fcy	10ad	3b
+인쌩맥주부산장림점	19	fsm	10h9	3b
+주민센터	19	fju	10so	3b
+코코로	19	fkv	10rz	3b
+테마	19	ft0	1024	3b
+호구비어199	19	fza	10bg	3b
+호바	19	fvo	zxg	3b
+경이네포차	21	ft8	zys	3b
+공주카페	18	8lt	dwn	3c
+길동무	18	8jy	dwl	3c
+오늘추어탕무짜	18	8um	dxy	3c
+더말랑	18	mbe	p2o	3d
+무사시	18	mw3	ovf	3d
+야심	18	mvf	p0b	3d
+우미카오리	18	mzo	p19	3d
+준코뮤직타운김해 장유점	18	mrx	ow4	3d
+투다리율하시티점	18	me0	p0u	3d
+금별맥주 율하점	19	mqp	owm	3d
+몰틀리김해 율하점	19	mxu	p1q	3d
+설맥 율하점	19	mvt	p0e	3d
+스물여덟	19	mz0	p13	3d
+역전할머니맥주율하2지구점	19	ms4	ouv	3d
+탄광맥주 율하점	19	mr0	ouo	3d
+25센치꼬치앤오뎅바 율하점	20	mub	oyj	3d
+꼬치의품격김해율하 본점	20	muz	ou4	3d
+엑스디라운지펍	22	muz	otu	3d
+투다리	18	jk7	fpj	3e
+역전할머니맥주진해 장천점	19	joc	fy8	3e
+오로지	19	jn2	fsv	3e
+탄광맥주 진해점	19	joc	fy8	3e
+별빛포차	21	jof	fwl	3e
+까투리장평점	18	1ar	845	3f
+끝까지간다	18	15l	8og	3f
+니노래잡는내노래	18	166	8to	3f
+더뱅커스	18	1fj	8pj	3f
+라이브삼성패밀리	18	1b9	804	3f
+몰리	18	151	8lg	3f
+밀러하우스	18	vs	8b1	3f
+벨벳	18	1cb	8r3	3f
+보리수	18	14k	8pi	3f
+봉쥬르	18	15q	8j1	3f
+술이빛나는밤에	18	1bp	8gn	3f
+어쭈구리	18	1aj	83w	3f
+오비캠프	18	1a5	82q	3f
+왈못	18	1d1	8r1	3f
+운빨	18	1cr	8r2	3f
+육해공	18	162	8my	3f
+자유시간	18	1br	8tm	3f
+장평음악살롱	18	19l	8gn	3f
+제이-하니	18	xp	7sz	3f
+주장군	18	1ak	8dw	3f
+진들꼬지	18	1b6	8sd	3f
+참새와방앗간	18	1d7	82c	3f
+취하는밤	18	18a	8rz	3f
+투다리 삼성점	18	1cc	8qk	3f
+파도오뎅	18	19o	803	3f
+병째비어	19	19s	81k	3f
+봉구비어장평점	19	18e	8fb	3f
+엠비어마트	19	1dr	8ub	3f
+역전할머니맥주장평점	19	1a1	82c	3f
+칠칠맥주	19	17f	8s0	3f
+구노포차	21	2b1	67g	3f
+그냥포장마차	21	1cb	8hu	3f
+꽃언니네포차	21	1ar	8fe	3f
+내일도포차	21	146	84y	3f
+명가대박포차	21	1b6	8sd	3f
+한잔해포차	21	1cu	84h	3f
+리얼펍거제장평점	22	1bc	8rs	3f
+오늘의메뉴	18	r0f	sr9	3g
+지중해	18	qlk	skh	3g
+카페로드원	18	hc9	io3	3h
+물	18	kqv	d22	3i
+바다야장어구이	18	kqi	d2v	3i
+포차랑분식이랑	21	kpt	d4n	3i
+금화	18	l8b	12cm	3j
+내껍데기돌리도	18	l5m	12gt	3j
+매화	18	lau	126i	3j
+백양산막걸리	18	lie	1297	3j
+왕자맥주	18	lg6	12b3	3j
+작은콘서트	18	lhl	12b3	3j
+호맥부산 주례점	18	lcb	128y	3j
+황금역	18	kz5	12hg	3j
+원샷포차	21	lhs	12ba	3j
+그릿지	18	rfd	pyq	3k
+마요네즈김해주촌점	18	rl1	pxh	3k
+오늘도;국수	18	qrq	owp	3k
+투다리제니스점	18	rur	pxv	3k
+히스피김해주촌점	18	reo	q4g	3k
+무지개맥주주촌점	19	rnt	q1h	3k
+역전할머니맥주김해주촌점	19	rdl	qg6	3k
+크라운호프김해주촌점	19	r4z	qmk	3k
+포차천국김해주촌점	21	rnr	q05	3k
+백월생맥주	19	hs6	gob	3l
+강고집	18	pma	5pv	3m
+네잎크로바	18	pje	5pv	3m
+만성찜분식	18	pt3	5lw	3m
+소굴	18	pjo	5p8	3m
+송아주막	18	pjy	5ox	3m
+아그네스	18	plj	5mo	3m
+아지트	18	pmj	5mv	3m
+연	18	pli	5si	3m
+오코노미	18	pl6	5sl	3m
+와라와라	18	pli	5si	3m
+지지직비어마트	18	pj6	5s1	3m
+창동소주방	18	ppa	5pp	3m
+청석골7080	18	pjl	5qn	3m
+투다리 창동점	18	pkt	5so	3m
+퀸	19	pl1	5ry	3m
+79대포창원중앙 힐스테이트점	18	qul	d41	3n
+가즈아노래방	18	r3i	dlp	3n
+간이역 중앙점	18	r43	dku	3n
+김장독오리	18	r3i	dlp	3n
+낭만다찌	18	qqf	di0	3n
+낭만아지트	18	qqf	di0	3n
+뉴욕야시장창원 중앙점	18	qre	dn1	3n
+돼지꼬리 중앙점	18	qso	dkq	3n
+딩가	18	r0z	dok	3n
+몬순비어	18	qm4	dip	3n
+무아	18	qxm	dsd	3n
+바덴바덴	18	qqf	di0	3n
+소주예술단	18	r4w	dpj	3n
+스나크	18	quh	dm2	3n
+아지트차&맥주	18	r1y	dpj	3n
+오늘도김치찌개	18	qxm	dsd	3n
+오늘은삼겹	18	quh	dm2	3n
+오늘의밥상	18	l48	cbv	3n
+오브라이언스레스토랑	18	qr4	djf	3n
+위스끼	18	r1g	dpf	3n
+은신처	18	quh	dm2	3n
+일방통행식당	18	qre	dn1	3n
+주민회관	18	r5h	die	3n
+탄탄객잔	18	r5q	dlz	3n
+투다리 중앙점	18	r56	do8	3n
+투다리 창원점	18	qtv	dll	3n
+팝콘식당	18	r3i	dlp	3n
+말자싸롱창원중앙점 청담동	19	r3n	dm2	3n
+맥주파는디제이	19	r6f	djr	3n
+달빛포차	21	r17	dm0	3n
+블핑뮤직포차	21	r3v	dmq	3n
+중앙포차	21	qmq	dj4	3n
+감로천	18	o5p	4nn	3o
+고래고래	18	o5q	4ok	3o
+놀이터	18	o5a	4od	3o
+다사랑	18	o5i	4px	3o
+머꼬머꼬	18	o7r	4or	3o
+백만불노래방	18	o5a	4od	3o
+부발디아	18	o8x	4pw	3o
+비너스	18	o5q	4ok	3o
+센스노래방	18	o5j	4oj	3o
+엄마손	18	o7n	4on	3o
+유림정	18	o99	4q0	3o
+타래	18	o5x	4n3	3o
+홍시식당	18	o5p	4nn	3o
+간이역 중앙역점	18	ojt	50t	3p
+비어219	18	oka	517	3p
+에허야디야민속마을	18	oja	4z5	3p
+오늘내일모레	18	opb	587	3p
+오늘도마순대국마산 중앙점	18	oqq	50y	3p
+오딧세이	18	oow	504	3p
+투다리월포점	18	omc	56p	3p
+금빛맥주	19	oot	51e	3p
+황금연못	18	kzc	c83	3q
+간이역동원점	18	re4	wj3	3r
+마금산쌀막걸리 지내점	18	rkj	wg9	3r
+스토리하우스	18	rri	w97	3r
+잊을수없는사람들	18	rgu	wi4	3r
+주전부리	18	rff	wil	3r
+투다리지내 본점	18	rdh	wjc	3r
+청솔	19	r8d	wm3	3r
+배씨상회부산지사점	18	l66	pn9	3s
+이화	18	l4f	pq6	3s
+투다리지사점	18	l5k	pm1	3s
+향기	18	l78	pjj	3s
+행오버	19	l4g	prn	3s
+꼬치의품격부산지사점	20	laz	q4k	3s
+오늘은추어탕	18	ktj	sh	3t
+올리브	18	sqr	j3e	3u
+더록	18	phd	5p4	3v
+덴버	18	plp	5ld	3v
+바덴바덴	18	phd	5p4	3v
+앤드유	18	phs	5ov	3v
+해피해피	18	pic	5om	3v
+예술촌맥주	19	pfv	5pl	3v
+창동포차	21	phm	5qi	3v
+우주썸	18	l3s	c46	3w
+까투리	18	nqw	4pl	3x
+창포상회	18	nt5	4ni	3x
+청송	18	nqw	4pl	3x
+투다리 신마산점	18	nsg	4pp	3x
+간이역	18	hqb	niu	3y
+백두여행	18	hva	nho	3y
+청천24시회타운	18	hax	n5q	3y
+영자와삐루	19	hf4	ne5	3y
+성호실비	18	pus	5gn	3z
+고래생맥	18	l81	cr9	40
+도모다찌	18	lcv	c7u	40
+돈사랑	18	lay	csq	40
+동그라미해장국집	18	l81	cr9	40
+동전집	18	lc6	cdo	40
+별밤	18	lcv	c7u	40
+예전	18	lch	c8j	40
+와7080라이브	18	l9k	cso	40
+역전할머니맥주충무점	19	lc4	cev	40
+느티나무실내포차	21	lbu	cev	40
+바다포차	21	l9o	crv	40
+제주실내포차	21	lc6	cdo	40
+참맛실비포차	21	lbx	cht	40
+속천시골장터	18	koz	d2f	41
+저집에가보자	18	kpr	czx	41
+추억스케치	18	kub	c7c	41
+태평길목	18	ku1	cfz	41
+투다리속천점	18	kpx	d05	41
+리우디	18	sn3	8oj	42
+설맥주식당	18	rsp	auz	42
+쉼	18	sn3	8oj	42
+이름없는포차&호프	21	rp0	axm	42
+거리에서	18	kex	fhy	43
+오늘도달당	18	kwq	ffm	43
+투다리풍호점	18	kex	fhy	43
+한남동그집진해풍호점	18	k0l	fve	43
+백스비어진해 장천점	19	jpy	fty	43
+별난아재맥주창원 진해점	19	jpy	fty	43
+설맥 진해점	19	jyo	fp0	43
+원포차	21	kfx	fhs	43
+가나민속촌	18	hyw	zdr	44
+간이역식당	18	hll	zc5	44
+개구리꼬지	18	i4q	zpk	44
+갤러리	18	hvi	zvk	44
+고성방가	18	i22	zst	44
+귀족	18	hli	zdg	44
+금산	18	hpf	zzp	44
+금잔디	18	hq4	102t	44
+꼬지사께부산 하단점	18	hh8	10fa	44
+꽃다지식당	18	i90	zu9	44
+낭만에대하여	18	hlq	zar	44
+노다지파전	18	i44	zsw	44
+놀이터	18	i9n	zoj	44
+뉴코노래타운 하단점	18	hx6	zwv	44
+단골손님 하단점	18	i83	zot	44
+달달술집	18	i0f	zus	44
+도쿠도쿠	18	i6h	zpv	44
+돈텔마마감성주점	18	htb	zsz	44
+돈텔마마소주방	18	htb	zsz	44
+동대벙커	18	i5f	zrf	44
+두꺼비오뎅	18	i4q	zpk	44
+매화정	18	huo	zyh	44
+메가톤2	18	i39	zso	44
+못난이맥주집	18	hlq	zar	44
+몽	18	i95	zox	44
+몽	18	hlk	zmf	44
+미주바주점	18	hvo	zt8	44
+보리피리	18	hky	106v	44
+복주막	18	i7c	znu	44
+부침막걸리	18	hlk	ze3	44
+블루	18	i3b	zrx	44
+블루	18	huo	zyh	44
+사번출구 하단점	18	i2t	zt0	44
+설탕	18	hl5	zl0	44
+심야식당홍 하단점	18	i8y	zmt	44
+안주제일	18	i6f	zqt	44
+알콜	18	hy0	zbv	44
+압구정	18	hq2	zwa	44
+어제오늘	18	hvo	zt8	44
+엘로우카드	18	hv2	zta	44
+여보여보	18	huo	zsg	44
+옐로카드	18	hhq	10ey	44
+오늘된장하단아트몰링점	18	hty	zxn	44
+요와 2호점	18	i8n	zpf	44
+용용선생부산 하단점	18	hxe	zvn	44
+자갈치브라더스 하단점	18	i45	zrf	44
+장터찌짐이	18	hln	1092	44
+전에그집부산 하단점	18	i9d	zoq	44
+제일돌곱창	18	i7c	zqh	44
+젤리'S	18	hts	zrn	44
+주노	18	i2c	zwc	44
+주막골	18	ho2	101f	44
+준코뮤직타운 하단점	18	hxe	zvn	44
+채영노래방주점	18	hul	zqx	44
+천탁	18	i3b	zrx	44
+최씨	18	i83	zot	44
+추적60병	18	htz	zu9	44
+취홍	18	i4d	ztb	44
+콤마	18	i6a	zpf	44
+투다리 동아대점	18	i85	znc	44
+투다리하단에스케이뷰점	18	in9	zfe	44
+투엔이원	18	hvi	zvk	44
+펭귄상회	18	i6f	zqt	44
+풍미	18	hts	ztc	44
+프렌즈비어	18	ihe	zfu	44
+하단꼼장어	18	hww	zsg	44
+한강	18	hu4	zrq	44
+행운열차포장센타	18	hoi	1042	44
+혜숙주점	18	i4m	zq5	44
+혼마치	18	i30	zs2	44
+혼마치수산	18	i30	zs2	44
+히든	18	hx7	zvy	44
+긴타로	19	hul	zuy	44
+김복남맥주	19	hli	zfl	44
+김복남맥주 부산하단역점	19	hup	zt9	44
+까뮤	19	i9d	zoq	44
+닥터비어	19	hli	zdg	44
+맥대감 하단점	19	i6f	zqt	44
+맥주이야기	19	hln	zaw	44
+몽키	19	hn0	zaq	44
+무지개맥주부산 하단점	19	hvo	zxs	44
+바로비어	19	i5g	zod	44
+바밤	19	hx7	zvy	44
+반하나	19	i9f	znw	44
+비어호페	19	i7x	zmv	44
+상구비어	19	i9l	zp2	44
+시크릿	19	hyf	zur	44
+압구정봉구비어	19	ipb	zft	44
+언니우리집비어	19	i4b	zou	44
+역전할머니맥주 동아대점	19	i8n	zpf	44
+오춘자비어	19	i44	zq2	44
+인쌩맥주부산하단 동아대점	19	i78	zq4	44
+잇츠	19	hum	zq7	44
+쟌비어스	19	hpf	zza	44
+친구	19	hoi	1042	44
+케이엠지엠 하단점	19	hxs	zwf	44
+탄광맥주부산 하단점	19	hvo	zxs	44
+하노이맥주밤거리부산 하단점	19	i9d	zoq	44
+하단맥주	19	i16	zuc	44
+홀덤포커스부산 하단점	19	i6j	zpu	44
+황제타운	19	hku	ze8	44
+25센치꼬치	20	i4f	zr4	44
+25센치꼬치오뎅	20	i4f	zr4	44
+꼬치의품격 하단점	20	i7k	zp4	44
+골목포차	21	hv9	zvr	44
+대박포차	21	hyf	zur	44
+에덴포차	21	hwe	znf	44
+우리포차	21	hz0	zbs	44
+인생포차	21	i25	zth	44
+지존포차	21	i1j	zey	44
+청춘포차	21	htz	zu9	44
+포차카센타	21	i65	zq2	44
+고주몽	18	62n	btp	45
+고리	18	kam	10sp	46
+공간비어	18	kd3	10yn	46
+대박난막걸리	18	kl7	11jk	46
+발렌타인	18	khk	118j	46
+산풀주막	18	kd3	10yn	46
+삼박연탄갈비	18	kgi	1165	46
+정통	18	kir	11fh	46
+김복남맥주학장점	19	k8c	10r3	46
+비어어게인	19	kfh	11mx	46
+역전할머니맥주학장점	19	kek	115b	46
+크라운호프부산학장점	19	kca	10xb	46
+태백산맥	19	khc	116b	46
+통큰노가리학장점	19	kg8	11ma	46
+펀비어킹학장더 테라스점	19	kil	118u	46
+똥술포차	21	kca	10xb	46
+88회관	18	s4m	6f8	47
+가치관	18	s1s	6j1	47
+간이역	18	s90	6ev	47
+간이역 3호점	18	rrd	6so	47
+간이역동 마산점	18	rx7	64x	47
+금수레	18	s68	6jr	47
+꼬뎅 합성점	18	rt7	6bs	47
+나고미화	18	rrv	69d	47
+난데모	18	rz4	6h1	47
+넝쿨실비식당	18	s5t	6jn	47
+대쉬	18	rxj	653	47
+도오켄	18	rx5	6em	47
+똥꼬	18	rsr	696	47
+로즈하우스	18	s1y	68f	47
+먹거리식당	18	s8m	6eh	47
+별이빛나는밤에	18	rwe	68w	47
+불꽃실비식당	18	s6f	6jx	47
+불난술집	18	rwv	6az	47
+빗바이빗	18	s1j	6iu	47
+빙고	18	s3c	6ha	47
+심플뮤직타운	18	rxl	6bm	47
+아지트	18	shz	6tt	47
+앙코르타운	18	rxk	6cl	47
+연탄재	18	s07	6h2	47
+전포여관마산 합성점	18	rwz	6cj	47
+조타고노래방	18	rvb	68q	47
+좋은친구실비	18	s6n	6h8	47
+주상전하식당	18	s4n	6ba	47
+한량	18	rzc	6gd	47
+햇살달빛	18	s5a	6ht	47
+행운실비식당	18	s85	6ko	47
+현토담참숯닭갈비	18	ryf	6gs	47
+동양맥주마산 합성점	19	rv4	6cr	47
+맥주를구한피자 합성점	19	rwv	6az	47
+브롱스마산 합성점	19	rr6	68b	47
+비비에스마산 합성점	19	rwg	6bt	47
+사거리호프	19	s0m	67h	47
+역전할머니맥주 합성점	19	rud	6a8	47
+제이크하우스	19	rup	6c8	47
+퍼시픽호프	19	ry9	6f6	47
+호맥 합성점	19	rue	69w	47
+힐링	19	sd1	6ne	47
+노군꼬치 합성점	20	ru3	6cc	47
+마산한신포차 합성점	21	rw0	699	47
+사거리포차	21	ryx	6dy	47
+삼거리해물포차	21	rsx	698	47
+새마을포차	21	rxy	6c0	47
+일백집서울포차	21	rvc	6aw	47
+조은실내포차	21	rzd	6h7	47
+좋은친구포차	21	s5y	6lp	47
+하늘나라포차퓨전식	21	ry9	6f6	47
+한잔해포차	21	s17	6hn	47
+킹스라운지마산 합성점	22	rwz	6cj	47
+7080뮤직클럽	18	nfm	4ou	48
+간이역꼬지해운역점	18	ngb	4s7	48
+댓거리Free	18	ngg	4p4	48
+동양	18	new	4hz	48
+물음표	18	ncn	4nz	48
+보이스뮤직타운	18	nfd	4im	48
+사이꼬	18	nhq	4gg	48
+샤넬	18	nhe	4s0	48
+석촌	18	ng1	4fj	48
+섹스폰하우스	18	nkb	4rr	48
+신기루호프노래방	18	ngj	4g8	48
+쓰담-쓰담	18	ng4	4hz	48
+알바트로스	18	nfq	4o2	48
+오늘도생각나는족발	18	npt	4u8	48
+욜로호프노래방	18	nez	4im	48
+웨이브호프	18	ncn	4nb	48
+이데인-뉴코뮤직타운 경남대점	18	nfa	4hh	48
+일월	18	nhq	4gg	48
+전나무	18	nge	4ot	48
+주원얼큰이	18	ne0	4o0	48
+철길부산집 경남대점	18	nhu	4h6	48
+투다리 대동점	18	nfw	4pc	48
+투다리댓 거리점	18	nh1	4im	48
+황금어장	18	nk6	4q0	48
+희야	18	nk9	4o6	48
+맥주를구한피자 경남대점	19	nfm	4ou	48
+무지개맥주	19	nfa	4hh	48
+범맥주	19	nfa	4hh	48
+블라썸	19	nfr	4nb	48
+비비에스 경남대점	19	nga	4g8	48
+역전할머니맥주 경남대점	19	nd5	4hy	48
+크라운호프 경남대점	19	nep	4nc	48
+꼴목포차	21	ndp	4il	48
+부엉이포차	21	nr5	4rl	48
+언더그라운드펍	22	nem	4im	48
+까투리 현동점	18	l23	4ev	49
+오늘도대패	18	l6u	439	49
+투다리 현동점	18	l5w	43v	49
+현동술집	18	kx6	4eb	49
+현동전집	18	kzn	4cy	49
+역전할머니맥주마산 현동점	19	l7k	42r	49
+퓨전포차	21	l6v	41j	49
+아낙네	18	nsg	4hb	4a
+자갈치브라더스 녹산점	18	i4t	tnv	4b
+언제나그자리	19	i54	t6m	4b
+79대포진해충무점	18	lav	cg8	4c
+굿프렌즈라이브	18	laj	cco	4c
+노랑풍선3퓨전노래방	18	lar	c84	4c
+로망스7080	18	law	c6x	4c
+수뮤직타운1	18	lbb	ccy	4c
+시에스타	18	lau	cg8	4c
+엔젤	18	laj	cco	4c
+오늘호떡무까	18	l92	cm3	4c
+진라이브술집	18	lb8	cg5	4c
+클럽아이디	18	lbm	c8l	4c
+투다리 화천점	18	laj	cco	4c
+홍초불닭	18	la3	cep	4c
+다이노브루잉	19	l9x	cfq	4c
+도어스	19	lb1	cgy	4c
+백스비어진해 화천점	19	lbf	ca4	4c
+크라운호프진해 화천점	19	lbe	cdn	4c
+송학포차	21	lbd	cae	4c
+육회연어포차	21	lb2	cdj	4c
+은행나무포차	21	lag	cd1	4c
+79대포창원회성점	18	rko	4nf	4d
+돌아온장고회성점	18	rlo	4kf	4d
+또바기	18	rl9	4g8	4d
+비어향기	18	rlw	4j1	4d
+술익는마을	18	rk0	4ja	4d
+얼큰이	18	rhh	4xq	4d
+오늘도고기	18	rku	4g3	4d
+오르막술집	18	rl8	4gk	4d
+해뜰날	18	rlo	4kf	4d
+516통신	18	qo5	5p9	4e
+79대포창원회원점	18	qhl	5bv	4e
+다주리다찌	18	qra	5f5	4e
+동食이	18	qip	5cp	4e
+두리	18	qor	5da	4e
+또또마을	18	qg2	5ml	4e
+물만난고도리	18	qwu	5dm	4e
+백만불	18	qfn	5po	4e
+블랙건맨	18	qgb	5gn	4e
+삼성	18	q83	5qt	4e
+스카이	18	qhk	5cd	4e
+신바람호프	18	qd2	5fx	4e
+약속	18	qg2	5ml	4e
+오거리아지트	18	qf4	5tk	4e
+작은공간	18	qg7	5df	4e
+좋은사람들	18	qg2	4si	4e
+주막	18	qox	5fw	4e
+진주실비	18	qhc	5lc	4e
+참숯타는대구막창	18	qgw	5kw	4e
+충무로38양곱창마산회원점	18	qbx	4ve	4e
+태백이식당	18	qg8	4tt	4e
+톨스토이회원점	18	qqc	5di	4e
+투다리회원점	18	qox	5ff	4e
+휴전선	18	qgz	5kg	4e
+힐링실비	18	qpd	5fo	4e
+동양맥주마산회원점	19	qgt	5ll	4e
+백두대간회원점	19	qco	4oq	4e
+혜원찻집&호프	19	qbj	5bt	4e
+뮤직포차	21	qca	4nr	4e
+벌떼실내포차	21	qox	5ff	4e
+전집포차	21	qg9	5l2	4e

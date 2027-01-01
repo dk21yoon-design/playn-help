@@ -1,0 +1,1170 @@
+경호동|고소동|공화동|관문동|광무동|교동|국동|남면|남산동|남해읍|덕충동|돌산읍|둔덕동|만흥동|문수동|미평동|봉강동|봉계동|봉산동|삼동면|상암동|상주면|서교동|서면|선원동|소라면|소호동|수정동|신기동|신덕동|신월동|안산동|여서동|여천동|연등동|영남면|오림동|오천동|웅천동|월하동|율촌면|이동면|종화동|주삼동|중앙동|중흥동|창선면|충무동|학동|해룡면|해산동|화양면|화장동|화정면|화치동
+커피한잔	29	gnz	gxu	0
+나그네	29	i7m	i6z	1
+낭만카페	29	i1b	ib7	1
+모카힐카페	29	hzo	igh	1
+볼드커피로스터스	29	i7b	iea	1
+스텔라	29	i7m	i6z	1
+여수시니어클럽	29	i7p	ibk	1
+오동	29	hzn	if1	1
+카페;고소한	29	i7p	ici	1
+카페몬당	29	i10	i96	1
+카페오포	29	i3m	iap	1
+카페포	29	i1w	iac	1
+커피몰	29	i6d	i24	1
+플라피	29	i49	i52	1
+메아리노래연습장	23	ihp	ihn	2
+방방노래연습장	23	ip6	ik5	2
+한큐당구클럽	26	ikj	igq	2
+낮일	29	iiy	ikk	2
+라또아카페	29	ip6	iqd	2
+말랑여수	29	ipr	imz	2
+봉	29	imh	iim	2
+샐럽스프 여수엑스포점	29	itp	in7	2
+카페라상떼	29	igx	ijb	2
+커피타임	29	ip0	imx	2
+파티룸_욜로와	29	ip9	iju	2
+플라워카페청란	29	ikt	ih4	2
+스피드PC	24	idi	idb	3
+스피드PC방	24	idi	idb	3
+엔탑피씨방	24	ia7	iav	3
+Y아트센터	29	ifj	ich	3
+디저트사계	29	i8t	if3	3
+레드존	29	i80	if3	3
+모노 데일리	29	ies	ie4	3
+세인트레드	29	ifj	ich	3
+은하제과	29	i8t	if3	3
+카페드	29	i8m	i8c	3
+커피별관	29	i8t	i9i	3
+쿵푸티&플라워	29	idh	ib5	3
+픽픽샌드위치&샐러드	29	id0	id3	3
+S&P어소시에이츠주	29	ifr	gt6	4
+그랜마커피	29	ils	hdv	4
+나인커피숍	29	igm	hd4	4
+스몰	29	igm	hd4	4
+투썸플레이스여수한재 사거리점	29	icg	hc6	4
+대궁노래연습장	23	i8c	htm	5
+열린노래	23	i4k	hrw	5
+펀코인노래연습장	23	i7k	hp8	5
+메가시티	24	i6g	hpi	5
+윈86당구클럽	26	i4p	hmu	5
+중앙시티당구장	26	i6g	hpi	5
+오션게임장	27	i66	hsn	5
+2019.물벼락만화카페	29	i6g	hpi	5
+29커피	29	i06	ho3	5
+교동커피집	29	i8w	hvx	5
+나영카페	29	hzn	hna	5
+남촌다실	29	i52	hmu	5
+더벤티여수수산 시장점	29	i0z	hlq	5
+디저트39여수 교동점	29	i8s	hv6	5
+롯데리나	29	i6g	hpi	5
+멋진만남	29	i57	hic	5
+메가엠지씨커피여수 교동점	29	i8n	hqa	5
+모도리586	29	i2i	hlq	5
+보리수	29	i4q	hqt	5
+블루샥여수이순신 광장점	29	i73	hvt	5
+삼진	29	i51	hj4	5
+소담한카페	29	i6g	hpi	5
+씨티스	29	i7p	hqd	5
+아비뇽수선	29	i9o	htq	5
+여순개발앤트	29	i9b	hqa	5
+온누리웰빙	29	i6g	hpi	5
+월드다실，월드여인숙	29	i2u	hkb	5
+은모래	29	i4p	hv2	5
+이모찻집	29	i6g	hpi	5
+재재찻집	29	i6g	hpi	5
+진아다방	29	i4u	hpp	5
+코이	29	i3w	ho9	5
+탭에스프레소바	29	i72	hun	5
+파스쿠찌 교동점	29	i6c	hu2	5
+피카커피하우스	29	i71	hw1	5
+하이오커피여수 교동점	29	i8e	hr8	5
+국동노래연습장	23	ha5	gea	6
+노아스로스팅여수 롯데몰점	29	h8j	guv	6
+더벤티국동서희스타힐스점	29	hi4	gkf	6
+더벤티여수국동항점	29	h3r	guc	6
+로스터리카페어촌	29	h21	gcu	6
+메가엠지씨커피여수국동서희점	29	hgv	gjj	6
+멜로우	29	hit	gq8	6
+시놀로	29	h44	gkv	6
+아델라인	29	ho0	g6c	6
+요거프레소	29	hjl	glf	6
+이디야커피여수 국동점	29	h44	gnk	6
+조선다방 2호점	29	hfg	gk2	6
+카페항해	29	h6o	gxn	6
+행복가득노래연습장	23	kkq	tiz	7
+길당구장	26	kix	tlu	7
+허리우드	26	kk9	tfw	7
+고운동커피	29	h3q	u55	7
+까페민들레	29	kkf	tfz	7
+남해당	29	llu	qk6	7
+남해라운지32	29	kek	vfs	7
+남해앵강마켓	29	kjb	tnp	7
+남해창고	29	kpb	spw	7
+다랭이918	29	h4e	u7b	7
+달밭카페	29	5nq	hz0	7
+동경다방	29	kj7	tls	7
+바리스타김;소치	29	h4q	u8d	7
+백년유자 2호점	29	kj6	tos	7
+벨라셰나	29	kds	vnu	7
+브이이	29	kme	rih	7
+비렁길카페	29	3hn	j9b	7
+산	29	hab	sao	7
+삼촌커피	29	h50	u3l	7
+생각의계절	29	k1y	qs8	7
+수카페	29	5s	jig	7
+써니아일랜드	29	0	lh9	7
+앵강마켓	29	kjb	tnp	7
+지금;여기	29	h90	u4q	7
+카페굿데이	29	ill	sbj	7
+카페금풍아	29	8g	idv	7
+카페마레	29	h8z	s7q	7
+카페사랑	29	kkf	tgv	7
+카페샌드	29	icj	r9z	7
+카페톨	29	h4f	u81	7
+카페파니	29	i9y	raj	7
+커피앤스토리	29	h5m	u45	7
+티로마	29	j1u	rkm	7
+파인블리스	29	j02	qx2	7
+학다방	29	kjr	tgy	7
+행복다방	29	kit	tn6	7
+엠케이컴퍼니청송	29	huj	hpk	8
+헤밍웨이	29	hha	hno	8
+도원노래연습장	23	px3	uau	9
+보이스코인노래연습장	23	ppw	u95	9
+아모르노래연습장	23	ppe	ubu	9
+오렌지노래연습장	23	pq8	u70	9
+잰틀맨노래연습장	23	ppx	u8f	9
+아이센스리그PC방	24	pkt	u7m	9
+일번가빌딩	24	pq8	u70	9
+터미널볼링센타	25	pzk	uif	9
+MVP당구장	26	pq8	u70	9
+남해당구장	26	puo	u8u	9
+당구뱅크	26	pp2	u8k	9
+스카이당구장	26	pnj	u7e	9
+오션당구장	26	pzk	uif	9
+월드당구장	26	pxq	ud3	9
+감성커피	29	pp5	u4f	9
+금호	29	pcu	u7a	9
+까페S&S	29	prg	u6e	9
+나인커피	29	qcs	u8s	9
+남해다방	29	pnd	u9l	9
+노블스넥바	29	ov5	ty1	9
+동네커피 남해점	29	pp6	u5a	9
+디디커피 꽁꽁냠냠	29	pwn	u3q	9
+디저트39 남해점	29	ppa	ua2	9
+메가엠지씨커피남해군청점	29	poh	u6t	9
+미쁘다	29	pja	uae	9
+미소찻집	29	pv0	u7b	9
+보물섬그리다	29	oi1	ssu	9
+부연다방	29	pxs	u62	9
+설빙 남해점	29	pp6	u4y	9
+수앤다방	29	pii	uje	9
+스테이	29	oxj	tns	9
+쏠레	29	pzh	u9z	9
+아리아	29	pc2	uis	9
+아이갓에브리씽남해군국민체육센터	29	pnu	ue0	9
+아조르카페앤플라워	29	ptp	tgh	9
+안녕;남해Cafe	29	pcr	ujb	9
+앤	29	pmk	u00	9
+에스프레소남해점 데일리	29	pmp	u68	9
+오지	29	pok	tq8	9
+요거프레소남해 터미널점	29	pzk	uif	9
+이디야 남해점	29	pl7	u6o	9
+장미다방	29	pf6	ufp	9
+쥬시	29	pq0	u6j	9
+초원다방	29	puf	u7l	9
+카페라떼떼 남해점	29	pq5	uce	9
+카페아몬드	29	pku	tzt	9
+카페판다	29	pi7	uaw	9
+카페하녹	29	pq6	u84	9
+커피콕카페	29	pi8	uay	9
+커피타임필	29	pv0	u7b	9
+컴포즈커피남해 중앙점	29	ppv	u85	9
+투썸플레이스경남 남해점	29	pb9	ugn	9
+티맑은	29	peu	u64	9
+티움카페&갤러리	29	pvy	tyv	9
+티타임무인카페200	29	pwx	u82	9
+파밀리아카페	29	ppm	u07	9
+향훈	29	puo	uff	9
+화통카페	29	poq	tyb	9
+흙기와	29	pnb	uap	9
+엑스포노래연습장	23	j3g	ilc	a
+힐당구클럽	26	j3g	ilc	a
+오락팡팡	27	iyw	iti	a
+나우커피여수엑스포 1호점	29	j9z	iln	a
+더벤티 여수엑스포점	29	j6o	ipa	a
+데이지샌드	29	jao	inq	a
+레인블러	29	j4e	ins	a
+메가엠지씨커피 여수엑스포점	29	j5q	iir	a
+메고지고떡창고 여수엑스포점	29	ja4	ifs	a
+방풍향기	29	jou	j19	a
+비트박스	29	j72	iia	a
+스타치오네	29	j8v	hpc	a
+유인스커피 여수엑스포점	29	j68	i08	a
+조선다방	29	j5q	iir	a
+카페아에 여수엑스포점	29	iyw	iti	a
+투썸플레이스여수덕충점	29	j4l	ip5	a
+평화집	29	j5q	iq2	a
+피오르	29	j1u	i4q	a
+7080노래연습장	23	gk1	j42	b
+낭만코인노래연습장	23	gcy	ix7	b
+돌산흔들고노래연습장	23	gpz	j7y	b
+파라다이스노래연습장	23	gjq	irg	b
+당구친구	26	gn4	j1e	b
+돌섬당구클럽	26	gnx	j1w	b
+엑스포당구장	26	8pe	gnm	b
+케이엔비당구	26	ghq	jhg	b
+라테라스게임존	27	fq0	jjz	b
+CJFW여수돌산점)투썸	29	heo	ief	b
+그리운바다	29	eav	lfn	b
+까페마틸다	29	aik	lk5	b
+노블관광호스텔요거프레소여수노블점	29	gfb	iue	b
+달달카페	29	gk3	jiz	b
+더벤티여수돌산점	29	gn5	j4g	b
+더빈스바이유씨씨	29	heo	ief	b
+데스띠노카페	29	heo	ief	b
+돌산버거&딸기앙모찌	29	h4n	ip8	b
+라피끄베이커리딸기모찌원조	29	eo4	l4t	b
+리에또	29	c82	idx	b
+매종리바벨라	29	9p4	mio	b
+메가엠지씨커피여수돌산청솔점	29	gln	j26	b
+모이핀	29	e3x	laq	b
+몽도레	29	ab0	h1s	b
+무이비엔카페	29	6w7	n6b	b
+바바나비치	29	bqp	hlf	b
+바삭하게	29	hgh	i1y	b
+법인여수커피나무	29	7yr	luy	b
+보니또여수해상케이블카돌산점	29	heo	ief	b
+블루온	29	blt	h3z	b
+비스토니커피	29	9hd	gty	b
+섬섬김밥	29	f9w	jp1	b
+세아네과일&카페	29	gfc	jfs	b
+스타벅스 더여수돌산DT	29	h62	il2	b
+스테이	29	gj7	ipy	b
+스톤마운틴	29	71z	mzd	b
+씨제이프레시웨이투썸여수디아크점	29	f58	jnc	b
+아델까페	29	hlf	i8l	b
+아델리아	29	gf0	isi	b
+아모르카페	29	alh	gv0	b
+안진엘씨갤러리안	29	ghf	ipz	b
+앤드로이	29	ga9	j8n	b
+언덕에바람	29	6xn	jgu	b
+업소명없음	29	g6x	k0n	b
+여담소	29	6vk	n6o	b
+여행온라테라스더비치	29	foy	jkw	b
+여행온엑스오엑스오엔커피라 테라스점	29	fq0	jjz	b
+오작교	29	gei	isw	b
+위드유	29	72n	n0a	b
+이디야커피여수돌산우두리점	29	gi5	iq7	b
+이디야커피여수향일암점	29	6x6	n8s	b
+정현카페	29	gjp	j27	b
+조선다방돌산점	29	gh7	jgz	b
+카페그래	29	6x8	n7h	b
+카페나무	29	grk	j68	b
+카페라피끄	29	eo4	l4t	b
+카페리프	29	gb1	kqz	b
+카페메르브	29	brl	hm1	b
+카페스테이	29	gj7	ipy	b
+카페오	29	glv	ip7	b
+카페오느른	29	g8i	jaa	b
+카페하이	29	fto	kiw	b
+카페하이클래스	29	egw	lab	b
+카페호이안	29	6x7	n9r	b
+카펠라커피숍	29	f6w	jth	b
+커피끌림	29	exn	k1d	b
+커피리나	29	75f	mxm	b
+커피에반하다여수헤이븐호텔점	29	hjm	izi	b
+커피와빵	29	gob	iz5	b
+코스타리움	29	f9j	jhx	b
+탐앤탐스르그랑블루리조트점	29	e2v	l71	b
+펜트리문구센터	29	cqr	lzu	b
+핀피읖카페	29	g28	k53	b
+하루커피	29	fc9	jma	b
+하얀파도	29	hi6	i35	b
+하이오커피여수오션힐점	29	ghn	irx	b
+해뜨는바다	29	fe6	jr2	b
+힐스마켓앤커피	29	f6m	jl7	b
+서울유통	24	kbe	f4g	c
+선경볼링경기장	25	keo	f1g	c
+글리플케이크	29	lhd	eun	c
+블루포트전남대여수캠퍼스점	29	koh	f8h	c
+삼멍삼냥	29	keb	f4o	c
+스타벅스 여수둔덕DT	29	kcp	f03	c
+오씨오씨	29	kdd	eqi	c
+카페토브	29	kb0	ewk	c
+투썸플레이스여수둔덕점	29	lfv	evb	c
+홀리데이	29	kex	f2t	c
+여수국가대표패러글라이딩	26	ksf	in0	d
+메리엘	29	l85	ips	d
+불바다	29	kuk	inb	d
+블랭크	29	l8n	inc	d
+엔시엔피	29	koz	irb	d
+제이케이공조	29	kxt	ilt	d
+카페이루소	29	l4z	ioa	d
+카프아일랜드	29	kn7	itv	d
+푸디	29	kxd	il3	d
+당신의노래연습장	23	ji9	fxu	e
+생방송노래연습장	23	ja6	eqc	e
+세미노래연습장	23	j9t	eqb	e
+여수장거리노래방택시	23	jan	f8d	e
+퀸노래타운	23	j7q	fko	e
+예카피시방	24	j9j	enl	e
+날마다당구장	26	j8s	fme	e
+남진당구장	26	j84	eme	e
+매직볼당구클럽	26	j8c	eoi	e
+스카이당구장	26	j1f	fa7	e
+스포츠당구클럽	26	j55	fe7	e
+조일리당구장	26	j2c	fb5	e
+큐&큐당구클럽	26	izw	f7s	e
+슈팅오락실	27	j8k	flz	e
+그리다	29	j8x	fii	e
+더리터 문수점	29	jiv	fyq	e
+더베이크 여수문수점	29	jji	fzi	e
+더벤티 여수문수점	29	j9q	epz	e
+동네커피 문수점	29	ixy	f29	e
+로띠번여수여서점	29	iw3	f4h	e
+메가엠지씨커피 여수문수점	29	j9v	eqp	e
+메모리	29	izv	f68	e
+멜리플루어스	29	ixe	etl	e
+바닐라하우스	29	jan	flx	e
+봉명동내커피 여수문수점	29	itj	er5	e
+빙동댕 여수문수점	29	izg	f62	e
+상상	29	jhx	fxo	e
+스위트래빗	29	irw	es2	e
+아뜰리에0417	29	iy4	ew0	e
+에바다카페	29	jax	eqf	e
+엣퍼즈	29	iws	f75	e
+여수하나로마트이디야 문수점	29	izx	eo1	e
+예진플라워카페	29	ith	f01	e
+요거프레소	29	j28	f84	e
+이미	29	j78	ffi	e
+정화당	29	j7q	fic	e
+제이슨커피하우스	29	j9n	f1p	e
+초이커피	29	jbp	fjg	e
+카페달링 여수점	29	j7h	fft	e
+카페메이	29	jiu	g0d	e
+카페브라운	29	jav	es4	e
+카페서가인서가인커피	29	ixj	f45	e
+커피에반하다여서점	29	j62	ffc	e
+컴포즈커피여수문수 광장점	29	j9j	enl	e
+타르코니	29	iwn	es8	e
+하이오커피	29	j2t	f8l	e
+하이오커피여수여문점	29	j8c	eoi	e
+핫도그day	29	j7n	elm	e
+고고노래연습장	23	kgf	fxn	f
+대명산노래연습장	23	khn	feg	f
+미코인노래연습장	23	kin	fe7	f
+신영노래연습장	23	kgz	fhs	f
+짱노래연습장	23	k5v	ft8	f
+펀코인노래연습장	23	kmx	ffi	f
+평지노래연습장	23	k5p	fs7	f
+PC홀릭	24	kno	fg6	f
+데빌PC	24	kgz	fhs	f
+인터로드PC방	24	kgv	fhb	f
+팡팡PC게임장	24	kgq	fgv	f
+2002당구회관	26	kgq	fgv	f
+명품당구클럽	26	kgf	fxn	f
+양지당구클럽	26	kem	fin	f
+인터로드당구장	26	kgo	fgd	f
+팡팡게임장	27	kgq	fgv	f
+감성커피여수 전대점	29	kom	fdn	f
+나우커피 여수미평점	29	jyv	fqq	f
+너울가지	29	kp9	gc2	f
+단백	29	kjl	fhw	f
+더벤티미평점	29	kqd	fby	f
+더벤티미평주공점	29	kgf	fxn	f
+더벤티여수미평공원점	29	k7z	fep	f
+떼루와여수 전남대점	29	kj6	fca	f
+메가엠지씨커피 여수미평점	29	kho	fg3	f
+바른커피생활	29	kqd	fby	f
+샤론카페	29	kie	fhj	f
+셀렘	29	kfs	fyy	f
+요거프레소여수 전남대점	29	klt	fdl	f
+조선다방미평점	29	kgf	fxn	f
+청자다방	29	k9h	fef	f
+카페로이	29	kgm	fig	f
+카페밀라노	29	kjx	fco	f
+카페아너	29	kja	fi0	f
+커피샵	29	kkl	fx4	f
+커피에반하다여수 전남대점	29	klf	feq	f
+커피하우스24	29	klf	feq	f
+콩카페	29	kem	fgs	f
+하이오커피 여수미평점	29	kno	fg6	f
+스피드PC방	24	i3w	h6x	g
+카페공간	29	iaq	gu9	g
+또뮤비노래방	23	lke	el3	h
+놀러와	29	lke	el3	h
+더벤티여수봉계점	29	li9	eqj	h
+로라앤틱카페	29	lhi	elp	h
+메가엠지씨커피여수진남주유소점	29	li5	enk	h
+셀셀프세차장	29	lq2	ce2	h
+숟가락젓가락들고위드어썸 여수점	29	lky	egd	h
+이디야커피여수봉계점	29	ljp	ee4	h
+조선다방봉계점	29	lik	egi	h
+커피에반하다여수봉계점	29	lvp	cg0	h
+독도노래연습장	23	hqs	gvx	i
+만송노래연습장	23	hl4	gz7	i
+엄지노래연습장	23	hk1	grw	i
+머니PC방	24	hud	gxl	i
+반지PC	24	hkh	h1s	i
+반지pc	24	hkh	h1s	i
+봉PC방	24	hgd	h0o	i
+스타PC	24	hjv	h4m	i
+이네이처PC방	24	hoz	gzr	i
+뉴산골당구장	26	hnw	h0c	i
+대영당구클럽	26	hj6	h3n	i
+모이리당구클럽	26	hjc	gvi	i
+해피런PC	27	hmm	gzf	i
+낭만여수딸기카페낭만여수유통	29	hkr	h70	i
+마이카페24	29	hm1	gxg	i
+뵈르뵈르여수 봉산점	29	hlv	gvp	i
+여수돌게빵	29	hlm	gvh	i
+여수딸기앙모찌 봉산점	29	hmk	guz	i
+여수맛집감도어부&루체오	29	hha	gzd	i
+이디야여수대 교동점	29	hrr	h2u	i
+카페트리커피나무	29	hk5	gqc	i
+플랜비	29	hoz	gzr	i
+다향전통찻집	29	p58	11jz	j
+돌창고스튜디오	29	ni4	10xz	j
+뜨락	29	p05	121r	j
+안화	29	niu	10xt	j
+에디트팜	29	nj4	10w8	j
+제이비커피	29	p27	122n	j
+죽방특산물	29	p83	122a	j
+카페샘성	29	pa5	12ai	j
+카페인1035	29	p83	11uw	j
+헤테로토피아	29	nhu	10xy	j
+고향노래연습장	23	ovr	htm	k
+다올카페	29	p2r	iqz	k
+바나타이거여수 상암점	29	onz	hpj	k
+오늘;하루	29	ojo	hjf	k
+조선다방 상암점	29	otv	hss	k
+비치노래연습장	23	gqq	11db	l
+지오노래연습장	23	gqz	11cs	l
+금산그랜드분재까페	29	i2b	112q	l
+남해촌집화소반	29	ghn	111o	l
+메가엠지씨커피남해상주점	29	gx0	118l	l
+벙커	29	gsi	116p	l
+비치스커피	29	go0	117m	l
+상주장커피	29	gr3	11ar	l
+샵남해	29	gv2	1136	l
+솟대하우스	29	ibt	yfs	l
+잔잔	29	guo	11ho	l
+가을커피숍	29	i8p	hd3	m
+경화찻집	29	i8w	hfg	m
+그날찻집	29	i9s	hek	m
+다원찻집	29	ibn	hfv	m
+더벤티서 시장점	29	i8d	hbr	m
+만남찻집	29	ib9	he4	m
+망고찻집	29	i9s	hek	m
+서시장찻집	29	i9s	hek	m
+서정찻집	29	i7o	hd5	m
+여수돌산꽈배기	29	i50	hbo	m
+원두유	29	i4t	hbb	m
+체리	29	ic0	hg0	m
+커피스토리	29	i8z	hbt	m
+서상팡팡노래연습장	23	nqh	p6z	n
+머무름	29	njc	pwk	n
+바래협동조합	29	rdv	ofq	n
+별아라카페	29	mra	pqj	n
+스위트피	29	nvr	rft	n
+카페키읔	29	njs	po4	n
+파인라운지	29	mva	pqn	n
+헐스밴드	29	mun	pqd	n
+산마루노래연습장	23	kpg	bbv	o
+삼형제노래연습장	23	kis	boc	o
+월드노래연습장	23	knx	bfv	o
+하모니노래연습장	23	kn0	bgn	o
+고구려PC	24	l07	bf9	o
+골드PC	24	kyk	bdr	o
+다이아몬드PC방	24	kww	bc4	o
+수수PC방	24	kve	be2	o
+킹콩PC	24	kni	bcj	o
+플라이PC	24	kry	bel	o
+네오당구장	26	knx	bh5	o
+록당구장	26	kw7	bbd	o
+무선당구클럽	26	kpz	bbd	o
+태풍게임장	27	kw7	bbd	o
+뉴포트	29	kbe	c5z	o
+다운	29	ksq	c82	o
+더벤티여수 안산점	29	jrq	bim	o
+뚝딱	29	kud	be9	o
+레이백	29	jsa	bgw	o
+바른커피	29	ko4	bdv	o
+벌크커피여수선원점	29	k3d	bof	o
+빈커피숍	29	kdg	bnx	o
+선원동1256	29	kl9	bfl	o
+앙콤	29	jsa	b0y	o
+양와당	29	jrs	bgx	o
+언더마운틴	29	jsa	b2t	o
+열매카페	29	kji	bmb	o
+우스	29	k7a	bk4	o
+이디야커피여수도원점	29	k4s	bse	o
+카페1001	29	ky8	bt7	o
+카페솜솜	29	khh	bov	o
+카페히호	29	kx5	bh2	o
+커피수	29	l07	bso	o
+커피한잔	29	kyb	bib	o
+크로하우스 여수점	29	jsa	b0y	o
+크림로즈	29	knu	bp7	o
+투썸플레이스여수시청로점	29	kmp	ca0	o
+툰즈	29	k68	bsb	o
+하이오커피여수화산로점	29	kz0	be6	o
+강남노래연습장	23	jug	a81	p
+대호노래연습장	23	m3g	a2t	p
+엠사랑노래연습장	23	m2z	a2z	p
+죽림노래연습장	23	jz6	abb	p
+판타스틱코인노래연습장 죽림점	23	jsp	a92	p
+힐링노래연습장	23	k0q	adu	p
+더리치레인	24	lyg	5xv	p
+법인현천승마장주	26	k7m	8ct	p
+죽림당구장	26	jz6	abb	p
+유월드게임랜드	27	iqs	aog	p
+테디베어인형뽑기방	27	iqs	aog	p
+핑크퐁 죽림점	27	jwm	abs	p
+가사리산책로카페	29	iru	75a	p
+게로스	29	k0h	ai3	p
+그릭엔젤요거트&아이스크림	29	k04	af7	p
+그림	29	jut	aey	p
+꽃길커피	29	jrp	acm	p
+꽃사랑찻집	29	lpx	5xa	p
+나른	29	jub	afb	p
+너랑나랑	29	k2n	a8h	p
+널;봄	29	jyx	5gz	p
+노을이야기	29	myl	4k7	p
+다경원	29	juy	9b7	p
+다옴	29	m7p	a1j	p
+달	29	jun	4ny	p
+더벤티 죽림점	29	jwo	agb	p
+더벤티여수 덕양점	29	m3p	a2c	p
+더벤티여수유월드점	29	iqs	aog	p
+더브리즈	29	jsx	ah1	p
+드롭탑여수 죽림점	29	jzv	ad4	p
+라온커피솝	29	jy1	agf	p
+라이프아트뮤지엄카페	29	lpd	5w9	p
+메가MGC커피여수 죽림점	29	jtl	aj7	p
+메이비	29	k24	90r	p
+모리아	29	m2l	53f	p
+바람꽃언덕	29	nda	47j	p
+백야	29	kyu	57j	p
+봄의정원	29	jng	7sk	p
+사이시옷컴퍼니	29	jut	aif	p
+솔리토	29	m6b	a0m	p
+스타벅스 여수죽림	29	jt4	a35	p
+어느멋진날	29	jvm	4np	p
+어느멋진날 2호점	29	jv3	4nh	p
+어라운드무슈	29	iwh	6zb	p
+업소명없음	29	iwh	6zb	p
+여수딸기찹쌀떡원조유월드점	29	iqs	aog	p
+예그리나	29	jss	abd	p
+예다운	29	k8w	8gn	p
+이디야커피여수 죽림점	29	jsx	ai1	p
+이디야커피여수하나로마트죽림호수점	29	jh9	9kn	p
+잇츠그릭	29	jwl	ac9	p
+조선다방 죽림점	29	k24	af0	p
+쥬청과여수 죽림점	29	jxc	aex	p
+카페in	29	ir8	7nf	p
+카페니드	29	j03	6sy	p
+카페빈	29	iqs	aog	p
+카페새로	29	jxe	afb	p
+카페인시애틀 덕양점	29	m8g	a1j	p
+카페죽림	29	k0h	ai3	p
+카페플로우브릿지	29	mby	a26	p
+캐나다멍빌리지애견카페	29	n58	4f3	p
+컴포즈커피여수죽림 부영점	29	jw4	alf	p
+텐퍼센트커피 죽림점	29	jue	a4v	p
+투썸플레이스여수루지파크점	29	iqs	aog	p
+티라	29	mjp	4lu	p
+파스쿠찌여수죽림DI	29	jqh	9no	p
+하이오커피 죽림점	29	k02	a69	p
+해넘이길133	29	mdq	4hs	p
+헤브론	29	juy	9b7	p
+황금노을	29	koz	5yy	p
+휘게	29	jzy	4ux	p
+오션락노래연습장	23	hmg	atn	q
+요트노래연습장	23	ihq	bi6	q
+골드피시존	24	igj	bge	q
+여수공공스포츠클럽	26	i1g	bel	q
+이-당구클럽	26	igx	bhe	q
+1151카페	29	gyx	ak9	q
+과일에빠지다커피숍	29	ihj	bhy	q
+까페문	29	i66	bbd	q
+더벤티소호점	29	ihy	bid	q
+돌고래유통	29	ie7	b1z	q
+드롭탑여수소호점	29	i2e	bb9	q
+떼루아	29	io7	bya	q
+소호동동다리	29	i47	b9t	q
+수선화	29	hmg	atn	q
+시그마360	29	ih6	bhm	q
+영희전통찻집	29	iq4	br1	q
+이디야커피	29	ijz	bl3	q
+카페동동	29	hcn	aul	q
+카페봄봄-봄이오나봄	29	i7e	b89	q
+카페여수커피	29	iox	bqw	q
+카페오름	29	ig2	be9	q
+타타스베이글여수소호점	29	ija	bmb	q
+파란카페앤호스텔	29	i06	ag7	q
+파스쿠찌선소대교점	29	iqw	bx9	q
+포엘커피	29	h7n	ap6	q
+포트캔커피소호점	29	ij2	bjv	q
+골드문	29	iky	j74	r
+나무애그림	29	i5v	jd7	r
+동백카페	29	i5m	ja2	r
+삼대옥여수딸기찹쌀떡아쿠아플라넷 직영점	29	im7	iyd	r
+새마을커피	29	idy	iy8	r
+아쿠아플라넷여수	29	im7	iyd	r
+이디야 엑스포점	29	ifj	j2p	r
+이디야커피여수일출정점	29	i5v	jd7	r
+카페.당	29	igj	it1	r
+카페네프	29	ih2	j3o	r
+카페드페소니아	29	i5m	ja2	r
+카페파스쿠찌	29	idp	j21	r
+커피를담다	29	i93	j85	r
+탐앤탐스여수expo점	29	ih2	j3o	r
+파비온	29	iky	j74	r
+1.2.3노래연습장	23	jsv	cu8	s
+에스비에스노래연습장	23	jsi	cy9	s
+에이스노래연습장	23	jqf	d33	s
+은하수노래연습장	23	jqu	d2t	s
+투투노래연습장	23	jnk	cr7	s
+파도야노래뮤비방	23	jnq	d1q	s
+풍차노래연습장	23	jng	d1o	s
+마블PC	24	jm5	crq	s
+모이세당구장	26	jsv	d44	s
+수정당구장	26	jyn	dej	s
+스타당구클럽	26	jtt	cul	s
+신기당구클럽	26	jod	d1z	s
+아름당구클럽	26	jrf	d6h	s
+힐링당구클럽	26	jky	cr1	s
+힐링빌드존	26	jrc	d3h	s
+토이픽	27	jmg	cqn	s
+구팔칠이	29	jj1	d14	s
+꽃담은	29	jz4	dhf	s
+노띠	29	ju2	ct9	s
+더벤티신기점	29	jq8	d3s	s
+동동책+방	29	jlh	d6d	s
+디저트39여수 여천점	29	jlv	csl	s
+로부터	29	jls	cuj	s
+리지	29	jpf	ctu	s
+마티네	29	jko	cxv	s
+메가엠지씨커피여수신기점	29	jsl	d7o	s
+밀스	29	jrm	cvm	s
+빈스빈스여수	29	jr0	d6x	s
+새온커피바	29	jru	cud	s
+서화	29	jv2	cvn	s
+쓰리띵스	29	jql	ctt	s
+쓰리엑스라지커피여수 여천점	29	jmg	cqn	s
+씨유데어	29	jy3	db8	s
+안녕;그릭	29	jox	cwo	s
+에쏘	29	joe	cs9	s
+여수home	29	jqo	d1l	s
+연서카페	29	jqg	cwj	s
+열매달	29	jx6	dd0	s
+영스베이커리	29	jy8	cuz	s
+오늘우리의온도	29	jsy	cw8	s
+요거프레소 여천점	29	jsk	d5s	s
+이다크로플	29	jmr	crk	s
+이디야신기점	29	jsz	d6h	s
+이웃집잡화점	29	jpo	cub	s
+잇-다	29	k1q	d3j	s
+제이엠베이킹	29	jrk	czw	s
+카페	29	jz4	djf	s
+카페드파리	29	jpq	cur	s
+카페인중독신기로제비앙점	29	jwl	deu	s
+카페쾌차	29	jsl	d8z	s
+커피나무숲	29	jjb	cvi	s
+커피케이크클럽COFFEE;CAKE;CLUB	29	jsh	cw4	s
+커피한잔무인카페	29	jq8	d3s	s
+토닥토닥	29	jkb	d0x	s
+홉스커피 여수점	29	jma	cuo	s
+까페너머	29	o0a	key	t
+씨엘로	29	op8	k3a	t
+앳등사이로425cafe	29	odk	kf0	t
+시티당구클럽	26	h5y	g64	u
+나우커피창덕점	29	gxx	fuu	u
+러운	29	h1f	g2o	u
+맘	29	h5c	g7l	u
+서목	29	gmx	fgz	u
+스타벅스 여수신월DT	29	gyb	fvp	u
+여수딸기모찌	29	h7u	ev1	u
+카페US	29	h7u	ev1	u
+하이오커피여수신월국동항점	29	gzi	g42	u
+007노래연습장	23	j9k	bta	v
+별밤노래연습장	23	j8p	bp4	v
+신흥당구장	26	jqd	bjf	v
+가치커피	29	j5k	brw	v
+다온	29	j5y	bsi	v
+더벤티 장성점	29	j9k	buw	v
+영이당	29	iyg	boz	v
+오늘을그리다	29	j5s	bnz	v
+잇프레이러브	29	jp6	b3b	v
+짜잔	29	jlm	bcr	v
+카페뷰	29	j8b	btt	v
+케키옹	29	jmo	axl	v
+쿼프	29	ja2	bi7	v
+히스카페	29	jlt	bm1	v
+힐론	29	ix1	be7	v
+또와노래연습장	23	iqt	f4m	w
+멜론코인노래연습장	23	j3d	fik	w
+보이스싱어코인노래연습장	23	ira	f7j	w
+샾브리알짱노래연습장	23	j6l	fkd	w
+세븐스타코인노래연습장	23	j4t	fl8	w
+애플노래연습장	23	iq4	f6f	w
+영상뮤직노래연습장	23	irt	f2k	w
+오뜨노래연습장	23	iww	f9k	w
+루PC방	24	j3f	fge	w
+아지트PCZone	24	iz9	fpq	w
+오엑스PC여수여서동점	24	iww	f9k	w
+우노PC방	24	j6n	fmb	w
+짱PC방	24	j4m	fkv	w
+타이탄PC방	24	j2y	fht	w
+볼러스앨리	25	irg	f37	w
+아시아볼링장	25	j5n	fkd	w
+여수볼링클럽	25	j5n	fkd	w
+낭만당구장	26	j44	ffv	w
+당구에빠지다당구장	26	j8a	frc	w
+럭셔리당구장	26	j09	fbq	w
+로또당구장	26	j72	fpj	w
+여수당구아카데미	26	iz0	fh2	w
+유로당구클럽	26	j6n	foo	w
+콤비당구장	26	iq4	f6f	w
+키스당구장	26	j6u	fp0	w
+타이거당구장	26	j5x	fjg	w
+타임당구클럽	26	irx	f8o	w
+필당구장	26	j7b	fnj	w
+대빵오락실여수여서점	27	j4m	fkv	w
+토토게임장	27	j6z	fn8	w
+Cafe-100	29	j1x	fgr	w
+노빌리타	29	j3u	fl1	w
+더벤티여서 로터리점	29	is6	f8q	w
+더벤티여수여서점	29	j8a	frc	w
+로뎀	29	j5l	fqo	w
+마나바	29	j3f	fge	w
+메가MGC커피여수여서점	29	is1	f81	w
+메가엠지씨커피여수여서 사거리점	29	j4t	fl8	w
+브레스커피	29	izk	f9v	w
+새벗-덕생연 여수점	29	is5	eys	w
+선커피	29	j00	fz5	w
+설빙여수여서점	29	j4i	fke	w
+스타벅스 여수여서	29	j4j	fio	w
+앨리스토리커피여수	29	ip4	f6c	w
+여서커피	29	j7e	fqh	w
+여수여서공차	29	j4y	flh	w
+여수하늘	29	jb3	fs1	w
+영커피	29	j6z	fn8	w
+이디야여수여서 로터리점	29	iqs	f6t	w
+이디야여수여서점	29	j48	fhw	w
+쥬씨차얌여서점	29	j5g	fmg	w
+착한사랑가게	29	iqi	f2i	w
+카페;라떼	29	j2k	flz	w
+카페띠아모여서점	29	izn	fbc	w
+카페블루	29	iu2	fow	w
+커피헨지	29	iom	f6c	w
+컴포즈커피여수여서점	29	j3j	fiy	w
+코지커피하우스	29	izl	fvv	w
+코쿤	29	j5o	fmu	w
+탐앤탐스	29	j6n	fmb	w
+투썸플레이스여수여서점	29	j68	fnu	w
+파스쿠찌	29	j88	fp2	w
+품다;숨협동조합	29	jaq	g1k	w
+플랜디맨션	29	iy7	g1f	w
+하이오커피여수여서점	29	ir4	eyx	w
+휴게소	29	j48	fkk	w
+아라비카	29	l5v	cek	x
+킹노래연습장	23	is0	het	y
+작은공간	29	is0	het	y
+충무새뜰협동조합충무지사	29	irq	hg8	y
+미르마루갤러리&카페	29	6x4	0	z
+애플노래	23	jgq	gea	10
+동서볼링쎈타	25	je9	ggn	10
+옥돌당구장	26	jec	gek	10
+갓커피	29	jgq	gea	10
+던킨 이마트점	29	jil	gcp	10
+서녹씨여수 이마트점	29	jil	gcp	10
+스윔샵돌핀&Cafeteria카페테리아	29	jpp	gng	10
+정안카페	29	jqu	fwo	10
+조선다방	29	jic	gg3	10
+카페ATTA	29	jgb	gjq	10
+카페루앤비여수버스 터미널점	29	jjm	ggt	10
+커피마마오림점	29	js1	hoe	10
+필카페	29	jsj	gnt	10
+98누메로	29	mjn	jga	11
+선베드	29	mer	jle	11
+쏠	29	my3	k20	11
+팔레트카페	29	mdr	j9s	11
+폰투스	29	mho	jhx	11
+세븐스타코인노래연습장여수웅천점	23	i3a	dfe	12
+씽코인노래연습장	23	im7	cx4	12
+예울노래연습장	23	ims	d0k	12
+히든싱어노래연습장	23	in2	cx1	12
+모모PC방	24	imt	d15	12
+씨네드림	24	iu5	dkj	12
+지웰당구클럽	26	io1	cxl	12
+게임랜드	27	iu5	dkj	12
+뽀꾸빵뽑기#	27	io0	cyd	12
+오인형뽑기	27	im7	cx4	12
+공차여수웅천점	29	im8	cy6	12
+궁중타래옥빙수웅천점	29	ixv	dcb	12
+닷커피	29	ipz	dl0	12
+더벤티여수웅천포레나점	29	i4w	dj2	12
+더벤티웅천점	29	it1	dy9	12
+더벤티웅천지웰점	29	io1	cwx	12
+드롭탑여수웅천 씨지브이점	29	it0	dk5	12
+디저트39웅천점	29	iw9	dqp	12
+똑똑한여천맘의공간	29	it4	cxp	12
+루시드커피	29	irz	daz	12
+루틴베이크샵	29	iq4	dju	12
+메가엠지씨커피여수웅천점	29	io1	cxl	12
+미미네	29	iwc	egh	12
+미미소바	29	imr	d2e	12
+비하이브	29	ici	d25	12
+빽다방여수웅천 해변점	29	in1	cy5	12
+소유	29	iw8	dw7	12
+솔로투 여수점	29	irt	dkc	12
+스타벅스 여수마리나	29	i5u	dhi	12
+스타벅스 여수웅천	29	im8	cy6	12
+쓰리엑스라지커피	29	int	e6y	12
+아네트ANNETTE	29	if7	d9v	12
+아마떼	29	iaj	dca	12
+아이갓에브리씽이순신도서관점	29	iwc	egh	12
+여수시니어클럽카페봄날	29	iwb	ei5	12
+오르당	29	iye	dyq	12
+오슬로우웅천트리마제점	29	if7	d9v	12
+옥수	29	iuv	dyp	12
+웅천설빙	29	imr	czx	12
+유잇	29	j1x	d9r	12
+이디야여수웅천웅동점	29	iu3	dzm	12
+이디야커피여수웅천디아일랜드점	29	ici	d25	12
+인구커피	29	ipl	dje	12
+인앤오프	29	iry	dm2	12
+자드니에	29	inb	dfk	12
+전남여수지역자활센터사랑해베이글여수웅천점	29	iue	dzz	12
+지비커피	29	iug	dce	12
+카페그모	29	iuo	e0c	12
+카페로도울	29	ip3	dde	12
+카페브라운바스켓	29	ici	d25	12
+카페요아정여수웅천점	29	irr	dcr	12
+컴포즈커피웅천지웰점	29	ipm	d0c	12
+코하koha	29	iod	dgp	12
+쿠잉	29	ixk	dr3	12
+텐퍼센트커피여수웅천포레나점	29	i0y	dog	12
+토니의카페	29	i8s	dan	12
+투썸플레이스여수웅천점	29	imr	czx	12
+투썸플레이스여수웅천해변공원점	29	i31	ddk	12
+파스쿠찌여수웅천해변공원점	29	i2i	dfm	12
+프랭크커핀바여수웅천점	29	imz	cvq	12
+피어하우스	29	ils	d3a	12
+피플	29	ix2	drq	12
+하이오웅천 마리나점	29	i61	dd0	12
+하이오커피여수웅천점	29	is9	dao	12
+할리스커피여수웅천점	29	imt	d15	12
+히어로즈	29	iqd	djk	12
+58커피	29	nc3	ctr	13
+조이커피	29	ncb	cu9	13
+감성커피여수 공항점	29	pv8	8k5	14
+에브라임커피	29	p0b	2k8	14
+일오오	29	nke	3h2	14
+청설다례문화원	29	qik	46b	14
+카페두언	29	pmk	2z9	14
+호호호	29	p8j	2qu	14
+남해커피마을협동조합	29	mqg	yvd	15
+레브드남해	29	l8h	y8o	15
+모음집	29	l1l	xq9	15
+사랑채;남해사랑채특산물	29	k6s	yin	15
+시간의흐름	29	mrr	yti	15
+어울림꿈뜨락협동조합	29	mv2	yrn	15
+어울림협동조합	29	mv2	yrn	15
+이디야커피남해앵강점	29	l6z	xpm	15
+카사비앙카	29	l87	wty	15
+카페96	29	mnr	yz6	15
+카페포네	29	ksu	10h3	15
+낭만노래연습장	23	i39	io8	16
+바다가보이는노래연습장	23	huz	j2i	16
+지구오락실코인노래연습장	23	hw6	j1r	16
+쫑포노래연습장	23	hwe	ixd	16
+꽃피는봄날	29	i4t	ip7	16
+나의여수	29	i98	ihd	16
+낭만여수딸기모찌	29	hy4	ik0	16
+낭만여수딸기모찌낭만포차점	29	hw6	j1r	16
+봄177	29	hya	iiu	16
+스타벅스 여수해양공원	29	i07	ilw	16
+아모르	29	i0l	il1	16
+엘도커피	29	hxp	iv9	16
+여수의밤낭만바다	29	i0p	imd	16
+카페낭만도시	29	huz	j2i	16
+컴포즈커피	29	hx4	iw7	16
+투썸플레이스여수해양공원점	29	hy1	ii2	16
+더벤티여수 산단점	29	mr7	cam	17
+복커피	29	mfr	c2e	17
+시먼 본점	29	lxt	bsi	17
+이디야여수주동 사거리점	29	lyw	bnn	17
+조선다방	29	mea	c5z	17
+지중해노래연습장	23	hz9	i53	18
+키웨스트엔터테인먼트	27	hyk	i8s	18
+가나다	29	i8r	hzb	18
+공차여수해양공원	29	hxk	idv	18
+까눌레드여수	29	i5q	hwn	18
+더벤티여수해양공원점	29	hxk	idv	18
+더벤티이순신 광장점	29	i60	i0b	18
+봄나리베이커리	29	i3h	hxl	18
+빽다방여수진남관점	29	i7a	hzv	18
+시즌	29	i8p	hxc	18
+아름다운만남	29	i5u	i16	18
+엄마의정원	29	hyv	id2	18
+여수봄날엔	29	i3i	hw2	18
+여수에서	29	hyx	ial	18
+여수옥수당	29	i5l	hy4	18
+여수카페종화동	29	i4d	hxb	18
+와이드오피스	29	hz4	ies	18
+와이드커피스탠드	29	hz4	ies	18
+월세계	29	i5s	hxd	18
+이디야커피여수진남관점	29	i7s	i01	18
+이순신베이커리	29	i4f	hwq	18
+인생네컷커피숍	29	hxk	idv	18
+자매콩물	29	i7o	hxr	18
+종화동다방	29	i4d	hxb	18
+쫑포홍카페	29	i0h	i4m	18
+초가오여수[Feat.거북선커피]	29	i8j	hy8	18
+카페이끌다	29	i35	hvi	18
+카페이내	29	hzv	icm	18
+카페인	29	i6s	hyg	18
+퀸스트리트	29	hy7	i6a	18
+피타	29	i6e	hxg	18
+뱀부Bamboo	29	ov0	e3n	19
+카페엔	29	ovu	e3f	19
+소호	29	rs2	zlj	1a
+플랫28	29	pmg	125n	1a
+람세스노래연습장	23	iaz	hlm	1b
+보보노래연습장	23	i9z	hmt	1b
+비바노래연습장	23	ibs	hj0	1b
+충무로노래연습장	23	iat	hkk	1b
+탑플레이스PC방	24	i8d	ho8	1b
+여수당구클럽	26	iaz	hlm	1b
+셀렉토커피여수충무로 이순신점	29	i9q	hl2	1b
+스콘의정석	29	i8d	hmz	1b
+썬라이즈	29	i9s	hi6	1b
+제이미	29	i7t	hlv	1b
+카멜리아	29	i65	hlu	1b
+커피	29	i98	hj2	1b
+커피스토리첫번째이야기	29	i97	hmc	1b
+해바라기	29	ia6	hlw	1b
+다모노래연습장	23	jlv	ckm	1c
+동동노래연습장	23	js4	btu	1c
+람바다노래연습장	23	jhi	c09	1c
+명작노래연습장	23	jhf	bzt	1c
+민자노래연습장	23	jgh	bxl	1c
+벅스코인노래연습장	23	js4	btu	1c
+뿌잉노래연습장	23	jgf	c0m	1c
+쇼탬버린코인노래연습장	23	jgs	cf4	1c
+스위트쇼코인노래연습장	23	jkv	cnv	1c
+코인싱어동전노래연습장	23	k72	c8c	1c
+탱고노래연습장	23	k1w	c9y	1c
+텐코인코인노래뮤비방여수 학동점	23	jm5	ckt	1c
+PC방임대	24	k1j	cd6	1c
+골드PC방	24	jld	chx	1c
+라스베가스PC방	24	jfh	c0r	1c
+부삼PC	24	jjw	cml	1c
+스타덤PC여수 본점	24	jlk	co0	1c
+아이센스리그PC방여수 신동아점	24	jzp	btn	1c
+에코피시방	24	jm8	cgj	1c
+오엑스피시방여수 학동점	24	jmd	cni	1c
+피씨앤피플	24	jqf	bv6	1c
+피에스타PC방여수 학동점	24	jl3	cng	1c
+마리나볼링	25	jfn	cfs	1c
+Lee당구클럽	26	jp8	bxp	1c
+갤럭시당구장	26	jgg	c10	1c
+녹음당구장	26	k3w	car	1c
+당구더테라스	26	jn7	cfh	1c
+랑데부당구장	26	jld	cl8	1c
+명동당구클럽	26	jkf	ckj	1c
+빌리어드클럽 코리아	26	jkv	cnv	1c
+신동아당구장	26	k5e	c2b	1c
+아라당구장	26	jha	byy	1c
+아리랑당구클럽	26	jje	cg9	1c
+아카데미당구클럽	26	jmd	cni	1c
+엘에이당구장	26	jhj	cco	1c
+조아당구클럽	26	jmu	cic	1c
+준빌리아드클럽	26	jit	ck4	1c
+큐당구장	26	jhd	bw1	1c
+뉴백제게임장	27	jl6	cn7	1c
+대빵오락실여수 학동점	27	jmn	ckk	1c
+라운드3인형뽑기	27	jit	ck4	1c
+뽑기왕	27	js4	btu	1c
+선수입장	27	jld	cl8	1c
+슈팅오락실 학동점	27	jkq	cl1	1c
+신성게임랜드	27	jk4	civ	1c
+라이언보드카페	28	jkv	cnv	1c
+보드게임카페레드버튼여수 학동점	28	jgs	cf4	1c
+어메이징이스케이프	28	jj7	cl3	1c
+엔앤비보드게임	28	jfg	ck4	1c
+간식타임	29	jzw	chs	1c
+거닐다봄커피숍	29	k7y	c1t	1c
+결	29	jpu	c1k	1c
+골목카페	29	jpc	c5n	1c
+곰세마리	29	jzu	cu1	1c
+공원다방	29	jq2	clj	1c
+공원커피숍	29	jq2	clj	1c
+공차여수 시청점	29	jp7	ckf	1c
+달리는커피여수 학동점	29	jrx	bvh	1c
+더벤티여수 여천점	29	jks	cje	1c
+더벤티여수 학동점	29	k7d	bz5	1c
+더벤티여수도깨비 시장점	29	jyf	bth	1c
+더벤티진남 시장점	29	jyv	cex	1c
+도원커피	29	jk1	bx1	1c
+돈앤국	29	jva	bub	1c
+랑데뷰카페	29	jld	cl8	1c
+리치	29	jho	byz	1c
+메가엠지씨커피여수 여천점	29	k5q	c3z	1c
+메가엠지씨커피여수 학동점	29	jmc	cje	1c
+메가엠지씨커피여수진남 시장점	29	k1j	cd6	1c
+바빈스여수 학동점	29	k46	ccq	1c
+벨라	29	k49	cfs	1c
+봉명동내커피여수 학동점	29	k5p	c7f	1c
+빽다방여수 학동점	29	jkq	cl1	1c
+빽다방여수학동E편한점	29	k7o	bx1	1c
+쁘러이	29	jk1	bx1	1c
+설빙여수학동	29	jgl	ce9	1c
+소망빌딩	29	k50	c3m	1c
+솔트브루	29	jp9	c3p	1c
+스윗824	29	jpw	c15	1c
+스타벅스 여수여천	29	jnm	cnu	1c
+스타벅스 여수학동DT	29	jsd	c6w	1c
+쌍봉동주민자치회	29	jyf	cgv	1c
+씨크커피로스터리	29	jjl	c3l	1c
+아르	29	jqq	c3i	1c
+아르쥬	29	jou	c5m	1c
+아아수혈여수 학동점	29	k70	c9a	1c
+얼리버드겟더베이글	29	k2x	c3x	1c
+에스토커피	29	jnf	clc	1c
+엘리스	29	jj5	bxx	1c
+여수;학동커피	29	jsh	c29	1c
+여수시니어클럽카페다시봄	29	jpz	c6v	1c
+연우북카페	29	jue	bzz	1c
+영	29	k1a	cen	1c
+오늘도카페일리터	29	k45	clx	1c
+오아크	29	jiw	c2i	1c
+온:카페	29	k3d	cdn	1c
+요거프레소 여수쌍봉점	29	k72	c8c	1c
+읍천리382 여천점	29	k5s	c5i	1c
+이디야 학동점	29	k3i	ccr	1c
+이디야거북공원점	29	jwd	ckl	1c
+이디야커피여수선소점	29	jew	bw5	1c
+이유	29	jhm	c3i	1c
+조선다방 시청점	29	joe	cfi	1c
+청자다방여수 시청점	29	jmw	cei	1c
+카페다오실	29	jkj	bt5	1c
+카페드보나	29	k50	c3m	1c
+카페랄리벨라	29	jvs	crz	1c
+카페우노	29	jyc	cmy	1c
+커피홀릭	29	jv7	coq	1c
+컴포즈커피도원 사거리점	29	jqe	bti	1c
+컴포즈커피여수쌍봉 사거리점	29	k3w	car	1c
+쿼드커피여수 학동점	29	jk9	clu	1c
+터틀빈	29	jkb	c31	1c
+텐퍼센트커피	29	jkd	cnm	1c
+투썸플레이스	29	jgc	cen	1c
+파란만잔여수 시청점	29	jo4	cf9	1c
+하이오커피선소점	29	jh6	bxv	1c
+하이오커피여수 여천점	29	jm0	co9	1c
+하이오커피여수 학동점	29	k73	c60	1c
+하이오커피여수시청 로터리점	29	jtx	cff	1c
+행운	29	k3l	c7d	1c
+힐론	29	jon	cn2	1c
+가야정원마켓	29	rkd	1i9	1d
+나훔	29	q56	1y4	1d
+노드그라운즈	29	qif	1no	1d
+씨엘로데와온	29	q98	1ry	1d
+알로ALO	29	s4i	225	1d
+올리브coffee	29	qw0	1kr	1d
+와온	29	qif	1oz	1d
+워크온에어	29	qif	1oz	1d
+이디야와온 해변점	29	q7a	1uj	1d
+카페너풀	29	s4k	1o2	1d
+금영푸드	29	mvu	at6	1e
+법인여수재활승마	26	dvf	8c3	1f
+여수마상승마장	26	fsa	4n0	1f
+그로브	29	hm0	66x	1f
+꽃밭415	29	ggn	6b4	1f
+레브	29	d3d	9o3	1f
+메종드메르	29	frr	8nx	1f
+암오푸	29	akv	5c2	1f
+에하드	29	gui	4p4	1f
+여수해뜨는언덕	29	cz5	9ib	1f
+이더	29	e4g	983	1f
+인어공주	29	gzo	4qm	1f
+주말의명화	29	gei	9yi	1f
+카페ARA아라	29	ghy	9vn	1f
+카페공정	29	ai9	5mn	1f
+카페도담	29	for	8m5	1f
+카페라온피네	29	aqt	8mb	1f
+카페미향슈퍼	29	e79	5yl	1f
+카페보아스	29	as3	8rc	1f
+카페안포	29	c3m	9u4	1f
+카페오아	29	arb	8r6	1f
+코너	29	fn4	8ju	1f
+클라우드	29	h66	51l	1f
+푸른당나귀	29	dcv	4x8	1f
+프랑소아	29	b89	5ft	1f
+화양연화	29	d7q	97r	1f
+게스트노래연습장	23	kqp	av8	1g
+다온노래연습장	23	kqe	aep	1g
+수월노래연습장	23	kxl	azm	1g
+스타노래연습장	23	kvw	b4p	1g
+신바람노래연습장	23	kow	b9t	1g
+펀코인노래연습장	23	knm	ag9	1g
+호반노래연습장	23	kxh	b1j	1g
+호수노래연습장	23	kqk	b56	1g
+놀자PC	24	l0f	bdr	1g
+시크릿PC	24	kyc	b8d	1g
+아이센스리그PC방여수무선점	24	kpq	ag8	1g
+여수무선PC방	24	kpe	bak	1g
+위너PC방	24	kpk	aft	1g
+팡팡PC	24	kyl	b9j	1g
+3구4구당구장	26	kpk	aft	1g
+물음표당구클럽	26	ktv	b75	1g
+미스터Q당구클럽	26	ktw	at7	1g
+블랙홀당구클럽	26	ktv	asq	1g
+일번지당구장	26	kxt	b6m	1g
+호반당구장	26	kwd	b34	1g
+호수당구클럽	26	knt	axf	1g
+칸게임장	27	kxy	b8v	1g
+매직보드카페	28	koc	age	1g
+구공	29	kya	b0f	1g
+더벤티무선지점	29	krs	b6u	1g
+더벤티여수고인돌점	29	kyo	b03	1g
+더벤티여수화장점	29	kie	ahq	1g
+메가엠지씨커피여수무선점	29	l0f	bdr	1g
+미스터컵	29	kp0	aw5	1g
+빵그읏	29	kma	asq	1g
+손끝작업실	29	l60	b6j	1g
+수다	29	krh	aux	1g
+스위티	29	ks3	b73	1g
+여수시니어클럽카페다시봄무선점	29	kl8	aqy	1g
+오-소소	29	kqp	ani	1g
+위크	29	km6	avw	1g
+이디야여수원예농협하나로마트점	29	l47	b97	1g
+이디야화장점	29	kmn	atp	1g
+카페갤럭시	29	m38	an6	1g
+커피베이무선점	29	l2n	ayi	1g
+커피향	29	kwo	b2q	1g
+키큰다락방	29	kv4	b53	1g
+토프레소여수무선점	29	kmf	atd	1g
+투썸플레이스성산공원점	29	krr	aqs	1g
+파스텔	29	kyk	b0o	1g
+피그레	29	kqb	avf	1g
+피식	29	l60	b6j	1g
+헬로뉴욕	29	kny	axs	1g
+화목	29	kn7	ax0	1g
+희희커피여수HEEHEECOFFEE 죽림점	29	kmd	apn	1g
+나우커피낭만낭도점	29	7zf	2vv	1h
+둔병도새마을회협동조합	29	9em	2hu	1h
+드우붓	29	7l3	2v7	1h
+마애	29	962	a95	1h
+바라보다커피	29	8fz	9ff	1h
+백리섬섬	29	9qx	nd	1h
+블라우카페	29	839	bf2	1h
+섬섬길카페	29	944	z1	1h
+카페더섬	29	9qm	4l2	1h
+카페시로	29	96g	a6q	1h
+카페라앤비	29	otj	ayp	1i

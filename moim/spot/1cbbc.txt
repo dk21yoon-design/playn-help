@@ -1,0 +1,1376 @@
+가경동|강내면|강서동|개신동|고운동|관평동|광덕면|금남면|금성동|금학동|금흥동|나성동|남문로1가|남문로2가|남이면|남주동|내덕동|다정동|대평동|덕암동|도담동|도룡동|둔곡동|모충동|목상동|문지동|반곡동|반석동|배방읍|보람동|복대동|봉명동|봉산동|봉황동|부강면|북문로1가|북문로2가|분평동|비하동|사직동|사창동|사천동|산남동|산성동|산울동|상서동|새롬동|서문동|서운동|석교동|석봉동|성화동|소담동|소정면|송강동|송악면|송절동|수곡동|수동|수신면|신관동|신봉동|신성동|신탄진동|아름동|어진동|연서면|영운동|오송읍|오창읍|옥룡동|옥산면|와동|용산동|우성면|우암동|운천동|웅진동|월송동|율량동|읍내동|의당면|장군면|장존동|전동면|전민동|전의면|조치원읍|종촌동|주성동|주중동|죽동|죽림동|중동|중학동|지족동|집현동|탑동|평촌동|풍세면|하기동|한솔동|해밀동|현도면|효평동
+가오리찜 전문점	18	jea	weq	0
+굿타임호프	18	j3j	wkl	0
+기분좋은데이	18	ize	w8z	0
+나는가수다	18	j6z	wfj	0
+노블	18	jea	weq	0
+노찾사라이브	18	ja9	wh3	0
+놀자	18	j5q	wi8	0
+달맞이	18	ixo	wos	0
+던	18	jis	wc6	0
+데일리	18	izt	wn8	0
+동백꽃	18	jaj	whr	0
+동행7080라이브	18	je2	wlc	0
+마당	18	j7h	whc	0
+막걸리전	18	iw6	wpa	0
+맹구!치킨호프	18	jii	wdl	0
+모도리 가경점	18	j4b	wgw	0
+배꼽	18	ji6	we3	0
+비어락	18	jhn	wpx	0
+소풍라이브	18	j6g	whq	0
+순이네막걸리	18	j3c	wnh	0
+술자리	18	jgl	wea	0
+식당 동대문	18	jf4	wev	0
+싼타페	18	j4i	wj0	0
+써니	18	izq	w5e	0
+쎄시봉	18	j5h	whb	0
+앵콜	18	jiy	wbd	0
+연예인라이브	18	jjb	wb4	0
+오늘.하루	18	j3i	wan	0
+오늘밥상	18	iug	vxs	0
+오늘은맥주당	18	j4k	wl1	0
+오늘통닭청주점	18	j18	wux	0
+오자쿠야	18	j62	wm0	0
+왕과비W	18	j6e	wdw	0
+좋은친구라이브	18	jfd	wdx	0
+주주노래클럽	18	j5w	wch	0
+쥴리카페	18	j4s	wll	0
+쨈라이브	18	j7h	whc	0
+청송얼음막걸리	18	j4m	wht	0
+체로키돈가스가경 본점	18	jr6	wmv	0
+친구라이브	18	jfr	wd5	0
+킹라이브	18	jbm	wgy	0
+투다리	18	j6z	wyj	0
+투다리가경서현지구점	18	iit	vtl	0
+투다리강서2점	18	j4e	w40	0
+투데이명인점	18	ikr	x0n	0
+풀스	18	j5w	wch	0
+피쉬&그릴	18	ili	x5g	0
+거래처	19	j53	wkm	0
+거품창고	19	jn6	wq3	0
+달빛경성맥주 가경점	19	ior	w6o	0
+두존치킨	19	j12	wo9	0
+말자싸롱가경점 청담동	19	j3h	wyj	0
+민들레	19	jhe	wf1	0
+역전할머니맥주청주 가경점	19	ilr	vwb	0
+월드비어	19	jil	wbn	0
+홍쓰비어	19	iyf	w62	0
+만원포차	21	itu	wrs	0
+오똥포차 가경점	21	j40	wk6	0
+문게이트홀덤펍	22	jim	w9m	0
+스카이라운지미사리	22	jbd	wgb	0
+깐치호깐풍기치킨	18	hvl	qbz	1
+블러	18	hvl	qbz	1
+시인과촌장	18	hwh	q9e	1
+완행열차	18	hxu	q8q	1
+플랜디	18	hw5	qaa	1
+삐아창	19	j2t	qpi	1
+심술	19	j32	qos	1
+땡금이네실내포차	21	i2h	qgt	1
+퓨전포차돌멩이	21	hxu	q8q	1
+강서오뎅	18	j6h	w40	2
+계화동강서 직영점	18	j5n	w5b	2
+도깨비퓨전주점	18	j7h	w2j	2
+맛똥삼강서점	18	j68	w37	2
+몬스터홀덤	18	j6h	w40	2
+에피소드강서점	18	j9f	w3m	2
+우연	18	j4w	w3j	2
+잔상	18	j6r	w4u	2
+철길부산집강서점	18	j6h	w40	2
+쿨라이브	18	j6c	w6n	2
+투다리	18	jc3	vu2	2
+평화로운집	18	j6h	w40	2
+헤즈업강서점	18	j6r	w4u	2
+노가리비어강서 1호점	19	j6r	w4u	2
+달빛정원	19	j6h	w40	2
+백야호프	19	jak	vyi	2
+역전할머니맥주	19	j6h	w40	2
+죠스호프	19	j5n	w5b	2
+그놈포차강서점	21	j5n	w5b	2
+뮤즈	18	ja9	z3e	3
+빈잔의자유	18	j9l	z18	3
+뿌리	18	jcb	z6x	3
+서울닭발	18	jbr	z04	3
+스위치	18	ji3	yq2	3
+주민상회모충점	18	ja6	z2z	3
+친구네	18	ixb	xee	3
+투다리 개신점	18	j4k	xhm	3
+투다리 개신점	18	jat	z4d	3
+말자싸롱 청담동	19	j9j	yx8	3
+역전할머니맥주청주 개신점	19	jaj	z40	3
+통비어	19	j2b	xgw	3
+노군꼬치 개신점	20	j2b	xgw	3
+영퓨전포차	21	j7r	xkg	3
+꼬꼬랑비어랑세종 본점	18	atq	hax	4
+이밤에끝	18	avz	h3f	4
+노랑비어	19	9zc	gyo	4
+무지개맥주	19	b4q	h7a	4
+종로맥가 세종고운점	19	a31	h39	4
+크라운호프 세종고운점	19	b9u	h2o	4
+삐꼴로비어펍(Pub)	22	b6c	h85	4
+55식당	18	3pg	t2x	5
+게다식당	18	3tt	t82	5
+관평식당	18	3o2	tf9	5
+뉴소풍	18	3um	tbl	5
+대가식당	18	3pr	t6d	5
+대동집 대전관평점	18	3sv	t7d	5
+따다	18	3qs	t9r	5
+럭셔리식당	18	3rh	t6i	5
+리뎀션	18	3p2	t2p	5
+맥주한잔더	18	3p6	t51	5
+무안집	18	3te	t63	5
+봉자라이브7080	18	3wk	t74	5
+비니	18	3rb	t8j	5
+쉼;어묵그리고한잔술 대전관평점	18	3uc	t6v	5
+스케일	18	3sd	t9r	5
+스타	18	3vb	ta4	5
+업소명없음	18	3sx	t8f	5
+연식당	18	3t2	t6w	5
+유성닭발	18	3ov	t8k	5
+청담이상 관평점	18	3ug	t9f	5
+초콜렛	18	3xl	tbe	5
+투다리	18	3qr	t4x	5
+파타야	18	3xl	tbe	5
+피렌체라이브	18	3um	tbl	5
+한식요리주점이립 대전관평점	18	3tz	t5v	5
+맥주바켓	19	3xc	t2c	5
+맥주밤거리 대전관평점	19	3sq	t65	5
+바이젠하우스 관평점	19	3v2	t7n	5
+양조장사람들비어잇슈	19	3p6	t51	5
+을찌로가맥 관평점	19	3qa	t9f	5
+종로맥가	19	3rb	tbb	5
+지구촌맥주	19	3x5	t57	5
+크라운호프 관평점	19	3um	t61	5
+한라맥주 관평점	19	3sd	t72	5
+호맥 대전관평점	19	3pw	tad	5
+노군꼬치 관평점	20	3rb	t8j	5
+길손쉼터	18	mwr	16y	6
+커피나막걸리나	18	mzh	256	6
+마당밥집	18	6sj	kmu	7
+오늘도웃자	18	7hz	lcc	7
+오슬로	18	6vf	ko3	7
+카페오늘	18	64p	m15	7
+킹노래클럽	18	71h	kqo	7
+푸고7080라이브카페	18	6x0	kpf	7
+황진이	18	76f	kqh	7
+원더우먼	19	70c	krd	7
+8090	18	6r9	8dt	8
+영커피호프	18	6hs	8hs	8
+두꺼비네맛차호프	19	6qf	8dz	8
+행운다방	19	6io	8hr	8
+나그네포차	21	6hu	8h2	8
+마세리아	18	56v	8dt	9
+골목막창	18	7wq	9qn	a
+눈꽃맥주	19	7sj	aic	a
+단밤마실	19	7tp	af3	a
+치맥타임	19	7wt	9rn	a
+청춘포차	21	7ue	ajs	a
+굄	18	8ug	iw1	b
+나성전집	18	8vm	ivu	b
+다이어메이커 세종점	18	8xr	j4j	b
+락스테이션	18	8uo	ixl	b
+리파인세종	18	8xr	j4j	b
+맥심	18	8vm	ivu	b
+바청담	18	8x2	ix9	b
+비닐집	18	8vq	ix9	b
+산문	18	8rl	j2z	b
+샵115호	18	8el	iz2	b
+세이로정	18	8uo	ixl	b
+수른	18	8x2	ix9	b
+쉼터닭갈비	18	8ty	iu6	b
+오늘	18	8ug	iw1	b
+오렌지빈	18	8a7	j7e	b
+우연	18	8uu	iz7	b
+원탁 세종점	18	8tf	ixs	b
+을지로골뱅이 세종점	18	8uo	ixl	b
+인사동	18	8ug	iw1	b
+종로빈대떡	18	8uo	ixl	b
+지금;보고싶다	18	8ug	iw1	b
+토리아에즈 세종점	18	8ug	iw1	b
+파티공간	18	8be	jaa	b
+하루	18	8z0	ivc	b
+한식요리주점이립세종나성점	18	8ug	iw1	b
+홍날개 본점	18	8uo	ixl	b
+힐링호프	18	8uo	ixl	b
+광장호프	19	8k9	j7r	b
+단비어	19	921	iv5	b
+모스트	19	8x7	iyv	b
+무지개맥주세종나성점	19	8uo	ixl	b
+믹스라이브	19	8uo	ixl	b
+밀회관세종나성 로데오점	19	8vq	ix9	b
+역전할머니맥주세종나성점	19	8uu	iz7	b
+오	19	8t7	iwb	b
+종로맥가나성점	19	8wy	ivo	b
+지구쓸맥	19	8ug	iw1	b
+노군꼬치나성점	20	8vq	ix9	b
+가락동리어카포차세종 본점	21	8ug	iw1	b
+모도리실내포차	21	921	iv5	b
+미스터포차	21	8gt	j85	b
+369홀덤펍	22	8vq	ix9	b
+리얼펍세종 1호점	22	8vq	ix9	b
+남문식당	18	jqx	10uf	c
+다사랑	19	jo5	10vg	c
+국민포차	21	jre	10tr	c
+실내포장마차	21	jnu	10sq	c
+334에스티	18	jry	10sg	d
+7080보이지라이브	18	jtn	10tx	d
+주주옥	18	jws	10mr	d
+진희라이브	18	jr4	10mh	d
+회뜨는포차	21	jry	10sg	d
+고삐풀린세월마차소주방	18	f51	vlm	e
+음	18	jr9	10j3	f
+일화	18	jrx	10k2	f
+실내포장마차	21	jpp	10ec	f
+가인	18	lzb	10lb	g
+놀멍마시멍	18	lss	116g	g
+덕벌전집	18	lrr	10x4	g
+또이또이치킨호프	18	lpa	10cp	g
+로얄뼈있는닭발전문	18	luj	zla	g
+마실	18	lwe	zvm	g
+마포왕이모네	18	lml	zq1	g
+매화	18	ls6	10ng	g
+못잊어식당	18	lsi	10ol	g
+무명초	18	lsi	10ol	g
+민들레식당	18	lsi	10ol	g
+술취한오리	18	m0c	zs4	g
+쉼터치킨	18	m4b	10w1	g
+시민안주	18	m2f	zvw	g
+예술	18	lsv	114i	g
+올인	18	ln3	10if	g
+위풍당당	18	lms	105j	g
+이가네민속식당	18	lie	10m2	g
+참맛치킨	18	m4m	10ry	g
+카스	18	lms	105j	g
+코스모스식당	18	lsi	10ol	g
+투다리	18	lms	105j	g
+투다리	18	luk	zvj	g
+프랭크	18	m9i	110f	g
+나무숲	19	m33	10xo	g
+말자싸롱내덕점 청담동	19	log	1014	g
+수림	19	lzb	10lb	g
+오크통바베큐치킨호프	19	ljj	10nn	g
+장미	19	m2a	10kt	g
+주당거래	19	lqq	100k	g
+노군꼬치 세종다정점	20	98k	i8g	h
+다정포차	21	98k	i8g	h
+엔틱보꼬	18	7my	kad	i
+오늘은설렁탕	18	7ho	k91	i
+투다리대평동점	18	7o3	kd3	i
+달빛부엌	18	51c	vqt	j
+산에들에	18	4zn	vqv	j
+내계절포차	21	533	vql	j
+덤바위포차	21	556	vri	j
+나성전집	18	aqk	iw9	k
+레이브	18	apv	iwk	k
+마이테이블	18	aqk	iw9	k
+문	18	and	ix5	k
+엣지	18	ary	iw7	k
+오늘도쭈꾸미	18	app	iyf	k
+오늘웃소	18	apv	iwk	k
+월매식당	18	app	iyf	k
+철길부산집 세종도담점	18	aqk	iw9	k
+티바	18	ap5	iwk	k
+한끼줍쑈	18	ame	j49	k
+도담동1987	19	ap5	iwk	k
+역전할머니맥주 세종도담점	19	au8	iy0	k
+인쌩맥주 도담점	19	at8	iwa	k
+종로맥가 세종도담점	19	ap5	iwk	k
+크라운호프 세종도담점	19	app	iyf	k
+크래프트하우스	19	au8	iy0	k
+리얼펍살얼음맥주 세종도담점	22	aqk	iw9	k
+레지에로	18	1x	tic	l
+밀리언몰트	18	1x	tic	l
+오늘도김치찌개	18	1x	tic	l
+틈새집	18	1x	tic	l
+포레스트오늘숲 도룡점	18	1x	tic	l
+도룡삼막	19	1x	tic	l
+소규모맥주	19	1x	tic	l
+역전할머니맥주	19	1x	tic	l
+청담에일	19	24	t9q	l
+홉홉라운지	22	qi	sag	l
+인쌩맥주둔곡점	19	60x	qu3	m
+노군꼬치둔곡점	20	60x	qu3	m
+개화	18	j1d	1078	n
+더홍치킨	18	j1j	10bw	n
+밤이깊었네	18	j0b	106z	n
+버클리	18	jed	ziy	n
+서원골	18	j1a	10ba	n
+스티브잡술	18	j4u	10pa	n
+심야식당	18	j10	105e	n
+장재집	18	j2b	10c0	n
+정거장호프	18	jep	zjw	n
+주섬제	18	jem	zc4	n
+주주상회	18	j1k	104m	n
+투다리서원대점	18	j1t	10ac	n
+피쳐하우스	18	j2b	10c0	n
+한잔혀	18	jel	zfl	n
+훈훈	18	ixo	10hf	n
+그린집	19	iww	10n3	n
+블루문	19	jkc	1051	n
+압구정봉구비어	19	j1m	103p	n
+인쌩맥주서원대점	19	j1r	zzk	n
+하루방호프	19	izm	10lh	n
+동네포차주민모충한화포레나점	21	iwx	zx1	n
+올빼미포차	21	ix2	10kz	n
+인정실내포장마차	21	izl	10lr	n
+청춘포차	21	jhh	zm7	n
+꼬꾸마시식당	18	5mx	urs	o
+달아한잔	18	5lp	utq	o
+맥주나라식당	18	5ck	uob	o
+오늘의덮밥	18	1c5	udq	p
+오잘전맥집대전 문지점	18	1eu	uc9	p
+청담이상 문지점	18	1dq	uc1	p
+1도씨맥주 문지점	19	1g2	ube	p
+설맥 문지점	19	1eu	uc9	p
+이구구	19	1gw	ubs	p
+호맥대전 문지점	19	1eu	uc9	p
+와인보우대전 전민점	22	16g	uh2	p
+달동	18	8zv	mfv	q
+역전할머니맥주세종 반곡점	19	9gd	n08	q
+구시야끼	18	17s	n45	r
+봉숙이	18	1ca	n3d	r
+전마니 반석점	18	1cm	n4u	r
+따다식당	19	1ck	n2j	r
+반석골흑염소 전문점	19	16s	n6n	r
+역전할머니맥주	19	1bq	n4p	r
+오달호프	19	1df	n4k	r
+종로맥가 반석점	19	1c6	n2p	r
+탱크식당	19	18t	n0z	r
+포차풍경	21	1dd	n2a	r
+황금포차	21	18m	n73	r
+동막골	18	s8q	4tu	s
+에브리	18	s88	4uf	s
+욜로	18	s68	4us	s
+역전할머니맥주	19	s7w	4um	s
+79대포 보람점	18	7uw	l3s	t
+박현진	18	8ch	lnh	t
+오늘의반찬	18	7uw	l3s	t
+오봉자싸롱세종 시청점	18	7to	lad	t
+우리동네전집	18	7ub	l8r	t
+월매주막 보람점	18	7u6	lbi	t
+철길부산집세종 보람점	18	7ub	l8r	t
+호맥세종 보람점	18	7uw	l3s	t
+훈장	18	7xh	ldn	t
+간사이퓨전	19	7zs	kyn	t
+구름풍경	19	8dc	lo7	t
+무지개맥주세종 보람점	19	7ub	l8r	t
+미생맥주	19	7tu	lex	t
+역전할머니맥주세종 보람점	19	7uw	l3s	t
+종로맥가세종 시청점	19	7wp	lbt	t
+25센치꼬치앤오뎅바 보람점	20	7wp	lbt	t
+7080라이브	18	jrn	w0e	u
+79대포청주 지웰시티점	18	kh7	w7b	u
+강남노래뮤비방	18	jtc	w0v	u
+곰돌이맥주집	18	kp3	w9g	u
+공기돌과제기차기	18	jl6	x3c	u
+공단식당	18	jy7	xo6	u
+노랑오징어	18	jvm	w4k	u
+놀러와	18	jvh	w6a	u
+다락라이브	18	jrq	w3g	u
+달맞이호프	18	jw0	xo0	u
+더몰트	18	kf9	w03	u
+도시어부	18	jef	xlu	u
+동아리라이브	18	jwm	w56	u
+두루유통	18	jvn	vyl	u
+또오래닭발	18	k51	wri	u
+똥광호프	18	kev	w6t	u
+랜드마크	18	jr0	w4u	u
+랜드앤드	18	jw0	w59	u
+마른하늘에술벼락	18	k2j	vyz	u
+모도리	18	jut	xx0	u
+벤틀리	18	jut	w5c	u
+벨뷰	18	keb	w7v	u
+별밤&빛나는너	18	jtf	w1x	u
+분식바	18	ke4	wa4	u
+불꽃식당	18	jot	x3a	u
+블랙라벨	18	kd4	w6g	u
+빠삐용	18	jsq	w2t	u
+사계	18	keu	wbr	u
+사랑관청주 하복대점	18	jts	w2w	u
+사운드베이	18	kdd	wbq	u
+서부의사나이	18	jl7	x2j	u
+수남이네라이브	18	jor	w53	u
+술애방	18	jkl	x6k	u
+스핀오프	18	jut	w5c	u
+시골막걸리	18	jxd	w38	u
+썸	18	jrz	w1w	u
+아우라	18	jsx	w10	u
+아지트BAR	18	ki4	w6h	u
+애플호프	18	jra	w5j	u
+어반	18	jrn	w0e	u
+어썸	18	keb	w7v	u
+얼쑤라이브	18	jwo	w66	u
+에들린바	18	keu	wbr	u
+영상식당	18	jkj	x52	u
+오늘도부담없이	18	jxs	wot	u
+오늘은볶음밥청주점	18	jkm	x8h	u
+오봉자!	18	jt7	w3n	u
+오비광장	18	jph	wul	u
+오작교	18	jgk	x1m	u
+용용선생청주지웰 복대점	18	ke4	w6k	u
+우	18	kev	w6t	u
+유일	18	kfy	wcp	u
+이가네전집	18	jse	xup	u
+이브	18	kh7	w7b	u
+장터막걸리	18	k2f	w1a	u
+조포닭발	18	jug	vzc	u
+짜이	18	jrz	w1w	u
+청주뮤직타운	18	jnh	w1v	u
+청주혼술바해방촌청주 지웰시티점	18	kfy	wcp	u
+취하는밤	18	k1v	w3q	u
+친구사이	18	jtm	vzz	u
+케이라이브	18	jsu	wzy	u
+코파카바나	18	jr2	vz5	u
+코흐케미청주 복대점	18	k3w	w3t	u
+쿠키인더박스	18	k7x	wis	u
+통불청주 본점	18	jug	w4c	u
+투다리신세계점	18	kfy	wcp	u
+트래블트렁크	18	khe	w4t	u
+퓨전꼬꾸마차	18	k9a	wsm	u
+하복대이모	18	jqa	w4x	u
+한잔해	18	jl8	x5m	u
+한잔해	18	kci	w6g	u
+한잔해	18	k9b	wrd	u
+헐리우드	18	jrz	w1w	u
+헐리우드편의방	18	jrz	w1w	u
+화성새우	18	jrz	w1w	u
+후카킹	18	keb	w7v	u
+히든싱어라이브	18	jpp	vzr	u
+힐링호프	18	jic	xfq	u
+더라이브	19	jsg	vzx	u
+동네맥주	19	k1e	w3s	u
+말자대농지구점 청담동	19	ke4	wal	u
+무지개맥주충북대 정문점	19	jui	xs0	u
+바비호프	19	jev	x3e	u
+버디락호프	19	kh4	w8h	u
+상구맥주	19	jpp	vzr	u
+썸호프	19	kfi	w72	u
+에피소드	19	kd9	w9g	u
+역전할머니맥주청주 하복대점	19	jsq	w2t	u
+욜로	19	kat	wdq	u
+용구비어	19	kdb	whh	u
+이태리양조장청주 지웰시티점	19	kj7	w2t	u
+제니	19	kg9	wai	u
+지엘호프	19	khz	w7e	u
+촌댁맥주 지웰시티점	19	kev	w6t	u
+팁시래비	19	jwr	xxu	u
+꼬치의품격청주 복대점	20	keb	w7v	u
+고고씽포차	21	jrq	w3g	u
+골목길포차	21	k3w	w30	u
+광복포차	21	jqo	x26	u
+노란포장마차	21	k6k	wof	u
+달빛포차	21	jtg	vzk	u
+도시어부포차	21	jef	xlu	u
+별미포차	21	kgm	w78	u
+복대포차	21	jl9	x8n	u
+전집포장마차	21	jjf	xfi	u
+추억에포장마차	21	jcm	xoy	u
+21펍	22	jvh	w6a	u
+러너펍청주점	22	khd	w5p	u
+모우펍	22	kfi	w72	u
+카페앤바Cafe&Bar	22	jut	w5c	u
+간이역	18	kep	ykg	v
+간이역직지역점	18	ky1	z1i	v
+골드워터생맥주 전문점	18	kgv	yj2	v
+닉네임라이브	18	kpy	ypg	v
+대동집 청주봉명점	18	l6t	yd4	v
+동네술집	18	kep	yn0	v
+들마루전집	18	kxy	yol	v
+또와	18	kd9	yc3	v
+맥주창고	18	l8t	ya0	v
+뮤지션라이브	18	l57	yf6	v
+배트맨	18	kpy	ypg	v
+버블	18	klm	z0z	v
+블루스카이	18	l59	yeg	v
+비라이브	18	l56	y9o	v
+비비	18	l6r	y7o	v
+빅타임	18	l19	yis	v
+서부사나이	18	ktr	ymq	v
+선심양심	18	km2	yc3	v
+수채화	18	kub	yrv	v
+시애틀	18	l6q	yf4	v
+엔	18	l6r	ya8	v
+여행스케치	18	l59	y5m	v
+오늘;칼국수	18	koo	z17	v
+오라오라7080라이브	18	l8t	ya0	v
+이찌방꼬꼬	18	kxv	yss	v
+점카페	18	lii	ygo	v
+제이제이	18	kob	ygz	v
+좋은친구들	18	kpn	ymd	v
+카네	18	l56	yi8	v
+코끼리치킨호프	18	klh	ypf	v
+타임	18	laq	yc6	v
+투다리SK점	18	kfs	y1l	v
+투다리봉명 4호점	18	kbg	z0n	v
+투다리봉명3점	18	kz5	ymw	v
+투다리봉명현대점	18	lfj	ykn	v
+포인트	18	ker	z62	v
+피닉스호프	18	kkw	z0z	v
+할로나	18	kp6	yn6	v
+헤이브라더	18	ky1	z1i	v
+호박	18	l6q	yf4	v
+힐링치킨호프	18	krr	ymm	v
+골목대장몽실이비어	19	ke8	yfy	v
+다그로	19	kig	z0v	v
+단골호프	19	k8m	y08	v
+둥지맥주	19	ktl	y5y	v
+란이네호프	19	kfm	yk6	v
+말자봉명점 청담동	19	l59	yeg	v
+맥주향기	19	ktl	y5y	v
+벨로라	19	l59	y4a	v
+별밤	19	lff	yfk	v
+빵순이호프	19	koq	y4q	v
+수정맥주	19	kg4	ywn	v
+스페샬	19	l3l	y6a	v
+슬램덩크	19	kxv	yri	v
+아도니스	19	l7a	ydz	v
+에피소드 봉명점	19	l5f	y8g	v
+열린호프	19	kxv	yss	v
+월간맥주 봉명점	19	l5y	yh4	v
+전일맥주 봉명점	19	l7a	y8q	v
+정Bar	19	l6n	y5u	v
+채울래	19	l4c	yec	v
+캔호프	19	l60	yf6	v
+퇴근길	19	lb8	ya2	v
+홍언니네	19	l48	y3v	v
+노군꼬치 봉명점	20	l6r	yib	v
+노세노세포차	21	k91	y09	v
+늘조은포차	21	l79	yfp	v
+또만나실내포차	21	kah	y0d	v
+로또포차	21	kgn	yqi	v
+먹거리촌실내포장마차	21	kxo	yy9	v
+무대뽀포차	21	l6t	yd4	v
+퓨전포차주당	21	l60	yf6	v
+만남의광장	18	4nb	swb	w
+이야기마당	18	4q2	stw	w
+투다리 송강점	18	4qz	stw	w
+금강포차	21	4pj	sur	w
+미정작업실	18	5pp	8gb	x
+동막골	19	5nv	8e5	x
+굽는집	18	c0c	r6e	y
+그늘집	18	c1f	r5s	y
+그린호프	18	bzv	r8k	y
+금수호프	18	c2y	qun	y
+바다호프커피	18	c27	qud	y
+밤새우리	18	bzw	r9u	y
+비타민노래궁	18	bwc	rd5	y
+여우별	18	byu	r9b	y
+역전가:맥	18	bzi	r5q	y
+황실	18	bts	rcc	y
+설맥세종부강점	19	bv6	rcp	y
+스타	19	bxe	rb5	y
+캠프치킨호프	19	bww	ral	y
+성애포차	21	btv	rdn	y
+쉼표	18	k4k	10tm	z
+스타라이브	18	k0b	10t6	z
+고요	18	kb1	10pc	10
+빅러브	18	keq	10py	10
+요시요시	18	k8q	10mh	10
+월석	18	kef	10ug	10
+파이브어클락	18	k77	10ox	10
+무지개 성안점	19	kag	10qe	10
+백마호프	19	kba	10s9	10
+간이역	18	hvv	10su	11
+그때그호프	18	iag	ztr	11
+꼬챙이 분평점	18	i3i	10gs	11
+만석군	18	i2t	119h	11
+무쇠솥뚜껑녹두빈대떡	18	i17	11am	11
+우리집치킨훼밀리	18	i04	10wx	11
+울동네통닭피자	18	i88	10i2	11
+투다리원마루점	18	i3v	118f	11
+화촌퓨전미니호프	18	i8t	1106	11
+그랑두리	19	i88	10i2	11
+말자싸롱분평점 청담동	19	hwe	10r9	11
+봉자언니	19	i3v	117z	11
+비어타운	19	hxv	10fw	11
+역전할머니맥주 분평점	19	i19	119e	11
+원마루호프	19	i3c	117x	11
+이층술집	19	i3n	1113	11
+조은날	19	hzo	118a	11
+종로맥가	19	i3b	118f	11
+채워	19	i5k	1046	11
+킹호프	19	i6a	10g3	11
+동네포차호프	21	hwm	10sv	11
+짱구포차	21	i26	11ae	11
+거기	18	jo0	vsp	12
+봄날	18	jin	vt2	12
+수니라이브	18	jox	vsf	12
+굽는집	19	k90	vl0	12
+프랜즈스크린나이스 비하점	19	jg1	v84	12
+신포차	21	khe	vf4	12
+베스트7080	18	k3u	zug	13
+오늘한끼	18	jon	z4v	13
+인생술집	18	k6z	zrn	13
+그냥거기	19	k4r	zr4	13
+비어타임	19	k3q	zs9	13
+올레호프	19	k4y	zyo	13
+포차무심	21	jo6	103u	13
+경성호텔	18	jvz	ye3	14
+꾼	18	jty	yd8	14
+너구리	18	jud	ybe	14
+누나홀닭 충북대점	18	jwo	ydu	14
+뉴타운	18	jvq	ydm	14
+드랍더비트	18	jvm	yfh	14
+또만나 충북대점	18	jvp	yej	14
+라온	18	jva	yhx	14
+레드락	18	jzv	yp6	14
+로드킹	18	jx7	ygj	14
+룸쓰	18	jvq	ydm	14
+모에루	18	jyw	yl7	14
+몰트	18	jw6	yco	14
+몽닭	18	k4z	yif	14
+브이아이피	18	k2y	ygd	14
+빡시기호프&치킨	18	jyp	yy9	14
+사사삼에스티	18	juv	yfd	14
+알앤디	18	jus	ydc	14
+옛날주막집	18	jyu	yzi	14
+오꾸꼬	18	jpq	ys5	14
+옥향	18	jx1	z1r	14
+이쁘롬	18	juf	yds	14
+이제곧망할집	18	jsr	yb9	14
+이태리양조장 충북대점	18	jut	ygi	14
+장미맨숀	18	jso	yjl	14
+정든밤 충북대점	18	jt2	yio	14
+주다방청주 충북대점	18	jwa	yey	14
+주목원	18	jus	ydc	14
+중문	18	jvz	ye3	14
+지구상사청주점	18	jvq	ydm	14
+청송얼음막걸리	18	jup	yi7	14
+청주탱고카페	18	jtc	yd0	14
+클랑	18	jzm	yhd	14
+트윙클	18	jyy	yun	14
+한국집 충북대점	18	jw7	yei	14
+홀리데이컴퍼니	18	jt3	yaj	14
+히어로	18	k1b	yh6	14
+굿나잇굿럭	19	jy5	yht	14
+룸쓰룸호프	19	jvq	ydm	14
+몰씨	19	jyu	yzi	14
+블랙바	19	jvz	ye3	14
+심야식당담음	19	jwt	yi4	14
+안	19	juf	yds	14
+역전할머니맥주 충북대점	19	jun	ycf	14
+이십일	19	jpp	ytk	14
+폼프리츠	19	jt2	yc6	14
+하우스코코	19	jwh	yg1	14
+하이구루메	19	jnw	yo4	14
+허드슨호프레스토랑	19	k01	yju	14
+옥경이실내포차	21	jxn	yvo	14
+청주포장마차쪼르르	21	jro	yk0	14
+탐라포차 충북대점	21	jtl	ydk	14
+몰씨&펍	22	jyu	yzi	14
+브이아이피라운지홀덤펍 충북대점	22	jv3	ycz	14
+간이역 사천점	18	m7h	zlg	15
+까투리하우스토리점	18	m5s	zgs	15
+술퍼유	18	m7q	zmh	15
+썬호프	18	m7u	zm0	15
+오봉자싸롱 사천점	18	m4v	zi8	15
+취하리	18	ms2	10aa	15
+호감	19	mdx	zpm	15
+질구지포차	21	m5s	zgs	15
+호야실내포차	21	m4p	zjr	15
+79대포청주 산남점	18	i9v	z10	16
+갤러리	18	ia8	z9w	16
+고요 산남점	18	i9v	yzs	16
+대동집청주 산남점	18	i7j	z5h	16
+더더블유	18	i7h	z3n	16
+루나바	18	i8f	z3h	16
+마린시티	18	i4k	yx2	16
+맥주아울렛	18	i9m	zdw	16
+백삼호	18	i80	yut	16
+베가스	18	ian	z2b	16
+산남동트럭	18	i9v	yzs	16
+쉬어가는객주	18	i8w	zfg	16
+아리수	18	i7c	z19	16
+아모르	18	i66	z3a	16
+우리들맥주	18	i8n	ze0	16
+전여사불닭발	18	i9b	z9u	16
+철길부산집청주 산남점	18	i92	yzv	16
+콘서트라이브	18	i7g	z2r	16
+달	19	i5o	z79	16
+두꺼비어	19	hwt	zcg	16
+말자싸롱산남점 청담동	19	i8n	ze0	16
+보천맥주가게	19	iam	zfo	16
+역전할머니맥주 산남점	19	i8f	yzw	16
+온기	19	i8h	z4l	16
+노군꼬치 산남점	20	i9v	z10	16
+쿠시카츠쿠시야	20	ibc	z0y	16
+주막커피호프	18	69v	8kz	17
+중앙식당	18	6h5	8jx	17
+추억의선녀와나무꾼	19	6a9	8lh	17
+미생맥주산울점	19	bxe	jdt	18
+기분좋은포차	21	4k0	vkk	19
+오늘된찌	18	8n2	irq	1a
+짝태패밀리김포 장기점	18	86o	i4u	1a
+청춘회관	18	8f6	ihg	1a
+간이역서문역점	18	k25	10hb	1b
+고감	18	jxa	10hx	1b
+레이븐	18	jyp	10k1	1b
+몬삿	18	k2c	10fh	1b
+무이	18	k4p	10fl	1b
+아치	18	jtn	10gj	1b
+엘보우룸	18	k1q	10ip	1b
+온다온	18	k47	10l0	1b
+울림ULLIM	18	k4o	10f7	1b
+웨스턴라이브	18	k2c	10f8	1b
+이조	18	k3w	10ez	1b
+준바리의통기타이야기	18	jxa	10kk	1b
+호프마실	18	jym	10g4	1b
+목로주점;安안	19	k47	10l0	1b
+하이큔	19	k44	10ez	1b
+청춘라이브6070	18	jjt	10xj	1c
+사랑방	18	jff	10yd	1d
+솔루아7080라이브	18	jin	10vk	1d
+제이제이신바람	18	jgz	10on	1d
+희주네	18	jj9	10u9	1d
+희다실호프	19	jh6	113g	1d
+맥주가게	18	59w	vyd	1e
+맥주맥가	18	5so	vsr	1e
+신탄진투다리	18	5e3	vus	1e
+징기스칸	18	5r4	vrp	1e
+청룡	18	5qn	vvf	1e
+추억만들기	18	5ti	vvg	1e
+펀비어킹신탄진 석봉점	19	5x8	vqh	1e
+꼬치굽는남자	20	5ry	vfq	1e
+김양비어앤포차	21	5ry	vfq	1e
+미성포차	21	5fh	vvg	1e
+간이역성화역점	18	ijd	xv4	1f
+거기	18	ihs	xws	1f
+시골빈대떡	18	ijb	xsa	1f
+시애틀의잠못이루는밤	18	ijx	xt2	1f
+오늘도한잔	18	ikw	xts	1f
+오라	18	ih6	xwk	1f
+투다리해피점	18	ipk	y4k	1f
+내가조선의치킨이고맥주다성화점	19	ijz	xud	1f
+술고래	19	ik8	xtv	1f
+스타라이브7080	19	ii8	xtw	1f
+울동네호프	19	ik5	yfk	1f
+호반호프	19	igz	xip	1f
+별당아씨해물포차	21	ijc	xt2	1f
+시원포차	21	iji	xe0	1f
+맥주점방	18	8gt	m7y	1g
+오늘도;여기	18	8t2	mbi	1g
+김복남맥주 소담점	19	8gt	m7y	1g
+지니마켓	19	8ar	lxv	1g
+만남치킨호프	18	qje	b4e	1h
+소정왕치킨호프	18	qhx	b28	1h
+강원식당	18	4lp	svm	1i
+도모	18	4io	srp	1i
+비어캐빈	18	4jo	sqv	1i
+서울분식	18	4kc	sx6	1i
+시크릿	18	4hk	sqm	1i
+연이네실내마차	18	4lz	svc	1i
+잔비어스	18	4fv	su8	1i
+주태백	18	4ij	ss7	1i
+카스타운	18	4mu	srs	1i
+황금통닭	18	4ig	sr2	1i
+1도씨맥주	19	4hf	sue	1i
+김복남맥주대전 송강점	19	4hu	sum	1i
+도큐하우스해피죤점	19	4kc	sx6	1i
+역전할머니맥주 송강점	19	4js	ss8	1i
+와룡맥주 본점	19	4g0	sqh	1i
+유니비어	19	4kc	sx6	1i
+호야	19	4eq	sup	1i
+광장포차	21	4k3	sr3	1i
+청춘포차	21	4kx	sv2	1i
+외암민속전집	18	r1i	0	1j
+디엠	18	mfq	xvj	1k
+투다리송절점	18	mhi	xx0	1k
+금별맥주청주 테크노폴리스점	19	mfq	xvj	1k
+빵빠레HOF	19	mep	xu2	1k
+역전할머니	19	mej	xro	1k
+테크노라이브	19	mgl	xvb	1k
+리얼펍살얼음맥주 테크노폴리스점	22	mea	xvh	1k
+간이역 교대역점	18	iro	10lk	1l
+간이역수곡역점	18	in8	100d	1l
+간이역청주역점	18	ikz	zer	1l
+그랑나랑	18	ihl	zid	1l
+노래하는호프	18	itv	10m6	1l
+달빛어시장	18	igt	zg2	1l
+발레타인	18	is8	10k6	1l
+붐비어	18	isp	zdf	1l
+산남닭발	18	ixw	zcd	1l
+수곡먹거리	18	in8	100d	1l
+술잔비어	18	iwr	zbn	1l
+숨표	18	ixr	zb4	1l
+영미호프	18	ihz	10m6	1l
+웰빙먹거리	18	iog	zjm	1l
+캠핑라이브	18	it2	zda	1l
+투다리 산남점	18	ihh	zkk	1l
+다사랑호프 수곡점	19	in5	zid	1l
+도란도란	19	il7	zf6	1l
+마중호프	19	imy	zh7	1l
+몽마르죠	19	iw6	10nc	1l
+별빛호프	19	ign	zo1	1l
+수곡호프	19	ist	zgb	1l
+술이달달	19	ipb	zgo	1l
+스윙	19	ixh	za2	1l
+워뗘삼겹살	19	iy6	z96	1l
+정아호프	19	iid	10p4	1l
+하이트하우스	19	inp	100j	1l
+서민포차&호프	21	iwu	z85	1l
+수곡포차	21	io2	zoe	1l
+실내포장마차	21	iwp	10ke	1l
+인생맛집포차	21	iq5	106r	1l
+인생포차	21	iir	zha	1l
+치킨포차	21	ipb	zgo	1l
+더나이스커피	18	kd4	10xd	1m
+두항	18	khu	10x8	1m
+슬릭	18	kdo	112w	1m
+보보스	19	ktc	1159	1m
+사계절치킨호프	18	rbk	kkk	1n
+간이역	18	7ic	aa7	1o
+고마	18	7ga	9es	1o
+골드문	18	7jp	9ti	1o
+공주마마노래클럽	18	7d2	8zp	1o
+공주식당	18	7do	9ei	1o
+광장호프	18	7ni	99x	1o
+금강라이브	18	7kw	9j9	1o
+꼬지사께	18	7jh	9l4	1o
+꼭지네	18	7do	904	1o
+니주량에잠이오냐	18	7fm	93r	1o
+다온	18	7h1	9lo	1o
+다온나	18	7ic	aa7	1o
+다주리노래클럽	18	7cu	905	1o
+다주리노래클럽2	18	7cu	905	1o
+더케이지	18	7ht	9jv	1o
+뒤집어봤자전이여	18	7ic	9ju	1o
+락	18	7hd	9ie	1o
+로웰	18	756	98q	1o
+몽마르쥬	18	7tu	9ue	1o
+미스터쎄븐	18	7hh	9gb	1o
+백제궁	18	7j2	9h9	1o
+비올라7080	18	75u	99a	1o
+사랑방	18	7jh	9o0	1o
+삼천궁녀노래클럽	18	7b7	93e	1o
+세컨드도어	18	7hv	9j0	1o
+수작	18	7er	9im	1o
+술고래	18	7io	9ii	1o
+술로	18	7oa	9ln	1o
+술먹는하마	18	7i4	9l2	1o
+술주막	18	7h7	9h1	1o
+숯불꼼장어&닭발	18	7eb	9jf	1o
+시골막걸리	18	7hd	9ie	1o
+시끌벅적	18	7ic	aa7	1o
+아지무라	18	78y	9d1	1o
+애인	18	7cd	936	1o
+어울림	18	7jj	9id	1o
+오늘따라	18	7cc	9lw	1o
+오월	18	7og	98u	1o
+올레노래클럽	18	7cw	929	1o
+용용선생 공주대점	18	7gx	9k6	1o
+이야기가게	18	7g2	9n7	1o
+인경노래클럽	18	7do	904	1o
+장미맨숀	18	7id	9k6	1o
+친구야7080	18	7fb	989	1o
+케이투	18	779	96u	1o
+퀸	18	7ib	9il	1o
+투데이	18	7ip	9j0	1o
+포닥	18	7kb	9l7	1o
+폭주	18	7kb	9l7	1o
+피앤피	18	7ch	9n9	1o
+행주	18	7j6	a05	1o
+화로로	18	7jg	9gz	1o
+화선	18	7dg	90s	1o
+궁호프	19	7jk	9hu	1o
+눈이부시게라이브7080	19	7hu	9m0	1o
+동네호프	19	7pt	96e	1o
+산마루호프	19	7rt	a2b	1o
+섬	19	7ip	9el	1o
+역전할머니맥주 공주대점	19	7ib	9il	1o
+원	19	7g4	9co	1o
+유니호프	19	7st	9eb	1o
+이슬	19	7ib	9il	1o
+인쌩맥주	19	7fn	9fm	1o
+종로맥가	19	7jz	9sq	1o
+코코가요샵	19	76b	96w	1o
+호맥 공주대점	19	7jk	9hu	1o
+신관포차	21	7jk	9hu	1o
+울타리포장마차	21	7jk	9hu	1o
+포차1번지먹새통	21	7fg	9ho	1o
+현주네포차	21	7hd	9ie	1o
+리얼펍	22	7g7	9id	1o
+위풍당당	18	lo5	z7v	1p
+역전할머니맥주대전 자운대점	19	2wq	par	1p
+푸드스토리	19	lqg	yz9	1p
+퍼플라운지호프	22	2j0	p2m	1p
+골드바	18	yh	pwq	1q
+귀빈식당	18	155	q0f	1q
+낙만	18	155	pyp	1q
+샵식당	18	wh	q0x	1q
+스시븟	18	18v	q3y	1q
+조선부루스	18	19n	q1b	1q
+투다리	18	160	pyf	1q
+포도나무집	18	ws	pyt	1q
+햇불마당식당	18	xr	py7	1q
+호박꽃갤러리	18	10u	pw7	1q
+1도씨맥주 신성점	19	z3	q6r	1q
+2도씨	19	1gx	q8y	1q
+역전할머니맥주대전 신성점	19	18f	q06	1q
+그놈포차대전 신성점	21	17x	pzu	1q
+실내포차골목길	21	186	q00	1q
+79대포대전 신탄진점	18	5qn	w9r	1r
+길벗	18	5r3	w9e	1r
+라이더클럽	18	5mm	w6m	1r
+버그호프	18	5mo	was	1r
+빙글빙글	18	5mb	wc2	1r
+수호프	18	5my	w6h	1r
+쉼터	18	5my	w6h	1r
+써니노래마당	18	5ly	wb6	1r
+야간열차	18	5o1	w6u	1r
+여인들	18	5m3	w7d	1r
+옛추억	18	5tm	wmc	1r
+응닭하라	18	5q6	wb0	1r
+투다리	18	5uh	wq0	1r
+1도씨맥주 신탄진점	19	5qa	w7j	1r
+김복남맥주	19	60p	wfz	1r
+베비바나나	19	5qf	w67	1r
+사거리호프	19	5tn	w59	1r
+아미호프	19	5ob	w64	1r
+역전할머니맥주 신탄진점	19	5qf	w67	1r
+우리맥주	19	5pz	w9z	1r
+짠호프	19	5ly	wb6	1r
+탄광맥주대전 신탄진점	19	5q4	w6j	1r
+게다선술집	20	5r2	w5f	1r
+란이네포차	21	5m3	w7d	1r
+실내포차	21	5v9	w21	1r
+용가리포차	21	5on	w9v	1r
+일월포차	21	5ov	w7y	1r
+청춘호프포차	21	5rr	w5w	1r
+포차일번지	21	5on	w9v	1r
+제우스홀덤펍	22	5wo	w1o	1r
+도화빈대떡	18	ahh	i9b	1s
+맘메이드	18	aj1	i91	1s
+1도씨맥주세종아름점	19	ak1	i98	1s
+다이꼬지세종 1호점	18	99s	jfx	1t
+오늘국밥	18	9zj	j97	1t
+오늘은여기닭	18	97a	jmg	1t
+오봉자싸롱	18	a8k	j2s	1t
+틈	18	9mz	iri	1t
+쉐인봉암점	18	egn	kub	1u
+왓어셰프	18	fzm	kvj	1u
+이화호프	19	ejj	kvl	1u
+바니와거북이	18	iyc	11ge	1v
+1박2일	18	j8k	oc2	1w
+덕이네먹거리	18	jau	o4p	1w
+소소한정	18	iyu	nk0	1w
+어라이브	18	jo0	oip	1w
+오징어선장	18	ixt	nhs	1w
+왕	18	jou	ojf	1w
+제이제이	18	j46	o8f	1w
+좋은친구들	18	j4n	o7w	1w
+철길부산집오송점	18	j1w	nqt	1w
+퀸라이브	18	jma	onf	1w
+투다리 봉산점	18	iiq	nbc	1w
+투다리오송2 산단점	18	ixc	nlo	1w
+투다리오송점	18	jo0	oip	1w
+프라하	18	jmu	olz	1w
+700비어오송점	19	jo7	ol8	1w
+금성호프	19	iur	nrq	1w
+김반장	19	jci	ob7	1w
+도시맥주청주오송점	19	iv0	nj7	1w
+라이프호프청주지회	19	jdx	nxb	1w
+르망호프	19	j3t	oa6	1w
+말자싸롱오송바이오점 청담동	19	iwu	no2	1w
+벤츠호프	19	isd	njp	1w
+별밤호프	19	iwt	nes	1w
+양수네	19	ies	mwb	1w
+역전할머니맥주오송2 산단점	19	iy9	nnx	1w
+오송역8번출구	19	j1s	o91	1w
+인쌩맥주청주오송점	19	ixv	nje	1w
+크라운호프오송바이오단지점	19	iw8	ndz	1w
+파라곤비어	19	iui	n1c	1w
+노군꼬치오송점	20	iwr	njn	1w
+도깨비가맥포차분식	21	j3w	o5d	1w
+리얼펍&살얼음맥주	22	ivx	nk8	1w
+갤러리	18	s8n	y4b	1x
+금복주류청주 오창점	18	q55	w3v	1x
+꼬주망태	18	q6i	w2e	1x
+너만의호프	18	px2	v2z	1x
+놀자	18	rl3	xuk	1x
+누나네파전	18	q59	w0k	1x
+달빛경성술집	18	s3n	xw7	1x
+대동집 오창점	18	q9f	w20	1x
+대동집오창2 산단점	18	rik	xsh	1x
+뜨락	18	s7b	y4k	1x
+먹태상회	18	q6w	w1n	1x
+미미랑	18	q70	vke	1x
+미스홍대포	18	qb9	w1r	1x
+본	18	ppu	v4v	1x
+봉스비어	18	pq3	uzp	1x
+붐	18	qbf	w2r	1x
+붐짱	18	qbf	w2r	1x
+비비수	18	q4j	w9k	1x
+뽀까곱창	18	rvy	y24	1x
+석호네닭발 오창점	18	pon	v53	1x
+석호네닭발오창2 산단점	18	rvm	y3b	1x
+수노래타운	18	q4j	w9k	1x
+순식당	18	qj7	w2y	1x
+안주가충북 오창점	18	qa3	vmx	1x
+에이치홀덤펌	18	q9v	w3b	1x
+오늘	18	s7q	y0n	1x
+오늘한끼	18	pvr	uyb	1x
+오창호프	18	q7k	w7x	1x
+옴팍집	18	qai	w19	1x
+와와	18	q7k	w7x	1x
+원조로얄닭발	18	pvf	uyt	1x
+은빛호프	18	s8m	y57	1x
+조아조아	18	s6g	y3y	1x
+준코 오창점	18	q8y	w3f	1x
+쮸야닭발	18	s4e	y9v	1x
+찐호프	18	q8y	w3f	1x
+칠구대포 오창점	18	q74	w27	1x
+통불	18	qai	w19	1x
+투다리오창2 산단점	18	rir	xtq	1x
+파인노래궁	18	q4j	w9k	1x
+피쉬앤그릴	18	q6i	w2e	1x
+700비어 오창점	19	pp5	v4f	1x
+각리맥주	19	pq3	v37	1x
+공주호프	19	pu6	v2l	1x
+구구맥주	19	pr4	uwj	1x
+금별맥주청주 오창점	19	qcn	w3h	1x
+낭만고양이	19	rl3	xuk	1x
+내가조선의맥주고치킨이다오창 1호점	19	rlu	xwr	1x
+노가리앤호프	19	ry4	xzq	1x
+달달한밤	19	rtm	y3y	1x
+달빛광장	19	pt2	v1m	1x
+대박호프	19	s8m	y57	1x
+도시맥주오창2 산단점	19	rki	xvg	1x
+동백호프	19	s8m	y57	1x
+둥지호프	19	s6s	y3n	1x
+로하1694	19	q55	w3v	1x
+말자싸롱오창각리점 청담동	19	ppo	v2l	1x
+말자싸롱오창산업단지점 청담동	19	rk8	xts	1x
+맥주로와	19	rjo	xvp	1x
+미르빈호프	19	pr1	uz7	1x
+별밤	19	pof	v5h	1x
+별사랑	19	s8m	y57	1x
+보보제리	19	q8y	w3f	1x
+봉구비어	19	qf2	vmz	1x
+비광	19	s8s	y73	1x
+비어첸	19	q7d	w3l	1x
+생활맥주청주오창공원점	19	q2a	voa	1x
+수호프	19	s7b	y4k	1x
+아싸호프커피	19	s8c	y5m	1x
+양청맥주	19	qbf	w2r	1x
+역전할머니맥주청주 오창점	19	q9v	w3b	1x
+워커블랙	19	q55	w3v	1x
+이선생맥주청주 오창점	19	poz	v3k	1x
+제주클래식	19	q06	w06	1x
+촌댁맥주 오창점	19	q8p	w1g	1x
+카스광장	19	q7d	w3l	1x
+캔디	19	s8b	y0m	1x
+폼프리츠	19	q55	w3v	1x
+호맥청주 오창점	19	qai	vzv	1x
+노군꼬치오창2 산단점	20	rje	xsz	1x
+마약양꼬치	20	rir	xtq	1x
+초원양꼬치	20	qj3	w0b	1x
+가로등포차	21	s8m	y57	1x
+등대해물포차	21	qd9	vmv	1x
+라이브엔포차	21	rir	xtq	1x
+세꼬시해물포차	21	pua	uym	1x
+오케이포차커피와호프	21	s6x	y2m	1x
+올리브퓨전포차	21	pxf	w0a	1x
+청춘포차	21	s5q	y47	1x
+마카오펍	22	q7d	w3l	1x
+오창볼링펍	22	qan	w37	1x
+펭귄펍	22	q8y	w3f	1x
+프라임펍	22	qcg	w1y	1x
+플레이&라운지	22	q9v	w3b	1x
+밤마실	18	5q1	9fi	1y
+술한잔노래한곡	18	67h	95a	1y
+옥룡투투체인점	18	68u	98c	1y
+투다리옥룡점	18	5qq	9f4	1y
+비어비어	19	5m5	9dx	1y
+가자호프	18	lvj	rf4	1z
+베네치아	18	mbv	ryx	1z
+사랑채	18	meo	rht	1z
+오딧세이	18	mcp	rw5	1z
+용오84	18	na4	t0j	1z
+풀하우스	18	mau	rx9	1z
+또와호프앤포차	21	mes	rrn	1z
+충전소식당	18	1yy	vpa	20
+해남집	18	20u	vo1	20
+티키타카	19	1yy	vpa	20
+오늘은오므라이스X에그이츠대전 용산점	18	398	t9g	21
+목천치킨	18	a1p	7va	22
+고불고불	18	ld7	10mb	23
+공동음주구역청대점	18	l8f	10o3	23
+두남자의사랑방	18	lco	10nd	23
+바코드	18	lan	10mc	23
+북경깐풍기치킨호프	18	l92	10tm	23
+브라보라이브	18	l7n	10k9	23
+삼미파전닭갈비	18	lbq	10nu	23
+술도리	18	lcl	10lg	23
+씨밀레	18	lmf	107s	23
+야한식당청대점	18	l8m	10ut	23
+얼씨구절씨구	18	l7o	10nf	23
+오미주	18	lbq	10nu	23
+7080가수오이예라이브카페	19	kze	107h	23
+금별맥주 청주대점	19	lb8	10nd	23
+다사랑호프	19	lm2	1076	23
+역전할머니맥주 청주대점	19	lb0	10mg	23
+와이너리867	19	l7u	10i2	23
+복고포차맛나슈퍼 청주대점	21	l93	10mm	23
+짱구포차	21	kys	10ku	23
+호박포차	21	kyv	10l6	23
+지에이씨2바-펍	22	la5	10p2	23
+민들레호프	18	kyz	zrz	24
+바비치킨호프	18	l9n	zkh	24
+봉자언니	18	l6x	zmw	24
+알콜충전	18	l9v	ziv	24
+어부삼촌링스비어	18	l59	zmr	24
+오후시간	18	l3g	zpx	24
+월드치킨호프	18	l6v	zjx	24
+전집나라	18	l35	zw2	24
+준카페	18	kzd	zuj	24
+커피랑치맥이랑	18	kyz	zqn	24
+투다리 운천점	18	l5s	zmc	24
+해와달	18	l8h	zmv	24
+홍	18	l57	zo7	24
+연실호프	19	l7n	znl	24
+탄생라이브	19	l2k	zqj	24
+화제집중	19	l0j	ztj	24
+수자네포차	21	l36	zrb	24
+드림호프	19	68r	7ei	25
+맥주깡패	19	68r	7ei	25
+천년생맥주	18	7g1	arl	26
+월송호프	19	7xy	azq	26
+간이역한국통신점	18	mqz	10lw	27
+그대와나	18	mgs	103x	27
+금복주류청주 율량점	18	mc3	11am	27
+단골집	18	mhz	zzy	27
+단성무이 율량점	18	mcv	11f9	27
+달빛제주혼술바	18	mcu	1152	27
+달콤싸롱	18	mhw	zyi	27
+라스트춘선	18	mea	11co	27
+맛똥삼 율량점	18	mcj	1192	27
+뱀뱀	18	mdx	1183	27
+사랑방	18	mpq	10u3	27
+상상그이상	18	mie	zy7	27
+석호네닭발율량 사천점	18	mgj	105i	27
+쉼터호프	18	mnm	10ph	27
+여우	18	ma8	11it	27
+연남 율량점	18	mcp	11gs	27
+오늘도여기핵밥 율량점	18	mh1	11d7	27
+용감한형제	18	mnm	10ph	27
+위숙희	18	mgt	11eu	27
+은비까비	18	mqn	10s1	27
+종로빈대떡	18	mql	10vl	27
+주술	18	mdn	116e	27
+쥬키프	18	mbm	11f4	27
+지금보고싶다	18	md3	11d0	27
+철길부산집청주 율량점	18	mcg	11cx	27
+청담이상청주 율량점	18	mcm	1166	27
+청주혼술바제주아홉 율량동점	18	mea	11co	27
+쿠라이	18	mbr	11ee	27
+투다리	18	mtk	10mo	27
+투다리 율량점	18	mhj	100j	27
+투다리 행운점	18	mct	108x	27
+퍼블릭	18	mie	zy7	27
+퍼스트	18	mdy	119c	27
+한주정서	18	mkd	111s	27
+혼술바도란길	18	mfj	11ij	27
+혼술바시그널	18	me2	11ej	27
+7090퀸즈라이브	19	max	11c5	27
+금별맥주 율량점	19	mcv	11f9	27
+도파민	19	me8	11dc	27
+디오니스	19	mo4	10dd	27
+마실혼술바	19	mcj	1192	27
+미소한잔치킨&호프	19	mr5	10et	27
+밀실	19	med	11ki	27
+봄날	19	mj2	zxx	27
+빙하맥주	19	mbm	11i2	27
+생활맥주청주 율량점	19	mdx	1183	27
+샤넬호프	19	mcn	11an	27
+세븐페이스.치킨나라	19	mps	10td	27
+스타라이브클럽	19	mic	zzh	27
+스페이스2020	19	mdk	1157	27
+쎄시봉라이브	19	mrg	10dh	27
+양혜승7090	19	mac	11ia	27
+어썸	19	mc7	11ed	27
+에이케이홀덤	19	mbm	11f4	27
+역전할머니맥주 사천점	19	mhn	zza	27
+역전할머니맥주 율량점	19	mcg	11cx	27
+오바	19	mdn	116e	27
+왕HOF	19	mav	11cx	27
+이지비유	19	mq3	10uq	27
+인쌩맥주청주 율량점	19	mqe	10w1	27
+카스톡스	19	mic	zzh	27
+컴퍼터블호프	19	mid	101r	27
+퀸Bar바	19	mbr	11ee	27
+토크박스	19	mpq	10u3	27
+할로오	19	mcj	1192	27
+헤즈업 율량점	19	mcj	1192	27
+꼬치공방청주 율량점	20	mc5	11f8	27
+노군꼬치율량2지구점	20	md6	11ca	27
+순이포차	21	mhw	zyi	27
+예능포차	21	mcj	1192	27
+짱가포차	21	mf0	107m	27
+쭈니포차	21	mrg	10dh	27
+타임어택홀덤펍	22	mcn	11an	27
+원정	18	6b	viz	28
+고래맥주창고	19	9g	vp1	28
+영차호프	18	9ms	9th	29
+고래터	18	66o	fb0	2a
+세종세차장오늘	18	92e	fee	2a
+키스	18	9d9	eu4	2a
+간이역청솔점	18	soz	2y	2b
+불꽃	18	lmb	jpj	2c
+꼬꾸마시	18	1sv	u0t	2d
+다누기	18	1td	u58	2d
+도쿄	18	1sv	tzk	2d
+보라식당	18	1su	u1k	2d
+블루문	18	1r7	u2v	2d
+사꾸라	18	1td	u2t	2d
+아리랑식당	18	1tv	u37	2d
+주당	18	1r1	u4n	2d
+투다리 전민점	18	1td	u58	2d
+호연	18	1r2	u44	2d
+1도씨맥주 전민점	19	1td	u1q	2d
+먹태집	19	1sw	u3e	2d
+시애틀	19	1tf	ty8	2d
+역전할머니맥주 전민점	19	1rc	u4m	2d
+치어스 전민점	19	1rw	u23	2d
+크라운호프대전 전민점	19	1tf	u4k	2d
+골든벨	18	ngu	exe	2e
+깡통	18	ngc	ezc	2e
+일반음식점길손호프	18	nkb	erl	2e
+쿵짝라이브7080	18	nz6	er9	2e
+투다리전의점	18	ngl	er0	2e
+술	19	ngu	exe	2e
+썬	19	nfp	es7	2e
+캐러멜리	19	nde	er9	2e
+7080세상만사	18	hh2	m6h	2f
+가마가요궁	18	hh9	lwo	2f
+나무	18	hq1	lmc	2f
+뉴욕야시장 조치원점	18	hmz	ljh	2f
+닉스호프	18	hlz	ll9	2f
+대동맥반석통구이	18	h2b	lss	2f
+대동집세종 조치원점	18	hly	lj6	2f
+덕이네빈대떡	18	hop	lkt	2f
+두리식당	18	hn1	lx9	2f
+레드엔젤	18	hlg	lib	2f
+마실다림방 1호점	18	he6	m8g	2f
+막걸리코너	18	k3a	lbl	2f
+메네스	18	hei	ly7	2f
+바비런던	18	ihq	l8i	2f
+보스라이브	18	hdj	m50	2f
+블랙바	18	hpp	lko	2f
+비상구	18	ims	l7e	2f
+비서실	18	hie	m5y	2f
+비연	18	h9e	m1m	2f
+빙글빙글	18	hix	m6u	2f
+생각이나서	18	hhi	m3o	2f
+센	18	how	lmd	2f
+소담전집	18	hig	mf9	2f
+수작고대점	18	hyv	lcp	2f
+술생각	18	gst	lwi	2f
+술이야	18	hzu	lck	2f
+신화불날개	18	hms	lhn	2f
+써니비어	18	hj3	m7b	2f
+아리랑커피호프	18	hhx	m2k	2f
+아지트	18	ioi	l1n	2f
+앵콜호프	18	hdj	m50	2f
+야누스	18	hci	m3z	2f
+여우	18	h2d	m77	2f
+영스	18	imo	l4f	2f
+옛날전집	18	hcd	m7r	2f
+오늘비어	18	gq5	lvo	2f
+오늘은홍어묵자	18	hjh	m5m	2f
+일기예보	18	haz	m7z	2f
+장미맨숀 조치원점	18	hpa	lly	2f
+전과함께	18	hep	m66	2f
+좋은사람들	18	hin	m39	2f
+즐거운인생	18	hf2	m8c	2f
+참새방앗간	18	hi0	m7u	2f
+청송식당	18	hhg	m17	2f
+퀸호프	18	gp1	lxf	2f
+투다리 신흥점	18	gss	l76	2f
+투다리체인점	18	hj1	m7s	2f
+하이술	18	hyj	ldh	2f
+한잔해	18	hb8	m2s	2f
+호랑이소굴	18	i0p	lhv	2f
+홀리데이	18	gx3	l7u	2f
+화양연화	18	h4g	ly6	2f
+고래맥주창고 조치원점	19	gmw	ljh	2f
+금별맥주세종 조치원점	19	if4	ljp	2f
+김여사호프	19	hom	ljw	2f
+꽃님이호프	19	hho	m51	2f
+달빛경성맥주 조치원점	19	grb	l7e	2f
+더블더블	19	gst	lwi	2f
+마실다실	19	h87	m8y	2f
+술이달다	19	hmz	ljh	2f
+스카이소주방&호프	19	hjh	m5m	2f
+스타호프	19	igi	l9w	2f
+써니7080	19	hlg	lib	2f
+앗싸호프	19	hb2	m5g	2f
+역전할머니맥주세종 조치원점	19	hoa	lm5	2f
+인쌩맥주세종 조치원점	19	hog	li4	2f
+죽림12	19	goe	llq	2f
+크라운호프세종 신흥점	19	gqe	l70	2f
+특산맥주제이에이치	19	gmw	ljh	2f
+폼프리츠홍익대점	19	iqu	l2l	2f
+호프광장	19	hgw	lwp	2f
+꼬치필리아	20	hlw	lin	2f
+구노포차 조치원점	21	hnv	li1	2f
+도깨비포차	21	ino	l4f	2f
+별난포차	21	hof	lna	2f
+바이젠레스토랑	19	9tj	iak	2g
+호반호프	19	9s0	hvf	2g
+the대박포차	21	9ts	i5a	2g
+선수포차	21	9tj	iak	2g
+79대포율량 1호점	18	mt7	11ck	2h
+비턴 율량점	18	msi	11hj	2h
+통불청주 율량점	18	muk	11gv	2h
+썸호프	19	msw	11e5	2h
+쭈갑문포차	21	msu	11gb	2h
+한잔;오근장막국수	18	nub	10ay	2i
+도연제	18	bd	o20	2j
+반갑다친구야	18	i8b	x5t	2k
+주당'S	19	ica	x9c	2k
+로드	18	65o	8je	2l
+로얄	18	65z	8l4	2l
+마장활동실	18	692	8k5	2l
+붐비어	18	659	8k9	2l
+아지바라	18	65k	8k9	2l
+주자만루	18	688	8kc	2l
+골목집	19	65q	8k9	2l
+쿠젠	19	639	8ml	2l
+톰스톤	19	659	8nf	2l
+울랄라포차	21	65z	8l4	2l
+마치고	18	5oy	8h9	2m
+가자호프	18	72	mfa	2n
+간이역	18	e	ng7	2n
+따다	18	4	nov	2n
+리원 지족점	18	11i	mnv	2n
+맥가이버	18	x4	moz	2n
+오늘;불백	18	uj	nhu	2n
+투다리 계룡점	18	0	new	2n
+1도씨맥주 지족점	19	12v	mpc	2n
+심야포차	21	zy	mpv	2n
+79대포세종집현점	18	8zo	o4p	2o
+김복남맥주세종집현점	19	8x7	o3u	2o
+마당	18	jt7	11k7	2p
+청춘비어	18	jfi	11jg	2p
+토마토	19	j9z	11ai	2p
+평촌포차	21	4qm	vmr	2q
+나없이는못살겠네	18	qqv	87s	2r
+친구	18	qry	871	2r
+피카소카페	18	qre	872	2r
+김복남맥주천안풍세점	19	qva	70s	2r
+생활맥주풍세점	19	qz5	6zs	2r
+쭈니네포차	21	x0	nw7	2s
+독가마	18	7of	inj	2t
+비어빌리지	18	83l	j4m	2t
+비어존	18	82p	in9	2t
+세종닭발	18	83l	j4m	2t
+테라스비어앤커피	18	83d	ikv	2t
+비어팩토리	19	83d	ikv	2t
+더대박포차 2호점	21	82p	in9	2t
+포차노을	21	86f	j2g	2t
+무지개맥주세종해밀점	19	btc	jer	2u
+나눔의쉼터	18	9e5	vf5	2v
+나눔의쉼터한식	18	9e5	vf5	2v
+오비맥주지회	19	9a6	vue	2v
+전국화학섬유식품산업노동조합오비맥주지회	19	a5q	v5r	2v
+나랑쉼	18	1xt	yzw	2w

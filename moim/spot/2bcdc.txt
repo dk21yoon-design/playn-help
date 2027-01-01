@@ -1,0 +1,1870 @@
+감포읍|강동면|건천읍|고경면|교동|구정동|구황동|남산동|내남면|노동동|노서동|달천동|대송면|도지동|동방동|동부동|동천동|동촌동|동해면|두동면|두서면|마동|매곡동|문무대왕면|배동|배반동|범서읍|보문동|북군동|북부동|북안면|사정동|산내면|산하동|상북면|상안동|서면|서부동|서악동|석장동|성건동|성동동|시래동|신명동|신천동|신평동|안강읍|암곡동|양남면|연일읍|오천읍|외동읍|용강동|운문면|율동|인덕동|인왕동|장기면|중산동|진현동|천곡동|천군동|천북면|청림동|충효동|탑동|하동|현곡면|호계동|호동|황남동|황성동|황오동|효현동
+벤츠노래연습장	23	dtu	11z1	0
+야간열차노래연습장	23	e0e	128o	0
+299카페	29	bjb	11wf	0
+감포카페이견대	29	9a4	1177	0
+고래섬협동조합	29	bqu	11xf	0
+나란다카페&참좋은식당	29	aqz	11w1	0
+나이프	29	bhq	11zt	0
+단델리온	29	dvp	126y	0
+더셰드	29	ek0	12d7	0
+물레방아찻집	29	arn	11wj	0
+베스트웨스턴cafe411	29	b9i	11th	0
+산알베르토카페	29	cg8	11ny	0
+스타트커피	29	bje	11y9	0
+아라카페	29	bsu	11vj	0
+이고카페	29	9rv	11sc	0
+카페고래섬	29	bqu	11xf	0
+카페루나피에나	29	cje	11o9	0
+커피다루다	29	air	11uj	0
+필모어	29	ava	11vh	0
+강동당구클럽	26	s0b	l1t	1
+강동다방	29	s5d	l0t	1
+그커피이야기	29	s6r	l2m	1
+다월명	29	ql8	jaw	1
+더샵	29	rzg	kzd	1
+덕성휴게소	29	s06	kxz	1
+동다송	29	skd	k17	1
+동양커피숍	29	rz0	ky2	1
+복커피숍	29	rz0	kyn	1
+삼오다방	29	ryo	kyc	1
+인동꽃이피었습니다	29	s97	k4d	1
+인동다방	29	rzv	kxi	1
+장미다방	29	s50	l1p	1
+정다방	29	s0h	ky9	1
+카페아보르	29	so5	jdf	1
+카페야생화일기	29	q0i	lnr	1
+터온아뜨리에	29	qqk	m72	1
+까치노래연습장	23	hdf	800	2
+뮤직큐노래연습장	23	h82	7x5	2
+세븐노래연습장	23	h4z	7wu	2
+앵콜노래연습장	23	haf	7u6	2
+영남당구스포츠	26	hc8	7u1	2
+가로수다방	29	h8s	7vx	2
+건천다방	29	h4z	7wu	2
+금다방	29	het	7ym	2
+꽃다방	29	h7h	7ow	2
+다다티하우스	29	gaj	5xq	2
+다솜	29	h8m	7yl	2
+대복다방	29	hb0	7xp	2
+라이키카페	29	ib2	6os	2
+모리커피신경주역점	29	dwh	aei	2
+물물	29	he6	7vk	2
+미림다방	29	h95	7mh	2
+사브리나건천	29	h97	7ry	2
+상록수	29	hcf	7x4	2
+수정찻집	29	hdq	7zw	2
+숙다방	29	hdn	7vb	2
+스테이커피	29	gj7	6ce	2
+약속다방	29	h3l	7xe	2
+여우다방	29	he6	7vk	2
+오시라	29	e4q	b96	2
+오이소	29	hqk	7c2	2
+원다방	29	hfc	7y6	2
+은다방	29	hb5	7vm	2
+읍천리382신경주역점	29	dwh	aei	2
+이디야경주건천점	29	h6a	80d	2
+자매다방	29	h3v	7xt	2
+전통찻집수인	29	iid	5kr	2
+정다방	29	hdf	800	2
+청솔다방	29	hgy	7nc	2
+카페7-5	29	hic	7mj	2
+카페982	29	i03	70y	2
+카페마당	29	h99	7ol	2
+카페베네신경주역사점	29	dck	ak1	2
+카페보나	29	h2v	86q	2
+카페하바나	29	h1u	78t	2
+커피한송이	29	hcg	7sw	2
+컴포즈신경주역점	29	dx3	am9	2
+행복다방	29	hg6	7nh	2
+혜성다방	29	h9w	7uh	2
+홍다방	29	hcm	7t7	2
+해인들카페	29	pz1	8d1	3
+교동석등있는집	29	fst	ggh	4
+월정카페	29	ftv	gl9	4
+이스트1779	29	ft7	gjb	4
+신라게임랜드	27	bpq	mtd	5
+구정커피방	29	bpf	mtx	5
+니드커피	29	bq8	n4t	5
+쁘띠경주	29	c70	ndp	5
+커피맘	29	bq2	mso	5
+커피아사cafeAsa	29	bqz	ms9	5
+하삼동커피경주 불국점	29	bmf	mv6	5
+경주에스밀다	29	gmn	hj5	6
+고미사	29	god	hmt	6
+꼬푸	29	go1	hl0	6
+나의정원	29	glt	hjv	6
+다과와	29	glp	hie	6
+모리커피경주구황점	29	gsl	hmd	6
+브라운슈가	29	fv6	hnk	6
+빽다방경주분황사점	29	grz	hov	6
+슈어	29	go1	hl0	6
+이상복빵박물관점	29	fv6	hnk	6
+이상적	29	gng	hhk	6
+카페구황동	29	gt7	hi6	6
+카페분황	29	got	hps	6
+늘人	29	cnv	ils	7
+서오	29	d8p	ifp	7
+수피아카페	29	e1c	if2	7
+구토란	29	9td	c75	8
+단비고집유호재	29	csp	d1p	8
+달작월성	29	bl8	fz3	8
+무위산방	29	c0u	fmp	8
+유호재단비고집	29	csp	d1p	8
+조일휴게소	29	9ns	f1z	8
+차노커피	29	c8d	fn0	8
+참새방앗간by소소월	29	9ns	f1z	8
+카페노타리	29	9p8	f36	8
+카페이조리	29	9qg	fna	8
+로또동전노래연습장	23	gtk	g8r	9
+이층노래연습장	23	gr5	g0q	9
+플레이존PC경주 중앙점	24	grq	g9h	9
+볼모아당구클럽	26	gvf	g9b	9
+게임웍스	27	gtk	g8r	9
+경북경주시니어클럽루왁	29	goj	g55	9
+경주빵맛집둥근달붕어빵	29	gut	g4i	9
+공차경주노동점	29	gut	g9d	9
+놀숲경주점	29	gq9	g70	9
+능포다원	29	grg	g29	9
+디멘션커피2nd스페이스	29	gqr	g5j	9
+로벤피스	29	gwh	g1r	9
+리커피하우스	29	gr1	g1e	9
+베어	29	gqw	g7h	9
+부쉬	29	grh	g5r	9
+브런치바이트	29	gpp	g5d	9
+설록원	29	gt1	g63	9
+설빙경주점	29	gq3	g9k	9
+소리바다	29	gr4	g3q	9
+순수찰보리빵	29	gms	g9l	9
+숲을이루다	29	gr6	g13	9
+스타벅스 경주중앙	29	gqv	g70	9
+신사카페	29	gtr	g9f	9
+아마도	29	gt0	g6e	9
+아마스빈	29	gvs	g9e	9
+카페101	29	gsg	g6d	9
+커피플레이스	29	gp0	g57	9
+케이크한입시그니쳐카페	29	gpp	g5d	9
+튜울립	29	gsf	g12	9
+하바나	29	gw3	g9q	9
+헬로!리로	29	gr5	g0q	9
+아름다운노래연습장	23	gp6	fg1	a
+브이당구클럽	26	gmw	frb	a
+경북산업어반지점	29	gut	fzb	a
+금성로242	29	gj8	fsx	a
+나밍11.11	29	gn7	fe6	a
+다향한빙수집	29	gw5	fzy	a
+달콤커피경주 터미널점	29	gi5	fkj	a
+러브스토리인시애틀	29	gqt	fr9	a
+레이지스몰	29	gph	fts	a
+메가엠지씨커피경주 터미널점	29	ghc	fjb	a
+백록다방	29	gme	fsm	a
+백연다방	29	gus	ful	a
+시간의여백	29	gut	fzb	a
+아차차	29	gr6	fya	a
+에스커피숍(coffeeshop)	29	gj4	fgo	a
+오버랩커피	29	gkr	fq3	a
+오피점일공이	29	gqj	fr7	a
+이디야커피	29	gkb	ff8	a
+일일다방	29	gwu	fuw	a
+조르바	29	gjl	fwn	a
+카페77에비뉴	29	gr6	fya	a
+카페몰리	29	gn5	fiv	a
+카페봉황당	29	gjo	fx4	a
+컴포즈커피경주 터미널점	29	gha	fic	a
+퀸	29	gr6	fya	a
+투썸플레이스경주고속 터미널점	29	gi5	fkj	a
+퍼즈커피로스터	29	gs9	fzz	a
+풀꽃	29	gqd	fd5	a
+프렌즈북카페	29	gj6	fh2	a
+힐튼7080	29	gkj	fh2	a
+엔유PC방	24	sq	pf4	b
+문리버	29	j7	nrw	b
+새이레힐링카페	29	e7	o1o	b
+하이오그린카운티점	29	ob	owa	b
+에니원노래연습장	23	rhn	ru2	c
+날마다당구클럽	26	rhk	rww	c
+대나무통카페	29	rj7	rrn	c
+더벤티포항대송점	29	rm6	rtl	c
+제이316카페	29	rma	s1c	c
+조박카페	29	rdo	quu	c
+카페 데일리	29	pmv	rs3	c
+카페해루	29	ria	rr5	c
+커피베이대각점	29	pg9	rqg	c
+커피테이크아웃	29	rug	rvx	c
+커피팝핑빈대송점	29	qas	rsb	c
+커핑	29	pew	ry6	c
+강릉마약닭강정	29	dnp	kkf	d
+카페푸릇	29	dib	kkj	d
+동방두부카페	29	eh5	jaw	e
+들락	29	gx1	g6u	f
+백련	29	gx5	g2v	f
+알리바바커피앤도넛	29	gyl	g43	f
+이디야경주점	29	gye	g5z	f
+커피사피엔스경주점	29	h10	g0x	f
+커피에반하다	29	gyg	g3e	f
+커피체리결	29	h0n	g0u	f
+테스커피	29	h17	g5d	f
+갈채노래연습장	23	ho1	h1h	g
+남산노래연습장	23	hrb	h5j	g
+남송노래연습장	23	htj	gzv	g
+뉴갈채노래연습장	23	ho1	h1h	g
+달빛노래연습장	23	hlf	h33	g
+대하노래연습장	23	gxq	hvh	g
+도전1000곡노래연습장	23	hn6	gzp	g
+동천동전노래연습장	23	het	haf	g
+동해노래연습장	23	hu6	gzf	g
+럭키노래연습장	23	hfu	hj9	g
+만남노래연습장	23	h9g	hnl	g
+버킹검노래연습장	23	hvl	h17	g
+벅스노래연습장	23	ht5	gzq	g
+별빛노래연습장	23	hvm	h1o	g
+상상노래연습장	23	hkv	h9u	g
+생생노래연습장	23	hhy	gzp	g
+스타노래연습장	23	hrb	gzf	g
+아리수노래연습장	23	hjd	h44	g
+아미새노래연습장	23	hiz	h0y	g
+애니콜노래연습장	23	hnh	h47	g
+애플노래연습장	23	hml	h0b	g
+오페라노래연습장	23	hll	gzr	g
+원대로노래연습장	23	hb0	hm8	g
+채플린노래연습장	23	hml	h4a	g
+천년지기노래연습장	23	hsq	h9u	g
+추억에노래연습장	23	hz3	h7e	g
+큐코인노래연습장	23	hw3	gzi	g
+키스노래연습장	23	hsp	gz6	g
+푸르지오노래연습장	23	huo	gzk	g
+풍차노래연습장	23	hrj	hbj	g
+피망노래연습장	23	hvj	h5z	g
+하하노래연습장	23	hrt	gzp	g
+향기노래연습장	23	hj6	gzp	g
+현대노래연습장	23	hdx	hid	g
+호웅노래연습장	23	hqt	gzq	g
+호호노래연습장	23	hw2	h46	g
+홍콩노래연습장	23	gyv	htl	g
+황성골노래연습장	23	hvz	h2f	g
+힐링노래연습장	23	hnz	h14	g
+서해PC	24	hi9	h0d	g
+슈가PC	24	hgb	hdy	g
+아이넷PC방	24	hi6	haj	g
+아이센스리그PC경주 본점	24	gyf	hq2	g
+다모아당구클럽	26	hay	hi0	g
+대왕당구장	26	hn6	gzp	g
+동네당구장	26	hvk	h8g	g
+맥스97	26	hlo	h4c	g
+신라당구클럽	26	hqr	h89	g
+지피당구클럽	26	hkv	h9u	g
+챔피언당구클럽	26	haw	hkb	g
+팡팡당구랜드	26	hnu	h8g	g
+경주게임랜드	27	hu6	h15	g
+인형랜드	27	hu6	gzf	g
+경주시청구내카페	29	huv	h52	g
+교육다방	29	h2l	hhw	g
+끌림	29	hxs	gzx	g
+나무안	29	hzu	h6z	g
+나인틴나인티즈	29	ho1	h6r	g
+녹색공간	29	h5j	he7	g
+다방요	29	hg1	h9s	g
+다온라온	29	hnd	gq9	g
+다홍	29	hiq	h1d	g
+달이이쁘다	29	hqo	h0l	g
+더블유커피컴퍼니	29	hwb	h7x	g
+데이투데이	29	hkx	h7s	g
+동그라미	29	h3n	he2	g
+동천	29	hg1	gwq	g
+동천카페동행	29	hc4	hka	g
+모리커피경주 동천점	29	hw1	h2z	g
+밀루	29	h2q	hlv	g
+바이림의착한커피	29	hvl	gvn	g
+베베르	29	h64	hbn	g
+벤자마스	29	gv0	i6c	g
+벤자마스가든	29	gvo	i5o	g
+벤자마스라운지	29	gw6	i4s	g
+봉명동내커피	29	hux	gv9	g
+북까페쉼	29	heo	h59	g
+블루샥 시청점	29	hrs	h6b	g
+빈틈	29	hqo	h0l	g
+샐러드랩	29	hrq	h4k	g
+스윗커피	29	hzm	h88	g
+앨지다방	29	hny	gq2	g
+예다움꽃차카페	29	hhh	hjf	g
+오누이	29	hvk	h7y	g
+요거프레소경주동천타운점	29	h8m	hnx	g
+우아한	29	gwu	hvh	g
+우주다방	29	hqw	gpb	g
+위스	29	hrq	h5y	g
+유캔두잇경주 시청점	29	hvm	h1o	g
+이디야 동천점	29	i08	h6x	g
+이디야 시청점	29	hq8	h2v	g
+이디야알천점	29	hbk	hl9	g
+이디야커피동천현대점	29	hiv	h9u	g
+착한도깨비	29	h1a	hrf	g
+체리다방	29	hh4	gzq	g
+카페드립	29	gye	hzg	g
+카페라포레	29	hlp	h32	g
+카페렐로	29	hub	hdr	g
+카페씨에로	29	gw3	hy0	g
+카페흐노니	29	hp4	gz2	g
+카페희월	29	hth	h9b	g
+카페희월로스팅룸	29	hth	h9b	g
+커피얀	29	hul	h1o	g
+커피총각	29	h4b	hh9	g
+컴포즈커피경주 동천점	29	hn7	h9u	g
+콜론디	29	hx7	h0m	g
+텐퍼센트커피경주 시청점	29	huv	h7u	g
+피오레	29	i27	gt0	g
+하늘이네	29	h0n	hrh	g
+하베스트	29	gy1	iwn	g
+하임스동천	29	gs0	iei	g
+해월안	29	har	h6a	g
+스타벅스 포항포스코DT	29	sna	tsn	h
+OK노래연습장	23	rzn	y7k	i
+동해노래연습장	23	rzx	yh1	i
+앵콜노래연습장	23	s03	y9s	i
+영일만노래연습장	23	rzk	yg6	i
+올레노래연습장	23	rzz	yla	i
+지존PC방	24	s0d	ydm	i
+지인당구클럽	26	rzk	yg6	i
+킹빌리어드	26	s0b	xxe	i
+그라시아커피	29	s0v	yh9	i
+까망	29	s0k	yfj	i
+달당	29	rir	y1s	i
+더벤티도구점	29	s0b	xxe	i
+두유라이크커피	29	sna	z5t	i
+로만스811	29	s27	xwh	i
+마실카페	29	s40	xwp	i
+모리커피도구점	29	s0b	xxe	i
+보바드	29	rix	xye	i
+수은다방	29	s2l	xrq	i
+이니치오	29	s2w	xwm	i
+인과연	29	s4g	xko	i
+카페베네포항경주 공항점	29	s4j	xmx	i
+카페베네포항경주 공항점	29	rpc	xag	i
+카페봄봄포항도구점	29	ryx	xwx	i
+카페치치	29	rir	y1s	i
+커피아다지오	29	ptb	ye9	i
+커피테이크아웃	29	rzn	y7k	i
+타임카페	29	qke	yt6	i
+풍경	29	rri	ytn	i
+혜담정하우스	29	q02	129w	i
+들향노래연습장	23	6t9	fd2	j
+에프엠노래연습장	23	6u3	f47	j
+오래오래노래연습장	23	6rw	f83	j
+장군당구장	26	6u9	f4j	j
+9엠리	29	1zy	frk	j
+기찻길느린풍경	29	rg	goe	j
+꽃차아카데미아오계절	29	32k	i47	j
+다나무카페	29	74y	fec	j
+다현다락방	29	6rf	f34	j
+덴01	29	6u9	f6d	j
+두동카페	29	gl	gj0	j
+라니커피	29	6ph	ez1	j
+라임#	29	1la	g1m	j
+로또다방	29	6u9	f6d	j
+바이허니	29	29k	hgu	j
+봉계다방	29	6qh	f9m	j
+소풍가다두동점	29	lx	gqp	j
+아프리모커피반딧불	29	2f0	eow	j
+유림다방	29	6th	f4o	j
+이안에들꽃	29	1fw	gja	j
+정다방	29	6un	f5d	j
+청기와다방	29	6uz	f7s	j
+카페;마뎅	29	2x0	fc5	j
+카페라움	29	182	g2t	j
+카페비포	29	5lj	fon	j
+카페은편리	29	v5	gkd	j
+커피친구	29	6ov	ezp	j
+커피향그윽한	29	6x4	fa0	j
+코코모카	29	1a1	gai	j
+플라스카	29	3ki	hd3	j
+할튼	29	2i4	f55	j
+금수레노래연습장	23	18q	c2u	k
+스마일포유	29	1ar	c2o	k
+인포멀가든	29	10o	94u	k
+폴하우스	29	4vt	e6t	k
+달콩스	29	ck7	obq	l
+수다	29	ctp	o5v	l
+스타벅스 경주불국사코오롱호텔	29	ck4	omm	l
+명품노래연습장	23	1cv	r7q	m
+뻐꾸기노래연습장	23	19q	rad	m
+썸노래연습장	23	18s	r5b	m
+알프스노래연습장	23	1me	r03	m
+엔젤스코인노래연습장울산 매곡점	23	1ip	r82	m
+와우코인노래연습장	23	1pt	rah	m
+월드노래연습장	23	155	rju	m
+1469PC 매곡점	24	1ne	r0n	m
+아이센스리그PC방울산 매곡점	24	1cr	r89	m
+와우PC월드	24	1aw	rbk	m
+카카오PC	24	1cv	r7q	m
+동네당구장	26	1ip	r82	m
+매곡당구장	26	1az	r74	m
+우리당구클럽	26	1c3	r2d	m
+원당구장	26	1ot	rcj	m
+최강락당구장	26	1ef	qsp	m
+테크노당구장	26	1nz	rut	m
+에스-스페이스	27	1ln	r6i	m
+갓메이드커피(coffee)	29	1m2	rca	m
+고타커피	29	1hl	r8n	m
+공차울산 매곡점	29	19q	rad	m
+그라미울산 매곡점	29	1jk	qxq	m
+논탄토	29	qo	rmk	m
+다우너커피 매곡점	29	1pe	r64	m
+댄싱컵울산 매곡점	29	1ie	qwh	m
+더벤티울산 매곡점	29	1aw	rbk	m
+동네커피 매곡점	29	1no	r2n	m
+렌토	29	1ij	qwk	m
+봉명동내커피	29	18s	r5b	m
+뷰	29	38v	srb	m
+블루샥 매곡점	29	wt	rw8	m
+비앤나커피	29	1mi	rgj	m
+비타	29	1nt	r8y	m
+빽다방울산 매곡점	29	1a9	rct	m
+센트로스터리	29	qm	rn7	m
+스타벅스 울산매곡	29	1o3	rh0	m
+써니그릭	29	1hl	r8n	m
+씨티비엔나커피매곡점 코리아	29	1mi	rgj	m
+아미나	29	1qg	re9	m
+우지커피울산 매곡점	29	1pa	rgl	m
+우트	29	1wo	rb0	m
+웨이브렛	29	1qk	r76	m
+이디야울산매곡교차로Di점	29	1rn	rfb	m
+이디야커피울산 매곡점	29	1fy	rg3	m
+카페051 매곡점	29	1is	rag	m
+카페16온스 매곡점	29	1et	r4h	m
+카페게이트울산 매곡점	29	1p8	qx4	m
+카페나무	29	1cg	rdu	m
+카페에일린	29	uv	rsu	m
+카페오감당	29	123	rp0	m
+카페오늘	29	1xq	rwf	m
+카페하록	29	1nv	rcn	m
+커피마마퀸 매곡점	29	1o0	r2v	m
+컴포즈에일린의뜰점	29	wl	rw8	m
+컴포즈커피 매곡점	29	1cr	r89	m
+컴포즈커피매곡산업단지점	29	1nz	rut	m
+태번159	29	1mf	rdx	m
+텐퍼센트커피울산 매곡점	29	1l0	r7p	m
+투썸플레이스울산 매곡점	29	13d	rpy	m
+파스쿠찌울산 매곡점	29	1e6	reb	m
+프렌즈에드	29	1p3	r1j	m
+하삼동커피 매곡점	29	1jk	qxq	m
+하삼동커피매곡월드메르디앙점	29	152	rom	m
+하이오커피매곡에일린점	29	wl	rw8	m
+할리스울산 매곡점	29	1ot	r5p	m
+해쉬커피 호계점	29	wl	rw8	m
+해쉬커피매곡신기점	29	1lm	r6i	m
+핸즈커피 호계점	29	113	ro8	m
+대종천당구클럽	26	cuv	xs8	n
+flfnb	29	d4a	ttv	n
+곰다방	29	cv7	xz9	n
+꽃다방	29	cy4	xw5	n
+백년찻집	29	efn	rqa	n
+보리수다방	29	cur	xzv	n
+봉길리카페	29	8xp	110b	n
+시장커피	29	crk	xv9	n
+어일리Early	29	bv3	y4d	n
+유노이아	29	8yc	10zr	n
+유림다방	29	cy4	xw5	n
+은정다방	29	cv6	xyb	n
+차차차다방	29	ctc	xtb	n
+청다방	29	cvv	xvj	n
+초원다방	29	czs	xso	n
+카페895	29	cmt	xxf	n
+카페플레이	29	cka	xwm	n
+커피동네다방	29	cu7	xya	n
+코사다방	29	cvv	xxl	n
+킹스로드카페	29	fms	v4p	n
+태양다방	29	cpt	xxu	n
+혜성다방	29	cti	xu6	n
+대림솔라떼	29	d5t	fof	o
+라온커피로스터스	29	e33	g0a	o
+모리커피경주삼릉점	29	cta	fne	o
+목련	29	cv3	ftt	o
+배리	29	cvg	foa	o
+포석정	29	e1d	fyo	o
+브로스커피	29	emm	ibv	p
+꽃뜰	29	u	k67	q
+베이커스바오밥	29	13l	m11	q
+엘앤케이유통	29	2x	k4a	q
+오래	29	1g3	m06	q
+토브앤휴	29	1oi	lyo	q
+그리고카페인	29	gof	j4f	r
+레스트205	29	gyz	jo6	r
+뭉클	29	gpq	j6i	r
+비천	29	gtb	jcx	r
+설은재	29	fyd	jp3	r
+센트레	29	gm2	j6b	r
+아무카페	29	g1o	jaf	r
+아사가남촌	29	fyd	jp3	r
+어마무시	29	gpl	j5x	r
+우마왕한우샌드보문점	29	gsw	jf1	r
+구릉	29	hk8	k8o	s
+더샘;Garden	29	hh0	k0q	s
+더제이하우징	29	i02	jq1	s
+더컵커피라운지	29	itw	jjb	s
+라비앙로즈	29	i3i	jve	s
+보문애정원	29	iat	jnh	s
+빈카	29	i1f	k28	s
+스타벅스 경주보문호수DT	29	hlu	kj6	s
+이디야커피경주북군점	29	hkx	k6d	s
+이디야커피경주한화리조트점	29	i2z	kmk	s
+카페사랑채	29	hiv	k3q	s
+텐퍼센트커피경주보문북군점	29	hiy	k6g	s
+파라다이스	29	hbc	jz7	s
+풍녀네카페	29	hbc	jz7	s
+플라비우스	29	hk3	khn	s
+경주읍성간식	29	h5l	g6q	t
+고로북	29	h9h	g0q	t
+너의예쁨	29	h5v	g18	t
+커피소리쿠키향기	29	h7u	g0s	t
+신세계노래연습장	23	mn6	ht	u
+복고다방	29	mpa	eb	u
+예담커피숍	29	mrc	fc	u
+할미돌	29	o8o	380	u
+가봉반과	29	g38	fwu	v
+꽃길	29	gh6	frc	v
+노벰버	29	g7h	fxy	v
+모락별	29	gfv	fwf	v
+미실	29	gfz	fxt	v
+비화	29	gae	fvp	v
+선화	29	gi4	fx7	v
+스타벅스 경주터미널DT	29	gfl	fhm	v
+스테이오오공	29	gb0	fxt	v
+시나본황리단길점	29	gc0	fv8	v
+올리브	29	gdp	fxi	v
+원츠	29	ggy	fmh	v
+카페아를	29	g8z	fw8	v
+콩카페황리단길점	29	gbd	fv9	v
+테를지	29	gin	fwe	v
+햇오프커피	29	gdj	fvc	v
+행복한집키친	29	fl4	fy9	v
+향리다원	29	fp8	fym	v
+향미사	29	gif	fvo	v
+황남버네이너	29	g2o	fy4	v
+훌림목	29	g9k	fy1	v
+문복산노래연습장	23	2wr	3xt	w
+하얀집노래연습장	23	29c	4rc	w
+힐링팜	25	a8t	3f4	w
+경주산내그로브	29	5j0	47v	w
+달비커피앤블랑제리	29	a6k	379	w
+더커피로드	29	c7l	3sb	w
+문복로222	29	2dk	4rq	w
+비비카페	29	2an	4qy	w
+선셋1844	29	a5m	37h	w
+카페감산	29	cwh	46h	w
+카페반하다	29	aal	3bc	w
+포레스트	29	1t7	4xq	w
+행복한커피로드	29	c7l	3sb	w
+세븐스타코인노래연습장산하동점	23	u0	xo8	x
+요기여기노래연습장	23	vm	xpm	x
+제이드노래연습장	23	3a	xxh	x
+해비치노래연습장	23	cn	xsd	x
+골드PC	24	10	xsj	x
+원PC	24	vm	xpm	x
+숲당구클럽	26	sz	xso	x
+더벤티울산강동산하점	29	ti	xlf	x
+마이요거트립강동산하점	29	rw	xk2	x
+몽커피	29	ck	xnh	x
+바보까페	29	iw	xsq	x
+봄	29	na	xk7	x
+블루샥강동산하점	29	rw	xk2	x
+비러브드	29	na	xk7	x
+스컹크웍스산하점	29	bi	xsl	x
+스타벅스 울산정자비치DT	29	6m	xup	x
+에르벵커피하우스	29	jo	xso	x
+올랑올랑	29	je	xjt	x
+이디야커피울산산하동점	29	ut	xjv	x
+자연애사람	29	6z	xu5	x
+제이드밀	29	3a	xxh	x
+카페트위너스	29	6z	xu5	x
+커피스미스울산정자 해변점	29	rk	xy9	x
+컴포즈울산산하점	29	1r	xty	x
+텐퍼센트강동산하점	29	sg	xnd	x
+트라움	29	11c	xmp	x
+하삼동커피강동산하점	29	ti	xlf	x
+해월당 강동점	29	3a	xxh	x
+사과향기앤까페	29	512	6ba	y
+헌터PC울산 상안점	24	bg	qbd	z
+와라와라당구장	26	bg	qbd	z
+디어안나	29	cf	qeg	z
+요거프레소 상안점	29	d2	qbc	z
+카페72	29	cq	qag	z
+카페봄봄 상안점	29	f7	pyu	z
+카페인	29	a7	qd2	z
+서면당구클럽	26	kof	3ny	10
+꽃다방	29	knw	3ky	10
+도리1리협동조합	29	mxf	5me	10
+딸기다방	29	kmu	3nw	10
+복다방	29	kp5	3p3	10
+서면다방	29	kq9	3kr	10
+수다방	29	kty	3i9	10
+싱글커피숍	29	kri	3iz	10
+아리나무카페	29	kkq	3rj	10
+연다방	29	klf	3ob	10
+오복다방	29	kmu	3p7	10
+우정다방	29	kof	3ny	10
+우정커피숍	29	kof	3ny	10
+은다방	29	ksq	3iu	10
+정다방	29	kn5	3pk	10
+초선찻집	29	krj	3lb	10
+카페369	29	kg7	46u	10
+카페내서로378	29	kwv	3bc	10
+틈새커피	29	kpd	3mc	10
+함월커피	29	l8z	31r	10
+해오	29	kt8	3i2	10
+행복다방	29	ko1	3r1	10
+행운찻집	29	kmp	3rj	10
+희다방	29	knj	3lv	10
+별이야기노래연습장	23	h59	fv1	11
+가언	29	h1i	g0e	11
+고려다방	29	gwy	fzp	11
+띠아모	29	h5b	fx9	11
+미로울리	29	hc7	fs6	11
+솔	29	gxe	fu3	11
+아사달	29	h2q	g01	11
+오누이커피하우스	29	h1i	g0e	11
+카페하야	29	gz0	g04	11
+크루그	29	gyd	g02	11
+하삼동커피경주 중앙점	29	gz3	fsi	11
+히피상점	29	hba	fzs	11
+소소밀밀	29	faw	e43	12
+카페리포소	29	f6s	e7q	12
+카페행복두레	29	glo	ezo	12
+커피연두	29	fjk	eh1	12
+화랑모티브	29	fb3	e82	12
+영타운노래연습장	23	i94	ejh	13
+탑코인노래연습장	23	icy	egu	13
+PC837	24	i90	ef7	13
+스타PC방	24	i8i	ef8	13
+스타덤피시방 동국대점	24	i8o	eiq	13
+카페피씨후 석장점	24	i6z	ef8	13
+탑플레이스PC방	24	i9e	ejx	13
+모여라당구장	26	i9e	ejx	13
+아담당구장	26	i8i	ef8	13
+그라시아스	29	i0i	dz1	13
+까페시우	29	i9g	eg9	13
+더케냐	29	i39	ekd	13
+디어빈스	29	i42	eec	13
+마녀의황금새벽	29	i5k	eg5	13
+매머드익스프레스경주동국대 병원점	29	i1w	eq0	13
+베로나	29	i4u	ep2	13
+브릴랑	29	i5l	epb	13
+사라정원	29	h9a	f05	13
+석장빌딩;수목토	29	i79	ejs	13
+아베크	29	i1c	e92	13
+어바웃커피	29	i8g	ej3	13
+어벤더치	29	i8i	egy	13
+오도르	29	i9c	elx	13
+이디야경주동국대 석장점	29	i7y	ehl	13
+이디야커피	29	i0f	eol	13
+카페.한칸	29	i9c	elx	13
+카페J두잉웰	29	hvq	ee6	13
+카페오도르	29	ia2	emo	13
+컴포즈커피	29	i6s	ejj	13
+코피콘	29	i7y	eiq	13
+화랑마을cafe	29	i6n	dkj	13
+개코노래연습장	23	hp8	fqe	14
+나가수노래연습장	23	hja	gbi	14
+나비스노래연습장	23	ho7	fmd	14
+내칭구노래	23	gs9	fgw	14
+미나노래연습장	23	gri	fpv	14
+삼각지노래연습장	23	hms	g9h	14
+세븐스타코인노래연습장경주 성건점	23	hoo	fpy	14
+소프라노노래연습장	23	hqc	for	14
+쇼노래연습장	23	hkr	fou	14
+스폰노래연습장	23	hn7	fqi	14
+영우노래방	23	hs3	fom	14
+올림푸스노래연습장	23	hqr	ftm	14
+인피니트노래연습장	23	hox	fo1	14
+축제노래연습장	23	hoc	fsm	14
+PC토랑경주 본점	24	hoi	fqj	14
+카페피씨후 성건점	24	hpt	for	14
+픽스PC	24	hn7	fqi	14
+샤르바르당구장	26	hkr	fou	14
+세븐당구장	26	hhc	fqt	14
+조조당구클럽	26	ho7	fmd	14
+탑당구클럽	26	hkv	fqp	14
+포즈포켓볼	26	hqc	for	14
+피굽남앤유떡	26	hqh	fy8	14
+우주오락실	27	hr0	fp8	14
+경북경주시니어클럽	29	gsk	fhx	14
+경주시니어클럽카페앤플레이스	29	gsk	fhx	14
+그녀의홈카페	29	hqd	fz7	14
+다향	29	gyx	ffg	14
+도로시커피	29	hsd	ftt	14
+돌커피	29	guf	fmz	14
+동대로놀이터찻집	29	hrz	fp1	14
+동바커피	29	hiu	g2j	14
+라벤더	29	gu6	fqs	14
+루나	29	hpl	frw	14
+리치커피	29	gvz	fr3	14
+마시커피	29	guf	fmz	14
+모조	29	hf4	g0q	14
+무위커피로스터스	29	hdi	fxq	14
+밋업커피하우스	29	hca	fos	14
+바실라상사사회적협동조합	29	hlc	fl3	14
+보라빛향기	29	hsn	fnn	14
+보름달	29	h6i	ff6	14
+불국사문화회관커피쉼	29	hvp	fuc	14
+브로피	29	hdh	g34	14
+사월	29	hd9	ga5	14
+상담카페너는봄	29	ht0	fql	14
+선다방	29	hg0	fnr	14
+성건동커피	29	gyt	fkm	14
+세왕다방	29	hnd	fsk	14
+소디스에스프레소바 성건점	29	hj0	fs0	14
+소라네커피	29	gvz	fr3	14
+소소	29	htd	fq3	14
+슈만과클라라	29	hmt	fh6	14
+시장커피숍	29	gvz	fr3	14
+아로테스	29	hqq	fnx	14
+아하브커피	29	h8y	fqp	14
+얀	29	ht3	fjc	14
+어바웃커피 성건점	29	hrr	fqr	14
+어반922	29	hl9	gcq	14
+얼리버드커피랩	29	hsk	fr0	14
+영아커피숍	29	h94	fkj	14
+오늘자몽	29	gvz	fr3	14
+우연히책방	29	grl	fl8	14
+움터카페	29	h9b	fmr	14
+원효로179	29	grk	fna	14
+이디야경주 동국대점	29	hpk	fqp	14
+이디야경주 월성점	29	gsa	frb	14
+이디야경주동문로점	29	hk8	gbb	14
+자야커피	29	gvz	fr3	14
+카페7-1	29	hr8	fu0	14
+카페소나기	29	hlf	fh1	14
+커피와친구들	29	hoa	fo1	14
+커피톡	29	hg8	g75	14
+컴포즈동대로점	29	hs6	fo1	14
+컴포즈커피경주 성건점	29	hdi	fzt	14
+콩스커피	29	hgt	fsg	14
+탁	29	hdi	fxq	14
+투썸플레이스경주 동국대점	29	ht5	fib	14
+해물오뎅	29	hnn	fmx	14
+향매김	29	hlg	fhe	14
+명인당구클럽	26	h83	gjl	15
+24어클락	29	h52	gel	15
+고궁다방	29	h4l	gg9	15
+고냅브로시스	29	h1i	gu5	15
+길커피	29	gzz	gho	15
+디저트39경주점	29	h8w	gll	15
+로라커피	29	h43	gbl	15
+성동가가	29	hbg	gdo	15
+시계태엽더사로	29	h4q	gd0	15
+에프엑스렌트카페	29	hbp	gh4	15
+여행카페	29	hgy	gk8	15
+오실라	29	h12	gu4	15
+원미당	29	gz3	ggf	15
+이디야경주성동 중앙점	29	h2q	gjo	15
+이디야커피경주 성동점	29	h2d	h28	15
+일리터맥스경주읍성점	29	hbh	gj1	15
+카페1918	29	h5g	gmi	15
+커피와	29	hjt	ges	15
+향미카페	29	h5d	gie	15
+뮤직노래연습장	23	b6t	nse	16
+신라노래연습장	23	bcy	neq	16
+해피PC경주시래점	24	bbs	nc0	16
+브이아이피당구클럽	26	b8i	nrr	16
+블루당구클럽	26	bcy	neq	16
+둥지타코&커피	29	bgp	n1s	16
+메가엠지씨커피경주불국시래점	29	bli	myl	16
+보승다방	29	bk7	mzt	16
+삼일다방;포차	29	bky	n0t	16
+엔젤이	29	blv	n19	16
+이디야커피 불국점	29	bgf	n4r	16
+카페0.9	29	be2	ni5	16
+카페무아	29	bbj	nck	16
+마초아커피	29	16n	xtp	17
+카페바다	29	1ck	xsz	17
+카페우리집	29	1wk	yeg	17
+티그라운드	29	1q3	yad	17
+해월드카페	29	1nd	y3r	17
+뉴오페라노래연습장	23	jj	qvo	18
+신천노래연습장	23	rp	qno	18
+천지PC방	24	tu	r2d	18
+금강볼링장	25	ly	qup	18
+브이아이피당구장	26	l2	qwl	18
+신천게임장	27	14p	qzd	18
+꿀밥	29	mf	qta	18
+나우커피	29	1dr	qra	18
+나우커피 호계점	29	kp	quo	18
+더벤티울산 호계점	29	lj	qtr	18
+더블유카페	29	vn	qrk	18
+동명	29	10b	ql5	18
+미니포레스트	29	m6	qzy	18
+비앤나커피 호계점	29	mf	qta	18
+스타벅스 울산호계DT	29	zo	qf9	18
+스테디커피	29	ri	r92	18
+이디야울산 신천점	29	sa	qop	18
+이디야커피울산신천 중앙점	29	1f8	qq4	18
+제주스커피울산 신천점	29	ri	r92	18
+초록별	29	161	qow	18
+카페드솔	29	15b	qi4	18
+카페일분울산 호계점	29	g0	qq7	18
+카페혜님	29	1fw	qpk	18
+커피하나로	29	qy	qq2	18
+할리스커피울산풍차DT점	29	rn	qg4	18
+일성콘도노래연습장	23	h8v	lhn	19
+보문PC방	24	gyi	m0z	19
+보문당구장	26	h0a	m22	19
+마티나타	29	h54	lf6	19
+베리나이스	29	gju	m8v	19
+봄봄경주보문점	29	guu	lwm	19
+비비비당	29	gjq	lwb	19
+스타벅스 경주보문로DT	29	ghq	lv6	19
+스타벅스보문	29	gho	lv4	19
+에프엘에프앤비	29	h07	lo2	19
+카페노프랭크	29	gyh	mfk	19
+카페미소	29	ggm	m0m	19
+커피스미스경주점	29	h65	lg9	19
+9.9노래연습장	23	sci	hdf	1a
+궁전노래연습장	23	sdf	gqx	1a
+무조건노래연습장	23	s87	hbk	1a
+서경노래클럽	23	sbi	hcw	1a
+세븐스타코인노래연습장경주 안강점	23	s7p	h3x	1a
+앵콜노래연습장	23	s6z	gox	1a
+첼로노래연습장	23	s92	gwh	1a
+칸노래연습장	23	s7p	h2q	1a
+한솔노래연습장	23	sdf	gqx	1a
+황후노래클럽	23	s7h	h0y	1a
+캠프PC방경주 안강점	24	s7s	h0f	1a
+해피로PC 안강점	24	s8f	h2l	1a
+안강볼링장	25	sj1	fjv	1a
+굿볼당구장	26	sei	gi1	1a
+봉당구장	26	s5n	h6n	1a
+산수갑산당구클럽	26	sa5	h6f	1a
+안강당구클럽	26	s2q	ge1	1a
+애플당구장	26	s8f	gxf	1a
+큐당구클럽	26	s1f	gf9	1a
+153숍	29	seq	ggf	1a
+3.9다방삼구	29	s9p	gr1	1a
+가비엔자기	29	sab	h70	1a
+가인다방	29	se1	gmn	1a
+감찻집	29	s5n	h6n	1a
+강남다방	29	s7c	gnz	1a
+강동다방	29	sad	hai	1a
+관문다방	29	s9c	hdg	1a
+금빛커피숍	29	s7b	h77	1a
+금은보화다방	29	s8r	h70	1a
+꽃다방	29	se2	heu	1a
+다경다방	29	s93	gio	1a
+다빈다방	29	s88	gww	1a
+대영목장	29	ryg	h5y	1a
+더벤티경주 안강점	29	s8b	h4e	1a
+동양다방	29	s93	gw2	1a
+램프라이트등불cafe	29	svw	e99	1a
+매일다방	29	s6p	hdc	1a
+모리커피경주 안강점	29	s9l	h7i	1a
+미르다방	29	s4l	gvw	1a
+보연다방	29	sdg	h57	1a
+복다방	29	sg9	hfz	1a
+봄갤러리카페	29	sil	cpd	1a
+봄봄 안강점	29	scn	h1l	1a
+부산다방	29	s97	hef	1a
+세나다방	29	s54	h5v	1a
+소디스커피 안강점	29	s7l	h8u	1a
+송죽다방	29	scs	hcf	1a
+수다방	29	sax	hc7	1a
+수월다방	29	s8b	gpe	1a
+숨;결	29	scq	h5d	1a
+아리랑다방	29	seg	hew	1a
+여울다방	29	sdn	heu	1a
+연화리101	29	sf9	hds	1a
+열매다방	29	sdc	hcn	1a
+영다방	29	s4x	gqh	1a
+오렌지다방	29	s88	gng	1a
+우리다방	29	se8	heu	1a
+우정다방	29	saq	h8t	1a
+원커피&cafe	29	sbw	hak	1a
+웰빙다방	29	s7t	gmm	1a
+윤다방	29	sbb	heg	1a
+이디야커피경주 안강점	29	sd4	gsa	1a
+인아다방	29	s9z	h5l	1a
+일점오커피숍	29	sco	her	1a
+정다방	29	s80	hcu	1a
+조이스커피숍	29	sbv	hfp	1a
+준커피숍	29	shf	hga	1a
+진다방	29	s8z	hhh	1a
+참다방	29	s3e	h25	1a
+천일다방	29	s4p	h5x	1a
+청솔다방	29	s10	gdu	1a
+초원카페	29	s3l	gyy	1a
+칠칠다방	29	s97	hcy	1a
+카페다빈치산대들녁집	29	sll	fmq	1a
+카페앤	29	sgq	fyg	1a
+카페온	29	s8t	gzg	1a
+커피베이 안강점	29	s9l	h7i	1a
+태양다방	29	sb0	gph	1a
+텐퍼센트커피경주 안강점	29	scg	h3b	1a
+투썸플레이스경주 안강점	29	sua	ewf	1a
+티제이	29	s3y	gwf	1a
+프레그런스커피	29	s0r	hdf	1a
+하늘다방	29	sa8	h8m	1a
+하삼동커피경주 안강점	29	s7m	h5x	1a
+햇살머믄꼬마김밥 안강점	29	ses	got	1a
+행복다방	29	sci	hdf	1a
+행복카페	29	s81	gw6	1a
+행운다방	29	s8j	gp2	1a
+호누룰루	29	s61	gyi	1a
+황성다방	29	s9i	hfj	1a
+흙다방	29	sao	h5e	1a
+커피명가경주무 장산점	29	hl9	n1e	1b
+청수노래연습장	23	5pu	1038	1c
+해변노래연습장	23	3om	zi1	1c
+PC랑	24	5vo	100k	1c
+행운당구장	26	5uf	103i	1c
+497커피	29	4sc	10ba	1c
+누솜한옥카페	29	35r	yvb	1c
+달카페	29	2z9	v4x	1c
+담다커피	29	3gm	wko	1c
+도이창	29	4o7	10cc	1c
+마담바게뜨	29	5tt	105b	1c
+메종드메르	29	3qv	zki	1c
+삼십오밀리미터	29	4cc	zib	1c
+아날로그	29	30v	v7l	1c
+안녕;상계리	29	3hg	wi8	1c
+양남태슬하	29	68s	zi7	1c
+어린왕자	29	2n0	yn3	1c
+업소명없음	29	4io	1078	1c
+에스앤제이	29	34o	xhv	1c
+엔와이에스	29	3e1	znz	1c
+엔제리너스경주주상절리점	29	4ok	10b6	1c
+예정다방	29	3xd	zkt	1c
+유정다방	29	3sq	ziu	1c
+은파다방	29	3sf	zjm	1c
+전망대식당커피	29	3lb	sn2	1c
+정아트커피	29	5ng	10eu	1c
+좋은인연	29	48l	zv5	1c
+카페리버	29	3o2	zhm	1c
+카페베네경주주상절리점	29	4op	10bq	1c
+카페본동	29	5u7	109l	1c
+카페서동리32	29	317	vxy	1c
+카페소유	29	2qg	yla	1c
+카페아마떼	29	3ym	zl8	1c
+카페진리	29	47l	zzn	1c
+카페콜로네이드	29	4r6	10cp	1c
+카페피어39	29	46z	101f	1c
+커피명가양남점	29	4fc	104g	1c
+컴포즈커피경주양남점	29	5t7	104f	1c
+콘크카페	29	4pc	10bv	1c
+텀즈	29	5jc	xcp	1c
+테라커피	29	3t7	zkv	1c
+하삼동커피경주 월성점	29	5rq	105j	1c
+한입두입	29	2yf	yl8	1c
+해녀의집바랗	29	52w	10eq	1c
+화소담	29	33n	xd2	1c
+강변노래연습장	23	sni	qge	1d
+그랜드노래연습장	23	so4	qim	1d
+동행노래연습장	23	slr	qqw	1d
+러브송노래연습장	23	sks	qox	1d
+열린노래연습장	23	sr3	qeh	1d
+천둥노래연습장	23	saz	qnm	1d
+호박노래연습장	23	skw	qg6	1d
+달인PC	24	st5	qqc	1d
+드림락볼링센터	25	son	qov	1d
+당구장옵티머스	26	son	qov	1d
+보광당구클럽	26	sby	qx6	1d
+피아비마이큐	26	sl0	qqj	1d
+형산당구장	26	sp9	qck	1d
+감성커피포항 연일점	29	soc	qqn	1d
+과일애퐁당	29	sh2	qku	1d
+구월이십일	29	rky	o57	1d
+깡다방	29	s9t	quk	1d
+달콤파이&coffee	29	sdw	qxr	1d
+더벤티포항 연일점	29	sem	qxm	1d
+데이애프터데이	29	s7p	qxm	1d
+라고챠	29	spf	qn8	1d
+메가커피	29	slv	qhm	1d
+모리커피포항 연일점	29	sdw	qxr	1d
+미소커피	29	sek	qkx	1d
+바구니공방카페	29	rgh	o0w	1d
+반다이크브라운	29	rta	oa8	1d
+버들카페	29	sn1	qv5	1d
+복고다방 연일점	29	scc	qxg	1d
+빙고다방	29	s8d	qs1	1d
+산책	29	s0d	pj7	1d
+서로커피	29	slr	qok	1d
+스윗커피숍	29	sot	qhu	1d
+오오오랩	29	sa1	qqs	1d
+온담	29	sp5	qzt	1d
+우주라이크커피 연일점	29	so4	qjn	1d
+저스트커피	29	son	qtz	1d
+제이드826커피	29	si4	nvy	1d
+청심뜰	29	scb	ozy	1d
+카페소근	29	ssg	qj7	1d
+카페아이딜릭	29	sat	o4r	1d
+카페여닐	29	so2	qpv	1d
+커피나루	29	sw4	qqk	1d
+커피베이포항 연일점	29	spj	qmf	1d
+테라커피포항 연일점	29	sfy	qy3	1d
+텐퍼센트포항 연일점	29	sgx	qzk	1d
+투빅커피 연일점	29	soj	r3f	1d
+투썸플레이스포항 연일점	29	sp8	qyd	1d
+포클랭	29	s4y	p91	1d
+플로우데이	29	rmq	o6f	1d
+허니웍스	29	r0b	ox4	1d
+7노래연습장	23	r0i	ut1	1e
+ING잉노래연습장	23	qgo	uwh	1e
+가왕노래연습장	23	r1p	us3	1e
+갤럭시노래연습장	23	pqi	uv9	1e
+대박노래연습장	23	pxl	ux4	1e
+더블유노래연습장	23	qiv	uul	1e
+락휴코인노래연습장문덕점	23	qld	uuh	1e
+무지개노래연습장	23	q0c	uvl	1e
+문덕노래연습장	23	pzp	uvl	1e
+세븐스타코인노래연습장포항 오천점	23	qis	uwc	1e
+솔로몬노래연습장	23	pxa	ux4	1e
+쇼킹노래연습장	23	py3	v6p	1e
+승리노래연습장	23	qm8	uw0	1e
+신세계노래연습장	23	q9x	vsg	1e
+여우노래연습장	23	q2g	v8m	1e
+오페라노래연습장	23	q1c	v68	1e
+제네시스노래연습장	23	ppu	uvc	1e
+지중해노래연습장	23	pu1	uvf	1e
+질러노래연습장	23	qxu	utm	1e
+쮸노래연습장	23	qhk	uwf	1e
+차차차노래연습장	23	qcs	vub	1e
+콜노래연습장	23	r4b	vr7	1e
+특급노래연습장	23	pue	ux0	1e
+판타스틱코인노래연습장포항문덕점	23	qg8	uwh	1e
+팡팡노래연습장	23	qkh	uw3	1e
+행복노래연습장	23	qew	vum	1e
+헤븐노래연습장	23	pt0	uvc	1e
+호박노래연습장	23	rd4	vmc	1e
+YESPC방	24	qib	uw7	1e
+국가대표PC방	24	puj	uvc	1e
+라이또pc방문덕점	24	qfo	uwl	1e
+랭커PC	24	qkh	uw3	1e
+바인PC	24	pz8	uvp	1e
+아이센스리그PC방포항문덕점	24	qg8	uwh	1e
+욜로PC방문덕점	24	qny	uqc	1e
+제너스PC방포항 오천점	24	r2w	vqy	1e
+철구PC포항원동점	24	qh5	uwe	1e
+큐브PC방	24	qjt	uw7	1e
+크라우드PC포항 오천점	24	qxu	utm	1e
+티티피시원동점	24	qmq	uq5	1e
+피씨카카오PC방	24	qiv	uul	1e
+피씨토랑포항 오천점	24	r17	vq0	1e
+핑크PC	24	qgv	v1a	1e
+빅볼 포항점	25	qtu	utr	1e
+빅볼오천세기볼링장	25	qtu	utr	1e
+경성당구클럽	26	r3u	vsb	1e
+당구매니아	26	q77	vrp	1e
+라온당구클럽	26	r3z	vkx	1e
+상추빌리아드	26	qjt	uw7	1e
+생생당구클럽	26	qo7	uvs	1e
+승현당구클럽	26	qo8	uwo	1e
+신세계당구클럽	26	qbo	vts	1e
+아성당구장	26	qoy	uvr	1e
+월드당구클럽	26	qh5	uwe	1e
+윈86당구장	26	q3t	uxn	1e
+작당포켓클럽	26	pwl	uww	1e
+잘란당구장	26	pzq	ux6	1e
+제이봄봄당구클럽	26	qtm	uvg	1e
+초이스당구클럽	26	pxl	ux4	1e
+코코당구클럽	26	psq	uvd	1e
+큐당구장	26	r1z	vr7	1e
+킹CaromClub	26	pxd	v6w	1e
+해룡당구클럽	26	qzz	w2i	1e
+황제빌리어드클럽	26	qoc	uzx	1e
+마구마구오락실	27	qiv	uul	1e
+문덕게임랜드	27	qjt	uw4	1e
+뽑아핑오천원동점	27	qrl	up3	1e
+원동메가게임랜드	27	qzz	uxe	1e
+챔피언오락실	27	qiv	uul	1e
+히트오락실	27	pzq	ux6	1e
+42그램	29	q8j	vtz	1e
+86레커피	29	pwh	uyy	1e
+그레이핍플포항문덕점	29	qk8	uuf	1e
+그린원	29	qoc	urp	1e
+까페노팅힐	29	qe3	vdi	1e
+넌지시	29	qax	uqa	1e
+놀이터커피숍	29	qwl	vma	1e
+단디	29	qtn	usf	1e
+단미	29	qwt	vvx	1e
+달콤한하루	29	qo9	vri	1e
+댕댕카페	29	ozq	tg5	1e
+더나인티스	29	qef	vsk	1e
+더문338	29	o1n	u2c	1e
+더벤티	29	qe4	uv1	1e
+더벤티오천 시장점	29	qas	vuo	1e
+더벤티포항 용산점	29	p42	ve1	1e
+더벤티포항오천 힐스테이트점	29	rb2	v1d	1e
+더착한커피	29	qff	ve2	1e
+독고커피	29	q36	uxg	1e
+디빙	29	qyl	uxf	1e
+디에스엠알오카페담루프탑점	29	rgh	uru	1e
+디저트39포항오천문덕점	29	qdd	uwl	1e
+디저트참잘하는집포항문덕점	29	qtv	uqy	1e
+떠기다방포항문덕점	29	qae	uws	1e
+럭키다방	29	qts	vvk	1e
+레츠비	29	qbo	v58	1e
+리보니	29	qmq	uq5	1e
+리코커피	29	qsp	uqb	1e
+리터커피문덕점	29	pz8	uvp	1e
+림커피림coffee	29	qw9	vn0	1e
+마시그래이	29	qls	uw5	1e
+망고식스포항문덕점	29	qfq	uux	1e
+메가엠지씨커피포항문덕점	29	qk3	usx	1e
+메가엠지씨커피포항오천 힐스테이트점	29	r90	uze	1e
+메가커피포항 오천점	29	r2p	vpg	1e
+메일빈24포항 오천점	29	r3s	vtt	1e
+모리커피	29	qdt	uwl	1e
+모리커피포항 오천점	29	q39	vqm	1e
+모캄보문덕점	29	qiq	vfh	1e
+몰타문덕점	29	qcd	uq9	1e
+민트다방	29	qdp	v7k	1e
+배꼽다방	29	q3j	v1m	1e
+백억커피	29	qtu	utr	1e
+베들레헴카페교회	29	q46	vsd	1e
+복고다방원동점	29	qqk	uu2	1e
+봉덕동커피	29	pop	uyi	1e
+봉명동내커피	29	qrl	up3	1e
+봉이커피	29	qgt	v2d	1e
+부부베이글샌드위치	29	qsr	us6	1e
+블루빈스문덕점	29	r2f	v73	1e
+블루샥포항오천힐스점	29	rb2	v1d	1e
+빅데이커피	29	rdr	vku	1e
+빙수랑..	29	q3q	v9e	1e
+빽다방포항문덕점	29	q8n	ux0	1e
+사도씨	29	q6l	vu6	1e
+샌드유나인	29	qvm	uoq	1e
+설빙 오천점	29	q76	ux1	1e
+소디스커피문덕점	29	qw8	v6n	1e
+송계가든앤카페	29	phj	usw	1e
+수다방	29	q7r	v9d	1e
+수연다방	29	rfc	vka	1e
+슈가	29	qz3	vs7	1e
+스타벅스 포항오천	29	q64	uvh	1e
+슬로스커피	29	qwu	uqq	1e
+약선차&커피	29	q9k	vbs	1e
+예린	29	pso	vdy	1e
+오밀커피	29	q7z	uye	1e
+오어사부동산	29	nh5	tf9	1e
+왓어나이스	29	qei	uqb	1e
+욜로커피	29	q4a	vru	1e
+워크샵	29	qie	vfb	1e
+원유로스페셜티카페	29	qqi	up8	1e
+유나인	29	qvm	uoq	1e
+읍천리382오천문덕점	29	qer	uxc	1e
+이곳커피	29	r55	uoh	1e
+이너프카페	29	nql	tdk	1e
+이디야커피포항해병1사단점	29	r0x	w7c	1e
+제이메종	29	qkw	uuh	1e
+주커피 포항점	29	qoc	urp	1e
+중앙다방	29	qcv	vqr	1e
+진아커피	29	qbs	vx6	1e
+천마더벤티	29	p2r	vdv	1e
+천씨씨커피포항오천 힐스테이트점	29	r3b	uy4	1e
+최미애손금카페	29	o01	u1h	1e
+카라다방	29	qev	v7n	1e
+카라커피숍	29	qev	v7n	1e
+카사클라라	29	qa1	vbx	1e
+카툰명가원동점	29	qhx	uwd	1e
+카페051포항오천문덕점	29	qfb	uuu	1e
+카페;너와	29	qgs	v2e	1e
+카페간만	29	nra	tin	1e
+카페나무	29	oc0	uf8	1e
+카페다로	29	q79	v4u	1e
+카페다빈치오천힐링 강변점	29	qrr	vd6	1e
+카페달마실래	29	qql	vri	1e
+카페덕	29	prf	uvh	1e
+카페모네	29	nzs	tvw	1e
+카페봄봄포항문덕점	29	q64	uvh	1e
+카페봄봄포항서문점	29	r40	vgy	1e
+카페소담	29	q3n	vv1	1e
+카페아모르	29	qqy	vb2	1e
+카페오찌	29	o9q	u5n	1e
+카페율하온	29	pt4	uwy	1e
+카페인중독포항 오천점	29	qct	v7z	1e
+카페일공삼	29	q62	uot	1e
+카페하얀뜰	29	r6w	uy7	1e
+캔버스	29	r2s	vnd	1e
+캔유커피캔You커피	29	qfr	v3j	1e
+커피랑쥬스랑	29	q2l	v04	1e
+커피마을	29	qb4	w0n	1e
+커피마을236	29	qvx	us5	1e
+커피스미스포항 오천점	29	r44	vg1	1e
+커피와계란빵	29	qbm	vtr	1e
+커피워터브루잉	29	qe3	urp	1e
+커피프렌즈	29	qys	vrc	1e
+커피플레이스	29	quk	uou	1e
+커피홀포항문덕 사거리점	29	q1j	uto	1e
+컴포즈커피문덕점	29	qmq	uq5	1e
+컴포즈커피포항오천 힐스테이트점	29	r27	v0x	1e
+크레이저	29	ptu	v5q	1e
+클로버데이	29	rbi	vg7	1e
+키스보다커피	29	q3t	uxn	1e
+텐퍼센트커피오천 시장점	29	qf1	vwv	1e
+텐퍼센트커피포항문덕점	29	qi7	uu4	1e
+투썸플레이스포항 오천점	29	qb2	uwv	1e
+팔칠토끼	29	pcq	vbq	1e
+퍼팩트	29	qn2	vd2	1e
+퐁치커피익스프레스포항 오천점	29	r9b	vnv	1e
+하늘을품다	29	qhe	vet	1e
+하루커피	29	qrs	uwn	1e
+하삼동커피포항 오천점	29	q1u	vns	1e
+헬리빈커피포항문덕점	29	pzw	v1g	1e
+강변노래연습장	23	6s7	owo	1f
+굿맨노래연습장	23	48u	oc2	1f
+남보노래연습장	23	437	plg	1f
+아우라노래연습장	23	6l5	oyg	1f
+오렌지노래뮤비방	23	6xp	osy	1f
+오케이노래한마당	23	42l	pl2	1f
+홍자노래연습장	23	6l5	oyg	1f
+황자노래연습장	23	6vg	ow5	1f
+따따PC방	24	6n1	owj	1f
+로또PC	24	6kg	or8	1f
+해피PC방	24	6qb	oyq	1f
+21세기당구클럽	26	6ix	owf	1f
+모화상가당구장	26	3y4	pqz	1f
+석계당구장	26	3r6	n75	1f
+카리스마당구클럽	26	6wo	ota	1f
+프로빌리아드	26	6ev	ow6	1f
+하나HANA8386BILLIARDSCLUB	26	6u9	ov2	1f
+황자당구장	26	6vg	ow5	1f
+휴플러스당구클럽	26	3jf	pq9	1f
+24시무인카페	29	44w	pjz	1f
+남보다방	29	437	plg	1f
+다온카페	29	48m	pis	1f
+더빈스커피	29	70h	oy6	1f
+동행사회적협동조합	29	6x3	p0b	1f
+러스틱커피	29	9y7	mg9	1f
+모리커피경주외동 부영점	29	3vq	pfn	1f
+몬스터커피 외동점	29	3km	pr4	1f
+무인셀프카페	29	6ix	owf	1f
+반반다방	29	6n1	owj	1f
+뷰티박물관	29	blh	oaw	1f
+블랙공단	29	5mo	n43	1f
+블루샥경주입실점	29	6dr	oz7	1f
+서라벌커피	29	6hn	l05	1f
+숏커피	29	685	ozs	1f
+스페이스놀	29	bnv	po4	1f
+알리스타케냐커피경주 불국점	29	blr	oby	1f
+애비뉴	29	aww	nn4	1f
+에그카페24	29	bm6	ocn	1f
+옹다방	29	6vs	oyx	1f
+요거프레소경주미소지움시티점	29	6n4	op6	1f
+위드	29	6ww	oub	1f
+유앤아이커피 문산점	29	45l	og5	1f
+이디야경주외동공단점	29	7v9	ojk	1f
+이디야경주입실점	29	6ev	ow6	1f
+이디야커피경주괘릉점	29	a7j	o3n	1f
+이디야커피모화디아이점	29	4aq	p6i	1f
+인생커피	29	43y	oi2	1f
+진다방	29	6kg	oxd	1f
+카페괘릉	29	akr	o16	1f
+카페로드	29	6sl	p2g	1f
+카페썬트리휴	29	3r8	pyd	1f
+카페알바트로스	29	72e	pv8	1f
+커피398	29	47f	oe7	1f
+커피맘	29	bgj	o1w	1f
+커피특별시경주 외동점	29	6vh	oy8	1f
+커피피코	29	79i	ptj	1f
+컴포즈커피경주외동 부영점	29	3y9	pg2	1f
+파스쿠찌남경주IC점	29	a1w	o18	1f
+하나8386밀크티	29	6u9	ov2	1f
+하얀집	29	811	onw	1f
+규리노래연습장	23	ibq	h07	1g
+뮤직스타코인노래연습장	23	jvv	hdm	1g
+세븐스타코인노래연습장경주 용강점	23	jvq	h9i	1g
+엔돌핀노래연습장	23	jut	h5q	1g
+올레노래연습장	23	jrv	hbm	1g
+용강노래연습장	23	jfs	hg0	1g
+지중해노래연습장	23	i9w	h3c	1g
+칸타타노래연습장	23	i9o	h2o	1g
+파이팅노래연습장	23	juk	hbu	1g
+해송노래연습장	23	i8o	h1k	1g
+오엑스피시용 강동점	24	icr	h1b	1g
+피에스타PCcafe경주용황점	24	jwk	h9d	1g
+경주볼링장킹콩	25	k5a	h8b	1g
+경주브래그	25	k5a	h8b	1g
+경주당구클럽	26	ia0	h10	1g
+로데당구장	26	iby	h5x	1g
+정당구장	26	jex	hko	1g
+천일당구클럽	26	jxu	hfo	1g
+홀릭당구장	26	jfr	hgv	1g
+몬스터오락실	27	jx6	h7h	1g
+뽀끼뽀끼	27	irr	gza	1g
+더홀릭보드게임카페경주용황점	28	jwq	ham	1g
+10커피하우스	29	k3t	hng	1g
+5센소커피	29	j5w	h5f	1g
+88베이글카페	29	k8g	hmi	1g
+경주디톡스족욕카페	29	iq3	gw7	1g
+구번가카페	29	icm	h45	1g
+기록	29	jtb	h7c	1g
+꼬모빵미	29	jyw	him	1g
+꽃나무커피카페	29	jli	hj3	1g
+늘푸른카페	29	jjk	hak	1g
+달리는커피	29	k1z	h8y	1g
+대흥엠디에이	29	i74	h56	1g
+더벤티경주 용강점	29	jfa	hfu	1g
+더벤티경주용황휴포레점	29	k1t	h8w	1g
+로얄빅토리아	29	jdr	hp1	1g
+멍때리는정원카페	29	k18	hli	1g
+멍멍이와숲속에서	29	j47	i24	1g
+메가커피경주용황점	29	jwr	hbw	1g
+멜리브	29	jzs	hku	1g
+모리커피경주용황점	29	k1z	h8y	1g
+밀크도넛용황점	29	k1z	h8y	1g
+부카페	29	jp3	h5v	1g
+블루샥경주용황점	29	jy7	h7m	1g
+비엔나커피하우스경주용황로점	29	jvu	h4f	1g
+빽다방경주용황점	29	jwk	h9d	1g
+사브리나	29	i7k	h2q	1g
+소디스에스프레소바	29	k1k	hp3	1g
+수성커피	29	jjk	hak	1g
+스타벅스 경주용강DT	29	iq4	h40	1g
+스타벅스 경주용황	29	k0w	hom	1g
+시아북카페경주용황점	29	jvv	hdm	1g
+시즈더데이	29	jd3	hm2	1g
+아덴블랑제리경주용황로점	29	jvi	h8u	1g
+아콩	29	jp3	h5v	1g
+어코어	29	k00	h6g	1g
+옐로우팜	29	k24	hpj	1g
+요거프레소경주 용강점	29	jef	hjy	1g
+용강무인카페	29	jk3	hji	1g
+이디야커피용황점	29	k17	h6n	1g
+카페일라고	29	j6m	hy3	1g
+카페해브	29	iao	gzh	1g
+카페힐	29	izc	hyb	1g
+커피플레이스 동천점	29	i4t	h34	1g
+컴포즈커피경주용강 두산위브점	29	iw3	gxf	1g
+컴포즈커피경주용황점	29	k76	hdw	1g
+테라커피경주용황점	29	jyf	heq	1g
+테이크5	29	jpu	hpk	1g
+텐퍼센트용황점	29	jx6	h7h	1g
+툐이크샵	29	jvx	hbj	1g
+투썸플레이스경주용황스타 타워점	29	jp3	h5v	1g
+프리쉐이드	29	jvg	h7i	1g
+하삼동커피경주협성휴포레점	29	jwk	h9d	1g
+하얀구름커피랑다육이랑	29	i4h	gwb	1g
+할리스경주용강DT점	29	jsj	hl6	1g
+호베	29	k1s	hom	1g
+홈플러스경주점이디야	29	j5w	h5f	1g
+카페쿠시물레방아집	29	323	0	1h
+달콤커피경주IC휴게소점	29	egm	eqn	1i
+목수가	29	ev2	cl1	1i
+오로솔트	29	dka	ex2	1i
+비엔나노래연습장	23	rqk	v3u	1j
+골목커피종문	29	rxu	ujn	1j
+공차이마트 포항점	29	scj	uhd	1j
+더벤티	29	s7w	ufz	1j
+루프앤드	29	rv3	uiq	1j
+메가엠지씨커피포항인덕점	29	s7w	ufz	1j
+수줍당	29	rwp	ukk	1j
+스타벅스 포항이마트	29	scj	uhd	1j
+알롱드부	29	rvk	udd	1j
+카페쏠	29	s3j	ubo	1j
+카페인	29	rx7	ucg	1j
+텐퍼센트포항인덕점	29	s7w	ufz	1j
+더벤티경주인왕점	29	gda	gre	1k
+동성다방	29	gda	gre	1k
+마리오델모나코	29	g9l	gr6	1k
+메가엠지씨커피경주첨성대점	29	g9g	gny	1k
+바넘커피	29	gd1	gsb	1k
+배리삼릉공원	29	gb0	gmp	1k
+소디스에스프레소바황오점	29	gld	h2x	1k
+어마무시	29	gj6	gws	1k
+오마모리	29	gbm	gmk	1k
+원효로179	29	g9q	gsx	1k
+이디야국립경주박물관점	29	frn	hg1	1k
+이윤	29	g9g	gpl	1k
+첨성대카페	29	g9q	gsx	1k
+커피볶는마노	29	gar	gti	1k
+산중노래연습장	23	obc	zn6	1l
+까망	29	o5z	101c	1l
+동양다방	29	krl	11u9	1l
+심해용기념관카페	29	l9y	11dj	1l
+영다방	29	ks5	11v4	1l
+영란다방	29	kqu	11ua	1l
+장기다방	29	ktp	11uy	1l
+찐다방	29	knp	11ug	1l
+희	29	kn8	11vn	1l
+상어코인노래연습장	23	25c	qvr	1m
+서진노래연습장	23	2te	q4o	1m
+M당구클럽	26	280	qr1	1m
+그당구장	26	257	qq3	1m
+스핀당구클럽	26	2vg	pso	1m
+이화당구클럽	26	2vz	pyp	1m
+1000CC 중산점	29	2ub	q0p	1m
+내음	29	1u2	r54	1m
+더달콤 중산점	29	25t	qqa	1m
+더벤티울산 중산점	29	26v	qqq	1m
+미청	29	1rd	qjl	1m
+카페바움	29	22s	qxi	1m
+카페일분이화점	29	2xf	py4	1m
+커피창고90	29	2tm	q09	1m
+커피타임	29	22g	qpl	1m
+커피픽스낵바	29	23n	r4k	1m
+컴포즈커피 중산점	29	25m	qs4	1m
+케이잉글리쉬북카페	29	1tp	r5i	1m
+페퍼커피밀리미터	29	27n	qqz	1m
+하삼동커피중산 매곡점	29	24i	qzo	1m
+따불로노래방	23	ccq	p1y	1n
+그린정원	29	cez	p3h	1n
+다시;봄	29	c7c	p0u	1n
+디멘션커피	29	c9l	oyo	1n
+로머스커피	29	ccb	p3f	1n
+메이플	29	cbg	p8d	1n
+부산한방차	29	cee	p27	1n
+불국다이닝	29	ces	ouq	1n
+산들림커피	29	byt	oww	1n
+쇼콜라	29	cce	p6j	1n
+신경주경주빵찰보리빵불국사점	29	cfn	p2b	1n
+아람	29	cee	p27	1n
+아리수경주호텔ATWOSOMEPLACE	29	c2l	ouw	1n
+엘린	29	ce3	oyy	1n
+오미뇽	29	cce	p6j	1n
+이제아	29	c4t	ol0	1n
+젬스톤경주불국사점	29	cd8	p01	1n
+진현동커피;진현동까페	29	bvg	ond	1n
+카페로사	29	cgc	oya	1n
+카페올드시티	29	cg7	p1k	1n
+카페체리블라썸	29	cai	ows	1n
+코지브릭	29	cee	p27	1n
+플레도	29	c8x	oxe	1n
+헤브모어	29	cb1	oyw	1n
+샘골노래연습장	23	13j	pbx	1o
+소울보이스동전노래연습장	23	up	pgf	1o
+아진노래연습장	23	hu	pok	1o
+케이팝동전노래연습장	23	cw	phx	1o
+스타덤PC천곡점	24	go	poc	1o
+엔젤PC	24	cw	phx	1o
+그린당구장	26	go	poc	1o
+우리당구장	26	p3	pho	1o
+천곡당구클럽	26	11i	ouw	1o
+탁구치고포켓치고	26	cw	phx	1o
+갈바트카페울산천곡점	29	mz	pjl	1o
+달천커피	29	ni	pii	1o
+더블유카페	29	12b	pfc	1o
+블루샥달천점	29	na	pgv	1o
+비엔나커피천곡점	29	v5	pma	1o
+어라운드157	29	11k	p5k	1o
+외가	29	1k9	p01	1o
+유캔두잇울산천곡점	29	12v	p7t	1o
+이디야울산네오점	29	1ec	pcm	1o
+이디야커피달천점	29	b8	pjk	1o
+이디야커피울산쇠부리체육 센터점	29	uz	pmb	1o
+이디야커피천곡점	29	15n	pef	1o
+커피베이천곡점	29	kj	q8s	1o
+컴포즈커피달천점	29	p3	pho	1o
+컴포즈커피천곡점	29	gk	pxo	1o
+텐퍼센트커피울산천곡점	29	gk	pxo	1o
+투썸플레이스울산천곡점	29	zz	p58	1o
+포레스트	29	v5	phf	1o
+하삼동커피북구 대동점	29	11r	p3n	1o
+하삼동커피울산달천점	29	na	pgv	1o
+하삼동커피울산천곡점	29	ga	puf	1o
+하이오커피울산천곡점	29	ga	pv7	1o
+더플레이라운지	27	f95	mkz	1p
+덕성테크	27	ga6	lc8	1p
+경주천년한우보문명품관점	29	gc4	lv6	1p
+공차경주월드점	29	ga6	lc8	1p
+반다99	29	g5y	lui	1p
+벨루스커피	29	g3b	l5e	1p
+별헤는밤	29	exz	m2u	1p
+빵&커피	29	fvw	mxb	1p
+빽다방경주보문점	29	g8g	lrz	1p
+서라애	29	g5w	m5z	1p
+소디스에스프레소바보문점	29	gbr	lsj	1p
+스타벅스 경주보문	29	gb0	lsw	1p
+아사가차관	29	g2y	l6d	1p
+야드	29	g2z	l9n	1p
+엘로우	29	gz7	krx	1p
+웨이브커피	29	f99	mk0	1p
+천군	29	g5d	m8p	1p
+카페베네경주월드공원점	29	ga6	lc8	1p
+카페선덕	29	fzh	m37	1p
+카페솔거랑	29	fzh	m37	1p
+카페테리아	29	ga6	lc8	1p
+커피명가보문점	29	g3p	l61	1p
+커피빈경주미탐시티 코리아	29	g5w	m5z	1p
+컴포즈커피경주보문점	29	g94	ls8	1p
+투썸플레이스경주보문월드점	29	gaq	ls1	1p
+투썸플레이스보문호수점	29	g4w	l2s	1p
+헤리티지	29	fu4	lne	1p
+황후노래연습장	23	ky0	kkv	1q
+가든카페미하스	29	mc3	mdi	1q
+경주샤이닝꽃길카페	29	iqv	l8n	1q
+경주창고	29	n26	m5x	1q
+백암전통차	29	izm	kup	1q
+소리지571	29	lg4	lrn	1q
+엘리아스커피경주모다점	29	mha	inl	1q
+예전	29	it4	kur	1q
+월정약선차	29	mzg	mbk	1q
+이상복명과물천점	29	j6r	l1z	1q
+자연을닮은소박한집	29	l15	kuw	1q
+참다방	29	l10	koj	1q
+카페라임	29	mny	iry	1q
+카페안길	29	n8g	m45	1q
+커피200	29	mpb	ir1	1q
+커피앤갤러리	29	m9p	ljf	1q
+프라하	29	irr	l4r	1q
+피크커피	29	kwd	kef	1q
+국제노래연습장	23	skw	vlg	1r
+까치노래연습장	23	sda	v0b	1r
+뉴디디알노래연습장	23	sdy	uwh	1r
+몰개월노래방	23	sk6	vn8	1r
+코아볼링장	25	sbs	uyq	1r
+퍼스트볼링장	25	sbs	uyq	1r
+당당당구장	26	snp	viv	1r
+보배당구장	26	sdc	uz6	1r
+경북포항나눔지역자활센터	29	sqr	v79	1r
+블루하우스	29	sdn	v2h	1r
+서로커피	29	sg9	v1e	1r
+세탁소커피	29	slu	vll	1r
+쉼표	29	snp	viv	1r
+아뜰리에아울	29	sob	vwa	1r
+연커피숍	29	sny	vgp	1r
+카페청림	29	scj	v1d	1r
+커피테이크아웃	29	ses	v1h	1r
+텐퍼센트청림 동해점	29	sld	vj1	1r
+해피다방	29	s7b	v6s	1r
+마루노래연습장	23	gti	e3e	1s
+빠샤노래연습장	23	gus	dsz	1s
+신촌노래연습장	23	gsx	e4o	1s
+타임노래연습장	23	gri	e4z	1s
+펀펀노래연습장	23	gs8	e5a	1s
+더엑스PC경주충효점	24	gsx	e4o	1s
+신촌게임프라자	24	gsx	e4o	1s
+카페피씨후충효동점	24	gtb	e43	1s
+카카오볼링	25	h16	cpx	1s
+3.5당구장	26	gr4	e4s	1s
+개선문당구장	26	gsq	e5k	1s
+킹당구장	26	guk	e2f	1s
+타임당구장	26	gri	e4z	1s
+로보티머	29	gw7	e4o	1s
+붓든달팽이	29	goc	eci	1s
+블루샥경주충효점	29	gya	dg8	1s
+스마일하비	29	goj	eco	1s
+스타벅스 경주충효DT	29	gxk	da5	1s
+신형섭커피	29	h1p	dlx	1s
+여리화	29	gsx	ekk	1s
+오베르	29	h8b	cwi	1s
+요거프레소경주서라벌대점	29	gpl	e8n	1s
+이디야충효서라벌	29	grr	e1w	1s
+인터폴커피	29	gul	dke	1s
+잇즈	29	gsq	e5k	1s
+카운츠커피	29	gpg	eeq	1s
+카페153	29	g9c	ch6	1s
+카페바나나	29	gxt	dn4	1s
+커피나뜨래충효2	29	gq8	edg	1s
+커피볶는시골커피경주충효점	29	gs1	e15	1s
+투핸즈	29	h03	dcz	1s
+투핸즈커피	29	h03	dcz	1s
+하삼동커피충효 그린점	29	gr6	e3o	1s
+하임스	29	hau	ct5	1s
+경주의시간cafe&lounge	29	eta	gl5	1t
+천원다방	29	fl2	g76	1t
+카페라파우자	29	fgu	g1z	1t
+카페사랑별곡	29	el6	grd	1t
+휴	29	fdr	g7c	1t
+363카페	29	eo2	nf9	1u
+Road100	29	cyy	o0m	1u
+경주김영국제빵소	29	ds5	nqk	1u
+경주블리스커피	29	dd5	o0n	1u
+꽃마리북카페	29	d2j	nql	1u
+누마루한옥커피	29	dz6	nkh	1u
+로우냅커피하우스달동네점	29	drz	nw7	1u
+바실라	29	dmn	nug	1u
+아래	29	dhu	nz4	1u
+에이틀리에화실경주보문점	29	e9o	ng1	1u
+엘가든	29	d4z	nwv	1u
+커페바흐	29	d0a	noa	1u
+콩마담	29	cxr	nyn	1u
+품안커피숍	29	ddb	nvy	1u
+한옥카페부연	29	cw0	o1r	1u
+함양다방	29	e5v	nh9	1u
+리치노래연습장	23	iow	fcz	1v
+코인노래연습장 코리아	23	kb8	d9a	1v
+금장당구장	26	isz	fhw	1v
+89호	29	jky	eva	1v
+WOOZU(우	29	j2f	fp6	1v
+감성커피경주금장점	29	ixn	fgh	1v
+골드카페	29	ix4	ewd	1v
+느루	29	jaz	dt3	1v
+달리는커피경주 현곡점	29	kh1	dac	1v
+더벤티경주 현곡점	29	kgs	d7g	1v
+더블유커피컴퍼니	29	igt	fez	1v
+롤아웃라운지	29	ii7	ffy	1v
+보스케	29	jrq	des	1v
+블루샥	29	ke5	dcx	1v
+소디스커피	29	k05	fj7	1v
+오롯이	29	inc	fi2	1v
+이디야커피경주 현곡점	29	km0	d9q	1v
+이디야커피금장점	29	ion	ff5	1v
+이인숙부동산	29	jrq	des	1v
+제이제이갤러리카페펜션	29	lg2	cbg	1v
+카페문리버	29	iik	fge	1v
+카페봄봄	29	isg	ffz	1v
+카페언더나인	29	kkk	cvo	1v
+커피동문	29	j0p	fn3	1v
+커피플레이스금장점	29	ixk	fig	1v
+컴포즈커피경주 현곡점	29	kgp	d9r	1v
+텐퍼센트스페셜커피경주 현곡점	29	kh1	dac	1v
+플라워카페미화	29	ioz	fiv	1v
+하삼동경주금장점	29	ioz	fiv	1v
+호반의왈츠	29	jc6	dly	1v
+MBC노래연습장	23	ah	qyq	1w
+그남자그여자노래연습장	23	bb	qz0	1w
+금강산노래연습장	23	ep	qy6	1w
+뉴홀리데이노래연습장	23	ah	qyq	1w
+대한민국노래연습장	23	9j	r08	1w
+또또동전노래연습장	23	8g	qxv	1w
+명품노래연습장	23	79	qxh	1w
+버킹검노래연습장	23	bf	r25	1w
+벤츠노래연습장	23	ak	r08	1w
+뿜뿜노래연습장	23	8s	r3y	1w
+샛별노래연습장	23	7x	qy2	1w
+세경노래연습장	23	8k	qz7	1w
+스타노래연습장	23	87	r4f	1w
+신나는노래연습장	23	fi	qzu	1w
+아리수노래연습장	23	df	qzp	1w
+아시아노래연습장	23	a7	qzd	1w
+아즈아노래연습장	23	6u	qxo	1w
+와와노래연습장	23	7s	r3r	1w
+은하수노래연습장	23	eb	qz3	1w
+카카오노래연습장	23	8a	qyt	1w
+캉캉노래연습장	23	b2	r1f	1w
+콜노래연습장	23	ag	qzr	1w
+콩나물노래연습장	23	ez	qzj	1w
+큐노래연습장	23	9n	qx2	1w
+킹노래연습장	23	c4	r0n	1w
+탬버린노래연습장	23	9w	r28	1w
+토마토노래연습장	23	az	qzz	1w
+파랑새노래연습장	23	fr	qy2	1w
+공주PC	24	a1	qxu	1w
+보스PC	24	90	qz2	1w
+에르메스PC	24	4e	qzt	1w
+티오PC	24	dn	qwt	1w
+그린당구클럽	26	6h	r41	1w
+농소당구클럽	26	en	qzw	1w
+머스트해브팔라시오필드	26	i5	s06	1w
+머스트해브풋살클럽	26	1j	roh	1w
+선피크당구장	26	9v	qym	1w
+아람당구장	26	hi	r1s	1w
+열린당구클럽	26	bw	r1t	1w
+윈당구클럽	26	al	r2l	1w
+장보고당구장	26	bp	rfz	1w
+필로스당구클럽	26	mw	rqh	1w
+한큐당구클럽	26	7b	qyd	1w
+호계당구클럽	26	bf	r25	1w
+힐링당구클럽	26	8i	r11	1w
+고고오락실	27	7w	qws	1w
+1000CC커피 호계점	29	ex	qvt	1w
+노드커피NODD	29	ah	r7f	1w
+더착한커피 호계점	29	f0	qx0	1w
+동그라미	29	ch	r6q	1w
+롤링커피	29	pt	rt5	1w
+멜로렌	29	bh	rsm	1w
+물롬	29	bv	r7u	1w
+미미	29	0	r3b	1w
+베르그	29	rd	rwc	1w
+별난커피 호계점	29	7w	qws	1w
+빈집	29	7x	rd1	1w
+샹그리라인꽃을안겨드려요	29	45	rqv	1w
+설빙 호계점	29	8l	qwc	1w
+아틀리에츄	29	15	r32	1w
+애니언카페	29	qh	s5x	1w
+온·점	29	9	rmv	1w
+요거프레소 호계점	29	bl	qvd	1w
+우지커피울산 호계점	29	23	r1b	1w
+읍천리382 울산북구점	29	rr	rz8	1w
+이디야커피울산 호계점	29	9c	rd2	1w
+이디야커피울산매곡에일린점	29	ox	ruu	1w
+이투이	29	8q	rec	1w
+카페머물다	29	5m	r4u	1w
+카페메이	29	17	r4u	1w
+카페헤비츠	29	eg	rwo	1w
+탐앤탐스울산 호계점	29	41	qze	1w
+하삼동커피울산 호계점	29	ry	rtq	1w
+호감	29	h3	r0d	1w
+카페빌리	29	r8z	t23	1x
+민트플레이	27	gc4	fyk	1y
+뽑기뽑기	27	gcs	fyw	1y
+가배향주	29	g9y	fyo	1y
+경주쉼족욕카페황리단점	29	g58	ged	1y
+경주에서보냅니다	29	g96	g2x	1y
+계단	29	gd3	fz0	1y
+고망고경주황리단길점	29	gay	g19	1y
+과일한입	29	gj1	fz9	1y
+굿즈	29	g7v	g5e	1y
+그림커피	29	g86	gdf	1y
+꾸덕희	29	gd1	g0u	1y
+나무애쉼터	29	ga2	g69	1y
+노워즈	29	gix	fyq	1y
+녹아	29	ga4	g53	1y
+눅	29	g2b	gbs	1y
+두낫디스터브베이커스경주	29	g22	g0j	1y
+디저트소구	29	fmi	fzm	1y
+레이지선데이	29	gdy	g10	1y
+로제드파리	29	gh7	fxy	1y
+모리커피	29	gg0	fz7	1y
+베르꾸뻬	29	g7c	g3o	1y
+봄날&꽃자리	29	g7p	g95	1y
+빛꾸리	29	ge4	g20	1y
+빽다방경주대릉원점	29	g6b	gen	1y
+서라벌다과	29	g8y	g10	1y
+서라벌사주타로	29	ga5	fzd	1y
+설월당	29	g7b	g77	1y
+솔	29	g8a	gd3	1y
+순희딸기	29	g8y	g10	1y
+스위피	29	g62	g5a	1y
+스컹크웍스	29	g8p	fzt	1y
+스타벅스 경주대릉원	29	g4e	gdx	1y
+슬랩트	29	gkl	gar	1y
+아나타카페	29	g57	g1j	1y
+아르떼	29	g81	g72	1y
+어마무시황리단길점	29	g92	g6i	1y
+에코토	29	gax	fym	1y
+여우비	29	g97	g6w	1y
+요유베이커리황리단길점	29	g4n	fyx	1y
+윤	29	g6p	gc4	1y
+이이로	29	g7k	g7o	1y
+장미그리다	29	gbm	fyi	1y
+카이막딜라이트	29	g6p	gf9	1y
+카페능	29	gb6	fzz	1y
+카페라소	29	gck	fym	1y
+카페일팔구사	29	gaf	g5h	1y
+카페플로리안	29	ga8	g0r	1y
+커피사피엔스황리단길점	29	g8y	g10	1y
+커피와아띠	29	g9s	gfq	1y
+컴포즈커피황리단길점	29	gcb	g3m	1y
+테라도스경주황남점	29	gg2	fyd	1y
+투썸플레이스경주황리단길점	29	g2n	gb7	1y
+티읕황리단길점	29	g8c	g7x	1y
+프롬상록	29	gb9	g59	1y
+한성미인PUB	29	gar	g4x	1y
+한입앙꼬	29	g7c	g3o	1y
+화가배	29	g58	ged	1y
+황남맨숀	29	g9t	fzz	1y
+황남샵	29	g7l	ge7	1y
+황남호박	29	g9m	g4h	1y
+히크닉	29	gio	fxa	1y
+또와노래연습장	23	iqb	gng	1z
+미소노래연습장	23	iw3	gqk	1z
+복조리노래연습장	23	ik2	gd9	1z
+세븐노래연습장	23	ike	gal	1z
+아이코인노래연습장	23	imr	g4t	1z
+열린노래연습장	23	ioy	gek	1z
+쟁반노래연습장	23	ioy	gp1	1z
+축제노래연습장	23	inr	g3h	1z
+케이팝스타코인노래연습장	23	ikg	gde	1z
+탑노래연습장	23	ilq	g39	1z
+PC토랑	24	jz6	h2s	1z
+앤유NUPC 황성점	24	ic6	gj9	1z
+온누리PC방	24	ioy	gek	1z
+온누리피시방	24	im3	ge6	1z
+카페PC후 황성점	24	iqy	gm7	1z
+해피로PC방경주 황성점	24	in4	gfz	1z
+황성볼링장	25	idt	gd6	1z
+리보이스당구장	26	irg	ggj	1z
+스포츠당구클럽	26	iki	gfw	1z
+유림당구장	26	inb	g66	1z
+제일당구장	26	ir5	goq	1z
+토마토당구클럽	26	k0h	h2p	1z
+특급당구장	26	i7f	gsa	1z
+하늘당구클럽	26	iwn	gpq	1z
+황성당구장	26	ioe	g2k	1z
+게임공간	27	in4	gfz	1z
+공차경주 황성점	29	ioy	gek	1z
+달리는커피 황성점	29	inl	gtj	1z
+댄싱컵경주 황성점	29	inb	g66	1z
+더벤티 황성점	29	iky	gdz	1z
+더치앤빈경주 황성점	29	ilz	g56	1z
+데이루트	29	jxh	gwm	1z
+두끼경주점더리터경주 황성점	29	igb	g5r	1z
+디저트39 황성점	29	ih0	gcb	1z
+마시그래이	29	ifi	g6i	1z
+메가엠지씨커피경주 황성점	29	ihz	ga6	1z
+모리커피경주 황성점	29	ikx	gcs	1z
+무근본다방경주점	29	id8	ggf	1z
+미드나이트	29	ilk	gcl	1z
+베네치아	29	iq5	gbs	1z
+별마루	29	ife	gu1	1z
+복이네	29	iit	gp7	1z
+북카페'알'	29	ik8	gf5	1z
+블루샥경주 황성점	29	iu8	gt6	1z
+삐또레	29	iik	g64	1z
+소디스에스프레소바 황성점	29	ii4	ggv	1z
+손가공방	29	igq	g93	1z
+수다야	29	j6p	ge9	1z
+슈만과클라라k	29	jn7	h3m	1z
+스웨덴양과점	29	iry	gfn	1z
+아마스빈	29	ik2	gd9	1z
+오스카데그레이	29	ik7	g2w	1z
+위스프레소	29	ire	gqt	1z
+유림커피	29	ir1	gb3	1z
+읍천리382경주 황성점	29	iff	g7u	1z
+이디야커피경주황성 롯데시네마점	29	jrh	gof	1z
+이디야커피황성유림점	29	it7	gf9	1z
+이디야황성휴포레점	29	j3s	gby	1z
+이루팜경주점	29	jvj	gqk	1z
+일리베로나102	29	it5	gen	1z
+지비컴퍼니메일빈24	29	iqu	gad	1z
+천씨씨커피	29	ij1	gpg	1z
+카페;황성	29	ij2	gai	1z
+카페베네경주 황성점	29	ih0	gcb	1z
+카페베리스	29	itf	gqr	1z
+카페인중독경주 황성점	29	ih8	g9e	1z
+카페정키	29	irg	ggj	1z
+카페호누	29	iy7	gmc	1z
+커피공방원다방	29	iqo	gc0	1z
+커피뉴빈	29	ipj	gb5	1z
+커피샵	29	j19	gpu	1z
+커피안단테	29	ipm	gn6	1z
+커피특별시경주 황성점	29	ij4	fxp	1z
+커피플레이스 황성점	29	imr	g4t	1z
+커피하루	29	hnu	gmv	1z
+커피한잔	29	iic	gdv	1z
+컴포즈커피 황성점	29	il9	g9v	1z
+컴포즈커피경주 롯데시네마점	29	jqb	gmp	1z
+텐퍼센트경주카페	29	ii1	gbi	1z
+텐퍼센트커피힐스테이트 황성점	29	j6o	gtl	1z
+팝핑빈	29	ipb	gkv	1z
+헌터스커피경주점	29	iu8	gt6	1z
+황성상점	29	ikl	g90	1z
+휴먼테크	29	igk	g4r	1z
+XG노래방	23	gq5	gr4	20
+궁전노래연습장	23	gp8	gsk	20
+보이스코인동전노래연습장	23	gw8	gaq	20
+랭커PC경주점	24	gtd	gb9	20
+고인돌당구클럽	26	gq5	gbr	20
+나봉상점	29	gqf	ghb	20
+나우커피경주 중앙점	29	gr2	gej	20
+남산서가	29	gra	gd6	20
+다락베어	29	gp5	gvp	20
+더벤티경주 중앙점	29	gsx	ga8	20
+더안	29	gmr	glm	20
+드롭탑경주노동점	29	gt9	gaq	20
+르땅고뒤샤	29	gp9	ga5	20
+리프커피	29	gwk	ge4	20
+릿	29	gnt	gq7	20
+모리커피경주 중앙점	29	gwx	gcn	20
+무드밋	29	gq8	gou	20
+뭉	29	gpi	h33	20
+별카페	29	gt9	gj2	20
+보우하사	29	gsh	grc	20
+부루네	29	gu8	gc3	20
+빽다방경주 로데오점	29	gwf	ga9	20
+산호다방	29	gt8	gii	20
+삼경	29	gp6	gxh	20
+소하책방	29	gr6	hgz	20
+송화다방	29	gtr	gi9	20
+스윗문	29	gtg	gdq	20
+스윗하비	29	gpf	gl2	20
+스펑크커피	29	gtn	hgz	20
+신천지다방	29	gt3	ghf	20
+신형섭커피	29	gsc	gei	20
+연화	29	gsh	gpk	20
+워터도트	29	gp5	gto	20
+이너프레소에스프레소바	29	gp1	gdz	20
+정상에서	29	gp7	gqv	20
+카페66℃	29	gru	gcr	20
+캔모아	29	gu8	gc3	20
+커피업	29	gsp	gxp	20
+커피템플경주	29	gn6	gil	20
+컴포즈커피경주황오점	29	gw8	gaq	20
+프리제커피브루어스	29	gsv	gqh	20
+피에모	29	gp8	gsk	20
+아모로소커피	29	eq2	dp0	21
