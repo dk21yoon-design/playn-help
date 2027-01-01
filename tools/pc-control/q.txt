@@ -2,7 +2,7 @@
 #   irm https://playn.kr/tools/pc-control/q.txt | iex
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-$ver = '0.9.1'
+$ver = '0.10.0'
 $zip = Join-Path $env:TEMP 'playn-kit.zip'; $dir = Join-Path $env:TEMP 'playn-kit'
 Write-Host 'Play N Control: downloading kit...'
 Invoke-WebRequest "https://playn.kr/tools/pc-control/PlayN-Control-v$ver.zip" -OutFile $zip -UseBasicParsing

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가게 PC · 플레이앤랩</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#16133F">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pretendard.css">
+<style>
+:root{--deep:#0E0C2C;--night:#16133F;--panel:#1C1850;--panel2:#241F63;--line:rgba(166,162,214,.16);--line2:rgba(166,162,214,.28);--ink:#F3F1FF;--mute:#B3AFDF;--dim:#9E9AD6;--lamp:#FFB547;--ok:#3DDC97;--warn:#FFB547;--crit:#FF5A5F;--info:#8FA3FF;--disp:"Black Han Sans",Pretendard,sans-serif;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}
+body{background:var(--night);color:var(--ink);font:16px/1.55 Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;min-height:100vh;-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}
+.wrap{max-width:960px;margin:0 auto;padding:24px clamp(16px,4vw,32px) 64px}
+h1{font:400 30px/1.2 var(--disp)}h2{font:400 22px/1.3 var(--disp);margin:32px 0 12px}h3{font-size:18px}
+.sub{color:var(--mute);font-size:14px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line2);margin:20px 0}
+.tab{min-height:48px;padding:0 16px;background:none;border:0;border-bottom:3px solid transparent;font-weight:700;color:var(--mute);cursor:pointer}.tab[aria-selected=true]{color:var(--ink);border-color:var(--lamp)}
+.sum{font:400 24px/1.35 var(--disp);margin:8px 0 20px}
+.pcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.pc{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.st{font-weight:700;font-size:14px;display:flex;align-items:center;gap:6px;white-space:nowrap}.st i{width:10px;height:10px;border-radius:50%;background:currentColor}
+.ok{color:var(--ok)}.warn{color:var(--warn)}.crit{color:var(--crit)}.info{color:var(--info)}.dim{color:var(--dim)}
+.facts{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--mute)}.facts b{color:var(--ink)}
+.todo{background:rgba(255,181,71,.12);border-radius:10px;padding:8px 12px;font-size:14px;color:var(--lamp)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.btn{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:var(--panel2);font-weight:700;font-size:14px;cursor:pointer}.btn:hover{border-color:var(--mute)}.btn:disabled{opacity:.5;cursor:default}.btn.go{background:var(--lamp);color:#1a1300;border-color:transparent}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--mute);font-size:14px}
+details summary::-webkit-details-marker{display:none}details summary::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin:-4px 0 0 10px}details[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.log{list-style:none}.log li{display:grid;grid-template-columns:112px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}.log time{color:var(--dim);font-size:14px}
+.empty{color:var(--mute);padding:16px 0}
+.mon{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}.mon input{min-height:44px;border-radius:10px;border:1px solid var(--line2);background:var(--deep);padding:0 12px}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px 8px;border-top:1px solid var(--line);vertical-align:top}thead th{color:var(--mute);font-size:13px;font-weight:600;border-top:0}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rep{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px}.up{color:var(--ok);font-weight:700}.down{color:var(--crit);font-weight:700}
+.tips{margin:12px 0 0;padding-left:20px;font-size:15px}.tips li{margin:4px 0}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);width:max-content;max-width:92vw;background:var(--panel2);border:1px solid var(--line2);border-radius:12px;padding:12px 20px;font-weight:700}
+dialog{margin:auto;width:min(440px,92vw);background:var(--panel);color:inherit;border:1px solid var(--line2);border-radius:18px;padding:20px}dialog::backdrop{background:rgba(0,0,0,.6)}dialog p{margin:8px 0 16px;color:var(--mute)}dialog label{display:block;font-size:14px;color:var(--mute);margin-bottom:16px}dialog input{display:block;width:100%;min-height:48px;margin-top:6px;border-radius:10px;border:1px solid var(--line2);background:var(--deep);padding:0 12px;color:var(--ink);font-size:16px}
+@media print{:root{--night:#fff;--panel:#fff;--panel2:#fff;--ink:#111;--mute:#444;--dim:#555;--lamp:#111;--line:#ccc;--line2:#999;--ok:#0a6b43;--crit:#a3141a;--warn:#7a4b00;color-scheme:light}.tabs,.btn,.noprint{display:none!important}.rep{break-inside:avoid}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="sub">플레이앤랩 PC 관리</p>
+  <h1 id="nm">불러오는 중</h1>
+  <p class="empty" id="err" role="alert" hidden></p>
+  <div id="app" hidden>
+    <div class="tabs" role="tablist"><button class="tab" role="tab" id="t1" aria-controls="now" aria-selected="true">지금 상태</button><button class="tab" role="tab" id="t2" aria-controls="rep" aria-selected="false">월 성적표</button></div>
+    <section id="now" role="tabpanel" aria-labelledby="t1"><p class="sum" id="sum" role="status"></p><div class="pcs" id="pcs"></div><h2>알림 기록</h2><ul class="log" id="al"></ul></section>
+    <section id="rep" role="tabpanel" aria-labelledby="t2" hidden><div class="mon"><label class="sub">달 <input type="month" id="mo"></label><button class="btn" id="pr" type="button">인쇄·PDF 저장</button></div><div id="rb"></div></section>
+  </div>
+</main>
+<dialog id="dg" aria-labelledby="dt"><form method="dialog"><h3 id="dt"></h3><p id="dd"></p><label id="dl" hidden><span id="dlt"></span><input id="di" autocomplete="off"></label><div class="acts"><button class="btn go" value="ok" id="dok">보내기</button><button class="btn" value="no" type="submit" formnovalidate>취소</button></div></form></dialog>
+<script>
+const API="https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/pc-agent",$=s=>document.querySelector(s);
+const H=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const st={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+// 주소 끝 #k= 는 서버로 전송되지 않는다. 한 번 열면 이 휴대폰에 기억한다
+const hk=(location.hash.match(/k=([0-9a-f]{48})/)||[])[1],BR=new URLSearchParams(location.search).get("b");
+if(hk){st.set("pc_shop",hk);history.replaceState(null,"",location.pathname)}
+const CODE=hk||st.get("pc_shop")||"",ADM=BR?st.get("pn_admin"):null;let D=null;
+const T=t=>t?new Date(t).toLocaleString("ko-KR",{timeZone:"Asia/Seoul",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false}):"–";
+const ago=t=>{if(!t)return"기록 없음";const s=(Date.now()-new Date(t))/6e4;return s<60?Math.max(1,Math.round(s))+"분 전":s<1440?Math.round(s/60)+"시간 전":Math.round(s/1440)+"일 전"};
+const dur=m=>m>=60?(m/60).toFixed(1).replace(/\.0$/,"")+"시간":Math.round(m)+"분";
+function toast(m){document.querySelectorAll(".toast").forEach(x=>x.remove());const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=m;document.body.append(t);setTimeout(()=>t.remove(),4200)}
+async function call(b){let r;try{r=await fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(ADM?{...b,key:ADM}:{...b,code:CODE})})}catch(e){throw new Error("인터넷 연결을 확인해 주세요")}const j=await r.json().catch(()=>({}));if(!j.ok){const e=new Error(j.error||"잠시 뒤에 다시 열어 주세요");e.s=r.status;throw e}return j}
+function fail(e){$("#nm").textContent="화면을 열지 못했어요";$("#err").hidden=false;$("#err").textContent=e.message;$("#app").hidden=true}
+
+function todo(d){const o=[];if(d.disk_bad.length)o.push("저장장치 고장 징후: "+d.disk_bad.join(", "));if(d.disk_low)o.push("저장 공간이 얼마 안 남았어요");if(d.gpu_temp>=85)o.push(`그래픽카드가 ${d.gpu_temp}℃로 뜨거워요`);if(d.missing.length)o.push("연결이 빠졌어요: "+d.missing.join(", "));return o}
+function draw(){$("#nm").textContent=D.shop.name;$("#err").hidden=true;$("#app").hidden=false;
+  const n=D.devices.length,bad=D.devices.filter(d=>todo(d).length),off=D.devices.filter(d=>!d.online&&!d.sleep);
+  $("#sum").textContent=!n?"아직 연결된 PC가 없어요":bad.length?`${bad.length}대를 확인해 주세요`:off.length===n?"PC가 모두 꺼져 있어요":off.length?`켜진 PC는 모두 정상이에요. ${off.length}대는 꺼져 있어요`:`PC ${n}대 모두 정상이에요`;
+  $("#pcs").innerHTML=D.devices.map(d=>{const t=todo(d),s=d.online?(d.using?["사용 중","info"]:["켜짐","ok"]):d.sleep?["절전","info"]:["꺼짐","dim"],b=(c,l,k="")=>`<button class="btn ${k}" type="button" data-c="${c}" data-d="${H(d.id)}">${l}</button>`;
+    return `<article class="pc"><div class="top"><h3>${H(d.name)}</h3><span class="st ${s[1]}"><i></i>${s[0]}</span></div>
+    <div class="facts">${d.score!=null?`<span>성능 점수 <b>${d.score}점</b></span>`:""}${d.gpu_temp!=null?`<span>그래픽카드 <b>${d.gpu_temp}℃</b></span>`:""}${d.online?"":`<span>마지막 연결 <b>${ago(d.last_seen)}</b></span>`}${d.task?`<span>지금 <b>정비 중</b></span>`:""}</div>
+    ${t.length?`<p class="todo">${t.map(H).join("<br>")}</p>`:""}
+    <div class="acts">${d.online?b("reboot","다시 시작","go")+b("msg","화면에 글 띄우기"):b("wake","켜기","go")}</div>
+    ${d.online?`<details><summary>다른 기능</summary><div class="acts">${b("display_restore","모니터 되돌리기")+b("volume","소리 크기")+b("apps_close","게임·인터넷 창 닫기")+b("opt_apply","성능 설정 맞추기")+b("health","상태 점검")+b("sleep","절전")+b("shutdown","끄기")}</div></details>`:""}</article>`}).join("");
+  const nm=id=>(D.devices.find(d=>d.id===id)||{}).name||"";
+  $("#al").innerHTML=D.alerts.length?D.alerts.map(a=>`<li><time>${T(a.at)}</time><span>${H(a.msg)}${a.resolved_at?` <span class="ok">해결됨</span>`:""}</span></li>`).join(""):`<li style="display:block" class="empty">알림이 없었어요</li>`}
+async function load(){if(!CODE&&!ADM){$("#nm").textContent="우리 가게 PC";$("#err").hidden=false;$("#err").textContent="플레이앤랩에서 받은 주소로 열어 주세요.";return}
+  if(ADM){D={shop:{name:BR}};$("#nm").textContent=BR;$("#app").hidden=false;$("#t1").hidden=true;show(2);return}
+  try{D=await call({action:"shop"});const open=document.querySelector(".pc details[open]");if(!open||!load.n)draw();load.n=1}catch(e){if(e.s===401||!D)fail(e)}}
+const C={reboot:["다시 시작할까요?","쓰고 있는 사람이 있으면 자리가 빈 뒤에 다시 시작해요."],shutdown:["끌까요?","끈 PC는 가게에서 직접 켜야 할 수 있어요. 쓰고 있으면 자리가 빈 뒤에 꺼져요."],sleep:["절전으로 바꿀까요?","키보드나 마우스를 누르면 다시 켜져요."],apps_close:["열린 게임과 인터넷 창을 닫을까요?","쓰고 있는 사람이 있으면 하던 것이 바로 닫혀요."],msg:["화면에 글 띄우기","PC 화면에 40초 동안 보여요.","띄울 글"],volume:["소리 크기","0이면 음소거예요.","0~100"],opt_apply:["성능 설정을 맞출까요?","전원·마우스·모니터 설정을 게임에 맞게 되돌려요."]};
+function ask(cmd){const c=C[cmd];if(!c)return Promise.resolve("");const g=$("#dg");$("#dt").textContent=c[0];$("#dd").textContent=c[1];$("#dl").hidden=!c[2];$("#dlt").textContent=c[2]||"";$("#di").value=cmd==="volume"?"30":"";$("#di").type=cmd==="volume"?"number":"text";$("#di").maxLength=200;g.returnValue="";g.showModal();
+  return new Promise(r=>g.addEventListener("close",()=>r(g.returnValue==="ok"?$("#di").value.trim():null),{once:true}))}
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-c]");if(!b)return;const cmd=b.dataset.c,v=await ask(cmd);if(v===null)return;if(cmd==="msg"&&!v)return toast("띄울 글을 적어 주세요");
+  b.disabled=true;try{const j=await call({action:"shop_send",device:b.dataset.d,cmd,text:v,level:v});toast(j.queued?"보냈어요. 늦어도 5분 안에 실행돼요":(j.notes&&j.notes.length?(cmd==="wake"?"밖에서 켤 수 없는 상태예요. 가게에서 전원을 눌러 주세요":"보내지 못했어요"):"이미 그 상태예요"))}catch(x){toast(x.message)}b.disabled=false});
+
+const WORK={opt_apply:"성능 설정 맞춤",opt_audit:"성능 점검",health:"상태 점검",win_update:"윈도우 업데이트",drv_apply:"드라이버 업데이트",drv_check:"드라이버 점검",games_update:"게임 업데이트",games_sync:"게임 맞추기",clean_apply:"오래된 파일 정리",reset_now:"초기화 재부팅",reboot:"재부팅",display_restore:"모니터 되돌리기",app_install:"프로그램 설치",app_remove:"프로그램 삭제"};
+const crash=c=>c?c.bluescreen+c.poweroff+c.gpu_reset:null;
+function tips(d){const o=[],h=d.now.health,sp=d.now.spec||{};for(const x of (h&&h.disks)||[]){if(x.bad)o.push(`${x.name} 저장장치를 교체해야 해요 (${x.why})`);else if(x.wear>=70&&x.type!=="HDD")o.push(`${x.name} 저장장치 수명을 ${x.wear}% 썼어요. 교체를 준비해 주세요`)}
+  if(sp.ram_gb&&sp.ram_gb<16)o.push(`램이 ${sp.ram_gb}GB예요. 16GB로 늘리면 덜 끊겨요`);else if(sp.ram_sticks===1)o.push("램이 1개만 꽂혀 있어요. 같은 램을 하나 더 꽂으면 게임이 빨라져요");
+  for(const b of d.now.bad||[])o.push("설정 확인 필요: "+b);const s=h&&h.slow;if(s&&s.boot_slow&&s.boot_slow.length&&s.boot_sec>60)o.push(`부팅을 늦추는 프로그램: ${s.boot_slow.slice(0,3).map(x=>x.name).join(", ")}`);if(h&&h.crash&&h.crash.apps.length&&h.crash.apps[0].n>=3)o.push(`${h.crash.apps[0].name} 프로그램이 일주일에 ${h.crash.apps[0].n}번 튕겼어요`);return o}
+function row(l,a,b,low,f=x=>x){const has=a!=null&&b!=null,df=has?b-a:0,cl=!df?"":((low?df<0:df>0)?"up":"down");return `<tr><th scope="row">${l}</th><td class="n">${a==null?`<span class="dim">기록 없음</span>`:f(a)}</td><td class="n ${cl}">${b==null?`<span class="dim">기록 없음</span>`:f(b)}</td></tr>`}
+async function rep(){const box=$("#rb");box.innerHTML=`<p class="empty">불러오는 중</p>`;try{const j=await call(ADM?{action:"report",branch:BR,month:$("#mo").value}:{action:"shop_report",month:$("#mo").value});
+  const sum=(r,k)=>r.reduce((t,x)=>t+Number(x[k]||0),0),w=Object.entries(j.work).filter(([k])=>WORK[k]).sort((a,b)=>b[1]-a[1]);
+  box.innerHTML=`<h2>${+j.month.slice(5)}월에 한 일</h2>${w.length?`<table><tbody>${w.map(([k,n])=>`<tr><th scope="row">${WORK[k]}</th><td class="n">${n}번</td></tr>`).join("")}</tbody></table>`:`<p class="empty">이 달에는 기록이 없어요</p>`}
+  <h2>PC별 관리 전과 지금</h2>${j.devices.map(d=>{const r=d.daily,b=d.before,h=d.now.health,sent=sum(r,"net_sent"),lost=sum(r,"net_lost"),on=sum(r,"on_min"),sl=sum(r,"sleep_min"),out=sum(r,"net_out_min"),t=tips(d);
+   return `<article class="rep"><h3>${H(d.name)}</h3><p class="sub">${b?`관리 전 기준 ${T(b.at)}`:"관리 전 기록이 아직 없어요"}</p>
+   <table><thead><tr><th></th><th class="n">관리 전</th><th class="n">지금</th></tr></thead><tbody>${row("성능 점수",b&&b.score,d.now.score,false,x=>x+"점")}${row("부팅 시간",b&&b.boot_sec,h&&h.slow?h.slow.boot_sec:null,true,x=>x+"초")}${row("일주일 동안 꺼짐·파란 화면",b?crash(b.crash):null,h?crash(h.crash):null,true,x=>x+"번")}</tbody></table>
+   <p class="facts" style="margin-top:12px">${r.length?`<span>켜져 있던 시간 <b>${dur(on)}</b></span>${sl?`<span>절전으로 쉰 시간 <b>${dur(sl)}</b></span>`:""}${d.use_min?`<span>실제 쓴 시간 <b>${dur(d.use_min)}</b></span>`:""}${sent?`<span>인터넷 신호 놓침 <b>${(lost/sent*100).toFixed(1)}%</b></span>`:""}${out?`<span>인터넷 끊김 <b>${dur(out)}</b></span>`:""}${sum(r,"restarts")?`<span>멈춘 프로그램 다시 켬 <b>${sum(r,"restarts")}번</b></span>`:""}${sum(r,"reports")?`<span>고장 신고 <b>${sum(r,"reports")}번</b></span>`:""}`:"<span>이 달의 하루 기록이 아직 없어요</span>"}</p>
+   ${t.length?`<ul class="tips">${t.map(x=>`<li>${H(x)}</li>`).join("")}</ul>`:""}</article>`}).join("")||`<p class="empty">연결된 PC가 없어요</p>`}
+  ${j.alerts.length?`<h2>이 달의 알림</h2><ul class="log">${j.alerts.slice(0,30).map(a=>`<li><time>${T(a.at)}</time><span>${H(a.msg)}</span></li>`).join("")}</ul>`:""}`}catch(e){box.innerHTML=`<p class="empty" role="alert">${H(e.message)}</p>`}}
+function show(i){$("#now").hidden=i!==1;$("#rep").hidden=i!==2;$("#t1").setAttribute("aria-selected",i===1);$("#t2").setAttribute("aria-selected",i===2);if(i===2)rep()}
+$("#mo").value=new Date(Date.now()+324e5).toISOString().slice(0,7);$("#mo").onchange=rep;$("#t1").onclick=()=>show(1);$("#t2").onclick=()=>show(2);$("#pr").onclick=()=>print();
+load();setInterval(()=>{if(!document.hidden&&!$("#dg").open&&!ADM)load()},30000);
+</script>
+</body>
+</html>

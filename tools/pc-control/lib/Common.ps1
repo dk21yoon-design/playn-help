@@ -3,7 +3,7 @@ $script:PN_ROOT  = 'C:\ProgramData\PlayN'
 $script:PN_BIN   = Join-Path $PN_ROOT 'bin'
 $script:PN_STATE = Join-Path $PN_ROOT 'state'
 $script:PN_LOG   = Join-Path $PN_ROOT 'logs'
-$script:PN_VER   = '0.9.1'
+$script:PN_VER   = '0.10.0'
 $script:PN_API_DEFAULT = 'https://bjrgtoyjrggxmdexnwib.supabase.co/functions/v1/pc-agent'
 
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -58,6 +58,13 @@ function Invoke-PNUserTask([string]$Action, [hashtable]$ArgsIn = @{}, [int]$Time
   }
   Remove-Item $req -Force -ErrorAction SilentlyContinue
   return [pscustomobject]@{ ok = $false; out = '화면 도우미가 응답하지 않아요 (사용자 로그인 상태 확인)' }
+}
+
+# 손님 계정에서 도는 프로그램(도우미 창·화면 도우미)이 에이전트에게 알릴 일을 파일로 남긴다. 에이전트가 5초 안에 서버로 보낸다
+function Write-PNEvt([string]$Kind, [string]$Msg) {
+  $n = Join-Path $PN_STATE ('evt-' + [guid]::NewGuid().ToString('N'))
+  @{ kind = $Kind; msg = $Msg; at = (Get-Date).ToUniversalTime().ToString('o') } | ConvertTo-Json -Compress | Set-Content "$n.tmp" -Encoding UTF8
+  Move-Item "$n.tmp" "$n.json" -Force
 }
 
 # 이 PC가 공유기 없이 인터넷에 직접 물려 있는지 (사설 대역이 아닌 IPv4 주소가 있으면 직접 연결)

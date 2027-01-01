@@ -119,10 +119,11 @@ $FIX = @{
         </Grid></Border>
       </StackPanel>
       <Grid Grid.Row="2" Margin="8,10,0,0">
-        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
         <TextBlock x:Name="Msg" FontSize="17" Foreground="{StaticResource Lamp}" Text="필요한 것을 눌러 주세요" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/>
         <TextBlock x:Name="Spec" Grid.Column="1" FontSize="14" Foreground="{StaticResource Mute}" VerticalAlignment="Center" Margin="12,0,12,0"/>
-        <Button x:Name="Boot" Grid.Column="2" Style="{StaticResource Tile}" FontSize="14" FontWeight="Normal" Margin="0" Height="36" Width="150" Content="컴퓨터 다시 시작"/>
+        <Button x:Name="Rep" Grid.Column="2" Style="{StaticResource Tile}" FontSize="14" Margin="0,0,8,0" Height="36" Width="120" Content="고장 신고"/>
+        <Button x:Name="Boot" Grid.Column="3" Style="{StaticResource Tile}" FontSize="14" FontWeight="Normal" Margin="0" Height="36" Width="150" Content="컴퓨터 다시 시작"/>
       </Grid>
       <Border x:Name="Fix" Grid.RowSpan="3" Background="#FA16133F" CornerRadius="14" Visibility="Collapsed" Padding="26,14">
         <DockPanel>
@@ -135,6 +136,16 @@ $FIX = @{
             <TextBlock x:Name="FixTitle" FontSize="28" FontWeight="Bold" Foreground="{StaticResource Lamp}"/>
             <TextBlock x:Name="FixDone" FontSize="17" Foreground="{StaticResource Ink}" Margin="0,8,0,8" TextWrapping="Wrap"/>
             <StackPanel x:Name="FixSteps"/>
+          </StackPanel>
+        </DockPanel>
+      </Border>
+      <Border x:Name="RepView" Grid.RowSpan="3" Background="#FA16133F" CornerRadius="14" Visibility="Collapsed" Padding="26,14">
+        <DockPanel>
+          <Button x:Name="RepClose" DockPanel.Dock="Bottom" Style="{StaticResource Tile}" Height="48" Width="200" Content="돌아가기"/>
+          <StackPanel>
+            <TextBlock Text="어떤 문제인가요?" FontSize="28" FontWeight="Bold" Foreground="{StaticResource Lamp}"/>
+            <TextBlock Text="누르면 이 자리 이름과 함께 바로 전달돼요" FontSize="17" Foreground="{StaticResource Ink}" Margin="0,8,0,12"/>
+            <UniformGrid x:Name="RepList" Columns="2"/>
           </StackPanel>
         </DockPanel>
       </Border>
@@ -180,7 +191,7 @@ $FIX = @{
 </Window>
 '@
 $w = [Windows.Markup.XamlReader]::Load((New-Object System.Xml.XmlNodeReader $x))
-$ui = @{}; 'Root','Bar','Close','Head','HeadSub','Spk','SpkSub','Vol','VolTxt','More','Mou','MouTxt','MouDef','Disp','Reset','Boot','Wifi','Info','Ask','Msg','TimeBox','TimeTxt','Ext','Fsnd','Finp','Ai','Spec','Fix','FixOk','FixBoot','FixAsk','FixTitle','FixDone','FixSteps','WifiView','QrBox','QrImg','WfHow','WfName','WfPw','MicTest','MicBar','MicTxt','Pick','PickClose','Outs','Ins','SndSet','View','Pic' | ForEach-Object { $ui[$_] = $w.FindName($_) }
+$ui = @{}; 'Root','Bar','Close','Head','HeadSub','Spk','SpkSub','Vol','VolTxt','More','Mou','MouTxt','MouDef','Disp','Reset','Boot','Wifi','Info','Ask','Msg','TimeBox','TimeTxt','Ext','Fsnd','Finp','Ai','Spec','Fix','FixOk','FixBoot','FixAsk','FixTitle','FixDone','FixSteps','Rep','RepView','RepClose','RepList','WifiView','QrBox','QrImg','WfHow','WfName','WfPw','MicTest','MicBar','MicTxt','Pick','PickClose','Outs','Ins','SndSet','View','Pic' | ForEach-Object { $ui[$_] = $w.FindName($_) }
 $tile = $w.FindResource('Tile')
 $script:busy = $false; $script:headDev = $null; $script:spkDev = $null; $script:headMic = $null
 function Say([string]$t) { $ui.Msg.Text = $t }
@@ -311,7 +322,7 @@ function Restore-Display {
 
 $ui.Bar.Add_MouseLeftButtonDown({ $w.DragMove() })
 $ui.Close.Add_Click({ $w.Close() })
-$w.Add_KeyDown({ param($s, $e) if ($e.Key -eq 'Escape') { if ($ui.View.Visibility -eq 'Visible') { $ui.View.Visibility = 'Collapsed' } elseif ($ui.WifiView.Visibility -eq 'Visible') { $ui.WifiView.Visibility = 'Collapsed' } elseif ($ui.Fix.Visibility -eq 'Visible') { $ui.Fix.Visibility = 'Collapsed' } elseif ($ui.Pick.Visibility -eq 'Visible') { Stop-Mic ''; $ui.Pick.Visibility = 'Collapsed' } else { $w.Close() } } })
+$w.Add_KeyDown({ param($s, $e) if ($e.Key -eq 'Escape') { if ($ui.RepView.Visibility -eq 'Visible') { $ui.RepView.Visibility = 'Collapsed' } elseif ($ui.View.Visibility -eq 'Visible') { $ui.View.Visibility = 'Collapsed' } elseif ($ui.WifiView.Visibility -eq 'Visible') { $ui.WifiView.Visibility = 'Collapsed' } elseif ($ui.Fix.Visibility -eq 'Visible') { $ui.Fix.Visibility = 'Collapsed' } elseif ($ui.Pick.Visibility -eq 'Visible') { Stop-Mic ''; $ui.Pick.Visibility = 'Collapsed' } else { $w.Close() } } })
 $w.Add_Activated({ Sync-Sound; Show-Mouse; Show-Time })   # 헤드셋을 꽂았다 뺐을 때 창으로 돌아오면 다시 읽는다
 $ui.View.Add_MouseLeftButtonDown({ $ui.View.Visibility = 'Collapsed' })
 $ui.Head.Add_Click({ Use-Device $script:headDev $script:headMic })
@@ -354,9 +365,23 @@ $ui.Info.Add_Click({
 })
 $ui.Ask.Add_Click({ Open-Kakao '카카오톡 채널을 열었어요' })
 $ui.Boot.Add_Click({ Ask-Boot })
+# 고장 신고: 고른 증상을 파일로 남기면 에이전트가 바로 서버로 보낸다. 같은 사람이 계속 누르지 않게 1분에 한 번만 받는다
+$script:repAt = [datetime]::MinValue
+foreach ($r in '컴퓨터가 느리거나 멈춰요', '게임이 안 켜져요', '소리·마이크가 안 돼요', '모니터가 안 나와요', '키보드·마우스가 안 돼요', '인터넷이 안 돼요', '자리로 와 주세요', '다른 문제예요') {
+  $b = New-Object Windows.Controls.Button; $b.Style = $tile; $b.FontSize = 19; $b.Height = 82; $b.Margin = '6'; $b.Content = $r
+  $b.Add_Click({
+      $ui.RepView.Visibility = 'Collapsed'
+      if (((Get-Date) - $script:repAt).TotalSeconds -lt 60) { Say '방금 신고를 보냈어요. 1분 뒤에 다시 보낼 수 있어요'; return }
+      try { Write-PNEvt 'report' "$($this.Content)"; $script:repAt = Get-Date; Say '신고를 보냈어요. 급하면 카카오톡으로도 알려 주세요' } catch { Say '신고를 보내지 못했어요. 카카오톡으로 알려 주세요' }
+    })
+  [void]$ui.RepList.Children.Add($b)
+}
+$ui.Rep.Add_Click({ $ui.RepView.Visibility = 'Visible' })
+$ui.RepClose.Add_Click({ $ui.RepView.Visibility = 'Collapsed' })
 
 $script:branch = ''
 Sync-Sound; Show-Mouse; Show-Time
+if ($ShotView -eq 'report') { $ui.RepView.Visibility = 'Visible' }
 if ($ShotView -eq 'pick') { $ui.Pick.Visibility = 'Visible' }
 if ($ShotView -like 'fix-*') { Show-Fix ($ShotView -replace '^fix-', '') '' } elseif ($ShotView -eq 'wifi') { Show-Wifi }
 if ($Shot) {

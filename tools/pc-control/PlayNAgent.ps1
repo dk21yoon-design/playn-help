@@ -6,15 +6,34 @@ $ErrorActionPreference = 'Continue'
 . (Join-Path $PSScriptRoot 'lib\Optimize.ps1')
 . (Join-Path $PSScriptRoot 'lib\Clean.ps1')
 . (Join-Path $PSScriptRoot 'lib\Remote.ps1')
+. (Join-Path $PSScriptRoot 'lib\Health.ps1')
 
 $cfg = Get-PNConfig
 $pub = Get-PNPublicConfig
 New-Item -ItemType Directory -Path $PN_STATE -Force | Out-Null
 $KNOWN_GAMES = @('League of Legends', 'VALORANT-Win64-Shipping', 'TslGame', 'Overwatch', 'cs2', 'FC26', 'FCOnline', 'MapleStory', 'suddenattack', 'Lostark', 'eldenring', 'GTA5', 'r5apex', 'FortniteClient-Win64-Shipping', 'TFT')
 $script:Room = $null; $script:Master = $null; $script:Respawn = $false; $script:WokeAt = $null; $script:HelperKick = [datetime]::MinValue; $script:GuideV = ''
+$script:Beat = 300; $script:WatchJson = ''; $script:NetAt = [datetime]::MinValue
 
 function Send-Event([string]$kind, [string]$msg, $data = $null) {
   try { Invoke-PNApi @{ action = 'event'; kind = $kind; msg = $msg; data = $data } $cfg | Out-Null } catch { Write-PNLog "event 실패: $_" }
+}
+
+# 손님 고장 신고·프로그램 자동 다시 켜기 기록을 서버로 보낸다 (손님 계정이 쓴 파일이라 종류와 길이를 거른다)
+function Send-PNEvtFiles {
+  foreach ($f in @(Get-ChildItem $PN_STATE -Filter 'evt-*.json' -ErrorAction SilentlyContinue | Select-Object -First 10)) {
+    try {
+      if ($f.Length -lt 4096) {
+        $j = Get-Content $f.FullName -Raw -Encoding UTF8 | ConvertFrom-Json; $m = "$($j.msg)"; if ($m.Length -gt 200) { $m = $m.Substring(0, 200) }
+        if (@('report', 'watch', 'watch_fail') -contains "$($j.kind)" -and $m) { Invoke-PNApi @{ action = 'event'; kind = "$($j.kind)"; msg = $m; data = @{ at = "$($j.at)" } } $cfg | Out-Null }
+      }
+      Remove-Item $f.FullName -Force
+    } catch {
+      # 인터넷이 끊겨 못 보낸 것은 하루까지 두었다가 다시 보낸다
+      if ($f.LastWriteTime -lt (Get-Date).AddDays(-1)) { Remove-Item $f.FullName -Force -ErrorAction SilentlyContinue }
+      return
+    }
+  }
 }
 
 # ── 부팅 직후 1회
@@ -68,6 +87,10 @@ function Get-Status {
   if (Test-Path $rf) { try { $s.remote = Get-Content $rf -Raw -Encoding UTF8 | ConvertFrom-Json } catch { } }
   $of = Join-Path $PN_STATE 'opt.json'
   if (Test-Path $of) { try { $s.opt = Get-Content $of -Raw -Encoding UTF8 | ConvertFrom-Json } catch { } }
+  $hf = Join-Path $PN_STATE 'health.json'
+  if (Test-Path $hf) { try { $s.health = Get-Content $hf -Raw -Encoding UTF8 | ConvertFrom-Json } catch { } }
+  $s.net_q = Read-PNNet
+  try { $pm = Test-PNPeri; if ($null -ne $pm) { $s.peri_missing = @($pm) } } catch { }
   try {
     $os = Get-CimInstance Win32_OperatingSystem
     $s.uptime_min = [int]((Get-Date) - $os.LastBootUpTime).TotalMinutes
@@ -172,6 +195,9 @@ function Invoke-Command1($c) {
       $others = @(Get-LocalUser | Where-Object { $_.Enabled -and $_.Name -ne $n } | ForEach-Object { $_.Name })
       return "$n 비밀번호 없앰 · 켜면 바로 로그인" + $(if ($others.Count) { " · 다른 계정: $($others -join ', ')" } else { '' })
     }
+    'peri_save' { return (Save-PNPeri) }
+    'apps_list' { $r = Invoke-PNUserTask 'apps_list' @{} 20; if (-not $r.ok) { throw $r.out }; return $r.out }
+    'update_hours' { . (Join-Path $PSScriptRoot 'lib\Update.ps1'); return (Set-PNUpdateHours ([int]$a.open) ([int]$a.close)) }
     'wol'    { Send-PNMagicPacket "$($a.mac)"; return "$($a.target) 켜기 신호 보냄" }
     'display_restore' { $r = Invoke-PNUserTask 'display_restore' @{} 40; if (-not $r.ok) { throw $r.out }; return $r.out }
     'display_save'    { $r = Invoke-PNUserTask 'display_save' @{} 40; if (-not $r.ok) { throw $r.out }; return $r.out }
@@ -203,7 +229,7 @@ $mac = if ($nic) { $nic.MacAddress } else { $null }
 $ip = if ($nic) { (Get-NetIPAddress -InterfaceIndex $nic.ifIndex -AddressFamily IPv4 -ErrorAction SilentlyContinue | Select-Object -First 1).IPAddress } else { $null }
 
 # 오래 걸리는 일(게임 업데이트·동기화·진단)은 따로 돌려서 상태 보고가 끊기지 않게 한다
-$LONG = @('games_update', 'games_sync', 'diag', 'opt_audit', 'opt_apply', 'frames', 'clean_scan', 'remote_install', 'remote_info', 'clean_apply', 'drv_check', 'drv_apply')
+$LONG = @('games_update', 'games_sync', 'diag', 'opt_audit', 'opt_apply', 'frames', 'clean_scan', 'remote_install', 'remote_info', 'clean_apply', 'drv_check', 'drv_apply', 'health', 'win_check', 'win_update', 'app_install', 'app_remove')
 $script:Jobs = @()
 $here = $PSScriptRoot
 
@@ -219,7 +245,7 @@ function Start-Long($cmd, $cargs) {
   $aj = if ($cargs) { $cargs | ConvertTo-Json -Compress -Depth 5 } else { '{}' }
   Start-Job -ArgumentList $here, $cmd, $aj, $mip, $game -ScriptBlock {
     param($here, $cmd, $argsJson, $mip, $game)
-    . (Join-Path $here 'lib\Common.ps1'); . (Join-Path $here 'lib\Games.ps1'); . (Join-Path $here 'lib\Optimize.ps1'); . (Join-Path $here 'lib\Clean.ps1'); . (Join-Path $here 'lib\Remote.ps1'); . (Join-Path $here 'lib\Drivers.ps1')
+    . (Join-Path $here 'lib\Common.ps1'); . (Join-Path $here 'lib\Games.ps1'); . (Join-Path $here 'lib\Optimize.ps1'); . (Join-Path $here 'lib\Clean.ps1'); . (Join-Path $here 'lib\Remote.ps1'); . (Join-Path $here 'lib\Drivers.ps1'); . (Join-Path $here 'lib\Health.ps1'); . (Join-Path $here 'lib\Update.ps1')
     $a = $argsJson | ConvertFrom-Json; $cfg = Get-PNConfig; $pub = Get-PNPublicConfig
     function Audit {
       $items = @(Get-PNOptMachine $pub.games_root); $note = ''
@@ -230,6 +256,14 @@ function Start-Long($cmd, $cargs) {
       $f.text + $note
     }
     switch ($cmd) {
+      'health' {
+        $h = Get-PNHealth; $h | ConvertTo-Json -Depth 6 -Compress | Set-Content (Join-Path $PN_STATE 'health.json') -Encoding UTF8
+        Format-PNHealth $h
+      }
+      'win_check' { Get-PNWinUpdateReport }
+      'win_update' { Install-PNWinUpdates }
+      'app_install' { Invoke-PNApp "$($a.app)" 'install' }
+      'app_remove' { Invoke-PNApp "$($a.app)" 'uninstall' }
       'drv_check' { Get-PNDriverReport }
       'drv_apply' { Install-PNDriverUpdates }
       'games_update' {
@@ -292,11 +326,15 @@ while ($true) {
         Start-ScheduledTask -TaskPath '\PlayN\' -TaskName 'UserHelper'
       } catch { Write-PNLog "화면 도우미 다시 띄우기 실패: $_" }
     }
-    $st.beat_sec = 300
+    $st.beat_sec = $script:Beat
     try { $st.net = (@(Get-NetConnectionProfile | ForEach-Object { "$($_.NetworkCategory)" }) -join ','); $st.public_lan = (Test-PNPublicLan) } catch { }
     $st.task = @($script:Jobs | ForEach-Object { $_.cmd }) -join ','
     $r = Invoke-PNApi @{ action = 'beat'; ver = $PN_VER; mode = $mode; status = $st; mac = $mac; lan_ip = $ip; guide_v = $script:GuideV } $cfg
     $script:Room = $r.room; $script:Master = $r.master; $fail = 0; $fast = [bool]$r.fast
+    Clear-PNNet; if ($r.beat) { $script:Beat = [math]::Max(60, [math]::Min(300, [int]$r.beat)) }
+    # 꺼지면 다시 켤 프로그램 목록 (관제실에서 정한다). 화면 도우미가 읽어서 지킨다
+    $wj = ConvertTo-Json @($r.watch | Where-Object { $_ }) -Depth 3 -Compress
+    if ($wj -ne $script:WatchJson) { Set-Content (Join-Path $PN_STATE 'watch.json') -Value $wj -Encoding UTF8; $script:WatchJson = $wj }
     # 손님 도우미 창이 읽는 파일 (지점 안내, 이용 시간, PC 사양). state 폴더는 손님 계정도 읽을 수 있다
     try {
       if ($r.guide) { ($r.guide | ConvertTo-Json -Depth 8) | Set-Content (Join-Path $PN_STATE 'guide.json') -Encoding UTF8; $script:GuideV = "$($r.guide.v)" }
@@ -326,17 +364,19 @@ while ($true) {
     if ($fail -le 3 -or $fail % 30 -eq 0) { Write-PNLog "서버 연결 실패($fail): $_" }
   }
   # 평소 5분, 관제실 화면이 열려 있거나 명령 직후·작업 중엔 15초, 서버가 안 잡히면 5분
-  $wait = $(if ($fail -gt 5) { 300 } elseif ($fast -or (Get-Date) -lt $burstUntil -or $script:Jobs.Count) { 15 } else { 300 })
+  $wait = $(if ($fail -gt 5) { 300 } elseif ($fast -or (Get-Date) -lt $burstUntil -or $script:Jobs.Count) { 15 } else { $script:Beat })
   # 5초씩 끊어 기다린다. 시계가 갑자기 뛰었으면 절전에서 깨어난 것이라 바로 보고하고 화면을 켠다
   $t0 = Get-Date; $prev = $t0
   while (((Get-Date) - $t0).TotalSeconds -lt $wait) {
     Start-Sleep -Seconds 5; $nowT = Get-Date
     if (($nowT - $prev).TotalSeconds -gt 60) {
-      Write-PNLog '절전에서 깨어남'; $burstUntil = $nowT.AddMinutes(3); $script:WokeAt = $nowT
+      Write-PNLog '절전에서 깨어남'; $burstUntil = $nowT.AddMinutes(3); $script:WokeAt = $nowT; Reset-PNNetMiss
       try { [void](Invoke-PNUserTask 'screen_on' @{} 15) } catch { }
       Start-Sleep -Seconds 10   # 랜이 다시 붙을 시간
       break
     }
     $prev = $nowT
+    Send-PNEvtFiles
+    if (($nowT - $script:NetAt).TotalSeconds -ge 30) { $script:NetAt = $nowT; try { Update-PNNet } catch { } }
   }
 }
