@@ -14,7 +14,9 @@ const C=["#E4572E","#1557FF","#8A3FFC","#007A45"],D0=["노원","부평","수원"
 let shown=0;new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();shown=1;map()}},{threshold:.45}).observe($("mcv"));
 function map(){const I=ip.map(x=>Metro.find(x.value)),b=I.findIndex(j=>j<0);if(b>=0){const l=Metro.like(ip[b].value);$("me").textContent=`'${ip[b].value}' 역을 못 찾았어요.${l.length?" 혹시 "+l.join(", ")+"?":""}`;return}$("me").textContent="";const B=Metro.solve(I)[0];$("mx").textContent=Math.max(...B.t)+"분";document.querySelector(".mt h2").firstChild.textContent=Metro.S[I[B.t.indexOf(Math.max(...B.t))]][0]+" 사는 친구도";ip.forEach((x,i)=>x.nextElementSibling.textContent=B.t[i]+"분");(shown?Metro.play:Metro.draw)($("mcv"),I,I.map(j=>Metro.S[j][0]),B.j,C);$("mcv").setAttribute("aria-label",`만날 역은 ${Metro.name(B.j)}`)}
 ip.forEach(x=>x.onchange=map);(document.fonts?document.fonts.load('800 40px "Pretendard Variable"',"역"):Promise.resolve()).then(map,map);
-/* 4. 방 */
+/* 4. 골라 쓰기: 화면에 들어오면 소품이 하나씩 놓인다 */
+const ul=document.querySelector(".tl ul");[...ul.children].forEach((l,i)=>l.style.setProperty("--i",i));if(!calm){ul.classList.add("wait");new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();ul.classList.remove("wait");ul.classList.add("in");setTimeout(()=>ul.classList.remove("in"),1400)}},{threshold:.12}).observe(ul)}
+/* 5. 방 */
 const L=M.rooms();if(L.length){$("mine").hidden=false;$("ml").innerHTML=L.map(r=>`<a href="/moim/room/?r=${M.esc(r.code)}" data-track="moim:reopen">${M.esc(r.name)}<span>다음 약속 잡기</span></a>`).join("")}
 $("f").onsubmit=async e=>{e.preventDefault();const b=$("mk");b.disabled=true;b.textContent="만드는 중";$("er").textContent="";const n=$("nm").value.trim(),r=await M.post({action:"create",name:n,test:/[?&]test=1/.test(location.search)});if(!r.ok){b.disabled=false;b.textContent="방 만들기";$("er").textContent=r.error;return}M.keep(r.code,n,{owner:r.owner});location.href="/moim/room/?r="+r.code};
 })();

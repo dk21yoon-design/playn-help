@@ -7,7 +7,7 @@
 <link rel="icon" href="/moim/img/icon.svg" type="image/svg+xml"><link rel="preload" as="image" href="/moim/img/room.webp">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap">
 <link rel="stylesheet" href="/moim/home.css"><script src="/assets/pv.js" defer></script></head><body>
-<header><a class="lg" href="/moim/" data-track="moim:home">약속방</a><nav><a href="#map" data-track="moim:nav:map">중간역</a><a href="#tools" data-track="moim:nav:tools">도구</a><a class="go" href="#new" data-track="moim:nav:new">방 만들기</a></nav></header>
+<header><a class="lg" href="/moim/" data-track="moim:home">약속방</a><nav><a href="#map" data-track="moim:nav:map">중간역</a><a href="#tools" data-track="moim:nav:tools">골라 쓰기</a><a class="go" href="#new" data-track="moim:nav:new">방 만들기</a></nav></header>
 <main>
 <section class="win" id="win"><div class="st"><h1 class="sr">언제 한번 보자고 한 약속을 오늘 정해요</h1><canvas id="fog" aria-hidden="true"></canvas><p class="hint" id="hint">창문을 문질러 보세요</p>
 <div class="end"><p>친구들이 출발역이랑 되는 시간만 누르면 이렇게 정해져요. 가입은 없어요.</p><a class="bt" href="#new" data-track="moim:hero:new">우리 모임 방 만들기</a></div></div></section>
@@ -21,11 +21,16 @@
 <div class="t1"><h2>한 상에<br>모아 드려요</h2><p>각자 자기 것만 눌러요. 못 먹는 음식은 빼고, 인원에 맞는 게임이랑 팀, 벌칙까지 나와요.</p></div></div></section>
 <section class="mp" id="map"><div class="mt"><h2>수원 사는 친구도<br><em id="mx">50분</em>이면 와요</h2><p>제일 멀리서 오는 친구가 덜 고생하는 역을 수도권 지하철에서 찾아요. 역 이름을 바꿔 보세요.</p><div class="ins" id="ins"></div><p class="er" id="me" role="alert"></p></div><div class="mc"><canvas id="mcv" width="1040" height="800" role="img" aria-label="지하철 노선 위에 만날 역 표시"></canvas></div></section>
 <section class="nw" id="new"><div id="mine" hidden><h2>우리 모임</h2><div id="ml"></div></div><form id="f"><h2><label for="nm">모임 이름만<br>정해 주세요</label></h2><div class="ln"><input id="nm" maxlength="20" autocomplete="off" placeholder="고등학교 친구들" required><button id="mk" data-track="moim:create">방 만들기</button></div><p class="er" id="er" role="alert"></p><p class="nt">다음에 만날 때도 같은 링크를 쓰면 돼요. 출발역은 그대로 남아 있어요.</p></form></section>
-<section class="tl" id="tools"><h2>혼자 바로<br>써 봐도 돼요</h2><div>
-<h3>만날 때</h3><a href="/mb/midway/" data-track="moim:tool:/mb/midway/"><b>만날 역 찾기</b><span>여덟 명까지</span></a><a href="/jeojangmap/calc/" data-track="moim:tool:/jeojangmap/calc/"><b>무한리필 찾기</b><span>역, 인원, 회비로</span></a>
-<h3>게임할 때</h3><a href="/gamepick/" data-track="moim:tool:/gamepick/"><b>스팀 게임 고르기</b><span>인원이랑 가격으로</span></a><a href="/naejeon/" data-track="moim:tool:/naejeon/"><b>롤 내전 팀 짜기</b><span>티어랑 라인 맞춰서</span></a><a href="/valo/" data-track="moim:tool:/valo/"><b>발로란트 팀 짜기</b><span>역할까지</span></a><a href="/naejeon/champ/" data-track="moim:tool:/naejeon/champ/"><b>챔피언 뽑기</b><span>맨날 하던 챔프 막기</span></a><a href="/liar/" data-track="moim:tool:/liar/"><b>라이어 게임</b><span>폰 하나로</span></a><a href="/penalty/" data-track="moim:tool:/penalty/"><b>벌칙 돌림판</b><span>진 팀이 돌려요</span></a>
-<h3>집에서</h3><a href="/mb/room/" data-track="moim:tool:/mb/room/"><b>원룸 가구 배치</b><span>방 크기만 넣고</span></a><a href="/mb/house/" data-track="moim:tool:/mb/house/"><b>집 전체 가구 배치</b><span>거실이랑 방을 한 번에</span></a><a href="/mb/living/" data-track="moim:tool:/mb/living/"><b>거실 가구 배치</b><span>소파랑 식탁 자리</span></a>
-<p class="soon"><b>모르는 사람이랑 내전 한 판</b><span>준비하고 있어요</span></p></div></section>
+<section class="tl" id="tools"><h2>지금 뭐가<br>고민이에요?</h2><ul>
+<li><a href="/moim/pick/?k=where" data-track="moim:tool:where"><b>어디서 만나지?</b><span>만날 역 찾기</span><img src="/moim/img/card.webp" width="560" height="423" alt="" loading="lazy" style="--w:66%;--r:-6deg"></a></li>
+<li><a href="/moim/pick/?k=eat" data-track="moim:tool:eat"><b>뭐 먹지?</b><span>무한리필 찾기</span><img src="/moim/img/meat.webp" width="640" height="640" alt="" loading="lazy" style="--w:70%;--r:0deg"></a></li>
+<li><a href="/moim/pick/?k=game" data-track="moim:tool:game"><b>무슨 게임 하지?</b><span>스팀 게임 고르기</span><img src="/moim/img/pad.webp" width="680" height="472" alt="" loading="lazy" style="--w:74%;--r:-10deg"></a></li>
+<li><a href="/moim/pick/?k=team" data-track="moim:tool:team"><b>팀은 어떻게 나누지?</b><span>롤, 발로란트 내전</span><img src="/moim/img/bibs.webp" width="560" height="415" alt="" loading="lazy" style="--w:74%;--r:4deg"></a></li>
+<li><a href="/moim/pick/?k=liar" data-track="moim:tool:liar"><b>누가 거짓말하지?</b><span>라이어 게임</span><img src="/moim/img/mask.webp" width="560" height="223" alt="" loading="lazy" style="--w:84%;--r:-6deg"></a></li>
+<li><a href="/moim/pick/?k=lose" data-track="moim:tool:lose"><b>진 팀은 뭐 하지?</b><span>벌칙 돌림판</span><img src="/moim/img/dice.webp" width="420" height="212" alt="" loading="lazy" style="--w:60%;--r:12deg"></a></li>
+<li><a href="/moim/pick/?k=champ" data-track="moim:tool:champ"><b>오늘은 누구 하지?</b><span>롤 챔피언 뽑기</span><img src="/moim/img/cards.webp" width="620" height="383" alt="" loading="lazy" style="--w:76%;--r:0deg"></a></li>
+<li><a href="/moim/pick/?k=sofa" data-track="moim:tool:sofa"><b>소파는 어디 놓지?</b><span>가구 배치</span><img src="/moim/img/sofa.webp" width="560" height="301" alt="" loading="lazy" style="--w:80%;--r:0deg"></a></li>
+</ul></section>
 </main>
 <footer><p>약속방은 게임파티룸 플레이앤이 만들었어요.<br>창문 너머 사진이랑 소품은 AI로 만든 이미지예요.</p><p><a href="https://www.instagram.com/playn_no.1/">@playn_no.1</a> <a href="/privacy/">개인정보처리방침</a></p></footer>
 <script src="/moim/common.js"></script><script src="/moim/fog.js"></script><script src="/moim/metro.js"></script><script src="/moim/home.js"></script></body></html>
