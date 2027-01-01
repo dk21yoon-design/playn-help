@@ -13,3 +13,6 @@ ip.forEach(x=>x.onchange=map);(document.fonts?document.fonts.load('800 40px "Pre
 /* 4. 골라 쓰기: 화면에 들어오면 캡슐이 떨어져 튕긴다 */
 const ul=document.querySelector(".tl ul");[...ul.children].forEach((l,i)=>l.style.setProperty("--i",i));if(!calm){ul.classList.add("wait");new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();ul.classList.remove("wait");ul.classList.add("in");setTimeout(()=>ul.classList.remove("in"),2000)}},{threshold:.12}).observe(ul)}
 })();
+
+/* 로그인이 켜진 뒤에는 가입 안내를 바꾼다 */
+(()=>{const q=document.getElementById("qj");if(!q)return;q.closest("details").addEventListener("toggle",()=>fetch(Moim.API.replace(/moim$/,"moim-talk"),{method:"POST",headers:{"content-type":"application/json"},body:'{"a":"hi"}'}).then(r=>r.json()).then(r=>{if(r.gate)q.textContent="네, 처음 한 번만요. 링크를 누르고 별명이랑 출발역을 적은 다음 카카오나 네이버로 가입하면 적던 데서 이어져요. 전화번호랑 이메일은 안 받고 앱도 안 깔아요."}).catch(()=>{}),{once:true})})();
