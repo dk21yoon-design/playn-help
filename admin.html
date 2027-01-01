@@ -24,6 +24,8 @@ button{border:0;border-radius:10px;padding:10px 14px;font-weight:700;cursor:poin
 .card b{font-size:17px}.card .meta{color:var(--mute);font-size:14px;margin-top:4px}
 .card .act{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;align-items:center}
 .card .act input{width:120px}
+/* 송금 목록: 은행명은 복사해도 안 바뀌게 버튼 밖에 고정 (2027-01-01) */
+.card .bk{flex-basis:100%;font-size:15px;color:var(--ink)}.card .bk b{display:inline-block;background:var(--lamp);color:#1a1300;font-size:15px;padding:3px 12px;border-radius:999px;margin-right:6px}.card .bk i{font-style:normal;color:var(--mute);font-size:14px;margin-left:4px;white-space:nowrap}.card .act [data-cp]{min-height:44px;min-width:112px}
 .tip{background:#2B1D5E;border-radius:12px;padding:12px;font-size:13.5px;color:#E3DCFF;margin-top:8px;line-height:1.55}
 a{color:var(--lamp)}
 body{max-width:980px}
@@ -279,9 +281,9 @@ async function loadSettle(){const x=await spost({action:"admin_settle_list"});if
  if(ready.length){const sum=ready.reduce((a,s)=>a+(s.calc.exempt?0:s.calc.refund),0),own=ready.reduce((a,s)=>a+(s.calc.exempt?s.calc.owed:0),0);
   const R=document.createElement("div");R.className="card confirmed";R.style.opacity=1;
   R.innerHTML=`<b>✅ 바로 송금 가능 ${ready.length}건 · 보낼 돈 ${W(sum)}${own?` · 받을 돈(레전드) ${W(own)}`:""}</b><div class="meta">은행을 확인하고 계좌번호·금액을 복사해 위에서부터 보내세요. 아래 완료 버튼은 전부 보냈을 때만 누르고, 일부만 보냈으면 각 카드의 송금 완료를 누르세요.</div>`+
-   ready.map(s=>{const c=s.checkin||{};return `<div class="act" style="flex-wrap:wrap;margin-top:6px"><span class="meta" style="min-width:150px">${H(String(s.use_date||"").slice(5).replace("-","/"))} ${H(s.branch).replace("점","")} ${H(c.depositor||s.guest||"")} · <b>${s.calc.exempt?"받을 돈 "+W(s.calc.owed):W(s.calc.refund)}</b></span>${s.calc.exempt?"":`<button class="no" data-cp="${H(String(c.account||"").replace(/\D/g,""))}">${H(c.bank||"")} 계좌번호</button><button class="no" data-cp="${s.calc.refund}">금액</button><a class="ok" href="${H(tossLink(s))}" style="padding:10px;border-radius:10px;text-decoration:none">토스로 보내기</a>`}</div>`}).join("")+
+   ready.map(s=>{const c=s.checkin||{};return `<div class="act" style="flex-wrap:wrap;margin-top:6px"><span class="meta" style="min-width:150px">${H(String(s.use_date||"").slice(5).replace("-","/"))} ${H(s.branch).replace("점","")} ${H(c.depositor||s.guest||"")} · <b>${s.calc.exempt?"받을 돈 "+W(s.calc.owed):W(s.calc.refund)}</b></span>${s.calc.exempt?"":`<span class="bk"><b>${H(c.bank||"은행 미입력")}</b> ${H(String(c.account||"").replace(/\D/g,""))} <i>예금주 ${H(c.holder||c.depositor||"")}</i></span><button class="no" data-cp="${H(String(c.account||"").replace(/\D/g,""))}">계좌번호 복사</button><button class="no" data-cp="${s.calc.refund}">금액 복사</button><a class="ok" href="${H(tossLink(s))}" style="padding:10px;border-radius:10px;text-decoration:none">토스로 보내기</a>`}</div>`}).join("")+
    `<div class="act" style="margin-top:10px"><a class="no" href="supertoss://" style="padding:10px;border-radius:10px;text-decoration:none">토스 열기</a><button class="ok" id="batchPaid">${ready.length}건 한 번에 송금 완료</button></div>`;
-  R.querySelectorAll("[data-cp]").forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.cp.trim());b.textContent="복사됨"}catch(e){}});
+  R.querySelectorAll("[data-cp]").forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.cp.trim());const o=b.dataset.o||(b.dataset.o=b.textContent);b.textContent="복사됨 ✓";clearTimeout(b._t);b._t=setTimeout(()=>{b.textContent=o},2000)}catch(e){}});
   E.appendChild(R);
   $("batchPaid").onclick=async()=>{if(!confirm(`${ready.length}건 모두 보냈나요? 완료 처리하면 손님들께 환급 문자가 나가요.`))return;$("batchPaid").disabled=true;$("batchPaid").textContent="처리 중";
    const r=await spost({action:"admin_settle_paid_batch",ids:ready.map(s=>s.id)});alert0(R,r.ok?`${r.done}건 완료`:(r.error||"실패"));loadSettle()}}
