@@ -64,3 +64,5 @@ main>#app>.legal{padding-top:18px}footer{border-top:0;margin-top:40px;color:#4f5
 .sm{font-size:19px;margin-top:22px;letter-spacing:-.03em}.mv{list-style:none;padding:0;margin-top:10px;display:grid;gap:6px}.mv li{display:flex;justify-content:space-between;gap:12px;padding:13px 14px;background:#EEF1EF;font-weight:700;font-size:17px}.mv .my{background:#FFB3C7}
 .cal .btn{flex:1 1 150px}#ed{margin-top:14px}
 @media(prefers-reduced-motion:reduce){.vo .br{transition:none}}
+.fw{font-size:18px;font-weight:700;line-height:1.5;margin-top:10px;overflow-wrap:anywhere}.fw a{text-underline-offset:3px}.vo .no{color:#B3261E;font-weight:700;padding:6px 0 0}
+@media(max-width:640px){.rh.gu{flex-direction:row;align-items:center;padding-bottom:22px}.rh.gu .ta{width:132px;align-self:auto}.rh.gu h1{font-size:clamp(30px,8.6vw,44px)}.rh.gu .se span{font-size:11px;padding:1px 5px}}

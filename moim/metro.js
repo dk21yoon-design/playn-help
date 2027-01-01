@@ -10,6 +10,8 @@ return G.S.map((_,j)=>{if(j==s)return[0,-1,p,pk];let m=1e9,q=-1;for(const i of S
 
 const name=j=>G.S[j][0]+(G.S[j][0].endsWith('역')?'':'역'),memo=new Map(),D1=i=>{if(!memo.has(i))memo.set(i,dij(i));return memo.get(i)};
 const km=(a,b)=>Math.hypot((G.S[a][2]-G.S[b][2])*111,(G.S[a][1]-G.S[b][1])*88.3);
+/* 타는 노선마다 지나는 역: {t:분, legs:[{r:노선, st:[역,…]}]}. 이 자료의 1호선 급행은 모든 역에 서는 걸로 돼 있어 1호선으로 합친다 */
+function route(i,B){const[t,q,p,pk]=D1(i)[B],o=[],L=[],R=u=>G.R[G.N[u][1]].replace("1급","1");for(let u=q;u>=0;u=p[u])o.unshift(u);o.forEach((u,n)=>{const s=G.N[u][0],l=L[L.length-1],pv=o[n-1];if(l&&(G.N[pv][0]!==s||(pk[u]===2&&R(u)===l.r))){if(G.N[pv][0]!==s)l.st.push(s)}else L.push({r:R(u),st:[s]})});return{t:Math.round(t),legs:L.filter(l=>l.st.length>1)}}
 /* 제일 오래 걸리는 사람이 덜 걸리는 순서, 같으면 다 더한 시간이 짧은 순서 */
 function solve(I){const D=I.map(D1);return G.S.map((_,j)=>{const t=D.map(d=>d[j][0]);return{j,name:G.S[j][0],max:Math.max(...t),sum:t.reduce((a,b)=>a+b,0),t:t.map(Math.round)}}).filter(q=>q.max<1e6).sort((a,b)=>a.max-b.max||a.sum-b.sum)}
 function draw(c,I,labels,B,C,T=1){const x=c.getContext('2d'),P=I.map(i=>{const[,q,p]=D1(i)[B];const o=[];for(let u=q;u>=0;u=p[u])o.push(G.N[u][0]);return o}),pts=[...P.flat(),B,...I];
@@ -21,4 +23,4 @@ const used=[];const lab=(j,t,co,s)=>{const[X,Y]=XY(j);x.fillStyle=co;x.beginPath
 if(T>.93)lab(B,name(B),'#111412',1);const by={};I.forEach((i,n)=>(by[i]=by[i]||[]).push(n));Object.entries(by).forEach(([i,ns])=>{if(+i!==B)lab(+i,ns.map(n=>labels[n]).join(', ').slice(0,18),C[ns[0]%C.length])})}
 /* 각자 집에서 노선이 뻗어 나와 한 역에서 만난다 */
 function play(c,...a){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return draw(c,...a);const id=c._p=(c._p||0)+1,t0=performance.now();(function f(n){if(c._p!==id||(!c.isConnected&&n!==t0))return;const t=Math.min(1,Math.max(0,(n-t0)/1500));draw(c,...a,t*t*(3-2*t));if(t<1)requestAnimationFrame(f)})(t0)}
-return{play,S:G.S,names:G.S.map(s=>s[0]),find,like,name,solve,draw,km}})();
+return{play,route,S:G.S,names:G.S.map(s=>s[0]),find,like,name,solve,draw,km}})();
