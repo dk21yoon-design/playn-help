@@ -14,7 +14,7 @@ const sta=()=>{$("sts").innerHTML=[...new Set(Metro.names)].map(n=>`<option valu
 const COL=["#D9431A","#1557FF","#8A3FFC","#007A45","#C2185B","#0B7285","#8A5A00","#4A5568"];
 const T={
 /* ---------- 만날 역 ---------- */
-async where(){await L("/moim/metro.js?v=0101f");await L("/moim/go.js?v=0101f");let fk="밥",fn=5;sta();const s=load({l:["노원","부평","수원","마곡"],m:"max"});let pick=0,R=[],I=[];
+async where(){await L("/moim/metro.js?v=0101f");await L("/moim/go.js?v=0101g");let fk="밥",fn=5;sta();const s=load({l:["노원","부평","수원","마곡"],m:"max"});let pick=0,R=[],I=[];
 two(`<p class="lb">친구들 출발역</p><div id="l"></div><button type="button" class="b2" id="ad" data-track="pick:where:add" style="width:100%;margin-top:12px">한 명 더</button><p class="er" id="e" role="alert"></p><p class="lb">누구 기준으로 고를까요?</p>${sg("m",[["max","제일 먼 친구"],["sum","다 합친 시간"]],s.m)}`);
 const rows=()=>{$("l").innerHTML=s.l.map((x,i)=>`<div class="f"><i style="background:${COL[i]}"></i><input list="sts" data-i="${i}" value="${E(x)}" maxlength="24" placeholder="역 이름" aria-label="친구 ${i+1} 출발역"><b></b>${s.l.length>2?`<button type="button" data-x="${i}" data-track="pick:where:del" aria-label="친구 ${i+1} 빼기">×</button>`:""}</div>`).join("");$("ad").hidden=s.l.length>=8};
 const calc=()=>{const F=s.l.map((x,i)=>[x.trim(),i]).filter(x=>x[0]),b=F.find(x=>Metro.find(x[0])<0);if(b){$("e").textContent=bad(b[0]);return}$("e").textContent="";save(s);if(F.length<2){$("o").innerHTML='<h2>출발역을 두 개 이상 넣어 주세요</h2>';return}I=F.map(x=>({j:Metro.find(x[0]),i:x[1]}));R=Metro.solve(I.map(x=>x.j));if(s.m==="sum")R.sort((a,b)=>a.sum-b.sum||a.max-b.max);R=R.slice(0,5);pick=0;show(1)};
