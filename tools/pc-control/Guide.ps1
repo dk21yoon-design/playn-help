@@ -122,8 +122,8 @@ $FIX = @{
         <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
         <TextBlock x:Name="Msg" FontSize="17" Foreground="{StaticResource Lamp}" Text="필요한 것을 눌러 주세요" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/>
         <TextBlock x:Name="Spec" Grid.Column="1" FontSize="14" Foreground="{StaticResource Mute}" VerticalAlignment="Center" Margin="12,0,12,0"/>
-        <Button x:Name="Rep" Grid.Column="2" Style="{StaticResource Tile}" FontSize="14" Margin="0,0,8,0" Height="36" Width="120" Content="고장 신고"/>
-        <Button x:Name="Boot" Grid.Column="3" Style="{StaticResource Tile}" FontSize="14" FontWeight="Normal" Margin="0" Height="36" Width="150" Content="컴퓨터 다시 시작"/>
+        <Button x:Name="Rep" Grid.Column="2" Style="{StaticResource Tile}" FontSize="14" Margin="0,0,8,0" Height="42" Width="120" Content="고장 신고"/>
+        <Button x:Name="Boot" Grid.Column="3" Style="{StaticResource Tile}" FontSize="14" FontWeight="Normal" Margin="0" Height="42" Width="150" Content="컴퓨터 다시 시작"/>
       </Grid>
       <Border x:Name="Fix" Grid.RowSpan="3" Background="#FA16133F" CornerRadius="14" Visibility="Collapsed" Padding="26,14">
         <DockPanel>
