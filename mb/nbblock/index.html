@@ -41,7 +41,7 @@ ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px
 footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
 a{color:var(--pink)}
 </style>
-</head>
+<script src="/assets/pv.js" defer></script></head>
 <body>
 <main><p class="brand"><i></i>AI 문방구 · Claude로 만든 것 #2</p><h1>예약 겹침<br><em>자동으로 막기</em></h1><p class="lead">댓글로 신청해주셔서 고마워요. 영상 속 자동화는 플레이앤 루프탑(하루 한 팀 대관)이 네이버 예약과 스페이스클라우드 두 곳에서 예약을 받으면서 생긴 겹침을 막으려고 클로드한테 시켜 만든 거예요. 영상의 달력은 테스트 데이터고, 145번은 2026년 9월 27일부터 12월 3일까지 실제로 자동으로 막은 횟수예요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button>
 <h2><b>01</b>다른 쪽 막기</h2><div class="card"><p>클로드 코드나 클로드 앱에 붙여 넣으세요. 사이트 이름과 상품은 본인 것으로 바꾸면 돼요.</p><div class="copy" data-c>예약을 [사이트 A]와 [사이트 B] 두 곳에서 받는데, 하루에 한 팀만 받아. 한쪽에 예약이 잡히면 다른 쪽의 같은 날을 자동으로 막는 브라우저 스크립트(탬퍼몽키용 유저스크립트)를 만들어줘.

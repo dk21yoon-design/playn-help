@@ -42,7 +42,7 @@ footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var
 a{color:var(--pink)}
 .shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
 </style>
-</head>
+<script src="/assets/pv.js" defer></script></head>
 <body>
 <main><p class="brand"><i></i>AI 문방구 · CLAUDE CODE MODS</p><h1>말 한 줄로 바꾸는<br><em>클로드 코드 모드</em></h1><p class="lead">댓글 남겨주셔서 고마워요. 모드는 클로드 코드의 화면과 동작을 바꾸는 플러그인이에요. 앤트로픽 공식 예시 세 개를 써 보는 명령과 직접 만드는 문장을 모았어요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>00</b>먼저 버전 확인</h2><div class="card"><p>터미널은 Claude Code 2.1.287 이상, 데스크톱 앱은 2.1.286 이상이면 모드가 기본으로 켜져 있어요.</p><div class="copy" data-c>claude --version<button type="button">복사</button></div></div><h2><b>01</b>공식 예시 받기</h2><div class="card"><p>예시 저장소를 받아서 모드 폴더로 들어가요.</p><div class="copy" data-c>git clone https://github.com/anthropics/claude-code-playground.git
 cd claude-code-playground/claude-code/mods<button type="button">복사</button></div></div><h2><b>02</b>Token Weather</h2><div class="card"><h3>토큰 웨더</h3><p>대화 용량이 얼마나 찼는지 입력창 위에 맑음·소나기·폭풍으로 보여 줘요.</p><img class="shot" src="img/m_tw.jpg" alt="토큰 웨더 실제 화면" loading="lazy" style="aspect-ratio:4/5"><p style="margin-top:8px">한 번만 써 보기</p><div class="copy" data-c>claude --plugin-dir ./token-weather<button type="button">복사</button></div><p style="margin-top:8px">계속 쓰기 (모드 폴더에서)</p><div class="copy" data-c>claude plugin marketplace add ./

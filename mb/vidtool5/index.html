@@ -41,7 +41,7 @@ ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px
 footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
 a{color:var(--pink)}
 </style>
-</head>
+<script src="/assets/pv.js" defer></script></head>
 <body>
 <main><p class="brand"><i></i>AI 문방구 · TOOL 5</p><h1>손으로 하던 영상 작업<br><em>맡기는 도구 5</em></h1><p class="lead">댓글로 신청해주셔서 고마워요. 클로드 코드 같은 코딩 에이전트에 “이걸로 해줘”라고 하면 설치부터 실행까지 해주는 무료 도구예요. 설치 명령과 시키는 문장은 버튼을 누르면 복사돼요.</p><button class="dl" id="dl" type="button">텍스트 파일로 받기 ↓</button><h2><b>01</b>whisper · 자막 파일 자동</h2><div class="card"><p>영상이나 음성을 넣으면 받아쓰기해서 srt 자막 파일을 만들어요. 오픈AI가 공개한 오픈소스(MIT)예요. FFmpeg가 필요해요.</p><div class="copy" data-c>pip install -U openai-whisper<button type="button">복사</button></div><div class="copy" data-c>whisper로 영상.mp4 한국어 자막 srt 만들어줘.
 whisper 영상.mp4 --language Korean --output_format srt<button type="button">복사</button></div></div><h2><b>02</b>auto-editor · 무음 구간 컷</h2><div class="card"><p>소리 크기를 보고 말 없는 구간을 알아서 잘라내요. 토크 영상 1차 컷에 좋아요.</p><div class="copy" data-c>pip install auto-editor<button type="button">복사</button></div><div class="copy" data-c>auto-editor로 영상.mp4에서 말 없는 구간 잘라줘.
