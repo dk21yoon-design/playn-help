@@ -30,3 +30,9 @@
 @media(max-width:900px){.wk{grid-template-columns:minmax(0,1fr)}.wk>.in{position:static}
 /* 입력이 긴 화면은 휴대폰에서 결과를 먼저 보여 준다 */
 .wk.rf{gap:0}.wk.rf>.in{display:contents}.wk.rf>.in>*{order:3}.wk.rf>.in>.sg:first-child{order:1;margin-bottom:24px}.wk.rf>#o{order:2;margin-bottom:34px}}@media(prefers-reduced-motion:reduce){.hd img,.un,.vs .c,.tt2 span,.cg div{animation:none}.pn .it{transition:none}}
+
+/* 정산, 사다리 */
+.py{margin-top:22px;padding-top:6px;border-top:1px solid #11141233}.py .f input:nth-child(2){text-align:right;flex:0 1 42%}.py .pw{display:flex;align-items:center;gap:12px;font-weight:700;font-size:15.5px;white-space:nowrap;margin-bottom:10px}.py .pw select{border:0;font-size:17px;min-height:48px}.py .sg button[aria-pressed=false]{color:#4f5854;border-style:dashed;text-decoration:line-through}
+.mv{list-style:none;padding:0;margin-top:22px;display:grid;gap:8px}.mv li{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:18px;background:var(--pink);font-weight:800;font-size:clamp(18px,1.7vw,24px);letter-spacing:-.03em}.mv b{white-space:nowrap}.mv span{min-width:0;overflow-wrap:anywhere}
+.ow{width:100%;border-collapse:collapse;font-size:16.5px}.ow th,.ow td{padding:10px 0;border-top:1px solid #11141233;text-align:right;font-weight:500}.ow th:first-child{text-align:left;font-weight:700}.ow thead th{color:#4f5854;font-size:14.5px;border:0}
+.mo ul{grid-template-columns:repeat(3,1fr)!important}@media(max-width:640px){.mo ul{grid-template-columns:1fr 1fr!important}.mo li:last-child:nth-child(odd){grid-column:span 2}}.hd img[src*=ladder]{width:clamp(64px,11vw,150px)}

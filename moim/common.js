@@ -6,4 +6,4 @@ const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)|
 const rooms=()=>LS("moim_rooms")||[],keep=(code,name,x)=>{const o=rooms(),p=o.find(r=>r.code===code)||{};LS("moim_rooms",[{...p,code,name,...x},...o.filter(r=>r.code!==code)].slice(0,12))},drop=code=>LS("moim_rooms",rooms().filter(r=>r.code!==code));
 async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity=0;document.body.append(a);a.select();let k=false;try{k=document.execCommand("copy")}catch(_){}a.remove();return k}}
 const url=code=>`${location.origin}/moim/room/?r=${code}`;
-return{esc,post,LS,rooms,keep,drop,copy,url}})();
+return{API,esc,post,LS,rooms,keep,drop,copy,url}})();
