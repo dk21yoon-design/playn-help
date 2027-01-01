@@ -138,7 +138,7 @@ function gate(){$("#app").hidden=true;$("#gate").hidden=false}
 $("#gf").onsubmit=e=>{e.preventDefault();KEY=$("#gk").value.trim();st.set("pn_admin",KEY);load()};
 
 async function load(){if(!KEY)return gate();
-  try{const j=await call({action:"list"});if(!j.ok)throw new Error(j.error);D=j;$("#gate").hidden=true;$("#app").hidden=false;draw();
+  try{const j=await call({action:"list"});if(!j.ok)throw new Error(j.error);D=j;(D.devices||[]).sort((a,b)=>String(a.branch).localeCompare(String(b.branch),"ko")||String(a.name||a.id).localeCompare(String(b.name||b.id),"ko",{numeric:true}));$("#gate").hidden=true;$("#app").hidden=false;draw();
     if(!load.t||Date.now()-load.t>12e4){load.t=Date.now();call({action:"usage"}).then(u=>{if(u.ok){U=u.rows;drawUse()}}).catch(()=>{})}}catch(e){toast(e.message||"불러오기 실패")}}
 
 function roomHTML(r){if(!r)return"";
