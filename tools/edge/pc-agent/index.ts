@@ -460,6 +460,8 @@ async function sweep() {
     const hours = !shop.own && shop.open_h != null && shop.close_h != null && shop.open_h !== shop.close_h % 24;
     // 정해 둔 시간이 있으면 문 연 뒤부터 닫기 전까지만. 24시간 가게는 늘 본다
     if (shop.own || hours) { if (!room.busy || !room.cur_guest || !room.busy_until || now < +new Date(room.cur_guest) || now > +new Date(room.busy_until) - H / 2) continue; }
+    // 이번 이용·영업 시간에 한 번이라도 켜져 있던 PC 만 본다 (처음부터 꺼져 있던 PC 는 끊긴 게 아니다)
+    if ((shop.own || hours) && +new Date(d.last_seen) < +new Date(room.cur_guest!) - H) continue;
     // 우리가 끄거나 재운 PC 는 알리지 않는다
     const { data: c } = await sb.from("pc_commands").select("id").eq("device_id", d.id).in("cmd", ["shutdown", "sleep"]).eq("status", "done").gte("done_at", new Date(+new Date(d.last_seen) - 10 * 60_000).toISOString()).limit(1);
     if (c?.length) continue;
