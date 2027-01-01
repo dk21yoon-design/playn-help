@@ -959,7 +959,6 @@ BHC 옥포점	4	bqd	eiv	8
 옥천식당	10	dml	8w5	9
 도진식당	0	3wz	6zt	a
 우곡식당	10	3y3	6x4	a
-한마음협동조합	10	m4	8xr	a
 향미식육식당	10	sy	aa5	a
 도진반점	11	3y3	6x4	a
 꽃질등나무집가든	0	cor	10s	b
@@ -1543,7 +1542,6 @@ BHC현풍점	4	50x	fz4	d
 쪽신치왕현풍점	10	4re	fdf	d
 천년대지	10	50z	fuj	d
 천수	10	5fe	fw9	d
-천지천우에프앤비	10	5g0	fw5	d
 청솔향	10	587	esz	d
 최과장회덮밥	10	5g8	fpm	d
 춘자네식당	10	587	esz	d
@@ -1780,7 +1778,6 @@ BHC현풍점	4	50x	fz4	d
 대경	10	dj1	ihy	e
 대구식당	10	dwb	j5y	e
 대구에서동태	10	doq	j60	e
-대한민국	10	dg0	j8q	e
 대흥식당	10	de8	iks	e
 동경식당	10	dr0	ire	e
 두찜대구화원점	10	dwj	j4i	e

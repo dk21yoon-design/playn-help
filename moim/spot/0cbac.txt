@@ -359,7 +359,6 @@
 홍섭이네수산	6	d8h	pxz	4
 홍씨네회수산	6	cbj	qa5	4
 황금어장	6	aug	nyr	4
-남당항수산유통	7	dpa	qb9	4
 아일랜드카페식당	7	any	o0h	4
 천도수산영희네	7	cbj	qa5	4
 큰맘할매순대국	8	ce1	qb4	4
@@ -384,7 +383,6 @@
 쌍룡반점	11	cbj	qa5	4
 남당분식	13	chc	qg4	4
 여기가좋겠네	13	au0	nxc	4
-바다슈퍼	6	s0w	fz	5
 파도리인천수산	6	rwg	ev	5
 해담	7	rnm	aj	5
 소담식당	10	rif	ne	5
@@ -530,7 +528,6 @@
 서리태	10	a9m	grm	6
 서울식당	10	9pe	fxq	6
 서해안가든	10	79h	if3	6
-선아민박	10	acd	fk9	6
 솔밭가든	10	b27	go5	6
 아기자기맛집	10	98c	hn8	6
 아부지돈굴러가유	10	ap3	gox	6
@@ -617,7 +614,6 @@
 대길회	6	dm	ned	8
 바다내음	6	4u	kmg	8
 터미널식당	6	aa	nft	8
-원산도명가식당;민박	9	9a	ng0	8
 원휴게음식점	10	9p	nfs	8
 진이네식당	10	0	nzt	8
 칼귀츨라프	10	ur	ijn	8
@@ -633,7 +629,6 @@
 이가덮밥	10	10z	sjx	a
 차이나타운	11	10b	sk9	a
 먹어야돼지	0	scr	oit	b
-남도면사무소	10	seu	ojw	b
 낮과밤	10	scr	oit	b
 삼성야식	10	scr	oit	b
 최가네식당	10	scr	oit	b
@@ -668,7 +663,6 @@
 바다굴수산	6	9xq	rkr	c
 바다수산창고	6	9x7	rmz	c
 바다향수산	6	9xq	rkr	c
-바다횟집，슈퍼	6	5ih	rut	c
 별미여행수산	6	9xq	rkr	c
 보령1호	6	9xw	rmq	c
 본정가든	6	9pn	rbo	c

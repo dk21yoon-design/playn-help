@@ -509,7 +509,6 @@ PC방	24	e55	g7k	1i
 더까페2024	29	emy	fq5	1i
 떡방앗간카페시루	29	em5	fz9	1i
 라온포레스트커피	29	e2v	fkz	1i
-사이커피컴퍼니	29	err	fyj	1i
 사회적협동조합피움	29	evo	fz8	1i
 설백당	29	e9z	gf2	1i
 수목다방	29	ema	gq5	1i
@@ -522,7 +521,6 @@ PC방	24	e55	g7k	1i
 커피	29	eks	gqo	1i
 커피마을	29	e44	gey	1i
 쿠코커피	29	e44	fjx	1i
-태화새뜰협동조합	29	eja	g8x	1i
 토모	29	e9v	gcn	1i
 티타임	29	eb5	gh8	1i
 한옥카페2931	29	e7n	gb1	1i
@@ -552,7 +550,6 @@ PC방	24	e55	g7k	1i
 연꽃다방	29	fio	5ve	1l
 우리다방	29	fsq	5em	1l
 참다방	29	fov	5ld	1l
-천인인터내셔널	29	fqr	5gr	1l
 카페강노을	29	e39	adh	1l
 카페로제	29	fp0	5lv	1l
 커피커피	29	fpm	5n9	1l
@@ -562,7 +559,6 @@ PC방	24	e55	g7k	1i
 희다방	29	fkg	5q8	1l
 전통체험관광과하회래프팅	26	dkl	2d1	1m
 가스펠하우스	29	f3x	81	1m
-경북도청공무원노동조합	29	fg8	fn	1m
 경상북도지방경찰청복지회	29	fky	0	1m
 금당다원	29	f2r	81	1m
 달보드레	29	fg8	3c	1m

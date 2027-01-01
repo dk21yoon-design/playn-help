@@ -371,7 +371,6 @@
 더몰트	18	kf9	w03	u
 도시어부	18	jef	xlu	u
 동아리라이브	18	jwm	w56	u
-두루유통	18	jvn	vyl	u
 또오래닭발	18	k51	wri	u
 똥광호프	18	kev	w6t	u
 랜드마크	18	jr0	w4u	u
@@ -640,7 +639,6 @@
 클랑	18	jzm	yhd	14
 트윙클	18	jyy	yun	14
 한국집 충북대점	18	jw7	yei	14
-홀리데이컴퍼니	18	jt3	yaj	14
 히어로	18	k1b	yh6	14
 굿나잇굿럭	19	jy5	yht	14
 룸쓰룸호프	19	jvq	ydm	14
@@ -678,7 +676,6 @@
 맥주아울렛	18	i9m	zdw	16
 백삼호	18	i80	yut	16
 베가스	18	ian	z2b	16
-산남동트럭	18	i9v	yzs	16
 쉬어가는객주	18	i8w	zfg	16
 아리수	18	i7c	z19	16
 아모르	18	i66	z3a	16

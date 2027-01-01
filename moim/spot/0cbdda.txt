@@ -371,7 +371,6 @@
 희락맛집	10	615	j3t	9
 당가구이집	0	862	1ju	a
 더드림바베큐하우스	0	8pq	35	a
-도드람양돈협동조합	0	8pq	35	a
 보물촌꺼먹돼지	0	84p	1pu	a
 삼부자집뒷고기	0	cm1	gk	a
 소담정	0	87n	1oz	a
@@ -638,7 +637,6 @@
 인도카레	16	cc1	6ep	g
 대선정한식뷔페	17	d53	5zy	g
 일반뷔페	17	d5y	6ot	g
-강가네쉼터매점	9	2f5	ixi	h
 다솜가든	10	5hh	ill	h
 오시며가시며	10	46m	iib	h
 우미관정육점식당	0	bf8	7su	i
@@ -931,7 +929,6 @@ BBQ치킨여주점	4	apu	al9	p
 장터족발보쌈	10	aiq	aps	p
 점봉식당	10	9zv	b3z	p
 청기와한정식	10	96h	bfr	p
-타임에프엔비	10	aig	an4	p
 한우진국설렁탕	10	alu	ao0	p
 형제식당	10	ajd	aml	p
 후꾼이불닭발	10	ap8	als	p
@@ -998,7 +995,6 @@ BBQ치킨여주점	4	apu	al9	p
 사운디쉬	10	d0u	ab8	q
 사직골손두부	10	cjw	9yk	q
 안동갈비국밥	10	cr2	9ws	q
-에스에프엔비	10	cyv	a87	q
 옛날맛집	10	cv2	a73	q
 외갓집	10	cs2	a8r	q
 원주집	10	cvr	a8j	q
@@ -1334,7 +1330,6 @@ Mr.쭈꾸미보쌈	10	dxv	am2	u
 꿀단지	10	ckb	aae	v
 남강식당	10	cv2	ah1	v
 능이버섯고을	10	cft	a7n	v
-단골슈퍼	10	cor	adj	v
 대구왕뽈때기	10	cjq	agi	v
 대성식당	10	cin	ahz	v
 돈탑이야기 본점	10	clb	a9x	v
@@ -1399,7 +1394,6 @@ Mr.쭈꾸미보쌈	10	dxv	am2	u
 도미노피자여주점	14	cv8	adz	v
 롯데리아여주점	14	cxj	agj	v
 빽보이피자여주점	14	cil	ais	v
-여주가온누리협동조합	14	cky	agc	v
 영구스피자	14	c41	abe	v
 프랭크버거경기여주점	14	ciq	aa3	v
 피자스쿨여주점	14	ckk	acy	v

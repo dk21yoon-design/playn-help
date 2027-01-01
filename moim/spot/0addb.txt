@@ -189,7 +189,6 @@ cafe이팝	10	ed7	qh1	1
 산해진미	0	d1k	9ni	8
 유정가든	0	cxa	9cb	8
 일월산장	0	8tt	4df	8
-털보네슈퍼	0	c9e	91j	8
 화춘상회	0	bon	87a	8
 계동치킨지리산점	4	d1z	9kb	8
 또봉이통닭남원산내점	4	d4x	9qn	8
@@ -305,7 +304,6 @@ cafe이팝	10	ed7	qh1	1
 가보리식당	10	cr6	sy2	9
 강변식당	10	cpp	s72	9
 경남산청자활센터해봄	10	cyu	t6w	9
-경남산청지역자활센터	10	cyu	t6w	9
 내리다	10	bw2	t1s	9
 내리식당	10	bw2	t1s	9
 농가맛집청미소반	10	ew1	rzn	9
@@ -480,7 +478,6 @@ cafe이팝	10	ed7	qh1	1
 덕산부부통닭&피자	4	22b	q40	e
 비비큐산청덕산점	4	220	pxp	e
 지코바숯불치킨	4	237	q2j	e
-곡점식당슈퍼	6	mx	lgb	e
 김영희강남동태찜	6	1zz	q6u	e
 다도횟집	6	23n	q1w	e
 바다愛애	6	1zg	q9c	e
@@ -701,7 +698,6 @@ cafe이팝	10	ed7	qh1	1
 용문객잔	11	et5	2jb	l
 우리관	11	ejq	2bk	l
 운봉라이라이중화요리	11	ecw	283	l
-다온차오름협동조합	13	f7y	fl	l
 만능상회	13	eco	21q	l
 점순이분식	13	ecn	27y	l
 하늘아래운봉	15	ehv	2an	l
@@ -804,7 +800,6 @@ BHC치킨인월점	4	gat	7n0	n
 시카프관광개발함양휴게소통영	10	n62	jtu	q
 시카프관광개발함양휴게소하남	10	nag	jv8	q
 신농원	10	ql1	hzt	q
-씨앤비비법인	10	oce	kkq	q
 삼성원	11	oay	l3o	q
 지곡분식	13	oah	kys	q
 황매산가든	0	gko	x5l	r
@@ -826,8 +821,6 @@ BHC치킨인월점	4	gat	7n0	n
 산수식당	10	199	61u	s
 산아래첫집	10	19m	5y9	s
 솔봉식당	10	17x	6a5	s
-윤석산장민박	10	8a	27x	s
-지리산풀꽃농원민박	10	10s	7l4	s
 천왕봉산장	10	143	69z	s
 토지식당	10	16i	6ae	s
 피아골계곡식당	10	18b	60p	s
@@ -1079,10 +1072,8 @@ May오월	4	ktu	gzn	t
 함양갈비탕	10	ks9	hft	t
 함양맛집	10	ktq	hcn	t
 함양미면	10	ko0	hhc	t
-함양보부상협동조합	10	kn0	hj3	t
 함양비빔밥	10	kod	ha3	t
 함양전집	10	ko7	hii	t
-함양지역자활센터	10	kmy	hfv	t
 해물촌	10	ksk	hoc	t
 해원복국	10	lkx	hrt	t
 햇살마루	10	l0m	gt8	t

@@ -24,7 +24,6 @@ O2	29	au6	job	0
 가야다방	29	aqu	jsw	0
 꽃달;그랏쎄	29	ay3	jv6	0
 낭만지구	29	as5	k3m	0
-느루;강진갤러리민박	29	a6w	kg5	0
 다산애차	29	ase	ka3	0
 다온	29	agw	jhq	0
 다와카페	29	arq	kc2	0
@@ -92,7 +91,6 @@ O2	29	au6	job	0
 쉼	29	b2v	nfj	3
 제주	29	b2b	kt0	3
 그라제147	29	k3o	88d	4
-옛살비카페푸드트럭	29	jr4	93b	4
 월요	29	k99	8zt	4
 인디고	29	l64	ah9	4
 카페달지붕	29	kc9	9kf	4
@@ -117,7 +115,6 @@ O2	29	au6	job	0
 가우도협동조합가우도마을식당	29	2gl	kny	8
 도암온누리	29	3dz	gsl	8
 망호찻집	29	26g	k53	8
-석천새미래협동조합	29	45m	gde	8
 엘리시아카페	29	3jn	grg	8
 초당가는길	29	5st	i93	8
 도포로카페	29	qj6	a8e	9
@@ -140,11 +137,9 @@ O2	29	au6	job	0
 중앙	29	jnk	5e7	e
 축배노래연습장	23	env	fcb	f
 놀이터당구장	26	ejg	f49	f
-브리스프로덕션그룹	26	e1q	i5m	f
 성화당구클럽	26	epf	f9r	f
 가을걷이	29	ego	fl1	f
 달빛원정	29	iyt	f9l	f
-달빛이야기마을협동조합	29	err	f84	f
 백운동티가든	29	iqa	eiv	f
 법인이한영생가	29	inu	fbs	f
 카페월평리	29	eqt	f7x	f
@@ -188,7 +183,6 @@ coffee향break	29	s78	7ir	g
 대광찻집	29	55e	aki	k
 티하우스명유당	29	6di	cei	k
 부용노래연습장	23	8vi	v3b	l
-가온뜰협동조합	26	902	v0o	l
 농부아내와커피	29	aev	ya3	l
 블라썸	29	8vf	v4f	l
 소등섬이야기	29	83h	11ii	l

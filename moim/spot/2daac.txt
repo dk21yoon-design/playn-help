@@ -101,7 +101,6 @@ BeMeal	29	2sp	bst	8
 아이리스카페	29	r4	wme	e
 일월카페	29	27g	vt5	e
 경천하녹	29	4th	jdy	f
-미산개발	26	lu4	7tp	g
 그로체	29	lj6	9rh	g
 꽃차DAY	29	lni	9ke	g
 달빛마실	29	p5n	8v3	g
@@ -154,7 +153,6 @@ BeMeal	29	2sp	bst	8
 더벤티문경 시청점	29	g4a	ecq	i
 도리	29	gfz	eew	i
 디저트39	29	h0a	eea	i
-리커피트럭	29	gvr	e78	i
 리프&로프	29	fzv	dp8	i
 메가엠지씨커피문경 모전점	29	g5f	dz7	i
 바비의주방	29	g58	dyf	i
@@ -317,7 +315,6 @@ BeMeal	29	2sp	bst	8
 대박다방	29	33p	c2u	r
 베로에스프레소	29	30n	c77	r
 빽다방상주왕산공원점	29	30b	c6t	r
-삼백매점	29	37l	c2r	r
 새대박다방	29	36j	c7b	r
 새현다방	29	348	c9i	r
 세러데이	29	2z0	c5q	r
@@ -335,7 +332,6 @@ BeMeal	29	2sp	bst	8
 영심커피솝	29	2qm	cfk	s
 오르내	29	2zf	cwd	s
 홍시다방	29	2rs	cdl	s
-동네마실마을관리사회적협동조합	29	2y4	chk	t
 커피하우스	29	2u7	ccb	t
 24시무인카페만월경문경점	29	kkx	d5p	u
 오늘;커피한잔	29	k68	ctz	u

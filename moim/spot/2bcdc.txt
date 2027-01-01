@@ -3,7 +3,6 @@
 야간열차노래연습장	23	e0e	128o	0
 299카페	29	bjb	11wf	0
 감포카페이견대	29	9a4	1177	0
-고래섬협동조합	29	bqu	11xf	0
 나란다카페&참좋은식당	29	aqz	11w1	0
 나이프	29	bhq	11zt	0
 단델리온	29	dvp	126y	0
@@ -267,7 +266,6 @@
 다온라온	29	hnd	gq9	g
 다홍	29	hiq	h1d	g
 달이이쁘다	29	hqo	h0l	g
-더블유커피컴퍼니	29	hwb	h7x	g
 데이투데이	29	hkx	h7s	g
 동그라미	29	h3n	he2	g
 동천	29	hg1	gwq	g
@@ -483,7 +481,6 @@ flfnb	29	d4a	ttv	n
 브로스커피	29	emm	ibv	p
 꽃뜰	29	u	k67	q
 베이커스바오밥	29	13l	m11	q
-엘앤케이유통	29	2x	k4a	q
 오래	29	1g3	m06	q
 토브앤휴	29	1oi	lyo	q
 그리고카페인	29	gof	j4f	r
@@ -591,7 +588,6 @@ flfnb	29	d4a	ttv	n
 카페인	29	a7	qd2	z
 서면당구클럽	26	kof	3ny	10
 꽃다방	29	knw	3ky	10
-도리1리협동조합	29	mxf	5me	10
 딸기다방	29	kmu	3nw	10
 복다방	29	kp5	3p3	10
 서면다방	29	kq9	3kr	10
@@ -700,7 +696,6 @@ PC토랑경주 본점	24	hoi	fqj	14
 모조	29	hf4	g0q	14
 무위커피로스터스	29	hdi	fxq	14
 밋업커피하우스	29	hca	fos	14
-바실라상사사회적협동조합	29	hlc	fl3	14
 보라빛향기	29	hsn	fnn	14
 보름달	29	h6i	ff6	14
 불국사문화회관커피쉼	29	hvp	fuc	14
@@ -812,7 +807,6 @@ PC토랑경주 본점	24	hoi	fqj	14
 비비비당	29	gjq	lwb	19
 스타벅스 경주보문로DT	29	ghq	lv6	19
 스타벅스보문	29	gho	lv4	19
-에프엘에프앤비	29	h07	lo2	19
 카페노프랭크	29	gyh	mfk	19
 카페미소	29	ggm	m0m	19
 커피스미스경주점	29	h65	lg9	19
@@ -1115,7 +1109,6 @@ YESPC방	24	qib	uw7	1e
 민트다방	29	qdp	v7k	1e
 배꼽다방	29	q3j	v1m	1e
 백억커피	29	qtu	utr	1e
-베들레헴카페교회	29	q46	vsd	1e
 복고다방원동점	29	qqk	uu2	1e
 봉덕동커피	29	pop	uyi	1e
 봉명동내커피	29	qrl	up3	1e
@@ -1139,7 +1132,6 @@ YESPC방	24	qib	uw7	1e
 약선차&커피	29	q9k	vbs	1e
 예린	29	pso	vdy	1e
 오밀커피	29	q7z	uye	1e
-오어사부동산	29	nh5	tf9	1e
 왓어나이스	29	qei	uqb	1e
 욜로커피	29	q4a	vru	1e
 워크샵	29	qie	vfb	1e
@@ -1227,7 +1219,6 @@ YESPC방	24	qib	uw7	1e
 남보다방	29	437	plg	1f
 다온카페	29	48m	pis	1f
 더빈스커피	29	70h	oy6	1f
-동행사회적협동조합	29	6x3	p0b	1f
 러스틱커피	29	9y7	mg9	1f
 모리커피경주외동 부영점	29	3vq	pfn	1f
 몬스터커피 외동점	29	3km	pr4	1f
@@ -1509,7 +1500,6 @@ M당구클럽	26	280	qr1	1m
 퍼스트볼링장	25	sbs	uyq	1r
 당당당구장	26	snp	viv	1r
 보배당구장	26	sdc	uz6	1r
-경북포항나눔지역자활센터	29	sqr	v79	1r
 블루하우스	29	sdn	v2h	1r
 서로커피	29	sg9	v1e	1r
 세탁소커피	29	slu	vll	1r
@@ -1585,7 +1575,6 @@ WOOZU(우	29	j2f	fp6	1v
 느루	29	jaz	dt3	1v
 달리는커피경주 현곡점	29	kh1	dac	1v
 더벤티경주 현곡점	29	kgs	d7g	1v
-더블유커피컴퍼니	29	igt	fez	1v
 롤아웃라운지	29	ii7	ffy	1v
 보스케	29	jrq	des	1v
 블루샥	29	ke5	dcx	1v
@@ -1593,7 +1582,6 @@ WOOZU(우	29	j2f	fp6	1v
 오롯이	29	inc	fi2	1v
 이디야커피경주 현곡점	29	km0	d9q	1v
 이디야커피금장점	29	ion	ff5	1v
-이인숙부동산	29	jrq	des	1v
 제이제이갤러리카페펜션	29	lg2	cbg	1v
 카페문리버	29	iik	fge	1v
 카페봄봄	29	isg	ffz	1v
@@ -1609,7 +1597,6 @@ MBC노래연습장	23	ah	qyq	1w
 그남자그여자노래연습장	23	bb	qz0	1w
 금강산노래연습장	23	ep	qy6	1w
 뉴홀리데이노래연습장	23	ah	qyq	1w
-대한민국노래연습장	23	9j	r08	1w
 또또동전노래연습장	23	8g	qxv	1w
 명품노래연습장	23	79	qxh	1w
 버킹검노래연습장	23	bf	r25	1w

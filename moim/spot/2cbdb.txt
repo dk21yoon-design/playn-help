@@ -171,7 +171,6 @@ Q노래연습장	23	scp	ang	0
 파란만잔충주교현점	29	hrb	wxt	3
 하양까망	29	gzb	xxn	3
 해온	29	gm9	yaj	3
-와이에스컴퍼니	25	lfz	v1b	4
 다미카페	29	kcz	svl	4
 뒤안	29	kiq	szx	4
 아무것도아닌곳	29	mjf	woz	4
@@ -356,7 +355,6 @@ BK당구장	26	gg2	smo	a
 북카페문학사	29	gty	sqy	a
 빽다방충주 교통대점	29	gi0	sl9	a
 사월다방	29	hgi	ohw	a
-수주마을협동조합	29	bgv	us0	a
 아띠	29	i9r	pct	a
 어메이스	29	ggv	qhj	a
 웨스트.본1093	29	i1j	pb9	a
@@ -772,7 +770,6 @@ SKY당구클럽	26	bzx	3h9	f
 수아커피	29	qfj	mub	11
 스윗하니	29	rjb	jks	11
 아리아	29	qkj	j7w	11
-앙성마을관리사회적협동조합	29	rjd	jfv	11
 앙성수다방	29	rj9	jr8	11
 여우커피숍	29	rk6	jku	11
 진다방	29	rio	jna	11
@@ -1051,7 +1048,6 @@ Flower&Coffee레스토랑	29	eo8	ejr	1a
 디오스	29	r91	xi	1b
 머시꺽정인가	29	raw	fj	1b
 청밭	29	rbc	wv	1b
-알리아유통	29	686	zbc	1c
 오가리777	29	5t0	z32	1c
 장연다방	29	5lr	yyp	1c
 노래야노래야코인노래연습장장 호원점	23	sbb	a5o	1d
@@ -1267,7 +1263,6 @@ Flower&Coffee레스토랑	29	eo8	ejr	1a
 이디야커피증평송산점	29	30i	5zo	1h
 이디야커피초중점	29	27x	5f7	1h
 이와	29	1cm	668	1h
-이한개발	29	2k8	73u	1h
 장미카페	29	2i6	68s	1h
 점프JUMP	29	2j6	6kh	1h
 정글	29	3dr	6jc	1h
@@ -1437,7 +1432,6 @@ Flower&Coffee레스토랑	29	eo8	ejr	1a
 박스	29	fsi	xs4	1r
 버베나	29	ffo	y9k	1r
 벤티프레소호암 신도시점	29	ftk	wrm	1r
-보을마루사회적협동조합	29	fds	xyx	1r
 빽다방충주호암 신도시점	29	fxn	wt3	1r
 사과당충주호암 신도시점	29	fy7	wtf	1r
 샤인	29	ftg	xuj	1r

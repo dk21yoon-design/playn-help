@@ -76,7 +76,6 @@ BBQ치킨	4	br7	gs3	7
 나주아구찜	6	bo4	gyx	8
 남문소머리국밥	8	bpb	gvv	8
 나주팥죽	10	boe	gvg	8
-댕기머리게스트하우스	10	blt	h2c	8
 육송정면앤밥	10	bnh	guf	8
 죽림밥상	10	blt	h2c	8
 학생분식	13	blf	gq3	8
@@ -106,7 +105,6 @@ BBQ치킨	4	br7	gs3	7
 복희네식당	10	ao4	aar	a
 알뜰식당	10	arf	anb	a
 예지향	10	ayi	dmf	a
-예지향법인	10	ayi	dmf	a
 정다운식당	10	ayx	ajd	a
 초원의집	10	apt	ah4	a
 향미식당	10	as4	aek	a
@@ -369,7 +367,6 @@ BBQ치킨	4	br7	gs3	7
 귀빈식당	10	as4	g71	p
 꿀밤	10	bla	gcw	p
 나정	10	bgg	gie	p
-나주시청상조회구내매점	10	ank	g2p	p
 나주씨티호텔별관	10	aoh	gpf	p
 나주온담	10	arg	got	p
 뉴나주시티호텔	10	aox	gn8	p
@@ -399,7 +396,6 @@ BBQ치킨	4	br7	gs3	7
 자연인의밥상	10	aoh	gpf	p
 진미회관	10	ars	g5r	p
 천지회관	10	al9	g76	p
-청년유통	10	aix	gkd	p
 하늘포차	10	bgg	gie	p
 행복한밥집	10	b6v	get	p
 행운청학동	10	b52	gel	p
@@ -461,7 +457,6 @@ BBQ치킨	4	br7	gs3	7
 금일홍어	6	9dw	g1l	t
 등대홍어맛집	6	9gs	g3n	t
 영산포홍어	6	9fe	g2e	t
-영산포홍어연합회	6	9cj	g22	t
 영산홍어지점주	6	9c9	g02	t
 영일복집	6	9hq	g5z	t
 장수복집	6	9g9	g95	t
@@ -569,7 +564,6 @@ BBQ치킨	4	br7	gs3	7
 보약김밥앤훈제세상	13	8zc	g8d	x
 사노라면언젠가는	13	979	g27	x
 수림	13	93c	gab	x
-오복유통	13	8wd	fzp	x
 천해김밥	13	94f	gbh	x
 행복식당	13	90z	g7v	x
 호호분식	13	92q	g80	x

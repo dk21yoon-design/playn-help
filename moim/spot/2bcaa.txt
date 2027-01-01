@@ -139,7 +139,6 @@
 플로라	29	fs6	v4y	9
 하삼동커피미수점	29	fxo	vc9	9
 삼현당구장	26	6qd	3mw	a
-삼현당구장미조로또판매점	26	6qd	3mw	a
 한게임당구장	26	6uu	3lt	a
 남해cafe설리와	29	6n4	231	a
 메가엠지씨커피남해미조점	29	6tc	3lg	a
@@ -272,7 +271,6 @@ in커피	29	e8y	2nl	g
 아하술마시는노래방	23	t9	kf8	i
 욕지노래연습장	23	xl	kfi	i
 아하당구클럽	26	xc	kbr	i
-도동협동조합	29	1gn	i54	i
 동항790	29	wk	kgj	i
 만나리다방	29	y2	kbv	i
 별빛정원	29	14t	k81	i
@@ -283,7 +281,6 @@ in커피	29	e8y	2nl	g
 카페고래강정	29	0	l0b	i
 할매바리스타	29	wa	ksl	i
 나나의주전자	29	je1	zz3	j
-마을엔사람들협동조합	29	j8i	we8	j
 배쟁이호텔	29	j6z	wgg	j
 선촌가는길	29	hn4	yqq	j
 카페그리메	29	ivn	y7m	j

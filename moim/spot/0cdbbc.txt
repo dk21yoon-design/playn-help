@@ -45,7 +45,6 @@
 통나무집	0	99z	1tj	0
 퇴근길	0	ang	12d	0
 푸주한 가평점	0	a4l	12m	0
-가평군한우연합회	1	ajb	14e	0
 가평축협한우명가	1	9ve	18r	0
 다한우	1	aqb	yi	0
 홍대장소고기집 가평점	1	bbe	q1	0
@@ -445,7 +444,6 @@ BHC치킨 가평점	4	b8t	qf	0
 고피자춘천공지로점	14	eaa	gyw	1
 남촌가든	0	3w9	9zo	2
 동방가든	0	2ri	2w0	2
-무공해식당24시편의점	0	3eh	62g	2
 옹장골관광농원	0	5s7	9al	2
 좌방산닭갈비토종닭	0	3d9	9k8	2
 춘천정통닭갈비	0	3vs	9ye	2
@@ -575,7 +573,6 @@ BHC치킨 가평점	4	b8t	qf	0
 송탄부대찌개강촌점	10	80t	b4v	3
 식감	10	3nl	eu2	3
 양지촌	10	c1u	3hg	3
-엉클스게스트하우스	10	awp	226	3
 연애골토종닭백숙	10	291	fau	3
 예송두부마을	10	blz	2ix	3
 옛골밥집	10	7d2	bau	3
@@ -606,7 +603,6 @@ BHC치킨 가평점	4	b8t	qf	0
 마리나휴게음식점	13	bog	2ii	3
 몽실김밥	13	7q1	bcp	3
 맘스터치강촌점	14	9k7	ae5	3
-제이드유통	16	bek	2m9	3
 군자숯불닭갈비	0	4o5	hb8	4
 자연속으로	0	5c4	isk	4
 남춘천시골청국장	8	56p	ij5	4
@@ -766,7 +762,6 @@ BHC치킨 가평점	4	b8t	qf	0
 삼봉한우정육식당	0	cx2	iz3	9
 삼삼구이	0	chf	j81	9
 서가네	0	d8g	ip2	9
-석사돈사무소	0	d4v	iwz	9
 석사왕막걸리	0	dbx	io7	9
 소금	0	dc0	irt	9
 숙성고기육칠이춘천 퇴계점	0	cj1	j85	9
@@ -910,14 +905,12 @@ BHC치킨 가평점	4	b8t	qf	0
 삼삼회관	10	dei	ifv	9
 상상오리 춘천점	10	d47	iod	9
 새로구미	10	db3	ir0	9
-서강에프앤비	10	df1	izq	9
 서해안생찜	10	dhi	j9d	9
 석사돌삼겹	10	dce	im8	9
 석쇠꾼스무숲점	10	cg9	j8f	9
 소소리	10	d6x	ilu	9
 수라죽석사점	10	d2y	igv	9
 수프로키친	10	dde	imx	9
-쉐프푸드시스템	10	d7y	iim	9
 쌈촌CGV석사점	10	cm7	iu3	9
 엄마생각	10	cut	j60	9
 엄마식탁	10	d11	ild	9
@@ -1047,7 +1040,6 @@ KFC춘천석사	14	cp2	iwx	9
 킹덤식당	10	1fb	36d	a
 가평휴게소북촌손만두상행	13	zb	326	a
 가평휴게소북촌손만두하행	13	12h	3le	a
-태광에프앤디	14	11s	3c5	a
 바베큐봉봉;봉봉카페	15	1pg	376	a
 송암골막국수닭갈비	3	coy	ehk	b
 돌담삼계탕	8	cll	eic	b
@@ -1222,7 +1214,6 @@ BHC 온의점	4	dyq	gjk	e
 두가지딜리버리	10	dgx	h07	e
 두레박감자탕순대국	10	df1	gz3	e
 디토피아	10	di6	h2c	e
-메가박스매점	10	dre	gz2	e
 메가박스중앙남춘천지점	10	dre	gz2	e
 면24춘천 터미널점	10	djg	gzd	e
 명성식당	10	dyk	gny	e
@@ -1307,7 +1298,6 @@ BHC 온의점	4	dyq	gjk	e
 에그리데이	14	dw6	g15	e
 춘타고&파히타	14	dwn	gox	e
 피자스쿨춘천 온의점	14	dzu	h04	e
-화산스파랜드3층매점	14	dqu	gu3	e
 힘난다버거롯데마트 춘천점	14	dxd	gt7	e
 덕수파스타춘천 온의점	15	dzm	h0m	e
 돈카미	15	dre	gz2	e
@@ -1523,7 +1513,6 @@ BHC 온의점	4	dyq	gjk	e
 장군닭갈비	3	d7o	he5	i
 장원닭갈비막국수춘천 본점	3	dup	hcm	i
 진보닭갈비막국수	3	dj7	h6u	i
-춘천댐촌닭집퇴계남매점	3	don	h9d	i
 춘천왕닭갈비숯불철판	3	dio	h7p	i
 큰집닭갈비막국수	3	dls	h3a	i
 퇴계닭갈비	3	dhi	hlj	i
@@ -1628,7 +1617,6 @@ BHC 온의점	4	dyq	gjk	e
 바다애참치	7	dad	i7r	i
 생생돈까스 퇴계점	7	d87	hb8	i
 스시마니아춘천 퇴계점	7	d8q	hov	i
-애스톤에프앤비	7	cj7	isj	i
 연이네초밥	7	djy	hc9	i
 오사카데스남 춘천점	7	don	h9d	i
 이자카야봄날	7	dtp	hel	i
@@ -1702,7 +1690,6 @@ BHC 온의점	4	dyq	gjk	e
 광창	10	dil	huf	i
 국사봉집	10	cf7	hw2	i
 굴뚝	10	c7a	hto	i
-권바우푸드시스템	10	cb2	hw0	i
 그때그집	10	ch0	ifr	i
 금돼지삼겹살	10	cng	hz6	i
 김투더밥김tothe밥	10	dgj	htx	i
@@ -2101,7 +2088,6 @@ BHC 온의점	4	dyq	gjk	e
 이랏샤이밤새	10	eaa	iu5	j
 전여사푸드	10	dpy	hux	j
 정통매운갈비찜	10	e0t	hjc	j
-주모협동조합	10	e7s	hth	j
 주원	10	edh	in5	j
 쥐눈이콩나물밥춘천시니어클럽 3호점	10	dw0	ho6	j
 지무드	10	ec6	i56	j

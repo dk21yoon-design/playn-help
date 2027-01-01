@@ -48,7 +48,6 @@
 카페콩가	29	az7	cii	4
 두레원카페	29	lg5	bj6	5
 꽃다방	29	liy	38x	6
-번암느티나무협동조합	29	llm	3d4	6
 법인좋은날	29	m5p	350	6
 카페마운틴	29	o9v	ggs	7
 카페스카이	29	o9v	ggs	7
@@ -66,7 +65,6 @@
 조아존PC방	24	cmq	t03	a
 산청볼링센타	25	cd6	t0h	a
 K-래프팅	26	c77	s2a	a
-경호강래프팅협동조합	26	c2e	sko	a
 삼성당구장	26	clt	t0q	a
 원투당구장	26	cod	t6y	a
 강카페	29	bdd	to7	a
@@ -80,7 +78,6 @@ K-래프팅	26	c77	s2a	a
 새한다방	29	ck5	t1z	a
 솔다방	29	ceu	ssd	a
 솔직한곰	29	c6c	sot	a
-수계정협동조합	29	csa	t01	a
 심지다방	29	cgk	sso	a
 어느멋진하루	29	cgj	smk	a
 엘가커피	29	can	snf	a
@@ -105,7 +102,6 @@ K-래프팅	26	c77	s2a	a
 산청승마장	26	g9i	qzo	c
 금다방	29	igs	prs	c
 미유나우커피	29	ifl	psr	c
-법인씨엘푸드시스템	29	ikq	pua	c
 불꽃다방	29	iid	pue	c
 삼화다방	29	ii4	pof	c
 생초리	29	ifo	pkk	c
@@ -114,12 +110,9 @@ K-래프팅	26	c77	s2a	a
 희다방	29	ihi	psx	c
 도하커피하우스	29	kqo	lvd	d
 사계절다방	29	kou	m3h	d
-수동면생기발랄문화복지센터운영위원회	29	kju	m8k	d
 약속다방	29	kpd	lve	d
-함양군농촌마을관광협동조합	29	moa	lx0	d
 향기다방	29	kqd	lvy	d
 터미널당구장	26	1vk	qaa	e
-덕산목욕탕매점	29	1v7	py1	e
 데이원지리산점	29	3vc	j25	e
 도원다방	29	1uu	pzd	e
 두류식당	29	3ai	jed	e
@@ -166,7 +159,6 @@ K-래프팅	26	c77	s2a	a
 요거프레소산청원지점	29	3s5	10ha	f
 조타커피JOKER	29	3ve	107n	f
 커피카파	29	9o9	zj0	f
-티엘컴퍼니	29	3g3	11tm	f
 파란홍차	29	5p2	yif	f
 홀리세이지	29	7h5	xcm	f
 힐링숲족욕카페	29	3me	10ov	f
@@ -174,7 +166,6 @@ K-래프팅	26	c77	s2a	a
 루나221	29	o6m	wpa	g
 길동무	29	lnp	74g	h
 어울림	29	jlh	8im	h
-흥부골아영면사회적협동조합	29	jnb	8jk	h
 달빛카페	29	sjj	lkr	i
 델리	29	s71	p4m	i
 보름달	29	si9	lid	i
@@ -230,7 +221,6 @@ K-래프팅	26	c77	s2a	a
 다모	29	o5j	kns	n
 동차선가	29	o3m	khg	n
 지인공간	29	o6g	kjk	n
-호미랑법인	29	o4g	kh7	n
 다사랑노래연습장	23	gbv	x6o	o
 다연	29	gu0	zbg	o
 준커피숍	29	gcx	x5i	o

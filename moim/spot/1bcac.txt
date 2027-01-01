@@ -414,7 +414,6 @@ Mar마르	18	kp	tal	5
 갑을식당	18	ooy	2mz	p
 까투리	18	ors	2jf	p
 나그랑호프	18	oku	20b	p
-남강슈퍼	18	osk	2w8	p
 니꼬니꼬	18	ops	2ix	p
 대룡골쉼터	18	oxj	20x	p
 대장금	18	oqi	2a4	p

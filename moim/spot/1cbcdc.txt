@@ -591,7 +591,6 @@
 을지로골뱅이.치킨	18	6e5	cwa	e
 음악여행카페 송도점	18	7fk	byq	e
 이육칠	18	7ee	c0h	e
-제이알유통	18	705	cq3	e
 즐길락노래	18	7cu	bv8	e
 짝꿍먹거리	18	6u5	dqh	e
 청춘	18	7gh	buf	e
@@ -940,7 +939,6 @@
 오봉랭삼 부평점	18	dif	hg5	k
 오빠화이팅 부평점	18	dk6	hb1	k
 오술차 부평역점	18	dfm	hds	k
-오징어슈퍼	18	dgg	hcw	k
 온더바	18	dql	h6u	k
 와틀샵	18	dml	h7j	k
 왕대박	18	dff	htq	k
@@ -965,7 +963,6 @@
 체인	18	deu	hbu	k
 초콜릿	18	dme	hi2	k
 커먼즈클럽	18	dny	h7f	k
-케이유통	18	d03	g80	k
 콜럼버스	18	dg0	hds	k
 쿵쿵따라이브	18	dfi	htc	k
 퀸가요주점	18	dx1	hwp	k
@@ -1152,7 +1149,6 @@ The착한포차	21	bhq	ajj	s
 안주가송도호반써밋점	18	7kh	9kn	t
 어멘토	18	56c	azv	t
 에스비	18	53v	b10	t
-에이치엔컴퍼니	18	607	bmj	t
 엔젤티얼스	18	5zb	bp4	t
 여름	18	6ae	ajg	t
 오늘도빙수	18	57p	cgf	t
@@ -2251,12 +2247,10 @@ OK노래하는소주방	18	ayb	don	1h
 정가네	18	b7c	e3s	1h
 제이와이피	18	b56	dub	1h
 제트쓰리	18	b63	dyy	1h
-조개상사	18	baw	dta	1h
 종로의소문난경북집	18	b5o	e01	1h
 주안단잔	18	b7b	e1c	1h
 준라이브	18	ayl	efc	1h
 준코-인천 주안점	18	b8t	dy2	1h
-중앙슈퍼	18	b6n	dy1	1h
 쥐똥나무	18	b23	dz1	1h
 진라이브	18	awb	emc	1h
 짝노래	18	avj	eaw	1h
@@ -2452,7 +2446,6 @@ OK노래하는소주방	18	ayb	don	1h
 부마	18	7oz	dfb	1o
 사냥꾼	18	891	csu	1o
 새마을구이	18	8gr	ciw	1o
-수푸드시스템	18	7gr	djp	1o
 술친구	18	8h9	chp	1o
 썬	18	7se	djo	1o
 아오야	18	7op	ddg	1o

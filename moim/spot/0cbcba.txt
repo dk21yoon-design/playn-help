@@ -454,7 +454,6 @@
 밥풀릭스당진 시청점	10	anm	b0h	8
 별하DrawingCafe	10	bew	bbb	8
 본죽&비빔밥 터미널점	10	bjg	bbd	8
-비와이코퍼레이션	10	afh	bah	8
 사위식당 당진점	10	aji	be5	8
 산책갈까	10	bcm	bbx	8
 샤브마니아당진 시청점	10	asd	bc1	8
@@ -482,7 +481,6 @@
 직화삼겹직구삼 당진점	10	bih	b78	8
 차부	10	bih	b78	8
 초록온담김사장	10	bdn	bbu	8
-충남당진지역자활센터	10	amr	b8i	8
 카츠마니아	10	anz	b34	8
 카페테리아 시청점	10	amw	b86	8
 코샐	10	afh	bah	8
@@ -666,7 +664,6 @@ BBQ올리브카페	4	bjq	a5w	d
 용현집	10	1oz	805	e
 운산왕식당	10	4jv	6jd	e
 운산포차	10	4ju	6gq	e
-운산하우스달래협동조합	10	5by	634	e
 원경식당	10	1x4	7vi	e
 유기방가옥식당	10	5m1	5mt	e
 일랑일랑	10	1dw	7uo	e
@@ -1008,7 +1005,6 @@ CGV당진_문화비	10	bko	a0q	h
 당진카페	10	arc	9x4	h
 대박집	10	akw	a2f	h
 대성식당	10	ank	9vy	h
-더진국충남당진지역자활센터	10	akf	adg	h
 도깨비식당	10	asp	9x3	h
 도깨비식당	10	b0u	alr	h
 돈버소	10	b0z	amg	h
@@ -1357,7 +1353,6 @@ BBQ치킨	4	a8x	559	i
 채운식당	10	alm	9ot	j
 한가어죽당진채운점	10	acg	a42	j
 현차이나	10	aod	9mv	j
-황가네왕새우판매점	10	ahr	9xr	j
 황해돼지국밥전골	10	af4	a3a	j
 뽕가네짬뽕	11	awi	9mf	j
 사천성	11	ap6	9ke	j

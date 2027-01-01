@@ -242,12 +242,10 @@
 곰소금빛장어	6	c00	92b	a
 곰소물회	6	bk4	87r	a
 곰소아리랑식당횟집	6	bjf	85s	a
-곰소유통	6	bmv	7ty	a
 곰소일번가풍천장어	6	bjl	7r6	a
 곰소항해송횟집	6	bjr	7ow	a
 김제횟집	6	bjz	8cq	a
 남도횟집	6	bjr	7ow	a
-달빛농장법인	6	bt7	7wc	a
 무하리	6	cau	6bh	a
 부안맛집현정이네	6	bhv	81o	a
 성호수산	6	btz	8od	a

@@ -336,7 +336,6 @@
 금별맥주충주 연수점	19	hez	x4n	r
 마이웨이	19	h0h	wsx	r
 맥주밤거리충주 연수점	19	h8w	x57	r
-미드나잇컴퍼니	19	hb7	xcd	r
 비어퀸	19	hi7	xtr	r
 역전할머니맥주충주신 연수점	19	gw2	xyu	r
 일칠삼팔	19	h8v	x5n	r
@@ -361,7 +360,6 @@
 압생트	18	fa7	y3q	t
 야세미	18	fhy	xgn	t
 오늘;하루	18	fby	xpo	t
-챔피온슈퍼	19	fl3	xs5	t
 펀비어킹충주 용산점	19	f7f	y4p	t
 한잔더	19	fiv	xi2	t
 이자카야가치	20	fnl	xu2	t

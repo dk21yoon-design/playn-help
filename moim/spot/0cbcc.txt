@@ -29,7 +29,6 @@
 마시란간장게장	6	ljp	moo	1
 마시란로235조개구이	6	lli	miv	1
 마시안생선구이 전문점	6	l3i	nbb	1
-마시안컴퍼니	6	ktw	ndj	1
 만선횟집	6	li3	mux	1
 바다담을	6	km1	niv	1
 별밤조개구이	6	lhh	mvv	1
@@ -76,7 +75,6 @@
 해뜰날식당	10	loi	ocx	1
 영종도돌짜장	11	ljp	moo	1
 수철이네왕새우튀김마시안 해변점	13	l2t	n90	1
-피앤피인터내셔날	15	kj6	nii	1
 이계백숙	3	5gl	211	2
 비&제이치킨·바베큐	4	532	27j	2
 바다향기	6	4vb	9t	2
@@ -351,7 +349,6 @@
 청년치킨영종점	4	pm9	tex	5
 치킨플러스운서점	4	q1p	tkh	5
 코리안숯불닭바베큐	4	pqf	swh	5
-탑팀인터내셔널	4	nnb	l4w	5
 토담옛날통닭운서점	4	pva	syr	5
 페리카나	4	q2f	se6	5
 푸라닭인천운서역점	4	puc	t2j	5
@@ -491,7 +488,6 @@ KKD인천공항T21층점	10	nx8	oil	5
 대운호	10	q8q	q5s	5
 대원프라자	10	puh	swx	5
 더반	10	lgu	q9c	5
-더블제이에프앤비	10	phi	tkv	5
 더푸드하우스 인천공항점	10	nx8	oil	5
 데이카운트	10	pkw	thw	5
 도선인천공항T2L/S점	10	nx8	oil	5
@@ -527,7 +523,6 @@ KKD인천공항T21층점	10	nx8	oil	5
 미백쌀국수	10	pia	t8x	5
 밀본	10	lgu	q9c	5
 밥이랑술이랑	10	q1o	sd1	5
-백년가게협동조합연합회	10	n30	o3g	5
 벽돌집	10	plu	tk4	5
 복당	10	pk7	tbc	5
 본도시락영종도운서점	10	pwb	t3v	5
@@ -590,7 +585,6 @@ KKD인천공항T21층점	10	nx8	oil	5
 엠세븐씨메르	10	lgu	q9c	5
 엠세븐카지노	10	lgu	q9c	5
 영종숙성회	10	pva	syr	5
-영종유통	10	pro	so3	5
 영주두부마을 인천공항점	10	nx8	oil	5
 영차포차	10	pwc	t2p	5
 예나밥상	10	lkw	qqm	5
@@ -636,7 +630,6 @@ KKD인천공항T21층점	10	nx8	oil	5
 전주전집	10	pv8	szf	5
 정통집운서점	10	pii	tn2	5
 제이제이케터링 영종도점	10	pqd	szw	5
-제이케이글로벌	10	pw4	ti5	5
 제이푸드	10	phi	tkv	5
 조이키친	10	ne7	sjv	5
 지엘클럽칠십이	10	p3u	raz	5
@@ -760,7 +753,6 @@ KKD인천공항T21층점	10	nx8	oil	5
 찐분식	13	q88	sgs	5
 찜닭;삼겹;떡볶이파는집 영종도점	13	pql	stx	5
 청사한.분식	13	m96	pzx	5
-케이제이씨글로벌	13	pt7	tk4	5
 59피자공항 신도시점	14	pql	stx	5
 가원더카페인천공항T2	14	nx8	oil	5
 갓잇 영종도점	14	pxt	tkx	5
@@ -955,7 +947,6 @@ HYCOFFEE	7	mar	jvg	6
 느티나무	10	m39	k5b	6
 늘목쌈밥	10	mby	l6p	6
 더멍스	10	m1c	k83	6
-또올게스트하우스	10	n3o	kao	6
 명동더식당 영종도점	10	n1e	jtf	6
 미송쌈정식	10	mb0	l4w	6
 박비송	10	mxh	jta	6
@@ -1025,7 +1016,6 @@ HYCOFFEE	7	mar	jvg	6
 승봉나드리식당펜션	10	sv	dqa	7
 아라	10	104	ain	7
 온비치422	10	71e	f9w	7
-이레식당슈퍼	10	1ch	aq8	7
 이일레식당	10	ii	ebf	7
 이작아일랜드맛집	10	1	cpy	7
 일도네	10	mo	ecg	7

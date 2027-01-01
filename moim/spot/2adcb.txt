@@ -24,7 +24,6 @@ SBS당구클럽	26	e8o	f8z	2
 나눔까페	29	e55	fua	2
 다담다원	29	e0e	flf	2
 다온	29	dlz	h71	2
-담마협동조합	29	e4g	gcd	2
 더리터 고창점	29	e7u	fi2	2
 더벤티전북 고창점	29	e5t	g7a	2
 드롭탑웰파크 병원점	29	dvn	ibz	2
@@ -83,9 +82,7 @@ SBS당구클럽	26	e8o	f8z	2
 화이재	29	dvg	iv3	2
 힐링카페	29	dp7	fbk	2
 솔그루	29	am5	2s7	3
-참나무정어울림협동조합	29	9tv	17t	3
 라아카페	29	pki	pg3	4
-화송유통	27	ox0	s9o	5
 말고개카페	29	op0	s8f	5
 샵바이허브원	29	o85	uh6	5
 아일렛	29	p4u	su3	5
@@ -124,7 +121,6 @@ The1stcoffee	29	5k1	11du	a
 길카페	29	56a	10a9	a
 끌림	29	4if	112i	a
 끽다연	29	5k9	11cg	a
-나누미카페협동조합	29	4iq	11mb	a
 남촌미술관	29	50a	11uh	a
 낼름	29	5dg	117x	a
 다미담갤러리&카페	29	5gh	113h	a
@@ -138,7 +134,6 @@ The1stcoffee	29	5k1	11du	a
 담양당	29	5l9	11d6	a
 담양죽녹원눈꽃카페담설	29	5je	11e2	a
 담양커피	29	5nw	11ik	a
-대담;대담민박	29	5oy	11av	a
 대숲한방카페	29	5jx	11eu	a
 덕인카페	29	45e	1121	a
 드림커피	29	59z	114q	a
@@ -251,7 +246,6 @@ The1stcoffee	29	5k1	11du	a
 하늘카페	29	2er	i6h	d
 헤이키커피장성동화점	29	2id	ihl	d
 단커피	29	rgr	qad	e
-여민동락법인	29	hn	3d7	f
 카페오다	29	22m	2va	f
 케이당구클럽	26	cmk	4n3	g
 레드핀휠	29	cwg	4li	g
@@ -301,7 +295,6 @@ The1stcoffee	29	5k1	11du	a
 느루	29	dgn	t6x	p
 더쉼	29	g24	qbt	p
 메이플힐	29	djq	t6n	p
-백양상사	29	btf	v0o	p
 소홍	29	del	t98	p
 스톤하우스	29	c3j	str	p
 시월애	29	de9	t97	p
@@ -817,4 +810,3 @@ Coffeeinharu	29	3ks	lq1	1e
 인애카페로와	29	kj9	fnf	1m
 차마고도	29	ki9	fht	1m
 카페송송	29	kn4	fer	1m
-흥덕하모니협동조합	29	ks7	foe	1m

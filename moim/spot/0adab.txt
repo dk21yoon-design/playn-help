@@ -245,7 +245,6 @@ BHC치킨	4	apv	kpb	0
 포도원뷔페	17	b6n	ij9	0
 똘똘이숯불갈비	0	b43	c4u	1
 가학산흑염소요리 전문점	10	b6k	c9y	1
-구일흑염소농장법인	10	9ll	cq3	1
 두리밥상	10	a8q	9og	1
 둔주포정	10	a66	9mv	1
 별천지가든	10	e1j	ewt	1
@@ -383,7 +382,6 @@ BHC치킨	4	apv	kpb	0
 가우도친구집	10	2ey	lg1	9
 강진흑염소	10	5yy	gjb	9
 계라리식당	10	61f	gkb	9
-금강유통	10	37l	hhl	9
 다영식당	10	3ar	hjk	9
 대산식당	10	742	hvu	9
 뜨란에	10	3am	e4q	9
@@ -434,7 +432,6 @@ BHC치킨	4	apv	kpb	0
 조가네감자탕	8	gig	o9o	d
 놀부네집	10	glr	o9f	d
 배진강	10	gf4	o9t	d
-병영마을관리사회적협동조합	10	gee	o9t	d
 병영서가네	10	g71	obb	d
 보명식당	10	gk9	o8j	d
 설성식당	10	gbs	oe1	d
@@ -558,8 +555,6 @@ BHC치킨	4	apv	kpb	0
 비동돌담길행복마을	10	dnr	zhs	n
 솔잎오리	10	dc8	ytf	n
 신토불이	10	be0	10e6	n
-정남진미꾸라지협동조합	10	d4r	z0k	n
-한국생활개선장흥군연합회	10	dnr	zhs	n
 형제	10	be0	10e6	n
 골목집	0	n5b	fd3	o
 돈돼야지	0	mzp	fhb	o
@@ -734,7 +729,6 @@ X-세대문구사	13	na5	fhm	o
 황금들식육식당	10	frg	kyv	v
 까치네	13	f10	lmq	v
 감나무재	10	i4f	10x9	w
-서까골미리내협동조합	10	kkm	12a7	w
 장원식당	10	j7r	124b	w
 국일관	0	l3e	10l4	x
 장평민물고기가든	0	n26	x0j	x

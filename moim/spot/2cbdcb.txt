@@ -1,766 +1,763 @@
 갈산동|고담동|관고동|단월동|대월면|대포동|도척면|마장면|모가면|모현읍|백사면|백암면|부발읍|사음동|송정동|신둔면|안흥동|양성면|양지읍|원삼면|일죽면|장록동|중리동|증일동|증포동|진리동|창전동|포곡읍|해곡동|호법면
-신나라노래연습장	23	c3a	g08	0
-엑스피시	24	cg2	gm7	0
-퀸당구클럽	26	c0y	g33	0
-HAVE	29	ceo	fyy	0
-공차이천갈산점	29	c8s	fos	0
-다온까페	29	bzi	gkz	0
-다육당	29	cda	g39	0
-메가엠지씨커피이천갈산점	29	c7s	fpj	0
-메가엠지씨커피이천갈산주공점	29	bz2	fvo	0
-모프	29	c57	fyc	0
-문	29	bzx	gpd	0
-브루인하우스	29	ccl	grz	0
-설빙갈산점	29	c8s	fos	0
-세븐베이커피	29	cji	gix	0
-열매달이레	29	cnp	gn9	0
-영옥	29	c46	fxs	0
-이천한옥카페개화	29	crr	glp	0
-일오스튜디오	29	c0y	g33	0
-짐스토랑	29	byz	fsn	0
-카페네계절	29	cky	gby	0
-컴포즈커피이천갈산점	29	cay	fs4	0
-메가마트이천하이닉스행복복지동카페마운틴	29	9kt	h1r	1
-커피빈이천하이닉스행복마을점 코리아	29	9kt	h1r	1
-토프레소이천 하이닉스점	29	9m1	h4h	1
-MBC노래연습장	23	byi	ehf	2
-미스트롯노래방	23	c0b	edn	2
-큰소리노래연습장	23	c10	edp	2
-힐링노래연습장	23	bzr	eh3	2
-매치업당구 이천점	26	ce3	dw5	2
-키즈클럽플러스리틀베프	26	c0m	dwp	2
-투투당구장	26	c0u	ej8	2
-허리우드당구장	26	c0b	edn	2
-데이빈	29	bw4	dz7	2
-라라커피	29	bx2	ea4	2
-마시따	29	bte	e7d	2
-마싯따	29	bte	e7d	2
-미술관카페테리아	29	bwv	daq	2
-백억커피이천설봉공원점	29	bt9	e0r	2
-블러섬	29	bzw	eg4	2
-수다방	29	c0r	ehb	2
-아름다운샘	29	bzt	dy2	2
-아이지에이브라운스마일	29	c49	e08	2
-요거프레소	29	bqt	ear	2
-이천곳간	29	c0h	ekh	2
-이천시니어클럽카페봉봉	29	bsk	dzi	2
-커피마노이천공방	29	buj	e80	2
-컴포즈커피이천관고 시장점	29	c0r	ekf	2
-투썸플레이스이천의료원점	29	c4n	dx2	2
-해피박스꿈자람점	29	cat	e0w	2
-화차	29	c6b	dsc	2
-백단	29	7ov	fct	3
-모이세노래연습장	23	953	iqw	4
-신일노래연습장	23	9jf	h99	4
-와요노래연습장	23	92v	it9	4
-텐코인노래연습장이천 하이닉스점	23	9jf	h99	4
-블루존PC	24	953	iqw	4
-사동리PC방	24	931	is1	4
-대성당구장	26	92g	is4	4
-대월당구장	26	8hz	ip4	4
-와우당구클럽	26	92v	it9	4
-초지리당구장	26	7jp	iun	4
-한큐당구클럽	26	8xl	ivg	4
-55도	29	8sd	ix9	4
-달로커피	29	8xl	ivg	4
-도화지	29	5fn	i9m	4
-드르와	29	9jf	h99	4
-블루벨	29	8mt	hdu	4
-삼성웰스토리ASML이천카페	29	88x	iqk	4
-소담	29	97r	htl	4
-수다방	29	95w	iq8	4
-시럽	29	9jy	h83	4
-씨리얼	29	95w	iq8	4
-에프티엘F.T.L[FinDThELighT]	29	91i	i94	4
-오슬로우이천대월점	29	7x0	ir3	4
-초지다방	29	7jz	iq8	4
-카페도실	29	82a	iog	4
-카페온유	29	9jy	h83	4
-카페인러시 이천점	29	97r	htl	4
-카페하얀온도	29	8x0	ixb	4
-카페고래	29	5zp	g59	5
-굿타임노래연습장	23	dhe	62x	6
-선일노래연습장	23	djz	643	6
-알프스당구장	26	dwc	67f	6
-DuckFly	29	cos	4jq	6
-건축카페건빵	29	cy9	643	6
-레이지독	29	cj1	5rt	6
-링고앤모모의숲	29	bjz	6l6	6
-마마리	29	dkk	63g	6
-엘림카페	29	dmi	63j	6
-영커피광주도척점	29	d2g	66n	6
-유정다방	29	dkv	63i	6
-율's커피	29	cy3	5ss	6
-카페딜리	29	dg4	63w	6
-카페이음	29	dbn	66x	6
-나인틴코인노래연습장이천청강대점	23	6hy	8bx	7
-럭키노래연습장	23	9v0	7qm	7
-보리수노래연습장	23	9ti	7s7	7
-빠나나노래연습장	23	9tr	7rk	7
-스카이노래연습장	23	9w2	7rf	7
-스타노래연습장	23	9wj	7oz	7
-앵콜노래연습장	23	9yd	7mp	7
-판타스틱코인노래연습장이천 마장점	23	9w2	7rf	7
-환상노래방	23	9y7	7mz	7
-샹떼PC방이천 마장점	24	9w2	7rf	7
-샹떼PC방이천해월리점	24	6q3	89g	7
-헌터PC이천 본점	24	6hf	8ck	7
-마장당구클럽	26	a28	7rb	7
-학사당구장	26	6o2	89t	7
-해만장	26	6ot	89k	7
-02인형뽑기	27	9w2	7rf	7
-마이다스게임랜드	27	9v9	7tj	7
-마이다스게임랜드	27	9w2	7rf	7
-30초커피무인카페	29	9la	9iz	7
-634번길	29	brw	blg	7
-coffee하우스	29	9co	9cr	7
-감성커피이천청강대점	29	6hy	8bx	7
-과수원프로젝트	29	bq1	ak3	7
-넥스트담	29	aif	8up	7
-노넥noneckcoffee	29	9ha	8aj	7
-다린마카롱	29	9q6	80z	7
-다오래	29	9fz	86c	7
-달나라허니	29	9y8	a97	7
-디어문	29	9q5	bnp	7
-또바기	29	793	9py	7
-룸포티	29	9f1	89o	7
-마도로스커피	29	bcd	7sn	7
-마루&커피잇수다	29	7hs	92v	7
-마장휴게소드롭탑하	29	aki	c3h	7
-매머드커피익스프레스이천 마장점	29	9pp	80g	7
-메가엠지씨커피이천 마장점	29	9s0	7yo	7
-밸리커피	29	6xn	7qw	7
-벧엘커피Bethelcoffee	29	9ht	89y	7
-빽다방이천 마장점	29	9mh	81m	7
-사주타로까페	29	a2a	7j1	7
-섬세한남자	29	9o1	822	7
-세영이지	29	a52	7uh	7
-소예	29	adp	8qa	7
-수담	29	9qj	7ye	7
-스타벅스 이천마장DT	29	a39	7kt	7
-씨밀레	29	6s0	85g	7
-아누반	29	9dn	alw	7
-아마스빈이천 마장점	29	9p7	7yf	7
-아임일리터이천 마장점	29	9rn	7vv	7
-안녕;고영희	29	c5t	b7e	7
-알레	29	8qu	8nm	7
-알렉스더커피	29	agv	b0p	7
-어바웃네이처	29	8qa	7ze	7
-여기해월	29	6r0	8ho	7
-연다방	29	9wu	7mx	7
-오덕	29	9oh	80o	7
-오렌지카페	29	b40	a1o	7
-요거띵	29	a11	7xv	7
-윤커피	29	as3	9v9	7
-윤푸드	29	9s4	89a	7
-이디야이천 마장점	29	9td	7x5	7
-자스민	29	9z5	8n6	7
-잘란잘란	29	ajf	932	7
-제니스지산리조트점	29	76z	6yy	7
-제타까페	29	9vj	akc	7
-카페더파머스	29	bev	7ud	7
-카페뜰	29	ag9	7uq	7
-카페림스	29	89o	91k	7
-카페멜마	29	6s0	85g	7
-카페멜마청강대점	29	685	831	7
-카페쿠담	29	8ai	9bu	7
-컴포즈커피이천 마장점	29	9tz	7vz	7
-컴포즈커피이천해월점	29	6ot	89k	7
-쿠쿠바	29	6t8	8hx	7
-쿨투라	29	685	831	7
-크레마빈	29	9e3	9dx	7
-클로버다방	29	6nd	89m	7
-텐퍼센트커피이천 마장점	29	9rn	7vv	7
-특수전사령부	29	avg	91c	7
-판야커피패션포레스트점	29	9mc	ate	7
-포님커피	29	9zq	7k6	7
-홀씨;bean	29	9kg	85g	7
-경남노래연습장	23	3fx	hkv	8
-무지개노래빵	23	3bd	htl	8
-파노라마노래연습장	23	3ah	hl5	8
-모가당구장	26	3bz	hlc	8
-까로치아모가점	29	3d5	hlv	8
-꽃길	29	5p9	f1x	8
-묵이의산약초갤러리	29	2ix	edy	8
-별빛다방	29	3lc	ho6	8
-소현네	29	3j4	hos	8
-수다방	29	3ah	hl5	8
-청운표고농가카페백향	29	436	eic	8
-코지모가	29	5k5	ez5	8
-텔미다방	29	3ec	hkp	8
-토프레소커피숍	29	37a	hnk	8
-더민트	29	dci	93	9
-골든노래연습장	23	dnf	gqh	a
-휴노래연습장	23	dnw	grq	a
-세진당구장	26	dly	gjq	a
-파로스당구장	26	dxf	ge2	a
-현대당구장	26	dnf	gqh	a
-메가엠지씨커피이천 모전점	29	don	gqp	a
-소소정원	29	ead	i2e	a
-신나라커피휴게소	29	e4k	hzb	a
-아크	29	dpq	gsf	a
-에이트에이트	29	dqm	gy4	a
-카페유어프레즌트	29	dml	gm7	a
-커피마노백사공방	29	dxd	gfa	a
-SBS노래연습장	23	31i	9f8	b
-놀자노래연습장	23	32g	9e9	b
-미니노래연습장	23	33h	9ge	b
-백궁노래뮤비방	23	2y7	9jr	b
-세븐노래연습장	23	sg	bfx	b
-스마트노래연습장	23	2zs	9jh	b
-신바람노래마을	23	31j	9dh	b
-쏠라노래뮤비방	23	2y2	9fg	b
-올챙이노래연습장	23	30d	9b9	b
-와와노래연습장	23	327	9gy	b
-이차로노래연습장	23	33t	9fv	b
-천사노래연습장	23	317	9cs	b
-풀코스노래연습장	23	318	9f5	b
-베스트PC	24	325	9bx	b
-스타게임랜드	24	30n	9jo	b
-장미PC	24	30s	9cu	b
-황금PC	24	35b	9bo	b
-민당구장	26	30z	9bj	b
-백암당구클럽	26	319	9if	b
-백암게임랜드	27	32u	9ed	b
-곰다방	29	2yk	9ht	b
-동명서헌북카페거실	29	3th	bd1	b
-디저트39용인백암점	29	2wt	97q	b
-라움쿤스트	29	2ur	8v7	b
-리노	29	2ck	a6k	b
-민다방	29	31j	9dh	b
-북카페꿈꾸는정원	29	28z	7jv	b
-빽다방용인백암점	29	32e	9eq	b
-사라다방	29	31i	9b3	b
-샘물사랑의나눔터	29	ze	cgb	b
-석실방앗간자연의진미	29	4ff	7au	b
-수정커피호프	29	2yz	9cy	b
-스카이다방	29	31i	9f8	b
-시간정원용인	29	2m4	8jc	b
-시그니처원	29	2ro	9qb	b
-시장다방	29	2xz	9fw	b
-알렉스더커피	29	1h4	8wn	b
-양다방	29	2zx	9ed	b
-업소명없음	29	3v5	9ke	b
-요거프레소	29	2zx	9ed	b
-용호프	29	30e	9h0	b
-이디야용인백암점	29	3h3	96f	b
-커피밀	29	336	9cj	b
-커피샌프란시스코	29	2z0	9ib	b
-포시즌	29	42n	94c	b
-YB노래타운	23	9sw	ie6	c
-노래조아노래연습장	23	c62	i8p	c
-락휴노래타운	23	9rt	ifm	c
-멋진노래연습장	23	abd	hmp	c
-앵무새노래연습장	23	c4l	i7q	c
-오디션노래연습장	23	c3z	i5i	c
-오케이노래연습장	23	9qm	ih2	c
-인마이소울노래연습장	23	c75	i7p	c
-채플린노래연습장	23	9s2	idq	c
-파워텍노래방	23	9u0	idx	c
-패밀리노래연습장	23	abv	hm7	c
-포텐코인노래연습장이천 하이닉스점	23	9u0	idx	c
-황금노래방	23	aeq	h85	c
-곰GOMPC	24	c75	i7p	c
-놀이터PC방	24	9sw	icr	c
-더캠프PC방이천 본점	24	9sh	ihv	c
-메이드PC	24	9rl	ie4	c
-씨마	24	9qm	ih2	c
-아카PC방	24	9vr	icp	c
-제트PC방하이닉스	24	9sw	icr	c
-아미프라이빗큐룸	25	9uu	ick	c
-국제당구장	26	c6y	i9o	c
-마당구클럽	26	9md	h7y	c
-부발당구장	26	c5l	i8d	c
-빅당구클럽	26	abv	hm7	c
-오비당구클럽	26	ai6	h4z	c
-짱당구장	26	9sw	icr	c
-찰리당구클럽	26	9qm	ih2	c
-포인트당구장	26	9u0	idx	c
-먼뽑귀	27	9qk	ihq	c
-크레이지팡	27	9sh	ihv	c
-토이하우스	27	9sw	icr	c
-가좌리카페	29	9vq	gws	c
-고메드갤러리아그래머시스퀘어SK 하이닉스점	29	9tc	ho1	c
-그래시커피	29	cdv	isq	c
-날쌘카페 하이닉스점	29	a3h	ikc	c
-뉴욕커피	29	9qc	ihn	c
-대산로511	29	aks	hnz	c
-더벤티이천부발점	29	c42	i6u	c
-더벤티이천신하점	29	ad7	hh2	c
-디저트39이천SK 하이닉스점	29	9sw	icr	c
-리치카페	29	9gi	iit	c
-메가엠지씨커피이천부발초점	29	cav	ibc	c
-메가엠지씨커피이천신하점	29	add	hb5	c
-메가커피	29	9ss	iil	c
-멜빙수	29	9cn	ihv	c
-봄봄	29	acu	hjp	c
-비바비	29	bxd	iyl	c
-빽다방이천 하이닉스점	29	9s2	idq	c
-숲속쌍화차	29	bxv	huz	c
-스타벅스 이천IC DT	29	a70	hua	c
-스타벅스 이천하이닉스	29	9s2	idq	c
-아미162	29	ats	j3n	c
-에이치	29	a9e	gs9	c
-엘드림카페	29	ah8	hal	c
-예스케이크하우스	29	9tu	imb	c
-요거프레소이천 하이닉스점	29	9sw	icr	c
-요일	29	a5y	gp4	c
-이디야커피	29	9qx	ies	c
-이디야커피이천신하교회점	29	ah8	hal	c
-이천시니어클럽카페오늘	29	ah9	hge	c
-전통차마루	29	beo	j3m	c
-카페775	29	adj	hlq	c
-카페라움	29	a2s	gus	c
-카페루체	29	c4y	ipi	c
-카페릴렉서	29	aeh	h4m	c
-카페지음	29	ati	i07	c
-카페테라스	29	acc	hjb	c
-커피나인이천SK하이닉스	29	9s8	ids	c
-커피마마이천사랑우리집	29	aks	hnz	c
-커피베이이천신하리점	29	aei	hch	c
-커피베이하이닉스 후문점	29	9sh	gxp	c
-커피빈이천 하이닉스점	29	9tc	ho1	c
-커피어스	29	9rl	ik3	c
-컴포즈커피이천 하이닉스점	29	9s2	idq	c
-파인커피	29	9nx	h5k	c
-프라넬 하이닉스점	29	9tc	ho1	c
-하이오커피이천 하이닉스점	29	9qc	ihn	c
-할리스커피이천 하이닉스점	29	9tc	ho1	c
-함께걷는길	29	bt7	h5z	c
-해피박스부발역점	29	acd	iev	c
-화유진리 하이닉스점	29	9qx	ies	c
-효양매점카페	29	aqj	hu9	c
-휴엔조이카페	29	a3o	gtz	c
-보드게임장	28	cum	d4v	d
-공간다락	29	d74	cqv	d
-다울	29	d3c	d0z	d
-더캐스케이드	29	cri	ddl	d
-서영	29	d3c	d0z	d
-스타벅스 이천사음DT	29	ddb	c25	d
-아모르파티	29	czc	ce1	d
-엘로우라떼	29	d2r	co2	d
-원흥	29	cri	ddl	d
-카페카펠라	29	de5	c4q	d
-카페피네스	29	ctm	d6w	d
-에쿠스노래연습장	23	d95	efy	e
-크라우드PC이천 송정점	24	d6r	e66	e
-대지당구장	26	d5a	e5o	e
-칸타빌딩구장	26	cqs	evb	e
-농업발전소	29	djd	f4t	e
-메가엠지씨커피이천 송정점	29	d22	e19	e
-무탈히	29	d4o	erw	e
-스타벅스 이천송정DT	29	d54	ehz	e
-아리봄	29	cu6	eu7	e
-이디야커피이천 송정점	29	d3g	e0i	e
-제이앤비카페아지트	29	cpj	evb	e
-커피아뜰리에	29	d8w	eez	e
-파스쿠찌이천송정DI점	29	di6	eis	e
-프랜즈아카데미 송정점	29	dg8	ecm	e
-도예노래방	23	e25	bla	f
-뽕짝노래연습장	23	dyv	bp6	f
-윤장노래연습장	23	e2o	bk5	f
-토야노래연습장	23	dz9	bon	f
-2002당구장	26	e25	bla	f
-원당구장	26	cw9	a6y	f
-고블린	29	dbf	bjy	f
-라베레종	29	cz0	a6m	f
-롱브릭스	29	dcs	bqx	f
-마소로120	29	dj5	bdm	f
-메가엠지씨커피이천신둔초점	29	e5x	bm1	f
-베이커리카페웰콤	29	cxe	a2u	f
-비엔나커피하우스이천도자기예술촌점	29	cxa	ab0	f
-여여로	29	d6h	bqd	f
-오유아이카페	29	cxx	a5m	f
-이디야커피이천돌솥밥점	29	ebj	bil	f
-일월이십일;캄파니아	29	cs1	a1c	f
-카페12인치	29	cxt	a3r	f
-카페로즈비카	29	chb	9ug	f
-카페앤미	29	crf	a03	f
-카페오르골	29	cws	a4y	f
-카페한	29	dw2	9fh	f
-커피스페이스246	29	cfz	9vt	f
-토프레소이천신둔점	29	e2i	bky	f
-폴리매스	29	dg8	b8x	f
-호두&카페	29	ea4	bjg	f
-미란다볼링장	25	bli	fdt	g
-참당구장	26	bze	flh	g
-단미당	29	bzn	foe	g
-메가엠지씨커피이천안흥센트레빌점	29	bor	fia	g
-보카보카	29	bhw	gix	g
-이디야커피	29	bgj	fn5	g
-청계천카페	29	bep	fzf	g
-카페위드더문	29	blr	fhh	g
-카페인아	29	bju	fx2	g
-커피뷰	29	blr	fhh	g
-커피비너리	29	bxz	fnj	g
-커피하루	29	bnw	geb	g
-컴포즈커피이천안흥점	29	bjx	fkw	g
-해피박스청소년 센터점	29	boh	fuc	g
-로스가든	29	ef	je	h
-힐링하우스	29	pe	hm	h
-도란노래연습장	23	8ee	29i	i
-샾노래연습장	23	875	3kc	i
-알에프노래연습장	23	7sh	3aa	i
-와와오락실코인노래연습장	23	8ct	2hu	i
-유진노래연습장	23	8ay	2mi	i
-지니노래연습장	23	7vd	331	i
-짱노래연습장	23	8cz	2ny	i
-한곡조노래연습장	23	8d8	2jt	i
-홀인원노래연습장	23	8ev	2eq	i
-양지PC게임랜드	24	7vd	331	i
-피에스타PC방	24	8d0	2kl	i
-양지당구장	26	8ee	285	i
-영당구장	26	8eq	2iz	i
-오케이레포츠	26	80x	2wr	i
-월드당구장	26	8ev	2eq	i
-한Q당구클럽	26	8ee	29i	i
-와와오락실	27	8ct	2hu	i
-502커피로스터스	29	7ka	20i	i
-고도	29	amg	2do	i
-굿루쓰	29	7xr	4v5	i
-금륜사가는길	29	94w	2fp	i
-꽃그대한방카페	29	b8t	10y	i
-니니	29	7rt	38d	i
-닥터오빈주	29	6jw	38h	i
-달리는커피용인 양지점	29	833	2h5	i
-대대리150	29	aw6	uc	i
-더벤티용인 양지점	29	8ee	29i	i
-라면이랑커피랑	29	7sh	3aa	i
-로스터Lee	29	c8x	20z	i
-로스트앤베이크	29	8lm	3sh	i
-로컴퍼니	29	86l	2rb	i
-맘보카페	29	aw2	6ev	i
-멍마을	29	8v5	4vz	i
-메가엠지씨커피용인 양지점	29	8d2	2mj	i
-메가엠지씨커피용인양지남곡점	29	81t	2y0	i
-몽트커피	29	apz	j0	i
-북새통	29	7xl	3qq	i
-생각선	29	akn	22f	i
-설빙용인 양지점	29	89n	2lv	i
-수줍은공기	29	8he	5us	i
-스타벅스 용인양지IC DT	29	8at	330	i
-슬랫에스프레소바	29	8wo	4z7	i
-아카커피	29	ad9	3u	i
-앤디스가든	29	9n8	p0	i
-에그앤커피	29	882	2n8	i
-영어카페시나브로	29	8i8	2ok	i
-오늘도	29	aja	126	i
-오브시엘	29	7q4	k5	i
-요거프레소용인 양지점	29	8eq	2iz	i
-용인만나교회	29	9f2	0	i
-은이로211	29	6p8	228	i
-이디야커피용인 양지점	29	8e2	2mn	i
-인더밸리	29	an4	fx	i
-자한도예	29	7hs	mt	i
-제니스커피지산지점	29	6hm	6hp	i
-제이앤제이카페앤바	29	7rb	3cw	i
-조엔더커피	29	6xe	5ef	i
-지영갤러리카페	29	6nf	24l	i
-쮸커커피용인 양지점	29	828	3mj	i
-총명식품	29	7tw	4sb	i
-카페뷰	29	8tk	2fv	i
-카페서현	29	7db	4h0	i
-카페포레	29	7jn	23b	i
-커피1온스	29	6xe	5ef	i
-커피521	29	81j	3ku	i
-커피라빈트	29	8s8	58w	i
-커피볶는자유	29	8l9	4ew	i
-커피자루	29	8ev	2i8	i
-컴포즈커피용인 양지점	29	8d2	277	i
-케이헤밍웨이베이커리카페	29	82g	31x	i
-코드라인로스터스	29	akn	22f	i
-플라워카페나무기린	29	8hx	1vh	i
-햇지커피	29	89v	2b6	i
-헤이든	29	8dv	54f	i
-흥남커피	29	7zi	31p	i
-브이아이피노래연습장	23	302	4ke	j
-사암노래연습장	23	49l	457	j
-전국노래연습장	23	5sa	5mi	j
-나비PC	24	1yd	7bv	j
-영PC	24	0	4iz	j
-B&B당구클럽	26	5sa	5mi	j
-비앤비당구장	26	5sa	5mi	j
-에스엠당구클럽	26	5z2	5dn	j
-에스케이당구클럽	26	5sa	5mi	j
-고당카페	29	2zg	4dq	j
-굿커피	29	4fu	6cf	j
-그레이스톤	29	1mi	6dz	j
-너의커피	29	3hb	5xe	j
-담스	29	56h	4h6	j
-더샵하버뷰	29	607	5e3	j
-돌꽃	29	2au	3j7	j
-라미르	29	553	4i5	j
-라운지모안	29	53e	47w	j
-메가엠지씨커피원삼면행정복지 센터점	29	32q	4nf	j
-모안	29	1bt	6o0	j
-미니커피	29	111	4cp	j
-민들레다방	29	2ye	4l8	j
-바로토스트&커피	29	2z6	4il	j
-사암그레이커피	29	3qf	3rt	j
-산들바람	29	47n	42r	j
-어현	29	q4	5xm	j
-에스테이트디엔엠어반	29	3p2	3kc	j
-에이프릴카페사월	29	2z4	4kg	j
-오돌커피	29	2un	59w	j
-원삼청년매점카페	29	298	4z3	j
-젯아이씨원삼면독성점	29	2ck	4tb	j
-카페달림:林	29	6k1	5cm	j
-카페만나요	29	5u2	710	j
-카페아브르	29	32s	58p	j
-카페앙그랑	29	3ur	4sa	j
-카페용담	29	4yg	41z	j
-커피유	29	5gp	5qb	j
-커피휴	29	2zc	4m4	j
-컴포즈커피용인SK원삼점	29	2ye	4l8	j
-컴포즈커피원삼독성리점	29	34l	56b	j
-킴스카페	29	s0	5v1	j
-휴이코이	29	2ys	4jq	j
-입시방문	29	3b	d4g	k
-카페더엠	29	9t4	g2v	l
-카페하솜	29	9zg	fuw	l
-7080노래홀	23	bmh	f7f	m
-강산노래연습장	23	btj	eu2	m
-둥지노래연습장	23	bx3	egz	m
-또와노래연습장	23	bts	evq	m
-락원노래연습장	23	bve	edj	m
-력셔리채플린노래연습장	23	bnk	f7v	m
-브라보노래연습장	23	bm6	f91	m
-세븐코인노래연습장	23	bvf	euk	m
-시민노래방	23	bwm	ee5	m
-아시아노래연습장	23	bqc	ep8	m
-초콜릿노래연습장	23	bmi	f6e	m
-카톡노래연습장	23	bu5	ew7	m
-타잔노래연습장	23	bod	ezt	m
-하모니노래연습장	23	bpo	ezb	m
-제트피씨방	24	bvf	euk	m
-중리PC	24	bu1	ecx	m
-당구존	26	bvw	epq	m
-라온당구장	26	bsk	eyo	m
-명동당구장	26	buh	ewm	m
-수니당구클럽	26	bm6	f91	m
-펀잇	27	bvf	euk	m
-396데이카페	29	bjo	e1p	m
-고망고이천 중리점	29	bbt	eji	m
-공설	29	bme	ek1	m
-공원	29	bq4	ewe	m
-나이스카페인클럽이천 중리점	29	bd6	e9e	m
-날쌘카페 이천점	29	bq6	eti	m
-더빈스커피숍	29	blt	f2z	m
-디저트39 이천점	29	bu5	ew7	m
-메가커피이천 터미널점	29	bq7	f12	m
-메이커스아뜰리에	29	bsb	euc	m
-모아님도커피로스터스	29	bmh	eqf	m
-별밤	29	bq7	ew1	m
-빛이아름다운노을	29	btq	ein	m
-서일투썸플레이스이천 터미널점	29	br0	f17	m
-세이지앤테이블	29	bp4	ej5	m
-소호&노호	29	bj5	f5w	m
-스타벅스 이천터미널	29	bri	f0n	m
-아르보르	29	bft	e7c	m
-업소명없음	29	bv9	erz	m
-엔젤라브래드앤커피	29	bkm	etb	m
-오노브	29	bwu	efb	m
-요거프레소	29	bsk	eyo	m
-우진커피니케이션	29	bw9	eqy	m
-이디야커피이천 터미널점	29	bp4	f2j	m
-이디야커피이천아트홀점	29	baj	e58	m
-이마트에브리데이이디야	29	bwd	eij	m
-이천시장애인연합회	29	baj	e58	m
-중리카페	29	bog	eql	m
-차차	29	bu9	er2	m
-초인목다례원	29	btz	esk	m
-최애담이천	29	bo2	ey7	m
-카페공석	29	buo	eoj	m
-카페나무	29	bx2	eq4	m
-카페샌프레소	29	bu4	eq9	m
-카페이오이	29	baj	e58	m
-카페종달리	29	btr	eej	m
-카페행복하이	29	brn	em1	m
-커피쿡이천중리 본점	29	bcb	ebc	m
-크로커다일커피	29	bp5	es7	m
-타임다방	29	bvo	eeb	m
-터미널맥주.커피	29	bnp	f43	m
-파스테리아피사	29	bsq	evw	m
-해피박스 1호점	29	brn	em1	m
-금달	29	9zh	dvt	n
-대월	29	a9r	dvc	n
-비브릭스	29	awm	e3n	n
-해랑	29	b42	e6f	n
-뮤직노래연습장	23	d5u	fue	o
-싸이노래연습장	23	d2h	fr8	o
-짱노래연습장	23	cmw	fhw	o
-방 증포점	24	cqw	f8m	o
-스타덤PC이천 본점	24	cn8	fw4	o
-플렉스PC방	24	cmx	fx9	o
-BODYXGYM	26	cjq	fgb	o
-우리당구클럽	26	d4y	ftw	o
-이천당구클럽	26	d5u	fue	o
-큐당구장	26	cno	fdp	o
-하니당구클럽	26	cml	fos	o
-coffeesweet	29	cox	fc2	o
-길브런치경기 이천점	29	cmd	flr	o
-더벤티이천 증포점	29	cyz	fqj	o
-디저트39	29	cig	fhl	o
-메가엠지씨커피이천고점	29	cl8	f2f	o
-메가엠지씨커피이천증포 사거리점	29	cjo	fjj	o
-멜빙수 증포점	29	cy2	foa	o
-셀렉토커피이천 증포점	29	cln	fvx	o
-스타벅스 이천증포DT	29	d6g	fv5	o
-올더굿띵	29	ces	fat	o
-이디야이천몰점	29	cz9	g05	o
-이천시장애인자립생활센터꿈꾸는커피세상	29	chr	f9e	o
-조을	29	cd4	ffp	o
-지니한	29	d8a	fzd	o
-초원에스티	29	cyz	fqj	o
-커피디	29	cp2	fei	o
-커피아리	29	cov	f0s	o
-투썸플레이스이천 증포점	29	d91	fy5	o
-포님커피	29	cam	fb6	o
-하삼동커피이천 증포점	29	crn	f77	o
-스타벅스 이천진리DT	29	bf8	ffa	p
-쏘케이크	29	bdl	fj8	p
-이천축산업협동조합커피 전문점	29	b2t	f4m	p
-카페진리	29	avu	fnr	p
-노래공간노래연습장	23	buj	ezk	q
-노래연습장	23	bz9	epi	q
-노래연습장	23	by7	esd	q
-높은음자리노래연습장	23	buy	ey2	q
-동아노래방	23	c02	fbo	q
-락노래연습장	23	c08	ett	q
-럭셔리노래연습장	23	bw4	ezz	q
-모이자노래연습장	23	bv2	f54	q
-분수대노래연습장	23	bwx	f57	q
-비올라노래연습장	23	c0q	f2w	q
-소라노래연습장	23	c1p	f4v	q
-쇼킹노래연습장	23	bve	f4a	q
-스누크노래연습장	23	bz3	ev0	q
-신개콘노래방	23	bws	f0f	q
-신바람노래연습장	23	byx	es8	q
-실버노래연습장	23	bz4	eqm	q
-싱가폴가요노래연습장	23	by6	f00	q
-아라비안노래연습장	23	bu5	ezs	q
-아이고동전노래연습장	23	byt	et1	q
-악쓰는하마노래연습장	23	byc	evp	q
-악쓰는하마코인노래연습장	23	bvh	ezb	q
-악쓰는하마코인노래연습장2	23	buf	f0r	q
-에이스노래연습장	23	btd	f4b	q
-쥬얼리노래연습장	23	bsu	f4d	q
-짱코인노래연습장	23	bxb	ewl	q
-칸타타노래연습장	23	byn	etr	q
-쾅쾅노래연습장	23	bwd	f5c	q
-쿨노래연습장	23	bvk	f2m	q
-포텐노래연습장	23	byn	etr	q
-프로포즈노래연습장	23	bvv	eys	q
-호빵맨노래연습장	23	c8e	f0t	q
-희성노래연습장	23	bxx	elz	q
-히든싱어노래연습장	23	c8w	f2c	q
-대박PC	24	c15	f7m	q
-라인PC방	24	bvs	ewv	q
-레벨업PC카페이천 중앙점	24	byk	ex3	q
-레벨업PC카페이천창전점	24	c71	f28	q
-로그PC방	24	bxl	evy	q
-몽키PC	24	c7t	f4o	q
-아이센스리그PC방이천로데오 2호점	24	bxg	ewb	q
-제로백창전점	24	byk	ex3	q
-제트피씨방	24	bu5	ezs	q
-크라우드PC이천창전점	24	byx	es8	q
-펀잇 이천점	24	bzk	esk	q
-피에스타플러스PC	24	bw4	ezz	q
-스카이락	25	byk	ex3	q
-공동당구구역	26	bzq	emj	q
-다빈치당구클럽	26	byn	evv	q
-베토벤당구장	26	c9w	f4y	q
-신흥당구장	26	c0q	f2w	q
-역전당구장	26	by2	f4k	q
-왕당구장	26	bu8	ez7	q
-윤당구클럽	26	c71	f28	q
-이천당구클럽	26	bwl	ew4	q
-쨩앤안	26	byi	elx	q
-킹당구장	26	bz3	ev0	q
-공간랜드게임장	27	bxm	f2s	q
-로얄게임랜드	27	bwp	f18	q
-뽑기	27	bxg	ewb	q
-신성어뮤즈먼트	27	bxu	eu8	q
-엑스탑오락실	27	bym	etq	q
-짱게임즈	27	bxb	ewl	q
-짱스테이션	27	bwq	evh	q
-짱오락실	27	bxb	ewl	q
-캐칭덕	27	bxt	evh	q
-더홀릭보드게임 이천점	28	bym	etq	q
-이천방탈출레전드이스케이프	28	by6	erb	q
-180카페	29	c70	fco	q
-과실당	29	ccv	f8d	q
-그레이핍플이천 로데오점	29	bxg	f1f	q
-까망콩	29	c22	epm	q
-늘온커피	29	c4c	fk3	q
-더리터	29	bz0	erj	q
-더홀릭보드게임카페 이천점	29	bym	etq	q
-도깨	29	c27	euw	q
-라이스코드	29	brp	fcv	q
-레이	29	bw7	exx	q
-메가엠지씨커피이천 중앙점	29	byc	eqf	q
-메가엠지씨커피이천분수대 오거리점	29	bzs	f30	q
-반달커피이천창전점	29	byj	f8r	q
-백억커피이천 터미널점	29	brg	f34	q
-별천다방	29	buf	f4i	q
-봉명동내커피	29	bwo	f2r	q
-빙수왕	29	bt5	fc3	q
-셀라	29	c3l	evw	q
-소금다락	29	bw3	f9q	q
-소담달	29	c1h	f10	q
-심심푸리만화카페	29	bxg	ewb	q
-아띠coffee	29	bsf	f4x	q
-영씨니어카페	29	bzq	els	q
-요거츄	29	c70	fco	q
-우주라이크커피이천 중앙점	29	bvb	exx	q
-우지커피이천 로데오점	29	bxt	evh	q
-이디야이천 로데오점	29	byc	evp	q
-이디야창전동점	29	byn	f9v	q
-이천시니어클럽	29	cf9	eah	q
-제임스와이프키키	29	ca1	epr	q
-주아떡집	29	c16	f82	q
-카페235스트리트	29	bzn	f70	q
-카페꼬꼬동	29	c4w	ejz	q
-카페라브리	29	caa	f1m	q
-카페앤	29	c2e	ena	q
-카페오월당	29	c30	f4t	q
-카페행복	29	c9u	erq	q
-커피스미스 이천점	29	bxl	evy	q
-커피아뜰리에 중앙로점	29	bv2	ezq	q
-컴포즈커피이천 로데오점	29	bz3	ev0	q
-텐퍼센트커피이천 로데오점	29	buf	f0r	q
-투썸플레이스이천온천 사거리점	29	bv4	fay	q
-투썸플레이스이천창전점	29	c19	eo8	q
-투핸즈	29	bqq	ffb	q
-판야커피	29	byb	ena	q
-페니유니버시티커피로스터스	29	c6f	f27	q
-할리스커피 이천점	29	bvq	exd	q
-나무깎는카페나무부엉이	29	c49	3z	r
-어우네공방	29	c9i	a2	r
-플뢰르	29	c7h	ab	r
-하뫼울	29	d5y	1bq	r
-로드	29	4xv	21r	s
-박스버거	29	54q	23v	s
-카페833	29	4xv	21r	s
-차차차노래연습장	23	7go	di5	t
-스티븐스포츠아카데미센터	26	7rp	cwl	t
-안평당구클럽	26	96c	cwb	t
-공차롯데아울렛 이천점	29	90x	ba7	t
-그레이티	29	7ia	cqy	t
-나인블럭롯데프리미엄아울렛 이천점	29	8zh	bfz	t
-논스페이스	29	6yw	c1w	t
-다올	29	9bi	cnw	t
-랑데자뷰 이천점	29	8zh	bfz	t
-러니커피	29	9er	emf	t
-메가엠지씨커피이천 안평점	29	95p	cxt	t
-오슬로우 안평점	29	9j5	ch6	t
-와이537카페	29	93u	ecm	t
-윤슬	29	9bx	cqv	t
-찬누리꽃차공방	29	91z	efe	t
-카페뷰	29	97q	f2j	t
-카페쉴틈	29	7h0	dj6	t
-커피베이이천 매곡점	29	4re	9l1	t
-커피타임	29	6d4	aff	t
-포레스트그린	29	96n	e60	t
-한송	29	8zh	bfz	t
-해피브라운	29	9ga	eim	t
+신나라노래연습장	23	c3a	fwe	0
+엑스피시	24	cg2	gid	0
+퀸당구클럽	26	c0y	fz9	0
+HAVE	29	ceo	fv4	0
+공차이천갈산점	29	c8s	fky	0
+다온까페	29	bzi	gh5	0
+다육당	29	cda	fzf	0
+메가엠지씨커피이천갈산점	29	c7s	flp	0
+메가엠지씨커피이천갈산주공점	29	bz2	fru	0
+모프	29	c57	fui	0
+문	29	bzx	glj	0
+브루인하우스	29	ccl	go5	0
+설빙갈산점	29	c8s	fky	0
+세븐베이커피	29	cji	gf3	0
+열매달이레	29	cnp	gjf	0
+영옥	29	c46	fty	0
+이천한옥카페개화	29	crr	ghv	0
+일오스튜디오	29	c0y	fz9	0
+짐스토랑	29	byz	fot	0
+카페네계절	29	cky	g84	0
+컴포즈커피이천갈산점	29	cay	foa	0
+메가마트이천하이닉스행복복지동카페마운틴	29	9kt	gxx	1
+커피빈이천하이닉스행복마을점 코리아	29	9kt	gxx	1
+토프레소이천 하이닉스점	29	9m1	h0n	1
+MBC노래연습장	23	byi	edl	2
+미스트롯노래방	23	c0b	e9t	2
+큰소리노래연습장	23	c10	e9v	2
+힐링노래연습장	23	bzr	ed9	2
+매치업당구 이천점	26	ce3	dsb	2
+키즈클럽플러스리틀베프	26	c0m	dsv	2
+투투당구장	26	c0u	efe	2
+허리우드당구장	26	c0b	e9t	2
+데이빈	29	bw4	dvd	2
+라라커피	29	bx2	e6a	2
+마시따	29	bte	e3j	2
+마싯따	29	bte	e3j	2
+미술관카페테리아	29	bwv	d6w	2
+백억커피이천설봉공원점	29	bt9	dwx	2
+블러섬	29	bzw	eca	2
+수다방	29	c0r	edh	2
+아름다운샘	29	bzt	du8	2
+아이지에이브라운스마일	29	c49	dwe	2
+요거프레소	29	bqt	e6x	2
+이천곳간	29	c0h	egn	2
+이천시니어클럽카페봉봉	29	bsk	dvo	2
+커피마노이천공방	29	buj	e46	2
+컴포즈커피이천관고 시장점	29	c0r	egl	2
+투썸플레이스이천의료원점	29	c4n	dt8	2
+해피박스꿈자람점	29	cat	dx2	2
+화차	29	c6b	doi	2
+백단	29	7ov	f8z	3
+모이세노래연습장	23	953	in2	4
+신일노래연습장	23	9jf	h5f	4
+와요노래연습장	23	92v	ipf	4
+텐코인노래연습장이천 하이닉스점	23	9jf	h5f	4
+블루존PC	24	953	in2	4
+사동리PC방	24	931	io7	4
+대성당구장	26	92g	ioa	4
+대월당구장	26	8hz	ila	4
+와우당구클럽	26	92v	ipf	4
+초지리당구장	26	7jp	iqt	4
+한큐당구클럽	26	8xl	irm	4
+55도	29	8sd	itf	4
+달로커피	29	8xl	irm	4
+도화지	29	5fn	i5s	4
+드르와	29	9jf	h5f	4
+블루벨	29	8mt	ha0	4
+삼성웰스토리ASML이천카페	29	88x	imq	4
+소담	29	97r	hpr	4
+수다방	29	95w	ime	4
+시럽	29	9jy	h49	4
+씨리얼	29	95w	ime	4
+에프티엘F.T.L[FinDThELighT]	29	91i	i5a	4
+오슬로우이천대월점	29	7x0	in9	4
+초지다방	29	7jz	ime	4
+카페도실	29	82a	ikm	4
+카페온유	29	9jy	h49	4
+카페인러시 이천점	29	97r	hpr	4
+카페하얀온도	29	8x0	ith	4
+카페고래	29	5zp	g1f	5
+굿타임노래연습장	23	dhe	5z3	6
+선일노래연습장	23	djz	609	6
+알프스당구장	26	dwc	63l	6
+DuckFly	29	cos	4fw	6
+건축카페건빵	29	cy9	609	6
+레이지독	29	cj1	5nz	6
+링고앤모모의숲	29	bjz	6hc	6
+마마리	29	dkk	5zm	6
+엘림카페	29	dmi	5zp	6
+영커피광주도척점	29	d2g	62t	6
+유정다방	29	dkv	5zo	6
+율's커피	29	cy3	5oy	6
+카페딜리	29	dg4	602	6
+카페이음	29	dbn	633	6
+나인틴코인노래연습장이천청강대점	23	6hy	883	7
+럭키노래연습장	23	9v0	7ms	7
+보리수노래연습장	23	9ti	7od	7
+빠나나노래연습장	23	9tr	7nq	7
+스카이노래연습장	23	9w2	7nl	7
+스타노래연습장	23	9wj	7l5	7
+앵콜노래연습장	23	9yd	7iv	7
+판타스틱코인노래연습장이천 마장점	23	9w2	7nl	7
+환상노래방	23	9y7	7j5	7
+샹떼PC방이천 마장점	24	9w2	7nl	7
+샹떼PC방이천해월리점	24	6q3	85m	7
+헌터PC이천 본점	24	6hf	88q	7
+마장당구클럽	26	a28	7nh	7
+학사당구장	26	6o2	85z	7
+해만장	26	6ot	85q	7
+02인형뽑기	27	9w2	7nl	7
+마이다스게임랜드	27	9v9	7pp	7
+마이다스게임랜드	27	9w2	7nl	7
+30초커피무인카페	29	9la	9f5	7
+634번길	29	brw	bhm	7
+coffee하우스	29	9co	98x	7
+감성커피이천청강대점	29	6hy	883	7
+과수원프로젝트	29	bq1	ag9	7
+넥스트담	29	aif	8qv	7
+노넥noneckcoffee	29	9ha	86p	7
+다린마카롱	29	9q6	7x5	7
+다오래	29	9fz	82i	7
+달나라허니	29	9y8	a5d	7
+디어문	29	9q5	bjv	7
+또바기	29	793	9m4	7
+룸포티	29	9f1	85u	7
+마도로스커피	29	bcd	7ot	7
+마루&커피잇수다	29	7hs	8z1	7
+마장휴게소드롭탑하	29	aki	bzn	7
+매머드커피익스프레스이천 마장점	29	9pp	7wm	7
+메가엠지씨커피이천 마장점	29	9s0	7uu	7
+밸리커피	29	6xn	7n2	7
+벧엘커피Bethelcoffee	29	9ht	864	7
+빽다방이천 마장점	29	9mh	7xs	7
+사주타로까페	29	a2a	7f7	7
+섬세한남자	29	9o1	7y8	7
+세영이지	29	a52	7qn	7
+소예	29	adp	8mg	7
+수담	29	9qj	7uk	7
+스타벅스 이천마장DT	29	a39	7gz	7
+씨밀레	29	6s0	81m	7
+아누반	29	9dn	ai2	7
+아마스빈이천 마장점	29	9p7	7ul	7
+아임일리터이천 마장점	29	9rn	7s1	7
+안녕;고영희	29	c5t	b3k	7
+알레	29	8qu	8js	7
+알렉스더커피	29	agv	awv	7
+어바웃네이처	29	8qa	7vk	7
+여기해월	29	6r0	8du	7
+연다방	29	9wu	7j3	7
+오덕	29	9oh	7wu	7
+오렌지카페	29	b40	9xu	7
+요거띵	29	a11	7u1	7
+윤커피	29	as3	9rf	7
+윤푸드	29	9s4	85g	7
+이디야이천 마장점	29	9td	7tb	7
+자스민	29	9z5	8jc	7
+잘란잘란	29	ajf	8z8	7
+제니스지산리조트점	29	76z	6v4	7
+제타까페	29	9vj	agi	7
+카페더파머스	29	bev	7qj	7
+카페뜰	29	ag9	7qw	7
+카페림스	29	89o	8xq	7
+카페멜마	29	6s0	81m	7
+카페멜마청강대점	29	685	7z7	7
+카페쿠담	29	8ai	980	7
+컴포즈커피이천 마장점	29	9tz	7s5	7
+컴포즈커피이천해월점	29	6ot	85q	7
+쿠쿠바	29	6t8	8e3	7
+쿨투라	29	685	7z7	7
+크레마빈	29	9e3	9a3	7
+클로버다방	29	6nd	85s	7
+텐퍼센트커피이천 마장점	29	9rn	7s1	7
+특수전사령부	29	avg	8xi	7
+판야커피패션포레스트점	29	9mc	apk	7
+포님커피	29	9zq	7gc	7
+홀씨;bean	29	9kg	81m	7
+경남노래연습장	23	3fx	hh1	8
+무지개노래빵	23	3bd	hpr	8
+파노라마노래연습장	23	3ah	hhb	8
+모가당구장	26	3bz	hhi	8
+까로치아모가점	29	3d5	hi1	8
+꽃길	29	5p9	ey3	8
+묵이의산약초갤러리	29	2ix	ea4	8
+별빛다방	29	3lc	hkc	8
+소현네	29	3j4	hky	8
+수다방	29	3ah	hhb	8
+청운표고농가카페백향	29	436	eei	8
+코지모가	29	5k5	evb	8
+텔미다방	29	3ec	hgv	8
+토프레소커피숍	29	37a	hjq	8
+더민트	29	dci	59	9
+골든노래연습장	23	dnf	gmn	a
+휴노래연습장	23	dnw	gnw	a
+세진당구장	26	dly	gfw	a
+파로스당구장	26	dxf	ga8	a
+현대당구장	26	dnf	gmn	a
+메가엠지씨커피이천 모전점	29	don	gmv	a
+소소정원	29	ead	hyk	a
+신나라커피휴게소	29	e4k	hvh	a
+아크	29	dpq	gol	a
+에이트에이트	29	dqm	gua	a
+카페유어프레즌트	29	dml	gid	a
+커피마노백사공방	29	dxd	gbg	a
+SBS노래연습장	23	31i	9be	b
+놀자노래연습장	23	32g	9af	b
+미니노래연습장	23	33h	9ck	b
+백궁노래뮤비방	23	2y7	9fx	b
+세븐노래연습장	23	sg	bc3	b
+스마트노래연습장	23	2zs	9fn	b
+신바람노래마을	23	31j	99n	b
+쏠라노래뮤비방	23	2y2	9bm	b
+올챙이노래연습장	23	30d	97f	b
+와와노래연습장	23	327	9d4	b
+이차로노래연습장	23	33t	9c1	b
+천사노래연습장	23	317	98y	b
+풀코스노래연습장	23	318	9bb	b
+베스트PC	24	325	983	b
+스타게임랜드	24	30n	9fu	b
+장미PC	24	30s	990	b
+황금PC	24	35b	97u	b
+민당구장	26	30z	97p	b
+백암당구클럽	26	319	9el	b
+백암게임랜드	27	32u	9aj	b
+곰다방	29	2yk	9dz	b
+동명서헌북카페거실	29	3th	b97	b
+디저트39용인백암점	29	2wt	93w	b
+라움쿤스트	29	2ur	8rd	b
+리노	29	2ck	a2q	b
+민다방	29	31j	99n	b
+북카페꿈꾸는정원	29	28z	7g1	b
+빽다방용인백암점	29	32e	9aw	b
+사라다방	29	31i	979	b
+샘물사랑의나눔터	29	ze	cch	b
+석실방앗간자연의진미	29	4ff	770	b
+수정커피호프	29	2yz	994	b
+스카이다방	29	31i	9be	b
+시간정원용인	29	2m4	8fi	b
+시그니처원	29	2ro	9mh	b
+시장다방	29	2xz	9c2	b
+알렉스더커피	29	1h4	8st	b
+양다방	29	2zx	9aj	b
+업소명없음	29	3v5	9gk	b
+요거프레소	29	2zx	9aj	b
+용호프	29	30e	9d6	b
+이디야용인백암점	29	3h3	92l	b
+커피밀	29	336	98p	b
+커피샌프란시스코	29	2z0	9eh	b
+포시즌	29	42n	90i	b
+YB노래타운	23	9sw	iac	c
+노래조아노래연습장	23	c62	i4v	c
+락휴노래타운	23	9rt	ibs	c
+멋진노래연습장	23	abd	hiv	c
+앵무새노래연습장	23	c4l	i3w	c
+오디션노래연습장	23	c3z	i1o	c
+오케이노래연습장	23	9qm	id8	c
+인마이소울노래연습장	23	c75	i3v	c
+채플린노래연습장	23	9s2	i9w	c
+파워텍노래방	23	9u0	ia3	c
+패밀리노래연습장	23	abv	hid	c
+포텐코인노래연습장이천 하이닉스점	23	9u0	ia3	c
+황금노래방	23	aeq	h4b	c
+곰GOMPC	24	c75	i3v	c
+놀이터PC방	24	9sw	i8x	c
+더캠프PC방이천 본점	24	9sh	ie1	c
+메이드PC	24	9rl	iaa	c
+씨마	24	9qm	id8	c
+아카PC방	24	9vr	i8v	c
+제트PC방하이닉스	24	9sw	i8x	c
+아미프라이빗큐룸	25	9uu	i8q	c
+국제당구장	26	c6y	i5u	c
+마당구클럽	26	9md	h44	c
+부발당구장	26	c5l	i4j	c
+빅당구클럽	26	abv	hid	c
+오비당구클럽	26	ai6	h15	c
+짱당구장	26	9sw	i8x	c
+찰리당구클럽	26	9qm	id8	c
+포인트당구장	26	9u0	ia3	c
+먼뽑귀	27	9qk	idw	c
+크레이지팡	27	9sh	ie1	c
+토이하우스	27	9sw	i8x	c
+가좌리카페	29	9vq	gsy	c
+고메드갤러리아그래머시스퀘어SK 하이닉스점	29	9tc	hk7	c
+그래시커피	29	cdv	iow	c
+날쌘카페 하이닉스점	29	a3h	igi	c
+뉴욕커피	29	9qc	idt	c
+대산로511	29	aks	hk5	c
+더벤티이천부발점	29	c42	i30	c
+더벤티이천신하점	29	ad7	hd8	c
+디저트39이천SK 하이닉스점	29	9sw	i8x	c
+리치카페	29	9gi	iez	c
+메가엠지씨커피이천부발초점	29	cav	i7i	c
+메가엠지씨커피이천신하점	29	add	h7b	c
+메가커피	29	9ss	ier	c
+멜빙수	29	9cn	ie1	c
+봄봄	29	acu	hfv	c
+비바비	29	bxd	iur	c
+빽다방이천 하이닉스점	29	9s2	i9w	c
+숲속쌍화차	29	bxv	hr5	c
+스타벅스 이천IC DT	29	a70	hqg	c
+스타벅스 이천하이닉스	29	9s2	i9w	c
+아미162	29	ats	izt	c
+에이치	29	a9e	gof	c
+엘드림카페	29	ah8	h6r	c
+예스케이크하우스	29	9tu	iih	c
+요거프레소이천 하이닉스점	29	9sw	i8x	c
+요일	29	a5y	gla	c
+이디야커피	29	9qx	iay	c
+이디야커피이천신하교회점	29	ah8	h6r	c
+이천시니어클럽카페오늘	29	ah9	hck	c
+전통차마루	29	beo	izs	c
+카페775	29	adj	hhw	c
+카페라움	29	a2s	gqy	c
+카페루체	29	c4y	ilo	c
+카페릴렉서	29	aeh	h0s	c
+카페지음	29	ati	hwd	c
+카페테라스	29	acc	hfh	c
+커피나인이천SK하이닉스	29	9s8	i9y	c
+커피마마이천사랑우리집	29	aks	hk5	c
+커피베이이천신하리점	29	aei	h8n	c
+커피베이하이닉스 후문점	29	9sh	gtv	c
+커피빈이천 하이닉스점	29	9tc	hk7	c
+커피어스	29	9rl	ig9	c
+컴포즈커피이천 하이닉스점	29	9s2	i9w	c
+파인커피	29	9nx	h1q	c
+프라넬 하이닉스점	29	9tc	hk7	c
+하이오커피이천 하이닉스점	29	9qc	idt	c
+할리스커피이천 하이닉스점	29	9tc	hk7	c
+함께걷는길	29	bt7	h25	c
+해피박스부발역점	29	acd	ib1	c
+화유진리 하이닉스점	29	9qx	iay	c
+효양매점카페	29	aqj	hqf	c
+휴엔조이카페	29	a3o	gq5	c
+보드게임장	28	cum	d11	d
+공간다락	29	d74	cn1	d
+다울	29	d3c	cx5	d
+더캐스케이드	29	cri	d9r	d
+서영	29	d3c	cx5	d
+스타벅스 이천사음DT	29	ddb	byb	d
+아모르파티	29	czc	ca7	d
+엘로우라떼	29	d2r	ck8	d
+원흥	29	cri	d9r	d
+카페카펠라	29	de5	c0w	d
+카페피네스	29	ctm	d32	d
+에쿠스노래연습장	23	d95	ec4	e
+크라우드PC이천 송정점	24	d6r	e2c	e
+대지당구장	26	d5a	e1u	e
+칸타빌딩구장	26	cqs	erh	e
+농업발전소	29	djd	f0z	e
+메가엠지씨커피이천 송정점	29	d22	dxf	e
+무탈히	29	d4o	eo2	e
+스타벅스 이천송정DT	29	d54	ee5	e
+아리봄	29	cu6	eqd	e
+이디야커피이천 송정점	29	d3g	dwo	e
+제이앤비카페아지트	29	cpj	erh	e
+커피아뜰리에	29	d8w	eb5	e
+파스쿠찌이천송정DI점	29	di6	eey	e
+프랜즈아카데미 송정점	29	dg8	e8s	e
+도예노래방	23	e25	bhg	f
+뽕짝노래연습장	23	dyv	blc	f
+윤장노래연습장	23	e2o	bgb	f
+토야노래연습장	23	dz9	bkt	f
+2002당구장	26	e25	bhg	f
+원당구장	26	cw9	a34	f
+고블린	29	dbf	bg4	f
+라베레종	29	cz0	a2s	f
+롱브릭스	29	dcs	bn3	f
+마소로120	29	dj5	b9s	f
+메가엠지씨커피이천신둔초점	29	e5x	bi7	f
+베이커리카페웰콤	29	cxe	9z0	f
+비엔나커피하우스이천도자기예술촌점	29	cxa	a76	f
+여여로	29	d6h	bmj	f
+오유아이카페	29	cxx	a1s	f
+이디야커피이천돌솥밥점	29	ebj	ber	f
+일월이십일;캄파니아	29	cs1	9xi	f
+카페12인치	29	cxt	9zx	f
+카페로즈비카	29	chb	9qm	f
+카페앤미	29	crf	9w9	f
+카페오르골	29	cws	a14	f
+카페한	29	dw2	9bn	f
+커피스페이스246	29	cfz	9rz	f
+토프레소이천신둔점	29	e2i	bh4	f
+폴리매스	29	dg8	b53	f
+호두&카페	29	ea4	bfm	f
+미란다볼링장	25	bli	f9z	g
+참당구장	26	bze	fhn	g
+단미당	29	bzn	fkk	g
+메가엠지씨커피이천안흥센트레빌점	29	bor	feg	g
+보카보카	29	bhw	gf3	g
+이디야커피	29	bgj	fjb	g
+청계천카페	29	bep	fvl	g
+카페위드더문	29	blr	fdn	g
+카페인아	29	bju	ft8	g
+커피뷰	29	blr	fdn	g
+커피비너리	29	bxz	fjp	g
+커피하루	29	bnw	gah	g
+컴포즈커피이천안흥점	29	bjx	fh2	g
+해피박스청소년 센터점	29	boh	fqi	g
+로스가든	29	ef	fk	h
+힐링하우스	29	pe	ds	h
+도란노래연습장	23	8ee	25o	i
+샾노래연습장	23	875	3gi	i
+알에프노래연습장	23	7sh	36g	i
+와와오락실코인노래연습장	23	8ct	2e0	i
+유진노래연습장	23	8ay	2io	i
+지니노래연습장	23	7vd	2z7	i
+짱노래연습장	23	8cz	2k4	i
+한곡조노래연습장	23	8d8	2fz	i
+홀인원노래연습장	23	8ev	2aw	i
+양지PC게임랜드	24	7vd	2z7	i
+피에스타PC방	24	8d0	2gr	i
+양지당구장	26	8ee	24b	i
+영당구장	26	8eq	2f5	i
+오케이레포츠	26	80x	2sx	i
+월드당구장	26	8ev	2aw	i
+한Q당구클럽	26	8ee	25o	i
+와와오락실	27	8ct	2e0	i
+502커피로스터스	29	7ka	1wo	i
+고도	29	amg	29u	i
+굿루쓰	29	7xr	4rb	i
+금륜사가는길	29	94w	2bv	i
+꽃그대한방카페	29	b8t	x4	i
+니니	29	7rt	34j	i
+닥터오빈주	29	6jw	34n	i
+달리는커피용인 양지점	29	833	2db	i
+대대리150	29	aw6	qi	i
+더벤티용인 양지점	29	8ee	25o	i
+라면이랑커피랑	29	7sh	36g	i
+로스터Lee	29	c8x	1x5	i
+로스트앤베이크	29	8lm	3on	i
+맘보카페	29	aw2	6b1	i
+멍마을	29	8v5	4s5	i
+메가엠지씨커피용인 양지점	29	8d2	2ip	i
+메가엠지씨커피용인양지남곡점	29	81t	2u6	i
+몽트커피	29	apz	f6	i
+북새통	29	7xl	3mw	i
+생각선	29	akn	1yl	i
+설빙용인 양지점	29	89n	2i1	i
+수줍은공기	29	8he	5qy	i
+스타벅스 용인양지IC DT	29	8at	2z6	i
+슬랫에스프레소바	29	8wo	4vd	i
+아카커피	29	ad9	0	i
+앤디스가든	29	9n8	l6	i
+에그앤커피	29	882	2je	i
+영어카페시나브로	29	8i8	2kq	i
+오늘도	29	aja	yc	i
+오브시엘	29	7q4	gb	i
+요거프레소용인 양지점	29	8eq	2f5	i
+은이로211	29	6p8	1ye	i
+이디야커피용인 양지점	29	8e2	2it	i
+인더밸리	29	an4	c3	i
+자한도예	29	7hs	iz	i
+제니스커피지산지점	29	6hm	6dv	i
+제이앤제이카페앤바	29	7rb	392	i
+조엔더커피	29	6xe	5al	i
+지영갤러리카페	29	6nf	20r	i
+쮸커커피용인 양지점	29	828	3ip	i
+총명식품	29	7tw	4oh	i
+카페뷰	29	8tk	2c1	i
+카페서현	29	7db	4d6	i
+카페포레	29	7jn	1zh	i
+커피1온스	29	6xe	5al	i
+커피521	29	81j	3h0	i
+커피라빈트	29	8s8	552	i
+커피볶는자유	29	8l9	4b2	i
+커피자루	29	8ev	2ee	i
+컴포즈커피용인 양지점	29	8d2	23d	i
+케이헤밍웨이베이커리카페	29	82g	2y3	i
+코드라인로스터스	29	akn	1yl	i
+플라워카페나무기린	29	8hx	1rn	i
+햇지커피	29	89v	27c	i
+헤이든	29	8dv	50l	i
+흥남커피	29	7zi	2xv	i
+브이아이피노래연습장	23	302	4gk	j
+사암노래연습장	23	49l	41d	j
+전국노래연습장	23	5sa	5io	j
+나비PC	24	1yd	781	j
+영PC	24	0	4f5	j
+B&B당구클럽	26	5sa	5io	j
+비앤비당구장	26	5sa	5io	j
+에스엠당구클럽	26	5z2	59t	j
+에스케이당구클럽	26	5sa	5io	j
+고당카페	29	2zg	49w	j
+굿커피	29	4fu	68l	j
+그레이스톤	29	1mi	6a5	j
+너의커피	29	3hb	5tk	j
+담스	29	56h	4dc	j
+더샵하버뷰	29	607	5a9	j
+돌꽃	29	2au	3fd	j
+라미르	29	553	4eb	j
+라운지모안	29	53e	442	j
+메가엠지씨커피원삼면행정복지 센터점	29	32q	4jl	j
+모안	29	1bt	6k6	j
+미니커피	29	111	48v	j
+민들레다방	29	2ye	4he	j
+바로토스트&커피	29	2z6	4er	j
+사암그레이커피	29	3qf	3nz	j
+산들바람	29	47n	3yx	j
+어현	29	q4	5ts	j
+에스테이트디엔엠어반	29	3p2	3gi	j
+에이프릴카페사월	29	2z4	4gm	j
+오돌커피	29	2un	562	j
+원삼청년매점카페	29	298	4v9	j
+젯아이씨원삼면독성점	29	2ck	4ph	j
+카페달림:林	29	6k1	58s	j
+카페만나요	29	5u2	6x6	j
+카페아브르	29	32s	54v	j
+카페앙그랑	29	3ur	4og	j
+카페용담	29	4yg	3y5	j
+커피유	29	5gp	5mh	j
+커피휴	29	2zc	4ia	j
+컴포즈커피용인SK원삼점	29	2ye	4he	j
+컴포즈커피원삼독성리점	29	34l	52h	j
+킴스카페	29	s0	5r7	j
+휴이코이	29	2ys	4fw	j
+입시방문	29	3b	d0m	k
+카페더엠	29	9t4	fz1	l
+카페하솜	29	9zg	fr2	l
+7080노래홀	23	bmh	f3l	m
+강산노래연습장	23	btj	eq8	m
+둥지노래연습장	23	bx3	ed5	m
+또와노래연습장	23	bts	erw	m
+락원노래연습장	23	bve	e9p	m
+력셔리채플린노래연습장	23	bnk	f41	m
+브라보노래연습장	23	bm6	f57	m
+세븐코인노래연습장	23	bvf	eqq	m
+시민노래방	23	bwm	eab	m
+아시아노래연습장	23	bqc	ele	m
+초콜릿노래연습장	23	bmi	f2k	m
+카톡노래연습장	23	bu5	esd	m
+타잔노래연습장	23	bod	evz	m
+하모니노래연습장	23	bpo	evh	m
+제트피씨방	24	bvf	eqq	m
+중리PC	24	bu1	e93	m
+당구존	26	bvw	elw	m
+라온당구장	26	bsk	euu	m
+명동당구장	26	buh	ess	m
+수니당구클럽	26	bm6	f57	m
+펀잇	27	bvf	eqq	m
+396데이카페	29	bjo	dxv	m
+고망고이천 중리점	29	bbt	efo	m
+공설	29	bme	eg7	m
+공원	29	bq4	esk	m
+나이스카페인클럽이천 중리점	29	bd6	e5k	m
+날쌘카페 이천점	29	bq6	epo	m
+더빈스커피숍	29	blt	ez5	m
+디저트39 이천점	29	bu5	esd	m
+메가커피이천 터미널점	29	bq7	ex8	m
+메이커스아뜰리에	29	bsb	eqi	m
+모아님도커피로스터스	29	bmh	eml	m
+별밤	29	bq7	es7	m
+빛이아름다운노을	29	btq	eet	m
+서일투썸플레이스이천 터미널점	29	br0	exd	m
+세이지앤테이블	29	bp4	efb	m
+소호&노호	29	bj5	f22	m
+스타벅스 이천터미널	29	bri	ewt	m
+아르보르	29	bft	e3i	m
+업소명없음	29	bv9	eo5	m
+엔젤라브래드앤커피	29	bkm	eph	m
+오노브	29	bwu	ebh	m
+요거프레소	29	bsk	euu	m
+우진커피니케이션	29	bw9	en4	m
+이디야커피이천 터미널점	29	bp4	eyp	m
+이디야커피이천아트홀점	29	baj	e1e	m
+이마트에브리데이이디야	29	bwd	eep	m
+중리카페	29	bog	emr	m
+차차	29	bu9	en8	m
+초인목다례원	29	btz	eoq	m
+최애담이천	29	bo2	eud	m
+카페공석	29	buo	ekp	m
+카페나무	29	bx2	ema	m
+카페샌프레소	29	bu4	emf	m
+카페이오이	29	baj	e1e	m
+카페종달리	29	btr	eap	m
+카페행복하이	29	brn	ei7	m
+커피쿡이천중리 본점	29	bcb	e7i	m
+크로커다일커피	29	bp5	eod	m
+타임다방	29	bvo	eah	m
+터미널맥주.커피	29	bnp	f09	m
+파스테리아피사	29	bsq	es2	m
+해피박스 1호점	29	brn	ei7	m
+금달	29	9zh	drz	n
+대월	29	a9r	dri	n
+비브릭스	29	awm	dzt	n
+해랑	29	b42	e2l	n
+뮤직노래연습장	23	d5u	fqk	o
+싸이노래연습장	23	d2h	fne	o
+짱노래연습장	23	cmw	fe2	o
+방 증포점	24	cqw	f4s	o
+스타덤PC이천 본점	24	cn8	fsa	o
+플렉스PC방	24	cmx	ftf	o
+BODYXGYM	26	cjq	fch	o
+우리당구클럽	26	d4y	fq2	o
+이천당구클럽	26	d5u	fqk	o
+큐당구장	26	cno	f9v	o
+하니당구클럽	26	cml	fky	o
+coffeesweet	29	cox	f88	o
+길브런치경기 이천점	29	cmd	fhx	o
+더벤티이천 증포점	29	cyz	fmp	o
+디저트39	29	cig	fdr	o
+메가엠지씨커피이천고점	29	cl8	eyl	o
+메가엠지씨커피이천증포 사거리점	29	cjo	ffp	o
+멜빙수 증포점	29	cy2	fkg	o
+셀렉토커피이천 증포점	29	cln	fs3	o
+스타벅스 이천증포DT	29	d6g	frb	o
+올더굿띵	29	ces	f6z	o
+이디야이천몰점	29	cz9	fwb	o
+이천시장애인자립생활센터꿈꾸는커피세상	29	chr	f5k	o
+조을	29	cd4	fbv	o
+지니한	29	d8a	fvj	o
+초원에스티	29	cyz	fmp	o
+커피디	29	cp2	fao	o
+커피아리	29	cov	ewy	o
+투썸플레이스이천 증포점	29	d91	fub	o
+포님커피	29	cam	f7c	o
+하삼동커피이천 증포점	29	crn	f3d	o
+스타벅스 이천진리DT	29	bf8	fbg	p
+쏘케이크	29	bdl	ffe	p
+이천축산업협동조합커피 전문점	29	b2t	f0s	p
+카페진리	29	avu	fjx	p
+노래공간노래연습장	23	buj	evq	q
+노래연습장	23	bz9	elo	q
+노래연습장	23	by7	eoj	q
+높은음자리노래연습장	23	buy	eu8	q
+동아노래방	23	c02	f7u	q
+락노래연습장	23	c08	epz	q
+럭셔리노래연습장	23	bw4	ew5	q
+모이자노래연습장	23	bv2	f1a	q
+분수대노래연습장	23	bwx	f1d	q
+비올라노래연습장	23	c0q	ez2	q
+소라노래연습장	23	c1p	f11	q
+쇼킹노래연습장	23	bve	f0g	q
+스누크노래연습장	23	bz3	er6	q
+신개콘노래방	23	bws	ewl	q
+신바람노래연습장	23	byx	eoe	q
+실버노래연습장	23	bz4	ems	q
+싱가폴가요노래연습장	23	by6	ew6	q
+아라비안노래연습장	23	bu5	evy	q
+아이고동전노래연습장	23	byt	ep7	q
+악쓰는하마노래연습장	23	byc	erv	q
+악쓰는하마코인노래연습장	23	bvh	evh	q
+악쓰는하마코인노래연습장2	23	buf	ewx	q
+에이스노래연습장	23	btd	f0h	q
+쥬얼리노래연습장	23	bsu	f0j	q
+짱코인노래연습장	23	bxb	esr	q
+칸타타노래연습장	23	byn	epx	q
+쾅쾅노래연습장	23	bwd	f1i	q
+쿨노래연습장	23	bvk	eys	q
+포텐노래연습장	23	byn	epx	q
+프로포즈노래연습장	23	bvv	euy	q
+호빵맨노래연습장	23	c8e	ewz	q
+희성노래연습장	23	bxx	ei5	q
+히든싱어노래연습장	23	c8w	eyi	q
+대박PC	24	c15	f3s	q
+라인PC방	24	bvs	et1	q
+레벨업PC카페이천 중앙점	24	byk	et9	q
+레벨업PC카페이천창전점	24	c71	eye	q
+로그PC방	24	bxl	es4	q
+몽키PC	24	c7t	f0u	q
+아이센스리그PC방이천로데오 2호점	24	bxg	esh	q
+제로백창전점	24	byk	et9	q
+제트피씨방	24	bu5	evy	q
+크라우드PC이천창전점	24	byx	eoe	q
+펀잇 이천점	24	bzk	eoq	q
+피에스타플러스PC	24	bw4	ew5	q
+스카이락	25	byk	et9	q
+공동당구구역	26	bzq	eip	q
+다빈치당구클럽	26	byn	es1	q
+베토벤당구장	26	c9w	f14	q
+신흥당구장	26	c0q	ez2	q
+역전당구장	26	by2	f0q	q
+왕당구장	26	bu8	evd	q
+윤당구클럽	26	c71	eye	q
+이천당구클럽	26	bwl	esa	q
+쨩앤안	26	byi	ei3	q
+킹당구장	26	bz3	er6	q
+공간랜드게임장	27	bxm	eyy	q
+로얄게임랜드	27	bwp	exe	q
+뽑기	27	bxg	esh	q
+신성어뮤즈먼트	27	bxu	eqe	q
+엑스탑오락실	27	bym	epw	q
+짱게임즈	27	bxb	esr	q
+짱스테이션	27	bwq	ern	q
+짱오락실	27	bxb	esr	q
+캐칭덕	27	bxt	ern	q
+더홀릭보드게임 이천점	28	bym	epw	q
+이천방탈출레전드이스케이프	28	by6	enh	q
+180카페	29	c70	f8u	q
+과실당	29	ccv	f4j	q
+그레이핍플이천 로데오점	29	bxg	exl	q
+까망콩	29	c22	els	q
+늘온커피	29	c4c	fg9	q
+더리터	29	bz0	enp	q
+더홀릭보드게임카페 이천점	29	bym	epw	q
+도깨	29	c27	er2	q
+라이스코드	29	brp	f91	q
+레이	29	bw7	eu3	q
+메가엠지씨커피이천 중앙점	29	byc	eml	q
+메가엠지씨커피이천분수대 오거리점	29	bzs	ez6	q
+반달커피이천창전점	29	byj	f4x	q
+백억커피이천 터미널점	29	brg	eza	q
+별천다방	29	buf	f0o	q
+봉명동내커피	29	bwo	eyx	q
+빙수왕	29	bt5	f89	q
+셀라	29	c3l	es2	q
+소금다락	29	bw3	f5w	q
+소담달	29	c1h	ex6	q
+심심푸리만화카페	29	bxg	esh	q
+아띠coffee	29	bsf	f13	q
+영씨니어카페	29	bzq	ehy	q
+요거츄	29	c70	f8u	q
+우주라이크커피이천 중앙점	29	bvb	eu3	q
+우지커피이천 로데오점	29	bxt	ern	q
+이디야이천 로데오점	29	byc	erv	q
+이디야창전동점	29	byn	f61	q
+이천시니어클럽	29	cf9	e6n	q
+제임스와이프키키	29	ca1	elx	q
+주아떡집	29	c16	f48	q
+카페235스트리트	29	bzn	f36	q
+카페꼬꼬동	29	c4w	eg5	q
+카페라브리	29	caa	exs	q
+카페앤	29	c2e	ejg	q
+카페오월당	29	c30	f0z	q
+카페행복	29	c9u	enw	q
+커피스미스 이천점	29	bxl	es4	q
+커피아뜰리에 중앙로점	29	bv2	evw	q
+컴포즈커피이천 로데오점	29	bz3	er6	q
+텐퍼센트커피이천 로데오점	29	buf	ewx	q
+투썸플레이스이천온천 사거리점	29	bv4	f74	q
+투썸플레이스이천창전점	29	c19	eke	q
+투핸즈	29	bqq	fbh	q
+판야커피	29	byb	ejg	q
+페니유니버시티커피로스터스	29	c6f	eyd	q
+할리스커피 이천점	29	bvq	etj	q
+나무깎는카페나무부엉이	29	c49	5	r
+어우네공방	29	c9i	68	r
+플뢰르	29	c7h	6h	r
+하뫼울	29	d5y	17w	r
+로드	29	4xv	1xx	s
+박스버거	29	54q	201	s
+카페833	29	4xv	1xx	s
+차차차노래연습장	23	7go	deb	t
+스티븐스포츠아카데미센터	26	7rp	csr	t
+안평당구클럽	26	96c	csh	t
+공차롯데아울렛 이천점	29	90x	b6d	t
+그레이티	29	7ia	cn4	t
+나인블럭롯데프리미엄아울렛 이천점	29	8zh	bc5	t
+논스페이스	29	6yw	by2	t
+다올	29	9bi	ck2	t
+랑데자뷰 이천점	29	8zh	bc5	t
+러니커피	29	9er	eil	t
+메가엠지씨커피이천 안평점	29	95p	ctz	t
+오슬로우 안평점	29	9j5	cdc	t
+와이537카페	29	93u	e8s	t
+윤슬	29	9bx	cn1	t
+찬누리꽃차공방	29	91z	ebk	t
+카페뷰	29	97q	eyp	t
+카페쉴틈	29	7h0	dfc	t
+커피베이이천 매곡점	29	4re	9h7	t
+커피타임	29	6d4	abl	t
+포레스트그린	29	96n	e26	t
+한송	29	8zh	bc5	t
+해피브라운	29	9ga	ees	t

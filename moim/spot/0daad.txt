@@ -477,7 +477,6 @@
 문산	10	ke4	d8l	r
 별천궁	10	kox	cz6	r
 서후미나리	10	h6z	dr1	r
-신재숙식초마당법인	10	hfa	ctv	r
 안동과학대학교체육센터식당	10	glb	bse	r
 여가거가	10	gl2	bfg	r
 예닮	10	gs0	blk	r
@@ -949,7 +948,6 @@ BBQ치킨옥동송현점	4	ead	fe9	16
 현풍닭칼국수	9	ean	fcz	16
 같이놀자	10	ejf	fie	16
 개성집	10	ed2	fn1	16
-경북안동지역자활센터	10	e6v	ffz	16
 경북안동지역자활센터백반담다	10	em6	fpk	16
 구공이	10	eix	fgj	16
 권가네맵데이	10	ei5	fhq	16
@@ -1350,7 +1348,6 @@ CGV_안동_문화비	10	ecl	j8k	1b
 송가네왕족발·감자탕·훈제오리용상;정하점	10	ea8	j3i	1b
 숙이네식당	10	e5h	j82	1b
 신시골식당	10	e5h	jfs	1b
-안동마뜰마을관리사회적협동조합	10	ecy	jbi	1b
 알프스	10	e4t	ist	1b
 엄마밥상	10	e4s	j9w	1b
 연가식육식당	10	e7b	jd5	1b
@@ -1363,7 +1360,6 @@ CGV_안동_문화비	10	ecl	j8k	1b
 오두막식당	10	e7d	jg5	1b
 오성타운	10	e9w	j28	1b
 용상서민고깃집	10	dwe	jwf	1b
-용상장례식장매점식당	10	e9p	it1	1b
 우리집	10	do4	jxl	1b
 육교포차	10	e1q	jlm	1b
 윤가네	10	e7y	jat	1b
@@ -1526,7 +1522,6 @@ CGV_안동_문화비	10	ecl	j8k	1b
 임하호기사님식당	10	es5	wd7	1i
 호수가든	10	ev3	xrz	1i
 관광식당	11	evt	wak	1i
-임동로컬푸드협동조합	13	e9g	w45	1i
 임하통닭	4	bkx	pgj	1j
 선어대매운탕	6	chc	q70	1j
 아낙촌	6	cb9	rx7	1j
@@ -1682,7 +1677,6 @@ CGV_안동_문화비	10	ecl	j8k	1b
 더테이스팅키친	15	dkq	h0i	1m
 돈가스까페	15	drp	hvr	1m
 스푼더테이블	15	dlf	i7f	1m
-에이케이에프앤비	15	dmi	i76	1m
 인비토	15	did	hzy	1m
 프라하	15	d8o	ick	1m
 월남선생	16	dgl	i07	1m

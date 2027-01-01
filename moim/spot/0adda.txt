@@ -23,7 +23,6 @@
 태복장	11	lk3	cjz	1
 가나안식당	13	lkx	ch0	1
 찹쌀의마법사	13	ljc	cdy	1
-디에스유통	0	q9	brq	2
 쌍방죽가든	0	2rd	ckt	2
 귀빈가든	10	1qa	bcz	2
 길손기사식당	10	j	ecr	2
@@ -165,7 +164,6 @@
 돌담수제비칼국수	9	l0	zrj	6
 고향산장	10	12g	103l	6
 광성간이	10	tr	y0c	6
-노고단가든;슈퍼	10	gf	zwg	6
 별미가든	10	iw	zx7	6
 비파가든	10	28a	yga	6
 세자매가든	10	h0	zy1	6
@@ -199,7 +197,6 @@
 방축리토종순대	8	7qp	5j0	9
 금과골	10	6qq	6rj	9
 금과골프장식당	10	81n	6gc	9
-중앙슈퍼	10	6v7	6jj	9
 금과고기짬뽕	11	6r9	6qv	9
 갈비본가	0	bw8	sto	a
 광한루석쇠구이	0	bwm	t58	a
@@ -288,7 +285,6 @@
 모든통닭	4	8tg	18e	b
 유성장어셀프	6	6zs	2dg	b
 청산가든별난매운탕	6	7vi	2qj	b
-경진개발	10	6q1	1ge	b
 담양길	10	6kz	1dj	b
 담양온천리조트	10	8wl	1vd	b
 담양파라다이스	10	7p6	45e	b
@@ -677,20 +673,17 @@ GS25담양 프로방스점	10	5jz	5u	e
 조양식당	10	3kq	1wx	m
 취향루	11	3hn	1ts	m
 보배매운탕	6	k92	v0k	n
-괴양가든슈퍼	10	i5j	uzj	n
 우리가든	10	k9m	wmi	n
 은천밥집	10	kzk	upk	n
 춘풍이네	10	k87	uzu	n
 소나무가든뷔페	17	k9m	uz5	n
 강고집	10	j7z	rqs	o
 노적봉식당	10	iqo	rdr	o
-노적봉휴게소편의점	10	j0h	rk1	o
 혼불마루	10	iln	pdb	o
 발해	11	hrb	s3i	o
 춘풍원	11	j00	rru	o
 교룡가든	10	dgj	sjr	p
 교룡산장	10	dtm	rsj	p
-남원지역자활센터	10	dpt	s2e	p
 동호매운탕	6	om2	21e	q
 산내매운탕	6	ogp	2bg	q
 달고운청정사교마을협동조합행춘당	10	p55	4yo	q
@@ -918,7 +911,6 @@ bhc치킨순창점	4	9r1	ayg	y
 수영가든	10	9no	a91	y
 수정관	10	9i9	ays	y
 순창맛집	10	94v	8h3	y
-순창발효관광재단	10	90l	7v4	y
 순창불티나팥죽	10	9nd	b9d	y
 순창함양식당	10	92n	8k4	y
 순흥즉석순두부가든	10	981	8vk	y
@@ -1089,9 +1081,6 @@ bhc치킨순창점	4	9r1	ayg	y
 한우촌웰빙가	1	bno	tzs	14
 유성횟집	6	bx9	txi	14
 황금코다리 남원점	6	bq2	tz0	14
-그네매점	9	br2	u8m	14
-약수터국수매점	9	boj	u84	14
-장미매점	9	brr	txx	14
 춘원회관	9	bpx	trq	14
 그늘집국수;돈까스;파전	10	brj	tze	14
 그린식당	10	bsq	u31	14
@@ -1105,7 +1094,6 @@ bhc치킨순창점	4	9r1	ayg	y
 사랑방	10	bop	u2s	14
 선비고을	10	bss	u1j	14
 아저씨밥상	10	bn8	u0q	14
-연지매점	10	brn	u51	14
 월매정	10	brv	u0g	14
 전망대레스토랑	10	bwk	u2k	14
 통갈치	10	bos	tz2	14
@@ -1300,7 +1288,6 @@ bhc치킨순창점	4	9r1	ayg	y
 붕어섬식당	10	rqw	875	1d
 상록수	10	qbi	86f	1d
 숲속의집	10	rk4	80u	1d
-시골밥상농어촌민박	10	qgb	9gq	1d
 옥정호산장	10	qis	821	1d
 운암5호	10	qr5	8gl	1d
 운암회관	10	qt6	8fq	1d
@@ -1408,7 +1395,6 @@ bhc치킨순창점	4	9r1	ayg	y
 봉황회관	10	sab	m12	1i
 산천회관	10	s3s	lsx	1i
 삼미식당	10	s3s	lsx	1i
-생활개선임실군연합회	10	sbn	mad	1i
 성수식당	10	s5e	lvn	1i
 수원집	10	s3s	lsx	1i
 시골밥상	10	rxc	lw2	1i
@@ -1705,7 +1691,6 @@ bhc치킨순창점	4	9r1	ayg	y
 송촌꼬마김밥	13	c5o	t9q	1w
 쌈지김밥	13	c6d	tbq	1w
 웰빙녹차연잎왕만두	13	c2a	t9z	1w
-탁주직매점	13	c5l	t1u	1w
 하니분식	13	c5l	t1u	1w
 나그네의주머니	14	c6c	t2t	1w
 몽그랑	14	c68	te5	1w

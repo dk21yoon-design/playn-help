@@ -202,7 +202,6 @@
 맘모스	15	dix	eog	4
 오후엔	15	dil	ejx	4
 금전수식당	10	1m9	by1	5
-무량식당매점	10	1j9	byp	5
 순정가든	10	iq	c9b	5
 순정식당	10	iq	c9b	5
 큰소나무식당	10	1my	bxm	5
@@ -474,7 +473,6 @@
 충무식당	10	dz2	7up	b
 친구포차	10	dyp	7kw	b
 카스타운	10	e6v	7g2	b
-패밀리매점	10	dsn	7ct	b
 푸짐한집	10	duf	7da	b
 한라식당	10	e1y	7ko	b
 한상가득	10	e02	7uq	b
@@ -1425,7 +1423,6 @@
 행복식당	10	62a	isc	f
 삼미반점	11	6ap	iqa	f
 장기반점	11	68m	ir9	f
-대창산업	2	d5y	94b	g
 지성국수	9	dc5	8p9	g
 호랑국수	9	d2v	95w	g
 명가식당	10	d5j	919	g

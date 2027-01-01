@@ -149,7 +149,6 @@ OB캠프	19	blb	ay9	7
 뉴써니7080라이브	18	hkf	wag	e
 닉스노래광장	18	hks	was	e
 다사랑호프	18	i6l	wn7	e
-달팽이서점슈퍼	18	i0w	wds	e
 대박	18	i2e	wph	e
 더몰트맨	18	hll	w70	e
 동네술집	18	hh9	wwi	e

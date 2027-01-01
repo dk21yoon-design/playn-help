@@ -455,7 +455,6 @@ bhc치킨예천점	4	6m3	f94	7
 양문숯불갈비경북도청점	0	eb	i2o	d
 와우대갈비	0	dx	i5k	d
 우리동네고깃집	0	cy	i1a	d
-우앤돈햄프에프엔비	0	9i	hac	d
 유가솜씨	0	e9	i1m	d
 장군숯불닭구이막창	0	dy	hae	d
 조가네뼈신	0	es	i95	d
@@ -507,7 +506,6 @@ BHC도청 신도시점	4	e9	i1m	d
 명태마을	6	d7	hy7	d
 바다양푼이동태탕찜경북신도청호명점	6	dz	h6a	d
 박가네회	6	gs	h74	d
-오천교송어회.매점	6	2d7	gfp	d
 월출회센터	6	j7	igv	d
 황금코다리신도청점	6	dc	hbf	d
 나츠	7	co	hxc	d
@@ -535,7 +533,6 @@ BHC도청 신도시점	4	e9	i1m	d
 검무보리밥&닭개장	10	cy	i1a	d
 경북도청맛집술집로만	10	bu	i95	d
 경산집경북도청점	10	dp	gls	d
-골프존편의점	10	f7	gz6	d
 그루브	10	cy	i1a	d
 금능가든	10	c0	fn3	d
 다꿈360도	10	b3	i1a	d
@@ -563,7 +560,6 @@ BHC도청 신도시점	4	e9	i1m	d
 아구듬뿍&알곤마니경북도청점	10	fr	h94	d
 약선산방	10	36m	flp	d
 양복점경북도청점	10	be	hvv	d
-에스엠기획	10	bl	hs6	d
 여기야2층	10	co	hxc	d
 예훈	10	be	hvv	d
 오봉집도청 신도시점	10	96	hsm	d

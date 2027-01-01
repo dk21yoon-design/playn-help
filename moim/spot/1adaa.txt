@@ -246,7 +246,6 @@
 역전할머니맥주남악 시장점	19	nsi	xmu	d
 인쌩맥주 무안남악점	19	nsg	xlh	d
 일	19	nuu	ws7	d
-주연부동산	19	nrf	x0t	d
 청춘싸롱	19	nwj	ws6	d
 치어스	19	o2y	x5l	d
 퇴근길삼거리맥주남악 시장점	19	nsi	xmu	d

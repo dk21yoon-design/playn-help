@@ -78,7 +78,6 @@ CoffeeTree	29	1k7e	9pe	2
 느티나무카페	29	1c8m	hdu	4
 다올팬션카페	29	15d6	n12	4
 더파란	29	1cs5	ih8	4
-덕산애협동조합	29	1co3	iat	4
 라이키	29	151q	o03	4
 루	29	1ebi	fpa	4
 리가브로	29	1cmp	i72	4
@@ -102,7 +101,6 @@ CoffeeTree	29	1k7e	9pe	2
 파로라	29	189c	kir	4
 하이바다	29	15c4	nc8	4
 하쿠나마타타	29	159y	myc	4
-금강송휴게소매점	29	e9g	jta	5
 메종그라스	29	f7w	mcy	5
 울진금강송숲지관서가	29	gzf	g75	5
 카페바라밀	29	eme	la3	5
@@ -157,7 +155,6 @@ E.Ne	29	1h7m	cjy	8
 바나타이거 삼척점	29	1gz4	cvb	8
 바나타이거삼척 중앙점	29	1hbh	cjh	8
 복다방	29	1h53	cs2	8
-볼링편의점	29	1h04	ct2	8
 부오나커피숍	29	1hb7	cic	8
 사랑방	29	1h3p	cqh	8
 삼척시노인회쉼터마당	29	1h8b	cp9	8
@@ -212,7 +209,6 @@ E.Ne	29	1h7m	cjy	8
 만능오락실	27	118o	3bj	b
 1974커피앤푸드	29	10qq	3ry	b
 곰다방	29	10qu	393	b
-그린카페&매점	29	12jj	3yq	b
 길가말커피가게	29	112o	3fs	b
 길다방	29	102d	346	b
 까페나무	29	11ap	3ct	b
@@ -382,7 +378,6 @@ E.Ne	29	1h7m	cjy	8
 가원농장	29	igl	uxw	v
 공차경북울진점	29	ij5	uwk	v
 달리는커피	29	ipu	uuo	v
-담하가비갤러리카페;민박	29	j3x	vw5	v
 더리터울진점	29	ijz	v15	v
 디저트39	29	igq	utk	v
 메가엠지씨커피울진군청점	29	ifb	uui	v
@@ -404,8 +399,6 @@ E.Ne	29	1h7m	cjy	8
 오븐이백도씨	29	ilm	uwv	v
 올가나스토리	29	k70	vpm	v
 울진다방	29	i0s	ulx	v
-울진지역자활센터	29	inm	vlz	v
-울진지역자활센터	29	ip5	uxl	v
 원다방	29	i8u	upe	v
 유리나무	29	ilw	uul	v
 이뉴	29	igw	uvj	v

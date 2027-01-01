@@ -163,7 +163,6 @@ MVP당구장	26	pq8	u70	9
 스테이	29	oxj	tns	9
 쏠레	29	pzh	u9z	9
 아리아	29	pc2	uis	9
-아이갓에브리씽남해군국민체육센터	29	pnu	ue0	9
 아조르카페앤플라워	29	ptp	tgh	9
 안녕;남해Cafe	29	pcr	ujb	9
 앤	29	pmk	u00	9
@@ -285,7 +284,6 @@ CJFW여수돌산점)투썸	29	heo	ief	b
 하이오커피여수오션힐점	29	ghn	irx	b
 해뜨는바다	29	fe6	jr2	b
 힐스마켓앤커피	29	f6m	jl7	b
-서울유통	24	kbe	f4g	c
 선경볼링경기장	25	keo	f1g	c
 글리플케이크	29	lhd	eun	c
 블루포트전남대여수캠퍼스점	29	koh	f8h	c
@@ -416,7 +414,6 @@ PC홀릭	24	kno	fg6	f
 대영당구클럽	26	hj6	h3n	i
 모이리당구클럽	26	hjc	gvi	i
 해피런PC	27	hmm	gzf	i
-낭만여수딸기카페낭만여수유통	29	hkr	h70	i
 마이카페24	29	hm1	gxg	i
 뵈르뵈르여수 봉산점	29	hlv	gvp	i
 여수돌게빵	29	hlm	gvh	i
@@ -466,7 +463,6 @@ PC홀릭	24	kno	fg6	f
 커피스토리	29	i8z	hbt	m
 서상팡팡노래연습장	23	nqh	p6z	n
 머무름	29	njc	pwk	n
-바래협동조합	29	rdv	ofq	n
 별아라카페	29	mra	pqj	n
 스위트피	29	nvr	rft	n
 카페키읔	29	njs	po4	n
@@ -549,7 +545,6 @@ PC홀릭	24	kno	fg6	f
 바람꽃언덕	29	nda	47j	p
 백야	29	kyu	57j	p
 봄의정원	29	jng	7sk	p
-사이시옷컴퍼니	29	jut	aif	p
 솔리토	29	m6b	a0m	p
 스타벅스 여수죽림	29	jt4	a35	p
 어느멋진날	29	jvm	4np	p
@@ -591,7 +586,6 @@ PC홀릭	24	kno	fg6	f
 과일에빠지다커피숍	29	ihj	bhy	q
 까페문	29	i66	bbd	q
 더벤티소호점	29	ihy	bid	q
-돌고래유통	29	ie7	b1z	q
 드롭탑여수소호점	29	i2e	bb9	q
 떼루아	29	io7	bya	q
 소호동동다리	29	i47	b9t	q
@@ -767,7 +761,6 @@ Cafe-100	29	j1x	fgr	w
 탐앤탐스	29	j6n	fmb	w
 투썸플레이스여수여서점	29	j68	fnu	w
 파스쿠찌	29	j88	fp2	w
-품다;숨협동조합	29	jaq	g1k	w
 플랜디맨션	29	iy7	g1f	w
 하이오커피여수여서점	29	ir4	eyx	w
 휴게소	29	j48	fkk	w
@@ -868,13 +861,10 @@ Cafe-100	29	j1x	fgr	w
 청설다례문화원	29	qik	46b	14
 카페두언	29	pmk	2z9	14
 호호호	29	p8j	2qu	14
-남해커피마을협동조합	29	mqg	yvd	15
 레브드남해	29	l8h	y8o	15
 모음집	29	l1l	xq9	15
 사랑채;남해사랑채특산물	29	k6s	yin	15
 시간의흐름	29	mrr	yti	15
-어울림꿈뜨락협동조합	29	mv2	yrn	15
-어울림협동조합	29	mv2	yrn	15
 이디야커피남해앵강점	29	l6z	xpm	15
 카사비앙카	29	l87	wty	15
 카페96	29	mnr	yz6	15
@@ -1098,7 +1088,6 @@ Lee당구클럽	26	jp8	bxp	1c
 카페공정	29	ai9	5mn	1f
 카페도담	29	for	8m5	1f
 카페라온피네	29	aqt	8mb	1f
-카페미향슈퍼	29	e79	5yl	1f
 카페보아스	29	as3	8rc	1f
 카페안포	29	c3m	9u4	1f
 카페오아	29	arb	8r6	1f
@@ -1158,7 +1147,6 @@ Lee당구클럽	26	jp8	bxp	1c
 화목	29	kn7	ax0	1g
 희희커피여수HEEHEECOFFEE 죽림점	29	kmd	apn	1g
 나우커피낭만낭도점	29	7zf	2vv	1h
-둔병도새마을회협동조합	29	9em	2hu	1h
 드우붓	29	7l3	2v7	1h
 마애	29	962	a95	1h
 바라보다커피	29	8fz	9ff	1h

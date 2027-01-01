@@ -94,7 +94,6 @@
 카페466	29	gf4	ea	4
 카페루앤비	29	g7l	oi	4
 카페봄날	29	g86	9z	4
-커피향편의점	29	gfu	hd	4
 행복모음카페문의농가주부모임	29	ero	rx	4
 르뱅200	29	kqh	4nl	5
 법인낭성옛터	29	hg7	99l	5
@@ -163,7 +162,6 @@ BC800커피	29	qta	2q6	7
 코끼리카페청주내수점	29	qw8	2nw	7
 투썸플레이스청주내수점	29	qfs	2bv	7
 피제이엠	29	pvw	8do	7
-하우트커피컴퍼니	29	qlt	39n	7
 한마음다방	29	qz0	2tc	7
 할리스청주내수DI점	29	nx0	yn	7
 행운다방	29	qxj	2si	7
@@ -174,7 +172,6 @@ BC800커피	29	qta	2q6	7
 준카페	29	4ii	omk	9
 희다실	29	4hs	omo	9
 굿.에이블	29	l15	wn	a
-약수터휴게소커피매점	29	lgz	25j	a
 커피가있는풍경	29	l3v	13x	a
 고은당	29	ch5	99	b
 모짜르트하우스	29	auc	1	b
@@ -188,7 +185,6 @@ BC800커피	29	qta	2q6	7
 꼬순이다방	29	jm3	bw2	c
 뜨렌비	29	j8m	ckp	c
 라쏘	29	jxa	c4m	c
-미원마을공동체협동조합	29	jt5	bxx	c
 벤베누띠	29	jo0	bmq	c
 새마을	29	k4j	c6q	c
 아쥴	29	k4g	c59	c
@@ -255,7 +251,6 @@ BC800커피	29	qta	2q6	7
 스위트앤티	29	8c3	haq	e
 스트릿코히	29	82j	gwe	e
 아띠	29	86s	gpr	e
-아시누리협동조합	29	8ex	h1x	e
 어나더프룻	29	8r0	hq2	e
 우지커피충북 보은점	29	8ft	ham	e
 원다방	29	887	h1t	e
@@ -301,7 +296,6 @@ LOTUSBLOSSOM	29	awz	of0	i
 벨로리아	29	bvx	ot0	i
 사주와차	29	bsp	opz	i
 산에는꽃이피네	29	c5t	owc	i
-수제빵연구소수준당법주사판매점	29	cor	pmr	i
 스테이모먼트	29	9jh	nif	i
 오즐	29	bzi	oxo	i
 카페고래	29	bo7	oov	i
@@ -583,13 +577,11 @@ cafe만나카페	29	ig7	83	n
 티케	29	j41	174	o
 페이지	29	j7b	1e9	o
 포보제니아	29	jg0	1bi	o
-하오인터내셔널	29	j7b	1e9	o
 용암풋살센터	26	h84	11s	p
 그래비티빌리지GRAVITYVILLAGE	29	hgu	1ms	p
 서서카페	29	ht9	22o	p
 카페공간	29	hak	18w	p
 컨트리하우스	29	hmb	20b	p
-컨트리하우스컴퍼니	29	hmb	20b	p
 커피화이트컵	29	j8h	3o4	q
 쫑생쫑사당구클럽	26	lvb	p6	r
 M카페	29	ltr	r4	r

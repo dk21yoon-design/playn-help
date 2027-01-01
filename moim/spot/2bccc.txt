@@ -1,4 +1,4 @@
-가야면|가조면|가천면|구지면|금수강산면|기산면|논공읍|다사읍|다산면|대가면|대가야읍|덕곡면|벽진면|봉산면|선남면|성산면|성주읍|수륜면|신당동|쌍림면|쌍책면|야로면|옥포읍|왜관읍|용암면|운수면|월암동|월항면|유가읍|증산면|지례면|지천면|초전면|파호동|하빈면|현풍읍|호림동|호산동|화원읍
+가야면|가조면|가천면|구지면|금수강산면|기산면|논공읍|다사읍|다산면|대가면|대가야읍|벽진면|봉산면|선남면|성산면|성주읍|수륜면|신당동|쌍림면|쌍책면|야로면|옥포읍|왜관읍|용암면|운수면|월암동|월항면|유가읍|증산면|지례면|지천면|초전면|파호동|하빈면|현풍읍|호림동|호산동|화원읍
 CafeMay	29	ahl	9i5	0
 고조선이야기	29	bmd	8qu	0
 깐부커피	29	870	78l	0
@@ -68,7 +68,6 @@ CafeMay	29	ahl	9i5	0
 오버더위캔	29	2uh	uhb	3
 옥정식당	29	3na	xgd	3
 올데이	29	1yz	v3o	3
-위드히트에프앤비	29	2hs	uwv	3
 이디야커피구지 산단점	29	2vi	uid	3
 청솔로9구지점	29	2ij	v89	3
 카페	29	2z2	uwy	3
@@ -270,7 +269,6 @@ W노래연습장	23	hzj	yhm	7
 이디야대실역점	29	htp	ynt	7
 이디야세천점	29	j91	zqu	7
 이디야커피대구서재미르점	29	j7v	1171	7
-이음컴퍼니	29	hvj	ypl	7
 짜세프렌즈	29	j54	z59	7
 청솔로9	29	hwk	ytm	7
 카페게이트 대구세천점	29	j7x	zwf	7
@@ -357,7 +355,6 @@ M노래연습장	23	820	jj4	a
 엄지척게임랜드	27	7te	jd1	a
 길목휴게점	29	7zj	jfy	a
 낫질로16	29	8qr	jpy	a
-대가야읍마을관리사회적협동조합	29	7yl	jir	a
 대가야카페	29	5fu	k9s	a
 대박다방	29	7xz	jk5	a
 더리터 고령점	29	828	jjt	a
@@ -398,766 +395,759 @@ M노래연습장	23	820	jj4	a
 혜방원	29	894	jmr	a
 호박다방	29	7xg	jkv	a
 휴식의몽상EDT	29	7m5	j7o	a
-덕곡면농촌중심지활성화사업운영위원회	29	bvt	gvh	b
-미로노래연습장	23	oyv	fnl	c
-아리랑노래연습장	23	oy5	fn5	c
-미미휴게점	29	ow5	fkx	c
-벽진커피	29	ow9	fnf	c
-별다방	29	p2d	fgh	c
-시장다방	29	oy5	fiy	c
-썬다방	29	p2e	ffi	c
-엄지휴게점	29	ovq	fnn	c
-왕실휴게점	29	oz3	fnm	c
-유림휴게점	29	oxe	flu	c
-제일다방	29	oy2	fib	c
-한일휴게점	29	ov2	fn7	c
-향다방	29	p1i	fj0	c
-훈이네당구장	26	0	220	d
-대교다방	29	8k	253	d
-밤마리	29	va	43u	d
-볼따9커피	29	b4	27y	d
-카페라붐CafeLaBoum	29	rl	191	d
-카페마노아	29	1bj	3b3	d
-21세기노래방	23	kt5	q8x	e
-고궁노래방	23	l3r	q5b	e
-도레미노래연습장	23	jqe	rgp	e
-스타노래방	23	jq6	rfw	e
-브라보볼링센타	25	ka4	rd6	e
-1.2.3다방	29	lcl	pz3	e
-5.8다방	29	l43	q4t	e
-5.8휴게점	29	l43	q4t	e
-그라지에	29	ksn	sez	e
-나로커피	29	jrl	rov	e
-모이세	29	k39	qsx	e
-반다비북카페	29	l5o	q1c	e
-보보다방	29	l9g	q13	e
-빙슐랭	29	l9y	q10	e
-서울다방	29	l73	q16	e
-소서집	29	nu3	rw5	e
-앵두휴게점	29	jr7	rkv	e
-우디1155 본점	29	m9t	rsp	e
-인포터리	29	kqe	r23	e
-장미휴게점	29	l31	q42	e
-제일휴게점	29	l4s	q4i	e
-천지원	29	jt7	s4j	e
-카페다올	29	jrq	res	e
-카페라구요	29	l9b	pwp	e
-카페선원리	29	ihp	s2t	e
-폴	29	kgu	rzg	e
-꽃그리다	29	9p2	r4x	f
-대견다방	29	101	yh9	f
-득성휴게점	29	9re	roa	f
-명성커피	29	9lb	qo9	f
-아침7시커피	29	9fa	q62	f
-야망휴게점	29	9qq	rp2	f
-와이엘디자인	29	9pa	r87	f
-플로어플랜	29	904	szb	f
-귀빈노래방	23	mpb	l0j	g
-대원노래연습장	23	mjx	lhd	g
-딩동댕노래연습장	23	ml3	kx5	g
-맨하탄노래연습장	23	mp4	l1f	g
-엠동전노래연습장	23	mkn	kxs	g
-요미우리노래연습장	23	msd	l7o	g
-큰골노래연습장	23	mjs	lar	g
-파도노래연습장	23	mtx	lc4	g
-별밤PC방	24	muu	l26	g
-팽피씨카페성주	24	ml5	lbg	g
-로얄당구장	26	mn5	l2x	g
-삼성당구클럽	26	mnb	l7h	g
-원당구장	26	muu	l26	g
-한일당구장	26	mrw	l1b	g
-32커피	29	mlz	kyf	g
-공단커피	29	nx0	l66	g
-구공카페	29	mn0	kuw	g
-그레잇커피	29	mup	keb	g
-그린즈	29	mld	l2s	g
-꽃다방	29	n4k	kwo	g
-다가티	29	mpn	lhd	g
-다락협동조합	29	ml4	ktp	g
-다올	29	mm1	kvn	g
-대한노인회성주군지회옛날옛적에CAFE	29	mx3	l4p	g
-더벤티성주점	29	mjx	l5j	g
-동원휴게점	29	mcz	kv3	g
-마시그래이성주점	29	mmz	krf	g
-마운트리	29	lul	m27	g
-메가엠지씨커피성주군청점	29	mlt	kwg	g
-미니휴게점	29	mov	l3j	g
-백향다방	29	mq1	lbo	g
-백향휴게점	29	mq1	lbo	g
-베로	29	mrb	l9d	g
-별휴게점	29	mpa	l7y	g
-봄봄카페성주점	29	mko	l0e	g
-빽다방경북성주점	29	mlo	lgn	g
-삐삐휴게점	29	mrt	lal	g
-샌드카페	29	n15	kir	g
-설빙성주점	29	n1m	kt5	g
-성주지역자활센터카페위드	29	n05	l8n	g
-세아다방	29	mqg	l70	g
-에비뉴365	29	n29	kym	g
-영커피숍	29	mnn	lf3	g
-요고프로즌요거트성주점	29	mzb	kfm	g
-이디야커피경북성주점	29	mlw	kw0	g
-카페53	29	m9a	ktk	g
-카페시우	29	mi1	lhm	g
-커피마시는코끼리	29	mrw	l1b	g
-커피마실	29	mmw	kbe	g
-커피메카	29	mcq	kve	g
-커피스미스성주점	29	mlu	lin	g
-커피인성주점	29	mm2	l5q	g
-커피전빵	29	mkx	kuj	g
-커피프렌즈	29	n6d	kfx	g
-컴포즈커피성주백전점	29	mwu	klt	g
-타타스베이글	29	mke	ku8	g
-태담컴퍼니더리터성주 중앙점	29	ml2	l1s	g
-투썸플레이스경북성주점	29	mkz	l9l	g
-파스쿠찌성주별고을체육공원점	29	m82	j0m	g
-할리스커피성주성밖숲점	29	mjd	ker	g
-핸즈커피성주점	29	n0k	kas	g
-275카페	29	dq9	a0t	h
-다향	29	csq	9jv	h
-솔가람	29	hns	dqg	h
-수정휴게점	29	fyx	dsi	h
-앤의정원	29	d36	b4v	h
-왕비휴게점	29	ftz	dvh	h
-인송쥬	29	glu	dcn	h
-지금가야산	29	de2	9we	h
-청파카페	29	g0b	ds0	h
-카페길거리	29	fw5	dtv	h
-카페슬로우가든	29	dk1	9q7	h
-카페시우	29	dk1	9q7	h
-한일휴게점	29	fud	dup	h
-공기반소리반노래연습장	23	hr3	10uh	i
-대궁노래방	23	hr0	10yh	i
-대길노래연습장	23	i26	11ef	i
-룰루랄라노래연습장	23	hs7	10x5	i
-멜로디노래방	23	hsw	10w8	i
-별의목소리동전노래연습장	23	hr3	10vt	i
-보이스샵코인노래연습장	23	hs8	10yi	i
-사계절노래연습장	23	hry	11b2	i
-세븐스타코인노래연습장대구 계명대점	23	hsz	10ve	i
-센스뮤직노래연습장	23	i0x	11eb	i
-쇼뮤직노래연습장	23	hqc	10x6	i
-스타킹	23	hqb	10wp	i
-스포츠노래연습장	23	hqa	10xl	i
-쏘까아시아노래연습장	23	hqa	10vu	i
-쏭쏭동전노래연습장	23	hsv	10xn	i
-쏭투코인노래연습장	23	hs9	10vs	i
-에스엠브라보노래연습장	23	hqd	10vd	i
-원픽코인노래연습장	23	hr3	10ve	i
-케이스타코인노래연습장	23	hsc	10uf	i
-큐동전노래연습장	23	hr0	10y1	i
-무드온PC방	24	hr3	10uh	i
-앤유PC방성서 계명대점	24	hr3	10vt	i
-오즈옵티멈존PC카페	24	hr0	10yh	i
-욜로피씨방(대구) 본점	24	hsb	10y2	i
-팽PC	24	hsc	10uf	i
-피씨엔밥	24	hsa	10v5	i
-깜당구장	26	hr0	10wp	i
-로데오당구클럽	26	hsw	10wp	i
-미니락당구클럽	26	hr3	10vt	i
-민당구장	26	hs7	10x5	i
-베트남당구장	26	hs7	10x5	i
-빈스포켓클럽	26	hr1	10w9	i
-양지당구장	26	hq9	10yi	i
-뽑기왕	27	hq9	10yi	i
-오로라랜드성서점	27	hqa	10xl	i
-챔피언	27	hr3	10ve	i
-보드게임카페레드버튼 계명대점	28	hsc	10uf	i
-공차 계명대점	29	htk	10zb	i
-노다웃	29	ho8	10ug	i
-달자커피	29	hxb	10vq	i
-더벤티	29	huc	10yn	i
-두쇠르	29	hzp	10uk	i
-레프트뱅크성서계대점	29	hqa	10uh	i
-로로카페아이엔지계명대학교동산도서관점	29	hsi	108g	i
-로원컴퍼니	29	hiz	10ug	i
-론데일2.0	29	hpe	10uj	i
-마실커피 계명대점	29	htn	10vl	i
-메가엠지씨커피대구계명대 동문점	29	hsc	10uf	i
-멜로우옐로우	29	hop	111i	i
-모리커피성서계대점	29	hsx	10v0	i
-몬스터커피	29	hq9	10yi	i
-몰타	29	hic	10uf	i
-바나프레소계명대학교동산 병원점	29	hn8	zw9	i
-베트남케이크	29	huo	11dn	i
-보고타	29	hn1	10z6	i
-봄봄까페성서공단점	29	h8n	10r2	i
-붐카페&코너베이커리	29	hsi	108g	i
-샵커피	29	has	10q0	i
-설빙대구달서 계명대점	29	hs9	10vs	i
-세영이지	29	hsi	108g	i
-수연다방	29	hpj	112l	i
-수채화커피숍	29	htj	112o	i
-스타벅스 계명대동산병원	29	hsi	108g	i
-스타벅스 대구계명대	29	hsb	10y2	i
-스테인드글라스	29	hsx	10v0	i
-스트릿캔24시성서점	29	hkw	10vj	i
-슬로우터틀성서계대점	29	hok	10ui	i
-신당동커피	29	i2f	112e	i
-아인불루 코리아	29	hs9	10vs	i
-엔	29	hsi	108g	i
-엔제리너스	29	hr3	10uh	i
-올리브델쿠치나	29	hqb	10wp	i
-와룡문화커피	29	htq	11e6	i
-요미학	29	hve	110c	i
-이닝	29	hk9	10ue	i
-청솔로9성서점	29	hml	10zn	i
-카페꽃이피다성서계대점	29	htm	110b	i
-카페봄봄와룡점	29	hrw	11dc	i
-카페비엣CAFEVIECLAM	29	hxq	114e	i
-카페사월	29	hsi	108g	i
-카페얀	29	hba	10ky	i
-카페인중독대구신당점	29	hsv	10zr	i
-카피707	29	hnd	10uj	i
-캔버스 계명대점	29	htk	10yk	i
-커피두이후인	29	hsu	116j	i
-커피프레쉬	29	huc	10uk	i
-키보	29	i27	11ci	i
-탐앤탐스대구 계명대점	29	hs7	10xm	i
-텐퍼센트성서계대점	29	hqt	110j	i
-투썸플레이스대구 계명대점	29	hs7	10x5	i
-폐이쓰커피	29	hta	114w	i
-프린트카페 계명대점	29	hlx	10ui	i
-피피커피	29	hsi	108g	i
-화초포차	29	i16	114b	i
-귀원PC방	24	3yy	hde	j
-뿌리휴게점	29	49n	hl7	j
-스톤	29	322	h0b	j
-용담베리숲	29	3z1	ey1	j
-원다방	29	3yd	hd7	j
-카페랑	29	395	ghh	j
-카페월막	29	6c6	gyh	j
-크리미얀	29	4i2	iby	j
-자리	29	6g	ii1	k
-미림다방	29	66b	bus	l
-오리진팜아트	29	7e7	bgg	l
-장수촌	29	8e8	ayb	l
-카페뮤즈	29	749	bou	l
-콩드립로스터스	29	9b5	9v9	l
-하바레즈	29	9hu	9p0	l
-혜원	29	9c0	9qt	l
-대영노래연습장	23	c2p	wxy	m
-동전노래연습장	23	c1r	wy8	m
-장녹수노래연습장	23	cip	ya3	m
-제일노래연습장	23	cqn	z6g	m
-광PC카페옥포 직영점	24	c1r	wy8	m
-앤유PC 옥포점	24	c2p	wxy	m
-미진당구클럽	26	d0g	ysh	m
-서현당구클럽	26	c3h	wvp	m
-큐당구장	26	bus	wmt	m
-나우커피 옥포점	29	bzu	xd1	m
-노아스신 평리점	29	c6j	xjm	m
-달곰	29	bzi	wv7	m
-더리터대구 옥포점	29	bvz	wrp	m
-도란도란	29	ckf	ykb	m
-마시그래이	29	c1r	wy8	m
-매스커피대구 옥포점	29	bvz	wrp	m
-몬스터 옥포점	29	c0m	wxq	m
-바토플루이르송해	29	b4w	10q7	m
-반송길	29	9zt	10z7	m
-보랏빛향기갤러리카페퍼플	29	cco	vuz	m
-설티재	29	955	1054	m
-송해공원골프클럽이디야&파크스크린	29	9bo	10h6	m
-아마빌레	29	bae	10l9	m
-앤티앤스프레즐달성군청점	29	bx0	wiv	m
-에브리커피 옥포점	29	c36	wug	m
-여우와늑대	29	cmx	x1i	m
-올렌스	29	b29	10o5	m
-읍천리382옥포&화원점	29	bv7	wph	m
-이디야송해공원골프클럽점	29	9bo	10h6	m
-이디야커피대구 옥포점	29	c0d	wwy	m
-카페강림리	29	boz	wco	m
-카페모모아쿠아플렌트	29	bv1	woo	m
-카페봄봄대구 옥포점	29	buv	wnj	m
-카페블로썸	29	blz	10ha	m
-카페정원;나린슈가공예연구회;버블나라	29	bvq	wr0	m
-카페찬스	29	b3u	10mv	m
-카페프리	29	bwe	wsi	m
-커피연구공간	29	br3	wmc	m
-커피향기는바람에날리고	29	cou	z56	m
-케이클래스커피 옥포점	29	d0b	yrz	m
-투썸플레이스대구옥포송해공원점	29	b34	10nc	m
-핸즈커피 옥포점	29	c1h	wwm	m
-핸즈커피송해공원점	29	b0u	10mb	m
-게임존코인노래연습장 데일리	23	rlf	tkt	n
-뉴에쿠스노래연습장	23	sg3	tj2	n
-다이아몬드노래연습장	23	qfu	v5c	n
-데일림게임존코인노래방	23	r5c	tp0	n
-백두노래연습장	23	qf4	v6c	n
-비노래연습장	23	rmy	tin	n
-스타코인노래연습장	23	s0k	tmo	n
-올레노래타운	23	re7	tk6	n
-웃찾사노래연습장	23	s0j	tof	n
-제로팝동전노래연습장	23	s26	tob	n
-쿨노래연습장	23	spd	tu7	n
-하나오락실&동전노래연습장	23	sak	tmf	n
-하트노래연습장	23	rls	tof	n
-그레이PC카페	24	sgi	tmi	n
-대박PC	24	se6	tl4	n
-벤츠게임랜드	24	sik	tiv	n
-팽피씨카페	24	rhz	tkl	n
-대주볼링장	25	rx9	tl7	n
-24시당구클럽	26	rl5	tpa	n
-당구치는날	26	qd3	v4h	n
-삼성당구장	26	so9	tn6	n
-안베트당구장	26	qfe	v2l	n
-알프스당구장	26	ri8	tdf	n
-에이스당구클럽	26	rmk	tk2	n
-제일당구장	26	rfn	tl0	n
-쿨당구장	26	spd	tu7	n
-킹당구클럽	26	rjj	tmn	n
-티나당구장	26	qg6	v41	n
-황제당구장	26	s6z	tla	n
-알라딘	27	rfr	tm7	n
-친구게임랜드	27	s57	tl9	n
-킹게임랜드	27	rfx	tkx	n
-잭파이브보드게임카페	28	sgi	tmi	n
-공단커피	29	o2g	ue4	n
-글라우	29	r4z	tvy	n
-금수저;봉커피	29	swl	xoa	n
-까멜리아커피&카페	29	s9t	tja	n
-까페봄봄	29	s4a	tnr	n
-달리는커피칠곡왜관점	29	rtf	tno	n
-대명다방	29	slp	tvq	n
-댕댕빌리지	29	rom	tz8	n
-더벤티왜관역점	29	sbd	tnn	n
-더벤티칠곡왜관순심점	29	rwe	tsv	n
-더힐	29	r43	ttk	n
-라온	29	mz9	utw	n
-라온가비	29	sdf	vwy	n
-라이트하우스카페	29	osb	uz1	n
-리에또커피	29	rpf	tip	n
-만남카페	29	sct	ton	n
-메가엠지씨커피칠곡왜관 시장점	29	sm2	tnj	n
-메가엠지씨커피칠곡왜관남부점	29	rk3	tmu	n
-목련다방	29	s97	tku	n
-므므흐스부엉이버거	29	scw	vyx	n
-미쁘다카페	29	sa8	v3w	n
-밀다방	29	sba	tm1	n
-발루토수퍼	29	smd	trr	n
-보이차차나무 전문점	29	sud	tz3	n
-부명데브	29	n5d	v54	n
-빈이커피왜관점	29	rp5	tlb	n
-빽다방왜관역점	29	sar	tno	n
-산마리노	29	rbo	tbh	n
-상상하이오커피	29	sf1	tnf	n
-세븐나인	29	rl1	voa	n
-숨숨카페	29	qg3	v5n	n
-스테이	29	sqn	two	n
-식스프레소대구달 서구점	29	ra0	ty1	n
-씨투엔커피	29	sec	tig	n
-아담한	29	rp3	trv	n
-어랏커피왜관 본점	29	rly	vjb	n
-여우레스카페	29	sb3	tks	n
-역전카페	29	sda	tp4	n
-연정다방	29	ses	tl2	n
-오버플로우	29	sa6	ti3	n
-온사이트	29	ru8	ud1	n
-요거프레소	29	sbt	tmm	n
-이누이	29	qzx	tn2	n
-이니히	29	scd	tj8	n
-이디야커피칠곡왜관농협점	29	rzh	tl5	n
-이디야커피칠곡왜관점	29	r0p	tpr	n
-이웃들의테이블	29	rrm	tx6	n
-인프루트	29	rp5	tym	n
-조은커피	29	sjj	tm9	n
-주커피경북왜관점	29	rnk	vjj	n
-지우카페	29	sar	tno	n
-천씨씨커피왜관점	29	rk5	tid	n
-칠곡커피	29	smb	tv0	n
-카페레베	29	o1q	u2h	n
-카페로드	29	r9c	tmb	n
-카페매원리	29	s93	wzf	n
-카페비움	29	sl2	tu2	n
-카페스톤왜관점	29	rbs	ty9	n
-카페시선	29	roq	tfh	n
-카페인썸	29	rlu	tmr	n
-카페제리무드	29	ssx	u02	n
-카페팝핀	29	slk	tkk	n
-카페헤세드	29	pat	tmi	n
-카페화인	29	ra8	toa	n
-커피니왜관역점	29	sbe	tnc	n
-커피베이왜관점	29	s1y	th1	n
-커피왕왜관점	29	rzp	tmm	n
-커피회관	29	rv6	u95	n
-컴포즈커피왜관산업단지점	29	o2n	ufa	n
-콜다방	29	sct	toa	n
-클라우드카페	29	rev	tl8	n
-텀브커피	29	rmk	tl2	n
-텐퍼센트커피칠곡왜관 시장점	29	smv	tnn	n
-토스트앤커피와맛있는이야기	29	rkv	tuo	n
-투썸플레이스왜관DT점	29	s13	uqy	n
-투썸플레이스왜관매원리점	29	s8h	x3c	n
-패밀리어카페	29	s93	wzf	n
-포포시즌	29	s83	tlz	n
-핑퐁커피왜관점	29	s6s	toh	n
-하나카페	29	sm2	tnj	n
-하루역	29	scx	tp9	n
-허니원카페	29	ssl	xwo	n
-황제다방	29	soj	tlq	n
-히저트	29	sui	u1y	n
-궁전노래연습장	23	g8h	ov8	o
-그냥갈수없잖아	29	ga5	otf	o
-목마다방	29	g8h	otz	o
-비원휴게점	29	gbu	ovj	o
-우카페	29	hs1	qgi	o
-고향노래연습장	23	b09	l6n	p
-홈런노래방	23	auq	l4h	p
-고향다방	29	b09	l6n	p
-독도카페	29	d6s	ndk	p
-비타스티마	29	cjt	mse	p
-커피이야기	29	b4k	l8a	p
-네온	29	g3x	1123	q
-몬스터커피성서공단점	29	fun	1158	q
-오퍼커피성서공단점	29	fun	1158	q
-커피홀리스앤편의점	29	fzb	112x	q
-달님다방	29	owi	ncs	r
-목마커피숍	29	olc	n2l	r
-목화커피숍	29	otx	nbn	r
-업소명없음	29	s7s	lsm	r
-초원휴게점	29	ou9	nay	r
-카페루아드	29	p9h	nzj	r
-카페옐롱	29	opd	mzr	r
-카페트리팔렛	29	p3o	nri	r
-태성	29	oo4	n3j	r
-빨강파랑노래연습장	23	5o8	y6q	s
-세븐스타 테크노폴리스점	23	57g	ycf	s
-짱노래타운	23	557	yfb	s
-텐텐코인노래연습장	23	58o	ybc	s
-히어로동전노래연습장	23	58b	y7a	s
-게임플러스	24	58n	ydk	s
-광피시카페	24	57d	ybc	s
-욜로PC방 테크노폴리스점	24	57g	ycf	s
-짱PC	24	553	y8u	s
-코바pc카페	24	57h	ygg	s
-크라우드PC방	24	556	ydl	s
-애니원	25	554	ybc	s
-에니원락볼링장	25	554	ybc	s
-당구치는사람들	26	5o8	y6q	s
-스마일당구클럽	26	553	ygd	s
-업소명없음	26	586	yk9	s
-키스당구클럽	26	56f	ygh	s
-금자오락실현풍점	27	56e	ydm	s
-유에프오현풍점	27	56d	yfd	s
-읏차현풍점	27	57g	ycf	s
-중앙오락실	27	554	ych	s
-공차대구 테크노폴리스점	29	58p	y8p	s
-구례뜰	29	2ba	z45	s
-나우커피대구 테크노폴리스점	29	58u	z56	s
-논페이지	29	5d3	yfq	s
-달창카페	29	1g0	1078	s
-더리터대구 테크노폴리스점	29	58n	yfb	s
-더벤티테크노 중앙점	29	57f	ydn	s
-디저트39대구 테크노폴리스점	29	58o	ybc	s
-디케이비에프엔비	29	5lr	10im	s
-마실커피 테크노폴리스점	29	58m	ycf	s
-매스커피 현풍테크노점	29	556	ydl	s
-매스커피유가점	29	3rp	xwn	s
-메가엠지씨커피대구 테크노폴리스점	29	56e	ydm	s
-몬스터커피 테크노폴리스점	29	557	yfb	s
-북키디맘	29	5jg	ybd	s
-비베카	29	3l8	y3h	s
-빙수당대구현풍점	29	56e	ydm	s
-빽다방달성 테크노점	29	58m	ycf	s
-사운즈커피미니 테크노폴리스점	29	57f	y9t	s
-설설F&B대구현풍	29	5ko	y9d	s
-스타벅스 대구테크노폴리스	29	58q	y9r	s
-스탠브루대구 현풍테크노점	29	586	yk9	s
-아침애식혜	29	5pf	yc5	s
-안나북카페	29	5mv	ydw	s
-오디너리히어로즈	29	5q3	ymq	s
-유가양과점	29	5qe	ymi	s
-읍천리현풍점	29	5pd	ycr	s
-이디야대구현풍케이스마트점	29	3vt	y0u	s
-이디야커피국립대구과학관점	29	4q9	yqp	s
-자매커피	29	554	ybc	s
-잼이과자점	29	5k4	ycc	s
-제이에스컴퍼니	29	55n	y78	s
-제주스 테크노폴리스점	29	530	yj7	s
-카페그리나유가.st.295	29	35m	y45	s
-카페레드블럭	29	5ko	y7v	s
-카페봄봄테크노폴리스 1호점	29	58o	yhi	s
-카페산엘아르카	29	5x9	1129	s
-카페안녕하다	29	1ha	z02	s
-카페일곱시	29	5u5	ynl	s
-커피내리는부부	29	55n	y78	s
-커피다커피	29	5mp	y9l	s
-커피로드333	29	5vl	z6o	s
-커피팀버 테크노폴리스점	29	58u	zb3	s
-컴포즈커피 테크노폴리스점	29	57e	yfe	s
-크렘	29	55n	y78	s
-턴커피 3호점	29	553	y8u	s
-투썸플레이스대구테크노 중앙로점	29	58b	y7a	s
-투케이커피	29	58i	yof	s
-퍼플리	29	5ko	y9d	s
-포레밀	29	5vt	10pa	s
-포레밸리	29	67v	10zp	s
-포레스트45	29	58p	y8p	s
-푸릇푸릇	29	5sr	ym8	s
-하루다방	29	5od	yby	s
-하삼동	29	586	yk9	s
-하프커피익스프레스대구 테크노폴리스점	29	58o	yhi	s
-할리스커피현풍점	29	554	ych	s
-핸즈커피테크노 중앙점	29	557	yfb	s
-헤세디온	29	67v	10zp	s
-호반더블루	29	174	1074	s
-노적산방	29	kuz	fk	t
-연다방	29	l9m	1p7	t
-지오까페	29	l3x	28r	t
-크라테카페	29	j87	2gn	t
-금산노래연습장	23	ryn	133	u
-레브36	29	rf4	wf	u
-자연속으로커피	29	s7m	2kn	u
-캠핑클럽	29	r52	25	u
-커피드링킹	29	rz0	13x	u
-대구경북바이크드라이빙존	26	qgr	xx9	v
-칠곡승마장	26	nyc	10yn	v
-1993커피	29	oqw	ybo	v
-가고파다방	29	ptt	10e2	v
-다함께하는사랑방	29	pmp	10vh	v
-로타리커피	29	pcq	x6g	v
-찰리와댕댕월드	29	pxu	1174	v
-카페.나인	29	pmf	103t	v
-커피멍 칠곡점	29	prv	xaw	v
-천사노래방	23	qvv	j4b	w
-파랑새노래연습장	23	qpp	j4s	w
-구구커피숍	29	qru	j5b	w
-궁전다방	29	qqf	j5l	w
-그다방	29	qrs	j67	w
-꽃다방	29	qx0	j7x	w
-노루뫼아	29	qzx	j71	w
-대장다방	29	qt9	j42	w
-디저트카페	29	qql	j66	w
-리치휴게점	29	quo	j8j	w
-만남휴게점	29	qs5	j8x	w
-모닝커피숍	29	qvy	j3m	w
-산휴게소	29	qq9	j8l	w
-산휴게점	29	qq9	j8l	w
-새양지다방	29	qrq	j8i	w
-새양지휴게점	29	qrq	j8i	w
-자양휴게점	29	qqm	j4k	w
-중앙휴게점	29	qut	j59	w
-진커피숍	29	qr5	j91	w
-참외휴게점	29	qu0	j85	w
-천지휴게점	29	qqh	j7i	w
-청사휴게점	29	qth	ja7	w
-초전휴게점	29	qv9	j5j	w
-칠칠휴게점	29	qt4	j6k	w
-커피살롱	29	qrf	j37	w
-콜다방	29	qv4	j4e	w
-태양휴게점	29	qph	jab	w
-테마커피숍	29	qql	jaa	w
-팔팔다방	29	qr1	j5x	w
-향록다방	29	qth	j57	w
-향록휴게점	29	qth	j57	w
-호박휴게점	29	qmx	j7v	w
-딸기노래연습장	23	hja	znd	x
-땡큐동전노래연습장	23	hi9	zok	x
-뮤즈노래연습장	23	hi9	zoz	x
-팡팡노래연습장	23	hi4	zm3	x
-바글바글PC방	24	hi9	zoz	x
-동심커피	29	hcq	ze6	x
-컴포즈커피대구강창역점	29	hi9	zoz	x
-탑리터파호점	29	hct	ze6	x
-푸른초장교회북카페	29	hmi	zf4	x
-낙동연잎마을협동조합	29	i4h	t2s	y
-로드135커피	29	jim	v5n	y
-마르텐사이트	29	l76	wr7	y
-묘운	29	lvb	uzj	y
-커피하우스	29	l8b	wy2	y
-하산휴게음식점	29	jnb	tjc	y
-노래연습장 코리아	23	5h5	xfs	z
-락휴코인노래연습장	23	588	y0h	z
-아시아노래연습장	23	5jd	x6l	z
-오케이노래연습장	23	5ke	x0y	z
-잇츠코인노래연습장	23	55x	xwe	z
-제우스노래연습장	23	547	xco	z
-짱노래연습장	23	5bc	x43	z
-테크노락볼링장	25	52k	xyx	z
-하나볼링장	25	59v	wu7	z
-123당구클럽	26	555	x49	z
-B&B당구장	26	55l	y4x	z
-스카이당구장	26	5eu	x5h	z
-에이스당구장	26	5j9	x5v	z
-테크노당구클럽	26	57w	xzi	z
-현풍당구클럽	26	5hy	x6m	z
-비에스앤알	27	58j	y20	z
-유에프오	27	58j	y20	z
-플레이보드카페	28	4yf	xun	z
-161스튜디오	29	515	x51	z
-332카페	29	5j5	xw3	z
-노을	29	5g4	ww3	z
-노을	29	6bl	wjj	z
-더리터현풍점	29	53k	xus	z
-더벤티 테크노폴리스점	29	54x	xxh	z
-더케이브	29	2yu	vhs	z
-드롭탑 테크노폴리스점	29	53d	xzh	z
-디포타	29	5ms	y4y	z
-매스커피달성현풍점	29	51m	xc1	z
-벌툰대구 테크노폴리스점	29	57w	xzi	z
-보람베이킹카페	29	57c	xic	z
-봄봄커피숍테크노폴리스 2호점	29	588	y0h	z
-블랙리터	29	5lq	xx6	z
-블루포트디지스트점	29	673	xyb	z
-빙담현풍 직영점	29	56c	xga	z
-빽다방대구현풍테크노 중리점	29	57f	xyj	z
-설빙대구현풍 테크노폴리스점	29	57w	xzi	z
-스몰버드카페	29	5f6	xbk	z
-스퀘어199	29	5h3	xdg	z
-스타벅스 대구현풍DT	29	53z	x5x	z
-아띠몽현풍점	29	55x	xwe	z
-알지비30	29	54e	xv6	z
-애플커피	29	571	x9l	z
-어닷	29	5tj	wy4	z
-업소명없음	29	55l	y4x	z
-엠허브커피	29	54e	xv6	z
-연하찻집	29	5h3	xfc	z
-요거트타운	29	5oz	y4k	z
-요즘과일	29	5in	x48	z
-위치커피현풍점	29	54r	xbo	z
-이소카페	29	5ka	xyt	z
-장미발효실	29	5gg	x0m	z
-제이	29	5p9	xyl	z
-젤로	29	54e	xv6	z
-천씨씨커피대구현풍 테크노폴리스점	29	55l	y4x	z
-카페루앤비대구 테크노폴리스점	29	556	xvr	z
-카페비슬애	29	55e	x9u	z
-카페비슬애	29	52u	y42	z
-카페비슬애5호	29	5e2	x8l	z
-카페솔례단길	29	34g	vtl	z
-카페플록	29	5s0	x3r	z
-카페플루토	29	58j	y20	z
-커피나무창작소	29	5ic	x9r	z
-커피에반하다	29	4ya	xgy	z
-커피왕가	29	5mg	xzz	z
-커피파는양품점	29	2yu	vhs	z
-컴포즈커피현풍 중앙점	29	5bl	x89	z
-탑리터현풍점	29	52c	xud	z
-턴커피현풍점	29	4yf	xun	z
-텐퍼센트커피 테크노폴리스점	29	588	y0h	z
-파스쿠치대구 현풍테크노점	29	4w2	xj8	z
-팬도로시디지스트S1점	29	673	xyb	z
-팬도로시디지스트점	29	673	xyb	z
-플루800현풍 테크노폴리스점	29	52k	xyx	z
-해쉬커피대구 테크노폴리스점	29	54x	xxh	z
-햅쿠	29	5lh	y3a	z
-홈파인	29	5o1	xyu	z
-오빠노래연습장	23	gij	10mt	10
-모다당구클럽	26	ggk	10nz	10
-리터킹성서모다 아울렛점	29	g90	10is	10
-마실커피대구성서공단점	29	gip	10h9	10
-메가엠지씨커피대구성서공단점	29	gc8	10nw	10
-몬스터커피호림점	29	g9f	10p9	10
-봄봄	29	ga9	10pe	10
-봄봄모다점	29	ga9	10pe	10
-에스토리	29	gi1	10nn	10
-이디야성서호림점	29	gh4	10n9	10
-제니아빈	29	g8p	10pp	10
-커피볶는시골커피성서점	29	git	10np	10
-하삼동커피성서공단점	29	g6y	10ns	10
-향교밀밭	29	g8r	10rc	10
-별궁노래연습장	23	gqc	10it	11
-삼타이노래연습장	23	hgw	10ba	11
-스타노래연습장	23	hfd	10b8	11
-야인시대노래연습장	23	heh	10ae	11
-약속노래연습장	23	heg	10b9	11
-에이치노래연습장	23	gni	10pb	11
-위드노래연습장	23	gor	10mc	11
-텐텐동전노래연습장	23	hhh	10b5	11
-포피스노래연습장	23	go3	10p9	11
-풀노래연습장	23	hds	10ag	11
-하미노래연습장	23	hfn	10cd	11
-호산노래연습장	23	gon	10p9	11
-환희노래연습장	23	hdr	109w	11
-피씨아트리움	24	hoc	zpu	11
-J&J당구장	26	go3	10p9	11
-넘버나인포켓볼당구장	26	hh4	10cd	11
-다빗선BILLIARDSCLUB	26	hhh	10b5	11
-스카이당구장	26	hnw	zp4	11
-캣츠당구클럽	26	hdq	10b8	11
-파티소	26	h9y	10cl	11
-더킹오락실 호산점	27	hgw	10ba	11
-뽑파민	27	hme	zr2	11
-스타게임장	27	hgt	10ac	11
-챔피언호산	27	hfp	10b9	11
-녹융커피	29	hbz	108l	11
-눈을담다	29	haj	10b5	11
-달브로	29	hdt	10ce	11
-대갑	29	go3	10p9	11
-대구달서시니어클럽HALMICAFE 2호점	29	glb	10je	11
-더카페대구 호산점	29	gvu	10fw	11
-디아이노체	29	hby	1093	11
-망고식스	29	hc0	10a6	11
-메가엠지씨커피대구계명대동산 병원점	29	hll	zsn	11
-몬스터커피 호산점	29	hly	zr0	11
-산호세카페	29	ho0	zqu	11
-샌드에이치	29	hb0	10b7	11
-씨익	29	hfm	1027	11
-월드베스트커피베스틴	29	hfz	10cd	11
-유아이유성서계대점	29	hc0	10dl	11
-일	29	ho8	zry	11
-일리터맥스	29	hep	10cc	11
-카페3월	29	hh1	106y	11
-카페베스틴	29	hfz	10cd	11
-카페봄봄동산 병원점	29	hll	zsn	11
-커피앤	29	hgv	10dg	11
-컴포즈커피대구 호산점	29	hgn	10b8	11
-콩볶는아저씨	29	hho	105c	11
-투썸플레이스대구계명대 병원점	29	hll	zsn	11
-포레스트제이	29	hby	106i	11
-하삼동 호산점	29	gn7	10ix	11
-핸즈커피 호산점	29	h7y	10ck	11
-휘게	29	hbz	106y	11
-MBC노래연습장	23	dc9	1127	12
-둥지노래연습장	23	dxe	10xy	12
-보보노래연습장	23	dcf	112t	12
-보스노래연습장	23	dbr	1150	12
-비오뮤직노래연습장	23	djd	10pt	12
-심청이노래연습장	23	dya	10ze	12
-우방노래연습장	23	dzf	11dr	12
-찬스노래연습장	23	dpw	119x	12
-천내노래연습장	23	dye	11ep	12
-청수노래연습장	23	dw4	113l	12
-코인스테이지노래연습장	23	dji	10om	12
-라임PC방	24	dcm	113f	12
-피슐랭PC	24	drt	115f	12
-리더스당구클럽	26	ds0	117g	12
-명곡당구장	26	dcf	112t	12
-크리스탈당구클럽	26	dit	118x	12
-공차대구화원	29	dka	10ul	12
-누브	29	e0c	11aq	12
-더리터화원점	29	ds8	11cy	12
-더벤티대구 명곡점	29	dcm	113f	12
-마시그래이 명곡점	29	dcw	114i	12
-매스커피화원천내점	29	dvz	1179	12
-메가커피대구화원점	29	dq4	119z	12
-바람이불어오는곳	29	dct	10rz	12
-바바립스커피네일	29	djk	10rc	12
-블레스유	29	dn4	1160	12
-비올라	29	e48	10d8	12
-사계절에스에스에이더블유	29	dvf	1111	12
-셀렉토커피	29	e7f	zv2	12
-솔트	29	dcy	10ig	12
-숲사랑카페	29	das	10mz	12
-스테이오오공	29	djp	10fw	12
-아짙으	29	dkc	11cu	12
-업소명없음	29	ej8	10v0	12
-엘씨로스팅랩	29	dsf	116y	12
-오늘도와플&커피	29	diw	10rs	12
-오로다커피	29	de9	10w5	12
-우수다방	29	dsf	11cf	12
-이디야커피설화 명곡점	29	dij	10rq	12
-이야기가있는집	29	dgb	11e1	12
-카페꽃이피다화원점	29	dtv	11bg	12
-카페봄봄	29	de5	115f	12
-카페봄봄화원점	29	dqk	11by	12
-카페지오	29	dbu	10yq	12
-카페프리	29	dbm	11as	12
-커피명가루체215	29	eni	10um	12
-컴포즈커피대구화원점	29	dks	10vl	12
-케이커:리	29	dku	10rc	12
-투썸플레이스대구화원점	29	dmj	10yo	12
-파스쿠찌대구화원DI점	29	dkp	1116	12
-파티나인	29	dv9	10ux	12
-핑거커피	29	dir	119k	12
-하이오커피대구화원점	29	dl2	113x	12
+미로노래연습장	23	oyv	fnl	b
+아리랑노래연습장	23	oy5	fn5	b
+미미휴게점	29	ow5	fkx	b
+벽진커피	29	ow9	fnf	b
+별다방	29	p2d	fgh	b
+시장다방	29	oy5	fiy	b
+썬다방	29	p2e	ffi	b
+엄지휴게점	29	ovq	fnn	b
+왕실휴게점	29	oz3	fnm	b
+유림휴게점	29	oxe	flu	b
+제일다방	29	oy2	fib	b
+한일휴게점	29	ov2	fn7	b
+향다방	29	p1i	fj0	b
+훈이네당구장	26	0	220	c
+대교다방	29	8k	253	c
+밤마리	29	va	43u	c
+볼따9커피	29	b4	27y	c
+카페라붐CafeLaBoum	29	rl	191	c
+카페마노아	29	1bj	3b3	c
+21세기노래방	23	kt5	q8x	d
+고궁노래방	23	l3r	q5b	d
+도레미노래연습장	23	jqe	rgp	d
+스타노래방	23	jq6	rfw	d
+브라보볼링센타	25	ka4	rd6	d
+1.2.3다방	29	lcl	pz3	d
+5.8다방	29	l43	q4t	d
+5.8휴게점	29	l43	q4t	d
+그라지에	29	ksn	sez	d
+나로커피	29	jrl	rov	d
+모이세	29	k39	qsx	d
+반다비북카페	29	l5o	q1c	d
+보보다방	29	l9g	q13	d
+빙슐랭	29	l9y	q10	d
+서울다방	29	l73	q16	d
+소서집	29	nu3	rw5	d
+앵두휴게점	29	jr7	rkv	d
+우디1155 본점	29	m9t	rsp	d
+인포터리	29	kqe	r23	d
+장미휴게점	29	l31	q42	d
+제일휴게점	29	l4s	q4i	d
+천지원	29	jt7	s4j	d
+카페다올	29	jrq	res	d
+카페라구요	29	l9b	pwp	d
+카페선원리	29	ihp	s2t	d
+폴	29	kgu	rzg	d
+꽃그리다	29	9p2	r4x	e
+대견다방	29	101	yh9	e
+득성휴게점	29	9re	roa	e
+명성커피	29	9lb	qo9	e
+아침7시커피	29	9fa	q62	e
+야망휴게점	29	9qq	rp2	e
+와이엘디자인	29	9pa	r87	e
+플로어플랜	29	904	szb	e
+귀빈노래방	23	mpb	l0j	f
+대원노래연습장	23	mjx	lhd	f
+딩동댕노래연습장	23	ml3	kx5	f
+맨하탄노래연습장	23	mp4	l1f	f
+엠동전노래연습장	23	mkn	kxs	f
+요미우리노래연습장	23	msd	l7o	f
+큰골노래연습장	23	mjs	lar	f
+파도노래연습장	23	mtx	lc4	f
+별밤PC방	24	muu	l26	f
+팽피씨카페성주	24	ml5	lbg	f
+로얄당구장	26	mn5	l2x	f
+삼성당구클럽	26	mnb	l7h	f
+원당구장	26	muu	l26	f
+한일당구장	26	mrw	l1b	f
+32커피	29	mlz	kyf	f
+공단커피	29	nx0	l66	f
+구공카페	29	mn0	kuw	f
+그레잇커피	29	mup	keb	f
+그린즈	29	mld	l2s	f
+꽃다방	29	n4k	kwo	f
+다가티	29	mpn	lhd	f
+다올	29	mm1	kvn	f
+대한노인회성주군지회옛날옛적에CAFE	29	mx3	l4p	f
+더벤티성주점	29	mjx	l5j	f
+동원휴게점	29	mcz	kv3	f
+마시그래이성주점	29	mmz	krf	f
+마운트리	29	lul	m27	f
+메가엠지씨커피성주군청점	29	mlt	kwg	f
+미니휴게점	29	mov	l3j	f
+백향다방	29	mq1	lbo	f
+백향휴게점	29	mq1	lbo	f
+베로	29	mrb	l9d	f
+별휴게점	29	mpa	l7y	f
+봄봄카페성주점	29	mko	l0e	f
+빽다방경북성주점	29	mlo	lgn	f
+삐삐휴게점	29	mrt	lal	f
+샌드카페	29	n15	kir	f
+설빙성주점	29	n1m	kt5	f
+성주지역자활센터카페위드	29	n05	l8n	f
+세아다방	29	mqg	l70	f
+에비뉴365	29	n29	kym	f
+영커피숍	29	mnn	lf3	f
+요고프로즌요거트성주점	29	mzb	kfm	f
+이디야커피경북성주점	29	mlw	kw0	f
+카페53	29	m9a	ktk	f
+카페시우	29	mi1	lhm	f
+커피마시는코끼리	29	mrw	l1b	f
+커피마실	29	mmw	kbe	f
+커피메카	29	mcq	kve	f
+커피스미스성주점	29	mlu	lin	f
+커피인성주점	29	mm2	l5q	f
+커피전빵	29	mkx	kuj	f
+커피프렌즈	29	n6d	kfx	f
+컴포즈커피성주백전점	29	mwu	klt	f
+타타스베이글	29	mke	ku8	f
+태담컴퍼니더리터성주 중앙점	29	ml2	l1s	f
+투썸플레이스경북성주점	29	mkz	l9l	f
+파스쿠찌성주별고을체육공원점	29	m82	j0m	f
+할리스커피성주성밖숲점	29	mjd	ker	f
+핸즈커피성주점	29	n0k	kas	f
+275카페	29	dq9	a0t	g
+다향	29	csq	9jv	g
+솔가람	29	hns	dqg	g
+수정휴게점	29	fyx	dsi	g
+앤의정원	29	d36	b4v	g
+왕비휴게점	29	ftz	dvh	g
+인송쥬	29	glu	dcn	g
+지금가야산	29	de2	9we	g
+청파카페	29	g0b	ds0	g
+카페길거리	29	fw5	dtv	g
+카페슬로우가든	29	dk1	9q7	g
+카페시우	29	dk1	9q7	g
+한일휴게점	29	fud	dup	g
+공기반소리반노래연습장	23	hr3	10uh	h
+대궁노래방	23	hr0	10yh	h
+대길노래연습장	23	i26	11ef	h
+룰루랄라노래연습장	23	hs7	10x5	h
+멜로디노래방	23	hsw	10w8	h
+별의목소리동전노래연습장	23	hr3	10vt	h
+보이스샵코인노래연습장	23	hs8	10yi	h
+사계절노래연습장	23	hry	11b2	h
+세븐스타코인노래연습장대구 계명대점	23	hsz	10ve	h
+센스뮤직노래연습장	23	i0x	11eb	h
+쇼뮤직노래연습장	23	hqc	10x6	h
+스타킹	23	hqb	10wp	h
+스포츠노래연습장	23	hqa	10xl	h
+쏘까아시아노래연습장	23	hqa	10vu	h
+쏭쏭동전노래연습장	23	hsv	10xn	h
+쏭투코인노래연습장	23	hs9	10vs	h
+에스엠브라보노래연습장	23	hqd	10vd	h
+원픽코인노래연습장	23	hr3	10ve	h
+케이스타코인노래연습장	23	hsc	10uf	h
+큐동전노래연습장	23	hr0	10y1	h
+무드온PC방	24	hr3	10uh	h
+앤유PC방성서 계명대점	24	hr3	10vt	h
+오즈옵티멈존PC카페	24	hr0	10yh	h
+욜로피씨방(대구) 본점	24	hsb	10y2	h
+팽PC	24	hsc	10uf	h
+피씨엔밥	24	hsa	10v5	h
+깜당구장	26	hr0	10wp	h
+로데오당구클럽	26	hsw	10wp	h
+미니락당구클럽	26	hr3	10vt	h
+민당구장	26	hs7	10x5	h
+베트남당구장	26	hs7	10x5	h
+빈스포켓클럽	26	hr1	10w9	h
+양지당구장	26	hq9	10yi	h
+뽑기왕	27	hq9	10yi	h
+오로라랜드성서점	27	hqa	10xl	h
+챔피언	27	hr3	10ve	h
+보드게임카페레드버튼 계명대점	28	hsc	10uf	h
+공차 계명대점	29	htk	10zb	h
+노다웃	29	ho8	10ug	h
+달자커피	29	hxb	10vq	h
+더벤티	29	huc	10yn	h
+두쇠르	29	hzp	10uk	h
+레프트뱅크성서계대점	29	hqa	10uh	h
+로로카페아이엔지계명대학교동산도서관점	29	hsi	108g	h
+론데일2.0	29	hpe	10uj	h
+마실커피 계명대점	29	htn	10vl	h
+메가엠지씨커피대구계명대 동문점	29	hsc	10uf	h
+멜로우옐로우	29	hop	111i	h
+모리커피성서계대점	29	hsx	10v0	h
+몬스터커피	29	hq9	10yi	h
+몰타	29	hic	10uf	h
+바나프레소계명대학교동산 병원점	29	hn8	zw9	h
+베트남케이크	29	huo	11dn	h
+보고타	29	hn1	10z6	h
+봄봄까페성서공단점	29	h8n	10r2	h
+붐카페&코너베이커리	29	hsi	108g	h
+샵커피	29	has	10q0	h
+설빙대구달서 계명대점	29	hs9	10vs	h
+세영이지	29	hsi	108g	h
+수연다방	29	hpj	112l	h
+수채화커피숍	29	htj	112o	h
+스타벅스 계명대동산병원	29	hsi	108g	h
+스타벅스 대구계명대	29	hsb	10y2	h
+스테인드글라스	29	hsx	10v0	h
+스트릿캔24시성서점	29	hkw	10vj	h
+슬로우터틀성서계대점	29	hok	10ui	h
+신당동커피	29	i2f	112e	h
+아인불루 코리아	29	hs9	10vs	h
+엔	29	hsi	108g	h
+엔제리너스	29	hr3	10uh	h
+올리브델쿠치나	29	hqb	10wp	h
+와룡문화커피	29	htq	11e6	h
+요미학	29	hve	110c	h
+이닝	29	hk9	10ue	h
+청솔로9성서점	29	hml	10zn	h
+카페꽃이피다성서계대점	29	htm	110b	h
+카페봄봄와룡점	29	hrw	11dc	h
+카페비엣CAFEVIECLAM	29	hxq	114e	h
+카페사월	29	hsi	108g	h
+카페얀	29	hba	10ky	h
+카페인중독대구신당점	29	hsv	10zr	h
+카피707	29	hnd	10uj	h
+캔버스 계명대점	29	htk	10yk	h
+커피두이후인	29	hsu	116j	h
+커피프레쉬	29	huc	10uk	h
+키보	29	i27	11ci	h
+탐앤탐스대구 계명대점	29	hs7	10xm	h
+텐퍼센트성서계대점	29	hqt	110j	h
+투썸플레이스대구 계명대점	29	hs7	10x5	h
+폐이쓰커피	29	hta	114w	h
+프린트카페 계명대점	29	hlx	10ui	h
+피피커피	29	hsi	108g	h
+화초포차	29	i16	114b	h
+귀원PC방	24	3yy	hde	i
+뿌리휴게점	29	49n	hl7	i
+스톤	29	322	h0b	i
+용담베리숲	29	3z1	ey1	i
+원다방	29	3yd	hd7	i
+카페랑	29	395	ghh	i
+카페월막	29	6c6	gyh	i
+크리미얀	29	4i2	iby	i
+자리	29	6g	ii1	j
+미림다방	29	66b	bus	k
+오리진팜아트	29	7e7	bgg	k
+장수촌	29	8e8	ayb	k
+카페뮤즈	29	749	bou	k
+콩드립로스터스	29	9b5	9v9	k
+하바레즈	29	9hu	9p0	k
+혜원	29	9c0	9qt	k
+대영노래연습장	23	c2p	wxy	l
+동전노래연습장	23	c1r	wy8	l
+장녹수노래연습장	23	cip	ya3	l
+제일노래연습장	23	cqn	z6g	l
+광PC카페옥포 직영점	24	c1r	wy8	l
+앤유PC 옥포점	24	c2p	wxy	l
+미진당구클럽	26	d0g	ysh	l
+서현당구클럽	26	c3h	wvp	l
+큐당구장	26	bus	wmt	l
+나우커피 옥포점	29	bzu	xd1	l
+노아스신 평리점	29	c6j	xjm	l
+달곰	29	bzi	wv7	l
+더리터대구 옥포점	29	bvz	wrp	l
+도란도란	29	ckf	ykb	l
+마시그래이	29	c1r	wy8	l
+매스커피대구 옥포점	29	bvz	wrp	l
+몬스터 옥포점	29	c0m	wxq	l
+바토플루이르송해	29	b4w	10q7	l
+반송길	29	9zt	10z7	l
+보랏빛향기갤러리카페퍼플	29	cco	vuz	l
+설티재	29	955	1054	l
+송해공원골프클럽이디야&파크스크린	29	9bo	10h6	l
+아마빌레	29	bae	10l9	l
+앤티앤스프레즐달성군청점	29	bx0	wiv	l
+에브리커피 옥포점	29	c36	wug	l
+여우와늑대	29	cmx	x1i	l
+올렌스	29	b29	10o5	l
+읍천리382옥포&화원점	29	bv7	wph	l
+이디야송해공원골프클럽점	29	9bo	10h6	l
+이디야커피대구 옥포점	29	c0d	wwy	l
+카페강림리	29	boz	wco	l
+카페모모아쿠아플렌트	29	bv1	woo	l
+카페봄봄대구 옥포점	29	buv	wnj	l
+카페블로썸	29	blz	10ha	l
+카페정원;나린슈가공예연구회;버블나라	29	bvq	wr0	l
+카페찬스	29	b3u	10mv	l
+카페프리	29	bwe	wsi	l
+커피연구공간	29	br3	wmc	l
+커피향기는바람에날리고	29	cou	z56	l
+케이클래스커피 옥포점	29	d0b	yrz	l
+투썸플레이스대구옥포송해공원점	29	b34	10nc	l
+핸즈커피 옥포점	29	c1h	wwm	l
+핸즈커피송해공원점	29	b0u	10mb	l
+게임존코인노래연습장 데일리	23	rlf	tkt	m
+뉴에쿠스노래연습장	23	sg3	tj2	m
+다이아몬드노래연습장	23	qfu	v5c	m
+데일림게임존코인노래방	23	r5c	tp0	m
+백두노래연습장	23	qf4	v6c	m
+비노래연습장	23	rmy	tin	m
+스타코인노래연습장	23	s0k	tmo	m
+올레노래타운	23	re7	tk6	m
+웃찾사노래연습장	23	s0j	tof	m
+제로팝동전노래연습장	23	s26	tob	m
+쿨노래연습장	23	spd	tu7	m
+하나오락실&동전노래연습장	23	sak	tmf	m
+하트노래연습장	23	rls	tof	m
+그레이PC카페	24	sgi	tmi	m
+대박PC	24	se6	tl4	m
+벤츠게임랜드	24	sik	tiv	m
+팽피씨카페	24	rhz	tkl	m
+대주볼링장	25	rx9	tl7	m
+24시당구클럽	26	rl5	tpa	m
+당구치는날	26	qd3	v4h	m
+삼성당구장	26	so9	tn6	m
+안베트당구장	26	qfe	v2l	m
+알프스당구장	26	ri8	tdf	m
+에이스당구클럽	26	rmk	tk2	m
+제일당구장	26	rfn	tl0	m
+쿨당구장	26	spd	tu7	m
+킹당구클럽	26	rjj	tmn	m
+티나당구장	26	qg6	v41	m
+황제당구장	26	s6z	tla	m
+알라딘	27	rfr	tm7	m
+친구게임랜드	27	s57	tl9	m
+킹게임랜드	27	rfx	tkx	m
+잭파이브보드게임카페	28	sgi	tmi	m
+공단커피	29	o2g	ue4	m
+글라우	29	r4z	tvy	m
+금수저;봉커피	29	swl	xoa	m
+까멜리아커피&카페	29	s9t	tja	m
+까페봄봄	29	s4a	tnr	m
+달리는커피칠곡왜관점	29	rtf	tno	m
+대명다방	29	slp	tvq	m
+댕댕빌리지	29	rom	tz8	m
+더벤티왜관역점	29	sbd	tnn	m
+더벤티칠곡왜관순심점	29	rwe	tsv	m
+더힐	29	r43	ttk	m
+라온	29	mz9	utw	m
+라온가비	29	sdf	vwy	m
+라이트하우스카페	29	osb	uz1	m
+리에또커피	29	rpf	tip	m
+만남카페	29	sct	ton	m
+메가엠지씨커피칠곡왜관 시장점	29	sm2	tnj	m
+메가엠지씨커피칠곡왜관남부점	29	rk3	tmu	m
+목련다방	29	s97	tku	m
+므므흐스부엉이버거	29	scw	vyx	m
+미쁘다카페	29	sa8	v3w	m
+밀다방	29	sba	tm1	m
+발루토수퍼	29	smd	trr	m
+보이차차나무 전문점	29	sud	tz3	m
+부명데브	29	n5d	v54	m
+빈이커피왜관점	29	rp5	tlb	m
+빽다방왜관역점	29	sar	tno	m
+산마리노	29	rbo	tbh	m
+상상하이오커피	29	sf1	tnf	m
+세븐나인	29	rl1	voa	m
+숨숨카페	29	qg3	v5n	m
+스테이	29	sqn	two	m
+식스프레소대구달 서구점	29	ra0	ty1	m
+씨투엔커피	29	sec	tig	m
+아담한	29	rp3	trv	m
+어랏커피왜관 본점	29	rly	vjb	m
+여우레스카페	29	sb3	tks	m
+역전카페	29	sda	tp4	m
+연정다방	29	ses	tl2	m
+오버플로우	29	sa6	ti3	m
+온사이트	29	ru8	ud1	m
+요거프레소	29	sbt	tmm	m
+이누이	29	qzx	tn2	m
+이니히	29	scd	tj8	m
+이디야커피칠곡왜관농협점	29	rzh	tl5	m
+이디야커피칠곡왜관점	29	r0p	tpr	m
+이웃들의테이블	29	rrm	tx6	m
+인프루트	29	rp5	tym	m
+조은커피	29	sjj	tm9	m
+주커피경북왜관점	29	rnk	vjj	m
+지우카페	29	sar	tno	m
+천씨씨커피왜관점	29	rk5	tid	m
+칠곡커피	29	smb	tv0	m
+카페레베	29	o1q	u2h	m
+카페로드	29	r9c	tmb	m
+카페매원리	29	s93	wzf	m
+카페비움	29	sl2	tu2	m
+카페스톤왜관점	29	rbs	ty9	m
+카페시선	29	roq	tfh	m
+카페인썸	29	rlu	tmr	m
+카페제리무드	29	ssx	u02	m
+카페팝핀	29	slk	tkk	m
+카페헤세드	29	pat	tmi	m
+카페화인	29	ra8	toa	m
+커피니왜관역점	29	sbe	tnc	m
+커피베이왜관점	29	s1y	th1	m
+커피왕왜관점	29	rzp	tmm	m
+커피회관	29	rv6	u95	m
+컴포즈커피왜관산업단지점	29	o2n	ufa	m
+콜다방	29	sct	toa	m
+클라우드카페	29	rev	tl8	m
+텀브커피	29	rmk	tl2	m
+텐퍼센트커피칠곡왜관 시장점	29	smv	tnn	m
+토스트앤커피와맛있는이야기	29	rkv	tuo	m
+투썸플레이스왜관DT점	29	s13	uqy	m
+투썸플레이스왜관매원리점	29	s8h	x3c	m
+패밀리어카페	29	s93	wzf	m
+포포시즌	29	s83	tlz	m
+핑퐁커피왜관점	29	s6s	toh	m
+하나카페	29	sm2	tnj	m
+하루역	29	scx	tp9	m
+허니원카페	29	ssl	xwo	m
+황제다방	29	soj	tlq	m
+히저트	29	sui	u1y	m
+궁전노래연습장	23	g8h	ov8	n
+그냥갈수없잖아	29	ga5	otf	n
+목마다방	29	g8h	otz	n
+비원휴게점	29	gbu	ovj	n
+우카페	29	hs1	qgi	n
+고향노래연습장	23	b09	l6n	o
+홈런노래방	23	auq	l4h	o
+고향다방	29	b09	l6n	o
+독도카페	29	d6s	ndk	o
+비타스티마	29	cjt	mse	o
+커피이야기	29	b4k	l8a	o
+네온	29	g3x	1123	p
+몬스터커피성서공단점	29	fun	1158	p
+오퍼커피성서공단점	29	fun	1158	p
+달님다방	29	owi	ncs	q
+목마커피숍	29	olc	n2l	q
+목화커피숍	29	otx	nbn	q
+업소명없음	29	s7s	lsm	q
+초원휴게점	29	ou9	nay	q
+카페루아드	29	p9h	nzj	q
+카페옐롱	29	opd	mzr	q
+카페트리팔렛	29	p3o	nri	q
+태성	29	oo4	n3j	q
+빨강파랑노래연습장	23	5o8	y6q	r
+세븐스타 테크노폴리스점	23	57g	ycf	r
+짱노래타운	23	557	yfb	r
+텐텐코인노래연습장	23	58o	ybc	r
+히어로동전노래연습장	23	58b	y7a	r
+게임플러스	24	58n	ydk	r
+광피시카페	24	57d	ybc	r
+욜로PC방 테크노폴리스점	24	57g	ycf	r
+짱PC	24	553	y8u	r
+코바pc카페	24	57h	ygg	r
+크라우드PC방	24	556	ydl	r
+애니원	25	554	ybc	r
+에니원락볼링장	25	554	ybc	r
+당구치는사람들	26	5o8	y6q	r
+스마일당구클럽	26	553	ygd	r
+업소명없음	26	586	yk9	r
+키스당구클럽	26	56f	ygh	r
+금자오락실현풍점	27	56e	ydm	r
+유에프오현풍점	27	56d	yfd	r
+읏차현풍점	27	57g	ycf	r
+중앙오락실	27	554	ych	r
+공차대구 테크노폴리스점	29	58p	y8p	r
+구례뜰	29	2ba	z45	r
+나우커피대구 테크노폴리스점	29	58u	z56	r
+논페이지	29	5d3	yfq	r
+달창카페	29	1g0	1078	r
+더리터대구 테크노폴리스점	29	58n	yfb	r
+더벤티테크노 중앙점	29	57f	ydn	r
+디저트39대구 테크노폴리스점	29	58o	ybc	r
+마실커피 테크노폴리스점	29	58m	ycf	r
+매스커피 현풍테크노점	29	556	ydl	r
+매스커피유가점	29	3rp	xwn	r
+메가엠지씨커피대구 테크노폴리스점	29	56e	ydm	r
+몬스터커피 테크노폴리스점	29	557	yfb	r
+북키디맘	29	5jg	ybd	r
+비베카	29	3l8	y3h	r
+빙수당대구현풍점	29	56e	ydm	r
+빽다방달성 테크노점	29	58m	ycf	r
+사운즈커피미니 테크노폴리스점	29	57f	y9t	r
+설설F&B대구현풍	29	5ko	y9d	r
+스타벅스 대구테크노폴리스	29	58q	y9r	r
+스탠브루대구 현풍테크노점	29	586	yk9	r
+아침애식혜	29	5pf	yc5	r
+안나북카페	29	5mv	ydw	r
+오디너리히어로즈	29	5q3	ymq	r
+유가양과점	29	5qe	ymi	r
+읍천리현풍점	29	5pd	ycr	r
+이디야대구현풍케이스마트점	29	3vt	y0u	r
+이디야커피국립대구과학관점	29	4q9	yqp	r
+자매커피	29	554	ybc	r
+잼이과자점	29	5k4	ycc	r
+제주스 테크노폴리스점	29	530	yj7	r
+카페그리나유가.st.295	29	35m	y45	r
+카페레드블럭	29	5ko	y7v	r
+카페봄봄테크노폴리스 1호점	29	58o	yhi	r
+카페산엘아르카	29	5x9	1129	r
+카페안녕하다	29	1ha	z02	r
+카페일곱시	29	5u5	ynl	r
+커피내리는부부	29	55n	y78	r
+커피다커피	29	5mp	y9l	r
+커피로드333	29	5vl	z6o	r
+커피팀버 테크노폴리스점	29	58u	zb3	r
+컴포즈커피 테크노폴리스점	29	57e	yfe	r
+크렘	29	55n	y78	r
+턴커피 3호점	29	553	y8u	r
+투썸플레이스대구테크노 중앙로점	29	58b	y7a	r
+투케이커피	29	58i	yof	r
+퍼플리	29	5ko	y9d	r
+포레밀	29	5vt	10pa	r
+포레밸리	29	67v	10zp	r
+포레스트45	29	58p	y8p	r
+푸릇푸릇	29	5sr	ym8	r
+하루다방	29	5od	yby	r
+하삼동	29	586	yk9	r
+하프커피익스프레스대구 테크노폴리스점	29	58o	yhi	r
+할리스커피현풍점	29	554	ych	r
+핸즈커피테크노 중앙점	29	557	yfb	r
+헤세디온	29	67v	10zp	r
+호반더블루	29	174	1074	r
+노적산방	29	kuz	fk	s
+연다방	29	l9m	1p7	s
+지오까페	29	l3x	28r	s
+크라테카페	29	j87	2gn	s
+금산노래연습장	23	ryn	133	t
+레브36	29	rf4	wf	t
+자연속으로커피	29	s7m	2kn	t
+캠핑클럽	29	r52	25	t
+커피드링킹	29	rz0	13x	t
+대구경북바이크드라이빙존	26	qgr	xx9	u
+칠곡승마장	26	nyc	10yn	u
+1993커피	29	oqw	ybo	u
+가고파다방	29	ptt	10e2	u
+다함께하는사랑방	29	pmp	10vh	u
+로타리커피	29	pcq	x6g	u
+찰리와댕댕월드	29	pxu	1174	u
+카페.나인	29	pmf	103t	u
+커피멍 칠곡점	29	prv	xaw	u
+천사노래방	23	qvv	j4b	v
+파랑새노래연습장	23	qpp	j4s	v
+구구커피숍	29	qru	j5b	v
+궁전다방	29	qqf	j5l	v
+그다방	29	qrs	j67	v
+꽃다방	29	qx0	j7x	v
+노루뫼아	29	qzx	j71	v
+대장다방	29	qt9	j42	v
+디저트카페	29	qql	j66	v
+리치휴게점	29	quo	j8j	v
+만남휴게점	29	qs5	j8x	v
+모닝커피숍	29	qvy	j3m	v
+산휴게소	29	qq9	j8l	v
+산휴게점	29	qq9	j8l	v
+새양지다방	29	qrq	j8i	v
+새양지휴게점	29	qrq	j8i	v
+자양휴게점	29	qqm	j4k	v
+중앙휴게점	29	qut	j59	v
+진커피숍	29	qr5	j91	v
+참외휴게점	29	qu0	j85	v
+천지휴게점	29	qqh	j7i	v
+청사휴게점	29	qth	ja7	v
+초전휴게점	29	qv9	j5j	v
+칠칠휴게점	29	qt4	j6k	v
+커피살롱	29	qrf	j37	v
+콜다방	29	qv4	j4e	v
+태양휴게점	29	qph	jab	v
+테마커피숍	29	qql	jaa	v
+팔팔다방	29	qr1	j5x	v
+향록다방	29	qth	j57	v
+향록휴게점	29	qth	j57	v
+호박휴게점	29	qmx	j7v	v
+딸기노래연습장	23	hja	znd	w
+땡큐동전노래연습장	23	hi9	zok	w
+뮤즈노래연습장	23	hi9	zoz	w
+팡팡노래연습장	23	hi4	zm3	w
+바글바글PC방	24	hi9	zoz	w
+동심커피	29	hcq	ze6	w
+컴포즈커피대구강창역점	29	hi9	zoz	w
+탑리터파호점	29	hct	ze6	w
+푸른초장교회북카페	29	hmi	zf4	w
+로드135커피	29	jim	v5n	x
+마르텐사이트	29	l76	wr7	x
+묘운	29	lvb	uzj	x
+커피하우스	29	l8b	wy2	x
+하산휴게음식점	29	jnb	tjc	x
+노래연습장 코리아	23	5h5	xfs	y
+락휴코인노래연습장	23	588	y0h	y
+아시아노래연습장	23	5jd	x6l	y
+오케이노래연습장	23	5ke	x0y	y
+잇츠코인노래연습장	23	55x	xwe	y
+제우스노래연습장	23	547	xco	y
+짱노래연습장	23	5bc	x43	y
+테크노락볼링장	25	52k	xyx	y
+하나볼링장	25	59v	wu7	y
+123당구클럽	26	555	x49	y
+B&B당구장	26	55l	y4x	y
+스카이당구장	26	5eu	x5h	y
+에이스당구장	26	5j9	x5v	y
+테크노당구클럽	26	57w	xzi	y
+현풍당구클럽	26	5hy	x6m	y
+비에스앤알	27	58j	y20	y
+유에프오	27	58j	y20	y
+플레이보드카페	28	4yf	xun	y
+161스튜디오	29	515	x51	y
+332카페	29	5j5	xw3	y
+노을	29	5g4	ww3	y
+노을	29	6bl	wjj	y
+더리터현풍점	29	53k	xus	y
+더벤티 테크노폴리스점	29	54x	xxh	y
+더케이브	29	2yu	vhs	y
+드롭탑 테크노폴리스점	29	53d	xzh	y
+디포타	29	5ms	y4y	y
+매스커피달성현풍점	29	51m	xc1	y
+벌툰대구 테크노폴리스점	29	57w	xzi	y
+보람베이킹카페	29	57c	xic	y
+봄봄커피숍테크노폴리스 2호점	29	588	y0h	y
+블랙리터	29	5lq	xx6	y
+블루포트디지스트점	29	673	xyb	y
+빙담현풍 직영점	29	56c	xga	y
+빽다방대구현풍테크노 중리점	29	57f	xyj	y
+설빙대구현풍 테크노폴리스점	29	57w	xzi	y
+스몰버드카페	29	5f6	xbk	y
+스퀘어199	29	5h3	xdg	y
+스타벅스 대구현풍DT	29	53z	x5x	y
+아띠몽현풍점	29	55x	xwe	y
+알지비30	29	54e	xv6	y
+애플커피	29	571	x9l	y
+어닷	29	5tj	wy4	y
+업소명없음	29	55l	y4x	y
+엠허브커피	29	54e	xv6	y
+연하찻집	29	5h3	xfc	y
+요거트타운	29	5oz	y4k	y
+요즘과일	29	5in	x48	y
+위치커피현풍점	29	54r	xbo	y
+이소카페	29	5ka	xyt	y
+장미발효실	29	5gg	x0m	y
+제이	29	5p9	xyl	y
+젤로	29	54e	xv6	y
+천씨씨커피대구현풍 테크노폴리스점	29	55l	y4x	y
+카페루앤비대구 테크노폴리스점	29	556	xvr	y
+카페비슬애	29	55e	x9u	y
+카페비슬애	29	52u	y42	y
+카페비슬애5호	29	5e2	x8l	y
+카페솔례단길	29	34g	vtl	y
+카페플록	29	5s0	x3r	y
+카페플루토	29	58j	y20	y
+커피나무창작소	29	5ic	x9r	y
+커피에반하다	29	4ya	xgy	y
+커피왕가	29	5mg	xzz	y
+커피파는양품점	29	2yu	vhs	y
+컴포즈커피현풍 중앙점	29	5bl	x89	y
+탑리터현풍점	29	52c	xud	y
+턴커피현풍점	29	4yf	xun	y
+텐퍼센트커피 테크노폴리스점	29	588	y0h	y
+파스쿠치대구 현풍테크노점	29	4w2	xj8	y
+팬도로시디지스트S1점	29	673	xyb	y
+팬도로시디지스트점	29	673	xyb	y
+플루800현풍 테크노폴리스점	29	52k	xyx	y
+해쉬커피대구 테크노폴리스점	29	54x	xxh	y
+햅쿠	29	5lh	y3a	y
+홈파인	29	5o1	xyu	y
+오빠노래연습장	23	gij	10mt	z
+모다당구클럽	26	ggk	10nz	z
+리터킹성서모다 아울렛점	29	g90	10is	z
+마실커피대구성서공단점	29	gip	10h9	z
+메가엠지씨커피대구성서공단점	29	gc8	10nw	z
+몬스터커피호림점	29	g9f	10p9	z
+봄봄	29	ga9	10pe	z
+봄봄모다점	29	ga9	10pe	z
+에스토리	29	gi1	10nn	z
+이디야성서호림점	29	gh4	10n9	z
+제니아빈	29	g8p	10pp	z
+커피볶는시골커피성서점	29	git	10np	z
+하삼동커피성서공단점	29	g6y	10ns	z
+향교밀밭	29	g8r	10rc	z
+별궁노래연습장	23	gqc	10it	10
+삼타이노래연습장	23	hgw	10ba	10
+스타노래연습장	23	hfd	10b8	10
+야인시대노래연습장	23	heh	10ae	10
+약속노래연습장	23	heg	10b9	10
+에이치노래연습장	23	gni	10pb	10
+위드노래연습장	23	gor	10mc	10
+텐텐동전노래연습장	23	hhh	10b5	10
+포피스노래연습장	23	go3	10p9	10
+풀노래연습장	23	hds	10ag	10
+하미노래연습장	23	hfn	10cd	10
+호산노래연습장	23	gon	10p9	10
+환희노래연습장	23	hdr	109w	10
+피씨아트리움	24	hoc	zpu	10
+J&J당구장	26	go3	10p9	10
+넘버나인포켓볼당구장	26	hh4	10cd	10
+다빗선BILLIARDSCLUB	26	hhh	10b5	10
+스카이당구장	26	hnw	zp4	10
+캣츠당구클럽	26	hdq	10b8	10
+파티소	26	h9y	10cl	10
+더킹오락실 호산점	27	hgw	10ba	10
+뽑파민	27	hme	zr2	10
+스타게임장	27	hgt	10ac	10
+챔피언호산	27	hfp	10b9	10
+녹융커피	29	hbz	108l	10
+눈을담다	29	haj	10b5	10
+달브로	29	hdt	10ce	10
+대갑	29	go3	10p9	10
+대구달서시니어클럽HALMICAFE 2호점	29	glb	10je	10
+더카페대구 호산점	29	gvu	10fw	10
+디아이노체	29	hby	1093	10
+망고식스	29	hc0	10a6	10
+메가엠지씨커피대구계명대동산 병원점	29	hll	zsn	10
+몬스터커피 호산점	29	hly	zr0	10
+산호세카페	29	ho0	zqu	10
+샌드에이치	29	hb0	10b7	10
+씨익	29	hfm	1027	10
+월드베스트커피베스틴	29	hfz	10cd	10
+유아이유성서계대점	29	hc0	10dl	10
+일	29	ho8	zry	10
+일리터맥스	29	hep	10cc	10
+카페3월	29	hh1	106y	10
+카페베스틴	29	hfz	10cd	10
+카페봄봄동산 병원점	29	hll	zsn	10
+커피앤	29	hgv	10dg	10
+컴포즈커피대구 호산점	29	hgn	10b8	10
+콩볶는아저씨	29	hho	105c	10
+투썸플레이스대구계명대 병원점	29	hll	zsn	10
+포레스트제이	29	hby	106i	10
+하삼동 호산점	29	gn7	10ix	10
+핸즈커피 호산점	29	h7y	10ck	10
+휘게	29	hbz	106y	10
+MBC노래연습장	23	dc9	1127	11
+둥지노래연습장	23	dxe	10xy	11
+보보노래연습장	23	dcf	112t	11
+보스노래연습장	23	dbr	1150	11
+비오뮤직노래연습장	23	djd	10pt	11
+심청이노래연습장	23	dya	10ze	11
+우방노래연습장	23	dzf	11dr	11
+찬스노래연습장	23	dpw	119x	11
+천내노래연습장	23	dye	11ep	11
+청수노래연습장	23	dw4	113l	11
+코인스테이지노래연습장	23	dji	10om	11
+라임PC방	24	dcm	113f	11
+피슐랭PC	24	drt	115f	11
+리더스당구클럽	26	ds0	117g	11
+명곡당구장	26	dcf	112t	11
+크리스탈당구클럽	26	dit	118x	11
+공차대구화원	29	dka	10ul	11
+누브	29	e0c	11aq	11
+더리터화원점	29	ds8	11cy	11
+더벤티대구 명곡점	29	dcm	113f	11
+마시그래이 명곡점	29	dcw	114i	11
+매스커피화원천내점	29	dvz	1179	11
+메가커피대구화원점	29	dq4	119z	11
+바람이불어오는곳	29	dct	10rz	11
+바바립스커피네일	29	djk	10rc	11
+블레스유	29	dn4	1160	11
+비올라	29	e48	10d8	11
+사계절에스에스에이더블유	29	dvf	1111	11
+셀렉토커피	29	e7f	zv2	11
+솔트	29	dcy	10ig	11
+숲사랑카페	29	das	10mz	11
+스테이오오공	29	djp	10fw	11
+아짙으	29	dkc	11cu	11
+업소명없음	29	ej8	10v0	11
+엘씨로스팅랩	29	dsf	116y	11
+오늘도와플&커피	29	diw	10rs	11
+오로다커피	29	de9	10w5	11
+우수다방	29	dsf	11cf	11
+이디야커피설화 명곡점	29	dij	10rq	11
+이야기가있는집	29	dgb	11e1	11
+카페꽃이피다화원점	29	dtv	11bg	11
+카페봄봄	29	de5	115f	11
+카페봄봄화원점	29	dqk	11by	11
+카페지오	29	dbu	10yq	11
+카페프리	29	dbm	11as	11
+커피명가루체215	29	eni	10um	11
+컴포즈커피대구화원점	29	dks	10vl	11
+케이커:리	29	dku	10rc	11
+투썸플레이스대구화원점	29	dmj	10yo	11
+파스쿠찌대구화원DI점	29	dkp	1116	11
+파티나인	29	dv9	10ux	11
+핑거커피	29	dir	119k	11
+하이오커피대구화원점	29	dl2	113x	11

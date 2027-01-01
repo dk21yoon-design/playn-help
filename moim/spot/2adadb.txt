@@ -1,9 +1,8 @@
-금천면|남평읍|능주면|다도면|도곡면|도암면|봉황면|빛가람동|산포면|세지면|승촌동|이양면|청풍면|춘양면|한천면|화순읍
+금천면|남평읍|능주면|다도면|도곡면|도암면|봉황면|빛가람동|산포면|세지면|승촌동|이양면|청풍면|춘양면|화순읍
 필노래방	23	c2b	43	0
 까페클라츠	29	by6	1f	0
 미니별관	29	c29	54	0
 배아랑	29	d48	wa	0
-푸드홈즈에프엔비	29	c4m	kr	0
 라라코인노래연습장	23	csb	7or	1
 라이브노래방	23	cq4	70h	1
 앗싸노래연습장	23	crm	705	1
@@ -63,7 +62,6 @@ COFFEE팝콘	29	d4d	6pt	1
 드루아	29	cj6	bv5	4
 만연카페	29	c6a	c3t	4
 메디스토어	29	bvv	bkd	4
-버블바스켓법인	29	bmf	bx5	4
 별을보며빵을굽다	29	ci3	bvn	4
 부띠크그레이어 도곡점	29	aui	chc	4
 설화	29	c6q	c05	4
@@ -131,7 +129,6 @@ SKY당구클럽	26	bci	31p	7
 나주커피	29	b0f	37q	7
 넉넉	29	aqr	39e	7
 다락	29	bd1	2tp	7
-다정산업개발	29	bmm	3gt	7
 달리는커피나주 혁신도시점	29	bd1	2tp	7
 더리터나주 혁신점	29	b2l	2ms	7
 더벤티 빛가람점	29	awi	37v	7
@@ -153,7 +150,6 @@ SKY당구클럽	26	bci	31p	7
 라스또리아	29	ap5	1sn	7
 러스틱	29	bbw	3ks	7
 로띠번	29	bjv	230	7
-로우커피컴퍼니	29	b93	2m8	7
 르몬나주 혁신점	29	bhe	21p	7
 릴케의정원	29	alq	1le	7
 마더앤푸드	29	b59	30n	7
@@ -175,7 +171,6 @@ SKY당구클럽	26	bci	31p	7
 베라카	29	b92	357	7
 베러먼데이나주 혁신도시점	29	b6u	282	7
 베스트샐러	29	bdz	22o	7
-보미산업개발	29	bc6	2lg	7
 봉명동내커피나주 빛가람점	29	b92	2nm	7
 불스커피나주 혁신점	29	az0	37p	7
 블레스롤나주 혁신점	29	bt2	2wf	7
@@ -268,7 +263,6 @@ SKY당구클럽	26	bci	31p	7
 헤일로로스터스	29	b99	378	7
 헤일로로스터스2nd	29	bei	2pg	7
 공감	29	bv9	458	8
-국토산업	29	bpy	3lw	8
 별이네하우스	29	c2h	43d	8
 빛가람카페	29	c2v	2qf	8
 카페소감&나주미술관	29	b1q	4h7	8
@@ -284,111 +278,109 @@ SKY당구클럽	26	bci	31p	7
 몽리브	29	61f	gfr	d
 커피데이	29	5t3	g3v	d
 트립오브커피2	29	4wy	htp	d
-커피하게나편의점	29	7lf	gj8	e
-2020노래연습장	23	ecn	igi	f
-고래고래노래연습장	23	e09	ide	f
-꺼비노래연습장	23	ecn	ied	f
-노래야노래야코인노래연습장 화순점	23	ec7	ihu	f
-디올노래연습장	23	ebl	ifw	f
-엘로우노래연습장	23	e0s	ide	f
-엠지코인노래연습장	23	eal	ihr	f
-엠지투룸코인노래연습장	23	eal	ihr	f
-타임노래방	23	e14	ijn	f
-더큰스카이피시타운	24	e88	ifn	f
-라이또PC화순 본점	24	ebq	ihs	f
-라인PC팝	24	ec7	ihu	f
-크라우드PC전남 화순점	24	ed8	igj	f
-폭군피시방	24	dwg	if1	f
-화순볼링장	25	dvc	hnk	f
-화승	25	e1w	hri	f
-광명당구장	26	e52	iii	f
-놀이터당구장	26	ebs	idm	f
-대박당구장	26	e8q	ifk	f
-명동당구장	26	e9r	iii	f
-사랑당구장	26	e2r	icf	f
-플레이당구장	26	eaw	iht	f
-미니앤스위치	27	eco	if8	f
-야놀자다트샵	28	e9o	iko	f
-128티카페	29	dvm	ih5	f
-3.14커피숍	29	drb	i37	f
-개미산전망대레브아로	29	d28	gg4	f
-개미커피	29	dq5	i0b	f
-공차화순광덕점	29	e8q	igy	f
-광장카페	29	e5k	icm	f
-그랑터	29	e2f	hkq	f
-그림갤러리카페	29	ed9	i9i	f
-나윤기업	29	dq8	hst	f
-뉴욕쟁이디저트 화순점	29	e0g	ic1	f
-달달커피공작소	29	dff	ghb	f
-달달화순	29	ecp	hl5	f
-댄싱컵전남 화순점	29	ebx	hns	f
-더벤티화순 중앙점	29	ebi	i0c	f
-도담00도담	29	ec6	hv1	f
-동네커피	29	e50	icl	f
-뒤란	29	e1u	h9r	f
-라돌체비타	29	dfu	i1i	f
-루나커피	29	ebl	ifw	f
-루트7-7	29	e2r	icf	f
-메가엠지씨커피화순 중앙점	29	e4c	hps	f
-메가엠지씨커피화순광덕점	29	ec7	iin	f
-모두	29	dug	hqn	f
-몽키	29	e1w	hri	f
-방울팩토리	29	dwj	ilc	f
-벌크커피 화순점	29	eae	iim	f
-봄이오는길	29	dv7	hrd	f
-봉명동내커피 화순점	29	eb4	hu2	f
-부덕커피로스터스	29	dye	hv0	f
-부풍향차 코리아	29	dy1	hir	f
-빽다방화순광덕점	29	e9n	igr	f
-사랑채	29	d55	gnn	f
-선선커피	29	drz	hak	f
-아드리아노	29	ecs	hqk	f
-알메로커피	29	dtt	io7	f
-오늘하루	29	e14	hla	f
-오펜스커피앤브런치	29	d14	g3l	f
-온다비	29	dlj	i50	f
-우주라이크 화순점	29	e9d	iwl	f
-원앤식스	29	e9l	hvi	f
-웜리	29	e87	igg	f
-이디야커피	29	e88	ifn	f
-이로이커피	29	e99	j3b	f
-자빈cafe	29	dwu	hu2	f
-저스트바이빈	29	e0r	hkr	f
-쥬씨프레소전남 화순점	29	edc	hx2	f
-책방오다	29	dvg	iox	f
-카페507	29	dle	g8z	f
-카페;바오	29	e5a	hnt	f
-카페Tree트리	29	e60	hqi	f
-카페가스펠리아	29	ecl	hr4	f
-카페게이트화순광덕점	29	e8n	iid	f
-카페그레이스	29	dlo	hu8	f
-카페도로시	29	d14	g3l	f
-카페리본	29	ecj	i1n	f
-카페문	29	e2f	hkq	f
-카페소담	29	dw0	h8q	f
-카페쉼표	29	di6	gnf	f
-카페아더맨	29	csu	ggb	f
-카페어반64	29	ed6	ivz	f
-카페인	29	e6m	hr0	f
-카페진하다	29	dn5	ia5	f
-카페플레라플레로	29	e27	ibh	f
-카페홀	29	dk0	gop	f
-카페히어로 1호점	29	e9e	ist	f
-커피로드뷰 화순점	29	e87	igg	f
-커피베이화순일심점	29	eba	j46	f
-커피자루	29	dzo	ik9	f
-커피쿡	29	e6r	htm	f
-컴포즈커피	29	e9p	ibr	f
-컴포즈커피화순농협하나로마트점	29	e4j	hqu	f
-케냐커피숍	29	ed8	iht	f
-코로코로	29	edg	hwu	f
-코히야	29	e4u	ie1	f
-텐퍼센트커피화순경찰서점	29	ee8	huy	f
-텐퍼센트커피화순우체국점	29	e8p	igf	f
-툰앤존 화순점	29	e1j	ick	f
-퓨즈커피	29	ckj	g8s	f
-해피마니	29	eba	hvm	f
-헬로	29	eel	hts	f
-화순허브뜨락	29	c1d	dqs	f
-힐링다해소	29	e8j	ikv	f
-힐링알토스협동조합	29	dq3	ggi	f
+2020노래연습장	23	ecn	igi	e
+고래고래노래연습장	23	e09	ide	e
+꺼비노래연습장	23	ecn	ied	e
+노래야노래야코인노래연습장 화순점	23	ec7	ihu	e
+디올노래연습장	23	ebl	ifw	e
+엘로우노래연습장	23	e0s	ide	e
+엠지코인노래연습장	23	eal	ihr	e
+엠지투룸코인노래연습장	23	eal	ihr	e
+타임노래방	23	e14	ijn	e
+더큰스카이피시타운	24	e88	ifn	e
+라이또PC화순 본점	24	ebq	ihs	e
+라인PC팝	24	ec7	ihu	e
+크라우드PC전남 화순점	24	ed8	igj	e
+폭군피시방	24	dwg	if1	e
+화순볼링장	25	dvc	hnk	e
+화승	25	e1w	hri	e
+광명당구장	26	e52	iii	e
+놀이터당구장	26	ebs	idm	e
+대박당구장	26	e8q	ifk	e
+명동당구장	26	e9r	iii	e
+사랑당구장	26	e2r	icf	e
+플레이당구장	26	eaw	iht	e
+미니앤스위치	27	eco	if8	e
+야놀자다트샵	28	e9o	iko	e
+128티카페	29	dvm	ih5	e
+3.14커피숍	29	drb	i37	e
+개미산전망대레브아로	29	d28	gg4	e
+개미커피	29	dq5	i0b	e
+공차화순광덕점	29	e8q	igy	e
+광장카페	29	e5k	icm	e
+그랑터	29	e2f	hkq	e
+그림갤러리카페	29	ed9	i9i	e
+나윤기업	29	dq8	hst	e
+뉴욕쟁이디저트 화순점	29	e0g	ic1	e
+달달커피공작소	29	dff	ghb	e
+달달화순	29	ecp	hl5	e
+댄싱컵전남 화순점	29	ebx	hns	e
+더벤티화순 중앙점	29	ebi	i0c	e
+도담00도담	29	ec6	hv1	e
+동네커피	29	e50	icl	e
+뒤란	29	e1u	h9r	e
+라돌체비타	29	dfu	i1i	e
+루나커피	29	ebl	ifw	e
+루트7-7	29	e2r	icf	e
+메가엠지씨커피화순 중앙점	29	e4c	hps	e
+메가엠지씨커피화순광덕점	29	ec7	iin	e
+모두	29	dug	hqn	e
+몽키	29	e1w	hri	e
+방울팩토리	29	dwj	ilc	e
+벌크커피 화순점	29	eae	iim	e
+봄이오는길	29	dv7	hrd	e
+봉명동내커피 화순점	29	eb4	hu2	e
+부덕커피로스터스	29	dye	hv0	e
+부풍향차 코리아	29	dy1	hir	e
+빽다방화순광덕점	29	e9n	igr	e
+사랑채	29	d55	gnn	e
+선선커피	29	drz	hak	e
+아드리아노	29	ecs	hqk	e
+알메로커피	29	dtt	io7	e
+오늘하루	29	e14	hla	e
+오펜스커피앤브런치	29	d14	g3l	e
+온다비	29	dlj	i50	e
+우주라이크 화순점	29	e9d	iwl	e
+원앤식스	29	e9l	hvi	e
+웜리	29	e87	igg	e
+이디야커피	29	e88	ifn	e
+이로이커피	29	e99	j3b	e
+자빈cafe	29	dwu	hu2	e
+저스트바이빈	29	e0r	hkr	e
+쥬씨프레소전남 화순점	29	edc	hx2	e
+책방오다	29	dvg	iox	e
+카페507	29	dle	g8z	e
+카페;바오	29	e5a	hnt	e
+카페Tree트리	29	e60	hqi	e
+카페가스펠리아	29	ecl	hr4	e
+카페게이트화순광덕점	29	e8n	iid	e
+카페그레이스	29	dlo	hu8	e
+카페도로시	29	d14	g3l	e
+카페리본	29	ecj	i1n	e
+카페문	29	e2f	hkq	e
+카페소담	29	dw0	h8q	e
+카페쉼표	29	di6	gnf	e
+카페아더맨	29	csu	ggb	e
+카페어반64	29	ed6	ivz	e
+카페인	29	e6m	hr0	e
+카페진하다	29	dn5	ia5	e
+카페플레라플레로	29	e27	ibh	e
+카페홀	29	dk0	gop	e
+카페히어로 1호점	29	e9e	ist	e
+커피로드뷰 화순점	29	e87	igg	e
+커피베이화순일심점	29	eba	j46	e
+커피자루	29	dzo	ik9	e
+커피쿡	29	e6r	htm	e
+컴포즈커피	29	e9p	ibr	e
+컴포즈커피화순농협하나로마트점	29	e4j	hqu	e
+케냐커피숍	29	ed8	iht	e
+코로코로	29	edg	hwu	e
+코히야	29	e4u	ie1	e
+텐퍼센트커피화순경찰서점	29	ee8	huy	e
+텐퍼센트커피화순우체국점	29	e8p	igf	e
+툰앤존 화순점	29	e1j	ick	e
+퓨즈커피	29	ckj	g8s	e
+해피마니	29	eba	hvm	e
+헬로	29	eel	hts	e
+화순허브뜨락	29	c1d	dqs	e
+힐링다해소	29	e8j	ikv	e

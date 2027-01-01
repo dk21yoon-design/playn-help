@@ -1296,7 +1296,6 @@ a마루	10	9qv	itj	g
 엄마순대국	8	e3j	xe	h
 황해냉면	9	eag	qn	h
 남원식당	10	e1j	yi	h
-왕징슈퍼	10	e0r	yx	h
 전주식당	10	e1z	y8	h
 봉암식당	0	2ii	hu	i
 우미관	0	p	1sr	i
@@ -1637,7 +1636,6 @@ BHC	4	b1l	5ic	l
 아따그분식	13	boa	59z	l
 엽기떡볶이 동대문	13	bin	5dd	l
 오작교	13	bqr	59p	l
-온마을협동조합	13	baz	5kh	l
 인생역전	13	bve	58e	l
 전곡만두분식	13	bqv	57z	l
 전곡분식상회	13	bql	59r	l
@@ -1784,7 +1782,6 @@ BHC	4	b1l	5ic	l
 호랭이족발 동두천점	5	10z	4fr	m
 3일소반쭈꾸미	6	1du	45s	m
 기장꼼장어	6	1mp	3q2	m
-대한민국	6	1n9	3qk	m
 동해수산	6	1lp	3pg	m
 목포홍어 전문점	6	16m	4py	m
 문어주	6	139	4x0	m
@@ -2080,7 +2077,6 @@ BHC	4	b1l	5ic	l
 카메우동	9	bi	735	p
 경자회관	10	z6	70s	p
 귀거래산장	10	187	a8d	p
-니지모리에프앤비	10	bi	735	p
 매초약선한식이야기	10	153	7dp	p
 민초	10	1vk	96v	p
 버들꽃쌈밥	10	qo	77j	p

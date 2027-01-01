@@ -210,7 +210,6 @@
 원두막집	10	649	fjb	b
 음식마을왕갈비찜	10	6pm	cjj	b
 일출식당	10	6sk	cmk	b
-자연속민박	10	49g	hj4	b
 지촌가든	10	au0	h57	b
 천년식당	10	6te	cot	b
 청드림	10	6m6	d8q	b

@@ -374,7 +374,6 @@ KSC치킨	18	m6y	oyc	h
 호박꽃	18	ly5	ox8	h
 황금닭발	18	lxl	oyw	h
 김복남맥주달동동평점	19	lwj	ox5	h
-노가리슈퍼	19	lxw	ow7	h
 달달한동네춘향골	19	ltr	omn	h
 달동맥주	19	lw6	ot7	h
 대한맥주집울산 달동점	19	mf1	pno	h
@@ -1307,7 +1306,6 @@ KSC치킨	18	m6y	oyc	h
 쿠바2	18	niw	om3	1k
 하모니카	18	nik	oib	1k
 황제노래방	18	nht	ojw	1k
-낭만보리협동조합	19	ncu	oge	1k
 다모아식당	19	nci	ol0	1k
 삼산쿠바3	19	nj8	onk	1k
 역전할머니맥주 성남점	19	ngg	ojx	1k
@@ -1370,7 +1368,6 @@ KSC치킨	18	m6y	oyc	h
 고래사냥	18	lvi	nnz	1s
 곰장어먹고울라라	18	me1	nu7	1s
 귀빈	18	lsz	nol	1s
-그때그자리상사	18	mg3	ns4	1s
 금자야놀자	18	mve	nt5	1s
 금화	18	mg2	nwo	1s
 기분좋은날	18	lg6	ojw	1s
@@ -1599,7 +1596,6 @@ KSC치킨	18	m6y	oyc	h
 초원	18	wq2	zqc	1y
 퇴근길소주방	18	yph	10cs	1y
 필라이브	18	ypm	10ah	1y
-구앤윤컴퍼니	19	ypm	10ah	1y
 양남포차	21	wna	zpk	1y
 꾸바꾸바	18	mz8	tm5	1z
 오늘애김밥울산율동점	18	nus	tee	1z

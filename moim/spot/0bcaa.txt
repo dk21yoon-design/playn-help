@@ -222,7 +222,6 @@ BBQ치킨	4	iol	w8g	0
 김천재의육회반한연어 통영점	1	hfv	wrt	7
 꾸석지돌판한우 통영점	1	hfk	wvu	7
 대가한우촌	1	hhp	wog	7
-무전한우판매점	1	hkk	wla	7
 착한한우	1	hgd	wsy	7
 한우사랑	1	hnd	wua	7
 한우정식육식당	1	hnm	wsi	7
@@ -280,7 +279,6 @@ BBQ치킨	4	iol	w8g	0
 월하	7	hh0	ww0	7
 정직유부무전점	7	hgk	x0f	7
 죽향초밥	7	hlw	wsa	7
-대한민국만세삼계탕	8	hbu	x7a	7
 등뼈감자탕무전점	8	hjv	wtb	7
 마선생얼큰국밥통영무전점	8	hgd	x93	7
 사계절수육국밥;냉면	8	hi7	wkg	7
@@ -864,7 +862,6 @@ WWW.연탄구이.COM	0	ew7	uzi	9
 사량도감자탕	8	gda	h9g	e
 사량면옥	9	gcl	hbo	e
 가득한집	10	dpb	i62	e
-대가식당민박	10	gda	h9g	e
 대구아지매식당	10	h2i	g51	e
 명동식육식당	10	gcv	h9u	e
 사금식당	10	fbd	f17	e
@@ -889,7 +886,6 @@ WWW.연탄구이.COM	0	ew7	uzi	9
 노을횟집	6	bfb	usk	f
 들물횟집	6	d1t	x8v	f
 만송회식당	6	cfd	tjv	f
-만지봉횟집·만지민박	6	8bv	tye	f
 바다가들린다	6	cmf	t55	f
 바다회식당	6	a9q	whq	f
 소나무숲식당	6	7yi	ugn	f
@@ -912,7 +908,6 @@ WWW.연탄구이.COM	0	ew7	uzi	9
 달아	10	abt	vmx	f
 달아정해식당	10	ait	ve4	f
 당포보리밥	10	cfq	tkd	f
-대인식당;달아대인민박	10	aip	vb8	f
 동박골가든	10	cn3	ts5	f
 두메골식당	10	bjc	vxl	f
 로드306	10	cue	xgk	f
@@ -980,7 +975,6 @@ WWW.연탄구이.COM	0	ew7	uzi	9
 햇살복집	6	ccv	3nf	g
 지족장터국밥	8	fau	74	g
 남해정희선칼국수	9	fao	9o	g
-김미경부동산	10	cn5	3jn	g
 꼬끼니	10	dg6	2mw	g
 나들길	10	fb2	0	g
 남도곰탕해장국	10	dk3	2pp	g
@@ -1017,7 +1011,6 @@ WWW.연탄구이.COM	0	ew7	uzi	9
 섬마을	10	fd6	1hb	g
 솔이네	10	dhw	2mt	g
 신라쌈밥	10	fcw	e	g
-썸팜1973협동조합	10	d9q	1fq	g
 어쩌다남해바닷가점	10	cy3	3o6	g
 에쿠스식당;초롱꽃방	10	dg0	2p7	g
 여원식당	10	f6v	48	g
@@ -1449,7 +1442,6 @@ WWW.연탄구이.COM	0	ew7	uzi	9
 동피랑기와집	10	gi9	wx6	p
 만나	10	gfz	wse	p
 문수랑	10	gfx	wsu	p
-성원상사	10	gg9	wr5	p
 제일상회	10	gga	wrc	p
 진이맛집	10	gfv	wqr	p
 충무멸치쌈밥	10	ggm	wtc	p
@@ -1471,7 +1463,6 @@ WWW.연탄구이.COM	0	ew7	uzi	9
 짬	11	h8r	upo	q
 구스토소 통영점	13	hbi	ujx	q
 비진섬풍경	10	6sg	zl1	r
-의항식당매점	10	c02	1033	r
 해동회맛집	10	6pl	ziv	r
 123숯불갈비 전문점	0	g5a	wjt	s
 거구장갈비	0	g1r	wmq	s

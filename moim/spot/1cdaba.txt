@@ -616,7 +616,6 @@ K팝라이브	18	9no	fxs	o
 짝태와노가리	18	ka	hpa	s
 찬란	18	18p	ho8	s
 초이스위츠	18	l4	hra	s
-캠프그룹	18	k6	hrl	s
 코지	18	l4	hra	s
 한우부추돌곱창	18	1k0	iaw	s
 골드	19	ka	hpa	s
@@ -1292,7 +1291,6 @@ Thetable더테이블공방&카페	18	bwm	8ua	y
 향가	18	2lt	fq5	1f
 혼술의달인	18	24w	flz	1f
 화개장터	18	2ls	fjv	1f
-효성동동서아파트소규모재건축정비사업조합	18	2mj	fy7	1f
 내가조선의치킨이고맥주다인천 효성점	19	2fw	fv4	1f
 몽실이비어 효성점	19	2mq	ft7	1f
 붐비어 효성점	19	23y	fwq	1f

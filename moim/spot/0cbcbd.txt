@@ -1,4 +1,4 @@
-서탄면|송악읍|신평면|안중읍|양감면|오성면|우정읍|장안면|청북읍|팔탄면|팽성읍|포승읍|향남읍|현덕면
+서탄면|송악읍|신평면|안중읍|양감면|오성면|우정읍|장안면|청북읍|팔탄면|포승읍|향남읍|현덕면
 수원유통생고기집	0	ecx	j77	0
 전훈식당	10	ecx	j77	0
 거북선	0	ec	2hk	1
@@ -140,7 +140,6 @@
 우리가	10	9z	2lh	1
 우리밥집	10	an	2h7	1
 원투원부대찌개	10	jp	2m5	1
-웰푸드시스템	10	1to	1y0	1
 위드유	10	293	79	1
 유명	10	52	355	1
 육대장	10	6w	2j6	1
@@ -159,7 +158,6 @@
 주전부리	10	ad	2ej	1
 지짐방	10	be	2h0	1
 진수성찬	10	29g	299	1
-참맛에프앤비	10	aq	2kv	1
 참맛푸드	10	bh	2lv	1
 참이슬밥상	10	2ui	0	1
 청담흑염소	10	f6	2e1	1
@@ -481,7 +479,6 @@ BBQ치킨 안중점	4	3d1	crf	3
 냠냠공방	10	35g	d0y	3
 단골손님	10	34s	d5e	3
 달리는려석들 안중점	10	35g	d0y	3
-더블에이치에프엔비	10	3sj	crg	3
 더진국평택 안중점	10	337	d9w	3
 덕성식당	10	3qk	dm2	3
 도원	10	3c1	dpv	3
@@ -876,7 +873,6 @@ BBQ올리브떡볶이	13	35g	d0y	3
 까막골식당	10	4dh	g6z	5
 대명관	10	5qr	j99	5
 도원	10	577	g5w	5
-도원상사	10	577	g5w	5
 도원상사용성점	10	577	g5w	5
 동양장	10	5dc	hyj	5
 뜰마루	10	5v5	gez	5
@@ -903,7 +899,6 @@ BBQ올리브떡볶이	13	35g	d0y	3
 착한쭝식	11	5dv	i11	5
 홍보성	11	5de	hsk	5
 더마라	12	5es	hz8	5
-한국농업경영인평택시연합회	13	5wl	htc	5
 송탄햄버거	14	5c7	hp7	5
 김치찌개뒷고기	0	9q8	3jh	6
 동감숯불갈비	0	bi2	5iw	6
@@ -1011,7 +1006,6 @@ BBQ올리브떡볶이	13	35g	d0y	3
 마을회관	10	b6y	58q	6
 만원포차	10	baq	5db	6
 맛고을	10	dv7	4yv	6
-매향리발전협동조합	10	8ao	qt	6
 무한밥상	10	b4c	50u	6
 미림	10	a9n	4pi	6
 미림푸드	10	bhh	5mg	6
@@ -1123,7 +1117,6 @@ BBQ올리브떡볶이	13	35g	d0y	3
 무스리마	16	b1e	4yc	6
 사피아레스토랑	16	bcm	5ca	6
 짱아시안푸드	16	b7q	579	6
-티에이치그룹	16	b4x	53p	6
 고들한식부페	17	doq	4oq	6
 다담한식부페	17	8jw	3on	6
 다래가마솥한식뷔페	17	80s	3tu	6
@@ -1266,7 +1259,6 @@ KM푸드	10	8q3	48r	7
 교동분식	13	bng	63d	7
 동춘푸드	13	c0d	8ok	7
 라면에공기밥	13	b6k	5wm	7
-온천매점	13	byu	8z5	7
 한양개성손만두	13	amc	5c0	7
 화성손연만두	13	bk9	670	7
 마마민	14	c0z	6c7	7
@@ -1561,7 +1553,6 @@ KM푸드	10	8q3	48r	7
 미당	0	de0	a17	9
 샘터골수제갈비	0	dn3	9l1	9
 심야	0	dld	9nl	9
-연리에프앤비	0	dtm	aow	9
 월문리먹고삼겹살	0	dlx	9ma	9
 육탐숯불구이	0	dn3	9l1	9
 장여사네	0	dhq	a7v	9
@@ -1596,7 +1587,6 @@ KM푸드	10	8q3	48r	7
 샘터	10	dkj	9rt	9
 서해안밴댕이	10	d91	a3o	9
 순자네흑염소 전문점	10	dcx	a2l	9
-옛날부동산	10	dn7	a3o	9
 운학정	10	dmz	aiw	9
 울엄마흑두부	10	dk1	9yd	9
 찬누리	10	dgw	a0i	9
@@ -1617,973 +1607,968 @@ KM푸드	10	8q3	48r	7
 정담한식뷔페	17	cuv	97w	9
 케이푸드한식뷔페	17	ean	7wk	9
 한식뷔페밥샵월문점	17	e3h	83k	9
-한국수산업경영인평택시연합회	9	r2	io0	a
-갈비대장	0	3rh	7kl	b
-강화도령밴뎅이회숯불구이	0	49m	7bc	b
-고깃리88번지평택 포승점	0	3s7	7fx	b
-그린갈비명가	0	3fm	a0g	b
-꺼멍도야지	0	3v6	7a3	b
-다래와흑돈	0	3vf	78m	b
-대숲마을	0	3y2	77z	b
-돈가	0	4de	6ip	b
-돌판구이평택옥	0	2tl	79i	b
-리스바베큐	0	41j	7fr	b
-마포숯불갈비	0	3t1	7jh	b
-마포연탄구이	0	3sd	7mf	b
-무리소서 평택점	0	460	7q2	b
-무쇠쫄갈비 포승점	0	3s2	7fl	b
-미채원	0	1zb	899	b
-바른고기정돈	0	3sw	7j0	b
-별난뒷고기	0	2wd	76o	b
-산청숯불갈비	0	3h0	9w9	b
-삼정	0	3qq	at1	b
-석정이랑돼지랑	0	55k	b8w	b
-소동네돼지마을	0	49b	79f	b
-숯솥의돼지	0	49i	7am	b
-신토불이푸줏간	0	3ws	7e1	b
-실버경	0	3vx	79m	b
-연청갈비살	0	3c1	a17	b
-연탄생갈비포승점 해운대	0	45n	7cu	b
-옛날돼지찌개	0	4b1	7am	b
-오리품은돼지바베큐	0	405	7ei	b
-온누리식당	0	3i6	9wo	b
-우도갈비막국수	0	4ao	781	b
-우메골	0	4no	725	b
-우미관화로구이	0	3wh	78s	b
-유경이네막창뒷고기	0	3tp	7d3	b
-참수원갈비	0	3o5	92b	b
-토담가든	0	um	9na	b
-통돼지생구이	0	3gm	a7p	b
-판자집	0	3xm	778	b
-포승냉삼집	0	3sf	7jw	b
-풍천장어&고기	0	3j9	adn	b
-하늘정농원	0	2qt	8pd	b
-한가네숯불갈비 포승점	0	3rf	7fy	b
-항만유통	0	3ww	7d4	b
-내기사육회	1	3mp	9bc	b
-포승회관정육식당	1	3x6	78c	b
-한우푸줏간	1	1ub	85k	b
-몬스터곱창 포승점	2	3s7	7e6	b
-한양곱창	2	3ui	7h3	b
-황소부추곱창	2	3r6	7cs	b
-30년불멸의닭발평택 포승점	3	47l	6xm	b
-명문닭발	3	3wx	7av	b
-오닭꼬치비어룸	3	415	7cg	b
-이가오리정	3	s1	9ds	b
-전통춘천닭갈비	3	3zl	7dh	b
-효자오리바베큐 포승점	3	3xw	74n	b
-60계치킨평택 포승점	4	3tu	76y	b
-가마치통닭	4	3zp	789	b
-가수최명찬옛날통닭	4	30e	76v	b
-계림마을치킨천국 포승점	4	3x9	7f5	b
-계림마을치킨천국포승 2호점	4	1qx	86x	b
-교촌치킨포승 1호점	4	3wz	7ee	b
-굽네치킨 포승점	4	3xw	74n	b
-기아공인중개사사무소	4	41j	7fr	b
-기영이숯불두마리치킨평택 포승점	4	3zf	7ez	b
-꾸부라꼬숯불두마리치킨 포승점	4	3y6	77x	b
-노랑통닭 포승점	4	3sg	7i3	b
-누구나홀닭반한닭 포승점	4	3sh	7gm	b
-대관령참숯전기통닭구이	4	3xw	74n	b
-맥켄치킨호프	4	4de	6ip	b
-멕시카나치킨 포승점	4	41c	7d2	b
-박군치킨 포승점	4	3sr	7jp	b
-보드람치킨 포승점	4	3vs	7e9	b
-비버스치킨닭개장	4	2yv	78t	b
-비비큐치킨 포승점	4	3z4	7tp	b
-비에이치씨포승공단점	4	3uo	7cf	b
-새로미통닭	4	1vl	7kr	b
-옛날장터치킨 포승점	4	3te	7in	b
-옛날통닭 포승점	4	3zr	7b2	b
-지코바숯불치킨	4	41j	7fr	b
-처갓집양념치킨 포승점	4	3zp	7ow	b
-춘업순대국	4	3z4	77b	b
-치킨 명지	4	30t	9va	b
-치킨과바람피자평택 포승점	4	3rw	7jp	b
-치킨퐁 포승점	4	2wd	76o	b
-페리카나치킨포승체인점	4	3he	a5y	b
-푸라닭평택 포승점	4	402	7br	b
-훌랄라참숯바베큐	4	3g6	a3e	b
-훌랄라참숯치킨평택포승공단점	4	2wd	76o	b
-가장맛있는족발 포승점	5	3rw	7f6	b
-고잔골한방보쌈	5	2t0	78o	b
-귀한족발평택 포승점	5	3ts	7du	b
-기와집보쌈	5	3nd	7cp	b
-명인삼삼족발	5	3z8	71j	b
-싸움의고수평택 포승점	5	3tu	76y	b
-완미족발연합진흥 포승점	5	476	5ug	b
-원할머니보쌈족발평택포승 배달점	5	3ml	7ae	b
-일왕족발	5	3gn	a47	b
-전통한방왕족발 포승점	5	3pw	7f6	b
-153코다리네	6	40l	760	b
-건강민물매운탕	6	3bu	a2b	b
-고향아구찜	6	3rx	7h0	b
-공단회센타	6	3zs	7er	b
-김영희강남동태찜.탕. 포승점	6	4ct	7go	b
-도곡민물매운탕	6	4c4	7lj	b
-란횟집	6	4d2	7hk	b
-백마강장어	6	sh	9ce	b
-봉골수산	6	3z4	7tp	b
-산촌신쭈꾸미평택 포승점	6	3pw	7a9	b
-숙연화꽃게장	6	3ue	b68	b
-싱글벙글복어	6	3wx	75o	b
-용궁횟집	6	3pw	7a9	b
-자매홍어찜	6	1pd	875	b
-전망대	6	1um	7cs	b
-참치앤스시앤활어	6	1qx	86x	b
-천하장어	6	3gl	9z6	b
-청정해	6	1uh	7eg	b
-캠핑조개	6	3qu	772	b
-포승수산	6	3o4	7av	b
-한길쭈꾸미	6	460	7q2	b
-항만회가든	6	c9	9vd	b
-해물후루룩수산	6	408	7c5	b
-화덕품은생선구이	6	3va	764	b
-황제아구찜	6	1w2	814	b
-계유글로벌스포츠	7	3r1	78r	b
-돈's돈스	7	3xw	74n	b
-리스키친	7	41j	7fr	b
-소래포구	7	3sd	7g8	b
-스시롤	7	3x1	7a6	b
-오마카세참치 전문점	7	3t0	7hn	b
-24시뼈해장국 해운대	8	2zi	78i	b
-경복궁삼계탕평택 포승점	8	430	88f	b
-국진옥순대	8	3yt	76d	b
-노걸대감자탕&짜글이	8	3x6	78c	b
-놀부부대찌개삼겹본능 포승점	8	3pw	7a9	b
-다온다감자탕	8	1qx	86x	b
-동네병천순대국	8	59n	5jj	b
-두번먹는명인김치찜평택 포승점	8	47l	6xm	b
-땅스부대찌개 포승점	8	3vp	7bq	b
-마장동토종순대국	8	1u2	7zq	b
-마장동토종순대국평택 본점	8	1qd	80t	b
-방일해장국서 평택점	8	3o5	8it	b
-배불리찌개랑통큰감자탕	8	3mt	7bp	b
-본가참순대	8	3i6	9wo	b
-빅쭌부대찌개 포승점	8	1qx	86x	b
-산더미미성국밥	8	3gn	a47	b
-서래추어탕	8	348	9o2	b
-서울곰탕	8	3vk	8n2	b
-신저팔계순대국	8	3vh	7ge	b
-아대구해장국	8	1u2	7zq	b
-양주골미나리국밥평택 포승점	8	4gl	7a9	b
-얼큰이뼈해장국	8	3us	8xo	b
-오대감진곰탕	8	4am	78u	b
-왕골남서문장작불곰탕	8	3xc	8rm	b
-유장춘닭개장	8	45x	7hp	b
-이가감자탕	8	3zp	73d	b
-이부자감자탕	8	3zv	76g	b
-전주콩나물해장국	8	3kx	9k8	b
-전주현대옥 포승점	8	3tu	7fk	b
-착한국밥[] 포승점	8	3nd	7cp	b
-천리향샤브샤브	8	422	7cj	b
-포승남원추어탕	8	4a7	7im	b
-한뚝수육국밥 포승점	8	3mt	7bp	b
-홍익궁중전통육개장서평택 포승점	8	3z4	77b	b
-힘찬추어탕	8	3mt	7bp	b
-국수집	9	1t4	7z2	b
-김가네칼국수	9	3vp	7bq	b
-깡우동 포승점	9	3tu	76y	b
-등촌샤브칼국수	9	3rk	7gb	b
-맛있는국수집	9	3u3	7hd	b
-미정국수0410평택 포승점	9	3tj	7cn	b
-봉평막국수랑코다리	9	1to	84c	b
-서해국수	9	3xw	74n	b
-속풀이우동	9	40l	760	b
-신촌손수제비&칡냉면	9	3su	7hb	b
-장안칼국수	9	1qz	85c	b
-청담면옥	9	3qi	7er	b
-청송칡냉면	9	3xw	74n	b
-홍두께식당	9	1v4	7ev	b
-가로수	10	4ao	781	b
-가마솥진곰탕선지해장국	10	1rm	81h	b
-개성집	10	3sv	8uh	b
-경포식당	10	3os	9c9	b
-계양동태탕.동태찜	10	3xc	79x	b
-고깃집	10	3sf	7jw	b
-고짚평택 포승점	10	3ks	9ji	b
-공감	10	468	8ci	b
-김씨네 포승점	10	3bt	9yj	b
-꺼꾸잽이초장집평택 포승점	10	45n	7cu	b
-꼬치에미친자	10	3yy	7et	b
-나누리정맛집	10	33w	9rg	b
-나들목	10	3va	764	b
-누나네식당	10	411	734	b
-다래복	10	5ea	az2	b
-다온	10	3lr	9gt	b
-닥앤돈스평택 포승점	10	3xw	74n	b
-단밤포차	10	4da	6ip	b
-닭튀고 포승점	10	3w3	7au	b
-더테라스278	10	40a	b9n	b
-덮밥과찌개로	10	4da	6ip	b
-도담푸드	10	2tf	76v	b
-도도한집	10	3z4	77b	b
-도현식당	10	1u2	7zr	b
-동백정	10	4ct	7go	b
-돼지머리족발집중국식	10	3si	7dx	b
-돼지삼겹살	10	3ym	7e6	b
-두레박	10	4g1	78o	b
-두레박식당	10	1uh	7eg	b
-두우리	10	3vy	73k	b
-두찜평택 포승점	10	40u	7bq	b
-뚱이네	10	3wa	7fd	b
-리화	10	5u2	a0o	b
-마니또	10	41j	7fr	b
-마당골	10	47l	6xm	b
-마장동육부장 포승점	10	3u9	74p	b
-머거보까	10	3yl	7f1	b
-머꼬갈까	10	3zp	7ow	b
-먹꼬.또먹꾸	10	41b	775	b
-메인스트리트	10	1vd	81w	b
-명성식당	10	hc	9rb	b
-명희네밥집	10	4dk	6ze	b
-무한도전	10	3y6	79z	b
-미가락 포승점	10	41c	7d2	b
-미국가주우육면	10	3qu	7fw	b
-미채원푸드	10	1ox	83n	b
-바로덮밥바로파스타	10	3zy	73y	b
-바른맛푸드	10	4d2	7hk	b
-바른맛푸드2	10	4d2	7hk	b
-박가네	10	4b0	7gh	b
-반값소금강산찌개삼겹	10	3yt	76d	b
-보리밭	10	3xw	74n	b
-본우리집밥코스트코평택디포점	10	23o	844	b
-본죽	10	3ys	7fh	b
-불맛일번지	10	3zy	73y	b
-사계절식당서 평택점	10	3q6	946	b
-사샤	10	3yg	7fp	b
-사회적협동조합평택지역자활센터	10	2gt	7i0	b
-삼겹시대 포승점	10	3xv	72c	b
-삼보해	10	lr	9dt	b
-상록회관 포승점	10	3u9	74p	b
-샤롯캐슬호텔	10	2yk	759	b
-서아네부대찌개	10	3xm	79r	b
-서울식당	10	1rm	7zr	b
-서평택뼈다귀해장국	10	ey	9r2	b
-서해한식당	10	1qx	86x	b
-석정	10	47l	6xm	b
-설우정 포승점	10	3xv	72c	b
-소담식당	10	3zp	7ow	b
-솔솔한식	10	41j	7fr	b
-송정식당	10	3ks	9ji	b
-순두부마을	10	415	7cg	b
-순창밥상	10	4a4	74u	b
-신영가든	10	t7	9ir	b
-신이남식당	10	1ve	7ir	b
-신화기사식당	10	4bl	7pw	b
-아구듬뿍&알곤마니 포승점	10	3xw	74n	b
-아름;담다	10	3u0	7ag	b
-아름다운한식	10	42f	7ca	b
-아름밥상	10	30e	76v	b
-아현동포차	10	30v	9vb	b
-엠	10	3zp	789	b
-여기;우리	10	30p	9r4	b
-연지네밥집	10	40l	760	b
-연탄구이랑야식	10	1u2	85r	b
-연합진흥서해회관	10	476	5ug	b
-예담초두부	10	40p	77m	b
-예동이네	10	33w	9rg	b
-옛날두부촌	10	3x8	7am	b
-옛사랑	10	3v5	7a2	b
-오구식당	10	3bu	a2b	b
-오다가다	10	3tg	7ft	b
-옥함지박	10	4ei	6zo	b
-용담리구이구이	10	3ud	7co	b
-우리내식당	10	4aa	75u	b
-우리식당	10	2tm	6r5	b
-원정닭볶음탕	10	4c3	75t	b
-원정맛집	10	4ar	774	b
-유전	10	1tp	860	b
-유정찌개마을	10	3xw	74n	b
-육심당백석찌개마을 포승점	10	3q7	7ey	b
-은옥이네밥집	10	57s	5pb	b
-이대감양푼이생태랑동태랑	10	3op	7ag	b
-장모님닭개장	10	1to	84c	b
-장터지짐이	10	2wd	76o	b
-전주식당	10	3tp	bad	b
-제일가든	10	10p	acs	b
-조선계	10	2wd	76o	b
-조선왕갈비탕	10	49i	7am	b
-종가집보리밥	10	47l	6xm	b
-주박사네왕족발보쌈	10	3p4	7bh	b
-지우네집	10	3bu	a2b	b
-지원이네포차	10	3o4	7av	b
-진해식당	10	4gd	799	b
-진흥식당	10	1tw	7eu	b
-찌개덕후 포승점	10	3o5	92b	b
-찜생찜사	10	3pd	awx	b
-참도토리묵밥집	10	47l	6xm	b
-챔피온푸드	10	41j	7fr	b
-청궁염소탕	10	4c8	7y9	b
-청솔가든	10	4i2	bg8	b
-최네집 안중점	10	3o4	93b	b
-케이제이올바른푸드	10	3ps	7fv	b
-코업호텔	10	2w7	750	b
-태산대패	10	1ta	851	b
-테론	10	2zh	752	b
-포내미꼬들살	10	2am	8ne	b
-포승翠:미도리	10	4dg	72q	b
-포승식당	10	2wy	760	b
-포승옥	10	3p6	7fo	b
-풍미식당	10	3p5	78k	b
-필러포스트	10	44i	89x	b
-하야미	10	3n1	9mu	b
-한그릇	10	1zb	899	b
-한방초록	10	45x	7g4	b
-한솥도시락포승공단점	10	30e	76v	b
-할미찌개	10	3zv	76g	b
-함지박식당	10	3x4	72s	b
-해군２함대사령부	10	508	5p9	b
-해물나라	10	58g	5mw	b
-해송식당	10	1vl	7gz	b
-행랑채	10	1v7	7hn	b
-행랑채	10	1ox	83n	b
-행복한잉어빵	10	40u	7bq	b
-형국이네	10	3bt	9yj	b
-혜오	10	3v4	828	b
-호성식당;호성식당1	10	1y7	82e	b
-홍가네송탄부대찌개	10	2g1	93j	b
-홍가전	10	3v5	7a2	b
-화솔채	10	3gn	a47	b
-후니드피엘에스 평택점	10	eq	9cj	b
-훈식	10	3tl	7hp	b
-희곡농원	10	411	734	b
-길림성	11	3ml	7ae	b
-다룡짬뽕	11	1to	84c	b
-대룡반점	11	1q4	832	b
-대성양꼬치	11	3xy	79k	b
-미가반점	11	3d1	9za	b
-미니양꼬치	11	3xv	7a7	b
-미도차이나	11	3p5	78k	b
-백년부양꼬치	11	3ud	7hz	b
-북경	11	1nu	83t	b
-샤오바오우육면 포승점	11	3wk	74m	b
-소위오리목 포승점	11	3wk	7ce	b
-시드니램하우스	11	3on	9b3	b
-양자강 포승점	11	1w1	7xh	b
-엄마탕수육	11	2si	790	b
-영락	11	2yv	78t	b
-와짬뽕	11	3gn	a47	b
-우성반점	11	1sz	7yd	b
-일품참숯양꼬치	11	3xv	7a7	b
-자금성	11	3tz	7iv	b
-중국집본가 본점	11	3zf	72s	b
-짬뽕의신화	11	3zl	7ap	b
-짬뽕지존 포승점	11	3tu	76y	b
-채움양꼬치	11	411	734	b
-청해루	11	48q	74r	b
-풍문양꼬치	11	405	7d3	b
-해일가	11	4p8	5e2	b
-허헉오리	11	3si	7dx	b
-호야루	11	3u0	7ag	b
-황제짜장	11	3tu	76y	b
-놀부마라탕	12	3v6	7cv	b
-마녀마라	12	3vk	7hq	b
-마라순코우마라탕	12	3u2	7cw	b
-미미마라 포승점	12	41z	7d7	b
-탕화쿵푸마라탕 포승점	12	3y3	7e4	b
-7942튀김꼬치	13	40z	7dn	b
-교동분식	13	4sz	5ig	b
-금자옛날떡볶이 포승점	13	3w0	7en	b
-김밥나라 포승점	13	3xj	7fs	b
-김밥천국포승 본점	13	3s0	7dr	b
-내기리김밥촌	13	3gs	a52	b
-또치분식	13	3z8	71j	b
-뛰는김밥나는분식	13	4de	6ip	b
-백프로김밥	13	47l	6xm	b
-소담분식	13	3te	7in	b
-소풍분식	13	2zi	78i	b
-신김밥 포승점	13	3pj	7ff	b
-예만두	13	3r6	7cs	b
-유가네김밥	13	3d3	a2p	b
-장호덕손만두 포승점	13	3wa	7fd	b
-조이분식	13	2uh	768	b
-쫄면집	13	30e	76v	b
-파파분식	13	1to	84c	b
-포승오뎅	13	3v6	7cv	b
-핑계식당	13	3tp	bad	b
-햇살이네	13	31m	9se	b
-노브랜드버거평택 포승점	14	3ro	7dx	b
-도토리와소나무	14	3o5	8it	b
-롯데리아평택 포승점	14	3r6	7cs	b
-맘스터치 포승점	14	3tu	7cf	b
-맘스터치평택해군점	14	4sz	5ig	b
-반올림피자샵 포승점	14	42l	7cr	b
-수피자 포승점	14	428	774	b
-오구쌀피자 도곡점	14	3x5	7eq	b
-이정남피자	14	2zi	78i	b
-청년피자 포승점	14	3rr	7ke	b
-쵸리마마	14	3ym	7e6	b
-피자닭터 포승점	14	40f	7ch	b
-피자엠소마평택 포승점	14	4ch	6zd	b
-한입과일평택 포승점	14	3zb	78i	b
-다빈치캣	15	41v	77c	b
-돈까스회관 포승점	15	3v5	7a2	b
-모레아트티	15	3xw	7ay	b
-모이라이카페평택항홍보관점	15	2gt	7i0	b
-몬테비안코	15	1ia	7kf	b
-숯불케밥	15	3ur	7d6	b
-옛날돈까스	15	3m3	8f3	b
-이흐라스	15	3z1	79d	b
-잠잠	15	3xc	7bd	b
-지오비스 평택지점	15	47q	84c	b
-타코모리 포승점	15	3xw	74n	b
-형제떡갈비돈까스	15	41j	7fr	b
-레샤	16	3yr	79k	b
-마를린	16	3w0	7en	b
-베트남쌀국수	16	3sr	7jp	b
-일번가포차&고기	16	405	7ei	b
-제믹스	16	417	78m	b
-도담한식부페 2호점	17	299	7kr	b
-만나웰빙한식뷔페	17	199	7po	b
-명륜진사갈비평택 포승점	17	3h0	9w9	b
-미가한식뷔페	17	rz	9cc	b
-서해수산민물장어무한리필	17	3r1	78r	b
-솔마루한식뷔페	17	2wd	76o	b
-웰빙한식뷔페	17	3c	amg	b
-최고네한식뷔페 포승점	17	4d9	7v8	b
-항만한식부페	17	0	amv	b
-효성한식부페	17	3ml	7ae	b
-갈비명가	0	d57	e4b	c
-계룡숯불닭갈비	0	dr6	crn	c
-고반식당 화성향남점	0	dru	cjs	c
-금산돈	0	cu5	fh7	c
-김충기꽃삼겹 향남점	0	dum	cvm	c
-담원갈비	0	bw8	azy	c
-드림랜드거창숯불쪽갈비	0	dt1	cf0	c
-디와이푸드	0	dva	cti	c
-램하우스	0	dox	cf3	c
-마포소금구이	0	e2e	cyd	c
-먹을터고기와찌개	0	by7	cdw	c
-무쇠쫄갈비 향남점	0	dw6	cru	c
-배실장고깃간	0	czl	bkd	c
-백년손님서서갈비 향남점	0	dl8	ehm	c
-비남가든	0	c1f	b2u	c
-사발고기	0	dmq	cem	c
-살살녹소 향남점	0	e6z	cuo	c
-상록회관연탄구이 향남점	0	e74	ct4	c
-선희네집	0	ds6	ch4	c
-섬집칼국수아구불고기 화성향남점	0	e72	cto	c
-성화네삼겹살	0	ctv	bge	c
-소곱한술	0	don	cfx	c
-소랑돼지랑	0	ds4	ct2	c
-소소한숯불갈비 향남점	0	dru	cjs	c
-신수원갈비	0	cca	bpv	c
-안산갈매기	0	b7o	bvs	c
-양화양갈비	0	dqo	cfy	c
-예감쪽갈비	0	dsa	cqi	c
-예향정	0	dnc	cjk	c
-용갈비	0	dqf	cgs	c
-우가든참숯소갈비 향남점	0	dq3	ci4	c
-우도석갈비&막국수	0	ecg	d8u	c
-유림생고기	0	c9o	c4e	c
-육갑	0	cza	bik	c
-육갑분점	0	ec4	d8v	c
-육미정육	0	dqm	cth	c
-육칠이 향남점	0	dvo	cto	c
-육회한녀석들	0	dw4	cqg	c
-일가양다리양갈비 전문점	0	czi	blj	c
-장수촌	0	du8	ctx	c
-쟁반집8292 화성향남점	0	dts	cpt	c
-제암종가집가든	0	e7n	ax1	c
-제주도야지	0	dr7	clg	c
-제줏간 화성향남점	0	dpa	cda	c
-진솔한우장어	0	edw	dff	c
-짚신매운갈비찜 향남점	0	dqo	cfy	c
-쪽찌	0	dq3	ci4	c
-철뚝집	0	bj7	cgs	c
-철뚝집 향남점	0	dvz	cqw	c
-통큰아재삼겹살	0	cud	bm6	c
-평상집	0	eej	dew	c
-하남돼지집 향남점	0	ds6	ch4	c
-한마음정육식당화성 향남2지구점	0	dmq	cem	c
-행복나루	0	eer	edu	c
-호랑이갈비찜	0	dsn	csd	c
-황소곱집	0	dq3	ci4	c
-농장정육식당	1	cjl	cfh	c
-베스트생갈비찜&찜닭	1	ecg	d8u	c
-육미정육식당	1	dqm	cth	c
-육회말투아웃	1	dpp	cjd	c
-육회바른연어 향남2지구점	1	dpl	ckl	c
-육회천지	1	dq3	ci4	c
-이차돌 화성향남점	1	dq3	ci4	c
-현방오백소갈비살	1	dt1	cf0	c
-개성곱창 향남점	2	dty	cqv	c
-고대생막창 향남점	2	ds6	ch4	c
-대한미소황소곱창	2	dt1	ctf	c
-만수곱창	2	bfo	c5i	c
-우곱창	2	dvq	cro	c
-닭발굽는청년	3	ee8	d95	c
-닭한마리	3	dvb	cq2	c
-더꼬치다	3	dx8	cse	c
-정든닭발	3	dq7	c6s	c
-참마시찌춘천닭갈비	3	crq	be4	c
-최강닭발	3	ee6	d5s	c
-60계치킨경기향남 신도시점	4	dqf	cgs	c
-가마치통닭 화성향남점	4	dsc	c0x	c
-교촌치킨 향남2지구점	4	ds6	ch4	c
-깻잎두마리치킨	4	edi	d4m	c
-꾸브라꼬숯불두마리치킨	4	dun	cu2	c
-네네치킨 향남점	4	drn	cul	c
-노랑통닭	4	dqf	cgs	c
-누나홀닭 향남점	4	dw2	cpj	c
-다사랑 상신점	4	d01	bkp	c
-두레통닭화성 상신점	4	cpc	c0v	c
-또봉이통닭화성하길점	4	dt2	d3d	c
-또봉이통닭화성향남 상신점	4	cu1	bg2	c
-맥켄치킨	4	bh2	c6i	c
-멕시카나 향남2지구점	4	dve	ct2	c
-멕시카나 향남점	4	eek	d96	c
-뭐꼬뭐꼬향남지사	4	cto	bfq	c
-봉구야	4	dq7	c6s	c
-비비큐치킨향남 부영점	4	dg9	d62	c
-비비큐향남 상신점	4	cy8	bhx	c
-비에이치씨 향남2지구점	4	dw1	csa	c
-비에이치씨치킨향남 상신점	4	cxx	bfs	c
-신통치킨	4	bgx	c1t	c
-신통치킨 상신점	4	cgi	bka	c
-왕갑부옛날통닭	4	cdz	bt5	c
-왕서방피자치킨	4	b8m	bzj	c
-인생닭강정 향남점	4	dei	ctw	c
-자담치킨 향남2지구점	4	duv	crr	c
-진미통닭집	4	dtx	cpf	c
-처갓집양념치킨향남2점	4	cth	bs3	c
-청해푸드	4	dwi	cqn	c
-통닭싸롱옛날통닭	4	eej	dld	c
-티기고비비고	4	di2	cxb	c
-페리카나 향남2지구점	4	dv0	cza	c
-푸라닭화성향남 1호점	4	dtn	cof	c
-홍희통닭 향남점	4	cdb	bba	c
-훌랄라참숯치킨 향남2지구점	4	dxp	cqo	c
-가장맛있는족발 향남2지구점	5	dqo	cfy	c
-강씨가문의족발 향남점	5	dte	cpo	c
-마왕족발 화성향남점	5	dsv	cuy	c
-반값족발 향남점	5	cxh	bf8	c
-우이동족발향남 직영점	5	dri	css	c
-육감만족 향남점	5	ds6	ch4	c
-족발꾼향남 로데오점	5	dqd	cl1	c
-감탄회수산	6	cug	bgr	c
-기장산꼼장어	6	don	cfx	c
-김명자낙지마당 향남점	6	csr	bmd	c
-김사부아구찜	6	drn	cul	c
-노천민물장어 향남점	6	dnw	cij	c
-문어집	6	dqo	cfy	c
-삼부자활어시장	6	dnf	cci	c
-송담게장곤드레향남	6	clr	c6h	c
-싱싱농장	6	ed9	e67	c
-싱싱회종합어시장	6	ds8	ceo	c
-썸타는쭈꾸미	6	dqo	cfy	c
-어부네코다리조림 향남점	6	clr	c6h	c
-인기명 화성향남점	6	dnw	cij	c
-자연수산	6	dpa	cda	c
-장수추어매운탕	6	cbq	bnr	c
-쭈꾸미도사	6	dq3	ci4	c
-청해회집	6	dwi	cqn	c
-최고복집	6	dpa	cda	c
-최선생바다민물장어구이	6	dpp	cjd	c
-춤추는장어	6	dnp	ced	c
-택이네조개전골플러스	6	dnp	ced	c
-고선생한접시참치	7	dpp	cjd	c
-담	7	dr7	clg	c
-도원참치	7	dnc	cjk	c
-도이제	7	d1i	cpa	c
-백호참치	7	dpa	cda	c
-생마차 화성향남점	7	don	cfx	c
-쇼쿠지 향남점	7	dmg	cj9	c
-스시노칸도 향남점	7	dru	cjs	c
-스시선	7	dnw	cij	c
-제이1953	7	dqf	cgs	c
-최고당돈가스 향남2지구점	7	dr7	clg	c
-한참치	7	dpl	ckl	c
-향참치초밥	7	clr	c6h	c
-호박꽃 향남점	7	du7	cve	c
-회담	7	duc	cr0	c
-휴이나리스시	7	dw2	cpj	c
-25시해장국	8	e83	it4	c
-경성한우국밥	8	dq3	ci4	c
-김치찌개미화식당	8	dve	crg	c
-김치찌개미화식당향남제약공단점	8	bfn	c30	c
-내고향감자탕	8	du1	con	c
-땅스부대찌개 향남2지구점	8	dv9	cru	c
-맛고을양평해장국	8	cla	c9i	c
-명랑부대찌개&밀키트 화성향남점	8	di2	cxb	c
-복고설렁탕	8	dru	cjs	c
-빅쭌부대찌개	8	c6r	bl8	c
-상신감자탕	8	crz	bpg	c
-선주네한우소머리곰탕	8	e1q	f3e	c
-신의주순대와쭈꾸미	8	ds6	ch4	c
-안심순대국	8	e6d	axn	c
-양평해장국 향남2지구점	8	drb	cr6	c
-엄마가마솥김치전골	8	cyj	ddo	c
-영이네곰탕	8	dvm	cqp	c
-옛고을토종순대국	8	ds5	co6	c
-옛순대국	8	dvy	eye	c
-용이네곱도리탕	8	drn	cul	c
-원주추어탕	8	cpf	bpe	c
-윤가네토종순대국	8	bhn	c2x	c
-저온숙화발효향남감타장뼈해장국왕큰당	8	crc	bfv	c
-조마루감자탕 향남2지구점	8	dpp	cjd	c
-찌개공방 향남점	8	dv9	cru	c
-청국장뜨는날	8	dwk	cs0	c
-청기와24시감자탕	8	drk	cqb	c
-청기와뼈다귀해장국	8	bgx	c1t	c
-최고다국밥 직영점	8	ctk	bsg	c
-칠구네신림동백순대	8	dmq	cem	c
-큰집설렁탕	8	clv	ct2	c
-한그릇뚝딱순대국	8	cg5	brj	c
-한통순대국	8	bz4	cdj	c
-향남한우소머리곰탕	8	edh	bbk	c
-화성수육순대국	8	bh6	c7j	c
-화성토종순대국 향남점	8	cdb	bba	c
-국수나무향남 롯데시네마점	9	dnc	cjk	c
-깡우동 화성향남점	9	dq3	ci4	c
-냉면명가	9	bvq	awu	c
-등촌샤브칼국수 향남점	9	dnc	cjk	c
-마당손칼국수	9	cln	crc	c
-보리네집밥&생삼겹	9	bgx	c1t	c
-봉이네손칼국수	9	e6s	cx9	c
-삼동소바 화성향남점	9	e6g	cow	c
-샤브20	9	dt1	cf0	c
-소담비빔국수	9	bh7	c8f	c
-소바랑 화성향남점	9	cmm	c7j	c
-슬러시칡냉면	9	dqu	cuc	c
-우동야마이루식	9	dlo	cbz	c
-율칼	9	c5q	bo2	c
-일미손칼국수	9	ede	dgr	c
-자금성	9	bfn	c30	c
-장원갑칼국수 화성향남점	9	ea5	db6	c
-정든칼국수	9	dpl	ckl	c
-한신우동 향남2지구점	9	dqo	cfy	c
-향남멸치국수	9	dr7	clg	c
-600식당	10	ds2	gbt	c
-가로등집	10	dpa	cda	c
-갈속집	10	dra	ce5	c
-고깃리88번지 향남2지구점	10	dsd	cq5	c
-고품달	10	dt1	cf0	c
-공단뼈다귀해장국	10	bfp	c6m	c
-광자네	10	cun	bgf	c
-광자네 향남점	10	cu2	bhl	c
-국물에빠진두루치기&꽃피는곱도리탕	10	dw1	csa	c
-김가네매운갈비찜	10	cxh	bf8	c
-김가네부뚜막찌개 향남점	10	dwv	ctp	c
-김동명찌개사랑	10	bh7	c8f	c
-김여사네왕갈비탕	10	dfj	bik	c
-꾸석지 향남2지구점	10	dvq	cro	c
-꿀꿀이꼬치구이	10	dxk	cr2	c
-남해식당	10	bhk	cb5	c
-내안애	10	cz7	c3e	c
-네오푸드	10	dnc	cjk	c
-논두렁우렁쌈밥	10	dmg	cj9	c
-농부의뜰	10	ayh	cmr	c
-늘찬애	10	cbx	boo	c
-다올굴비집	10	ece	d56	c
-단골돼지김치찜	10	dti	cp8	c
-달밤주막	10	dqd	cl1	c
-닭나무집향남 직영점	10	dmq	cem	c
-닭튜브	10	czl	bkd	c
-대도동창	10	c0n	b1w	c
-덮밥석쇠구이	10	dlo	cbz	c
-도담부대찌개	10	dnc	cjk	c
-도래	10	dt2	d3d	c
-도림관	10	ci5	c59	c
-돈필살 향남점	10	dr7	clg	c
-돌아이키친 향남점	10	dvm	cqp	c
-동네불닭발앤막창	10	cs4	bef	c
-동래정 화성향남점	10	ds8	ceo	c
-두껍집 화성향남점	10	ds6	ch4	c
-듬뿍	10	css	bkn	c
-디에스식당	10	dox	cf3	c
-또바기족발보쌈막국수칼국수	10	dw4	cqg	c
-뜰아래	10	b8l	by2	c
-라성돌판오리 향남점	10	dr7	clg	c
-리얼펍 향남점	10	eeb	da4	c
-리틀모어스윗	10	cxn	bgu	c
-맛찜랭킹 향남점	10	csp	bly	c
-맛창고	10	dsv	co2	c
-먹깨비	10	cth	bip	c
-메가푸드 향남점	10	dub	cui	c
-메가혼밥 향남점	10	dub	cui	c
-모닥화로향남 본점	10	e4p	cl8	c
-모토이시 화성향남점	10	dqo	cfy	c
-무리소 향남점	10	bcl	dae	c
-미나다3	10	dvb	cq2	c
-미식에미치다	10	dt9	cv0	c
-바다에서온거북이꼬따오	10	du1	cud	c
-박영균푸드우산식당 향남점	10	dul	cq8	c
-방가네한우정육식당	10	eac	dcz	c
-백돈 화성향남점	10	dw4	cqg	c
-백암진순대국왕뼈해장국	10	c2z	b5c	c
-벤틀리	10	dqd	cl1	c
-별천지식당	10	bf0	c0v	c
-본죽&비빔밥Cafe	10	ds6	ch4	c
-부산돼지국밥	10	eeb	dam	c
-블렌딩마망 향남점	10	crk	bh6	c
-뽁당볶음밥&나혼자카츠나베 향남점	10	dw1	csa	c
-뽕나무골	10	d57	e0t	c
-산드레곤드레	10	dtt	cvb	c
-산해진미	10	crq	bgq	c
-삼시세끼	10	bq9	cpk	c
-서현푸드	10	ecv	da2	c
-소망식당	10	c26	ajn	c
-수리수리	10	cn5	byi	c
-숙성그리들	10	ds2	con	c
-식도락 향남점	10	dvn	cs3	c
-싸릿골감자탕순대국	10	dsg	ct8	c
-씨더블유푸드	10	dti	cp8	c
-아이야미도시락	10	cgi	bka	c
-아지매통금치찜	10	dt1	cqx	c
-아쭈구리	10	dsp	coy	c
-야들야들한보약족발보쌈 향남점	10	ds6	ch4	c
-엉터리무한대패향남 롯데시네마점	10	dnc	cjk	c
-엠지푸드 향남점	10	csp	bly	c
-오라방	10	dq3	ci4	c
-오봉집	10	ds8	ceo	c
-온바ONBAR	10	dnw	cij	c
-와사비	10	bgx	c1t	c
-용화정	10	dc5	bju	c
-우리집밥상	10	dia	cxa	c
-우산식당 향남점	10	dul	cq8	c
-우정실비	10	dvq	cro	c
-울엄니	10	dmg	cj9	c
-월남식당	10	e7g	ise	c
-월남쌈김상사 향남점	10	eel	dfb	c
-월드푸드	10	bh5	c7i	c
-유니즈	10	cz7	c3e	c
-유레카츠	10	dnc	cjk	c
-육대장상신리점	10	cto	bib	c
-육순	10	bhg	ca3	c
-육식대가 향남점	10	dvq	cro	c
-육식사관학교 화성향남점	10	dww	cqs	c
-율고을 향남점	10	c5q	bo2	c
-이엔제이푸드	10	csj	bfb	c
-인성식당	10	bfo	c2z	c
-정가네식당	10	cfm	brc	c
-정다믄유한	10	bj7	cgs	c
-정온에프앤비화성설우정가든지점	10	d12	co6	c
-정직한수산	10	dt6	cqg	c
-정쿡	10	dpl	ckl	c
-제순백반	10	ct4	bf8	c
-제이에스푸드	10	ctg	bh4	c
-종로전집	10	dox	cf3	c
-집밥	10	b8l	c4s	c
-집밥이야기	10	dwm	cuj	c
-짚불항아리돈	10	dt5	cp2	c
-찐고깃집	10	bfu	c7g	c
-철길부산집 향남점	10	dq3	ci4	c
-청춘포차	10	cj8	bak	c
-청풍회관	10	bfo	c5i	c
-총각네식당	10	c7e	bfn	c
-최대패	10	duc	cr0	c
-추억의통골뱅이	10	dsn	cqr	c
-카카오프렌즈향남읍	10	cx9	bk6	c
-카페비니즈	10	cun	bgf	c
-칼퇴근김대리 향남2지구점	10	dq3	ci4	c
-킹윤	10	dr7	clg	c
-통삼국 향남점	10	dra	ce5	c
-팔각도 화성향남점	10	dqo	cfy	c
-팔덕식당 화성향남점	10	cud	bm6	c
-편백회관 향남점	10	d1r	con	c
-포카드 화성향남점	10	dqf	cgs	c
-푸드박스도시락화성 오산점	10	edg	d9s	c
-하길영희네	10	co0	csl	c
-하누가미소	10	ci4	c9h	c
-한끼대접 향남점	10	czn	bif	c
-한끼밥	10	eb5	d6a	c
-한솥도시락 향남2지구점	10	dx3	cst	c
-한잔어때	10	b2i	bzu	c
-한통설렁탕;냉면	10	bz4	cdj	c
-할매솥뚜껑 향남점	10	dsm	cpb	c
-행복한밥상	10	chx	c30	c
-향남명가부대찌개	10	dmg	cj9	c
-향남역한양수자인부동산이은영공인중개사사무소	10	c6j	bhk	c
-향남집밥	10	dru	csz	c
-호맥 화성향남점	10	dq3	ci4	c
-화인정	10	dge	gik	c
-휴게소 화성향남점	10	dvp	cpa	c
-흑돈흑돼지연탄구이	10	cuz	be4	c
-9292양꼬치 향남점	11	cy8	bhx	c
-공룡탕수육앤치킨	11	duz	cur	c
-교동짬뽕 화성점	11	c0q	cda	c
-다와양꼬치	11	dq3	ci4	c
-대포양꼬치	11	dpp	cjd	c
-도화	11	dnw	cij	c
-만리장성	11	bhg	ca3	c
-백리향	11	ckm	bpq	c
-뽕누리	11	c6r	bl8	c
-소운당	11	ds6	ch4	c
-수타면관	11	dsz	cpi	c
-십리양꼬치	11	dw4	cqg	c
-연변소문난양꼬치	11	ct8	bhg	c
-와이앤웍	11	dw4	ctt	c
-윤쉐프중화객잔	11	dtk	cqn	c
-이가원	11	cca	bpv	c
-이거시짬뽕	11	bz4	cdj	c
-장강	11	cqt	bg0	c
-중국성	11	chx	c30	c
-중국집	11	dtb	ctj	c
-청해양꼬치	11	dpp	cjd	c
-칭다오양꼬치	11	bh2	c6i	c
-팔팔반점	11	b8l	by2	c
-향남반점	11	ds2	gbt	c
-향원	11	e8v	ir5	c
-화성양꼬치	11	dqf	cgs	c
-라홍방마라탕 향남2지구점	12	dnw	cij	c
-럭키마라탕	12	dqo	cfy	c
-쌍둥이네마라탕	12	bfn	c22	c
-천사마라탕	12	dpl	ckl	c
-탕화쿵푸마라탕 향남2지구점	12	dpl	ckl	c
-하이탠탠마라탕	12	dqf	cu7	c
-감탄떡볶이 향남2지구점	13	dmq	cem	c
-걸작떡볶이	13	ck9	ba1	c
-고봉민김밥인화성 향남2지구점	13	ds6	ch4	c
-국시앤불백쭈	13	dmg	cj9	c
-김밥매니아	13	dnf	cci	c
-꼬빵이	13	bfn	c22	c
-다우리분식집	13	dqf	cgs	c
-두끼떡볶이 화성향남점	13	dnc	cjk	c
-떡밀밀 향남2지구점	13	don	cfx	c
-마약분식치킨	13	ct0	bjt	c
-봉구스밥버거향남 로데오점	13	dqd	cl1	c
-분식집 향남점	13	cpc	c0v	c
-분식창꼬	13	dt2	bya	c
-불닭발땡초동대문엽기떡볶이 향남2지구점	13	dp5	cea	c
-상신리분식	13	ct4	bf8	c
-샐러리아 향남점	13	ds8	ceo	c
-소로	13	cpx	czf	c
-소코아	13	dsc	cnq	c
-수경왕만두찐빵	13	dln	ciw	c
-스타플러스	13	dr7	clg	c
-신전떡볶이향남 2호점	13	dmq	cem	c
-아빠분식	13	cgi	bka	c
-야미야미꼬마김밥	13	d70	bkl	c
-을찌로국물떡볶이 향남점	13	dva	cti	c
-응큼떡볶이	13	dlo	cbz	c
-진가네	13	e0u	iov	c
-청년다방	13	dnc	cjk	c
-토마토김밥	13	dve	ct2	c
-하길리분식	13	don	cfx	c
-햇살머믄꼬마김밥	13	dua	cpm	c
-향남꼬마김밥	13	dr7	clg	c
-향남락스낵바	13	dra	ce5	c
-향남분식	13	dqf	cgs	c
-강정구의피자생각 향남점	14	dwe	cr1	c
-네오피자 향남점	14	dvq	cq8	c
-노브랜드버거 화성향남점	14	dnw	cij	c
-롯데리아향남2신도시	14	dpl	ckl	c
-맘스터치 롯데시네마점	14	dnc	cjk	c
-반올림피자샵 향남점	14	ds2	cuq	c
-버거킹화성향남DT점	14	e7t	cm4	c
-빅스타피자화성발안공단점	14	b8l	bwj	c
-뽕뜨락피자&쌀닭	14	dv0	crb	c
-사랑해베이글 화성향남점	14	ck9	ba1	c
-송탄진버거	14	dvp	cpa	c
-송탄진버거향남 본점	14	bhk	cb5	c
-자가제빵선명희피자 향남점	14	dwm	cuj	c
-제이더블유푸드스토리	14	dxt	cq9	c
-카페222 향남점	14	dti	cp8	c
-컴포트피자	14	dtx	cpf	c
-토핑몬스터피자 향남점	14	dxb	crz	c
-프랭크버거화성향남 신도시점	14	dmg	cj9	c
-프레드피자 향남점	14	dv1	cua	c
-피자먹다향남 1호점	14	dpp	cjd	c
-금화왕돈까스	15	eb0	d3x	c
-꼰떼포레스타	15	ean	dw7	c
-더아이리쉬펍	15	don	cfx	c
-도로시파스타	15	dw1	csa	c
-돈까스콕센트비어	15	dvt	ct7	c
-동글타코야끼	15	dp5	cea	c
-뚱보아저씨향남1호점 수제돈가스	15	dmq	cem	c
-리상	15	dqf	cgs	c
-메종101	15	ds8	cs5	c
-모던코드	15	dgd	e12	c
-무공돈까스 향남2지구점	15	dqd	cl1	c
-미태리향남 로데오점	15	dpl	ckl	c
-바(태)	15	dqf	cgs	c
-부처네왕돈까스	15	e9c	ip2	c
-브레드앤번	15	b2s	bwb	c
-브로스돈까스	15	dv0	cvq	c
-삐에노스터피드	15	dtn	cof	c
-아뜰리에시즌	15	ds6	ch4	c
-업소명없음	15	dlo	c4p	c
-율브런치카페	15	eex	dah	c
-코지하우스 화성향남점	15	e60	cmf	c
-투파인드피터 화성향남점	15	e78	cxs	c
-한국맥도날드화성향남DT점	15	e6e	czx	c
-훗스테이크	15	dpp	cjd	c
-긴자인도레스토랑	16	dqo	cfy	c
-까몬 화성향남점	16	drs	cpf	c
-넝파타이레스토랑	16	dqf	cgs	c
-머스타이	16	dpl	ckl	c
-모스보이타이	16	dpl	ckl	c
-베트남쌀국수PhoViet	16	bh2	c6i	c
-벳남반미	16	don	cfx	c
-보이타이	16	dpl	ckl	c
-수엠부인도네팔레스토랑	16	dqo	cfy	c
-차타이레드	16	dpl	ckl	c
-푸드하우스	16	edx	dld	c
-향남소담촌	16	dra	ce5	c
-골드한식뷔페	17	a5o	b4a	c
-다다한식뷔페	17	cj8	bak	c
-다담한식뷔페	17	dr8	ff3	c
-대가한식부페	17	bf9	chf	c
-도현한식뷔페	17	dvd	g71	c
-맛깔손한식부페	17	dlp	eir	c
-명륜진사갈비 향남점	17	dr7	clg	c
-백토한식부페	17	dnm	fbs	c
-샤브올데이 화성향남점	17	e5c	d27	c
-서울한식뷔페	17	bi4	bjb	c
-수라연뷔페	17	dpp	gen	c
-수연한식뷔페	17	bn8	cw1	c
-우리한식뷔페	17	e65	fcl	c
-이모네한식부페	17	b88	blc	c
-정담한식뷔페	17	ck9	ba1	c
-정선한식부페	17	ath	cak	c
-정성가득한식부페	17	du4	gdh	c
-정제한식뷔페	17	dkk	ggp	c
-천유향마라향솥&훠궈뷔페 향남점	17	dmq	cem	c
-청화대한식뷔페	17	bfn	c30	c
-쿠우쿠우 향남점	17	dpl	ckl	c
-한가족한식뷔페	17	e48	fat	c
-한두레한식뷔페	17	dsz	eed	c
-한마음한식뷔페	17	blh	cju	c
-행복한식부페	17	bej	cu0	c
-행복한식뷔페	17	e9y	ezq	c
-향남조개구이무한리필	17	ds6	ch4	c
-불날개 안중점	0	2u9	dry	d
-양성곱창	2	1up	csi	d
-그옛날토종닭	3	2d6	dbe	d
-오리사냥	3	ck	ckk	d
-가마치통닭화양지구점	4	2xr	bxi	d
-누구나홀딱반한닭평택화양점	4	3u0	bx9	d
-자담치킨평택화양점	4	3ri	c4o	d
-삼해산약초전시장	6	2vv	dkk	d
-홍익돈까스 안중점	7	3r0	b0t	d
-153포인츠부대찌개 안중점	8	2ux	dm6	d
-바른양곰탕	8	mz	ci3	d
-심家옥가마솥곰탕	8	3r0	b0t	d
-참소머리국밥	8	2bl	d7m	d
-팔복순대국	8	1us	crm	d
-공가네만두랑칼국수	9	23s	d49	d
-엄마손칼국수	9	238	d18	d
-거북식당	10	238	d17	d
-고향의집	10	260	cuc	d
-대반식당	10	2t3	dcw	d
-매일그대와	10	2xr	bxi	d
-밥보다국시	10	lp	cmi	d
-봄날	10	26r	d4d	d
-스마일식당	10	3qm	az2	d
-안채한정식	10	3n4	axr	d
-오리섬	10	2i4	ddd	d
-유가네식당	10	240	d0u	d
-참살이콩이야기	10	1nj	cvt	d
-청담	10	1wc	cts	d
-청담닭개장	10	3r0	b0t	d
-행복한밥상	10	2t1	dpp	d
-현덕식당	10	20i	cw4	d
-만다린	11	1zj	cyz	d
-닭장수김밥화양지구점	13	2xr	bxi	d
-여우애김밥평택화양점	13	3ri	c4o	d
-카페옹달샘	14	2n0	d8p	d
-금화왕돈까스평택 안중점	15	2t1	dpp	d
-도깨비중식카페	15	1sb	c6o	d
-웰스푸드뷔페	17	383	blm	d
+갈비대장	0	3rh	7kl	a
+강화도령밴뎅이회숯불구이	0	49m	7bc	a
+고깃리88번지평택 포승점	0	3s7	7fx	a
+그린갈비명가	0	3fm	a0g	a
+꺼멍도야지	0	3v6	7a3	a
+다래와흑돈	0	3vf	78m	a
+대숲마을	0	3y2	77z	a
+돈가	0	4de	6ip	a
+돌판구이평택옥	0	2tl	79i	a
+리스바베큐	0	41j	7fr	a
+마포숯불갈비	0	3t1	7jh	a
+마포연탄구이	0	3sd	7mf	a
+무리소서 평택점	0	460	7q2	a
+무쇠쫄갈비 포승점	0	3s2	7fl	a
+미채원	0	1zb	899	a
+바른고기정돈	0	3sw	7j0	a
+별난뒷고기	0	2wd	76o	a
+산청숯불갈비	0	3h0	9w9	a
+삼정	0	3qq	at1	a
+석정이랑돼지랑	0	55k	b8w	a
+소동네돼지마을	0	49b	79f	a
+숯솥의돼지	0	49i	7am	a
+신토불이푸줏간	0	3ws	7e1	a
+실버경	0	3vx	79m	a
+연청갈비살	0	3c1	a17	a
+연탄생갈비포승점 해운대	0	45n	7cu	a
+옛날돼지찌개	0	4b1	7am	a
+오리품은돼지바베큐	0	405	7ei	a
+온누리식당	0	3i6	9wo	a
+우도갈비막국수	0	4ao	781	a
+우메골	0	4no	725	a
+우미관화로구이	0	3wh	78s	a
+유경이네막창뒷고기	0	3tp	7d3	a
+참수원갈비	0	3o5	92b	a
+토담가든	0	um	9na	a
+통돼지생구이	0	3gm	a7p	a
+판자집	0	3xm	778	a
+포승냉삼집	0	3sf	7jw	a
+풍천장어&고기	0	3j9	adn	a
+하늘정농원	0	2qt	8pd	a
+한가네숯불갈비 포승점	0	3rf	7fy	a
+내기사육회	1	3mp	9bc	a
+포승회관정육식당	1	3x6	78c	a
+한우푸줏간	1	1ub	85k	a
+몬스터곱창 포승점	2	3s7	7e6	a
+한양곱창	2	3ui	7h3	a
+황소부추곱창	2	3r6	7cs	a
+30년불멸의닭발평택 포승점	3	47l	6xm	a
+명문닭발	3	3wx	7av	a
+오닭꼬치비어룸	3	415	7cg	a
+이가오리정	3	s1	9ds	a
+전통춘천닭갈비	3	3zl	7dh	a
+효자오리바베큐 포승점	3	3xw	74n	a
+60계치킨평택 포승점	4	3tu	76y	a
+가마치통닭	4	3zp	789	a
+가수최명찬옛날통닭	4	30e	76v	a
+계림마을치킨천국 포승점	4	3x9	7f5	a
+계림마을치킨천국포승 2호점	4	1qx	86x	a
+교촌치킨포승 1호점	4	3wz	7ee	a
+굽네치킨 포승점	4	3xw	74n	a
+기영이숯불두마리치킨평택 포승점	4	3zf	7ez	a
+꾸부라꼬숯불두마리치킨 포승점	4	3y6	77x	a
+노랑통닭 포승점	4	3sg	7i3	a
+누구나홀닭반한닭 포승점	4	3sh	7gm	a
+대관령참숯전기통닭구이	4	3xw	74n	a
+맥켄치킨호프	4	4de	6ip	a
+멕시카나치킨 포승점	4	41c	7d2	a
+박군치킨 포승점	4	3sr	7jp	a
+보드람치킨 포승점	4	3vs	7e9	a
+비버스치킨닭개장	4	2yv	78t	a
+비비큐치킨 포승점	4	3z4	7tp	a
+비에이치씨포승공단점	4	3uo	7cf	a
+새로미통닭	4	1vl	7kr	a
+옛날장터치킨 포승점	4	3te	7in	a
+옛날통닭 포승점	4	3zr	7b2	a
+지코바숯불치킨	4	41j	7fr	a
+처갓집양념치킨 포승점	4	3zp	7ow	a
+춘업순대국	4	3z4	77b	a
+치킨 명지	4	30t	9va	a
+치킨과바람피자평택 포승점	4	3rw	7jp	a
+치킨퐁 포승점	4	2wd	76o	a
+페리카나치킨포승체인점	4	3he	a5y	a
+푸라닭평택 포승점	4	402	7br	a
+훌랄라참숯바베큐	4	3g6	a3e	a
+훌랄라참숯치킨평택포승공단점	4	2wd	76o	a
+가장맛있는족발 포승점	5	3rw	7f6	a
+고잔골한방보쌈	5	2t0	78o	a
+귀한족발평택 포승점	5	3ts	7du	a
+기와집보쌈	5	3nd	7cp	a
+명인삼삼족발	5	3z8	71j	a
+싸움의고수평택 포승점	5	3tu	76y	a
+완미족발연합진흥 포승점	5	476	5ug	a
+원할머니보쌈족발평택포승 배달점	5	3ml	7ae	a
+일왕족발	5	3gn	a47	a
+전통한방왕족발 포승점	5	3pw	7f6	a
+153코다리네	6	40l	760	a
+건강민물매운탕	6	3bu	a2b	a
+고향아구찜	6	3rx	7h0	a
+공단회센타	6	3zs	7er	a
+김영희강남동태찜.탕. 포승점	6	4ct	7go	a
+도곡민물매운탕	6	4c4	7lj	a
+란횟집	6	4d2	7hk	a
+백마강장어	6	sh	9ce	a
+봉골수산	6	3z4	7tp	a
+산촌신쭈꾸미평택 포승점	6	3pw	7a9	a
+숙연화꽃게장	6	3ue	b68	a
+싱글벙글복어	6	3wx	75o	a
+용궁횟집	6	3pw	7a9	a
+자매홍어찜	6	1pd	875	a
+전망대	6	1um	7cs	a
+참치앤스시앤활어	6	1qx	86x	a
+천하장어	6	3gl	9z6	a
+청정해	6	1uh	7eg	a
+캠핑조개	6	3qu	772	a
+포승수산	6	3o4	7av	a
+한길쭈꾸미	6	460	7q2	a
+항만회가든	6	c9	9vd	a
+해물후루룩수산	6	408	7c5	a
+화덕품은생선구이	6	3va	764	a
+황제아구찜	6	1w2	814	a
+계유글로벌스포츠	7	3r1	78r	a
+돈's돈스	7	3xw	74n	a
+리스키친	7	41j	7fr	a
+소래포구	7	3sd	7g8	a
+스시롤	7	3x1	7a6	a
+오마카세참치 전문점	7	3t0	7hn	a
+24시뼈해장국 해운대	8	2zi	78i	a
+경복궁삼계탕평택 포승점	8	430	88f	a
+국진옥순대	8	3yt	76d	a
+노걸대감자탕&짜글이	8	3x6	78c	a
+놀부부대찌개삼겹본능 포승점	8	3pw	7a9	a
+다온다감자탕	8	1qx	86x	a
+동네병천순대국	8	59n	5jj	a
+두번먹는명인김치찜평택 포승점	8	47l	6xm	a
+땅스부대찌개 포승점	8	3vp	7bq	a
+마장동토종순대국	8	1u2	7zq	a
+마장동토종순대국평택 본점	8	1qd	80t	a
+방일해장국서 평택점	8	3o5	8it	a
+배불리찌개랑통큰감자탕	8	3mt	7bp	a
+본가참순대	8	3i6	9wo	a
+빅쭌부대찌개 포승점	8	1qx	86x	a
+산더미미성국밥	8	3gn	a47	a
+서래추어탕	8	348	9o2	a
+서울곰탕	8	3vk	8n2	a
+신저팔계순대국	8	3vh	7ge	a
+아대구해장국	8	1u2	7zq	a
+양주골미나리국밥평택 포승점	8	4gl	7a9	a
+얼큰이뼈해장국	8	3us	8xo	a
+오대감진곰탕	8	4am	78u	a
+왕골남서문장작불곰탕	8	3xc	8rm	a
+유장춘닭개장	8	45x	7hp	a
+이가감자탕	8	3zp	73d	a
+이부자감자탕	8	3zv	76g	a
+전주콩나물해장국	8	3kx	9k8	a
+전주현대옥 포승점	8	3tu	7fk	a
+착한국밥[] 포승점	8	3nd	7cp	a
+천리향샤브샤브	8	422	7cj	a
+포승남원추어탕	8	4a7	7im	a
+한뚝수육국밥 포승점	8	3mt	7bp	a
+홍익궁중전통육개장서평택 포승점	8	3z4	77b	a
+힘찬추어탕	8	3mt	7bp	a
+국수집	9	1t4	7z2	a
+김가네칼국수	9	3vp	7bq	a
+깡우동 포승점	9	3tu	76y	a
+등촌샤브칼국수	9	3rk	7gb	a
+맛있는국수집	9	3u3	7hd	a
+미정국수0410평택 포승점	9	3tj	7cn	a
+봉평막국수랑코다리	9	1to	84c	a
+서해국수	9	3xw	74n	a
+속풀이우동	9	40l	760	a
+신촌손수제비&칡냉면	9	3su	7hb	a
+장안칼국수	9	1qz	85c	a
+청담면옥	9	3qi	7er	a
+청송칡냉면	9	3xw	74n	a
+홍두께식당	9	1v4	7ev	a
+가로수	10	4ao	781	a
+가마솥진곰탕선지해장국	10	1rm	81h	a
+개성집	10	3sv	8uh	a
+경포식당	10	3os	9c9	a
+계양동태탕.동태찜	10	3xc	79x	a
+고깃집	10	3sf	7jw	a
+고짚평택 포승점	10	3ks	9ji	a
+공감	10	468	8ci	a
+김씨네 포승점	10	3bt	9yj	a
+꺼꾸잽이초장집평택 포승점	10	45n	7cu	a
+꼬치에미친자	10	3yy	7et	a
+나누리정맛집	10	33w	9rg	a
+나들목	10	3va	764	a
+누나네식당	10	411	734	a
+다래복	10	5ea	az2	a
+다온	10	3lr	9gt	a
+닥앤돈스평택 포승점	10	3xw	74n	a
+단밤포차	10	4da	6ip	a
+닭튀고 포승점	10	3w3	7au	a
+더테라스278	10	40a	b9n	a
+덮밥과찌개로	10	4da	6ip	a
+도담푸드	10	2tf	76v	a
+도도한집	10	3z4	77b	a
+도현식당	10	1u2	7zr	a
+동백정	10	4ct	7go	a
+돼지머리족발집중국식	10	3si	7dx	a
+돼지삼겹살	10	3ym	7e6	a
+두레박	10	4g1	78o	a
+두레박식당	10	1uh	7eg	a
+두우리	10	3vy	73k	a
+두찜평택 포승점	10	40u	7bq	a
+뚱이네	10	3wa	7fd	a
+리화	10	5u2	a0o	a
+마니또	10	41j	7fr	a
+마당골	10	47l	6xm	a
+마장동육부장 포승점	10	3u9	74p	a
+머거보까	10	3yl	7f1	a
+머꼬갈까	10	3zp	7ow	a
+먹꼬.또먹꾸	10	41b	775	a
+메인스트리트	10	1vd	81w	a
+명성식당	10	hc	9rb	a
+명희네밥집	10	4dk	6ze	a
+무한도전	10	3y6	79z	a
+미가락 포승점	10	41c	7d2	a
+미국가주우육면	10	3qu	7fw	a
+미채원푸드	10	1ox	83n	a
+바로덮밥바로파스타	10	3zy	73y	a
+바른맛푸드	10	4d2	7hk	a
+바른맛푸드2	10	4d2	7hk	a
+박가네	10	4b0	7gh	a
+반값소금강산찌개삼겹	10	3yt	76d	a
+보리밭	10	3xw	74n	a
+본우리집밥코스트코평택디포점	10	23o	844	a
+본죽	10	3ys	7fh	a
+불맛일번지	10	3zy	73y	a
+사계절식당서 평택점	10	3q6	946	a
+사샤	10	3yg	7fp	a
+삼겹시대 포승점	10	3xv	72c	a
+삼보해	10	lr	9dt	a
+상록회관 포승점	10	3u9	74p	a
+샤롯캐슬호텔	10	2yk	759	a
+서아네부대찌개	10	3xm	79r	a
+서울식당	10	1rm	7zr	a
+서평택뼈다귀해장국	10	ey	9r2	a
+서해한식당	10	1qx	86x	a
+석정	10	47l	6xm	a
+설우정 포승점	10	3xv	72c	a
+소담식당	10	3zp	7ow	a
+솔솔한식	10	41j	7fr	a
+송정식당	10	3ks	9ji	a
+순두부마을	10	415	7cg	a
+순창밥상	10	4a4	74u	a
+신영가든	10	t7	9ir	a
+신이남식당	10	1ve	7ir	a
+신화기사식당	10	4bl	7pw	a
+아구듬뿍&알곤마니 포승점	10	3xw	74n	a
+아름;담다	10	3u0	7ag	a
+아름다운한식	10	42f	7ca	a
+아름밥상	10	30e	76v	a
+아현동포차	10	30v	9vb	a
+엠	10	3zp	789	a
+여기;우리	10	30p	9r4	a
+연지네밥집	10	40l	760	a
+연탄구이랑야식	10	1u2	85r	a
+연합진흥서해회관	10	476	5ug	a
+예담초두부	10	40p	77m	a
+예동이네	10	33w	9rg	a
+옛날두부촌	10	3x8	7am	a
+옛사랑	10	3v5	7a2	a
+오구식당	10	3bu	a2b	a
+오다가다	10	3tg	7ft	a
+옥함지박	10	4ei	6zo	a
+용담리구이구이	10	3ud	7co	a
+우리내식당	10	4aa	75u	a
+우리식당	10	2tm	6r5	a
+원정닭볶음탕	10	4c3	75t	a
+원정맛집	10	4ar	774	a
+유전	10	1tp	860	a
+유정찌개마을	10	3xw	74n	a
+육심당백석찌개마을 포승점	10	3q7	7ey	a
+은옥이네밥집	10	57s	5pb	a
+이대감양푼이생태랑동태랑	10	3op	7ag	a
+장모님닭개장	10	1to	84c	a
+장터지짐이	10	2wd	76o	a
+전주식당	10	3tp	bad	a
+제일가든	10	10p	acs	a
+조선계	10	2wd	76o	a
+조선왕갈비탕	10	49i	7am	a
+종가집보리밥	10	47l	6xm	a
+주박사네왕족발보쌈	10	3p4	7bh	a
+지우네집	10	3bu	a2b	a
+지원이네포차	10	3o4	7av	a
+진해식당	10	4gd	799	a
+진흥식당	10	1tw	7eu	a
+찌개덕후 포승점	10	3o5	92b	a
+찜생찜사	10	3pd	awx	a
+참도토리묵밥집	10	47l	6xm	a
+챔피온푸드	10	41j	7fr	a
+청궁염소탕	10	4c8	7y9	a
+청솔가든	10	4i2	bg8	a
+최네집 안중점	10	3o4	93b	a
+케이제이올바른푸드	10	3ps	7fv	a
+코업호텔	10	2w7	750	a
+태산대패	10	1ta	851	a
+테론	10	2zh	752	a
+포내미꼬들살	10	2am	8ne	a
+포승翠:미도리	10	4dg	72q	a
+포승식당	10	2wy	760	a
+포승옥	10	3p6	7fo	a
+풍미식당	10	3p5	78k	a
+필러포스트	10	44i	89x	a
+하야미	10	3n1	9mu	a
+한그릇	10	1zb	899	a
+한방초록	10	45x	7g4	a
+한솥도시락포승공단점	10	30e	76v	a
+할미찌개	10	3zv	76g	a
+함지박식당	10	3x4	72s	a
+해군２함대사령부	10	508	5p9	a
+해물나라	10	58g	5mw	a
+해송식당	10	1vl	7gz	a
+행랑채	10	1v7	7hn	a
+행랑채	10	1ox	83n	a
+행복한잉어빵	10	40u	7bq	a
+형국이네	10	3bt	9yj	a
+혜오	10	3v4	828	a
+호성식당;호성식당1	10	1y7	82e	a
+홍가네송탄부대찌개	10	2g1	93j	a
+홍가전	10	3v5	7a2	a
+화솔채	10	3gn	a47	a
+후니드피엘에스 평택점	10	eq	9cj	a
+훈식	10	3tl	7hp	a
+희곡농원	10	411	734	a
+길림성	11	3ml	7ae	a
+다룡짬뽕	11	1to	84c	a
+대룡반점	11	1q4	832	a
+대성양꼬치	11	3xy	79k	a
+미가반점	11	3d1	9za	a
+미니양꼬치	11	3xv	7a7	a
+미도차이나	11	3p5	78k	a
+백년부양꼬치	11	3ud	7hz	a
+북경	11	1nu	83t	a
+샤오바오우육면 포승점	11	3wk	74m	a
+소위오리목 포승점	11	3wk	7ce	a
+시드니램하우스	11	3on	9b3	a
+양자강 포승점	11	1w1	7xh	a
+엄마탕수육	11	2si	790	a
+영락	11	2yv	78t	a
+와짬뽕	11	3gn	a47	a
+우성반점	11	1sz	7yd	a
+일품참숯양꼬치	11	3xv	7a7	a
+자금성	11	3tz	7iv	a
+중국집본가 본점	11	3zf	72s	a
+짬뽕의신화	11	3zl	7ap	a
+짬뽕지존 포승점	11	3tu	76y	a
+채움양꼬치	11	411	734	a
+청해루	11	48q	74r	a
+풍문양꼬치	11	405	7d3	a
+해일가	11	4p8	5e2	a
+허헉오리	11	3si	7dx	a
+호야루	11	3u0	7ag	a
+황제짜장	11	3tu	76y	a
+놀부마라탕	12	3v6	7cv	a
+마녀마라	12	3vk	7hq	a
+마라순코우마라탕	12	3u2	7cw	a
+미미마라 포승점	12	41z	7d7	a
+탕화쿵푸마라탕 포승점	12	3y3	7e4	a
+7942튀김꼬치	13	40z	7dn	a
+교동분식	13	4sz	5ig	a
+금자옛날떡볶이 포승점	13	3w0	7en	a
+김밥나라 포승점	13	3xj	7fs	a
+김밥천국포승 본점	13	3s0	7dr	a
+내기리김밥촌	13	3gs	a52	a
+또치분식	13	3z8	71j	a
+뛰는김밥나는분식	13	4de	6ip	a
+백프로김밥	13	47l	6xm	a
+소담분식	13	3te	7in	a
+소풍분식	13	2zi	78i	a
+신김밥 포승점	13	3pj	7ff	a
+예만두	13	3r6	7cs	a
+유가네김밥	13	3d3	a2p	a
+장호덕손만두 포승점	13	3wa	7fd	a
+조이분식	13	2uh	768	a
+쫄면집	13	30e	76v	a
+파파분식	13	1to	84c	a
+포승오뎅	13	3v6	7cv	a
+핑계식당	13	3tp	bad	a
+햇살이네	13	31m	9se	a
+노브랜드버거평택 포승점	14	3ro	7dx	a
+도토리와소나무	14	3o5	8it	a
+롯데리아평택 포승점	14	3r6	7cs	a
+맘스터치 포승점	14	3tu	7cf	a
+맘스터치평택해군점	14	4sz	5ig	a
+반올림피자샵 포승점	14	42l	7cr	a
+수피자 포승점	14	428	774	a
+오구쌀피자 도곡점	14	3x5	7eq	a
+이정남피자	14	2zi	78i	a
+청년피자 포승점	14	3rr	7ke	a
+쵸리마마	14	3ym	7e6	a
+피자닭터 포승점	14	40f	7ch	a
+피자엠소마평택 포승점	14	4ch	6zd	a
+한입과일평택 포승점	14	3zb	78i	a
+다빈치캣	15	41v	77c	a
+돈까스회관 포승점	15	3v5	7a2	a
+모레아트티	15	3xw	7ay	a
+모이라이카페평택항홍보관점	15	2gt	7i0	a
+몬테비안코	15	1ia	7kf	a
+숯불케밥	15	3ur	7d6	a
+옛날돈까스	15	3m3	8f3	a
+이흐라스	15	3z1	79d	a
+잠잠	15	3xc	7bd	a
+지오비스 평택지점	15	47q	84c	a
+타코모리 포승점	15	3xw	74n	a
+형제떡갈비돈까스	15	41j	7fr	a
+레샤	16	3yr	79k	a
+마를린	16	3w0	7en	a
+베트남쌀국수	16	3sr	7jp	a
+일번가포차&고기	16	405	7ei	a
+제믹스	16	417	78m	a
+도담한식부페 2호점	17	299	7kr	a
+만나웰빙한식뷔페	17	199	7po	a
+명륜진사갈비평택 포승점	17	3h0	9w9	a
+미가한식뷔페	17	rz	9cc	a
+서해수산민물장어무한리필	17	3r1	78r	a
+솔마루한식뷔페	17	2wd	76o	a
+웰빙한식뷔페	17	3c	amg	a
+최고네한식뷔페 포승점	17	4d9	7v8	a
+항만한식부페	17	0	amv	a
+효성한식부페	17	3ml	7ae	a
+갈비명가	0	d57	e4b	b
+계룡숯불닭갈비	0	dr6	crn	b
+고반식당 화성향남점	0	dru	cjs	b
+금산돈	0	cu5	fh7	b
+김충기꽃삼겹 향남점	0	dum	cvm	b
+담원갈비	0	bw8	azy	b
+드림랜드거창숯불쪽갈비	0	dt1	cf0	b
+디와이푸드	0	dva	cti	b
+램하우스	0	dox	cf3	b
+마포소금구이	0	e2e	cyd	b
+먹을터고기와찌개	0	by7	cdw	b
+무쇠쫄갈비 향남점	0	dw6	cru	b
+배실장고깃간	0	czl	bkd	b
+백년손님서서갈비 향남점	0	dl8	ehm	b
+비남가든	0	c1f	b2u	b
+사발고기	0	dmq	cem	b
+살살녹소 향남점	0	e6z	cuo	b
+상록회관연탄구이 향남점	0	e74	ct4	b
+선희네집	0	ds6	ch4	b
+섬집칼국수아구불고기 화성향남점	0	e72	cto	b
+성화네삼겹살	0	ctv	bge	b
+소곱한술	0	don	cfx	b
+소랑돼지랑	0	ds4	ct2	b
+소소한숯불갈비 향남점	0	dru	cjs	b
+신수원갈비	0	cca	bpv	b
+안산갈매기	0	b7o	bvs	b
+양화양갈비	0	dqo	cfy	b
+예감쪽갈비	0	dsa	cqi	b
+예향정	0	dnc	cjk	b
+용갈비	0	dqf	cgs	b
+우가든참숯소갈비 향남점	0	dq3	ci4	b
+우도석갈비&막국수	0	ecg	d8u	b
+유림생고기	0	c9o	c4e	b
+육갑	0	cza	bik	b
+육갑분점	0	ec4	d8v	b
+육미정육	0	dqm	cth	b
+육칠이 향남점	0	dvo	cto	b
+육회한녀석들	0	dw4	cqg	b
+일가양다리양갈비 전문점	0	czi	blj	b
+장수촌	0	du8	ctx	b
+쟁반집8292 화성향남점	0	dts	cpt	b
+제암종가집가든	0	e7n	ax1	b
+제주도야지	0	dr7	clg	b
+제줏간 화성향남점	0	dpa	cda	b
+진솔한우장어	0	edw	dff	b
+짚신매운갈비찜 향남점	0	dqo	cfy	b
+쪽찌	0	dq3	ci4	b
+철뚝집	0	bj7	cgs	b
+철뚝집 향남점	0	dvz	cqw	b
+통큰아재삼겹살	0	cud	bm6	b
+평상집	0	eej	dew	b
+하남돼지집 향남점	0	ds6	ch4	b
+한마음정육식당화성 향남2지구점	0	dmq	cem	b
+행복나루	0	eer	edu	b
+호랑이갈비찜	0	dsn	csd	b
+황소곱집	0	dq3	ci4	b
+농장정육식당	1	cjl	cfh	b
+베스트생갈비찜&찜닭	1	ecg	d8u	b
+육미정육식당	1	dqm	cth	b
+육회말투아웃	1	dpp	cjd	b
+육회바른연어 향남2지구점	1	dpl	ckl	b
+육회천지	1	dq3	ci4	b
+이차돌 화성향남점	1	dq3	ci4	b
+현방오백소갈비살	1	dt1	cf0	b
+개성곱창 향남점	2	dty	cqv	b
+고대생막창 향남점	2	ds6	ch4	b
+대한미소황소곱창	2	dt1	ctf	b
+만수곱창	2	bfo	c5i	b
+우곱창	2	dvq	cro	b
+닭발굽는청년	3	ee8	d95	b
+닭한마리	3	dvb	cq2	b
+더꼬치다	3	dx8	cse	b
+정든닭발	3	dq7	c6s	b
+참마시찌춘천닭갈비	3	crq	be4	b
+최강닭발	3	ee6	d5s	b
+60계치킨경기향남 신도시점	4	dqf	cgs	b
+가마치통닭 화성향남점	4	dsc	c0x	b
+교촌치킨 향남2지구점	4	ds6	ch4	b
+깻잎두마리치킨	4	edi	d4m	b
+꾸브라꼬숯불두마리치킨	4	dun	cu2	b
+네네치킨 향남점	4	drn	cul	b
+노랑통닭	4	dqf	cgs	b
+누나홀닭 향남점	4	dw2	cpj	b
+다사랑 상신점	4	d01	bkp	b
+두레통닭화성 상신점	4	cpc	c0v	b
+또봉이통닭화성하길점	4	dt2	d3d	b
+또봉이통닭화성향남 상신점	4	cu1	bg2	b
+맥켄치킨	4	bh2	c6i	b
+멕시카나 향남2지구점	4	dve	ct2	b
+멕시카나 향남점	4	eek	d96	b
+뭐꼬뭐꼬향남지사	4	cto	bfq	b
+봉구야	4	dq7	c6s	b
+비비큐치킨향남 부영점	4	dg9	d62	b
+비비큐향남 상신점	4	cy8	bhx	b
+비에이치씨 향남2지구점	4	dw1	csa	b
+비에이치씨치킨향남 상신점	4	cxx	bfs	b
+신통치킨	4	bgx	c1t	b
+신통치킨 상신점	4	cgi	bka	b
+왕갑부옛날통닭	4	cdz	bt5	b
+왕서방피자치킨	4	b8m	bzj	b
+인생닭강정 향남점	4	dei	ctw	b
+자담치킨 향남2지구점	4	duv	crr	b
+진미통닭집	4	dtx	cpf	b
+처갓집양념치킨향남2점	4	cth	bs3	b
+청해푸드	4	dwi	cqn	b
+통닭싸롱옛날통닭	4	eej	dld	b
+티기고비비고	4	di2	cxb	b
+페리카나 향남2지구점	4	dv0	cza	b
+푸라닭화성향남 1호점	4	dtn	cof	b
+홍희통닭 향남점	4	cdb	bba	b
+훌랄라참숯치킨 향남2지구점	4	dxp	cqo	b
+가장맛있는족발 향남2지구점	5	dqo	cfy	b
+강씨가문의족발 향남점	5	dte	cpo	b
+마왕족발 화성향남점	5	dsv	cuy	b
+반값족발 향남점	5	cxh	bf8	b
+우이동족발향남 직영점	5	dri	css	b
+육감만족 향남점	5	ds6	ch4	b
+족발꾼향남 로데오점	5	dqd	cl1	b
+감탄회수산	6	cug	bgr	b
+기장산꼼장어	6	don	cfx	b
+김명자낙지마당 향남점	6	csr	bmd	b
+김사부아구찜	6	drn	cul	b
+노천민물장어 향남점	6	dnw	cij	b
+문어집	6	dqo	cfy	b
+삼부자활어시장	6	dnf	cci	b
+송담게장곤드레향남	6	clr	c6h	b
+싱싱농장	6	ed9	e67	b
+싱싱회종합어시장	6	ds8	ceo	b
+썸타는쭈꾸미	6	dqo	cfy	b
+어부네코다리조림 향남점	6	clr	c6h	b
+인기명 화성향남점	6	dnw	cij	b
+자연수산	6	dpa	cda	b
+장수추어매운탕	6	cbq	bnr	b
+쭈꾸미도사	6	dq3	ci4	b
+청해회집	6	dwi	cqn	b
+최고복집	6	dpa	cda	b
+최선생바다민물장어구이	6	dpp	cjd	b
+춤추는장어	6	dnp	ced	b
+택이네조개전골플러스	6	dnp	ced	b
+고선생한접시참치	7	dpp	cjd	b
+담	7	dr7	clg	b
+도원참치	7	dnc	cjk	b
+도이제	7	d1i	cpa	b
+백호참치	7	dpa	cda	b
+생마차 화성향남점	7	don	cfx	b
+쇼쿠지 향남점	7	dmg	cj9	b
+스시노칸도 향남점	7	dru	cjs	b
+스시선	7	dnw	cij	b
+제이1953	7	dqf	cgs	b
+최고당돈가스 향남2지구점	7	dr7	clg	b
+한참치	7	dpl	ckl	b
+향참치초밥	7	clr	c6h	b
+호박꽃 향남점	7	du7	cve	b
+회담	7	duc	cr0	b
+휴이나리스시	7	dw2	cpj	b
+25시해장국	8	e83	it4	b
+경성한우국밥	8	dq3	ci4	b
+김치찌개미화식당	8	dve	crg	b
+김치찌개미화식당향남제약공단점	8	bfn	c30	b
+내고향감자탕	8	du1	con	b
+땅스부대찌개 향남2지구점	8	dv9	cru	b
+맛고을양평해장국	8	cla	c9i	b
+명랑부대찌개&밀키트 화성향남점	8	di2	cxb	b
+복고설렁탕	8	dru	cjs	b
+빅쭌부대찌개	8	c6r	bl8	b
+상신감자탕	8	crz	bpg	b
+선주네한우소머리곰탕	8	e1q	f3e	b
+신의주순대와쭈꾸미	8	ds6	ch4	b
+안심순대국	8	e6d	axn	b
+양평해장국 향남2지구점	8	drb	cr6	b
+엄마가마솥김치전골	8	cyj	ddo	b
+영이네곰탕	8	dvm	cqp	b
+옛고을토종순대국	8	ds5	co6	b
+옛순대국	8	dvy	eye	b
+용이네곱도리탕	8	drn	cul	b
+원주추어탕	8	cpf	bpe	b
+윤가네토종순대국	8	bhn	c2x	b
+저온숙화발효향남감타장뼈해장국왕큰당	8	crc	bfv	b
+조마루감자탕 향남2지구점	8	dpp	cjd	b
+찌개공방 향남점	8	dv9	cru	b
+청국장뜨는날	8	dwk	cs0	b
+청기와24시감자탕	8	drk	cqb	b
+청기와뼈다귀해장국	8	bgx	c1t	b
+최고다국밥 직영점	8	ctk	bsg	b
+칠구네신림동백순대	8	dmq	cem	b
+큰집설렁탕	8	clv	ct2	b
+한그릇뚝딱순대국	8	cg5	brj	b
+한통순대국	8	bz4	cdj	b
+향남한우소머리곰탕	8	edh	bbk	b
+화성수육순대국	8	bh6	c7j	b
+화성토종순대국 향남점	8	cdb	bba	b
+국수나무향남 롯데시네마점	9	dnc	cjk	b
+깡우동 화성향남점	9	dq3	ci4	b
+냉면명가	9	bvq	awu	b
+등촌샤브칼국수 향남점	9	dnc	cjk	b
+마당손칼국수	9	cln	crc	b
+보리네집밥&생삼겹	9	bgx	c1t	b
+봉이네손칼국수	9	e6s	cx9	b
+삼동소바 화성향남점	9	e6g	cow	b
+샤브20	9	dt1	cf0	b
+소담비빔국수	9	bh7	c8f	b
+소바랑 화성향남점	9	cmm	c7j	b
+슬러시칡냉면	9	dqu	cuc	b
+우동야마이루식	9	dlo	cbz	b
+율칼	9	c5q	bo2	b
+일미손칼국수	9	ede	dgr	b
+자금성	9	bfn	c30	b
+장원갑칼국수 화성향남점	9	ea5	db6	b
+정든칼국수	9	dpl	ckl	b
+한신우동 향남2지구점	9	dqo	cfy	b
+향남멸치국수	9	dr7	clg	b
+600식당	10	ds2	gbt	b
+가로등집	10	dpa	cda	b
+갈속집	10	dra	ce5	b
+고깃리88번지 향남2지구점	10	dsd	cq5	b
+고품달	10	dt1	cf0	b
+공단뼈다귀해장국	10	bfp	c6m	b
+광자네	10	cun	bgf	b
+광자네 향남점	10	cu2	bhl	b
+국물에빠진두루치기&꽃피는곱도리탕	10	dw1	csa	b
+김가네매운갈비찜	10	cxh	bf8	b
+김가네부뚜막찌개 향남점	10	dwv	ctp	b
+김동명찌개사랑	10	bh7	c8f	b
+김여사네왕갈비탕	10	dfj	bik	b
+꾸석지 향남2지구점	10	dvq	cro	b
+꿀꿀이꼬치구이	10	dxk	cr2	b
+남해식당	10	bhk	cb5	b
+내안애	10	cz7	c3e	b
+네오푸드	10	dnc	cjk	b
+논두렁우렁쌈밥	10	dmg	cj9	b
+농부의뜰	10	ayh	cmr	b
+늘찬애	10	cbx	boo	b
+다올굴비집	10	ece	d56	b
+단골돼지김치찜	10	dti	cp8	b
+달밤주막	10	dqd	cl1	b
+닭나무집향남 직영점	10	dmq	cem	b
+닭튜브	10	czl	bkd	b
+대도동창	10	c0n	b1w	b
+덮밥석쇠구이	10	dlo	cbz	b
+도담부대찌개	10	dnc	cjk	b
+도래	10	dt2	d3d	b
+도림관	10	ci5	c59	b
+돈필살 향남점	10	dr7	clg	b
+돌아이키친 향남점	10	dvm	cqp	b
+동네불닭발앤막창	10	cs4	bef	b
+동래정 화성향남점	10	ds8	ceo	b
+두껍집 화성향남점	10	ds6	ch4	b
+듬뿍	10	css	bkn	b
+디에스식당	10	dox	cf3	b
+또바기족발보쌈막국수칼국수	10	dw4	cqg	b
+뜰아래	10	b8l	by2	b
+라성돌판오리 향남점	10	dr7	clg	b
+리얼펍 향남점	10	eeb	da4	b
+리틀모어스윗	10	cxn	bgu	b
+맛찜랭킹 향남점	10	csp	bly	b
+맛창고	10	dsv	co2	b
+먹깨비	10	cth	bip	b
+메가푸드 향남점	10	dub	cui	b
+메가혼밥 향남점	10	dub	cui	b
+모닥화로향남 본점	10	e4p	cl8	b
+모토이시 화성향남점	10	dqo	cfy	b
+무리소 향남점	10	bcl	dae	b
+미나다3	10	dvb	cq2	b
+미식에미치다	10	dt9	cv0	b
+바다에서온거북이꼬따오	10	du1	cud	b
+박영균푸드우산식당 향남점	10	dul	cq8	b
+방가네한우정육식당	10	eac	dcz	b
+백돈 화성향남점	10	dw4	cqg	b
+백암진순대국왕뼈해장국	10	c2z	b5c	b
+벤틀리	10	dqd	cl1	b
+별천지식당	10	bf0	c0v	b
+본죽&비빔밥Cafe	10	ds6	ch4	b
+부산돼지국밥	10	eeb	dam	b
+블렌딩마망 향남점	10	crk	bh6	b
+뽁당볶음밥&나혼자카츠나베 향남점	10	dw1	csa	b
+뽕나무골	10	d57	e0t	b
+산드레곤드레	10	dtt	cvb	b
+산해진미	10	crq	bgq	b
+삼시세끼	10	bq9	cpk	b
+서현푸드	10	ecv	da2	b
+소망식당	10	c26	ajn	b
+수리수리	10	cn5	byi	b
+숙성그리들	10	ds2	con	b
+식도락 향남점	10	dvn	cs3	b
+싸릿골감자탕순대국	10	dsg	ct8	b
+씨더블유푸드	10	dti	cp8	b
+아이야미도시락	10	cgi	bka	b
+아지매통금치찜	10	dt1	cqx	b
+아쭈구리	10	dsp	coy	b
+야들야들한보약족발보쌈 향남점	10	ds6	ch4	b
+엉터리무한대패향남 롯데시네마점	10	dnc	cjk	b
+엠지푸드 향남점	10	csp	bly	b
+오라방	10	dq3	ci4	b
+오봉집	10	ds8	ceo	b
+온바ONBAR	10	dnw	cij	b
+와사비	10	bgx	c1t	b
+용화정	10	dc5	bju	b
+우리집밥상	10	dia	cxa	b
+우산식당 향남점	10	dul	cq8	b
+우정실비	10	dvq	cro	b
+울엄니	10	dmg	cj9	b
+월남식당	10	e7g	ise	b
+월남쌈김상사 향남점	10	eel	dfb	b
+월드푸드	10	bh5	c7i	b
+유니즈	10	cz7	c3e	b
+유레카츠	10	dnc	cjk	b
+육대장상신리점	10	cto	bib	b
+육순	10	bhg	ca3	b
+육식대가 향남점	10	dvq	cro	b
+육식사관학교 화성향남점	10	dww	cqs	b
+율고을 향남점	10	c5q	bo2	b
+이엔제이푸드	10	csj	bfb	b
+인성식당	10	bfo	c2z	b
+정가네식당	10	cfm	brc	b
+정다믄유한	10	bj7	cgs	b
+정온에프앤비화성설우정가든지점	10	d12	co6	b
+정직한수산	10	dt6	cqg	b
+정쿡	10	dpl	ckl	b
+제순백반	10	ct4	bf8	b
+제이에스푸드	10	ctg	bh4	b
+종로전집	10	dox	cf3	b
+집밥	10	b8l	c4s	b
+집밥이야기	10	dwm	cuj	b
+짚불항아리돈	10	dt5	cp2	b
+찐고깃집	10	bfu	c7g	b
+철길부산집 향남점	10	dq3	ci4	b
+청춘포차	10	cj8	bak	b
+청풍회관	10	bfo	c5i	b
+총각네식당	10	c7e	bfn	b
+최대패	10	duc	cr0	b
+추억의통골뱅이	10	dsn	cqr	b
+카카오프렌즈향남읍	10	cx9	bk6	b
+카페비니즈	10	cun	bgf	b
+칼퇴근김대리 향남2지구점	10	dq3	ci4	b
+킹윤	10	dr7	clg	b
+통삼국 향남점	10	dra	ce5	b
+팔각도 화성향남점	10	dqo	cfy	b
+팔덕식당 화성향남점	10	cud	bm6	b
+편백회관 향남점	10	d1r	con	b
+포카드 화성향남점	10	dqf	cgs	b
+푸드박스도시락화성 오산점	10	edg	d9s	b
+하길영희네	10	co0	csl	b
+하누가미소	10	ci4	c9h	b
+한끼대접 향남점	10	czn	bif	b
+한끼밥	10	eb5	d6a	b
+한솥도시락 향남2지구점	10	dx3	cst	b
+한잔어때	10	b2i	bzu	b
+한통설렁탕;냉면	10	bz4	cdj	b
+할매솥뚜껑 향남점	10	dsm	cpb	b
+행복한밥상	10	chx	c30	b
+향남명가부대찌개	10	dmg	cj9	b
+향남집밥	10	dru	csz	b
+호맥 화성향남점	10	dq3	ci4	b
+화인정	10	dge	gik	b
+휴게소 화성향남점	10	dvp	cpa	b
+흑돈흑돼지연탄구이	10	cuz	be4	b
+9292양꼬치 향남점	11	cy8	bhx	b
+공룡탕수육앤치킨	11	duz	cur	b
+교동짬뽕 화성점	11	c0q	cda	b
+다와양꼬치	11	dq3	ci4	b
+대포양꼬치	11	dpp	cjd	b
+도화	11	dnw	cij	b
+만리장성	11	bhg	ca3	b
+백리향	11	ckm	bpq	b
+뽕누리	11	c6r	bl8	b
+소운당	11	ds6	ch4	b
+수타면관	11	dsz	cpi	b
+십리양꼬치	11	dw4	cqg	b
+연변소문난양꼬치	11	ct8	bhg	b
+와이앤웍	11	dw4	ctt	b
+윤쉐프중화객잔	11	dtk	cqn	b
+이가원	11	cca	bpv	b
+이거시짬뽕	11	bz4	cdj	b
+장강	11	cqt	bg0	b
+중국성	11	chx	c30	b
+중국집	11	dtb	ctj	b
+청해양꼬치	11	dpp	cjd	b
+칭다오양꼬치	11	bh2	c6i	b
+팔팔반점	11	b8l	by2	b
+향남반점	11	ds2	gbt	b
+향원	11	e8v	ir5	b
+화성양꼬치	11	dqf	cgs	b
+라홍방마라탕 향남2지구점	12	dnw	cij	b
+럭키마라탕	12	dqo	cfy	b
+쌍둥이네마라탕	12	bfn	c22	b
+천사마라탕	12	dpl	ckl	b
+탕화쿵푸마라탕 향남2지구점	12	dpl	ckl	b
+하이탠탠마라탕	12	dqf	cu7	b
+감탄떡볶이 향남2지구점	13	dmq	cem	b
+걸작떡볶이	13	ck9	ba1	b
+고봉민김밥인화성 향남2지구점	13	ds6	ch4	b
+국시앤불백쭈	13	dmg	cj9	b
+김밥매니아	13	dnf	cci	b
+꼬빵이	13	bfn	c22	b
+다우리분식집	13	dqf	cgs	b
+두끼떡볶이 화성향남점	13	dnc	cjk	b
+떡밀밀 향남2지구점	13	don	cfx	b
+마약분식치킨	13	ct0	bjt	b
+봉구스밥버거향남 로데오점	13	dqd	cl1	b
+분식집 향남점	13	cpc	c0v	b
+분식창꼬	13	dt2	bya	b
+불닭발땡초동대문엽기떡볶이 향남2지구점	13	dp5	cea	b
+상신리분식	13	ct4	bf8	b
+샐러리아 향남점	13	ds8	ceo	b
+소로	13	cpx	czf	b
+소코아	13	dsc	cnq	b
+수경왕만두찐빵	13	dln	ciw	b
+스타플러스	13	dr7	clg	b
+신전떡볶이향남 2호점	13	dmq	cem	b
+아빠분식	13	cgi	bka	b
+야미야미꼬마김밥	13	d70	bkl	b
+을찌로국물떡볶이 향남점	13	dva	cti	b
+응큼떡볶이	13	dlo	cbz	b
+진가네	13	e0u	iov	b
+청년다방	13	dnc	cjk	b
+토마토김밥	13	dve	ct2	b
+하길리분식	13	don	cfx	b
+햇살머믄꼬마김밥	13	dua	cpm	b
+향남꼬마김밥	13	dr7	clg	b
+향남락스낵바	13	dra	ce5	b
+향남분식	13	dqf	cgs	b
+강정구의피자생각 향남점	14	dwe	cr1	b
+네오피자 향남점	14	dvq	cq8	b
+노브랜드버거 화성향남점	14	dnw	cij	b
+롯데리아향남2신도시	14	dpl	ckl	b
+맘스터치 롯데시네마점	14	dnc	cjk	b
+반올림피자샵 향남점	14	ds2	cuq	b
+버거킹화성향남DT점	14	e7t	cm4	b
+빅스타피자화성발안공단점	14	b8l	bwj	b
+뽕뜨락피자&쌀닭	14	dv0	crb	b
+사랑해베이글 화성향남점	14	ck9	ba1	b
+송탄진버거	14	dvp	cpa	b
+송탄진버거향남 본점	14	bhk	cb5	b
+자가제빵선명희피자 향남점	14	dwm	cuj	b
+제이더블유푸드스토리	14	dxt	cq9	b
+카페222 향남점	14	dti	cp8	b
+컴포트피자	14	dtx	cpf	b
+토핑몬스터피자 향남점	14	dxb	crz	b
+프랭크버거화성향남 신도시점	14	dmg	cj9	b
+프레드피자 향남점	14	dv1	cua	b
+피자먹다향남 1호점	14	dpp	cjd	b
+금화왕돈까스	15	eb0	d3x	b
+꼰떼포레스타	15	ean	dw7	b
+더아이리쉬펍	15	don	cfx	b
+도로시파스타	15	dw1	csa	b
+돈까스콕센트비어	15	dvt	ct7	b
+동글타코야끼	15	dp5	cea	b
+뚱보아저씨향남1호점 수제돈가스	15	dmq	cem	b
+리상	15	dqf	cgs	b
+메종101	15	ds8	cs5	b
+모던코드	15	dgd	e12	b
+무공돈까스 향남2지구점	15	dqd	cl1	b
+미태리향남 로데오점	15	dpl	ckl	b
+바(태)	15	dqf	cgs	b
+부처네왕돈까스	15	e9c	ip2	b
+브레드앤번	15	b2s	bwb	b
+브로스돈까스	15	dv0	cvq	b
+삐에노스터피드	15	dtn	cof	b
+아뜰리에시즌	15	ds6	ch4	b
+업소명없음	15	dlo	c4p	b
+율브런치카페	15	eex	dah	b
+코지하우스 화성향남점	15	e60	cmf	b
+투파인드피터 화성향남점	15	e78	cxs	b
+한국맥도날드화성향남DT점	15	e6e	czx	b
+훗스테이크	15	dpp	cjd	b
+긴자인도레스토랑	16	dqo	cfy	b
+까몬 화성향남점	16	drs	cpf	b
+넝파타이레스토랑	16	dqf	cgs	b
+머스타이	16	dpl	ckl	b
+모스보이타이	16	dpl	ckl	b
+베트남쌀국수PhoViet	16	bh2	c6i	b
+벳남반미	16	don	cfx	b
+보이타이	16	dpl	ckl	b
+수엠부인도네팔레스토랑	16	dqo	cfy	b
+차타이레드	16	dpl	ckl	b
+푸드하우스	16	edx	dld	b
+향남소담촌	16	dra	ce5	b
+골드한식뷔페	17	a5o	b4a	b
+다다한식뷔페	17	cj8	bak	b
+다담한식뷔페	17	dr8	ff3	b
+대가한식부페	17	bf9	chf	b
+도현한식뷔페	17	dvd	g71	b
+맛깔손한식부페	17	dlp	eir	b
+명륜진사갈비 향남점	17	dr7	clg	b
+백토한식부페	17	dnm	fbs	b
+샤브올데이 화성향남점	17	e5c	d27	b
+서울한식뷔페	17	bi4	bjb	b
+수라연뷔페	17	dpp	gen	b
+수연한식뷔페	17	bn8	cw1	b
+우리한식뷔페	17	e65	fcl	b
+이모네한식부페	17	b88	blc	b
+정담한식뷔페	17	ck9	ba1	b
+정선한식부페	17	ath	cak	b
+정성가득한식부페	17	du4	gdh	b
+정제한식뷔페	17	dkk	ggp	b
+천유향마라향솥&훠궈뷔페 향남점	17	dmq	cem	b
+청화대한식뷔페	17	bfn	c30	b
+쿠우쿠우 향남점	17	dpl	ckl	b
+한가족한식뷔페	17	e48	fat	b
+한두레한식뷔페	17	dsz	eed	b
+한마음한식뷔페	17	blh	cju	b
+행복한식부페	17	bej	cu0	b
+행복한식뷔페	17	e9y	ezq	b
+향남조개구이무한리필	17	ds6	ch4	b
+불날개 안중점	0	2u9	dry	c
+양성곱창	2	1up	csi	c
+그옛날토종닭	3	2d6	dbe	c
+오리사냥	3	ck	ckk	c
+가마치통닭화양지구점	4	2xr	bxi	c
+누구나홀딱반한닭평택화양점	4	3u0	bx9	c
+자담치킨평택화양점	4	3ri	c4o	c
+삼해산약초전시장	6	2vv	dkk	c
+홍익돈까스 안중점	7	3r0	b0t	c
+153포인츠부대찌개 안중점	8	2ux	dm6	c
+바른양곰탕	8	mz	ci3	c
+심家옥가마솥곰탕	8	3r0	b0t	c
+참소머리국밥	8	2bl	d7m	c
+팔복순대국	8	1us	crm	c
+공가네만두랑칼국수	9	23s	d49	c
+엄마손칼국수	9	238	d18	c
+거북식당	10	238	d17	c
+고향의집	10	260	cuc	c
+대반식당	10	2t3	dcw	c
+매일그대와	10	2xr	bxi	c
+밥보다국시	10	lp	cmi	c
+봄날	10	26r	d4d	c
+스마일식당	10	3qm	az2	c
+안채한정식	10	3n4	axr	c
+오리섬	10	2i4	ddd	c
+유가네식당	10	240	d0u	c
+참살이콩이야기	10	1nj	cvt	c
+청담	10	1wc	cts	c
+청담닭개장	10	3r0	b0t	c
+행복한밥상	10	2t1	dpp	c
+현덕식당	10	20i	cw4	c
+만다린	11	1zj	cyz	c
+닭장수김밥화양지구점	13	2xr	bxi	c
+여우애김밥평택화양점	13	3ri	c4o	c
+카페옹달샘	14	2n0	d8p	c
+금화왕돈까스평택 안중점	15	2t1	dpp	c
+도깨비중식카페	15	1sb	c6o	c
+웰스푸드뷔페	17	383	blm	c

@@ -92,7 +92,6 @@
 투썸플레이스영주가흥점	29	55i	1ann	1
 티오프	29	5uk	1b37	1
 포레스타커피	29	4vv	1atb	1
-학사청년와이스트리트협동조합	29	4ev	1bhs	1
 해달강	29	56g	1bjj	1
 햅햅	29	5fc	1aro	1
 홍시	29	56r	1ath	1
@@ -159,7 +158,6 @@ Cafe작은씨앗	29	v86	grt	5
 카페휴	29	y74	1un5	6
 커피와야	29	z9s	1swb	6
 함백산언니들꽃차	29	ymr	1tsr	6
-해명에프앤비	29	zba	1rs4	6
 홀딩커피	29	yuy	1thm	6
 제일당구장	26	tww	ggj	7
 교동커피	29	u1t	glx	7
@@ -317,7 +315,6 @@ SBS노래연습장	23	hqm	si4	e
 빵이랑커피랑	29	c4g	cpw	h
 석다방	29	c6r	cnj	h
 파인커피	29	coy	cdp	h
-도산래프팅;도산민박	26	12t	1woi	i
 알레아베크	29	1ng	1qon	i
 휴캠핑랜드충주호레저	26	lr7	32e	j
 산과물이만나는곳	29	jdd	4ip	j
@@ -478,7 +475,6 @@ N-TOP노래연습장	23	x1v	fyi	q
 수프리모골드빈	29	y4z	dhk	13
 어반빈	29	xt0	alm	13
 연교역	29	xmt	7bq	13
-영파머스사회적협동조합법인	29	tdv	9gd	13
 제천미당갤러리&카페	29	vla	cow	13
 좋은아침	29	ryt	5zz	13
 카페7시	29	v98	c5n	13
@@ -511,7 +507,6 @@ N-TOP노래연습장	23	x1v	fyi	q
 문행당	29	c8c	1l9d	15
 베로에스프레소	29	aps	1l17	15
 별꽃	29	ahf	1k3p	15
-봉화군청공무원노동조합	29	awj	1kfo	15
 봉화다방	29	ao5	1knw	15
 봉화송이다방	29	apy	1kmf	15
 봉화시니어클럽다정	29	aq8	1kii	15
@@ -544,7 +539,6 @@ N-TOP노래연습장	23	x1v	fyi	q
 산책로	29	12bs	x4a	17
 덕신당구장	26	1hqb	1fdb	18
 꽃피는항골	29	1j8s	1f8y	18
-나전카니발법인	29	1hv7	1fie	18
 담다	29	1isi	1fgn	18
 뒤뜰	29	1ho6	1f01	18
 보다	29	1hkb	1fe4	18
@@ -600,7 +594,6 @@ CRANEPC태백호텔점	24	tdd	2200	1f
 까페원두	29	1ci9	1e7	1g
 더심포니	29	1bje	j5	1g
 더하기	29	1bog	0	1g
-디어블랙커피컴퍼니	29	1b8e	t5	1g
 멜로디	29	1bbt	56	1g
 모담	29	1goo	4d4	1g
 사진정원	29	1bah	er	1g
@@ -723,7 +716,6 @@ CRANEPC태백호텔점	24	tdd	2200	1f
 원빈마당	29	v7k	eoj	1o
 커피몽블랑	29	w9f	ext	1o
 파티올리	29	v97	err	1o
-풍전에프앤비	29	wpq	elv	1o
 소백산승마장.레스토랑	26	6li	179i	1p
 더준커피	29	79y	16vk	1p
 블루인그린	29	8qg	1a3b	1p
@@ -777,13 +769,10 @@ I&GPC방	24	xan	zzh	1u
 0월커피	29	x9o	zt1	1u
 587카페	29	z49	130h	1u
 계절의숲	29	x8m	zyk	1u
-공감영월별총총사회적협동조합	29	xox	10i7	1u
 노브오븐	29	woa	10oh	1u
 느리게	29	xd1	yyl	1u
-달빛슈퍼	29	wgg	ywy	1u
 더벤티강원영월점	29	xax	zxk	1u
 도나스&커피	29	wwo	znf	1u
-도라지마을사회적협동조합	29	xcc	zve	1u
 동강	29	110g	12xy	1u
 동강커피	29	x8u	10yn	1u
 레비로드	29	wit	z4y	1u
@@ -864,7 +853,6 @@ I&GPC방	24	xan	zzh	1u
 세간	29	5vt	1bd3	1v
 세연다방	29	5p5	1bud	1v
 영주선비식혜	29	5bq	1c2n	1v
-영주시니어클럽은빛유통	29	5gm	1bww	1v
 예그리나	29	5bv	1bpi	1v
 예뜰	29	5hu	1byv	1v
 은행다방	29	5mx	1bt3	1v
@@ -962,7 +950,6 @@ I&GPC방	24	xan	zzh	1u
 사통팔달	29	1lcg	1tm4	22
 송계다실	29	1ld5	1tlv	22
 아리제과	29	1leu	1tia	22
-임계 상인협동조합	29	1ld4	1tjp	22
 산들바람	29	stj	lww	23
 맥스노래연습장	23	v15	he8	24
 세븐스타코인노래연습장제천장락점	23	vb8	h6n	24

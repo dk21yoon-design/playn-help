@@ -248,7 +248,6 @@
 다래호프	18	dg9	spi	i
 다사랑	18	dft	sqr	i
 다함께차차차	18	eku	uju	i
-닭바위쉼터나오리매점	18	elv	v3t	i
 대박라이브	18	drf	t0f	i
 럭셔리	18	e5t	tj7	i
 모퉁2	18	ec6	uf5	i

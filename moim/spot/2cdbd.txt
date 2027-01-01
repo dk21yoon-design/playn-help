@@ -54,7 +54,6 @@ Songofcoin노래연습장	23	n9	hwn	1
 스마일당구장	26	et	jsg	4
 고유	29	2d	k3c	4
 공상	29	1yo	iue	4
-구봉산카페편의점	29	1ep	kti	4
 까페123	29	1ng	lvw	4
 까페마루	29	34y	j0l	4
 느만장	29	256	lx4	4
@@ -145,7 +144,6 @@ NET.FRIEND	24	f60	13c	9
 달달꽈배기엔커피	29	2xb	gtb	a
 디어라운더스튜디오	29	3v6	gqn	a
 소양강농원콩다방	29	2k0	hby	a
-엘솔컨설팅	29	3sl	glp	a
 옥산	29	3ww	ghd	a
 요거프레소춘천화목원점	29	3p0	goj	a
 우지커피춘천신사우점	29	2g4	h3x	a
@@ -167,7 +165,6 @@ NET.FRIEND	24	f60	13c	9
 블랙홀게임장	24	pkz	bxu	d
 선경PC방	24	n7o	1zn	d
 스피드넷PC방	24	pmy	bzs	d
-타임PC방&모텔	24	pqk	bz7	d
 그린당구장	26	pyj	c8u	d
 허슬러당구장	26	ppf	bzi	d
 빵커	29	phv	bvl	d
@@ -342,7 +339,6 @@ FEEL노래연습장	23	hr0	1153	l
 사구삼구당구클럽	26	1yh	h3j	o
 프로당구장	26	23s	ha9	o
 그라시아커피로스터스	29	2ir	hr7	o
-그림슈퍼	29	1u8	h4r	o
 길가애	29	2cf	hxb	o
 댄싱컵춘천우두점	29	2kv	hho	o
 데이롱카페춘천우두점	29	2rx	hmv	o
@@ -401,7 +397,6 @@ FEEL노래연습장	23	hr0	1153	l
 명동다방	29	bh	h6x	q
 볼드	29	gs	h9l	q
 빌리비	29	cs	h4k	q
-소유비컴퍼니	29	bh	h6x	q
 스넬커피로스터스	29	f9	h7v	q
 스몰굿커피춘천 명동점	29	ek	h2c	q
 시니어마켓춘천시니어클럽	29	e4	h4p	q
@@ -588,7 +583,6 @@ ABC노래방	23	dq	ire	y
 그레이빌	29	146	iq5	y
 기쁨이네	29	f5	ifl	y
 끽다	29	kt	i2l	y
-나비소셜컴퍼니	29	1bq	i6k	y
 나우커피	29	iz	ihl	y
 노랑노랑	29	7g	iyh	y
 다인	29	o5	i5x	y
@@ -625,7 +619,6 @@ ABC노래방	23	dq	ire	y
 제이	29	3c	iwh	y
 쥬씨 후평점	29	er	ity	y
 지노커피	29	s3	ifw	y
-춘천여성협동조합	29	7o	ip4	y
 춘천커피연구회	29	1m	jf3	y
 카페400	29	uo	if8	y
 카페래빗가든	29	e7	it5	y

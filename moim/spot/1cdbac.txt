@@ -307,7 +307,6 @@ USA99	18	b05	au1	m
 도도바	18	aua	b96	m
 딱한잔	18	auc	b9o	m
 딴따라7080	18	awj	bdu	m
-맛나슈퍼	18	av7	b7k	m
 모꼬지	18	9lf	aat	m
 물음표	18	aw0	bdd	m
 보스노래장	18	ar6	b86	m
@@ -438,7 +437,6 @@ USA99	18	b05	au1	m
 달빛경성술집 옥정점	18	ac7	73c	p
 더킹	18	a4t	757	p
 레일138	18	a5t	759	p
-리가코퍼레이션	18	aav	7dp	p
 막하는집	18	9xg	7gt	p
 바맥심	18	a5t	759	p
 별컵맥주양주 옥정점	18	ase	70s	p

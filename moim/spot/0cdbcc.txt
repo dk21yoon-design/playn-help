@@ -517,7 +517,6 @@ B.B.Q대광점	4	9dq	7py	3
 철원오대밥상집밥	10	blp	g1p	8
 토단	10	ea5	fo2	8
 햇살좋은날	10	bvu	fyt	8
-화지마을마을관리사회적협동조합	10	biy	g0l	8
 마라왕8899	12	b8y	fld	8
 옐로우	13	bvu	fyt	8
 학교앞분식	13	ben	fuw	8

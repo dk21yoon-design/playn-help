@@ -705,7 +705,6 @@ BHC인제점	4	eu4	d7y	d
 월광식당	10	ev0	dcs	d
 윤식당	10	esm	d9r	d
 인제골	10	ekb	d1t	d
-인제군문화재단	10	e9e	cos	d
 인제군청	10	ewx	d24	d
 인제재래식순두부	10	ehc	daw	d
 인제전술	10	eum	da2	d

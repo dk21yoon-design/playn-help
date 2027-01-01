@@ -46,7 +46,6 @@ SKY당구장	26	per	vu	0
 바이스테이션	29	o4t	v5	0
 브로어스101	29	oxb	153	0
 빽다방가평읍내 사거리점	29	ph4	xk	0
-산유리카페&슈퍼	29	jpm	tm	0
 섬이빵	29	pek	rb	0
 세인트21카페	29	ro1	1yr	0
 소미담 가평점	29	pfj	xm	0
@@ -445,7 +444,6 @@ ON노래연습장	23	qwf	j4y	e
 카페96	29	rcj	j5w	e
 카페라피스	29	rys	j9h	e
 카페로운	29	s39	j8e	e
-카페석사동춘천지역자활센터	29	qk4	ji8	e
 카페일리터춘천석사점	29	r8v	j6v	e
 카페자작	29	rmj	ilp	e
 카페콘크리트춘천석사점	29	rbn	ixs	e
@@ -488,7 +486,6 @@ ON노래연습장	23	qwf	j4y	e
 봄봄카페	29	ocr	gfl	h
 브이스페이스	29	o8y	gm3	h
 스톤파크	29	pz6	htk	h
-실레협동조합	29	oau	h49	h
 역전다방1436	29	oja	gnr	h
 오심5	29	okf	gzb	h
 이디야김유정역점	29	ofm	gix	h
@@ -764,7 +761,6 @@ LA당구장	26	fj	a0h	n
 플러스마이너스커피	29	rxw	hrr	t
 하루이음카페힘찬하루	29	rn9	hky	t
 호미앤멜로우	29	qto	hub	t
-회춘천중앙교회	29	rap	i0f	t
 궁노래연습장	23	dx2	t1i	u
 낭만노래연습장	23	dvv	swn	u
 노래연습장	23	edz	tcq	u
@@ -996,7 +992,6 @@ CAFE수니의정원	29	fml	tk7	u
 우기다，방	29	s3e	i3d	x
 유캔두잇춘천 효자점	29	s91	hjo	x
 육십일	29	s6q	hw1	x
-음메컴퍼니	29	spi	ika	x
 이디야강대 정문점	29	s35	i57	x
 장미다방	29	shp	hae	x
 쟈티	29	sru	ict	x

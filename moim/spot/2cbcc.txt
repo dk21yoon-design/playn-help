@@ -189,7 +189,6 @@
 커피앳웍스T2에어 터미널점	29	nx0	oe9	5
 커피에반하다리치아노 골드점	29	psz	tfs	5
 커피에반하다포레스트점	29	phy	tbb	5
-커피재개발	29	pvk	teh	5
 커피포트	29	low	qkj	5
 컴포즈커피운서역점	29	po5	t6a	5
 콥히KoPhi	29	pjo	tfp	5

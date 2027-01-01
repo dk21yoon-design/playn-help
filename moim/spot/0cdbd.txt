@@ -350,7 +350,6 @@ DAO베트남쌀국수	16	cx	h6a	4
 어반다이닝랩탑플레이스다이닝	15	1ep	l54	5
 어반스트릿	15	1fb	jao	5
 작은숲	15	1v2	j4e	5
-파밀리아에프앤비	15	19j	l37	5
 소담촌 춘천점	16	ar	k2r	5
 만천리한식뷔페	17	lk	jm5	5
 만천한식뷔페	17	r4	jhy	5
@@ -588,7 +587,6 @@ BBQ화천사내점	4	f2q	1fh	a
 동강막국수	9	dgq	865	c
 용화산막국수	9	8qm	g3x	c
 지암막국수	9	803	9at	c
-갓골가든민박	10	81f	al0	c
 광산골식당	10	avz	9v4	c
 단풍나무집	10	8ow	g06	c
 대정식당	10	c6z	aln	c
@@ -790,7 +788,6 @@ CAFE&FOOD김밥천국	13	puv	cek	d
 우촌해장국	8	4ik	gxc	j
 명동칼국수	9	4es	gxo	j
 본가회냉면	9	4oy	gjw	j
-신사우동26통운영위원회	9	4gp	gxt	j
 송탄부대찌개	10	4i0	gxh	j
 올미옻닭집	10	3un	i64	j
 동현각	11	4ik	gxc	j
@@ -1064,7 +1061,6 @@ CAFE&FOOD김밥천국	13	puv	cek	d
 송월	10	hti	11h0	m
 송청메밀촌	10	gk5	1250	m
 수인리부뚜막집	10	c06	wx4	m
-승공대법인	10	j83	11zv	m
 승승장구	10	hux	11eb	m
 시골집	10	hyv	11kq	m
 시래정	10	gkl	124o	m
@@ -1073,7 +1069,6 @@ CAFE&FOOD김밥천국	13	puv	cek	d
 쌍둥이네가보자	10	hjr	11cv	m
 아띠	10	hvj	11i1	m
 양구가든	10	ii3	10r8	m
-양구군산림조합	10	hob	10w2	m
 양구막걸리	10	hoe	11if	m
 양구밥상	10	hob	10w2	m
 양구쌈짓돈	10	hwb	11gz	m
@@ -1398,7 +1393,6 @@ BBQ춘천 강북점	4	1ti	hhu	p
 미래성	11	1v6	he9	p
 백리향	11	1xu	hal	p
 중화요리궁	11	1xj	hwo	p
-피앤제이컴퍼니	11	2j3	i60	p
 향리원마라탕춘천우두점	11	2ma	hrz	p
 화룡양꼬치	11	1xf	hda	p
 황궁쟁반짜장우두점	11	2hm	i9f	p
@@ -1558,7 +1552,6 @@ BBQ춘천 강북점	4	1ti	hhu	p
 소문난의정부부대찌개춘천 시청점	10	d9	hf0	r
 소양강다슬기 전문점	10	bw	hiv	r
 원님밥상	10	cn	hgq	r
-유에이치컴퍼니	10	a5	hbo	r
 유일관	10	ei	hfy	r
 장안집	10	ec	hp0	r
 종로식당	10	ao	hh9	r
@@ -1595,7 +1588,6 @@ BBQ춘천 강북점	4	1ti	hhu	p
 금선식당	10	6w	h75	s
 길성식당	10	7n	h6x	s
 도란도란	10	6k	hcf	s
-동네방네협동조합	10	84	h5t	s
 모녀식당	10	6w	h75	s
 모친식당	10	7y	h84	s
 몬스터오리	10	6w	h75	s
@@ -1681,7 +1673,6 @@ BBQ춘천 강북점	4	1ti	hhu	p
 춘석이네	10	y	guj	v
 풍경1961	10	s	gth	v
 풍년	10	31	h2a	v
-우리동네달콤호두춘천지역자활센터	13	33	gul	v
 함지	15	5v	h0w	v
 베트남쌀국수	16	5d	h1p	v
 늘찬숯불닭갈비	0	h52	fl0	w
@@ -1814,14 +1805,12 @@ masil	4	hru	fk7	x
 다미재	10	i6i	ft7	x
 달구지	10	hr6	flh	x
 대붕가든	10	h5o	jl6	x
-대붕가든;민박	10	h5o	jl6	x
 동촌가든	10	gi4	icq	x
 딴산식당	10	hnz	flf	x
 딸부자식당	10	hnz	flf	x
 또와포차	10	hzj	fmi	x
 또와포차	10	ho1	fn9	x
 락희네	10	ho4	fnr	x
-마음나래사회적협동조합	10	hvm	fqj	x
 막걸리창고	10	hnz	flf	x
 맛정	10	if2	g2v	x
 명가참살이	10	htt	fk2	x
@@ -1867,7 +1856,6 @@ masil	4	hru	fk7	x
 콩사랑	10	gkd	ifg	x
 탁주시음장	10	hyb	fnn	x
 통큰밥상	10	hn0	fou	x
-한국여성농업인화천군연합회	10	ic9	fku	x
 한쌈	10	hrl	fky	x
 해산가든	10	m6d	iqw	x
 혜지네	10	ho4	fmn	x
@@ -1947,7 +1935,6 @@ masil	4	hru	fk7	x
 해안막국수	9	u	igm	y
 화동손칼국수	9	6n	i0w	y
 감미옥	10	8e	i3w	y
-강원도초등학교체육전문강사연합회	10	3h	hx0	y
 곱도리신	10	c	i6o	y
 국가대표푸드마켓	10	3z	i25	y
 김여사네등갈비찜	10	ar	i7n	y
@@ -1963,7 +1950,6 @@ masil	4	hru	fk7	x
 부산돼지국밥	10	24	ija	y
 브라더한정식도시락춘천 효자점	10	2z	igk	y
 빌텍강원대 병원점	10	25	inr	y
-사거리에프앤비	10	3j	hwp	y
 생각나는밥집	10	8o	icm	y
 엄마집밥	10	2i	i4q	y
 에이에스피	10	29	hwl	y

@@ -1364,7 +1364,6 @@ KPC치킨 대화점	18	ni1	uym	q
 유진쉘부르	18	kxc	wd5	2b
 이모집	18	ksq	wf9	2b
 친구야만나	18	kwc	wac	2b
-토마토슈퍼	18	kw8	wb2	2b
 감푸디일화당	19	kru	wbs	2b
 대전역소주방	19	kxg	wdh	2b
 순이포차	21	kvw	wbc	2b

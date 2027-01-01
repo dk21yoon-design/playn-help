@@ -279,7 +279,6 @@ bhc강화점	4	iyp	mf2	0
 미정분식	13	ift	mpl	0
 방과후떡볶이	13	j1e	lxs	0
 별난튀김	13	iux	mft	0
-빨강떡볶이신군컴퍼니	13	iv8	mg6	0
 서문김밥	13	j1x	m7q	0
 엽기떡볶이인천강화점	13	iu8	mgd	0
 영희분식	13	j1d	m7r	0
@@ -608,7 +607,6 @@ bhc강화점	4	iyp	mf2	0
 섬마을다리집	10	242	ik4	4
 섬사랑	10	1tn	ien	4
 섬사랑굴사랑	10	2p4	gqv	4
-섬사랑협동조합	10	3de	ano	4
 식객	10	2fy	ayg	4
 신도부두식당	10	1ik	iyt	4
 신도어람	10	1f4	jrn	4
@@ -651,7 +649,6 @@ skystory작은언덕Roma	13	1gv	id7	4
 수정식당	10	e7e	lxm	5
 엄마밥상	10	f73	lyg	5
 오가네	10	dwi	m37	5
-제이유에스에프앤씨	10	gii	jw5	5
 진보정	10	e58	lx3	5
 코스모프	10	ddi	mh1	5
 한식당	10	eal	ltp	5
@@ -777,7 +774,6 @@ skystory작은언덕Roma	13	1gv	id7	4
 봉평산골메밀촌	10	hjr	mil	8
 비비랑	10	gqu	lgg	8
 삼순이네	10	ha0	m17	8
-성산청소년효재단	10	htu	kij	8
 세광참치와홍탁	10	h8f	lya	8
 수라정	10	ghm	kz9	8
 술감장수마을	10	h50	kfq	8
@@ -1037,7 +1033,6 @@ skystory작은언덕Roma	13	1gv	id7	4
 하하반점	11	a97	h7m	e
 강화도령김밥	13	a81	h6t	e
 동막왕새우튀김	13	740	k8z	e
-아이티에프앤비	13	86j	hnu	e
 로만델리	14	amr	f72	e
 보스턴수제버거	14	77n	jq5	e
 섬1088	14	8zh	kc3	e
