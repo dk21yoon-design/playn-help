@@ -16,7 +16,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;paddin
 
 /* 2027-01-01 브랜드 "플레이앤 픽": 노랑 바탕, 팥색 글자, 빨강 하나, 둥근 글씨와 둥근 버튼 */
 :root{--red:#B0130D;--cream:#FFF4D2;--d:"Jua","Pretendard Variable",Pretendard,sans-serif}
-h1,h2,.lg,.hd h1,.wk h2,.one h2,.np h1,.np #mine h2,.big,.tl b,.lr .md h2,.tabs button,.dx h2,.qa h2,.mp h2{font-family:var(--d)!important;font-weight:400!important;letter-spacing:-.02em!important;-webkit-text-stroke:.022em currentColor}
+h1,h2,.lg,.hd h1,.wk h2,.one h2,.np h1,.np #mine h2,.big,.lr .md h2,.tabs button,.dx h2,.qa h2,.mp h2{font-family:var(--d)!important;font-weight:400!important;letter-spacing:-.02em!important}
 .lg{font-size:30px;color:var(--red);background:none;padding:6px 0;line-height:1.2}nav{background:none;gap:2px}nav .go,nav button{border-radius:99px;box-shadow:none!important;padding:0 20px!important}
 .b1,.b2,.bt,.ln button,.sg button,.up,.cf button,.lgb,.vo button,#w .ft button{border-radius:99px}.b1{background:var(--red)}.b1:hover{background:var(--ink)}
 .nw .er{color:#FFD84D}.nw{background:var(--red)}.np{background:var(--red)}.np .lg,.np nav a{color:#fff}.nt{color:#FFE3DA}.ln input::placeholder{color:#F2B3A6}#ml span{color:#FFD84D}
@@ -51,5 +51,12 @@ header{position:absolute;padding:18px max(18px,3.4vw)}nav a{font-weight:700}nav 
 /* 첫 화면: 글은 왼쪽 36%, 영상은 오른쪽 62%. 손과 종이가 글 위로 올라오지 않는다 */
 @media(min-aspect-ratio:3/2){.he .pull{left:38vw;-webkit-mask:linear-gradient(90deg,transparent,#000 3%);mask:linear-gradient(90deg,transparent,#000 3%)}.ht{width:34vw;top:clamp(84px,15vh,340px)}.he h1{white-space:nowrap;font-size:min(11.2vw,20vh,calc((94vw - 76vh)/4.6))}.ht p{max-width:none;word-break:keep-all}.hb>*{white-space:nowrap}}
 .he,.he .pull{background:#FFDC5F}
-/* 캡슐 11개: 6개 + 5개로 가운데 모음 */
-.tl ul{display:flex;flex-wrap:wrap;justify-content:center;--g:clamp(10px,1.6vw,30px);column-gap:var(--g)}.tl li{width:calc((100% - 5*var(--g))/6 - .1px)}@media(max-width:1000px){.tl li{width:calc((100% - 2*var(--g))/3 - .1px)}}@media(max-width:620px){.tl li{width:calc((100% - var(--g))/2 - .1px)}}
+/* 캡슐: 쓰는 때로 나눈 세 줄, 줄마다 6개. 이름은 본문 글꼴, 큰 제목만 둥근 글씨 */
+.tl{padding:clamp(56px,6vw,104px) var(--p)}.tt{display:flex;align-items:flex-end;justify-content:space-between;gap:22px 40px;flex-wrap:wrap}.tl h2{font-size:clamp(34px,4.2vw,64px)}
+.tl h3{display:flex;align-items:center;gap:16px;margin-top:clamp(36px,3.6vw,60px);font-size:clamp(19px,1.5vw,24px);font-weight:800;letter-spacing:-.03em;line-height:1.3}.tl h3::after{content:"";flex:1;height:1px;background:#3B0A0A2b}
+.tl ul{margin-top:clamp(16px,1.6vw,26px);grid-template-columns:repeat(6,1fr);gap:26px clamp(8px,1.6vw,28px)}.tl b{margin-top:10px;font-size:clamp(17px,1.3vw,20px);font-weight:800;letter-spacing:-.03em;line-height:1.3}.tl span{margin-top:3px;font-size:15px;line-height:1.4}.cp{width:min(88%,164px)}
+.cp u{position:absolute;left:50%;bottom:3%;transform:translateX(-50%);padding:0 10px;border-radius:99px;background:#fff;color:var(--ink);font-style:normal;font-size:14px;font-weight:800;line-height:26px;text-decoration:none;white-space:nowrap}
+.st{display:flex;gap:clamp(18px,2.4vw,38px)}.st dt{font-size:15px;color:#6B4A40;line-height:1.4;white-space:nowrap}.st dd{font-size:clamp(22px,2vw,30px);font-weight:800;letter-spacing:-.03em;line-height:1.25;font-variant-numeric:tabular-nums;white-space:nowrap}.st .lv dd{color:var(--red)}.st.off{visibility:hidden}
+.nowon{min-height:1.5em;font-size:16px!important;margin-top:12px!important}.nowon.on::before{content:"";display:inline-block;width:9px;height:9px;margin-right:8px;border-radius:50%;background:currentColor;animation:blink 2s infinite}@keyframes blink{50%{opacity:.25}}
+@media(max-width:1000px){.tl ul{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:620px){.st{width:100%;justify-content:space-between;gap:8px}.st dt{font-size:14px}.tl ul{gap:22px 6px}.cp{width:min(90%,120px)}.tl b{font-size:16px;margin-top:8px}.tl span{font-size:13.5px}.sy a{min-height:52px;padding:0 20px;font-size:15.5px}}
