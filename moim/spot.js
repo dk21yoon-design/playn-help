@@ -1,6 +1,6 @@
 /* 전국 밥집·술집·놀 곳. 자료: 소상공인시장진흥공단 상가(상권)정보 2026년 9월(이용허락범위 제한 없음), 무한리필 가격은 저장맵
    Spot.find({la,lo,stage,kinds,n}) → 가까운 순서 [{n,k,la,lo,d,g,p?,id?}]. 위치는 이 기기 안에서만 계산하고 서버로 보내지 않는다 */
-window.Spot=(()=>{const B="/moim/spot/",V="?v=0102j",M={};let X=null;const idx=()=>X||(X=fetch(B+"index.json"+V).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{X=null;throw e}));
+window.Spot=(()=>{const B="/moim/spot/",V="?v=0102k",M={};let X=null;const idx=()=>X||(X=fetch(B+"index.json"+V).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{X=null;throw e}));
 const m=(a,b,c,d)=>Math.hypot((a-c)*1.11,(b-d)*.885),box=(t,a,b)=>m(a,b,Math.max(t[1],Math.min(a,t[3])),Math.max(t[2],Math.min(b,t[4])));
 const tile=(s,t)=>{const k=s+t[0];return M[k]||(M[k]=fetch(B+k+".txt"+V).then(r=>{if(!r.ok)throw 0;return r.text()}).then(x=>{const L=x.split("\n"),D=L[0].split("|");return L.slice(1).map(l=>{const[n,k,a,b,g]=l.split("\t");return{n,k:+k,la:t[1]+parseInt(a,36),lo:t[2]+parseInt(b,36),g:D[parseInt(g,36)]}})}).catch(e=>{delete M[k];throw e}))};
 const nz=t=>t.replace(/[\s·&().,'-]/g,"");
