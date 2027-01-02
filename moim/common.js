@@ -6,4 +6,6 @@ const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)|
 const rooms=()=>LS("moim_rooms")||[],keep=(code,name,x)=>{const o=rooms(),p=o.find(r=>r.code===code)||{};LS("moim_rooms",[{...p,code,name,...x},...o.filter(r=>r.code!==code)].slice(0,12))},drop=code=>LS("moim_rooms",rooms().filter(r=>r.code!==code));
 async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity=0;document.body.append(a);a.select();let k=false;try{k=document.execCommand("copy")}catch(_){}a.remove();return k}}
 const url=code=>`${location.origin}/moim/room/?r=${code}`;
-return{API,esc,post,LS,rooms,keep,drop,copy,url}})();
+/* 만날 곳 결과 → 약속 만들기. p: {at 만날 곳, from [출발지], t [분], k where|car|trip} */
+const PL="moim_plan",plan=()=>{const p=LS(PL);return p&&Date.now()-p.ts<72e5?p:null},toNew=p=>{LS(PL,{...p,ts:Date.now()});location.href="/moim/new/"},planApi=b=>fetch(API.replace(/moim$/,"moim-plan"),{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)}).then(r=>r.json()).catch(()=>({ok:false}));
+return{plan,toNew,planApi,API,esc,post,LS,rooms,keep,drop,copy,url}})();
