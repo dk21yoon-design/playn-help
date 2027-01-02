@@ -1,10 +1,4 @@
 (()=>{const $=i=>document.getElementById(i),M=Moim,calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
-/* 1. 뽑기: 보이면 한 번 저절로 돌고, 누를 때마다 다른 답이 나온다 */
-const AN=[["토요일 7시","사당역"],["삼겹살","두 판부터"],["설거지는","진 팀이"],["이번 주말","합정역"],["오늘은","떡볶이"],["밥 먹고","게임 한 판"],["N분의 1","깔끔하게"],["일요일 낮","성수역"]];let an=0;
-const pu=$("pu"),so=$("so"),pl=Pull($("pl"),{side:true,lines:AN[0],onend:end});function end(){pu.disabled=false;pu.textContent="한 번 더 뽑기"}
-const go=()=>{pu.disabled=true;pu.textContent="뽑는 중";return pl.play(AN[an++%AN.length]).catch(()=>{pu.disabled=false;pu.textContent="돌려 보기"})};
-pu.onclick=()=>{const q=go();q.then&&q.then(()=>{if(calm)end()})};so.onclick=()=>{const b=so.getAttribute("aria-pressed")!=="true";so.setAttribute("aria-pressed",b);so.textContent=b?"소리 끄기":"소리 켜기";pl.sound(b)};
-if(calm)an=1;else{let t=0;new IntersectionObserver((e,o)=>{if(e[0].isIntersecting&&!t){t=1;o.disconnect();setTimeout(go,500)}},{threshold:.35}).observe($("pl"))}
 /* 3. 노선도 */
 const C=["#E4572E","#1557FF","#8A3FFC","#007A45"],D0=["노원","부평","수원","마곡"];$("ins").innerHTML=D0.map((n,i)=>`<label><i style="background:${C[i]}"></i><input value="${n}" maxlength="24" aria-label="친구 ${i+1} 출발역" autocomplete="off"><b></b></label>`).join("");const ip=[...$("ins").querySelectorAll("input")];
 let shown=0;new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();shown=1;map()}},{threshold:.45}).observe($("mcv"));
