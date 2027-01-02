@@ -13,6 +13,8 @@ SAME={'호텔 골든데이지':(1279943,None),'한화리조트 거제 벨버디�
 # 방 종류까지 같은 걸로 확인한 곳만 카드에서 마이리얼트립과 비교한다. 2027-01-02에 쏠비치·영일대 뷰·골든데이지를 보니 싼 값이 다른 방이었다
 ROOM=set()
 PAIR={a:b for a,b in SAME.values() if a and b}
+# 아고다 영어 이름을 한글로 옮긴 표. 아고다가 영문으로만 주기 때문에 소리대로 적었다. 새로 나오면 여기에 더한다
+KO=json.load(open(B+'/tools/pickstay/names.json'))
 def find(o,key):
     if isinstance(o,dict):
         if key in o:return o
@@ -27,7 +29,8 @@ def same(a,b):
     """같은 숙소로 볼 조건: 150m 안이고, 고유한 이름 낱말이 겹치거나 붙여 쓴 이름이 들어 있음"""
     if a['i'] in PAIR:return PAIR[a['i']]==b['i']
     if b['i'] in PAIR.values() or dist(a['p'],b['p'])>150:return False
-    x,y=tok(a['e']),tok(b['e'])
+    x,y=tok(a['e']),tok(b['e']);f=re.sub('[^a-z0-9]','',a['e'].lower())
+    if len(f)>8 and f in b['e'].replace('-',''):return True
     if any(len(t)>3 for t in x&y) or (x and x==y) or (x&y and dist(a['p'],b['p'])<30):return True
     return any(len(t)>4 and t in b['e'].replace('-','') for t in x)
 G=collections.defaultdict(dict)
@@ -56,6 +59,7 @@ if __name__=='__main__':
         R=[]
         for m in M[:12]:
             ko=next((x['n'] for x in m if re.search('[가-힣]',x['n'])),m[0]['n']);z=max(m,key=lambda x:x['c'] or 0)
+            ko=ko if re.search('[가-힣]',ko) else next((KO[str(x['i'])] for x in m if str(x['i']) in KO),ko.strip())
             R.append([ko,[[x['s'],x['i'],x['w']] for x in m],z['q'],z['c']])
         out['p'][f'{IX[k]}|{d}|{n}']=R
         print(f"\n{k} {d} {n}명 아고다 {len(A)} 부킹 {len(Bk)} 겹침 {sum(len(m)>1 for m in M)}")
