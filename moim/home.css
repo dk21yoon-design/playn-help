@@ -90,7 +90,7 @@ body:has(.hs) .lg,body:has(.hs) nav a:not(.go){color:#fff}body:has(.hs) nav{back
 @media(max-aspect-ratio:1/1){.hv picture img{top:-18%;height:118%}}
 
 /* 떨어지는 캡슐이 요청 칸을 가리지 않게 도구 칸 안에서만 */
-.tl{overflow:clip}#al:empty::before{content:"불러오는 중이에요";font-weight:700}
+.tl{overflow:clip}@media(min-width:821px){#al{min-height:300px}}@media(max-width:820px){#al{min-height:420px}}#al:empty::before{content:"불러오는 중이에요";font-weight:700}
 /* 첫 장면 바로 아래: 그 자리에서 요청하고, 들어온 요청과 답을 말풍선으로 본다 */
 .ak{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(28px,5vw,90px);align-items:start;background:#FFD84D;padding:clamp(52px,6vw,104px) var(--p);scroll-margin-top:0}.ak h2{font-size:clamp(34px,4.2vw,64px)}.aw>p{margin-top:14px;max-width:26em;font-size:clamp(16px,1.3vw,19px);font-weight:600;line-height:1.55}
 #af{margin-top:clamp(20px,2.2vw,32px)}.as{display:flex;gap:8px}.as button{min-height:46px;padding:0 18px;border:2px solid var(--ink);border-radius:99px;background:none;font-weight:800;font-size:16px;cursor:pointer}.as [aria-pressed=true]{background:var(--ink);color:#fff}.ar{display:flex;gap:6px;margin-top:12px;padding:6px;background:#fff;border-radius:99px}.ar:focus-within{outline:3px solid #1557FF;outline-offset:2px}.ar input{flex:1;min-height:52px;padding:0 8px 0 20px;border:0;background:none;outline:0;font-size:17px;font-weight:600}.ar input::placeholder{color:#75584D;font-weight:500}.ar button{flex:none;min-height:52px;padding:0 24px;border:0;border-radius:99px;background:var(--red);color:#fff;font-weight:800;font-size:17px;cursor:pointer}.ar button:hover{background:var(--ink)}.ar button:disabled{opacity:.6}#ae{margin-top:10px}
