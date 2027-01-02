@@ -12,7 +12,7 @@ const H=K[k];app.innerHTML=`<section class="hd"><div><h1>${H[0]}</h1><p>${H[1]}<
 const w=$("w"),two=(a,b)=>w.innerHTML=`<div class="in">${a}</div><div id="o" aria-live="polite">${b||""}</div>`;
 const sta=()=>{$("sts").innerHTML=[...new Set(Metro.names)].map(n=>`<option value="${E(n)}">`).join("")},bad=t=>{const l=Metro.like(t);return`'${t}' 역을 못 찾았어요.${l.length?" 혹시 "+l.join(", ")+"?":" 수도권 지하철역 이름으로 넣어 주세요. 지방은 위에서 전국 차로를 누르면 돼요."}`};
 const COL=["#D9431A","#1557FF","#8A3FFC","#007A45","#C2185B","#0B7285","#8A5A00","#4A5568"];
-const V2="?v=0102p",V="?v=0102t",MORE=["cup","late","last","taxi","trip"];
+const V2="?v=0102q",V="?v=0102t",MORE=["cup","late","last","taxi","trip"];
 const T={
 /* ---------- 만날 역 ---------- */
 async where(){const car=Q.get("m")==="car",tabs=`<nav class="wm" aria-label="무엇을 타고 와요?"><a href="/moim/pick/?k=where"${car?"":' aria-current="page"'} data-track="pick:where:sub">수도권 지하철</a><a href="/moim/pick/?k=where&m=car"${car?' aria-current="page"':""} data-track="pick:where:car">전국 차로</a></nav>`;if(car){await Promise.all([L("/moim/loc.js"+V2),L("/moim/spot.js?v=0102n"),L("/moim/pick/car.js"+V2)]);return PickCar({E,$,w,Q,two,sg,on,press,copy,toast,rnd,won,calm,COL,tabs})}await L("/moim/metro.js?v=0102n");await L("/moim/spot.js?v=0102n");await L("/moim/go.js?v=0102n");let fk="밥",fn=5;sta();const s=load({l:["노원","부평","수원","마곡"],m:"max"});let pick=0,R=[],I=[];
