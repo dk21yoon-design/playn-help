@@ -84,3 +84,5 @@ label.lb{display:block}.jar .big{font-size:clamp(38px,4.1vw,100px);white-space:n
 
 /* 결과에서 바로 약속 잡기 */
 .gm{margin:24px 0 30px}.gm .b1{min-height:64px;font-size:20px}.gm .ds{margin-top:10px;text-align:center}
+
+#l .wy{display:grid;grid-template-columns:repeat(3,auto) 1fr;gap:6px;margin:9px 0 24px 23px}#l .wy button{min-height:44px;padding:0 14px;font-size:15px}
