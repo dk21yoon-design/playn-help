@@ -1,0 +1,10 @@
+/* 지역 이름만 쭉 적은 글을 알아듣고 만날 곳·여행지 찾기로 보낸다. 첫 화면과 게시판이 같이 쓴다 */
+window.Find=(()=>{const C=new Set("서울 가평 고양 과천 광명 경기광주 구리 군포 김포 남양주 동두천 부천 성남 수원 시흥 안산 안성 안양 양주 양평 여주 연천 오산 용인 의왕 의정부 이천 파주 평택 포천 하남 화성 인천 강화 강릉 강원고성 동해 삼척 속초 양구 양양 영월 원주 인제 정선 철원 춘천 태백 평창 홍천 화천 횡성 괴산 단양 보은 영동 옥천 음성 제천 증평 진천 청주 충주 계룡 공주 금산 논산 당진 보령 부여 서산 서천 아산 예산 천안 청양 태안 홍성 대전 세종 고창 군산 김제 남원 무주 부안 순창 완주 익산 임실 장수 전주 정읍 진안 강진 고흥 곡성 광양 구례 나주 담양 목포 무안 보성 순천 신안 여수 영광 영암 완도 장성 장흥 진도 함평 해남 화순 광주 경산 경주 고령 구미 김천 문경 봉화 상주 성주 안동 영덕 영양 영주 영천 예천 울진 의성 청도 청송 칠곡 포항 거제 거창 경남고성 김해 남해 밀양 사천 산청 양산 의령 진주 창녕 창원 통영 하동 함안 함양 합천 대구 군위 울산 부산".split(" ")),X=new Set("제주 서귀포 고성 홍대 건대 연남 성수 신촌 대학로 이태원 해운대 서면 둔산 동성로".split(" ")),W=/^(중간|중간역|중간지점|가운데|사이|어디|어디서|만나|만날|곳|찾기|찾아줘|찾아주세요|전국|친구|친구들)$/,NS=/^(안성|포천|강화|연천)$/,CAP=/^(서울|가평|고양|과천|광명|경기광주|구리|군포|김포|남양주|동두천|부천|성남|수원|시흥|안산|안양|양주|양평|여주|오산|용인|의왕|의정부|이천|파주|평택|하남|화성|인천)$/;
+const base=t=>{const b=t.replace(/(특별자치시|특별시|광역시)$/,"");if(C.has(b)||X.has(b))return b;const c=b.replace(/[시군도]$/,"");return C.has(c)||X.has(c)?c:b};
+const split=t=>String(t||"").replace(/(경기|경남|강원)(도)?\s+(광주|고성)/g,"$1$3").split(/[\s,./·+&~\-→]+/).map(z=>z.length>2?z.replace(/(이랑|에서|하고)$/,""):z).filter(z=>z&&!W.test(z)).slice(0,8);
+const sub=z=>{if(!window.Metro)return false;const j=Metro.find(z);return j>=0&&Metro.name(j).replace(/역$/,"")===z.replace(/역$/,"")};
+const ok=z=>C.has(base(z))||X.has(base(z))||z.length>1&&sub(z),parse=t=>{const L=split(t);return L.length>1&&L.every(ok)?L.map(base):null};
+const q=(k,L,o)=>"/moim/pick/?"+new URLSearchParams({k,f:L.join(","),...o});
+const near=z=>CAP.test(z)&&!NS.test(z)||!C.has(z)&&sub(z),where=L=>q("where",L,{w:L.every(near)?"1".repeat(L.length):L.map(z=>near(z)||!C.has(z)?5:4).join("")}),sp=z=>z.replace(/^(경기|경남|강원)(광주|고성)$/,"$1 $2"),trip=L=>L.every(z=>C.has(z))?q("trip",L.map(sp)):null;
+const btn=(L,t)=>`<a href="${where(L)}" data-track="find:${t}:where">만날 곳 바로 보기</a>${trip(L)?`<a href="${trip(L)}" data-track="find:${t}:trip">놀러 갈 곳 보기</a>`:""}`;
+return{split,base,parse,where,trip,btn}})();
