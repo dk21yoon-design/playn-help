@@ -3,4 +3,3 @@ Allow: /
 Disallow: /admin.html
 
 Sitemap: https://playn.kr/sitemap.xml
-Sitemap: https://playn.kr/moim/sitemap.xml
