@@ -15,9 +15,9 @@ const L=[
 ["라데온 RX 6000",["RX 6950 XT",7,"RX 6900 XT",7,"RX 6800 XT",7,"RX 6800",7,"RX 6750 XT",7,"RX 6700 XT",7,"RX 6650 XT",6,"RX 6600 XT",6,"RX 6600",5,"RX 6500 XT",3,"RX 6400",2]],
 ["라데온 RX 5000, 500, 400",["RX 5700 XT",6,"RX 5700",6,"RX 5600 XT",5,"RX 5500 XT",4,"RX 590",4,"RX 580",4,"RX 570",4,"RX 480",4,"RX 470",4,"RX 560",1,"RX 550",1]],
 ["인텔 아크",["Arc B580",7,"Arc B570",6,"Arc A770",6,"Arc A750",5,"Arc A580",5,"Arc A380",2]],
-["내장 그래픽",["라데온 780M, 890M",1,"인텔 아크 내장",1,"사무용 노트북, 인텔 UHD",0]]];
-const T={},OLD=["사무용 노트북, 인텔 UHD","GTX 750 Ti","GTX 960","GTX 1650","GTX 1060","RTX 2060"];
+["내장 그래픽",["라데온 780M, 890M",1,"인텔 아크 내장",1,"사무용 노트북",0]]];
+const T={},OLD=["사무용 노트북","GTX 750 Ti","GTX 960","GTX 1650","GTX 1060","RTX 2060"];
 L.forEach(([,c])=>{for(let i=0;i<c.length;i+=2)T[c[i]]=c[i+1]});
-const fix=v=>typeof v==="string"&&v in T?v:OLD[+v]||OLD[4];
+const fix=v=>/^사무용/.test(v)?OLD[0]:typeof v==="string"&&v in T?v:OLD[+v]||OLD[4];
 return{T,fix,tier:v=>T[fix(v)],SH:["내장 그래픽","GTX 750 Ti","GTX 960","GTX 1650","GTX 1060","RTX 2060","RTX 2070","RTX 4060"],
 opts:v=>{v=fix(v);return L.map(([g,c])=>`<optgroup label="${g}">${c.filter((_,i)=>i%2===0).map(n=>`<option${n===v?" selected":""}>${n}</option>`).join("")}</optgroup>`).join("")}}})();
