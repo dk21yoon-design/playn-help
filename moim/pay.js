@@ -11,5 +11,5 @@ for(;;){const c=net.reduce((a,b)=>b.v>a.v?b:a,{v:0}),d=net.reduce((a,b)=>b.v<a.v
 return{sum,owe,paid,moves}}
 const won=n=>n.toLocaleString("ko-KR")+"원";
 /* 단톡방에 붙일 글 */
-const text=(t,R,nm)=>{const r=solve(R);return`💸 ${t} 정산\n\n${R.map(x=>`${x.name} ${won(x.amt)} (${nm(x.payer)} 결제, ${x.who.length}명)`).join("\n")}\n\n${r.moves.length?r.moves.map(m=>`${nm(m.from)} → ${nm(m.to)} ${won(m.amt)}`).join("\n"):"서로 보낼 돈이 없어요"}`};
+const text=(t,R,nm,X=[],N=[])=>{const r=solve([...R,...X]);return`💸 ${t} 정산\n\n${R.map(x=>`${x.name} ${won(x.amt)} (${nm(x.payer)} 결제, ${x.who.length}명)`).concat(N).join("\n")}\n\n${r.moves.length?r.moves.map(m=>`${nm(m.from)} → ${nm(m.to)} ${won(m.amt)}`).join("\n"):"서로 보낼 돈이 없어요"}`};
 g.Pay={solve,text,won}})(typeof window==="undefined"?globalThis:window);
