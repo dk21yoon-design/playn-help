@@ -1,0 +1,57 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>친구들이랑 공평한 여행지 찾기 · AI 문방구</title><meta name="description" content="친구들이 사는 도시를 넣으면 제일 멀리서 오는 친구가 덜 고생하는 여행지를 골라 주는 화면이에요."><link rel="stylesheet" href="/assets/pretendard.css"><style>
+:root{--bg:#0E0E10;--card:#17171B;--line:#2C2C33;--ink:#F4F2EE;--mute:#A9A7B0;--pink:#FF5A43;--code:#FFD6CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:40px 16px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.04em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 12px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--mute);font-size:17px}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--pink);color:#160A10;font-weight:800;font-size:17px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+h2 b{color:var(--pink);font-size:15px;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:15px}
+.copy{position:relative;margin-top:10px;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;padding:14px 64px 14px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--code);white-space:pre-wrap;word-break:break-all}
+.copy button{position:absolute;right:8px;top:8px;background:#26262C;color:var(--ink);border:0;border-radius:8px;font:600 13px Pretendard,sans-serif;padding:8px 10px;cursor:pointer;min-height:36px}
+.copy button.ok{background:var(--pink);color:#160A10}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#160A10;font-weight:800;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmd code{font-family:ui-monospace,Menlo,monospace;color:var(--code);font-size:16px}
+.cmd small{float:right;color:var(--mute);font-size:12px;letter-spacing:.06em}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:520px){.res{grid-template-columns:1fr}}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.res b{display:block;font-size:26px;color:var(--pink)}
+.res span{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--pink)}
+.shot{width:100%;border-radius:10px;margin:12px 0 4px;display:block;aspect-ratio:4/5;object-fit:cover;background:#222}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.tool input{flex:1 1 160px;min-width:0;background:#0B0B0D;border:1px solid var(--line);border-radius:10px;color:var(--ink);font:700 18px Pretendard,sans-serif;padding:12px 14px;min-height:48px}
+.tool .dl{margin:0;border-radius:10px}.tool .dl.s{background:#26262C;color:var(--ink)}
+#cv{width:100%;aspect-ratio:9/13;display:block;border-radius:10px;margin-top:12px;background:#222;image-rendering:pixelated}
+#cv:fullscreen{width:100vw;height:100vh;border-radius:0;aspect-ratio:auto}:focus-visible{outline:3px solid #8fd8ff;outline-offset:2px}</style><script src="/assets/pv.js" defer></script></head><body><main><p class="brand"><i></i>AI 문방구 · 여행</p><h1>친구들 도시를 넣으면<br><em>여행지를 골라 줘요</em></h1><p class="lead">댓글 남겨 주셔서 고마워요. 친구들이 사는 도시만 넣으면 전국 여행지 94곳까지 차로 걸리는 시간을 재 보고, 제일 멀리서 오는 친구가 가장 덜 고생하는 곳을 골라 드려요.</p><a class="dl" href="calc.html">우리 여행지 찾기</a><h2><b>영상 속 결과</b></h2><div class="res"><div><b>무주</b><span>서울, 부산, 포항, 목포가 만난다면</span></div><div><b>2시간 27~38분</b><span>네 명이 걸리는 시간</span></div><div><b>3시간 21분</b><span>지도 한가운데 거창으로 가면 서울 친구</span></div></div><h2><b>01</b>그대로 붙여 넣는 문장</h2><div class="card"><h3>공평한 여행지 찾기</h3><p>대괄호 안만 바꾸세요. 코드를 돌릴 수 있는 AI에서 하세요</p><div class="copy" data-c>친구들이 다 같이 가기 공평한 여행지를 찾아 줘. 짐작하지 말고 코드로 계산해 줘.
+
+[출발하는 도시] 서울, 부산, 포항, 목포
+[여행지 후보] 내가 가고 싶은 시·군 10곳: [무주, 전주, 안동, 경주, 단양, 여수, 공주, 남원, 문경, 보령]
+
+1. 오픈스트리트맵 도로 자료로 도시마다 후보까지 차로 걸리는 시간을 재는 방법을 알려 줘. 내가 받아야 할 파일이 있으면 주소를 알려 줘.
+2. 후보마다 네 명의 시간을 표로 만들고, 제일 오래 걸리는 사람의 시간이 짧은 순서로 줄 세워 줘.
+3. 1등은 지도 앱에서 내가 직접 확인할 수 있게 출발지와 도착지를 적어 줘.<button type="button">복사</button></div></div><div class="card"><h3>운전한 친구 몫까지 정산하기</h3><p></p><div class="copy" data-c>[서울, 부산, 포항, 목포]에서 [무주]까지 각자 차로 왔어. 기름값이랑 통행료를 공평하게 나눠 줘.
+- 낸 돈: 서울 [4만 5천 원], 부산 [4만 9천 원], 포항 [4만 3천 원], 목포 [5만 2천 원]
+- 숙소비 [28만 원]은 [서울]이 먼저 냈어.
+- 누가 누구한테 얼마 보내면 되는지 보내는 횟수가 제일 적게 정리해 줘.
+- 마지막에 합계가 맞는지 다시 더해서 보여 줘.<button type="button">복사</button></div></div><div class="card"><h3>도착 시간 맞춘 1박 2일 짜기</h3><p></p><div class="copy" data-c>[무주]에서 [토요일 오후 3시]에 네 명이 만나 [1박 2일] 놀 거야. 
+- 집에서 나오는 시간을 친구마다 적어 줘. 걸리는 시간은 서울 2시간 36분, 부산 2시간 37분, 포항 2시간 27분, 목포 2시간 38분이고 휴게소 20분을 더해 줘.
+- 한 사람당 [15만 원] 안에서, [눈길 운전이 서툰 친구 1명]이 있어.
+- 가게와 장소는 내가 확인할 수 있는 주소를 붙여 줘. 확인이 안 되면 모른다고 적어 줘.
+- 일요일에는 [오후 2시]에 헤어지게 해 줘.<button type="button">복사</button></div></div><div class="card"><h3>단톡방에 보낼 말</h3><p></p><div class="copy" data-c>이번 여행을 [무주]로 가자고 단톡방에 보낼 말을 써 줘.
+- 네 명 다 2시간 반 정도라 비슷하다는 걸 넣어 줘.
+- 세 줄 안으로, 편한 말투로.<button type="button">복사</button></div></div><h2><b>02</b>이건 알고 보세요</h2><div class="card"><h3>차로 안 막힐 때 예상이에요</h3><p>주말과 연휴에는 더 걸려요. 기차와 버스는 들어 있지 않아요. 출발 전에 지도 앱으로 한 번 더 확인하세요.</p></div><div class="card"><h3>여행지 94곳은 이렇게 골랐어요</h3><p>숙소가 25곳 이상 등록된 시·군이에요. 제주와 울릉도는 뺐어요.</p></div><footer>AI 문방구 · <a href="https://www.instagram.com/ai.munbanggu/">@ai.munbanggu</a><br>도로 지도 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap 기여자</a>. 숙소 수는 정부 공개 자료 기준이에요.<br>2027년 1월 2일에 확인했어요.</footer></main><script>document.querySelectorAll('.copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.cloneNode(true);t.querySelector('button').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.className='ok';setTimeout(function(){b.textContent='복사';b.className=''},1500)})}})</script></body></html>
