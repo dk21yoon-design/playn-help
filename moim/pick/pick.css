@@ -120,3 +120,6 @@ label.lb{display:block}.jar .big{font-size:clamp(38px,4.1vw,100px);white-space:n
 .pil{position:fixed;left:16px;right:16px;bottom:max(14px,env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;gap:10px;min-height:58px;padding:0 20px;border:0;border-radius:99px;background:var(--ink);color:#fff;font-family:inherit;text-align:left;cursor:pointer;box-shadow:0 6px 20px #3B0A0A40}.pil b{font-size:19px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pil span{font-size:15.5px;font-weight:600;margin-left:auto;white-space:nowrap}.pil i{width:10px;height:10px;border:solid #fff;border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg);flex:none}
 @media(min-width:901px){.st3{grid-template-columns:repeat(3,1fr)}.pil{display:none!important}.mt .nr{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}}@media(max-width:900px){.mt .wk{grid-template-columns:minmax(0,1fr)}}@media(max-width:400px){.mt .eq button{font-size:15.5px;padding:0 3px}}
 @media(min-width:1200px){.mt .wk>#o .crs3{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;margin-right:0;padding-right:0}}
+/* 놀거리 */
+.pks:empty{display:none}.pkl .pkt{margin:3px 0 0;font-size:16px;line-height:1.45}
+.sg button i{font-style:normal;font-weight:500;opacity:.7}.sg button:disabled{opacity:.4;cursor:default}
