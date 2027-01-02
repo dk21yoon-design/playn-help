@@ -40,3 +40,4 @@
 - 새 페이지·도구·서비스를 만들면 서버 표 `hq_outputs`에 slug로 한 줄 넣는다(관제실 "만든 것 모음"에 바로 뜸). 다음에 할 일이 남으면 `next_step`, 끝나면 null. 새 SNS 채널은 `hq-collect`·`hq-collect-yt`·`hq-posts` 목록, `hq_channel_overview`, `hq/index.html`의 BRANDS·CONN에 함께 넣는다 (2026-12-31)
 - 스테이 예약·청소는 `/stay/admin/`(관제실 #stay), 서버 함수 `stay-clean`. 청소 화면·문자에는 사람 이름과 호칭을 쓰지 않는다
 - 플레이앤 픽(`/moim/`)을 고쳐서 올리면 `moim/news.json` 맨 위에 한 줄 넣는다(첫 화면과 `/moim/news/`에 바로 뜸). 게시판 요청으로 만든 것은 `k:"want"`와 요청 받은 때 `r`을 적는다. 실제로 올린 시각만 쓴다. 검색용 도구 페이지(`/moim/midway·trip·last·pay·eat/`)는 `pick/index.html`의 `?v=`를 올릴 때 같이 올린다 (2027-01-02)
+- 넣으면 답이 나오는 도구(계산기·찾기)는 플레이앤 픽(`moim/`) 안에 만들고 모든 채널의 댓글 DM·첫 댓글·유튜브 설명도 플레이앤 픽으로 안내한다. 맵시 도구는 `moim/style/<이름>/`, 옛 `mapc/`는 넘겨주기만 한다 (사장님 2027-01-02)
