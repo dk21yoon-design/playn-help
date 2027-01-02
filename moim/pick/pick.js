@@ -12,7 +12,7 @@ const H=K[k];app.innerHTML=`<section class="hd"><div><h1>${H[0]}</h1><p>${H[1]}<
 const w=$("w"),two=(a,b)=>w.innerHTML=`<div class="in">${a}</div><div id="o" aria-live="polite">${b||""}</div>`;
 const sta=()=>{$("sts").innerHTML=[...new Set(Metro.names)].map(n=>`<option value="${E(n)}">`).join("")},bad=t=>{const l=Metro.like(t);return`'${t}' 역을 못 찾았어요.${l.length?" 혹시 "+l.join(", ")+"?":" 수도권 지하철역 이름으로 넣어 주세요. 지방 친구들은 만날 곳 찾기에서 기차·버스나 차를 고르면 돼요."}`};
 const COL=["#D9431A","#1557FF","#8A3FFC","#007A45","#C2185B","#0B7285","#8A5A00","#4A5568"];
-const V2="?v=0103zb",V="?v=0103z",MORE=["cup","late","last","taxi","trip"];
+const V2="?v=0103w3",V="?v=0103z",MORE=["cup","late","last","taxi","trip"];
 const T={
 /* ---------- 만날 역 ---------- */
 async where(){await Promise.all([L("/moim/loc.js"+V2),L("/moim/metro.js?v=0103z"),L("/moim/spot.js?v=0102n"),L("/moim/mix.js"+V2),L("/moim/hero.js"+V),L("/moim/pick/plus.js"+V)]);await Promise.all([L("/moim/go.js?v=0102n"),L("/moim/pick/meet.js"+V2)]);return PickMeet({M,E,$,w,Q,two,sg,on,press,copy,toast,rnd,won,calm,COL})},

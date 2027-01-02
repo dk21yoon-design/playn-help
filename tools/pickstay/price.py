@@ -10,6 +10,8 @@ STOP=set('hotel hotels resort pension guesthouse guest house hostel motel the an
 STOP|={x.lower() for x in EN}|set('jirisan jiri geojedo daecheon onyang yeongildae aewol seogwipo mansion house city park view sky sea jangho gyeongpo gyeongpodae gangmun gangneungyeok dolsan stayhotel songdo jukdo hakdong okpo brown dot avenue h-avenue'.split())
 # 직접 확인한 같은 숙소: 마이리얼트립 상품 이름 -> 아고다 번호, 부킹닷컴 주소
 SAME={'호텔 골든데이지':(1279943,None),'한화리조트 거제 벨버디어':(6172983,None),'프래밀리 풀빌라 호텔':(None,'peuraemilri-pulbilra-amp'),'쏠비치 삼척':(2156813,None),'영일대 호텔 뷰':(35773820,None),'노블리온호텔':(47675905,'pohang-noblion'),'호텔지리산햇살':(14658777,'jirisanhaessal'),'웰파크 호텔 고창':(None,'welpakeu-gocang'),'호텔 우연플로라':(5182665,'wooyeon-flora'),'호텔 헤이븐':(4950234,'yeosu-haven')}
+# 방 종류까지 같은 걸로 확인한 곳만 카드에서 마이리얼트립과 비교한다. 2027-01-02에 쏠비치·영일대 뷰·골든데이지를 보니 싼 값이 다른 방이었다
+ROOM=set()
 PAIR={a:b for a,b in SAME.values() if a and b}
 def find(o,key):
     if isinstance(o,dict):
@@ -64,6 +66,6 @@ if __name__=='__main__':
     W={(d,n,x['s'],x['i']):x['w'] for (k,d,n),v in G.items() for L in v.values() for x in L};out['m']={}
     for c in json.load(open(B+'/tools/pickstay/verified.json')):
         t=[[q,i,W[(c['d'],c['g'],q,i)]] for q,i in zip('ab',SAME.get(c['n'],(None,None))) if (c['d'],c['g'],q,i) in W]
-        if t:out['m'][c['u']]=sorted(t,key=lambda x:x[2]);print(c['n'],c['p'],t)
+        if t and c['n'] in ROOM:out['m'][c['u']]=sorted(t,key=lambda x:x[2])
     o=next((a for a in sys.argv[2:] if a.endswith('.json')),None)
     if o:json.dump(out,open(o,'w'),ensure_ascii=False,separators=(',',':'))
