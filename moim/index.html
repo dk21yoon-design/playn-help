@@ -6,7 +6,7 @@
 <meta property="og:type" content="website"><meta property="og:url" content="https://playn.kr/moim/"><meta property="og:title" content="아무거나? 그 말이 나오면 뽑으세요"><meta property="og:description" content="단톡방에 링크 하나 던지면 만날 역이랑 시간이 정해져요."><meta property="og:image" content="https://playn.kr/moim/img/og3.jpg">
 <link rel="icon" href="/moim/img/icon.svg" type="image/svg+xml"><link rel="preload" as="image" href="/moim/img/b/pull0.webp">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Pen+Script&display=swap">
-<link rel="stylesheet" href="/moim/home.css?v=0102m"><script src="/assets/pv.js" defer></script></head><body>
+<link rel="stylesheet" href="/moim/home.css?v=0102n"><script src="/assets/pv.js" defer></script></head><body>
 <header><a class="lg" href="/moim/" data-track="moim:home">플레이앤 픽</a><nav><a href="#tools" data-track="moim:nav:tools">골라 쓰기</a><a href="/moim/pick/?k=eat" data-track="moim:nav:near">내 주변</a><a href="#map" data-track="moim:nav:map">중간역</a><a href="/moim/talk/" data-track="moim:nav:talk">게시판</a><a class="go" href="/moim/new/" data-track="moim:nav:new">약속 만들기</a></nav></header>
 <main>
 <section class="he" id="he"><div class="ht"><h1>아무거나?</h1><p>그 말이 나오면 뽑으세요. 친구들이 출발역이랑 되는 시간만 누르면 만날 시간, 역, 밥집까지 정해져요.</p><div class="hb"><a class="bt" href="/moim/new/" data-track="moim:hero:new">약속 만들기</a><button type="button" id="pu" data-track="moim:hero:pull">한 번 더 뽑기</button></div></div><div id="pl"></div><button type="button" id="so" aria-pressed="false" data-track="moim:hero:sound">소리 켜기</button></section>
@@ -30,7 +30,7 @@
 <li><a href="/moim/pick/?k=pay" data-track="moim:tool:pay"><i class="cp" aria-hidden="true"><img src="/moim/img/b/cap1.webp" width="420" height="440" alt="" loading="lazy"><img class="o" src="/moim/img/receipt.webp" width="600" height="805" alt="" loading="lazy" style="--w:40%;--r:8deg"><img class="t" src="/moim/img/b/cap1.webp" width="420" height="440" alt="" loading="lazy"><img class="u" src="/moim/img/b/cap1.webp" width="420" height="440" alt="" loading="lazy"></i><b>누가 얼마 보내지?</b><span>N차 정산</span></a></li>
 <li><a href="/moim/pick/?k=ladder" data-track="moim:tool:ladder"><i class="cp" aria-hidden="true"><img src="/moim/img/b/cap3.webp" width="420" height="440" alt="" loading="lazy"><img class="o" src="/moim/img/ladder.webp" width="340" height="680" alt="" loading="lazy" style="--w:26%;--r:18deg"><img class="t" src="/moim/img/b/cap3.webp" width="420" height="440" alt="" loading="lazy"><img class="u" src="/moim/img/b/cap3.webp" width="420" height="440" alt="" loading="lazy"></i><b>오늘은 누가 걸리지?</b><span>사다리 타기</span></a></li>
 </ul><p class="sy"><a href="/moim/talk/?b=want" data-track="moim:tools:want">찾는 캡슐이 없으면 만들어 달라고 남겨 주세요</a></p></section>
-<section class="mp" id="map"><div class="mt"><h2>수원 사는 친구도<br><em id="mx">50분</em>이면 와요</h2><p>제일 멀리서 오는 친구가 덜 고생하는 역을 수도권 지하철에서 찾아요. 역 이름을 바꿔 보세요.</p><div class="ins" id="ins"></div><p class="er" id="me" role="alert"></p></div><div class="mc"><canvas id="mcv" width="1040" height="800" role="img" aria-label="지하철 노선 위에 만날 역 표시"></canvas></div></section>
+<section class="mp" id="map"><div class="mt"><h2>수원 사는 친구도<br><em id="mx">50분</em>이면 와요</h2><p>오는 친구들 지역에서 제일 합리적인 중간을 찾아 줘요. 네 명이면 이동 시간만 2,620가지를 비교해요. 역 이름을 바꿔 보세요.</p><div class="ins" id="ins"></div><p class="er" id="me" role="alert"></p></div><div class="mc"><canvas id="mcv" width="1040" height="800" role="img" aria-label="지하철 노선 위에 만날 역 표시"></canvas></div></section>
 <section class="nw" id="new"><div id="mine" hidden><h2>우리 모임</h2><div id="ml"></div></div><h2>날짜만 고르면<br>약속이 생겨요</h2><p class="nt">링크를 단톡방에 보내면 친구들이 되는 시간이랑 출발역을 눌러요.</p><a class="bt" href="/moim/new/" data-track="moim:end:new">약속 만들기</a></section>
 <section class="qa" id="qa"><h2>궁금한 거<br>있어요?</h2><div>
 <details><summary data-track="moim:qa">친구들도 가입해야 해요?</summary><p id="qj">아니요. 링크를 누르고 별명이랑 출발역, 되는 시간만 누르면 돼요. 앱도 안 깔아요.</p></details>
@@ -41,4 +41,4 @@
 </div></section>
 </main>
 <footer><p>플레이앤 픽은 게임파티룸 플레이앤이 만들었어요.<br>뽑기 영상이랑 소품은 AI로 만들었어요.</p><p><a href="https://www.instagram.com/playn_no.1/">@playn_no.1</a> <a href="/privacy/">개인정보처리방침</a></p></footer>
-<script src="/moim/common.js?v=0102m"></script><script src="/moim/pull.js?v=0102m"></script><script src="/moim/metro.js?v=0102m"></script><script src="/moim/home.js?v=0102m"></script><script src="/moim/new.js?v=0102m"></script></body></html>
+<script src="/moim/common.js?v=0102n"></script><script src="/moim/pull.js?v=0102n"></script><script src="/moim/metro.js?v=0102n"></script><script src="/moim/home.js?v=0102n"></script><script src="/moim/new.js?v=0102n"></script></body></html>
