@@ -11,3 +11,4 @@
 .rkp nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}.pk .rkp nav a,.pk .rkp nav a:not(.go){display:inline-flex;min-height:48px;padding:0 16px;border:2px solid var(--ink);border-radius:99px;font-size:16px;font-weight:700}.rkp nav a:hover{background:var(--pink)}.rkp{display:block!important}.rkp h2{margin-top:44px;scroll-margin-top:90px}.rkp section{border-top:2px solid var(--ink);padding:16px 0 20px;margin-top:14px}.rkp h3{font-size:20px;letter-spacing:-.03em}.rkp ol{list-style:none;padding:0;margin:10px 0 0}.rkp li{display:grid;grid-template-columns:52px 1fr;gap:4px;padding:9px 0;font-size:16.5px}.rkp li b{color:var(--red)}
 @media(min-width:1000px){.rkp{max-width:none}}
 @media(max-width:620px){.rel b{font-size:16px!important}.rel span{display:none}}
+.st0 .in .sg{margin-top:8px}.st0 .in .lb{margin:0}.st0 .mo{width:100%;min-height:54px;margin-top:18px}.st0 .in .sg button{border-radius:99px}
