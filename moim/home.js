@@ -15,4 +15,4 @@ const ul=document.querySelector(".tl ul");[...ul.children].forEach((l,i)=>l.styl
 })();
 
 /* 로그인이 켜진 뒤에는 가입 안내를 바꾼다 */
-(()=>{const q=document.getElementById("qj");if(!q)return;q.closest("details").addEventListener("toggle",()=>fetch(Moim.API.replace(/moim$/,"moim-talk"),{method:"POST",headers:{"content-type":"application/json"},body:'{"a":"hi"}'}).then(r=>r.json()).then(r=>{if(r.gate)q.textContent="네, 처음 한 번만요. 링크를 누르고 별명이랑 출발역을 적은 다음 카카오나 네이버로 가입하면 적던 데서 이어져요. 전화번호랑 이메일은 안 받고 앱도 안 깔아요."}).catch(()=>{}),{once:true})})();
+(()=>{const q=document.getElementById("qj");if(!q)return;q.closest("details").addEventListener("toggle",()=>fetch(Moim.API.replace(/moim$/,"moim-talk"),{method:"POST",headers:{"content-type":"application/json"},body:'{"a":"hi"}'}).then(r=>r.json()).then(r=>{if(r.gate)q.textContent="네, 처음 한 번만요. 링크를 누르고 별명이랑 출발역을 적은 다음 카카오로 가입하면 적던 데서 이어져요. 전화번호랑 이메일은 안 받고 앱도 안 깔아요."}).catch(()=>{}),{once:true})})();

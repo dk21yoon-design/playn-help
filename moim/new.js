@@ -9,4 +9,4 @@ f.querySelector(".kd").onclick=e=>{const k=e.target.dataset.k;if(!k)return;kind=
 go=async()=>{if(!days.length||b.disabled)return;b.disabled=true;b.textContent="만드는 중";$("er").textContent="";const n=$("nm").value.trim(),no=(r,x)=>{say();if(r.login){Join.need({days,kind,name:n,made});return}$("er").textContent=r.error};
 if(!made){const r=await M.post({action:"create",name:n,test:/[?&]test=1/.test(location.search)});if(!r.ok)return no(r);made=r.code;M.keep(r.code,n,{owner:r.owner})}
 const r=await M.post({code:made,action:"meet",days,kind});if(!r.ok)return no(r);location.href="/moim/room/?r="+made};f.onsubmit=e=>{e.preventDefault();go()};
-Join.back((j,ok)=>{if(ok&&j&&days.length)go()},t=>{$("er").textContent=t});Join.hi().then(r=>{if(r.ok&&r.gate&&!r.me)$("nt").textContent+=" 처음 한 번만 카카오나 네이버로 가입해요."})})();
+Join.back((j,ok)=>{if(ok&&j&&days.length)go()},t=>{$("er").textContent=t});Join.hi().then(r=>{if(r.ok&&r.gate&&!r.me)$("nt").textContent+=" 처음 한 번만 카카오로 가입해요."})})();
