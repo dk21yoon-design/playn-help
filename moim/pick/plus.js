@@ -9,7 +9,7 @@ function course(el,at,kind,copy){if(!el)return;const S=TH[kind]||TH.basic;el.inn
 const go=async i=>{const b=el.querySelector(`[data-c="${i}"] .cl`),z=await one(S[i][1],at).catch(()=>[]);if(!b.isConnected)return;G[i]=z;b.innerHTML=z.length?`<ol>${z.map((f,n)=>`<li><small>${f.l}${n?` · 앞 집에서 ${Spot.walk(f.d)}`:` · ${Spot.walk(f.d)}`}</small><a href="${E(Spot.url(f))}" target="_blank" rel="noopener" data-track="plus:course:place">${E(f.n)}</a><span>${E(f.kn)}</span></li>`).join("")}</ol>`:'<p class="ds">걸어갈 만한 집을 못 찾았어요.</p>'};
 el.onclick=e=>{const s=e.target.closest("[data-c]");if(!s)return;const i=+s.dataset.c;if(e.target.closest("[data-re]"))go(i);else if(e.target.closest("[data-cp]")&&G[i]&&G[i].length)copy(`📍 ${at.n} ${S[i][0]} 코스\n\n${G[i].map(f=>`${f.l} ${f.n} (${f.kn})`).join("\n")}\n\n코스 더 뽑기\nhttps://playn.kr/moim/midway/`)};
 new IntersectionObserver((x,o)=>{if(x[0].isIntersecting){o.disconnect();S.forEach((_,i)=>go(i))}},{rootMargin:"500px"}).observe(el)}
-const hero=(at,rows)=>Hero.card({title:"오늘의 희생왕",at:`${at}까지`,rows,note:Hero.note(rows)});
+const hero=(at,rows)=>Hero.card({title:"오늘의 희생왕",to:at,at:`${at}까지`,rows,note:Hero.note(rows)});
 /* 여행 비용: 숙소(stay/ 자료에서 확인된 제일 싼 값) + 오가는 돈 + 먹고 노는 돈. 거리는 직선×1.3, 통행료 900원+44.3원/km, 휘발유 1,804원(오피넷 2026년 12월 마지막 주)·12km/L */
 const GAS=1804,km=(a,b)=>Math.hypot((a[2]-b[2])/1e3*88.3,(a[3]-b[3])/1e3*111)*1.3;
 const fare=(a,b,rail)=>{const k=km(a,b);return k<8?0:rail?Math.round(k*130/100)*200:Math.round((k/12*GAS+(k>30?900+k*44.3:0))/100)*200};let trun=0;

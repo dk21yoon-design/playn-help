@@ -167,7 +167,7 @@ const blank=()=>{const p=M.LS("moim_profile")||{};return{id:null,nick:p.nick||""
 app.addEventListener("click",async e=>{const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a,v=b.dataset.v;hit=b.tagName==="BUTTON"?b:null;hold();
 if(a==="tap"){M.post({code,action:"tap"});return}
 if(a==="ride"){const o=ride(me),n=o^1<<v;if(!n){toast("하나는 골라 주세요");return}RD={...RD,[me]:n};draw();const r=await club({a:"ride",member:me,v:n});if(r.ok)RD=r.rides;else{RD={...RD,[me]:o};if(r.login)Join.need({nick:nick(me)});else toast(r.error)}draw();return}
-if(a==="hero"){const c=calc();if(!c.B)return;const R=c.Q.map((p,i)=>[p.m.nick,c.B.t[i]]);Hero.card({title:`${S.room.name} 희생왕`,at:`${c.car?c.B.n:Metro.name(c.B.j)}까지`,rows:R,note:Hero.note(R)});return}
+if(a==="hero"){const c=calc();if(!c.B)return;const R=c.Q.map((p,i)=>[p.m.nick,c.B.t[i]]);Hero.card({title:`${S.room.name} 희생왕`,to:c.car?c.B.n:Metro.name(c.B.j),room:S.meet?{code,meet:S.meet.id}:null,at:`${c.car?c.B.n:Metro.name(c.B.j)}까지`,rows:R,note:Hero.note(R)});return}
 if(a==="herom"){b.disabled=true;b.textContent="셈하는 중이에요";const r=await club({a:"hist"}),z=r.ok?await Hero.month(r.meets).catch(()=>null):null;b.disabled=false;b.textContent="이번 달 희생왕 뽑기";if(!z){toast("기록을 못 불러왔어요. 다시 눌러 주세요");return}if(!z.rows.length){toast("이번 달에 만난 약속이 아직 없어요");return}Hero.card({title:`${S.room.name} ${new Date(Date.now()+324e5).getUTCMonth()+1}월 희생왕`,at:`${z.n}번 만나러`,rows:z.rows,note:Hero.note(z.rows)});return}
 if(a==="fromst"){hold();form.station=v;draw();return}if(a==="who"){if(v===me)return;me=v;M.LS("moim_me_"+code,v);form=null;vt=null;draw();return}
 if(a==="new"){form=blank();draw();$("fn").focus();return}
