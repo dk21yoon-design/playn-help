@@ -1,0 +1,9 @@
+/* 스크롤 위치에 맞춰 실사 장면을 한 장씩 넘긴다. 먼저 성기게 받고 나서 사이를 채운다 */
+(()=>{const N=97,m=matchMedia("(max-aspect-ratio:1/1)").matches,dir=document.body.dataset.d+(m?"m":""),c=document.querySelector("canvas"),x=c.getContext("2d"),I=Array(N),sc=document.querySelector(".sc"),T=[...document.querySelectorAll(".tx")].map(e=>[e,...e.dataset.t.split(",").map(Number)]),bar=document.querySelector(".ld");let cur=0,last=-1,done=0;
+const size=()=>{const d=Math.min(devicePixelRatio||1,2);c.width=innerWidth*d;c.height=innerHeight*d;last=-1};
+const near=n=>{for(let k=0;k<N;k++){if(I[n-k])return I[n-k];if(I[n+k])return I[n+k]}};
+const draw=f=>{const a=Math.floor(f),A=near(a);if(!A)return;const put=(im,al)=>{const s=Math.max(c.width/im.width,c.height/im.height),w=im.width*s,h=im.height*s;x.globalAlpha=al;x.drawImage(im,(c.width-w)/2,(c.height-h)/2,w,h)};put(A,1);const B=I[a+1];if(B&&f-a>.02)put(B,f-a);x.globalAlpha=1};
+const cl=v=>Math.min(1,Math.max(0,v)),tick=()=>{const p=cl(-sc.getBoundingClientRect().top/(sc.offsetHeight-innerHeight)),q=cl(p/.94);cur+=(q-cur)*.14;if(Math.abs(q-cur)<.0004)cur=q;const f=cur*(N-1);if(Math.abs(f-last)>.01){draw(f);last=f}
+for(const[e,a,b,d,g]of T){const o=Math.min(a<0?1:cl((cur-a)/(b-a)),g>1?1:1-cl((cur-d)/(g-d)));e.style.opacity=o;e.style.transform=`translateY(${a>=0&&cur<b?(1-o)*40:g<=1&&cur>d?(o-1)*40:0}px)`;e.style.pointerEvents=o>.6?"auto":"none"}requestAnimationFrame(tick)};
+const load=async n=>{if(I[n])return;const im=new Image;im.src=`${dir}/${String(n+1).padStart(3,"0")}.webp`;try{await im.decode();I[n]=im;if(n<2||Math.abs(n-last)<9)last=-1}catch{}done++;bar.style.width=done/N*100+"%";if(done>=N)bar.style.opacity=0};
+(async()=>{size();addEventListener("resize",size);await load(0);tick();const O=[];for(const s of[16,8,4,2,1])for(let n=0;n<N;n+=s)if(!O.includes(n))O.push(n);let k=0;await Promise.all(Array.from({length:8},async()=>{while(k<O.length)await load(O[k++])}))})()})();
