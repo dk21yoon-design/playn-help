@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16133F">
+<title>산 게임 몇 시간 해야 본전일까 계산기 | 플레이앤</title>
+<meta name="description" content="게임 값과 플레이한 시간을 넣으면 한 시간에 얼마를 쓴 건지, 본전까지 몇 시간 남았는지 PC방 요금으로 계산해 드려요. 여러 개를 한 번에 비교할 수 있어요.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://playn.kr/worth/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://playn.kr/worth/">
+<meta property="og:title" content="산 게임 몇 시간 해야 본전일까 계산기"><meta property="og:description" content="게임 값과 플레이한 시간을 넣으면 한 시간에 얼마를 쓴 건지, 본전까지 몇 시간 남았는지 PC방 요금으로 계산해 드려요. 여러 개를 한 번에 비교할 수 있어요."><meta property="og:image" content="https://playn.kr/assets/og.png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pretendard.css"><link rel="stylesheet" href="/assets/base.css"><link rel="stylesheet" href="/assets/tool.css">
+<script src="/assets/pv.js" defer></script>
+<style>.w{border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}.w:first-child{border-top:0;padding-top:4px}.w .n{grid-column:1/-1;display:grid;grid-template-columns:1fr 44px;gap:8px;align-items:end}.w label{font-size:13px;color:var(--mute)}.w .x{width:44px;height:46px;border-radius:10px;border:1px solid var(--line);background:none;color:var(--mute);font:700 14px Pretendard,sans-serif;cursor:pointer}.rs{border-top:1px solid var(--line);padding:16px 0}.rs b{font-size:18px}.rs .v{font:400 clamp(28px,8vw,38px)/1.25 "Black Han Sans",sans-serif;display:block;margin-top:4px}.rs .v.no{color:#FF9DA5}.rs .v.ok{color:#3DDC97}.rs small{color:var(--mute);font-size:15px;line-height:1.6;display:block}.br{height:10px;border-radius:99px;background:var(--deep);margin:10px 0 8px;overflow:hidden}.br i{display:block;height:100%;border-radius:99px;background:var(--lamp)}.br i.ok{background:#3DDC97}@media(min-width:640px){.w{grid-template-columns:1.6fr 1fr 1fr 44px;align-items:end}.w .n{display:contents}.w .x{order:9}}</style></head><body>
+<header class="top"><div class="wrap"><a class="logo" href="/"><img src="/assets/brand/logo/playn_logo.svg" alt="플레이앤 PlayN" width="96" height="26" style="height:1.15em;width:auto;display:block"></a><nav><a href="/for/club/">동아리·회사 내전</a><a href="/#crew" class="join">N CREW 가입</a></nav></div></header>
+<main>
+<h1 class="disp">산 게임, 몇 시간 해야<br><em>본전일까요?</em></h1>
+<p class="lead">PC방에서 놀았으면 냈을 돈과 비교해요. 사 놓고 안 켠 게임부터 넣어 보세요.</p>
+<section class="box"><h2>PC방 한 시간에 얼마예요?</h2><p class="h">동네마다 달라요. 평소 가는 곳 요금으로 바꿔 주세요.</p><div class="seg" role="group" id="rt"><button type="button" data-v="1000" aria-pressed="false">1,000원</button><button type="button" data-v="1500" aria-pressed="true">1,500원</button><button type="button" data-v="2000" aria-pressed="false">2,000원</button></div><label class="h" style="display:block">직접 입력<input id="rx" inputmode="numeric" value="1500" maxlength="6"></label>
+<h2 style="margin-top:24px">무슨 게임 샀어요?</h2><p class="h">플레이한 시간은 스팀 라이브러리에서 게임을 누르면 나와요.</p><div id="fs" style="margin-top:10px"></div>
+<div class="bt"><button type="button" class="btn ghost" id="ad">게임 하나 더</button></div><p id="err" role="alert"></p>
+<button type="button" class="btn lamp" id="go">본전 계산하기</button></section>
+<section class="box" id="out" hidden><h2 id="ot" tabindex="-1">계산했어요</h2><div id="ls"></div><div class="bt"><button type="button" class="btn lamp" id="cp">단톡방에 붙일 글 복사</button></div></section>
+<section class="box"><h2>아직 환불될 수도 있어요</h2><p class="h">스팀은 산 지 14일 안이고 플레이한 시간이 2시간을 넘지 않으면 환불을 신청할 수 있어요. 세일 때 산 게임도 같아요. 기간이 지났으면 안 될 수 있으니 신청 화면에서 확인하세요.</p><div class="bt"><a class="btn ghost" href="https://help.steampowered.com/ko/wizard/HelpWithMyPurchase" target="_blank" rel="noopener">스팀 환불 신청 화면</a></div></section>
+<p class="legal">환불 규정은 2027년 1월 2일 Steam 환불 안내에서 확인했어요. 계산은 이 화면 안에서만 하고 저장하지 않아요.</p>
+</main>
+<footer><div class="wrap"><div class="row"><span>플레이앤 Play N 게임파티룸</span><span><a href="https://www.instagram.com/playn_no.1/">@playn_no.1</a></span><a href="/for/club/">동아리·회사 대관</a><a href="/privacy/">개인정보처리방침</a></div></div></footer>
+<script>
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches,go=(id,h)=>{$(id).hidden=false;$(h).focus({preventScroll:true});$(id).scrollIntoView({behavior:calm?"auto":"smooth"})};
+async function copy(t,b,o){try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement("textarea");a.value=t;document.body.append(a);a.select();document.execCommand("copy");a.remove()}b.textContent="복사했어요";setTimeout(()=>b.textContent=o,1600)}
+const rnd=n=>{const a=new Uint32Array(1),m=Math.floor(4294967296/n)*n;do crypto.getRandomValues(a);while(a[0]>=m);return a[0]%n},mix=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+
+let F=[{n:"",p:"45000",h:"2"}],P=1500;const num=v=>{const x=parseFloat(String(v).replace(/[^0-9.]/g,""));return isFinite(x)?x:NaN},won=v=>Math.round(v).toLocaleString()+"원",hr=v=>(Math.round(v*10)/10).toLocaleString()+"시간",nm=(f,i)=>f.n.trim()||"게임 "+(i+1);
+function draw(){$("fs").innerHTML=F.map((f,i)=>`<div class="w"><div class="n"><label>게임 이름<input data-i="${i}" data-k="n" value="${E(f.n)}" placeholder="게임 ${i+1}" maxlength="20"></label><button type="button" class="x" data-x="${i}" aria-label="${E(nm(f,i))} 빼기"${F.length<2?" disabled style=opacity:.35":""}>빼기</button></div><label>산 가격(원)<input data-i="${i}" data-k="p" inputmode="numeric" value="${E(f.p)}" maxlength="9"></label><label>한 시간<input data-i="${i}" data-k="h" inputmode="decimal" value="${E(f.h)}" maxlength="7" aria-label="플레이한 시간"></label></div>`).join("")}
+$("fs").oninput=e=>{const t=e.target;if(t.dataset.i!=null){F[t.dataset.i][t.dataset.k]=t.value;$("out").hidden=true}};
+$("fs").onclick=e=>{const x=e.target.dataset.x;if(x!=null&&F.length>1){F.splice(x,1);$("out").hidden=true;draw()}};
+$("ad").onclick=()=>{if(F.length<20){F.push({n:"",p:"",h:""});draw();$("fs").lastElementChild.querySelector("input").focus()}};
+const rate=v=>{P=v;$("out").hidden=true;$("rt").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.v===v))};
+$("rt").onclick=e=>{const b=e.target.closest("button");if(b){$("rx").value=b.dataset.v;rate(+b.dataset.v)}};$("rx").oninput=e=>rate(num(e.target.value));
+let txt="";$("go").onclick=()=>{$("err").textContent="";if(!(P>0)){$("err").textContent="PC방 요금을 숫자로 넣어 주세요.";$("rx").focus();return}
+ const B=F.map((f,i)=>({n:nm(f,i),p:num(f.p),h:num(f.h)||0,i})),bad=B.find(b=>!(b.p>0));if(bad){$("err").textContent=`${bad.n} 가격을 숫자로 넣어 주세요.`;$("fs").children[bad.i].querySelector("[data-k=p]").focus();return}
+ B.forEach(b=>{b.need=b.p/P;b.per=b.h?b.p/b.h:null;b.left=Math.max(0,b.need-b.h);b.done=b.h>=b.need});B.sort((a,b)=>(b.per??1e12)-(a.per??1e12));
+ $("ot").textContent=B.length>1?"제일 비싸게 논 게임부터예요":"계산했어요";
+ $("ls").innerHTML=B.map(b=>`<div class="rs"><b>${E(b.n)}</b><span class="v ${b.done?"ok":"no"}">${b.done?"본전 뽑았어요":`${hr(b.left)} 남았어요`}</span><div class="br"><i class="${b.done?"ok":""}" style="width:${Math.min(100,b.h/b.need*100)}%"></i></div><small>${won(b.p)}짜리는 ${hr(b.need)}이 본전이에요. ${b.per==null?"아직 한 번도 안 켰어요.":`지금은 한 시간에 ${won(b.per)} 쓴 셈이에요${b.per>=P*1.1?` (PC방의 ${(Math.round(b.per/P*10)/10).toLocaleString()}배)`:""}.`}</small></div>`).join("");
+ txt="🎮 산 게임 본전 계산 (PC방 1시간 "+won(P)+")\n\n"+B.map(b=>`· ${b.n} ${won(b.p)}, ${hr(b.h)} 함 → ${b.done?"본전 뽑음":hr(b.left)+" 더 해야 본전"}`).join("\n")+"\n\n너는 몇 시간 했어?";go("out","ot")};
+$("cp").onclick=()=>copy(txt,$("cp"),"단톡방에 붙일 글 복사");draw();
+</script></body></html>
